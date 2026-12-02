@@ -1,0 +1,18 @@
+# Ch.29 stamp and ledger row (Bryony, the limes)
+
+Written and pushed 2026-12-02, about 15:45 IST (Claude chat). Local blob 0ea59092bbe58223bfea7945892947d3334fb226, 7746 bytes (git hash-object equivalent computed in the session; compare it to the blob of chapter_29.md on main). 1555 words by tools/check_chapter.py as run in the session that drafted it. Checker result on the final text: em dashes 0, en dashes 0, digits 0, banned words 0, banned-name substrings 0, stock phrases 0, planning words 0, anaphora x3 0, not-X-but-Y 0. Advice only: went 6, came 7, where 9, knew 9, said 9, against 10, back 8, hands 9.
+
+## Stamp
+- POV Bryony. Season tag lime-bloom. Level 10a as named in STAKES_LADDER line 29 and HEAT_LADDER line 29: kissing inside the Heron's open ribs, her hands in his hair, the limes early, the keel in and the ribs open. Nothing beyond kissing, his mouth at her throat and collar; she stops it herself ("Ewan.") and lays his palms back against her jaw.
+- Dawn after the lantern kiss (ch.28). The pencil that fell on the shingle in ch.28 is not there; he brings it back, grey mark on his shirt pocket. The limes begin on the south side; the Heron must float before she is ready to say. She gives him no day for the launch.
+- She takes the lead: she draws him into the hull by the front of his coat (echo of the lantern in ch.28), her mouth first. His hands shake and she steadies one wrist ("I have it"). He asks "Where would you like these?" and she answers "Here."
+- Kept from earlier chapters: the ridge from her father's plane iron on every frame; the Marrick wax on the keel seat; the steam evening with a plank bending under both their hands (ch.16); Abel's launch answer is owed and unstated; the loft ladder (ch.19).
+- Comparisons narrated from boats, wood, tools, water and weather only (plane on a board, a joint true under the mallet, the way from the water doors to her bench, a swimmer come up too fast, hot pitch). No bee, honey or animal comparison.
+- Ending: light bars climbing his shoulder and the scent of the limes; she does not let go (a held touch with an image).
+- Present: Ewan and Bryony only. No Tobiah, Ottoline or Abel on the page. No jar, no honey tasted, no boot-box opened, no Leaving Jar named.
+- Continuity fixed before the push: the steam was in the evening, not the afternoon; her hands on a bough with a knife and under hot oak (not a flame in a gale); removed a hull-floating-on-wanting line.
+- HOW THE FILE WAS RESTORED: the work folder of the earlier run was gone, so this file was rebuilt from the session log text and checked against the logged blob hashes before the push (before the last three continuity edits 306b66db, after them 0ea59092; both matched exactly). The checker itself was not re-run after the rebuild.
+- UNVERIFIED: briefs/ch29.md was not read (STAKES_LADDER and HEAT_LADDER line 29 only, via the earlier session log); ch.20 to ch.24 not read in full by this session; no manual read against CRAFT_SUPPLEMENT beyond the checker and the earlier read-through; there are no stamp files for ch.25 and ch.27.
+
+## Ledger row
+| 29 | Bryony | a person answering a knock (the climb down at dawn); her own plane on a board (his tread); a joint true under the mallet (wanting him); the way from the water doors to her bench (where it would go); a swimmer come up too fast (his breath); hot pitch (the lime scent); oak taking her weight (the keel at her back) | pencil returned with a grey mark on his shirt; ribs open, keel home; bars of light through the frames; her hand on his wrist; her fingers on the whorl in his hair; his palms laid back against her jaw | none | held touch with light and scent (the bars climbing his shoulder, she does not let go) | went, came, knew, against |
