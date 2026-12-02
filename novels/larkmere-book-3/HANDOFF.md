@@ -1,6 +1,17 @@
 # Larkmere Book 3: KEEL AND COMB: HANDOFF
 
-Pen name Elif Kessler. Repo `aliwaziri10/Voxel`. Folder `novels/larkmere-book-3/`. Last updated 2026-11-26 (Claude chat), after chapter 24.
+# **READ THIS FIRST: NO ASSUMPTIONS, EVER** (Zia, 2026-12-02, IST)
+
+**We do not work on assumptions. Every statement must come from a source checked in this session, and the source must be named.**
+1. **REPO STATE.** Before drafting, and again right before every push, compare the local head with the live head (`git ls-remote https://github.com/aliwaziri10/Voxel.git refs/heads/main`) and list `chapters/`. A pull that printed nothing proves nothing. If the heads differ, STOP and look at what changed before doing anything else.
+2. **DATES.** Never write "today", "yesterday" or "N days ago" without checking the clock (`date -u`; IST is UTC plus 5 hours 30 minutes), the date the chat states, and the commit timestamps (`git log --format="%h %ci %s"`). Name the sources and give the time in IST. Example, checked 2026-12-02 15:20 IST: ch.1 was added 2026-11-18, ch.2 to ch.11 on 2026-11-21 and 2026-11-22, ch.12 to ch.17 on 2026-11-22, ch.18 on 2026-11-24, ch.19 to ch.27 on 2026-11-26.
+3. **A FILE IS NOT A FACT.** This file, STATUS.md, memory notes and pasted session logs can be stale. Re-verify against live GitHub. Anything that cannot be verified is marked **UNVERIFIED** in bold.
+4. **NEVER GUESS A REASON.** If the cause of something is not proven, say **"I do not know"**.
+5. **TELL ZIA BEFORE EVERY ACTION**, then act.
+
+**STALE WARNING (verified 2026-12-02 15:20 IST, live head ba65460):** the state below was written on 2026-11-26 after chapter 24 and is OUT OF DATE. `chapters/` now holds chapter_01.md to chapter_27.md (chapter_28.md does not exist). Ch.25 is commit 3a417e8, ch.26 is commit 2ca259d, ch.27 is commit ba65460 (message: "Add chapter 27 (Bryony, swarm)"). Stamp files exist for ch.18 to ch.24 and ch.26 (`canon/CH18_STAMP.md` to `canon/CH24_STAMP.md`, `canon/CH26_STAMP.md`); there is **NO stamp file for ch.25 and NO stamp file for ch.27**. Ch.25, ch.26 and ch.27 are **NOT described in this file and have NOT been read by this session: UNVERIFIED** (content, checks, continuity facts). The NEXT ACTION below (ch.25) is no longer the next chapter: the first missing chapter is ch.28, the first kiss, per `briefs/ch28.md`. Read ch.25 to ch.27 and the stamps before writing it.
+
+Pen name Elif Kessler. Repo `aliwaziri10/Voxel`. Folder `novels/larkmere-book-3/`. Last updated 2026-12-02 15:20 IST (Claude chat): the rule block and the stale warning above were added; everything below them is unchanged and still describes the state after chapter 24 as written on 2026-11-26.
 Read order, every session: `novels/FROZEN_DO_NOT_EDIT.md`, `novels/EDITORIAL_CHARTER.md`, `novels/HUMAN_WRITING.md`, `canon/CANON_LOCK.md`, `canon/STAKES_LADDER.md`, `VOICE_GUIDE.md`, `canon/CRAFT_SUPPLEMENT.md`, `canon/IMAGE_LEDGER.md` and `canon/CH18_STAMP.md` to `canon/CH24_STAMP.md`, `canon/HEAT_LADDER.md`, then the chapter's brief and the previous chapter. RE-VERIFY against live GitHub (list `chapters/` and the last commits first), do not trust this file at face value. Books 1 (Proof of Home) and 2 (Warm Enough) are published and frozen; never touch them, Kindling Line or Amity Falls.
 Precedence: `CANON_LOCK.md` wins on names, places, objects and honey rules. `STAKES_LADDER.md` wins over any brief's STAKES line.
 
