@@ -33,3 +33,47 @@ She watched him lift it, and understood at once. Her face opened and then shut a
 She took his wrist in her fingers, lightly, round the bone, and drew his thumb the last inch to her mouth.
 
 Her lips closed on the tip of it, warm against the cool of the honey, and her tongue drew the sweetness off his skin. For the length of one breath her face held its guard. Then the line between her brows let go all at once, as a winter cluster loosens on the first warm afternoon, and under it was a look he had last seen the day she carried the spring jar up the Rise, when she had put her thumb on his wrist and counted his pulse twice and they had both said nothing. Her eyes closed. Her throat moved. Her fingers tightened on his wrist and went slack and tightened again.
+
+She did not say what it held. Her eyes opened, wet at the rims and darker than he had ever seen them, and she looked at him like a woman who has set down a load she had not known she carried. Her mouth tried a smile and gave it up halfway.
+
+"Well?" he said. It came out lower than he meant.
+
+"It's lime."
+
+"Bryony."
+
+"It's lime, and it's warm, and it's yours." She swallowed. "That is all you get."
+
+For as long as he had kept bees he had read his jars off other people's faces: worry once, a gladness he could not account for, and after the spring cut a long grave courtesy at the Sheds table that told him more than he wanted. Nobody had ever tasted him and looked like this. He went through himself for the fear he had expected, the dread he carried up the Rise with every uncapping knife, that the bees would take his heart and set it in a jar and hand it round the town. It was not there. Where it had stood the place was quiet, as a yard is quiet when the last forager has come in and the entrance stands clear.
+
+The shirt had come open to the breastbone in the heat of the morning's work, as it always did in the flow. She looked at the open place and laid both palms flat on it. They were rough and warm and a little damp. His heart knocked against the left one like the first fat drops of a storm on dry leaves.
+
+"That's fast," she said.
+
+"You're standing in my shed."
+
+Her glance went once to the stone wall by the door, and a flush climbed her throat. She did not take her hands away.
+
+They slid down over his ribs and out along both forearms, over the old stings standing white as flecks of cappings, and spread there the way a hand shelters a row of seedlings from a late frost. She said nothing about them. She had never needed to.
+
+He dipped his thumb in the cut square again. This time she did not take it at once. She took his mouth, and the honey was on his lip and then on hers, and the lime ran between them warm and thin. It tasted of lime and nothing else. It always had: plain and sweet, the one thing in the world he could not hear in his own voice.
+
+She drew back far enough to lick her lip, and drew his thumb in after it, and her eyes closed, and he watched the second taste cross her face more slowly than the first. Then she pushed the coat off his shoulders with both hands until it hung from his elbows, and kissed him again, hard.
+
+He got his hands inside her coat. Her shirt hung as loose at the throat as his, with sawdust still in the collar, and he laid his palm on the hollow under her collarbone and felt her pulse there, quick and light. She had counted his twice once. He did not try to count hers. He let it run.
+
+The knife slid on the board and neither of them reached for it. The cut square stood open and bright beside them with the whole day in it. They tasted it again, and again after that, a thumb and a mouth and a thumb, with the smell of the lime coming through the open door and the slow gold light lying along the boards.
+
+"Ewan Marrick!"
+
+The keys came first, struck against a gatepost, and then Ottoline's voice from the foot of the path, upright as a post in a high wind. "The Far Shore limes are in full bloom, every tree of them, a week before their time! The town wants the Heron on the water by next dusk, and I have told them she will be there!"
+
+They stopped. Not far apart. Her mouth hung an inch from his, shining. His shirt slid off one shoulder with a button gone into the boards, her collar stood up on the side where his hand had been, and the coat hung from his elbows like a cast skin.
+
+He watched the news go across her face. The next dusk. A keel scarfed and a belly half planked and no weather ever on her, and a lake that did not wait for anyone to say they were ready. He saw her begin to measure it, her eyes going past him through the open door to the water, and he saw her stop herself and come back to him.
+
+"I heard," she said, low.
+
+Down the path the keys struck the post again, once, patient, and went quiet. It was a courtesy, and they both knew what it cost the old woman to pay it.
+
+A bead of lime honey still sat on her lower lip, bright as a lit lamp. He did not wipe it away.
