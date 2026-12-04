@@ -32,13 +32,13 @@ She listened for the whistle. He had never been able to lie without it, not sinc
 
 She set the divider down on the bench, and found that her hand did not want to open all the way.
 
-There was nothing in the shed that needed her. She went out through the seaward door with her arms empty and walked down the shingle to where the lake met it, and she stood with the cold water coming in over her boot toes and going out again. The ice still lay out on the water in one rotten gray sheet, and a flat pale light lay across the whole width of it, and on the far shore the limes stood bare and unmoved. He had been small enough to be carried when she left. He had been a boy who whistled the wrong tune for a lie and then looked up to see whether she had noticed. She had written to that boy every month, and the man in the doorway had not read a line of it, and she could not tell from the back of his coat whether that was the worst of it or only the part he had chosen to say.
+There was nothing in the shed that needed her. She went out through the seaward door with her arms empty and walked down the shingle to where the lake met it, and she stood with the cold water coming in over her boot toes and going out again. The ice still lay out on the water in one rotten grey sheet, and a flat pale light lay across the whole width of it, and on the far shore the limes stood bare and unmoved. He had been small enough to be carried when she left. He had been a boy who whistled the wrong tune for a lie and then looked up to see whether she had noticed. She had written to that boy every month, and the man in the doorway had not read a line of it, and she could not tell from the back of his coat whether that was the worst of it or only the part he had chosen to say.
 
 The water came in and went out. She let it do that until her toes ached, and then she went back to the planks.
 
 The afternoon went to them. She lifted each one onto the trestles and sighted down its length with one eye shut, looking for the twist that would show only when the steam reached it, and she turned the best two so the heart side would face the water. It was clean work and it asked nothing of her but attention, and she gave it all her attention so that none of it was left over.
 
-Between the fourth plank and the fifth she found a sticker, one of the thin laths that had kept air moving through the stack, left behind in a crack. It was larch, as Ottoline had said, planed square on all four faces, and a single notch was cut in one end with a knife. Her father had notched his stickers that way, one cut for each autumn a board had been turned. This one had three. She turned it over twice in her fingers and put it in her coat, and did not ask herself why.
+Between the fourth plank and the fifth she found a sticker, one of the thin laths that had kept air moving through the stack, left behind in a crack. It was larch, planed square on all four faces, and a single notch was cut in one end with a knife. Her father had notched his stickers that way, one cut for each autumn a board had been turned. This one had three. She turned it over twice in her fingers and put it in her coat, and did not ask herself why.
 
 Ottoline sent for her at dusk by the simple method of coming herself. She waited in the landward door with her keys quiet at her belt.
 
@@ -54,7 +54,7 @@ They climbed the Rise at the older woman's pace, and Bryony shortened her stride
 
 "Those boards," Bryony said at last. "Who stacked them?"
 
-"They were sticked and turned every autumn for six years." Ottoline's breath came a little short on the slope, and she did not slow for it. "You'll find the stickers are cut from a larch pole. Whoever did it trusted no one else's."
+"They were sticked and turned every autumn since you left." Ottoline's breath came a little short on the slope, and she did not slow for it. "You'll find the stickers are cut from a larch pole. Whoever did it trusted no one else's."
 
 That was all. It was not an answer, and it was the only answer Ottoline was going to give, and it left Bryony with the picture of two men hauling a stack of oak into the dry on a night of rain, neither of them saying why.
 

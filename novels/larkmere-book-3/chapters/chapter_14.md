@@ -102,7 +102,7 @@ He took it.
 
 The wax was warm from the walk. His palm took the near edge, and his fingers curled under, and she tilted the cake to the water light, and the two of them studied the underside, which was flat and clear and showed no seam or pit. She set her thumbnail against it again to try the surface. His own thumb lay at the corner. The nails met.
 
-It was nothing, the edge of one horn against another. But all the stillness took him at once. His breath stopped. Heat ran up his arm from the thumb to the shoulder as if he had put his bare hand into a hive in July, and the whole of his attention sank into the wax and the two nails touching on it, and it did not come back. He knew what it was to hold still while a bee walked over his skin. He held still now, as he had held still in the lane. He could not have stirred if the shed had caught fire.
+It was nothing, the edge of one horn against another. But all the stillness took him at once. His breath stopped. Heat ran up his arm from the thumb to the shoulder as if he had put his bare hand into a hive in high summer, and the whole of his attention sank into the wax and the two nails touching on it, and it did not come back. He knew what it was to hold still while a bee walked over his skin. He held still now, as he had held still in the lane. He could not have stirred if the shed had caught fire.
 
 She did not take her thumb away.
 

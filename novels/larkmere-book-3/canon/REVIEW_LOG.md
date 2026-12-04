@@ -11,6 +11,17 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - Checker run on all five: no banned words, no dashes, no digits, no stock phrases. Words: 2167, 1591, 2147, 1825, 1932. No text changes needed.
 - NOT done: a line-by-line continuity read of ch.1 to ch.5 (checker only). Ch.1 and ch.2 are short; per HANDOFF, leave them short (no padding) unless Zia approves a real added scene.
 
+## STAMPS (line-by-line read by Claude chat, 2026-12-04 IST; checker run on all 40 chapters first)
+- ch.1 to ch.6: read in full against CANON_LOCK and HUMAN_WRITING. Clean. No change.
+- ch.7: FIXED "gray" to "grey"; removed "as Ottoline had said" (she says it later in the chapter); "six years" (counted span) changed to "since you left".
+- ch.8, ch.9, ch.10: read in full. Clean. No change.
+- ch.11: FIXED creature comparison in Bryony's chapter ("wild creature" now "a plank that has begun to give").
+- ch.12, ch.13, ch.15: read in full. Clean. No change.
+- ch.14: FIXED month name "July" to "high summer" (the checker does not catch month names; grep for months across the whole book is still TO DO).
+- Known false alarm: checker flags "etched" in ch.8, 11, 32 (it is "fetched").
+- Word-floor note for Zia: memory says ch.35 must be 3,000+ and chapters after 35 over 2,300 words; live counts: ch.37 2121, ch.40 2085, ch.38 2437, ch.39 2787. HANDOFF (2026-11-24) relaxed the floor and the charter forbids padding, so no padding done. Zia to decide.
+- Ceiling 3,000: ch.33 3033, ch.35 3310, ch.36 3342 are over. Not cut yet (canon says never cut a chapter that runs a little past). Zia to decide.
+
 ## Batches still to do (strict order)
 - Batch 2: ch.6 to ch.10. Batch 3: ch.11 to ch.15. Batch 4: ch.16 to ch.20. Batch 5: ch.21 to ch.25. Batch 6: ch.26 to ch.30. Batch 7: ch.31 to ch.35 (31, 33, 35 already read; 32, 34 swept only). Batch 8: ch.36 to ch.40 (36, 39, 40 already read; 37, 38 swept only).
 

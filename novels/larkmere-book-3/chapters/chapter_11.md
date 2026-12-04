@@ -106,7 +106,7 @@ She said nothing.
 
 She had her head bent. She knew that without looking, as one knows the pitch of a deck by the weight in the knees. She could feel his eyes on the crown of her head, on the sawdust in her hair, on the pencil behind her ear that she had not touched in an hour. Three steps of shavings lay between her and the door. She knew exactly how far three steps was. She did not lean toward him. She had wanted to the moment the shadow fell, and she kept her weight where it was, on her palms in the dust, and her back as straight as a plumb line, and her breath even.
 
-He did not come closer. He did not ask. He stood where he was with the lake light behind him and the wax on the bench behind him and the whole of her silence in front of him, and he held still, the way a man holds still when a wild creature has landed near his hand and has not yet decided.
+He did not come closer. He did not ask. He stood where he was with the lake light behind him and the wax on the bench behind him and the whole of her silence in front of him, and he held still, the way a man holds still on a plank that has begun to give and has not yet cracked.
 
 She put her thumb back on the pencil. The grey of her father's words lay under it, soft and flat, and it did not come away any more.
 
