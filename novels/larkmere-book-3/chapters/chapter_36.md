@@ -6,7 +6,7 @@ Ewan poled it out from the Rise landing with the smoker in the bow and Tobiah hu
 
 He knew the sound before he saw a tree. It came up out of the dark under the leaves, low and even, thousands of bees already at the flowers while the air was still cold enough to stiffen a wing. He stood with the pole in his hand and let it run through him, the way he did every morning of the flow. It was the one noise in the world he never had to read twice. Then he tied off the punt and shouldered the tub and walked up into the trees, and Tobiah came after him with the knives and the jars clinking in the crate.
 
-The far hives stood in a row along the edge of the clearing, six of them, pale boxes with their roofs beaded wet. Honey stood in every super to the shoulder. He could tell by the weight of the first roof under his palm, and by the sound, which had a thickness in it, a glad slow note like a pot just off the boil. The lime had given more this year than in any of the seven springs he could have counted. He had known it a week ago, standing in the doorway of the hut with the blossom coming down on his sleeves like warm rain, and had gone on knowing it every day since, and had said nothing, because a cut is not a thing you speak of until the frames are out.
+The far hives stood in a row along the edge of the clearing, six of them, pale boxes with their roofs beaded wet. Honey stood in every super to the shoulder. He could tell by the heft of the first roof under his palm, and by the sound, which had a thickness in it, a glad slow note like a pot just off the boil. The lime had given more this year than in any of the seven springs he could have counted. He had known it a week ago, standing in the doorway of the hut with the blossom coming down on his sleeves like warm rain, and had gone on knowing it every day since, and had said nothing, because a cut is not a thing you speak of until the frames are out.
 
 "Smoke," he said.
 
@@ -16,7 +16,7 @@ They lifted the first super together. Ewan drew the frame and held it to the gre
 
 He set the frame across the tub and took the hot knife and drew the cappings off in one long, thin curl.
 
-It was a morning like every other morning of a cut. It was nothing like them. The honey ran out of the open cells and down the wax in slow bright threads, and he watched it go, and he felt it go into the tub, and he could not stop it. That was the whole of the trouble. He had known he could not. A beekeeper does not choose what goes into the jar. He had told that to apprentices for years, in the voice of a man explaining weather, and he had always felt a little proud saying it, because it had never cost him anything. He tried now, all the same. He fixed his mind on the hum and the smoke and the weight of the frame, on the lime and the sky and the wet on the roofs, on the plain dull work of the next frame and the next. He made himself think of nothing at all.
+It was a morning like every other morning of a cut. It was nothing like them. The honey ran out of the open cells and down the wax in slow bright threads, and he watched it go, and he felt it go into the tub, and he could not stop it. That was the whole of the trouble. He had known he could not. A beekeeper does not choose what goes into the jar. He had told that to apprentices for years, in the voice of a man explaining weather, and he had always felt a little proud saying it, because it had never cost him anything. He tried now, all the same. He fixed his mind on the hum and the smoke and the heft of the frame, on the lime and the sky and the wet on the roofs, on the plain dull work of the next frame and the next. He made himself think of nothing at all.
 
 It went in anyway. It went in with every thread of gold that ran down the wax, and he stood there with the knife in his fist and the whole of it standing in his chest, not anger and not grief but the great plain weight of a wish he had never once said aloud, and he felt it pour and pour into the tub and could not close his hand on it.
 
@@ -26,7 +26,7 @@ The boy had a frame of his own across his knee. His hands had stopped. He looked
 
 Ewan did not ask. He read it off him instead, as he had read every jar he had ever filled, from the faces of the people who ate it. It was the only way he would ever know.
 
-Tobiah's eyes went wide and then narrow. His throat worked once. The pink spread from his ears down into his jaw and he stared hard at the lake, at the far line of the Larkmere shore where the first roofs were coming up grey out of the mist, and his mouth, that cold flat clipped mouth that had said so little to his sister and so little to anyone, did something Ewan had not seen it do since the boy was ten. It shook.
+Tobiah's eyes went wide and then narrow. His throat worked once. The pink spread from his ears down into his jaw and he stared hard at the lake, at the far line of the Larkmere shore where the first roofs were coming up grey out of the mist, and his mouth, that cold flat clipped mouth that had said so little to his sister and so little to anyone, did a thing Ewan had not seen it do since the boy was ten. It shook.
 
 "Well?" said Ewan.
 
@@ -60,7 +60,7 @@ They loaded the punt in the full afternoon heat and crossed the water slowly, wi
 
 Abel came up the Rise at the end of the afternoon, on foot, by the thaw road.
 
-Ewan saw him from the yard of the Honey House, where he was setting the crate down in the cool of the stone. There was a ringing first, Ottoline's keys, coming up the path ahead of her at the pace of a woman who had decided to arrive before anyone else did. Behind her walked a broad slow man in a heavy coat that was far too warm for the day. He carried a sack on one shoulder as if it weighed nothing. His hands hung at his sides, big and square and flat, like a pair of spades somebody had put away for the evening, and above his left eye one eyebrow stood out white and thick against a face weathered the brown of an old rope.
+Ewan saw him from the yard of the Honey House, where he was setting the crate down in the cool of the stone. There was a ringing first, Ottoline's keys, coming up the path ahead of her at the pace of a woman who had decided to arrive before anyone else did. Behind her walked a broad slow man in a heavy coat that was far too warm for the day. He carried a sack on one shoulder as if it weighed nothing. His hands hung at his sides, big and square and flat, like a pair of spades left against a wall for the evening, and above his left eye one eyebrow stood out white and thick against a face weathered the brown of an old rope.
 
 He stopped at the edge of the yard and looked at the hives. Then he looked at Ewan. It was a long, even look, level and unhurried, the look of a man who has spent his life running a hand down a long curve to see whether it will lie true.
 
@@ -120,7 +120,7 @@ She had taken the honey. She sat with the spoon between her fingers and her lips
 
 Abel put down his spoon.
 
-He laid it on the table beside the bowl with great care, the way a man sets down something he has no wish to spill. The small click of the metal on the wood was very loud. He did not speak. He looked at Ewan with the one white eyebrow raised and his heavy hands flat on either side of the bowl, and what was in the look was not anger and not pity, but a slow grave courtesy, like a man lifting his hat to a hull going out in weather. He had read it. Everyone at the table had. Fear and love together, laid down in one stroke, and not one word of it ever said.
+He laid it on the table beside the bowl with great care, the way a man sets down a full cup he has no wish to spill. The small click of the metal on the wood was very loud. He did not speak. He looked at Ewan with the one white eyebrow raised and his heavy hands flat on either side of the bowl, and what was in the look was not anger and not pity, but a slow grave courtesy, like a man lifting his hat to a hull going out in weather. He had read it. Everyone at the table had. Fear and love together, laid down in one stroke, and not one word of it ever said.
 
 The stove ticked. Outside the window the lime hummed on in the last of the light.
 
@@ -128,7 +128,7 @@ The stove ticked. Outside the window the lime hummed on in the last of the light
 
 Her voice was low and rough. It was not a question. She had not moved her hand. It lay beside her bowl with the fingers spread flat on the wood, and the knuckles stood out white, and she was looking at him straight across the table as she had never once looked at him all that day.
 
-He had expected it, in the way a man expects the thunder when he has watched the sky build all afternoon. He had even thought he knew what he would say. He had rehearsed it in the punt with the pole in his hands. It had been wise and kind and long, and every word of it had gone out of him in a breath.
+He had expected it, in the way a man expects the thunder when he has watched the sky build all afternoon. He had even thought he knew what he would say. He had rehearsed it in the punt with the pole in his hands. It had been wise and gentle and long, and every word of it had gone out of him in a breath.
 
 He pressed his hand flat on his knee. It shook against the cloth. He heard Tobiah stop breathing and Ottoline's chair creak and Abel not move at all.
 

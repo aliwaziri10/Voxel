@@ -6,7 +6,7 @@ They lay along the harbor wall on trestles, pale boards of new oak still smellin
 
 Nobody had decided to call it a plank supper. A neighbor had said the planks were too fine to lie in a shed another night, and another had asked where else they would go, and by noon the trestles stood on the quay and every kitchen in Larkmere had sent a dish. Ewan had hived two swarms before dinner, one out of the willow and one off a lamp bracket on the quay itself, with a sheet and a shake and plenty of language. He walked down the Rise with propolis on his sleeves and the hum still in his ears, and the first sight that reached him was the space.
 
-There had been a ring around her on the night the ice broke, an arm wide, kept clear by nobody's decision. It was gone. People stood in it. A woman passed her the cheese without being asked. A child held up a fish scale on a finger for her to admire, and she admired it with the gravity she gave to a plank.
+There had been a ring around her on the night the ice broke, an arm wide, kept clear by nobody's decision. It was gone. People stood in it. A woman passed her the cheese without being asked. A child held up a fish scale on a finger for her to admire, and she admired it with grave attention.
 
 She stood at the end of the boards with sawdust in her hair and a heel of bread in her fist, and she saw him, and her face did what it had learned to do. It eased, and she let it.
 

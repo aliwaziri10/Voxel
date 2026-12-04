@@ -12,7 +12,7 @@ Tobiah stopped inside the gate with his feet apart, as if the yard were a deck. 
 
 She cut another slab. "Afternoon to you."
 
-"You want the same thing and you're being polite about it." He said it fast and flat, the way he spoke to a hive that had stung him. "It's disgusting."
+"You want the same thing and you're being polite about it." He said it fast and flat, the way a man speaks to a rope that has burned his palm. "It's disgusting."
 
 "Tobiah."
 

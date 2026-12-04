@@ -8,7 +8,7 @@ The Heron sat on her cradle with her belly closed at last. The sheer ran fair fr
 
 Dusk had come off the lake and lain itself along the rafters. Down on the shingle the lantern had been lit, and its green square lay across the boards by the door, narrow and steady, as it did every evening. She had stopped taking it for a question. She knelt at the garboard with a lamp on an upturned bucket and pared a bevel she had already pared, tried it against the frame, and took one more curl off. At the end of the week, at dusk, the Heron would go into the water. Nothing in the shed had ever had weather on it, and no plane in the world could tell her what the lake would say.
 
-Above her head the loft was dark. The ladder stood against it. She had slept up there on the cot more nights than she had slept anywhere else since she came back, with the smell of old net in her nose, and she did not think she would climb it tonight. If she lay down she would think. She would think about a sagging door and the weight of his arm along hers, and about what had been in that square of comb, which she had refused him in words and had probably handed over entire with her face. It had been so simple. It had been warm all the way down, with nothing in it to brace against, and she had come away from it not knowing where to put her feet. That was today's. Today's was easy to swallow. A man could be glad of a woman for an afternoon with the sun on the boards and the flower out.
+Above her head the loft was dark. The ladder stood against it. She had slept up there on the cot more nights than she had slept anywhere else since she came back, with the smell of old net in her nose, and she did not think she would climb it tonight. If she lay down she would think. She would think about a sagging door and his arm lying along hers, and about what had been in that square of comb, which she had refused him in words and had probably handed over entire with her face. It had been so simple. It had been warm all the way down, with nothing in it to brace against, and she had come away from it not knowing where to put her feet. That was today's. Today's was easy to swallow. A man could be glad of a woman for an afternoon with the sun on the boards and the flower out.
 
 She knew the step before the green on the boards changed.
 
@@ -104,7 +104,7 @@ He did not move toward her. He stood where he was with his hands open at his sid
 
 She wished that he would. He was going to wait. He would wait until the lamp burned dry, and she could tell him or not, and he would carry the jar home either way and put the wax back on it.
 
-"Anger," she said. Her voice was not her own. "It tastes of anger. Hard, like green oak on the tongue. And love, in the same board, you couldn't get a plane between them. And under that." She stopped and tried again. "You'd already forgiven me. It was there before the rest. Before I was gone."
+"Anger," she said. Her voice was not her own. "It tastes of anger. Hard, like green oak on the tongue. And love, in the same board, you couldn't get a plane into the join. And under that." She stopped and tried again. "You'd already forgiven me. It was there before the rest. Before I was gone."
 
 His face did not change, but she watched his breath go in and not come out. He put his hand to the edge of the bench. The knuckles whitened and stayed white.
 

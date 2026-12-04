@@ -6,7 +6,7 @@ He was strapping the last roof on the terrace when the note changed. All afterno
 
 Over the Far Shore the cloud that had stayed away all day had stopped staying. It had turned the yellow-grey of old comb, and under it the lake was white at the edges. The orchard shivered from the crowns down. Blossom lifted off the boughs in sheets, and none of it fell.
 
-The house behind him had its shutters barred and its stove banked. He had seen to that first. Then he put on his coat, which she had handed back at noon with the collar turned out and no word spoken about it, and lifted the taper from its hook and the orchard way down, because the lantern would not light itself.
+The house behind him had its shutters barred and its stove banked. He had seen to that first. Then he put on his coat, which she had handed back at noon with the collar turned out and no word spoken about it, and lifted the taper from its hook and took the orchard way down, because the lantern would not light itself.
 
 On the shingle the wind laid the flame flat along the wick before he reached the wall. He turned his back to the lake, shut his coat round the taper and tried again, and again. The fourth try caught. He cupped the flame to the little iron door, worked it inside and shut the catch with a thumb that shook, and the green panel lit thin and steady behind its glass. Then the wind found the lantern, and it began to swing on its hook. The green light slid out across the stones and in again, out and in, the way a forager swings before a hive it has lost.
 
@@ -32,7 +32,7 @@ She pulled a straightedge from the trestle and laid it across the frames amidshi
 
 "Is it failing?"
 
-"It's a hull that has never had weather on her." She gave it flat, like a measure. "Nothing wrong with her has been proved. Nothing right has either."
+"It's a hull that has never had weather on her." She gave it flat, as Ottoline gave the frost. "Nothing wrong with her has been proved. Nothing right has either."
 
 He had learned in these weeks that she would not say a hull would hold until she had watched it hold. He had not known until now what the refusing cost her.
 
@@ -52,7 +52,7 @@ She lifted her tool roll from the trestle by its thong as she passed and carried
 
 The next flash showed them the harbor in one piece, white as a plate. The lake stood up against the quay in ridges. At the foot of the steps a rowing boat that had lain moored since autumn hung by its painter from a single post, bows to the sky, and then the painter parted. The boat rode a wave up the shingle and dropped onto the stones, and the sound reached them a breath after: a crack, and a long wet splintering.
 
-She spoke to the glass. "That was somebody's boat."
+She spoke to the glass. "That was a man's boat."
 
 "The man with the nails. It was his."
 
@@ -72,7 +72,7 @@ He caught her sleeve and drew her clear of the window, and she let him. The limb
 
 She was on her knees at the edge while the dust still hung. He crossed to her and knelt, and put out a hand, and did not use it. Below them lay a drop of more than a man's height to the shavings. Her lamp still burned on its nail, swinging. The limb lay across the trestles beyond the Heron's stern, and its broken end stopped a forearm's length short of the transom. The sack he had thrown over the planking had held, and the water still dropped onto it in its steady braid.
 
-"A forearm," she said, to the dark below, and then, as she would give a measure, "Ewan."
+"A forearm," she said, to the dark below, and then, level, "Ewan."
 
 She leaned out over the edge as far as the boards would take her. He put his hand into the back of her belt and hung on, and she did not shake it off. After a long time she settled on her heels.
 

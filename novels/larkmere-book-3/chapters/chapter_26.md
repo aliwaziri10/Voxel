@@ -82,7 +82,7 @@ He did not have to say which. They both knew what stood on the top shelf of the 
 
 "Why not?"
 
-"It is not a letter. I can't open it and read it." He heard his own voice come out even and a little dry, the voice he used on a hive he did not like the sound of. "I can't taste it. You know that. None of us can taste our own. I would have to put a spoon in somebody's mouth and stand and watch their face, and know what it was from what their face did."
+"It is not a letter. I can't open it and read it." He heard his own voice come out even and a little dry, the voice he used on a hive he did not like the sound of. "I can't taste it. You know that. None of us can taste our own. I would have to put a spoon in a stranger's mouth and stand and watch their face, and know what it was from what their face did."
 
 "So?"
 

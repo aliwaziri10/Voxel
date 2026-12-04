@@ -68,7 +68,7 @@ The orchard was late into its blossom. Petals lay thick under the trees and came
 
 It was not much of a joke, and it loosened a knot in her chest all the same. She took the skep from him. It was lighter than it looked, springy as a coiled hawser, and it smelled of old smoke and dry grass. She held it up under the bough with both hands on the rim and her elbows locked, and watched him go up the ladder.
 
-He did not hurry. He stopped on the second rung and stood a while with the knife held low at his side, not touching the branch, and he talked. She could barely hear it. It was not words she could follow, only a low run of sound, the voice he used for animals he was fond of: easy, easy now, nobody's hurrying you, there you are. The mass on the bough shivered and went on shivering. A long loop of it sagged and swung back.
+He did not hurry. He stopped on the second rung and stood a while with the knife held low at his side, not touching the branch, and he talked. She could barely hear it. It was not words she could follow, only a low run of sound, the voice he kept for the hives he was fond of: easy, easy now, nobody's hurrying you, there you are. The mass on the bough shivered and went on shivering. A long loop of it sagged and swung back.
 
 "They're settling," he said, quietly. "Hear it? The note's dropping. They've stopped arguing about where."
 

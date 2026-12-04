@@ -6,13 +6,13 @@ The Net Sheds were still cool inside, but the cool would not last. The lime had 
 
 She laid the plank on the bench, put her back to the room and ran the plane down it in one long pull. The shaving came away clean and curled and dropped at her boots. Another. Another. The iron sang on the oak at a high, even note, and she bore down harder than the wood wanted. She knew it and did not ease. A plank takes the mood of whoever is planing it, and these were the last two planks of the Heron, the port sheer strakes, and she meant them to lie true whatever it cost her wrists.
 
-Her palms were hot. They had been hot since she woke, and they had touched nothing but timber all morning. It was not a burn, and no rub of the handle explained it. It was the warmth of hands that had held something and been made to put it down.
+Her palms were hot. They had been hot since she woke, and they had touched nothing but timber all morning. It was not a burn, and no rub of the handle explained it. It was the warmth of hands that had held a load and been made to put it down.
 
 She counted instead.
 
-She had made the list at four in the morning, lying on her back with her eyes on the rafters, and now she made it again with her hands, one stroke to an item, so that it could not wander. Two planks to fair and fit. Every seam on the port side to be caulked a second time, and Marrick wax run into the garboard where it had been left thin. Thwarts to be cut and fastened. Rudder pintles to be drilled, and they had not been drilled, and the iron for them lay in a sack beside the stove where she had put it down in the week of the squall and not touched it since. The cradle to be eased, its wedges loosed one by one, the ways greased with tallow the length of the shingle. Six days if nothing broke. Nothing ever failed to break. She had never launched a hull in her life that had not found one last thing to refuse her on the morning, a split in a cleat, a scarf that sighed when the weight came on. Say seven days, then, and be glad of the seventh.
+She had made the list at four in the morning, lying on her back with her eyes on the rafters, and now she made it again with her hands, one stroke to an item, so that it could not wander. Two planks to fair and fit. Every seam on the port side to be caulked a second time, and Marrick wax run into the garboard where it had been left thin. Thwarts to be cut and fastened. Rudder pintles to be drilled, and they had not been drilled, and the iron for them lay in a sack beside the stove where she had put it down in the week of the squall and not touched it since. The cradle to be eased, its wedges loosed one by one, the ways greased with tallow the length of the shingle. Less than a week if nothing broke. Nothing ever failed to break. She had never launched a hull in her life that had not found one last thing to refuse her on the morning, a split in a cleat, a scarf that sighed when the weight came on. Say the whole week, then, and be glad of the last of it.
 
-Seven days was a good deal of time, when she put it like that. It was no time at all.
+A week was a good deal of time, when she put it like that. It was no time at all.
 
 The shaving came away. She blew the dust from the line and ran her thumb along the grain, and found it fair, and set the plank against the others and took up the second.
 
@@ -22,7 +22,7 @@ A plank is not a person, and she could say as much to herself with a straight fa
 
 Boots on the shingle. They stopped at the door and did not come in at once.
 
-She did not stop planing. She knew the weight of the step, and the small catch in it where he checked his stride, and she knew without turning that he had his hands in front of him and was deciding where to put them. A long stroke. Shavings drifted against her boots. The lime came in at the open door with him, and under it the smell of cold smoke on a wool coat, and she took the plane down the oak and felt the iron bite through a knot that would have stopped a duller edge.
+She did not stop planing. She knew his step, and the small catch in it where he checked his stride, and she knew without turning that he had his hands in front of him and was deciding where to put them. A long stroke. Shavings drifted against her boots. The lime came in at the open door with him, and under it the smell of cold smoke on a wool coat, and she took the plane down the oak and felt the iron bite through a knot that would have stopped a duller edge.
 
 "Tea," said Ewan.
 
@@ -72,13 +72,13 @@ It was not what she had been listening for. She looked at him. He looked at the 
 
 He went out. She heard him on the shingle, one step and the next, unhurried.
 
-She laid the plane on its side. Her thumb found the slit under the flap and she opened the letter standing, because sitting down would have made it something she meant to answer. It was short. Abel wrote the way he measured a hull: no more words than the job asked for.
+She laid the plane on its side. Her thumb found the slit under the flap and she opened the letter standing, because sitting down would have made it a thing she meant to answer. It was short. Abel wrote the way he measured a hull: no more words than the job asked for.
 
 *Bryony. I come for the launch. The coast berth stays mine until the lime is off, and I have told them so. I want the answer on the quay, standing, with the Heron in the water behind it. Not on paper. I hope you are sound in the heel. Abel.*
 
 She read it twice. Then she read the middle line a third time, because it was the line that bit.
 
-She had been thinking of him as something that happened to her in the past, like a squall or a thaw. A man who said a thing once and then stood off the shore with his sail furled and let it lie. It was a mistake. The offer had been made. She had received it in the plainest words he owned, laid before her like a rule across a bench, to be taken up or left, and he had not hurried her and he had not pressed her, and the morning he left she had stood on the quay and watched his boat go out through the early mist and had said nothing at all. She had not said no. She had not said yes. He had looked at her as he stepped down into the boat, a long even look, as at a seam he did not expect to weep, and then he had cast off. She had told herself in the days after that she had been waiting to see how she felt. She knew now that she had been waiting to see whether the question would go away on its own.
+She had been thinking of him as a thing that happened to her in the past, like a squall or a thaw. A man who said a thing once and then stood off the shore with his sail furled and let it lie. It was a mistake. The offer had been made. She had received it in the plainest words he owned, laid before her like a rule across a bench, to be taken up or left, and he had not hurried her and he had not pressed her, and the morning he left she had stood on the quay and watched his boat go out through the early mist and had said nothing at all. She had not said no. She had not said yes. He had looked at her as he stepped down into the boat, a long even look, as at a seam he did not expect to weep, and then he had cast off. She had told herself in the days after that she had been waiting to see how she felt. She knew now that she had been waiting to see whether the question would go away on its own.
 
 It had not. Abel did not leave a thing half done. That was the best of him and the hardest.
 
@@ -102,7 +102,7 @@ It was the same. A short word and a clean shaving. She stood with the plane iron
 
 She had stood here before. The knowledge came up through her boots. She had stood in this shed seven springs ago with a coast road on one side and a hill of bees on the other, and she had gone down the road without turning her head, certain that she had decided, when what she had done was refuse to ask. She had thought that being brave was being silent. Last night, on the sagging cot with his heart going under her palm, she had learned the cost of the lesson, and she had not yet finished paying.
 
-She could tell him. The thought arrived whole. She could walk out of the shed now and down the shingle and say, in two plain sentences, the thing she had put into the tool roll, and he would listen, and he would be kind. He would be so kind that it would be the end of her. He would take the letter and the offer and hold them with that careful, open hand, and he would not say go, and he would not say stay, because he had said the first once and it had cost him seven springs. He would stand and wait to be asked. She could not ask him to carry that. Not this week, not with the Heron half finished and the water waiting and the whole town gathering its ropes. It was a thing she must lift herself, and set down in the right place, and show him afterward when it could not fall.
+She could tell him. The thought arrived whole. She could walk out of the shed now and down the shingle and say, in two plain sentences, the thing she had put into the tool roll, and he would listen, and he would be gentle. He would be so gentle that it would be the end of her. He would take the letter and the offer and hold them with that careful, open hand, and he would not say go, and he would not say stay, because he had said the first once and it had cost him seven springs. He would stand and wait to be asked. She could not ask him to carry that. Not this week, not with the Heron half finished and the water waiting and the whole town gathering its ropes. It was a thing she must lift herself, and set down in the right place, and show him afterward when it could not fall.
 
 That was what she told herself. She noticed it sounded like a plank saying it was not bent.
 

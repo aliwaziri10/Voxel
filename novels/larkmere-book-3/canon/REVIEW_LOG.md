@@ -11,19 +11,29 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - Checker run on all five: no banned words, no dashes, no digits, no stock phrases. Words: 2167, 1591, 2147, 1825, 1932. No text changes needed.
 - NOT done: a line-by-line continuity read of ch.1 to ch.5 (checker only). Ch.1 and ch.2 are short; per HANDOFF, leave them short (no padding) unless Zia approves a real added scene.
 
-## STAMPS (line-by-line read by Claude chat, 2026-12-04 IST; checker run on all 40 chapters first)
-- ch.1 to ch.6: read in full against CANON_LOCK and HUMAN_WRITING. Clean. No change.
-- ch.7: FIXED "gray" to "grey"; removed "as Ottoline had said" (she says it later in the chapter); "six years" (counted span) changed to "since you left".
-- ch.8, ch.9, ch.10: read in full. Clean. No change.
-- ch.11: FIXED creature comparison in Bryony's chapter ("wild creature" now "a plank that has begun to give").
-- ch.12, ch.13, ch.15: read in full. Clean. No change.
-- ch.14: FIXED month name "July" to "high summer" (the checker does not catch month names; grep for months across the whole book is still TO DO).
-- Known false alarm: checker flags "etched" in ch.8, 11, 32 (it is "fetched").
-- Word-floor note for Zia: memory says ch.35 must be 3,000+ and chapters after 35 over 2,300 words; live counts: ch.37 2121, ch.40 2085, ch.38 2437, ch.39 2787. HANDOFF (2026-11-24) relaxed the floor and the charter forbids padding, so no padding done. Zia to decide.
-- Ceiling 3,000: ch.33 3033, ch.35 3310, ch.36 3342 are over. Not cut yet (canon says never cut a chapter that runs a little past). Zia to decide.
+## STAMPS (full line-by-line read of all 40 chapters by Claude chat, 2026-12-04 IST, in order, against CANON_LOCK, HUMAN_WRITING and the charter; checker run on every chapter before and after fixes)
+- ch.1 to ch.6, ch.8, ch.9, ch.10, ch.12, ch.13, ch.15, ch.16, ch.17, ch.20, ch.21, ch.23, ch.24, ch.25, ch.28, ch.29, ch.30, ch.31, ch.34, ch.38, ch.39, ch.40: read in full. Clean. No change.
+- ch.7 FIXED: "gray" to "grey"; removed "as Ottoline had said" (she says it later in the chapter); "six years" (counted span) to "since you left".
+- ch.11 FIXED: creature comparison in Bryony's chapter ("wild creature") replaced with a plank comparison.
+- ch.14 FIXED: month name "July" to "high summer".
+- ch.18 FIXED: missing verb ("and took the orchard way down"); banned word "somebody's boat" to "a man's boat"; two carpentry "measure" comparisons in Ewan's chapter replaced.
+- ch.19 FIXED: "animals he was fond of" to "the hives he was fond of" (no creature comparisons in Bryony's chapters).
+- ch.22 FIXED: carpentry comparison in Ewan's chapter ("gravity she gave to a plank").
+- ch.26 FIXED: banned word "somebody's mouth" to "a stranger's mouth".
+- ch.27 FIXED: Abel's "in the autumn" (launch is lime-bloom) to "late".
+- ch.32 FIXED: launch deadline "by next dusk" to "before the week is out" and "The next dusk" to "The week's end" (matches ch.33, ch.35, ch.37); "Sheds table with thirty people" corrected to "Ottoline's table with three people watching" (the only time she tasted his honey in company was ch.7).
+- ch.33 FIXED: launch line now "At the end of the week, at dusk"; "the kind no boat would trust" to "a knot no boat would trust"; stock phrases "the weight of" and "between them" removed.
+- ch.35 FIXED: banned words (something x3, kind x2, "Somewhere"); stock phrase "the weight of"; counted days ("Six days", "seven days", "seventh") replaced with a vague week (canon section 8: no counts of days).
+- ch.36 FIXED: banned words (something, somebody, kind) and "the weight of"; "far off ... something muttered" to "thunder muttered"; Abel greeting now "I said in the spring you kept a fair yard" (he visited in ch.23 and ch.24).
+- ch.37 FIXED: bee comparison in Bryony's chapter ("a hive that had stung him") replaced with a rope comparison.
+- Whole book after fixes: checker shows no banned words, no dashes, no digits, no month or weekday names, no "gray". Only the false alarm "etched" (it is "fetched") in ch.8, 11, 32.
 
-## Batches still to do (strict order)
-- Batch 2: ch.6 to ch.10. Batch 3: ch.11 to ch.15. Batch 4: ch.16 to ch.20. Batch 5: ch.21 to ch.25. Batch 6: ch.26 to ch.30. Batch 7: ch.31 to ch.35 (31, 33, 35 already read; 32, 34 swept only). Batch 8: ch.36 to ch.40 (36, 39, 40 already read; 37, 38 swept only).
+## OPEN FOR ZIA (editorial judgment, NOT changed)
+- Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
+- Word floor: ch.37 (2121 words) and ch.40 (2085) are under the 2,300 floor stated in memory; ch.31 is 1418 and ch.29 to ch.30 are 1555 and 1461 (floor was relaxed 2026-11-24). Charter forbids padding, so none added.
+- Word ceiling 3,000: ch.33 (3033), ch.35 (3310), ch.36 (3342) are over. Not cut.
+- Ch.40 love scene: sensual, not explicit; Zia to confirm it fits the closed-door rule.
+- Ch.1 and ch.2 are short; HANDOFF OPEN ITEMS still apply.
 
 ## Open editorial questions for Zia (do not decide for him)
 - Ch.40 love scene: check against the closed-door rule.

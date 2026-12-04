@@ -70,9 +70,9 @@ She watched him lift it, and understood at once. Her face opened and then shut a
 
 "You watched it once."
 
-"At the Sheds table. With thirty people eating bread."
+"At Ottoline's table. With three people watching."
 
-He had not forgotten a line of it. She had put the spoon in her mouth among all that clatter and gone perfectly still, and lowered her eyes to the grain of the table, and what she found in him she had carried out of the room with her where nobody could look at it. He had been left holding the jar.
+He had not forgotten a line of it. She had put the spoon in her mouth under three pairs of watching eyes and gone perfectly still, and lowered her eyes to the grain of the table, and what she found in him she had carried out of the room with her where nobody could look at it. He had been left holding the jar.
 
 "I had company then," she said.
 
@@ -136,13 +136,13 @@ The keys came first, struck against a gatepost, and then Ottoline's voice from t
 
 He drew breath, found that it tasted of Bryony, and had to try again. "I'm hearing you."
 
-"The Far Shore limes are in full bloom, every tree of them, a week before their time! Tobiah's sister rowed across and came back yellow to the eyebrows. There's rain smelling in the west, and one hard blow will strip them to the twig. The town wants the Heron on the water by next dusk, and I have told them she will be there!"
+"The Far Shore limes are in full bloom, every tree of them, a week before their time! Tobiah's sister rowed across and came back yellow to the eyebrows. There's rain smelling in the west, and one hard blow will strip them to the twig. The town wants the Heron on the water before the week is out, and I have told them she will be there!"
 
 They stopped. Not far apart. Her mouth hung an inch from his, shining. His shirt slid off one shoulder with a button gone into the boards, her collar stood up on the side where his hand had been, and the coat hung from one elbow like a cast skin.
 
 A week early. He turned his head just far enough to smell the air at the door, and the old woman was right. Under the lime there was a flat wet edge to it that set the guard bees fidgeting. If the rain came first, the Far Shore flower would be brown on the ground before a single hive got across, and the town would go thin into the winter. The trees had not asked anyone.
 
-He watched the news go across her face. The next dusk. A keel scarfed and a belly half planked and no weather ever on her, and a lake that did not wait for anyone to say they were ready. He saw her begin to measure it, her eyes going past him through the open door to the water, and her fingers moved against his ribs as if they were stepping off a length. He knew what he was looking at. He had watched her go away like that once, while she was still standing in front of him, and the old cold came up under her warm hands. Then he saw her stop herself and come back to him.
+He watched the news go across her face. The week's end. A keel scarfed and a belly half planked and no weather ever on her, and a lake that did not wait for anyone to say they were ready. He saw her begin to measure it, her eyes going past him through the open door to the water, and her fingers moved against his ribs as if they were stepping off a length. He knew what he was looking at. He had watched her go away like that once, while she was still standing in front of him, and the old cold came up under her warm hands. Then he saw her stop herself and come back to him.
 
 "I heard," she said, low.
 

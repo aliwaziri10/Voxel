@@ -66,7 +66,7 @@ Abel stood in the road with the light behind him and the white eyebrow catching 
 
 "I know that too."
 
-"Don't tell me before you know." The stick shifted in his grip. "A seam doesn't close because you've asked it to. It closes when it's taken up. I'd as soon have a true answer in the autumn as a fair one now."
+"Don't tell me before you know." The stick shifted in his grip. "A seam doesn't close because you've asked it to. It closes when it's taken up. I'd as soon have a true answer late as a fair one now."
 
 He did not say any more. He lifted two fingers, which was the whole of his farewell, and set the ferrule on the road and went up. She watched the pack go small between the hedges. She watched him go round the bend, where she had once turned, and she waited to see whether her body would go after him up the hill or stay at the wall.
 
