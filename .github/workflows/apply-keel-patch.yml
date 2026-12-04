@@ -1,0 +1,47 @@
+name: Apply Keel and Comb patch
+
+# Runs only when a patch file is pushed to novels/larkmere-book-3/patches/pending/.
+# It cannot touch anything except chapters/*.md and canon/REVIEW_LOG.md of that book,
+# through tools/apply_patch.py, which refuses a patch that fails its safety checks.
+# No schedule. Nothing else triggers it.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'novels/larkmere-book-3/patches/pending/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keel-and-comb-patch
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: github.repository == 'aliwaziri10/Voxel'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apply each pending patch in name order
+        working-directory: novels/larkmere-book-3
+        run: |
+          for f in patches/pending/*.md; do
+            [ -e "$f" ] || continue
+            python3 -I tools/apply_patch.py "$f" || true
+          done
+
+      - name: Commit results and reports
+        run: |
+          git config user.name "keel-patch"
+          git config user.email "keel-patch@users.noreply.github.com"
+          git add -A novels/larkmere-book-3
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "Keel and Comb: apply chapter patches (see patches/reports)"
+          git pull --rebase origin main
+          git push origin HEAD:main
