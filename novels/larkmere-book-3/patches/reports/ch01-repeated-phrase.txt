@@ -1,0 +1,7 @@
+patch: ch01-repeated-phrase.md
+time: 2026-12-04 18:51 IST
+chapter: 1  blob now: 6195f9d1  blob expected: 6195f9d1
+words: 2363 to 2361
+WARNING: new text repeats 5-word runs already in the chapter: ['built every speech for one', 'every speech for one listener', 'for one listener and had', 'had built every speech for']
+blob after: e42e6ab34d87a9c5313f850253849091bc383a79
+STATUS: APPLIED, strict items clean

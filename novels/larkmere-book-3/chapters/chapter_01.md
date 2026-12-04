@@ -24,7 +24,7 @@ Every sentence she had planed on the road curled off into shavings. The greeting
 
 The lane stayed empty. No cart on it, no walker, no one from the quay climbing up for kindling. Larkmere kept to its chimneys in a thaw, and she wondered, with her stomach turning over, how many windows below had a clear view of a woman standing in the road with a swarm on her shoulder.
 
-A door answered. At the near end of the quay it opened, a small dark figure stood in the gap with a hand on the frame, and the door shut. No one came out. She had built every speech for one listener and had not thought once about the rest of the town.
+A door answered. At the near end of the quay it opened, a small dark figure stood in the gap with a hand on the frame, and the door shut. No one came out. She had built every speech for one listener and had never once pictured the town looking on.
 
 Boots hammered down the lane, slapping through standing water.
 

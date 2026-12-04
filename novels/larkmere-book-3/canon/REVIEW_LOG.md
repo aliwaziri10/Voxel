@@ -27,6 +27,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.36 FIXED: banned words (something, somebody, kind) and "the weight of"; "far off ... something muttered" to "thunder muttered"; Abel greeting now "I said in the spring you kept a fair yard" (he visited in ch.23 and ch.24).
 - ch.37 FIXED: bee comparison in Bryony's chapter ("a hive that had stung him") replaced with a rope comparison.
 - Whole book after fixes: checker shows no banned words, no dashes, no digits, no month or weekday names, no "gray". Only the false alarm "etched" (it is "fetched") in ch.8, 11, 32.
+- ch.1 EXPANDED 2026-12-04 18:51 IST (patch ch01-repeated-phrase.md): 2363 to 2361 words; remove the repeated five-word run "about the rest of the" in the door paragraph; checker strict items clean; blob e42e6ab3.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
