@@ -6,6 +6,8 @@ Larkmere Water lay below, the color of an old chisel, rimmed with rotten grey ic
 
 West of the quay, out of sight behind the sheds, was the yard. She did not look for it.
 
+She looked at the quay instead. A boatwright cannot help reading a berth, and this one gave her the first fact of the job without being asked. The ferry berth at the lake end stood empty, with two rusted rings and a fender chain hanging slack, and the water inside the pilings lay flat and unused, like a bench with the vise unbolted. Two rowing boats had been hauled up on the shingle above it, bottoms to the sky, ice standing in their hollows. One had a patch along its lowest strake, neat and square and set across the grain. It would hold a season and then let go. A town on a lake had nothing to cross it with. She noted every sag and split of it against her will, and would not think about the hull that belonged in that berth.
+
 She hitched the pack higher. The flat pencil sat behind her ear where it always sat. Sawdust from the coast yard still clung in her hair, and the long walk had not shaken it loose. The tool roll, oiled and tied with its leather thong, knocked against her hip at every step, and across the back of her left hand the old drawknife scar had gone white with cold.
 
 She had built her speeches on the road, as she built anything, from the keel up. First the greeting, level as a bench top. Then the business: she had come about the ferry. Then the matter of the yard, put so that nobody hearing it could guess how much hung on the answer. Seven springs had gone into the first sentence alone. She had said it to a hedge, to a gale, to the inside of her own hat.
@@ -21,6 +23,8 @@ They poured out of the air. The note of them climbed from a whine to a rasp to a
 Every sentence she had planed on the road curled off into shavings. The greeting, the business, the matter of the yard: gone, and nothing underneath. She had rehearsed his anger as she rehearsed a hard cut: where he would stand, how loud he would get, which of her answers would hold. In every version he had a voice to raise, and she had a plank to plane while he raised it. She had planned for his silence too. She had not planned for a swarm of strangers standing on her collar. Stillness was the whole job now. A step or a word would throw them off her in one roar, and the bees would take with them any hope of arriving quietly.
 
 The lane stayed empty. No cart on it, no walker, no one from the quay climbing up for kindling. Larkmere kept to its chimneys in a thaw, and she wondered, with her stomach turning over, how many windows below had a clear view of a woman standing in the road with a swarm on her shoulder.
+
+A door answered. At the near end of the quay it opened, a small dark figure stood in the gap with a hand on the frame, and the door shut. No one came out. She had built every speech for one listener and had not thought once about the rest of the town.
 
 Boots hammered down the lane, slapping through standing water.
 
