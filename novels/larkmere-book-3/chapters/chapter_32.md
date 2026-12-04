@@ -112,7 +112,7 @@ Her glance went once to the stone wall by the door, and a flush climbed her thro
 
 They slid down over his ribs and out along both forearms, over the old stings standing white as flecks of cappings, and spread there the way a hand shelters a row of seedlings from a late frost. He had stopped seeing those marks years ago. Under her fingers each one came back to him, the wrist from a cold hive that sulked, the long cluster near the elbow from the swarm in the hawthorn, when he had been showing off for a girl with a pencil behind her ear who stood well back and told him he was a fool. Her thumb found that cluster and rested in the middle of it. She said nothing about it. She had never needed to.
 
-He dipped his thumb in the cut square again. This time she did not take it at once. She took his mouth, and the honey was on his lip and then on hers, and the lime ran between them warm and thin. It tasted of lime and nothing else. It always had: plain and sweet, the one thing in the world he could not hear in his own voice.
+He dipped his thumb in the cut square again. This time she did not take it at once. She took his mouth, and the honey was on his lip and then on hers, and the lime ran warm and thin from one mouth to the other. It tasted of lime and nothing else. It always had: plain and sweet, the one thing in the world he could not hear in his own voice.
 
 She drew back far enough to lick her lip, and drew his thumb in after it, and her eyes closed, and he watched the second taste cross her face more slowly than the first. A small noise came from her that she seemed not to have meant. Then she pushed the coat off his shoulders with both hands until it hung from his elbows, and kissed him again, hard.
 
