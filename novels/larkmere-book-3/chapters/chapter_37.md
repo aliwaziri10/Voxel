@@ -58,7 +58,7 @@ He asked it level and quiet, the way he would have asked for a bevel gauge. He d
 
 "After the launch," she said.
 
-The eyebrow went up a quarter inch. He studied her for a long moment, and she held the chisel and the bucket between them. "That's the answer you have," he said. "It's a fair one."
+The eyebrow went up a quarter inch. He studied her for a long moment, and she held the chisel and the bucket in front of her. "That's the answer you have," he said. "It's a fair one."
 
 "It's the one I have."
 
