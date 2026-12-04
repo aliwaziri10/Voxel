@@ -7,7 +7,9 @@ planning words, similes, sentence-length spread, anaphora, paragraph lengths.
 STRICT items (fix before saving): dashes, digits, banned words, banned-name substrings, stock phrases,
 planning words.
 ADVICE items (Zia relaxed these 2026-11-24; judge by ear, they do not fail a chapter): filler words,
-ordinary words used 8 or more times, word count under 2,300 (the ceiling of 3,000 still stands).
+ordinary words used 8 or more times, word count under 2,300 (the ceiling of 3,000 still stands),
+wrong-POV comparisons (a simile marker followed by the other character's comparison words: bee words in a
+Bryony chapter, boat and wood words in an Ewan chapter; a literal mention is fine, so judge by ear).
 It does not replace the manual read.
 """
 import re
@@ -62,6 +64,26 @@ print("words used 8+ times (ADVICE only):", [(w, c) for w, c in cnt.items() if c
 
 sims = re.findall(r"\b(like a|like an|as if|as though|the way|as a [a-z]+ [a-z]+s)\b", low)
 print("simile-ish markers:", Counter(sims))
+
+pov = "bryony" if "| bryony" in first.lower() else ("ewan" if "| ewan" in first.lower() else None)
+BEE_WORDS = {"hive", "hives", "bee", "bees", "honey", "honeycomb", "comb", "swarm", "swarms", "forager",
+             "foragers", "sting", "stings", "stung", "nectar", "skep", "drone", "drones", "queen", "brood",
+             "apiary", "supers"}
+BOAT_WORDS = {"plank", "planks", "planking", "hull", "keel", "bevel", "plane", "planed", "chisel", "adze",
+              "mallet", "thwart", "strake", "strakes", "rabbet", "scarf", "joint", "joints", "grain", "timber",
+              "gunwale", "rudder", "caulk", "caulking", "oakum", "seam", "seams", "cradle", "drawknife",
+              "clamp", "vise", "rivet", "bench", "lathe"}
+other = BEE_WORDS if pov == "bryony" else (BOAT_WORDS if pov == "ewan" else set())
+wrong = []
+if other:
+    flat = body.replace("\n", " ")
+    for m in re.finditer(r"\b(like an?|as if|as though|the way|as an?)\b", flat, re.I):
+        segment = re.split(r"[.!?]", flat[m.end():m.end() + 140])[0]
+        ahead = re.findall(r"[A-Za-z']+", segment)[:14]
+        hit = [w for w in ahead if w.lower() in other]
+        if hit:
+            wrong.append(m.group(0) + " " + " ".join(ahead[:10]) + " [" + ",".join(sorted(set(hit))) + "]")
+print("wrong-POV comparisons (ADVICE: judge by ear; %s chapter):" % (pov or "unknown"), wrong)
 
 sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", body.replace("\n", " ")) if s.strip()]
 lens = [len(s.split()) for s in sentences]
