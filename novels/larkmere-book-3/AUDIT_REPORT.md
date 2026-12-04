@@ -2,7 +2,7 @@
 
 Mechanical checks only. The human continuity, voice and canon read is still required.
 
-- chapter 1: 2167 words, HARD | only 2167 words (a chapter must reach about 2,300)
+- chapter 1: 2361 words, OK
 - chapter 2: 1591 words, HARD | only 1591 words (a chapter must reach about 2,300)
 - chapter 3: 2147 words, HARD | only 2147 words (a chapter must reach about 2,300)
 - chapter 4: 1825 words, HARD | only 1825 words (a chapter must reach about 2,300); Ottoline is named but is not in this chapter's PRESENT line
@@ -43,5 +43,5 @@ Mechanical checks only. The human continuity, voice and canon read is still requ
 - chapter 39: 2787 words, OK | 2787 words (target 2300 to 2700)
 - chapter 40: 2085 words, HARD | only 2085 words (a chapter must reach about 2,300); locked line missing from this chapter: 'fairlie keel, marrick comb'
 
-Chapters written: 40 of 40. Total words: 86826. Missing: none.
-Hard failures: 31.
+Chapters written: 40 of 40. Total words: 87020. Missing: none.
+Hard failures: 30.
