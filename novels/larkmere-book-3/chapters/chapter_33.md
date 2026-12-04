@@ -6,7 +6,7 @@ She had been working since the keys went quiet on the Rise. She had come down th
 
 The Heron sat on her cradle with her belly closed at last. The sheer ran fair from stem to transom. Bryony walked it twice with one eye shut and could find nothing to quarrel with, which she did not like at all.
 
-Dusk had come off the lake and lain itself along the rafters. Down on the shingle the lantern had been lit, and its green square lay across the boards by the door, narrow and steady, as it did every evening. She had stopped taking it for a question. She knelt at the garboard with a lamp on an upturned bucket and pared a bevel she had already pared, tried it against the frame, and took one more curl off. Tomorrow at dusk the Heron would go into the water. Nothing in the shed had ever had weather on it, and no plane in the world could tell her what the lake would say.
+Dusk had come off the lake and lain itself along the rafters. Down on the shingle the lantern had been lit, and its green square lay across the boards by the door, narrow and steady, as it did every evening. She had stopped taking it for a question. She knelt at the garboard with a lamp on an upturned bucket and pared a bevel she had already pared, tried it against the frame, and took one more curl off. At the end of the week, at dusk, the Heron would go into the water. Nothing in the shed had ever had weather on it, and no plane in the world could tell her what the lake would say.
 
 Above her head the loft was dark. The ladder stood against it. She had slept up there on the cot more nights than she had slept anywhere else since she came back, with the smell of old net in her nose, and she did not think she would climb it tonight. If she lay down she would think. She would think about a sagging door and the weight of his arm along hers, and about what had been in that square of comb, which she had refused him in words and had probably handed over entire with her face. It had been so simple. It had been warm all the way down, with nothing in it to brace against, and she had come away from it not knowing where to put her feet. That was today's. Today's was easy to swallow. A man could be glad of a woman for an afternoon with the sun on the boards and the flower out.
 
@@ -66,7 +66,7 @@ She pulled the lamp closer. She unrolled the canvas across the end of the bench,
 
 She laid it on the bench with the print upward.
 
-The linen was next. He had tied it with a flat knot, a poor one, the kind no boat would trust, and it had set so hard that her nails could get no purchase. She knew the cloth. It was a strip off the hem of a work shirt she had left on the peg behind his door, and she had not asked herself where that shirt had gone. The blue had faded nearly to grey at the fold. She slid the blade under it, away from the knot, and it parted without a sound.
+The linen was next. He had tied it with a flat knot, a poor one, a knot no boat would trust, and it had set so hard that her nails could get no purchase. She knew the cloth. It was a strip off the hem of a work shirt she had left on the peg behind his door, and she had not asked herself where that shirt had gone. The blue had faded nearly to grey at the fold. She slid the blade under it, away from the knot, and it parted without a sound.
 
 The smell rose. Dark, close, a long-shut room opened. It had no flower in it she could name.
 

@@ -2,7 +2,7 @@
 
 She was planing before the light had properly come over the water.
 
-The Net Sheds were still cool inside, but the cool would not last. The lime had been coming in at the doors since before dawn, thick and sweet, and the air under the roof had the heavy stillness that meant noon would be a furnace. Somewhere out past the shingle the sky muttered once, low, like a cart crossing a plank bridge, and did not mutter again. The lime by the door had gone sticky overnight. When she propped the door she had put her hand on the frame and come away with her palm tacky and faintly gold, and she had wiped it on her apron and set to work and had not looked at the door since.
+The Net Sheds were still cool inside, but the cool would not last. The lime had been coming in at the doors since before dawn, thick and sweet, and the air under the roof had the heavy stillness that meant noon would be a furnace. Out past the shingle the sky muttered once, low, like a cart crossing a plank bridge, and did not mutter again. The lime by the door had gone sticky overnight. When she propped the door she had put her hand on the frame and come away with her palm tacky and faintly gold, and she had wiped it on her apron and set to work and had not looked at the door since.
 
 She laid the plank on the bench, put her back to the room and ran the plane down it in one long pull. The shaving came away clean and curled and dropped at her boots. Another. Another. The iron sang on the oak at a high, even note, and she bore down harder than the wood wanted. She knew it and did not ease. A plank takes the mood of whoever is planing it, and these were the last two planks of the Heron, the port sheer strakes, and she meant them to lie true whatever it cost her wrists.
 
@@ -44,7 +44,7 @@ A square of paper came to rest on the bench beside the mug. She did not need to 
 
 "No," said Ewan.
 
-She turned then, because it would have been a kind of cowardice not to. He stood a pace and a half from her with his coat open and his hat in his hand, and the light from the door fell along one side of his face and showed her the wax under his thumbnails, and the two fresh stings on his wrist that had not been there yesterday, red and tight, and at the corner of his coat pocket a bit of black gauze that showed where it had been shoved down. It was folded along a crease. She knew who had pressed that crease, and when. He caught her looking at the pocket and, without any change in his face, pushed the gauze deeper out of sight. It was the nearest thing to a joke either of them would make before noon.
+She turned then, because it would have been cowardice not to. He stood a pace and a half from her with his coat open and his hat in his hand, and the light from the door fell along one side of his face and showed her the wax under his thumbnails, and the two fresh stings on his wrist that had not been there yesterday, red and tight, and at the corner of his coat pocket a bit of black gauze that showed where it had been shoved down. It was folded along a crease. She knew who had pressed that crease, and when. He caught her looking at the pocket and, without any change in his face, pushed the gauze deeper out of sight. It was the nearest thing to a joke either of them would make before noon.
 
 Her eyes went to the mug.
 
@@ -90,7 +90,7 @@ She did not know what she would say.
 
 That was the plain fact, and she made herself stand and look at it. It was not that she could not choose. It was that every time she turned her mind toward the choice it began on the wrong end, with what each answer would cost, and a hull is not built from the cost of its timber backward. She would stand on the quay with the water running at her back and Abel before her in his heavy coat, and she would open her mouth, and nothing would be there.
 
-Or something would. She tried it, low, to the empty shed, to see how it sat.
+Or a word would. She tried it, low, to the empty shed, to see how it sat.
 
 "Yes."
 

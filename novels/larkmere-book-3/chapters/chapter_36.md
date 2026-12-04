@@ -54,7 +54,7 @@ He would not do it again. He would not say come back and he would not say stay. 
 
 It was a fine resolve. He felt it shake in his hand like a frame set down in the cold.
 
-They loaded the punt in the full afternoon heat and crossed the water slowly, with the lime wood going small behind them and the jars knocking softly together in the crate. Neither of them spoke. Over the lake the sky had begun to build, high and white and pillowed at the edges, and far off along the horizon something muttered, patient and low, as if it had all the time in the world.
+They loaded the punt in the full afternoon heat and crossed the water slowly, with the lime wood going small behind them and the jars knocking softly together in the crate. Neither of them spoke. Over the lake the sky had begun to build, high and white and pillowed at the edges, and far off along the horizon thunder muttered, patient and low, as if it had all the time in the world.
 
 ---
 
@@ -68,7 +68,7 @@ He stopped at the edge of the yard and looked at the hives. Then he looked at Ew
 
 "Trent."
 
-"I hear you keep a fair yard." He looked at Ewan's hands, at the wax under the nails and the old white stings along the wrists, and the eyebrow went up a quarter inch. "Hands like that, I'd say it's true."
+"I said in the spring you kept a fair yard." He looked at Ewan's hands, at the wax under the nails and the old white stings along the wrists, and the eyebrow went up a quarter inch. "Hands like that, I'd say it's true."
 
 "They keep themselves, mostly."
 
@@ -110,7 +110,7 @@ Ewan did not eat. He watched.
 
 It was the only part of a cut he had ever been given, and he had never wanted so little to have it. He watched Abel first, because Abel was nearest. The big man took the spoon into his mouth and held it there with his eyes on the table, and the old rope of his face did not move. Then it did. A line came up between the brows, the white one and the dark one, and the slow jaw stopped. He sat quite motionless for what seemed to Ewan a very long time.
 
-He watched Ottoline. Her face, which had been carved upright for fifty years against every kind of weather, went soft at the mouth. Her hand with the spoon sank slowly to the table. The keys at her belt gave no sound at all.
+He watched Ottoline. Her face, which had been carved upright for fifty years against every weather, went soft at the mouth. Her hand with the spoon sank slowly to the table. The keys at her belt gave no sound at all.
 
 He watched Tobiah, who had tasted it already and kept his eyes on the cloth, and whose ears were scarlet.
 
