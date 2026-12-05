@@ -1,0 +1,9 @@
+chapter: 13
+blob: 0292efa
+note: she reads the hull along the garboard line; her hand on the board at the door
+---
+@after: The shed stayed quiet. She let it.
+Before she cut, she asked the hull. A line drawn from a batten is only an opinion, and the frames had their own. She took the plane stub of chalk from the sill, rubbed the face of every frame foot along the garboard's run, and bent a thin spare lath round them, wedging it home from forward aft. When she eased it off, the high places showed bare. Five frames had kissed it fairly. The sixth had taken all the chalk off one corner, where the new foot stood proud by the thickness of a fingernail, and the seventh had not touched at all. She went at the sixth with the spokeshave, two strokes, tried the lath, one stroke more. The seventh would want a sliver of oak let in behind the plank, or the seam would gape there through every season the Heron swam. She marked it with a cross. Her father had marked a low frame with a ring. She considered the cross, wet her thumb, rubbed it out, drew it again exactly as before, and went on to the eighth.
+
+@before: Bryony laid the chisel down.
+She crossed the shed with the chisel still in her fist. It was a good board. He had picked it for the strake above the garboard, long enough with a hand to spare, the grain running true from end to end and not a knot where a rivet would want to go. He had asked her nothing about what she needed. She laid her free hand on its face. The sun had been on his side of it all the way along the shingle, and the oak was still warm. She spread her fingers. Down by her thumb a single petal had stuck to the wood, and she left it where it was and stood with her palm to the grain until the warmth had passed into her or out of the board, she could not have said which.
