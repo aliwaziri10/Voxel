@@ -60,7 +60,7 @@ Linnea Drummond stood over me with her ledger under her arm. Linnea carried a le
 
 "I don't sulk."
 
-"You sulked for most of last April."
+"You sulked for most of last spring."
 
 "There he is!"
 
@@ -84,7 +84,7 @@ Cindra finished her last knot and waved us off without turning around. "Take him
 
 So we went where we always went. There is a place a little north of the gate where the city wall stops and the rail begins, and if you duck under the rail, which you are not allowed to do, there is a flat shelf of rock that juts out over the Well like a tongue. It is wide enough for three people if one of them is not Fitch. We managed.
 
-I sat with my feet hanging over. Below us the wall dropped away in browns and grays. I could see the roofs of Terrace One, small and bright, and the washing strung between them, and the green fringe of the hanging beans. Farther down, a bridge I couldn't have covered with my thumb crossed a gap that would have swallowed our whole district. Farther down than that, the shapes lost their edges and turned blue, and then they turned into nothing in particular, and the nothing went on.
+I sat with my feet hanging over. Below us the wall dropped away in browns and grays. I could see the roofs of Terrace One, small and bright, and the washing strung between them, and the green fringe of the hanging beans. Farther down, a bridge I couldn't have covered with my thumb crossed a gap that would have swallowed our whole district. Farther down than that, the shapes lost their edges and turned blue, and then they turned into nothing you could name, and the nothing went on.
 
 Warm air rose off it. It always smelled faintly of wet stone.
 
@@ -146,7 +146,7 @@ I looked down at the bright little roofs of Terrace One until they blurred.
 
 "I'm going to frighten the rock."
 
-Fitch laughed so hard that Linnea had to grab him by the belt, with Bearing, or we would have lost him.
+Fitch laughed so hard that he began to tip, and Linnea had to catch the back of his belt and dig in her heels, or we would have lost him.
 
 The afternoon bell brought us back under the rail. The yard had thinned and the shadows of the wheel house lay long across the stones. As we came up to the gate we saw a knot of people around the notice board, and one of the Winding House clerks walking away from it with an empty paste pot.
 
