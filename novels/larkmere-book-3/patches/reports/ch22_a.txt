@@ -1,0 +1,10 @@
+patch: ch22_a.md
+time: 2026-12-06 01:19 IST
+chapter: 22  blob now: 49acda8c  blob expected: 49acda8
+words: 1740 to 2180
+WARNING: habit word in new text: 'the way' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['ewan had hived two swarms', 'had hived two swarms before', 'hived two swarms before dinner']
+WARNING: capitalized words not on the cast or place list: ['When']
+NOTE: still under 2,300 words
+STATUS: FAILED, chapter untouched
+  banned words: somebody 0 to 1
