@@ -1,0 +1,10 @@
+chapter: 3
+blob: 786200f723027f91287ae1828bdb152082c39824
+note: three whole beats for Bryony's dawn in the Net Sheds: the water doors opened a palm's width (she measures the run to the water from habit), her father's plane catch on every frame (the same catch she makes), the stove laid by a careful hand (she will not add up the small cares)
+---
+@after: A thread of grey lay along
+She drew back the latch of the water doors the width of her palm, and the lake came in as a slot of pewter light and the sound of ice working at the shingle, a slow grinding like a plane drawn over wet grain. The shingle outside lay dark and combed by the thaw, and the run down to the water was short and straight. She stood with her eye to the gap and measured it twice, from habit, for a launch that was nowhere near.
+@before: The keel was the rest of the business.
+She went over the rail and down into the hull, where the sole had been taken up and the frames stood bare to the keelson, and her father's hand was on every one of them. She had known it would be. She had not known how it would be to see it. The plane marks ran across each frame in long clean strokes, and at the end of every stroke lay a small catch, a fine step in the grain where the iron had checked before it left the wood. Her own planes did the same at the end of every pass, and she had never known where she got it. She laid her thumb along one of the catches. It fitted.
+@after: Bryony studied the key
+Her eye went to the stove while she put the key away. The kindling in it had been laid by a careful hand, split fine and with the grain, nothing thicker than her thumb, stacked so that the first match would catch and the second would not be needed. It was how she laid a stove herself. Ottoline watched her look and offered no word, and Bryony never wondered aloud whose hands had split it. A washed window, a made cot, a laid stove. She did not add them up. A boatwright who totals the cost of a job before she starts it does not start it.
