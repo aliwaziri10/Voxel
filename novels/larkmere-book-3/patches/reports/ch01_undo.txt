@@ -1,0 +1,9 @@
+patch: ch01_undo.md
+time: 2026-12-05 17:34 IST
+chapter: 1  blob now: 8b82a984  blob expected: 8b82a98
+words: 2408 to 2412
+WARNING: habit word in new text: 'level' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['a shutter on the first', 'and split of it against', 'as if she had been', 'been hired to price it']
+WARNING: capitalized words not on the cast or place list: ['A', 'First', 'She']
+blob after: 22aaef98d6500ae74ff8c2ae615173a3cd8eb8c2
+STATUS: APPLIED, strict items clean

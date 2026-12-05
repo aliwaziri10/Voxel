@@ -40,6 +40,8 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.8 EXPANDED 2026-12-05 17:19 IST (patch ch08_c.md): 2286 to 2332 words; Ewan looks back at the boy from the gate; checker strict items clean; blob 8940d885.
 - ch.1 EXPANDED 2026-12-05 17:27 IST (patch ch01_words.md): 2414 to 2408 words; word upgrade, exact verbs in place of general ones; checker strict items clean; blob 8b82a984.
 - ch.2 EXPANDED 2026-12-05 17:30 IST (patch ch02_words.md): 2319 to 2314 words; word and syntax upgrade; checker strict items clean; blob b3cb3726.
+- ch.1 EXPANDED 2026-12-05 17:34 IST (patch ch01_undo.md): 2408 to 2412 words; undo weak swaps; keep blanched, jutted, hauled, chafed, steady; checker strict items clean; blob 22aaef98.
+- ch.2 EXPANDED 2026-12-05 17:34 IST (patch ch02_undo.md): 2314 to 2319 words; restore the original wording; checker strict items clean; blob 286bdbe4.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
