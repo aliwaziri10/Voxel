@@ -1,0 +1,7 @@
+patch: ch13_a.md
+time: 2026-12-06 00:55 IST
+chapter: 13  blob now: 0292efa0  blob expected: 0292efa
+words: 2145 to 2467
+WARNING: habit word in new text: 'the way' x1
+blob after: 8ef8abd40219bcda766635acf9c611f919b1c7c5
+STATUS: APPLIED, strict items clean
