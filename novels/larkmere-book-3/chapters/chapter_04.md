@@ -2,7 +2,7 @@
 
 Ottoline had made it an order at breakfast, in the voice she kept for weather. The first blocks of wax would go down to the Net Sheds this morning, and Tobiah would carry the second. Ewan had heard a remark about rain. Tobiah had heard an order, said "Fine" to his porridge, and now walked two paces behind him on the lane with a block hugged to his ribs and his mouth shut.
 
-It was a loud silence. Ewan read it as he read a hive that had lost its queen, by a note that ran too even, and he left it alone. Meltwater braided in the ruts. The hedges were bare except for catkins and the first green at the tips of the hawthorn, and rooks argued in the elms above the harbor roofs. Sleet had fallen in the night and quit before dawn, and the light it left was thin and low. The two blocks in the basket on his back were the color of straw and smelled of last year's lime and old smoke, and they warmed slowly along his spine.
+It was a loud silence. Ewan read it as he read a hive that had lost its queen, by a note that ran too even, and he left it alone. Meltwater braided in the ruts. The hedges were bare except for catkins and the first green at the tips of the hawthorn, and rooks argued in the elms above the harbor roofs. Sleet had fallen in the night and quit before dawn, and the light it left was thin and low. The block in the basket on his back was the color of straw and smelled of last year's lime and old smoke, and it warmed slowly along his spine.
 
 He had decided on politeness. He had settled it in the dark, as a cluster settles on a new queen, all at once and without asking anyone. He would say hello. He would set the wax where she told him, ask nothing, and climb the Rise again. He was sure of one morning's worth.
 
@@ -148,9 +148,9 @@ He did not move. He had no other plan.
 
 She held it by the neck with her forefinger laid along the blade, which was the right hold for propolis and the wrong one for rotten oak, and she used it so anyway, and it did the work. He had seen that hold on every hive lid in the yard. He had not seen it in seven springs, and the hand that had it was the same hand, and the sight went through him as the first warm day goes through a cold colony, and every cell of him loosened a little.
 
-He stood with his hands still holding the shape of the bar. The basket still hung from his shoulders with a second block in it, and his arms had nothing to do. He set the basket on the bench.
+He stood with his hands still holding the shape of the bar. The basket still hung from his shoulders with his own block in it, and his arms had nothing to do. He set the basket on the bench.
 
-He laid his palm on the second block where it sat in the basket. It had kept the warmth of his back all down the lane, and it was the only warm thing in the shed that was his to touch. He took the palm away again.
+He laid his palm on the block where it sat in the basket. It had kept the warmth of his back all down the lane, and it was the only warm thing in the shed that was his to touch. He took the palm away again.
 
 "The limes will open," he said. "Not on any date. When the weather says. The crates have to cross the water, and the Heron is the only boat that can carry them."
 

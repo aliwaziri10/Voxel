@@ -1,0 +1,8 @@
+patch: ch04_fix.md
+time: 2026-12-05 17:39 IST
+chapter: 4  blob now: 61758875  blob expected: 6175887
+words: 2336 to 2334
+WARNING: new text repeats 5-word runs already in the chapter: ["and smelled of last year's", 'basket still hung from his', 'block where it sat in', 'color of straw and smelled']
+WARNING: capitalized words not on the cast or place list: ['He']
+blob after: efb18e87b0614c0cd66b896546d32a0ae1c84bf9
+STATUS: APPLIED, strict items clean
