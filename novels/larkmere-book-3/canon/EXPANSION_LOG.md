@@ -1,5 +1,19 @@
 # Keel and Comb: EXPANSION LOG
 
+## CURRENT STATE (written 2026-12-06 02:50 IST, Claude chat; checked against live GitHub head fa5fb51 and a fresh clone)
+
+THE EXPANSION PASS IS FINISHED. Every chapter is at or above 2,300 words except the three that were already over the 3,000 ceiling and were left alone on Zia's no-trim order (ch.33 3032, ch.35 3315, ch.36 3345).
+- Expanded by patch: ch.1 to 5, 7 to 9, 11 to 13, 16 to 24, 26, 28 to 31, 37, 40. Each patch has a stamp line in `canon/REVIEW_LOG.md` and a report in `patches/reports/`.
+- Left as they were, already long enough: ch.6, 10, 14, 15, 25, 27, 32 to 36, 38, 39.
+- Ch.40 (patch ch40_a.md, 2085 to 2498 words, blob 0ff45b2b): the adze goes up on its pegs (Abel: a tool in a roll is a boat on the hard), Ottoline's chin lifted at the ring of keys, Tobiah and Bryony read a letter from the boot-box together (he ties the twine with the knot Ewan taught him in ch.26), the loft stair will be built from the elm the town brought in ch.17. The ending is untouched.
+- Ch.27 (patch ch27_a.md, 2365 to 2367 words, blob 8352cecc): "her father's box" corrected to "the box of her letters" (it is Tobiah's boot-box of her letters).
+- Whole-book checker run 2026-12-06: no dashes, digits, banned words, banned names, stock phrases or planning words anywhere. The only flag is the false alarm "etched" (inside "fetched") in ch.8, 11 and 32. Wrong-POV advice flags only ch.1 and ch.36 (both literal mentions). Prose-habit counts are no worse than on 2026-12-04. No stray character names, no month or weekday names. The two "days" phrases in ch.20 are the honey rule and a count of four jars, not time spans.
+- NOT DONE: a read-through of the new passages in context. Every patch passed the checker, but the checker cannot see continuity. Only ch.29 and ch.40 got continuity fixes after drafting, and ch.27 got the box fix. A fresh read of the 26 expanded chapters, in order, is the remaining proofreading job.
+- UNRESOLVED: `patches/failed/ch21_b.md` (a small ch.21 fix that failed and has no applied copy). Not opened. The other eight failed patches were redone under a new letter and applied.
+- STALE LINES in other files (not edited, because those files are long): `REVISION_PLAN.md` STATUS table says "NOT STARTED"; the `REVIEW_LOG.md` "OPEN FOR ZIA" word-floor bullet still lists ch.37, ch.40, ch.31, ch.29 and ch.30 as short; the `HANDOFF.md` "NEXT JOB" paragraph. Trust this block and the REVIEW_LOG stamps instead.
+- Still open for Zia (unchanged): ch.15 "Papa"; ch.1 opening-line hook; the launch timeline reads as Bryony's pessimism; ch.40 love scene against the closed-door rule (read twice, sensual not explicit); the KDP list at the bottom of REVIEW_LOG (cover, blurb, subtitle, keywords, front and back matter, paperback layout, AI-disclosure gate, Amazon title search).
+- Noticed, not changed (judgment call): in ch.40 the kiss paragraph says "under both of them was honey, clean and plain". It is not clear whose honey that is, since Ewan cannot taste his own. Zia may want it clarified or cut.
+
 Running ledger for the work in `canon/REVISION_PLAN.md`. Hand notes only. From the point the patch scheme is live (see `patches/README.md`), per-chapter stamps are added automatically to `canon/REVIEW_LOG.md` above "OPEN FOR ZIA", and each patch leaves a report in `patches/reports/`.
 
 Method per chapter: check the live head, read the chapter and its neighbors, draft only whole sub-beats a reader would notice if cut, check with `tools/check_chapter.py` (strict items must be clean), push, compare the pushed blob sha with `git hash-object` of the local file, then log it.
