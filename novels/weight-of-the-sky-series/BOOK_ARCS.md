@@ -1,6 +1,6 @@
 # Book Arcs: The Weight of the Sky (8 books)
 
-Each book: 40 chapters. Each has its own adventure, one Altitude for Emrys, one Letting Go, and one step toward the buried truth. Working titles. Friends and rivals only gain a Terrace on the page. Odd books are set in spring, even books in autumn, about six months apart (CANON_LOCK.md, Timeline).
+Each book: 40 chapters. Each has its own adventure, one Altitude for Emrys, one Letting Go, and one step toward the buried truth. Working titles. Friends and rivals only gain a Terrace on the page. Odd books are set in spring, even books in autumn, about six months apart (CANON_LOCK.md, Timeline). Revised 2026-12-06 (third review): Lift wording in Book 2 and Deep Ache notes in Books 5 to 7.
 
 ## ARC ONE: THE RIM (Books 1 to 4). A complete story. Series can stop here.
 
@@ -15,12 +15,12 @@ Spring, age 15. Highmarch. Emrys fails the Rite of Descent a third time and is t
 ### Book 2: The Winding House
 Autumn, age 15 to 16 (his birthday falls in this book). The school term. Fitch takes the Rite and passes (Clay). Emrys learns Draft in the open shaft.
 - Antagonist: Lucan's house and the school's rankings; Ferrow audits the school.
-- Midpoint: Lift fails in a sealed hall and he is nearly caught.
+- Midpoint: in a sealed hall his Lift drops to a quarter of its strength and he is nearly caught.
 - Altitude 2 Draft. Letting Go: he releases his grudge against Lucan, in a fall where Lucan is the one he saves.
 - Reveal R1 at the end: Pressure is not a natural force.
 
 ### Book 3: The Thin Place
-Spring, age 16. A descent to Terrace 3 for a school expedition. Sorrel joins. Emrys finds he can thin Pressure around himself.
+Spring, age 16. A descent to Terrace 3 for a school expedition. Sorrel joins; she feels the weather turn before it does, in open air only (a sense, not a Gift). Emrys finds he can thin Pressure around himself.
 - Antagonist: a rogue Shale Delver cutting the Terrace 3 supports for profit.
 - Midpoint: Emrys's Thin disables a Delver's Gift and is seen by Ferrow's men.
 - Altitude 3 Thin. Letting Go: he lets go of Linnea's hand so the group lives; she survives and is furious.
@@ -36,20 +36,20 @@ Autumn, age 16 to 17 (birthday in this book). Highmarch is locked down. Lucan ch
 ## ARC TWO: THE DEEP AND THE CROWN (Books 5 to 8)
 
 ### Book 5: The Open Shaft
-Spring, age 17. First descent below Terrace 5. The Well is hostile and the Rim cannot follow.
+Spring, age 17. First descent below Terrace 5. The Well is hostile and the Rim cannot follow. Deep Ache applies (CANON_LOCK.md): the party has about three days at depth before the ache sets in.
 - Antagonist: Ferrow hunts the party. Terrace 5 Granite holdouts.
 - Altitude 5 Rise. Letting Go: he releases the Ballast to carry Fitch.
 - Linnea gains Shale (T3).
 - Ending hook: a stone wall with a sky map.
 
 ### Book 6: The Founders' Ledger
-Autumn, age 17 to 18 (birthday in this book). Terrace 6 archives. The Ledger shows the Well was dug, not made.
+Autumn, age 17 to 18 (birthday in this book). Terrace 6 archives. The Ledger shows the Well was dug, not made. Deep Ache still limits how long the party can stay.
 - Antagonist: Harrowgate comes down personally.
 - Altitude 6 Open Sky. Letting Go: he lets Anselm go, so the old man can stay behind and hold the passage.
 - Reveal R3: the Well is a made thing. Anselm dies. This is the first main-cast death.
 
 ### Book 7: The Floor of the World
-Spring, age 18. Terrace 7 and 8. The party reaches the last Terrace.
+Spring, age 18. Terrace 7 and 8. The party reaches the last Terrace. Deep Ache is at its harshest: the party has days, not weeks.
 - Antagonist: Ferrow and Harrowgate together.
 - Altitude 7 Drop. Letting Go: he drops his plan to rescue his mother alone and trusts the party with the whole secret.
 - Reveal R4: what the Floor is, and that Isaura is held there.
