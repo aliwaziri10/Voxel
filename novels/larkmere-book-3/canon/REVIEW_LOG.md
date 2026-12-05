@@ -36,6 +36,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.7 EXPANDED 2026-12-05 17:12 IST (patch ch07_a.md): 2145 to 2382 words; Ottoline's quiet reaction to Tobiah pouring left-handed, seen by Bryony; checker strict items clean; blob 6592e81f.
 - ch.7 EXPANDED 2026-12-05 17:13 IST (patch ch07_b.md): 2382 to 2384 words; fix the table in the new paragraph and drop an unsupported skirt; checker strict items clean; blob 1098e2b6.
 - ch.9 EXPANDED 2026-12-05 17:15 IST (patch ch09_a.md): 2028 to 2400 words; a neighbor stops to watch the caulking, says one line, and carries the news up into the town; checker strict items clean; blob 699b1cd3.
+- ch.8 EXPANDED 2026-12-05 17:17 IST (patch ch08_b.md): 1865 to 2286 words; before the quay, Ottoline tells Ewan to go down to the water and Tobiah stays with the hives; checker strict items clean; blob feb2aa70.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
