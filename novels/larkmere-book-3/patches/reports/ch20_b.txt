@@ -1,0 +1,8 @@
+patch: ch20_b.md
+time: 2026-12-06 01:16 IST
+chapter: 20  blob now: 83bcf2ec  blob expected: 83bcf2e
+words: 1874 to 2441
+WARNING: habit word in new text: 'flat' x1
+WARNING: capitalized words not on the cast or place list: ['She']
+blob after: f57ae33177ab448438e61cb34d41f6ba1db1cfbb
+STATUS: APPLIED, strict items clean
