@@ -1,0 +1,7 @@
+patch: ch31_a.md
+time: 2026-12-06 02:26 IST
+chapter: 31  blob now: e71a39d3  blob expected: e71a39d3
+words: 1418 to 2412
+WARNING: new text repeats 5-word runs already in the chapter: ['that the sheds would keep', 'the sheds would keep nobody']
+blob after: 20cc13a55b5c69c018a2047f1006e3f56063d1e8
+STATUS: APPLIED, strict items clean
