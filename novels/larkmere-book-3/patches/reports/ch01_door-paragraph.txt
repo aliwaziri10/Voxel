@@ -1,0 +1,7 @@
+patch: ch01_door-paragraph.md
+time: 2026-12-05 14:47 IST
+chapter: 1  blob now: e42e6ab3  blob expected: e42e6ab3
+words: 2361 to 2414
+WARNING: new text repeats 5-word runs already in the chapter: ['a hand on the frame', 'at the near end of', 'built every speech for one', 'came out she had built']
+blob after: b55e5e281d16c437940357d7ff44399157638f78
+STATUS: APPLIED, strict items clean
