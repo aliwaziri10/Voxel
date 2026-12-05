@@ -1,0 +1,6 @@
+patch: ch11_a.md
+time: 2026-12-05 17:35 IST
+chapter: 11  blob now: d16545fa  blob expected: d16545f
+words: 2243 to 2439
+STATUS: FAILED, chapter untouched
+  stock phrases: ['between them']
