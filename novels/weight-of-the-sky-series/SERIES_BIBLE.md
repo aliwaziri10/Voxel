@@ -1,6 +1,6 @@
 # The Weight of the Sky: Series Bible (working title)
 
-Third imprint. Pen name: NOT CHOSEN (masculine pen name, to be picked from a shortlist after the voice is set). Genre: progression fantasy. Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
+Third imprint. Pen name: Garrett Ridley (chosen by Zia, 2026-12-06). Genre: progression fantasy. Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
 
 No chapter is written until Zia sets the gates in STATUS.md (genre_contract_approved, story_bible_approved, beat_map_approved). This follows GENRE_DECISION.md and the pipeline rule that drafting never starts on the AI's say-so.
 
@@ -10,7 +10,7 @@ No chapter is written until Zia sets the gates in STATUS.md (genre_contract_appr
 - An academy or quest setting is allowed, but progression must be the central reader promise. Never market an ordinary magic-school novel as progression fantasy.
 - No invented sales projections. Dungeon Crawler Carl is not a typical result.
 - 6 to 8 novels in continuation. The hero gains power over time. Deep, mysterious canon so other profiles can write from it.
-- Written for Zia's two sons and meant for everyone, in the way Percy Jackson and Harry Potter are read by children, teenagers and adults. No age label on the cover, blurb or marketing.
+- Target readers are aged 13 to 18, and the books are meant for everyone, in the way Percy Jackson and Harry Potter are read by children, teenagers and adults. No age label on the cover, blurb or marketing.
 
 ## The series in one sentence
 Everyone in the world grows stronger by going down into the Well. Emrys Thale, fifteen, can only grow by going up.
