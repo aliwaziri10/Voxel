@@ -42,6 +42,8 @@ He had known. He had known where this keel would fail first, because a boatwrigh
 
 She had caulked the punt with Marrick wax, the day before the squall. Ewan had rolled the rope of it between his palms and held out the end, and she had taken it without a word. Her father's pencil had said it long before either of them was thought of as a pair. She had no way to know what he had meant by it. She knew only that it was a joiner's instruction, plain as a bevel, and that it was set down in the one place on the Heron no wind could reach and no town could read.
 
+Work was what she knew how to do next. She got up on her knees, pulled the folding rule from her roll and laid it along the sloped face, careful of the writing. The lap ran the length of her arm and most of the other. She walked her spread hand down it to be sure, thumb to little finger, thumb to little finger, and came out the same. Then she measured aft from the sound wood to the end of the rot, and that was longer than she had let herself think. The new piece would have to take in all of it and the old lap besides. It would want a single length of oak, straight in the grain, with no knot near either face, and both faces planed so true that no lamp could find a gap in the joint. Her father had cut this one in a dry shed with the whole winter ahead of him and a person to hold the other end. She had until the limes. She marked both lengths on a shaving, read his line once more across the open joint, and let herself back down into the dust.
+
 She put out her thumb and laid it on the pencil.
 
 The grey lifted a little on the ball of it. She did not wipe it away.

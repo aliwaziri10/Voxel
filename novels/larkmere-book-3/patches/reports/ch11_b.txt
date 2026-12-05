@@ -1,0 +1,6 @@
+patch: ch11_b.md
+time: 2026-12-05 17:35 IST
+chapter: 11  blob now: d16545fa  blob expected: d16545f
+words: 2243 to 2440
+blob after: 33c8f88a05c3183e078d9ba9643a6bb48efff0b6
+STATUS: APPLIED, strict items clean
