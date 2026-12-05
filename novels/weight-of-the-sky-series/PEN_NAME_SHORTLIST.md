@@ -1,16 +1,19 @@
 # Pen name (third imprint, masculine)
 
-Updated 2026-12-05.
+Updated 2026-12-06.
 
 ## Decision
-Pen name: Roman Draymore. Chosen by Claude from Zia's own shortlist of 10, as Zia asked ("choose one from there"). Zia may overrule.
+Pen name: Garrett Ridley. Chosen by Zia on 2026-12-06. It replaces Roman Draymore, which Claude had picked from Zia's shortlist of 10 on 2026-12-05.
 
-Why: short and easy to say and spell, a surname that is rare so searches find only this author, and "dray" is an old word for a cart that hauls heavy loads, which fits a series about weight.
-Runners-up: Dominic Dunmarrow (second), Victor Kestrane (third).
+Audit, 2026-12-06:
+- "Garrett" and "Ridley" each have 0 whole-word hits across all 952 files of aliwaziri10/Voxel (full download of main).
+- Web check: an exact-name search for "Garrett Ridley" found no author under that name.
+- Ridley is also a first name of well-known creators (Ridley Scott, Ridley Pearson). This does not affect searches for the full name.
+- Amazon KDP allows pen names. Its guidance says that if a name is similar to a popular author's name, consider changing it.
 
-## Zia's shortlist of 10 (audit results 2026-12-05)
+## Earlier shortlist of 10 (kept as a record, audit results 2026-12-05)
 Every first name and surname was searched as a whole word across all text files in aliwaziri10/Voxel.
-1. Roman Draymore: clean.
+1. Roman Draymore: clean. Was chosen by Claude on 2026-12-05, then replaced by Zia's choice.
 2. Gideon Ardrenn: REJECTED. Gideon is an existing character (the ferryman) in Proof of Home, 89 hits in the repo.
 3. Victor Kestrane: clean.
 4. Dominic Dunmarrow: clean.
@@ -21,13 +24,8 @@ Every first name and surname was searched as a whole word across all text files 
 9. Damon Orsolan: clean.
 10. Gabriel Rothgarde: clean.
 
-## Web check for real authors (exact-name search)
-- Roman Draymore: no author under that exact name turned up.
-- Dominic Dunmarrow: no author under that exact name turned up.
-- The other names were not searched.
-
 ## Still to check before publishing (not done)
-KDP author page, trademarks, domain name and social handles for Roman Draymore.
+KDP author page, trademarks, domain name and social handles for Garrett Ridley.
 
 ## Superseded
-Claude's own earlier list of 10 (Jonah Fairbourne and others) is dropped. Zia's list is the one in use.
+Claude's own earlier list of 10 (Jonah Fairbourne and others) is dropped.
