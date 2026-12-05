@@ -1,0 +1,6 @@
+patch: ch05_a.md
+time: 2026-12-05 17:10 IST
+chapter: 5  blob now: ae2187b9  blob expected: ae2187b
+words: 1932 to 2329
+blob after: 5af4d8e6902e04e5194a13f12bf08ec9377c11aa
+STATUS: APPLIED, strict items clean
