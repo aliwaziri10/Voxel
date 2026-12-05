@@ -43,6 +43,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.1 EXPANDED 2026-12-05 17:34 IST (patch ch01_undo.md): 2408 to 2412 words; undo weak swaps; keep blanched, jutted, hauled, chafed, steady; checker strict items clean; blob 22aaef98.
 - ch.2 EXPANDED 2026-12-05 17:34 IST (patch ch02_undo.md): 2314 to 2319 words; restore the original wording; checker strict items clean; blob 286bdbe4.
 - ch.11 EXPANDED 2026-12-05 17:35 IST (patch ch11_b.md): 2243 to 2440 words; she measures the scarf by hand and sees the scale of the job; checker strict items clean; blob 33c8f88a.
+- ch.3 EXPANDED 2026-12-05 17:38 IST (patch ch03_fix.md): 2462 to 2401 words; she entered the hull and met the plane marks twice; merged into one; checker strict items clean; blob 4642f233.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

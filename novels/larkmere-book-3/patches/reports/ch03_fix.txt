@@ -1,0 +1,7 @@
+patch: ch03_fix.md
+time: 2026-12-05 17:38 IST
+chapter: 3  blob now: b69e59c2  blob expected: b69e59c
+words: 2462 to 2401
+WARNING: new text repeats 5-word runs already in the chapter: ['a raised line where a', 'across each frame in long', 'each frame in long clean', 'frame in long clean strokes']
+blob after: 4642f23334c16a2f9015fa7d469331254b597e18
+STATUS: APPLIED, strict items clean
