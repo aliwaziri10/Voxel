@@ -1,0 +1,8 @@
+patch: ch01_words.md
+time: 2026-12-05 17:27 IST
+chapter: 1  blob now: b55e5e28  blob expected: b55e5e2
+words: 2414 to 2408
+WARNING: new text repeats 5-word runs already in the chapter: ['a groove into her shoulder', 'a line of washing in', 'a man reading a sky', 'a shutter on the first']
+WARNING: capitalized words not on the cast or place list: ['A', 'First', 'She', 'The']
+blob after: 8b82a9841bebeba58127516c8f7dbd6352368e95
+STATUS: APPLIED, strict items clean
