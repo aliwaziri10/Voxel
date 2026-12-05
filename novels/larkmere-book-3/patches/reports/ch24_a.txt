@@ -1,0 +1,7 @@
+patch: ch24_a.md
+time: 2026-12-06 01:19 IST
+chapter: 24  blob now: a31bf97a  blob expected: a31bf97
+words: 2080 to 2396
+WARNING: capitalized words not on the cast or place list: ["Ewan's", 'The']
+blob after: 2bf6c4f7d0291400cd001523be63afbfd608e4ac
+STATUS: APPLIED, strict items clean

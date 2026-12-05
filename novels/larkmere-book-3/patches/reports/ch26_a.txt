@@ -1,0 +1,9 @@
+patch: ch26_a.md
+time: 2026-12-06 01:19 IST
+chapter: 26  blob now: 783b31eb  blob expected: 783b31e
+words: 1941 to 2293
+WARNING: new text repeats 5-word runs already in the chapter: ['and the hill had put', 'down the hill and the', 'had looked down the hill', 'had put her where she']
+WARNING: capitalized words not on the cast or place list: ['The']
+NOTE: still under 2,300 words
+STATUS: FAILED, chapter untouched
+  stock phrases: ['etched']
