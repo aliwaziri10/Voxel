@@ -1,0 +1,7 @@
+patch: ch07_a.md
+time: 2026-12-05 17:12 IST
+chapter: 7  blob now: 52f0b9a6  blob expected: 52f0b9a
+words: 2145 to 2382
+WARNING: capitalized words not on the cast or place list: ["Bryony's"]
+blob after: 6592e81febbf216431d670b1733f2e4d70736e7f
+STATUS: APPLIED, strict items clean
