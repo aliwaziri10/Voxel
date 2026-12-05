@@ -1,6 +1,6 @@
 # Canon Lock: The Weight of the Sky
 
-Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; see STATUS.md).
+Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; Rite order and Deep Ache shelter fixed; see STATUS.md).
 
 ## The rules in one minute (a 13-year-old must be able to say these back)
 1. Strength comes from Pressure. Pressure lives in the Well, a giant open pit.
@@ -26,7 +26,8 @@ Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. N
 - Reserve: how much Gift a Delver can use in a day. It refills with a night at depth.
 - Crush: using more than the Reserve. The Gift fails and the body aches for three days. A second Crush in the same moon locks the Terrace for a season.
 - Bends: weakness and aching from staying too far above your Terrace. See Debt.
-- Deep Ache (added 2026-12-06, for Zia to approve): going deeper than your own Terrace is allowed, but the Pressure there is too strong for you. One Terrace deeper than your own costs nothing. For each Terrace beyond that, your Reserve is halved (never below 1 draw a day). After three days at that depth the body aches as after a Crush, until you climb. This is why the Rim cannot follow the party in Books 5 to 7.
+- Deep Ache (added 2026-12-06): going deeper than your own Terrace is allowed, but the Pressure there is too strong for you. One Terrace deeper than your own costs nothing. For each Terrace beyond that, your Reserve is halved (never below 1 draw a day). After three days at that depth the body aches as after a Crush, until you climb. This is why the Rim cannot follow in Books 5 to 7.
+- Thin shelter (added 2026-12-06): from Book 5, Emrys can hold his Thin field over his sleeping party. A night spent inside it does not count toward the three days. It does not restore a halved Reserve. Each sheltered night Thins him heavily, so he cannot do it many nights running without a Float. In sealed rock the field shrinks with the rest of Lift.
 - Band: a stone cuff of the Terrace's rock that every Delver wears. This is the on-page tier marker. Emrys wears none.
 - Lift, Altitude, Thinning, Float, Ballast, Letting Go: see below.
 
@@ -77,8 +78,8 @@ Mastery (added 2026-12-06): inside each Altitude he gets better by practice and 
 ## Cast (all names audited)
 - Emrys Thale, 15 in Book 1, narrator. Dry, stubborn, funny. Failed the Rite of Descent twice (at 13 and 14); Book 1 opens on his third try. Raised by his aunt. His father, a hauler and Cindra's brother, died in a cage fall when Emrys was 3. It has nothing to do with the buried truth.
 - Isaura Thale, his mother, missing since Emrys was 5. Last seen climbing toward the Crown in a storm.
-- Linnea Drummond, 15, best friend. Sharp, practical, Loam (T1) from the start. Keeps the ledger of his Thinning.
-- Fitch Pennywhistle, 15, best friend. Huge, funny, fails his first Rite. Becomes Clay (T2) in Book 2.
+- Linnea Drummond, 15, best friend. Sharp, practical, Loam (T1) from the start. Keeps the ledger of his Thinning. Passes Clay (T2) in Book 3 and Shale (T3) in Book 5.
+- Fitch Pennywhistle, 15, best friend. Huge, funny. Passes the Rite of Descent (Loam, T1) in Book 1, on the day Emrys fails. Passes Clay (T2) in Book 2.
 - Anselm Brannoch, about 70, retired Basalt (T6) Delver, groundskeeper at the Winding House. Mentor. Keeps a secret about the Crown.
 - Lucan Valcourt, 16, rival. Clay (T2), heir of a Delver house. Proud. Changes sides in Book 4.
 - Lady Oriel Harrowgate, 58, Speaker of the Terraces. Adamant (T8). Knows the truth and hides it.

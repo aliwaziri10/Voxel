@@ -8,6 +8,8 @@ Pen name: Garrett Ridley. Chosen by Zia on 2026-12-06. It replaces Roman Draymor
 Audit, 2026-12-06:
 - "Garrett" and "Ridley" each have 0 whole-word hits across all 952 files of aliwaziri10/Voxel (full download of main).
 - Web check: an exact-name search for "Garrett Ridley" found no author under that name.
+- Amazon check by Zia: searching "Garrett Ridley" in Books showed no results.
+- Similar names seen on the web: the Garrett Reilly thriller series and Glen Cook's Garrett, P.I. series.
 - Ridley is also a first name of well-known creators (Ridley Scott, Ridley Pearson). This does not affect searches for the full name.
 - Amazon KDP allows pen names. Its guidance says that if a name is similar to a popular author's name, consider changing it.
 
@@ -25,7 +27,7 @@ Every first name and surname was searched as a whole word across all text files 
 10. Gabriel Rothgarde: clean.
 
 ## Still to check before publishing (not done)
-KDP author page, trademarks, domain name and social handles for Garrett Ridley.
+Trademarks, domain name and social handles for Garrett Ridley.
 
 ## Superseded
 Claude's own earlier list of 10 (Jonah Fairbourne and others) is dropped.

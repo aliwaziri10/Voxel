@@ -11,8 +11,8 @@ Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in f
 
 ## The progression ledger (keep one file per book: `LEDGER.md`)
 Update after every chapter. Fields:
-- Emrys: Altitude, Ballast weight, Thinning level (none, light, heavy, Float), last Letting Go, and Lift mastery (the heaviest thing he has lifted and the longest Float he has held so far, in plain words).
-- Each Delver in the party: Terrace, Reserve draws left today, nights owed this moon, Crush count this moon, and days at a depth more than one Terrace below their own (Deep Ache).
+- Emrys: Altitude, Ballast weight, Thinning level (none, light, heavy, Float), last Letting Go, Lift mastery (the heaviest thing he has lifted and the longest Float he has held so far, in plain words), and Thin shelter nights in a row (Book 5 on).
+- Each Delver in the party: Terrace, Reserve draws left today, nights owed this moon, Crush count this moon, and days at a depth more than one Terrace below their own (Deep Ache; sheltered nights do not count).
 - Where the party is on the Well (Terrace and date) and nights at depth.
 - Which clues from CLUE_LEDGER.md have been placed.
 No number appears on the page. The ledger is for continuity only.
@@ -24,7 +24,7 @@ No number appears on the page. The ledger is for continuity only.
 4. Are all names in CANON_LOCK.md and spelled the same?
 5. Is the date and Emrys's age right for the book?
 6. Is any clue revealed early or explained by a character?
-7. If anyone is more than one Terrace below their own, was their Reserve halved and the days at depth counted?
+7. If anyone is more than one Terrace below their own, was their Reserve halved and the days at depth counted? If Emrys sheltered them, did he pay for it in Thinning?
 8. Does any Gift act on or through a person? If so, rewrite the scene.
 
 ## Forbidden shortcuts
