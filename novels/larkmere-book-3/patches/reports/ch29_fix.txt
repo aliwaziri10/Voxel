@@ -1,0 +1,7 @@
+patch: ch29_fix.md
+time: 2026-12-06 01:32 IST
+chapter: 29  blob now: b9164cc8  blob expected: b9164cc8
+words: 2308 to 2308
+WARNING: new text repeats 5-word runs already in the chapter: ['after rib with no plank', 'both sides rib after rib', 'each side to steam and', 'frames stood open on both']
+blob after: 355fbe50f60a5174394bb5e6be14d6706b9f3467
+STATUS: APPLIED, strict items clean
