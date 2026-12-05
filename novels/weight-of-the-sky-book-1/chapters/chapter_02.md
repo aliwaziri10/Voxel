@@ -2,7 +2,7 @@
 
 Fitch would not let go of the cage.
 
-The cage had stopped. The gate had rattled open. Eleven candidates had already shuffled out onto the Terrace One landing in their good clothes, and a cage hand in a leather apron was shouting for the next lot to come down, and Fitch Pennywhistle stood in the doorway with both fists wrapped around the bars like a man on a sinking ship.
+The cage had stopped. The gate had rattled open. Ten candidates had already shuffled out onto the Terrace One landing in their good clothes, and a cage hand in a leather apron was shouting for the next lot to come down, and Fitch Pennywhistle stood in the doorway with both fists wrapped around the bars like a man on a sinking ship.
 
 "It's solid," I told him. "That's the whole point of a landing."
 
@@ -42,7 +42,7 @@ Idris Lowell stood by the Stone with the list in one hand and a glass of sand in
 
 "The Rite of Descent," he said, "is the first Rite, and the only one anyone may try without a Gift. Each candidate will lay one hand flat on the Stone. When the Pressure comes, the candidate will hold the proving sack out at arm's length with the other hand. The glass runs for a slow song. A candidate who drops the sack, lifts the hand from the Stone, or sits down has failed. A candidate who holds until the last grain falls has passed, if the Witness agrees."
 
-He nodded at the Witness. She was a lean woman in a grey Clay Band the color of dried mud, who had come up a Terrace from Terrace Two for this and looked as if she resented every rung. A Rite needs one. The Witness must come from a Terrace higher than the one being tried, so that someone in the court knows what the Stone is supposed to feel like. She had a book on her knee and a pen with a very sharp nib.
+He nodded at the Witness. She was a lean woman in a grey Clay Band the color of dried mud, who had come up a Terrace from Terrace Two for this and looked as if she resented every rung. A Rite needs one. The Witness must wear the Band of the next Terrace down, so that someone in the court knows what the Stone is supposed to feel like. She had a book on her knee and a pen with a very sharp nib.
 
 Behind her, carrying her folding stool, came Lucan Valcourt.
 
