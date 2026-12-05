@@ -16,8 +16,9 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 ## Stamps
 - 2026-12-06: canon, calendar and guard in place.
 - 2026-12-06: Book 1 beat map 1 to 40 approved (BEAT_MAP.md, BEAT_MAP_06_10.md, BEAT_MAP_11_40.md).
-- 2026-12-06: chapter 1 first draft saved; not proofread. Word count 2,427, no em dashes, no hedge words (checked on commit cd52b17).
 - 2026-12-06: canon review fixes (ZIA-APPROVED): Rite defined, Emrys under Deep Ache, Floor line clarified, pillar name cause locked (Ferrow, Book 4 reveal), special late sitting stated in chapter 5, stale headers fixed, Book 8 retitled, pace rules added.
+- 2026-12-06: Book 1 chapter 1 proofread and stamped (2,475 words).
+- 2026-12-06: Book 1 chapters 2 and 3 first drafts saved (2,382 and 2,278 words). Not yet proofread.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -26,9 +27,12 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Proofread chapter 1.
-2. Write chapter 2 from BEAT_MAP.md, in order.
+1. Write chapter 4 from BEAT_MAP.md, in order.
+2. Proofread chapters 2 and 3.
 3. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
+
+## Open items for Zia
+- Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.
 
 ## Note
 BEAT_MAP_06_10.md still shows an older draft header ("DRAFT. beat_map_approved is not set"); this file's gate line is current.
