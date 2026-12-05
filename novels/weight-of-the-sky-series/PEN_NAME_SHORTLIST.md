@@ -1,23 +1,33 @@
-# Pen name shortlist (third imprint, masculine)
+# Pen name (third imprint, masculine)
 
-Written 2026-12-05. Zia asked for 10 names with all different first names and all different surnames. The pen name is NOT chosen yet.
+Updated 2026-12-05.
 
-## The 10
-1. Jonah Fairbourne (Claude's pick: easy to say and spell, and "Fairbourne" echoes sky-borne, which fits the buried-sky truth)
-2. Alaric Penhale
-3. Garrett Ashcombe
-4. Tobias Ridley
-5. Merrick Hartley
-6. Callum Alderwick
-7. Anders Stanton
-8. Dorian Kincaid
-9. Ellis Marlowe
-10. Reid Crane
+## Decision
+Pen name: Roman Draymore. Chosen by Claude from Zia's own shortlist of 10, as Zia asked ("choose one from there"). Zia may overrule.
 
-## Checks done 2026-12-05
-- Repo audit: every first name and every surname above was searched as a whole word across all text files in aliwaziri10/Voxel. Zero hits for all 20 words. No clash with any character, place or pen name in the repo.
-- Real authors: an exact-name web search was run for Jonah Fairbourne and for Alaric Penhale. No author under either exact name turned up. The other eight have not been searched yet.
-- Not checked: trademarks, KDP author-page collisions, social handles and domain names. Check these for the chosen name before publishing.
+Why: short and easy to say and spell, a surname that is rare so searches find only this author, and "dray" is an old word for a cart that hauls heavy loads, which fits a series about weight.
+Runners-up: Dominic Dunmarrow (second), Victor Kestrane (third).
 
-## Next
-Zia picks one. Then: run the exact-name search for it (if not done), check the KDP author page, domain and social handles, and record the name in STATUS.md and CANON_LOCK.md.
+## Zia's shortlist of 10 (audit results 2026-12-05)
+Every first name and surname was searched as a whole word across all text files in aliwaziri10/Voxel.
+1. Roman Draymore: clean.
+2. Gideon Ardrenn: REJECTED. Gideon is an existing character (the ferryman) in Proof of Home, 89 hits in the repo.
+3. Victor Kestrane: clean.
+4. Dominic Dunmarrow: clean.
+5. Callum Veskaran: clean.
+6. Warren Tarnholt: avoided. "Warren" has 13 hits in the repo (a common word, plus a character name that was already changed).
+7. Anders Wyndrake: clean.
+8. Lucian Brysmoor: clean.
+9. Damon Orsolan: clean.
+10. Gabriel Rothgarde: clean.
+
+## Web check for real authors (exact-name search)
+- Roman Draymore: no author under that exact name turned up.
+- Dominic Dunmarrow: no author under that exact name turned up.
+- The other names were not searched.
+
+## Still to check before publishing (not done)
+KDP author page, trademarks, domain name and social handles for Roman Draymore.
+
+## Superseded
+Claude's own earlier list of 10 (Jonah Fairbourne and others) is dropped. Zia's list is the one in use.

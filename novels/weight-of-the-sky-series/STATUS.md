@@ -2,6 +2,9 @@
 
 Updated 2026-12-05.
 
+## Pen name
+Roman Draymore (chosen by Claude from Zia's shortlist of 10, 2026-12-05; Zia may overrule). Details and audit in PEN_NAME_SHORTLIST.md. KDP author page, domain and social handles are not checked yet.
+
 ## Series length decision (Zia asked 8 or 4, 2026-12-05)
 Decision: the plan stays at 8 books in two arcs, but only Arc One (Books 1 to 4) is committed. Arc Two (Books 5 to 8) is written only after Zia sees how Books 1 to 4 read and sell.
 Checked facts behind it:
@@ -28,12 +31,11 @@ Not known: no sales data says 8 beats 4. Book 4 is a finished ending, so nothing
 - genre_contract_approved: not set.
 - story_bible_approved: not set.
 - beat_map_approved: not set.
-- Pen name: not chosen.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Zia approves or corrects the canon.
-2. Choose the pen name from a shortlist (audit for clashes first).
+1. Zia approves or corrects the canon (and confirms or overrules the pen name).
+2. Check the KDP author page, domain and social handles for the pen name.
 3. Build book_config.json, VOICE_GUIDE.md and the Book 1 beat map for `novels/weight-of-the-sky-book-1/`, using `novels/BEAT_MAP_PROTOCOL.md`.
 4. Review the beat map before any chapter.
 
