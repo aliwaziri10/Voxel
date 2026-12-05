@@ -1,15 +1,11 @@
 # Beat Map: The Boy Who Would Not Sink (The Unsinking, Book 1)
 
 DRAFT. beat_map_approved is not set. No chapter is written from this file yet.
-Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Chapters 1 to 5 of 40 are mapped.
-
-## Proposed for this book (needs Zia's approval)
-- Dates are counted as Spring Day 1, Spring Day 2 and so on. No month names.
-- The Rite of Descent is held on Spring Day 2 at the Loam Rite Stone on Terrace 1.
-- Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 words, never cut a chapter for length, never pad.
+Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md. Chapters 1 to 5 of 40 are mapped.
+Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 words, never cut a chapter for length, never pad.
 
 ## Chapter 1: Third Time
-- Date: Spring Day 1.
+- Date: March 1.
 - Plot: Emrys helps Cindra load her hauling cart at Highmarch's shaft gate, the day before his third try at the Rite.
 - Plot: A load for the cage is short-handed; he takes the weight by stubbornness and technique, with no Gift.
 - Plot: Linnea and Fitch find him there; the three walk to the lip of the Well.
@@ -24,7 +20,7 @@ Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Chapters 1 to 5 of 
 - End hook: the posted list for tomorrow marks his name as a third attempt, and someone has underlined it.
 
 ## Chapter 2: The Loam Stone
-- Date: Spring Day 2.
+- Date: March 2.
 - Plot: Candidates ride the cage down to Terrace 1. The Rite is held at the Loam Rite Stone.
 - Plot: Fitch goes first and is sure he will fail.
 - Plot: Fitch holds for the set time and passes.
@@ -38,7 +34,7 @@ Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Chapters 1 to 5 of 
 - End hook: Emrys lays his hand on the Stone.
 
 ## Chapter 3: Finished
-- Date: Spring Day 2.
+- Date: March 2.
 - Plot: Emrys strains under the Pressure and cannot hold anything. No Gift comes.
 - Plot: Lowell declares the attempt failed and tells him, kindly and firmly, that he is finished.
 - Plot: Emrys rides up alone; Cindra waits at the gate with the cart.
@@ -52,7 +48,7 @@ Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Chapters 1 to 5 of 
 - End hook: Linnea says the wind is rising and the Crown path will be closed by dark; he walks toward it anyway.
 
 ## Chapter 4: The Slip
-- Date: Spring Day 2, night.
+- Date: March 2, night.
 - Plot: A storm breaks over the Rim while Emrys is on the ridge below the Crown.
 - Plot: His feet lose their grip; for a few breaths he weighs far too little and the wind drags him.
 - Plot: He catches an iron post and holds until his weight returns.
@@ -66,7 +62,7 @@ Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Chapters 1 to 5 of 
 - End hook: Anselm asks, "How long has your weight been doing that?"
 
 ## Chapter 5: The Audit
-- Date: Spring Day 3.
+- Date: March 3.
 - Plot: Anselm takes Emrys to Lowell and cites the rule that a candidate with no Band may audit.
 - Plot: Lowell allows it, with one late retake of the Rite if Emrys breaks no rule.
 - Plot: Linnea, told about the storm, opens a notebook and writes the first entry.
