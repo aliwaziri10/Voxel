@@ -1,6 +1,6 @@
 # Writer Rules: The Weight of the Sky
 
-Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it.
+Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it. Revised 2026-12-06 (third review).
 
 ## Voice
 - First person, past tense, Emrys narrating. Dry, observant, quick to joke, honest about being scared.
@@ -11,8 +11,8 @@ Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in f
 
 ## The progression ledger (keep one file per book: `LEDGER.md`)
 Update after every chapter. Fields:
-- Emrys: Altitude, Ballast weight, Thinning level (none, light, heavy, Float), last Letting Go.
-- Each Delver in the party: Terrace, Reserve draws left today, nights owed this moon, Crush count this moon.
+- Emrys: Altitude, Ballast weight, Thinning level (none, light, heavy, Float), last Letting Go, and Lift mastery (the heaviest thing he has lifted and the longest Float he has held so far, in plain words).
+- Each Delver in the party: Terrace, Reserve draws left today, nights owed this moon, Crush count this moon, and days at a depth more than one Terrace below their own (Deep Ache).
 - Where the party is on the Well (Terrace and date) and nights at depth.
 - Which clues from CLUE_LEDGER.md have been placed.
 No number appears on the page. The ledger is for continuity only.
@@ -24,16 +24,19 @@ No number appears on the page. The ledger is for continuity only.
 4. Are all names in CANON_LOCK.md and spelled the same?
 5. Is the date and Emrys's age right for the book?
 6. Is any clue revealed early or explained by a character?
+7. If anyone is more than one Terrace below their own, was their Reserve halved and the days at depth counted?
+8. Does any Gift act on or through a person? If so, rewrite the scene.
 
 ## Forbidden shortcuts
 - No sudden power-up without a Rite or a Letting Go and its cost.
 - No new Gift not listed in CANON_LOCK.md.
 - No victory by power alone: Emrys wins by wits, terrain and friends within the rules.
 - No mind powers, no resurrection, no chosen-one speech.
-- No Gift on a living body (Lift only changes weight).
+- No Gift on a living body, and no Gift aimed at a person even through the ground (Lift only changes weight).
 - No power-ups that cost nothing. Every use has a price on the page.
 - No info-dump chapters. Rules appear when they matter.
 - No new names without a repo-wide audit.
+- Sorrel's weather sense never acts on the world. It only warns.
 
 ## Every book must contain
 - A tier break (Altitude) with its Letting Go.
