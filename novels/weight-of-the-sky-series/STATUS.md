@@ -2,6 +2,14 @@
 
 Updated 2026-12-05.
 
+## Series length decision (Zia asked 8 or 4, 2026-12-05)
+Decision: the plan stays at 8 books in two arcs, but only Arc One (Books 1 to 4) is committed. Arc Two (Books 5 to 8) is written only after Zia sees how Books 1 to 4 read and sell.
+Checked facts behind it:
+- Harry Potter has 7 books, about 1.1 million words in total (1,100,086 reported by Pottermore).
+- Percy Jackson and the Olympians has 5 books. Rick Riordan then wrote a second 5-book series in the same world, The Heroes of Olympus. That is the same two-arc shape as this plan.
+- The 8 here is one more than Harry Potter. The weight of the plan is 8 books x 40 chapters x about 2,500 words, about 800,000 words, less than Harry Potter's total.
+Not known: no sales data says 8 beats 4. Book 4 is a finished ending, so nothing is lost if the series stops there.
+
 ## Done
 - Canon drafted: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md.
 - Name audit run 2026-12-05 on a download of the whole Voxel repo (807 text files). No name clash for any name in CANON_LOCK.md.
