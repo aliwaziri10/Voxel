@@ -1,8 +1,13 @@
-# The Weight of the Sky: Series Bible (working title)
+# The Unsinking: Series Bible
 
-Third imprint. Pen name: Garrett Ridley (chosen by Zia, 2026-12-06). Genre: progression fantasy. Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
+Series title: The Unsinking (changed 2026-12-06 from The Weight of the Sky, which other books already use; Zia left the change to Claude). The old title stays as the title of Book 8. The folder name is unchanged.
 
-No chapter is written until Zia sets the gates in STATUS.md (genre_contract_approved, story_bible_approved, beat_map_approved). This follows GENRE_DECISION.md and the pipeline rule that drafting never starts on the AI's say-so.
+Third imprint. Pen name: Garrett Ridley (chosen by Zia, 2026-12-06). Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
+
+Genre contract and story bible approved by Zia, 2026-12-06. No chapter is written until beat_map_approved is also set (STATUS.md).
+
+## Genre
+Progression fantasy with a hard, rule-bound power system, a teenage lead, a training-hall opening and a buried-world mystery. It is not LitRPG and not a romance.
 
 ## What Zia decided (2026-12-05)
 - Third genre is progression fantasy, under a masculine pen name. The existing two imprints are slow-burn romance (Elif Kessler) and romantasy (Ivy Cassel). Never mix reader promises.
@@ -18,13 +23,14 @@ Everyone in the world grows stronger by going down into the Well. Emrys Thale, f
 ## Reader promise (blurb rule: promise progression first)
 A boy who cannot follow the one rule everyone lives by. Clear tiers, real costs, a world that plays fair, and one buried truth that every book moves closer to. Funny, fast, clean.
 
-## Genre contract (for Zia to approve)
+## Genre contract (approved 2026-12-06)
 - Genre: progression fantasy with named tiers. No game stat screens, no numbers on the page.
 - Length: 8 books, 40 chapters each, 2,300 to 2,700 words per chapter, hard ceiling 3,000 (factory standard, FACTORY_DECISIONS.md decision 7). No padding.
 - Point of view: first person, past tense, Emrys narrating. Dry humor. Short hook-driven chapters.
 - Content: no sex, no romance plot (a crush may appear as a side note), violence never graphic, no gore, mild language only, no profanity. Deaths happen and matter.
 - Hero ages 15 to 19 across the series.
-- Each book is a complete adventure with its own tier break, plus one buried truth that runs through all eight.
+- Each book is a complete adventure with its own Trial and tier break, plus one buried truth that runs through all eight.
+- Progress is visible: the marks on Emrys's Ballast stones (BOOK_ARCS.md).
 - Never: ordinary magic school with no progression, a chosen-one prophecy, powers that arrive without cost, mind control, resurrection.
 - KDP: AI disclosure stays on (GENRE_DECISION.md). KDP allows 2 new titles per format per week; launch one book at a time.
 
@@ -35,14 +41,13 @@ Decision: 8 books in two arcs of four.
 - The buried truth needs room to be hinted fairly. 24 clues across 8 books is the plan (CLUE_LEDGER.md).
 - Honest limit: this is a plan, not market data. No sales number supports 8 over 5. The Book 4 stopping point is the protection.
 
-## Critical review of the first plan (what was wrong, fixed 2026-12-05)
-1. The first design was a rope-and-knot system with a harbor world. A full-repo search (807 text files) showed it collides with Kindling Line, which already uses a ropewalk, bowline, tether and rope craft. The names Jory, Nessa, Rook, Vell, Marek, Odalys, Dunstan, Kettering and Keel are also in use in existing books. The design was dropped and rebuilt as depth and pressure.
-2. GitHub code search returned nothing even for a known word, so it cannot be trusted for name checks. The audit was done by downloading the repo and searching every file. Rerun it before locking any new name.
-3. Seven rules a 13-year-old must be able to say back in one minute: see CANON_LOCK.md, "The rules in one minute". If a rule cannot fit there, cut it. (Fixed 2026-12-06: this line said "three" while the list has seven.)
-4. Percy Jackson and Harry Potter share a missing-parent mystery. That is a genre convention. Avoid copying their specifics: no scar, no prophecy, no demigod parent, no sorting.
-5. Risk: eight books is about 320 chapters. The free-tier writer needs weeks per book (FACTORY_HANDOFF.md, honest limits). Nothing here has been run on the real writer.
+## Critical review of the first plan (fixed 2026-12-05)
+1. The first rope-and-knot design collided with Kindling Line and was dropped.
+2. GitHub code search cannot be trusted for name checks; search a full download of the repo before locking any new name.
+3. Seven rules a 13-year-old must be able to say back in one minute: see CANON_LOCK.md. If a rule cannot fit there, cut it.
+4. Avoid the specifics of Percy Jackson and Harry Potter: no scar, no prophecy, no demigod parent, no sorting.
+5. Risk: eight books is about 320 chapters. The free-tier writer needs weeks per book (FACTORY_HANDOFF.md). Nothing here has been run on the real writer.
 6. Open: Kindle Unlimited or wide must be decided before any chapter is posted free anywhere.
-7. Third review (2026-12-06): all five canon files were read together and the gaps were closed. See STATUS.md for the list of changes, which Zia must approve.
 
 ## Marketing rules
 - Comparison titles are progression fantasy. Never the word YA, never "school".
