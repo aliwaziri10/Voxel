@@ -1,0 +1,8 @@
+patch: ch16_a.md
+time: 2026-12-06 00:57 IST
+chapter: 16  blob now: 4f14fa2a  blob expected: 4f14fa2
+words: 2031 to 2392
+WARNING: habit word in new text: 'level' x1
+WARNING: capitalized words not on the cast or place list: ['He']
+blob after: 506d70e33954c75aa56eeebfac5ee7c99227e4bd
+STATUS: APPLIED, strict items clean
