@@ -4,6 +4,8 @@
 
 **Rule 0b (Zia, 2026-10-27, after many days of failed runs): read `SECRETS_CHECK.md` and do its check EVERY session, before any run, test or API-key diagnosis. GitHub secrets do not copy to a fork: the live repo had no `NVIDIA_API_KEY`. Zia checks the secret NAMES at `https://github.com/aliwaziri10/Voxel/settings/secrets/actions`; Claude cannot see them. Never ask Zia to paste a key in chat.**
 
+**Rule 0c (Zia, 2026-12-05): read `OPERATING_MANTRA.md` before EVERY task: think before you code, keep it simple, touch only what is required, do not stop until the goal is reached.**
+
 Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py).
 
 ## Rules Zia set (2026-10-22)
@@ -15,6 +17,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 6. At about 80 percent of the session limit, write or update a handoff file in `novels/` and tell Zia.
 
 ## Reading order for any Voxel or novel factory work
+0. `OPERATING_MANTRA.md`
 1. `REPO_ACCESS_RULE.md`
 2. `novels/EDITORIAL_CHARTER.md`
 3. `novels/FACTORY_SESSION_HANDOFF.md`
@@ -23,6 +26,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 6. `novels/FACTORY_HANDOFF.md`
 7. `GENRE_DECISION.md`, `novels/FROZEN_DO_NOT_EDIT.md` (frozen books are never edited)
 8. Humanizer chain: `humanizer.py`, `test_humanizer.py`, `novels/HUMAN_WRITING.md`, `PROOFREAD_RULES.md`
+9. Third imprint (progression fantasy, pen name not chosen): `novels/weight-of-the-sky-series/STATUS.md`, then the files it lists. No chapters before Zia sets the gates in that STATUS.md.
 
 ## One-time setup: Claude Project with the repo files loaded (browser only)
 Goal: every chat opened inside the Project starts with the key files already loaded, so no session is clueless. DONE by Zia on 2026-10-24: the Project named "Github" now holds the files below and shows about 4 percent of project capacity used (plenty of room to add more). Check the Project's Context box first. If the files are listed, skip to "Keep it fresh". Added 2026-10-25: also tick `REPO_ACCESS_RULE.md` (step 5) and sync, so every chat sees the repo rule.
