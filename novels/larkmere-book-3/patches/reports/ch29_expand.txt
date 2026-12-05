@@ -1,0 +1,8 @@
+patch: ch29_expand.md
+time: 2026-12-06 01:30 IST
+chapter: 29  blob now: 0ea59092  blob expected: 0ea59092
+words: 1555 to 2308
+WARNING: habit word in new text: 'green' x1
+WARNING: capitalized words not on the cast or place list: ['She', 'They']
+blob after: b9164cc83bce7f97dba918c091fbdd99f3cc9baf
+STATUS: APPLIED, strict items clean
