@@ -1,0 +1,7 @@
+patch: ch37_a.md
+time: 2026-12-06 02:29 IST
+chapter: 37  blob now: 38ec6dd9  blob expected: 38ec6dd9
+words: 2123 to 2422
+WARNING: capitalized words not on the cast or place list: ["Heron's", 'She']
+blob after: 5baef78c7a7fb6a33ed2c6df87acd75c5b8fbb17
+STATUS: APPLIED, strict items clean

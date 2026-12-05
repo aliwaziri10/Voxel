@@ -24,6 +24,10 @@ She looked up. He was tall enough now to look down on her kneeling, and she disl
 
 He glared. He took the bucket. She cut and dropped, and he held it steady without being told how, and neither of them spoke for as long as it took the fat to reach a hand's depth. He whistled once through his teeth, short, the way he did when a sentence had come out wrong.
 
+"I'm reading one a night," he said to the bucket. "Of yours. Don't say anything."
+
+She said nothing. She went on cutting, and her hands were not steady, and she let them be.
+
 "He won't ask you," he said at last. "You won't ask him. You'll both stand there until the ice comes back."
 
 "I know what I'll do."
@@ -74,9 +78,13 @@ He went out as he had come, slowly, and left the gate open behind him, and she d
 
 By the time the light turned gold she had carried the tallow down to the shingle and laid it along the ways in a long even skin, bent double, working back from the water toward the Net Sheds. Her back ached all the way up. She had greased those ways in her head many times since the thaw and they had looked wrong each time, and now the real fat lay along the real timber and they looked like ways.
 
+One of the stooped neighbors came along the shingle as she straightened with the empty bucket. He had nothing in his hands and no errand she could see. He stopped at the foot of the timber, looked along the grease from the water to the Sheds, and crouched with a grunt to lay two fingers in it and rub it against his thumb, as a man tries a plank for its first check. Then he stood, and dipped his chin to her once, and went back up the shore path at his own slow pace. He had not said a word. She watched the lane take him, and found that her back hurt a little less.
+
 Inside, the Heron stood on her cradle in the last of the light. She was the Larkmere ferry, a broad wooden ferry with a wheelhouse, built by her father and made over by her own hands, and she was nearly done. The pintles had gone in that morning, drilled true and set in wax. The thwarts were fastened. The last seam had taken its second filling of oakum and Marrick wax and stood dry through the rain, and every wedge under the cradle had been eased a quarter turn and tried with a mallet. Only the rudder lay on the horses with its straps unbolted, waiting for morning. She read down the list in her head and found no line left to cross.
 
 If she went down the thaw road with Abel, the rudder would stay on the horses. The Heron would sit on her cradle with her wheelhouse door open to whatever weather came, and the town would stand on the shingle at dusk with its ropes in its hands, and up on the hill a window would be lit for nobody. She turned that over once, as she would turn a timber to find the check in it, and found it sound all through. She put it down.
+
+Her tool roll lay on the wedge box where she had dropped it at the pintles that morning. She untied the thong without deciding to, and her fingers went to the pocket at the back, behind the spokeshave, and came out with three papers folded small and gone soft at the creases. Abel's letter, which had said he was coming and not to tidy the yard. Ottoline's letter, which had brought her home. The paring from the keel note, a pale curl of oak with its pencil line rubbed soft at the edges. She laid them on her palm, one over another, and stood a while with their small weight. She knew what each of them said. She did not unfold one. She put all three into the breast pocket of her coat, where they would ride against her ribs on the Heron's first crossing, and tied the roll shut.
 
 The quay lanterns came on along the water, one after another, small and yellow. The doorway of the Sheds stayed a plain grey rectangle. There was no green stain on the boards beside it. He had lit that lantern every dusk since she left, with nobody to see, and every dusk since the thaw with her under it, and she knew now why.
 
