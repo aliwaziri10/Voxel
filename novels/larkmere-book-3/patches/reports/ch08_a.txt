@@ -1,0 +1,9 @@
+patch: ch08_a.md
+time: 2026-12-05 17:15 IST
+chapter: 8  blob now: 0a166e96  blob expected: 0a166e9
+words: 1865 to 2170
+WARNING: capitalized words not on the cast or place list: ['He', 'Her', 'She']
+NOTE: still under 2,300 words
+STATUS: FAILED, chapter untouched
+  banned words: something 0 to 1
+  banned words: somebody 0 to 1

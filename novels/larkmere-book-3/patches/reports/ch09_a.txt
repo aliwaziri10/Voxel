@@ -1,0 +1,8 @@
+patch: ch09_a.md
+time: 2026-12-05 17:15 IST
+chapter: 9  blob now: 5c72df80  blob expected: 5c72df8
+words: 2028 to 2400
+WARNING: habit word in new text: 'did not look' x1
+WARNING: capitalized words not on the cast or place list: ["Bryony's", 'He', 'She', 'The']
+blob after: 699b1cd3e0141e32f65d820c765853319cdebb7c
+STATUS: APPLIED, strict items clean
