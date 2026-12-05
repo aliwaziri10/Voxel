@@ -1,0 +1,94 @@
+# Canon Lock: The Weight of the Sky
+
+Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no hits for any name below). Audit again before adding any name.
+
+## The rules in one minute (a 13-year-old must be able to say these back)
+1. Strength comes from Pressure. Pressure lives in the Well, a giant open pit.
+2. Delvers climb down the Well and pass a Rite on each Terrace. There are eight Terraces.
+3. Each Terrace gives one Gift. Gifts act on ground, stone, metal and tools. They never act on a living body.
+4. Every Terrace has a Debt. Stop going down and you get the Bends.
+5. Push too hard and you Crush.
+6. Emrys cannot take a Rite. He has Lift, the opposite force. It grows in Altitudes, works in open air and fades in sealed rock.
+7. Lift has a price. Use too much and he Thins, and then he floats.
+
+## The world
+- The Well: a pit miles wide with open walls. Its depth is unknown. Eight Terraces ring its walls as ledges with towns, tunnels and Rite Stones. Below Terrace 8 is the Floor. No living person has seen the Floor.
+- The Rim: the ring of cities around the top of the Well. Home city: Highmarch.
+- The Winding House: the training hall at Highmarch's shaft gate, named for the hoist-house that lowers cages into the Well.
+- The Crown: a broken ring of tall stone pillars on the highest ridge above Highmarch. Nobody knows who built it.
+- The sky above the Well is always overcast. Birds do not cross it. This is a clue, never explained until Book 8.
+
+## Terms (use exactly these)
+- Pressure: the force Delvers draw from depth.
+- Terrace: a tier, 1 to 8. Delver: a person who has passed at least one Rite.
+- Rite: the test for a Terrace. Held at that Terrace's Rite Stone. The candidate holds a Gift under that Terrace's Pressure for the set time. A Witness one Terrace higher must be present. Terrace 8 needs three Witnesses.
+- Gift: the one power a Terrace gives.
+- Reserve: how much Gift a Delver can use in a day. It refills with a night at depth.
+- Crush: using more than the Reserve. The Gift fails and the body aches for three days. A second Crush in the same moon locks the Terrace for a season.
+- Bends: weakness and aching from staying too far above your Terrace. See Debt.
+- Band: a stone cuff of the Terrace's rock that every Delver wears. This is the on-page tier marker. Emrys wears none.
+- Lift, Altitude, Thinning, Float, Ballast, Letting Go: see below.
+
+## The eight Terraces
+| T | Name | Gift | Debt (nights per moon at that depth or lower) |
+|---|------|------|------|
+| 1 | Loam | Bearing: carry and endure far more weight | 2 |
+| 2 | Clay | Shaping: mold soft ground and metal by touch | 2 |
+| 3 | Shale | Cleaving: split stone and metal along a line | 4 |
+| 4 | Slate | Sealing: raise flat stone barriers | 4 |
+| 5 | Granite | Standing: make ground and structures immovable | 8 |
+| 6 | Basalt | Flowing: make stone move like water | 8 |
+| 7 | Obsidian | Edge: give any blade a perfect edge | 15 |
+| 8 | Adamant | Holding: command the pressure of a whole district | 25 (lives almost always below) |
+
+Reserve in draws per day (internal numbers for the progression ledger, never printed): T1 6, T2 8, T3 10, T4 12, T5 14, T6 16, T7 18, T8 20. A small use is 1 draw, a large use is 3.
+
+The Pressure Law (hard): Gifts act on ground, stone, metal and tools. They never act on flesh. A Delver can drop a floor but cannot squeeze a person. A Delver can sharpen a sword but cannot cut with the Gift alone. Fights are about terrain, weapons and position.
+
+## Emrys's Lift
+Lift is the opposite of Pressure. It reduces weight. The Pressure Law does not bind it, and that is a clue (CLUE_LEDGER.md).
+
+| Altitude | Name | What it does |
+|----------|------|------|
+| 1 | Lightness | Reduce the weight of one touched object up to his own weight |
+| 2 | Draft | Make an updraft; glide |
+| 3 | Thin | Thin Pressure around him in a small radius, weakening nearby Gifts |
+| 4 | Unseat | Break the hold of Granite and Slate by lifting what is anchored |
+| 5 | Rise | Short flight, can carry one person |
+| 6 | Open Sky | Carry several people; call a storm front |
+| 7 | Drop | Lift something high and release it; mass becomes force |
+| 8 | Crown | Restore what was buried (Book 8 only) |
+
+Cost: Thinning. Every use of Lift thins Emrys. He stays on the ground with Ballast, a belt of river stones. Too much use and he Floats: he rises and cannot come down until the Thinning fades, from hours to days.
+Limits: Lift works in open air, so it works along the open Well and above ground. Sealed rock and tunnels cut it to a quarter. It never acts below the Floor line (no one knows why).
+Advancing: Emrys needs no Rite. An Altitude opens only after Letting Go, when in real danger he releases something he held tight, and it costs him. The Letting Go for each book is in BOOK_ARCS.md. He cannot choose when this happens, and he cannot skip an Altitude.
+
+## Never (the NOT list)
+- No skipping a Terrace or Altitude. No power without a Rite or a Letting Go and its cost.
+- Pressure cannot be created or handed over. No healing of death. No mind effects. No resurrection.
+- No Gift on living flesh. Emrys's Lift is the only exception and it only changes weight.
+- No prophecy, no chosen-one speech, no scar, no sorting ceremony, no demigod parent.
+- No Terrace above 8 until Book 8 reveals the Floor.
+- Delver friends never gain a Terrace off the page.
+
+## Cast (all names audited)
+- Emrys Thale, 15 in Book 1, narrator. Dry, stubborn, funny. Failed the Rite of Descent three times. Raised by his aunt.
+- Isaura Thale, his mother, missing since Emrys was 5. Last seen climbing toward the Crown in a storm.
+- Linnea Drummond, 15, best friend. Sharp, practical, Loam (T1) from the start. Keeps the ledger of his Thinning.
+- Fitch Pennywhistle, 15, best friend. Huge, funny, fails his first Rite. Becomes Clay (T2) in Book 2.
+- Anselm Brannoch, about 70, retired Basalt (T6) Delver, groundskeeper at the Winding House. Mentor. Keeps a secret about the Crown.
+- Lucan Valcourt, 16, rival. Clay (T2), heir of a Delver house. Proud. Changes sides in Book 4.
+- Lady Oriel Harrowgate, 58, Speaker of the Terraces. Adamant (T8). Knows the truth and hides it.
+- Henrik Ferrow, 45, her enforcer. Obsidian (T7).
+- Idris Lowell, 50, headmaster of the Winding House.
+- Sorrel, 12, Rim orphan who feels weather. Joins in Book 3.
+- Emrys's aunt: Cindra Thale, 40s, runs a hauling cart. Loam (T1). Warm and blunt.
+
+## Timeline
+Book 1 spring, Emrys 15. About five to six months between books. He turns 16 in Book 2, 17 in Book 4, 18 in Book 6 and is 19 at the end of Book 8.
+
+## Locked facts
+- Emrys has never taken a Rite and has no Band.
+- The Floor has never been seen by a living person.
+- Birds do not cross the Well.
+- Isaura Thale was a Surveyor of the Crown, not a Delver.
