@@ -63,6 +63,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.26 EXPANDED 2026-12-06 01:21 IST (patch ch26_b.md): 1941 to 2307 words; Ewan hives the sixth hive's swarm alone before he finds Tobiah; checker strict items clean; blob 36530012.
 - ch.22 EXPANDED 2026-12-06 01:23 IST (patch ch22_c.md): 2297 to 2302 words; brings the chapter over the minimum length; checker strict items clean; blob 1bada05b.
 - ch.23 EXPANDED 2026-12-06 01:23 IST (patch ch23_c.md): 2424 to 2427 words; the new keel does not go in until chapter 25; checker strict items clean; blob 9659d25b.
+- ch.28 EXPANDED 2026-12-06 01:28 IST (patch ch28_expand.md): 1867 to 2400 words; five whole beats for the kiss chapter, none touching the kiss or the ending: the brown box left shut (a trust), the swifts and his half-step pace down the Rise, seven springs of rehearsal at the lantern door, her teasing him about the bad lie, the hive hum he now stands inside; checker strict items clean; blob 7ce5785d.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

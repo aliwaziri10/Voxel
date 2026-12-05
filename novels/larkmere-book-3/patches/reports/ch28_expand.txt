@@ -1,0 +1,7 @@
+patch: ch28_expand.md
+time: 2026-12-06 01:28 IST
+chapter: 28  blob now: ce7183c3  blob expected: ce7183c3
+words: 1867 to 2400
+WARNING: capitalized words not on the cast or place list: ['He', 'She']
+blob after: 7ce5785d411ec4c9e035105afd771264385b747e
+STATUS: APPLIED, strict items clean
