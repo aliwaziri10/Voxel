@@ -34,7 +34,7 @@ Ottoline considered the top of the veil for a long moment. "Suit yourself. It's 
 
 She grunted, and let him have that. Before she stumped away she reached up, with a catch of breath for what it cost her back, took the veil out of Ewan's lap, folded it twice and shut her hand on it. The needle swung from its thread. She held out her other palm for the spool and waited, as she could wait through a whole afternoon if the afternoon required it, and in the end he gave it to her. She put both in her apron and went in to the kitchen.
 
-Tobiah moved on to the next hive with his back squarely to the lake. A forager, fooled by the warmth, came out, felt the wind, and walked back in. Ewan might have spoken to the boy. He might have said that the entrances were clear and would stay clear until dark, which they both knew. He found a loose slat on a frame and attended to that instead, and was not proud of it.
+Tobiah moved on to the next hive with his back squarely to the lake. A forager, fooled by the warmth, came out, felt the wind, and walked back in. Ewan might have spoken to the boy. He might have said that the entrances were clear and would stay clear until dark, which they both knew. He found a loose slat on a frame and attended to that instead, and was not proud of it. At the gate, much later, he glanced back. Tobiah had stopped work. He stood among the end hives with the veil thrown up off his face, quite motionless, gazing down the hill toward the water until he saw that he was seen, and dropped the gauze.
 
 When the light turned the color of weak clover honey the first true boom rolled up the hill, and every bee on every board lifted her head at once. He put the veil down and took his coat.
 

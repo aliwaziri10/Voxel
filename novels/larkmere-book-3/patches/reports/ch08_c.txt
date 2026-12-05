@@ -1,0 +1,7 @@
+patch: ch08_c.md
+time: 2026-12-05 17:19 IST
+chapter: 8  blob now: feb2aa70  blob expected: feb2aa7
+words: 2286 to 2332
+WARNING: new text repeats 5-word runs already in the chapter: ['a frame and attended to', 'a loose slat on a', 'and attended to that instead', 'and was not proud of']
+blob after: 8940d8854bd827c671a5151ec1fb864ecec77065
+STATUS: APPLIED, strict items clean
