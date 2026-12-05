@@ -1,0 +1,7 @@
+patch: ch02_expand.md
+time: 2026-12-05 14:57 IST
+chapter: 2  blob now: 26142538  blob expected: 26142538
+words: 1591 to 2319
+WARNING: capitalized words not on the cast or place list: ["Ewan's"]
+blob after: 286bdbe409dcd2b33d4754d9354562bd76a899b5
+STATUS: APPLIED, strict items clean

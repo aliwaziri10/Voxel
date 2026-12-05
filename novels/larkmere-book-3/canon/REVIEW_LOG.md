@@ -29,6 +29,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - Whole book after fixes: checker shows no banned words, no dashes, no digits, no month or weekday names, no "gray". Only the false alarm "etched" (it is "fetched") in ch.8, 11, 32.
 - ch.1 EXPANDED 2026-12-04 18:51 IST (patch ch01-repeated-phrase.md): 2363 to 2361 words; remove the repeated five-word run "about the rest of the" in the door paragraph; checker strict items clean; blob e42e6ab3.
 - ch.1 EXPANDED 2026-12-05 14:47 IST (patch ch01_door-paragraph.md): 2361 to 2414 words; rewrite the weak door paragraph into a real world beat: the town already deciding how to meet her (shutter, washing, the door); checker strict items clean; blob b55e5e28.
+- ch.2 EXPANDED 2026-12-05 14:57 IST (patch ch02_expand.md): 1591 to 2319 words; six whole beats for Ewan's thaw chapter: bootprints filling with meltwater, the first pollen forager, Tobiah's veil cord, Ottoline's thumb on the loft key, the heel of the loaf, the swept hive that was ready, the strip that shows what the neighbors tasted; checker strict items clean; blob 286bdbe4.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
