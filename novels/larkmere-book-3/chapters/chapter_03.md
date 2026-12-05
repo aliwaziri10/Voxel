@@ -6,6 +6,8 @@ She had come in at dusk by that door, which had been left on its latch. Before t
 
 A thread of grey lay along the doors' seams. She stood, and her knees gave a full account of the road. She raked her fingers through her hair, found the coast yard's sawdust still in it, and left it there. Thaw water ticked from the eaves and ran in the gutters, and up in the roof beams a sparrow complained about it.
 
+She drew back the latch of the water doors the width of her palm, and the lake came in as a slot of pewter light and the sound of ice working at the shingle, a slow grinding like a plane drawn over wet grain. The shingle outside lay dark and combed by the thaw, and the run down to the water was short and straight. She stood with her eye to the gap and measured it twice, from habit, for a launch that was nowhere near.
+
 The Heron filled the shed. A broad wooden ferry with a wheelhouse, built by her father, she rested on her cradle as she had rested since the ice closed the lake, bow to the water doors and stern to the landward wall, so near the roof beams that her rail brushed the cobwebs. The sole boards had been lifted and stacked against the wheelhouse bulkhead, the way a hull is aired for the winter.
 
 Bryony began where she always began, at the stem, with her palms. The rail there was worn pale and dished along its top by years of hands steadying themselves, and her own hand settled into the dish without being asked.
@@ -13,6 +15,8 @@ Bryony began where she always began, at the stem, with her palms. The rail there
 She worked aft along the starboard side with her hands flat and her thumbs leading, and now and then she rapped a plank with a knuckle and listened. Forward the planks rang. The rivets sat tight in their seats, and where rust had bled from a rove it had run down, dried and gone no further. Then she reached the garboards, and those answered with a flat knock and no ring in it. The seams ran dark and damp along their whole run, and the oldest still wept a thread of brown where the thaw had found the pitch. Seepage had been finding its way to the keel.
 
 She climbed the stage ladder and dropped inside. The frames were bare in the bilge, each one cut true, and on every one lay the ridge her father's plane iron had left, a raised line where a nick in the blade had cut the same groove at the same height, frame after frame, from stem to sternpost. She laid her palm along the nearest. She took it away again and wiped it on her coat, as if the ridge had left a mark.
+
+She went over the rail and down into the hull, where the sole had been taken up and the frames stood bare to the keelson, and her father's hand was on every one of them. She had known it would be. She had not known how it would be to see it. The plane marks ran across each frame in long clean strokes, and at the end of every stroke lay a small catch, a fine step in the grain where the iron had checked before it left the wood. Her own planes did the same at the end of every pass, and she had never known where she got it. She laid her thumb along one of the catches. It fitted.
 
 The keel was the rest of the business. She climbed out, crouched, and shuffled in beneath the turn of the bilge between two cradle bearers, to where the long backbone of the boat ran overhead. Forward it was dry and ringed with old pitch, and her thumbnail stopped dead against it. Aft, at the heel, where the timber met the sternpost, the same thumb sank to the first joint.
 
@@ -105,6 +109,8 @@ Bryony said nothing. The green pane held the first grey of the morning and gave 
 Ottoline worked a key free of the ring with her thumbnail, a long iron key worn bright along the shank, and laid it on the sill. "Landward door and this room. The water door doesn't lock."
 
 Bryony studied the key, and the hand above it, knotted and spotted and as steady as a vise. Then she took the key. It was cold, and heavier than its size allowed, and she put it away in her coat before she could think what taking it said.
+
+Her eye went to the stove while she put the key away. The kindling in it had been laid by a careful hand, split fine and with the grain, nothing thicker than her thumb, stacked so that the first match would catch and the second would not be needed. It was how she laid a stove herself. Ottoline watched her look and offered no word, and Bryony never wondered aloud whose hands had split it. A washed window, a made cot, a laid stove. She did not add them up. A boatwright who totals the cost of a job before she starts it does not start it.
 
 Down on the shed floor, Ottoline cleared a space on the long bench with the flat of her hand, pushing the shavings aside. From the deep left pocket she drew a plain round jar with a cloth top tied down with string, and from the right a spoon with a horn bowl. A paper strip hung from the string, written by hand: lime, fog on the water. Bryony knew the hand before she read it. The downstrokes leaned one way, like a hedge on an open shore.
 

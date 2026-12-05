@@ -1,0 +1,6 @@
+patch: ch03_expand.md
+time: 2026-12-05 14:58 IST
+chapter: 3  blob now: 786200f7  blob expected: 786200f7
+words: 2147 to 2462
+blob after: b69e59c22f59a7c5fd04444af318bdc78bd2c462
+STATUS: APPLIED, strict items clean
