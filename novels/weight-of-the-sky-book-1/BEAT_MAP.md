@@ -1,7 +1,7 @@
 # Beat Map: The Boy Who Would Not Sink (The Unsinking, Book 1)
 
-DRAFT. beat_map_approved is not set. No chapter is written from this file yet.
-Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md. Chapters 1 to 5 of 40 are mapped.
+CHAPTERS 1 TO 5: APPROVED AND LOCKED by Zia, 2026-12-06. beat_map_approved for the whole book is not set. No chapter is written yet.
+Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page. Chapters 6 to 10 are in BEAT_MAP_06_10.md.
 Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 words, never cut a chapter for length, never pad.
 
 ## Chapter 1: Third Time
