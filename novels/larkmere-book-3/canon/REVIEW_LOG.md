@@ -54,6 +54,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.17 EXPANDED 2026-12-06 01:08 IST (patch ch17_a.md): 1873 to 2329 words; Tobiah comes in with the plane while the town is in the shed; fix the garbled sentence about the cloud; checker strict items clean; blob 9b7d4d6e.
 - ch.18 EXPANDED 2026-12-06 01:09 IST (patch ch18_a.md): 2287 to 2484 words; Ewan tells Ottoline and Tobiah to stay in; Ottoline gives him the coat and taper; checker strict items clean; blob aa713c7c.
 - ch.18 EXPANDED 2026-12-06 01:11 IST (patch ch18_b.md): 2484 to 2484 words; restore paragraph breaks in the new dialogue; checker strict items clean; blob 5f42ab8e.
+- ch.19 EXPANDED 2026-12-06 01:13 IST (patch ch19_a.md): 1888 to 2366 words; the morning after the storm, Ottoline at the gable hole, canvas and nails from the quay; checker strict items clean; blob 425491e0.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

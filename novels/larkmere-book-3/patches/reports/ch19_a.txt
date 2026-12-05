@@ -1,0 +1,8 @@
+patch: ch19_a.md
+time: 2026-12-06 01:13 IST
+chapter: 19  blob now: 35bc84f0  blob expected: 35bc84f
+words: 1888 to 2366
+WARNING: habit word in new text: 'the way' x3
+WARNING: capitalized words not on the cast or place list: ["Ottoline's", 'She']
+blob after: 425491e010a8013c696c3c867cbb788c119a547c
+STATUS: APPLIED, strict items clean
