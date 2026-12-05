@@ -4,6 +4,16 @@ The second row was crowded before the dew was off it.
 
 He had known it would be. The flow had run on through the dry mornings and the supers filled faster than he could sort them, and every hive on the terrace held more bees than it had cells for. They hung out of the entrances in beards. They walked over the landing boards and over one another, rose into the air and dropped back, with the restless, sweet sound of a colony that has begun to talk about leaving. He went down the row with his palm on each roof. Low, then lower, then at the sixth hive a thin edge at the top of the note, which he marked and walked on from. Swarm weather gives no notice. It gives hints and a clear sky.
 
+He had not reached the end of the row when the sixth made up its mind. The thin edge became a roar, and they came off the board in a rope, thousands on thousands, and stood up over the yard in a brown whirl that darkened the grass. He stood in the thick of it with his arms at his sides. They struck his cheeks and his shirt and meant nothing by it. A swarm is gorged and homeless and has no door to defend, and it is the one hour in the year when a bee has no quarrel with anyone.
+
+They settled on the low arm of the old plum, a hand above his head, and hung there thickening until the branch bowed. He went for the skep and the sheet. It was work for two, one to hold and one to shake, and he did it alone, with the skep wedged in the fork of a prop and both hands on the wood. Where was the boy? He gave the branch its one hard shake. Half of them fell true. The other half broke over the rim and down his collar, and walked about on his back with great interest.
+
+While they sorted themselves there was nothing to do but wait, and a man waiting on a swarm should watch the lip of the skep for the first raised tails. He watched the shore. The shutters of the Fairlie yard stood back, and she was in the doorway with a board across the horses, planing. She had been early at it. The stroke went out and came home, and at the end of each one she lifted the plane clear and blew along the edge. He counted a dozen. He counted a dozen more. When he remembered the skep the bees were fanning at the lip and had been, to judge by the quiet, for a long while.
+
+"You'll tie that cloth on crooked," said Ottoline from the kitchen window, "looking where you're looking." The window shut before he could answer.
+
+He tied it, and found it crooked, and tied it again, and set the skep in the shade of the wall.
+
 Tobiah's veil hung on the gate post.
 
 It hung by one corner, as it did every morning when the boy took it off to wash at the pump, a long grey ruin of netting that had been Ewan's before it was his. But the pump handle was dry. The scales hung from their hook with nothing on them, and the second row's supers stood unweighed on the stand.
@@ -56,7 +66,7 @@ That was the truth, and it sat on the step beside them like a third person, and 
 
 From the Honey House step the whole of the lower town lay open to him in the clear morning, the roofs and the cobbles and the long grey tongue of the quay, the water behind it going from pewter to a pale blue as the light climbed. West of the harbor the shore bent. At the end of the bend, small as a hive door, stood the open door of the Fairlie yard, and in it a figure bent over a board.
 
-He had not looked for her. He had looked down the hill, and the hill had put her where she was.
+He had not meant to look again. He had looked down the hill, and the hill had put her where she was.
 
 She had her sleeves pushed to the elbow. At this distance he could see no more than the pale flash of her forearms going forward and drawing back, steady and long, the whole of the stroke in the shoulder and none of it in the wrist. He knew those forearms. He knew the underside of them, where the skin was the color of cream and the sun had never found it, and the line of the tendon that stood up when she gripped. The knowledge came to him whole and from a long way off, and he pressed his hand flat against the stone until the grit marked the heel of it.
 

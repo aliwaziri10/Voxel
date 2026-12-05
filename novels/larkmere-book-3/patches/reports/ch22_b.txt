@@ -1,0 +1,9 @@
+patch: ch22_b.md
+time: 2026-12-06 01:21 IST
+chapter: 22  blob now: 49acda8c  blob expected: 49acda8
+words: 1740 to 2297
+WARNING: habit word in new text: 'the way' x1
+WARNING: capitalized words not on the cast or place list: ['When']
+NOTE: still under 2,300 words
+blob after: 720ef67ac9d88fb6f573c678bce54f3ff038c2e8
+STATUS: APPLIED, strict items clean

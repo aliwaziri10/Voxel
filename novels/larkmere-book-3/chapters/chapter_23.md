@@ -42,6 +42,34 @@ He held her at arm's length then and looked her over, the way he had looked at e
 
 They went down together, with the pack riding on his back and neither willing to say why he had come. She did not ask. In all her time at his bench she had never once got more out of Abel Trent by asking. The hill dropped away ahead of them to the grey slate roofs and the quay, and the lake laid out beyond like a plank of pewter. He looked at it a long moment. He put the stick down in front of him and went on.
 
+"How far on is she," he said, at the first bend, "in days."
+
+It was the old question. He had put it to her on the slip every evening, and he would not take a feeling for an answer, nor a hope. She counted it off against her stride. The ribs were fair and wanted nothing. The strakes were home to the fifth on both sides. There was the heel, where the old keel had gone soft along a forearm's length and she had cut back to sound wood and scarfed in new.
+
+"What slope on your scarf?"
+
+"Twelve to one."
+
+He walked a few paces on that. At his yard they had cut eight to one when a boat was wanted in a hurry, and he had let them, and never cut it so himself. "Long," he said.
+
+"It's a soft keel."
+
+"I didn't say wrong. I said long." The stick found a loose stone and tried it and passed over. "Fastenings?"
+
+"Copper. Roved over. Not enough of it."
+
+"Who's finding it?"
+
+"The town, now and then."
+
+The white eyebrow went up and stayed up. She heard what she had said, and heard how it must sound from a woman who had once eaten her dinner behind a stack of larch so that nobody would sit by her. He did not remark on it.
+
+"And days," said Abel.
+
+"Twenty, if the weather holds. Thirty if it doesn't."
+
+"Thirty," said Abel, who had never in his life believed in weather holding. He did not say what he wanted the number for. He seemed to lay it by, as he laid by a good crook of oak in the rafters, against a use he was not ready to name, and her stomach drew tight under her belt, and she lengthened her step to get ahead of it.
+
 And there, in the middle of the glad uncomplicated warmth of walking beside him, she found it. It was not a thought. It was a pressure under the breastbone, the first trace of a draft in a shed that had been shut tight. The coast yard walked beside her, in a coat, with a stick. It was his stoop and his pack and the long slip going down to the water. It was everything she had ever wanted from a day's work, and it was an hour behind the hill, and he had walked all that way, and he had not said why.
 
 She was gladder to see him than she could say. She was afraid, and it was the same thing she was glad of.

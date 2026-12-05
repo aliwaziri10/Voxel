@@ -58,6 +58,9 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.20 EXPANDED 2026-12-06 01:16 IST (patch ch20_b.md): 1874 to 2441 words; a swarm cell at dawn; a neighbor comes for a jar before the strings are tied; checker strict items clean; blob f57ae331.
 - ch.21 EXPANDED 2026-12-06 01:16 IST (patch ch21_a.md): 1571 to 2312 words; neighbors look at her on the walk back from the water door; Abel's letter after the tasting; checker strict items clean; blob 4b41d9d2.
 - ch.24 EXPANDED 2026-12-06 01:19 IST (patch ch24_a.md): 2080 to 2396 words; Tobiah asks what the old man said; Ewan tells him about the spring jar; checker strict items clean; blob 2bf6c4f7.
+- ch.22 EXPANDED 2026-12-06 01:21 IST (patch ch22_b.md): 1740 to 2297 words; the two swarms hived with Tobiah, whether the boy will go down to supper, carrying the planks in the morning light; checker strict items clean; blob 720ef67a.
+- ch.23 EXPANDED 2026-12-06 01:21 IST (patch ch23_b.md): 2118 to 2424 words; on the way down Abel asks for a measure of the work on the Heron; checker strict items clean; blob 74bf441c.
+- ch.26 EXPANDED 2026-12-06 01:21 IST (patch ch26_b.md): 1941 to 2307 words; Ewan hives the sixth hive's swarm alone before he finds Tobiah; checker strict items clean; blob 36530012.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

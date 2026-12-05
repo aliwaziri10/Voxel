@@ -4,7 +4,28 @@ The Heron's planks made a better table than anything the quay had ever owned.
 
 They lay along the harbor wall on trestles, pale boards of new oak still smelling of steam, and the town had set its supper on them as if the wood had been waiting years to be asked. Round loaves. Cheese on cloths. A long dish of lake trout laid head to tail and glazed with its own fat, crocks of pickled onion, a pan of oat cakes too hot to touch. Children knelt on the cobbles with their elbows on the ends of boards that would carry the Heron's weather before the week was out.
 
-Nobody had decided to call it a plank supper. A neighbor had said the planks were too fine to lie in a shed another night, and another had asked where else they would go, and by noon the trestles stood on the quay and every kitchen in Larkmere had sent a dish. Ewan had hived two swarms before dinner, one out of the willow and one off a lamp bracket on the quay itself, with a sheet and a shake and plenty of language. He walked down the Rise with propolis on his sleeves and the hum still in his ears, and the first sight that reached him was the space.
+Nobody had decided to call it a plank supper. A neighbor had said the planks were too fine to lie in a shed another night, and another had asked where else they would go, and by noon the trestles stood on the quay and every kitchen in Larkmere had sent a dish. It had been a busy morning on the Rise as well. The first swarm hung in the willow below the orchard, as long and heavy as a ham, a good arm's reach out over the ditch. Tobiah held the skep under it with both hands and his chin tucked in, and Ewan took hold of the branch and gave it one hard downward shake. Most of them dropped in with a soft thud that made the boy's knees dip. The rest rose round their heads in a loud brown snow. They turned the skep over on the sheet, propped one edge on a stone, and waited to learn whether the queen had come down with the others. It was a long wait. A keeper cannot hurry it and cannot see into it, and all he may do is sit on his heels and watch the lip. By and by the bees there lifted their tails and began to fan, calling their sisters home, and Tobiah let out his breath and whistled two notes before he remembered he was holding his mouth shut against stragglers.
+The second had chosen the lamp bracket by the harbor steps. It was a poor choice, all iron scroll and no shelter, and a branch it was not. Nothing there would shake. Ewan stood on a fish barrel and brushed them off the curls of the metal a handful at a time with the side of a goose feather, while Tobiah steadied the barrel and offered advice. A woman with a basket of onions stopped to say that her mother had always beaten a pan at them, and stayed to see whether it would be wanted.
+
+"What do they want with a lamp?" the boy asked.
+
+"Heard it was a good one."
+
+Tobiah squinted up at the bracket, which was rusted through at the elbow and had not carried a flame since autumn. "Who told them that?"
+
+"Scouts will say anything."
+
+When the last of them had walked up into the skep, Ewan climbed down and tied the cloth over, and asked, with his eyes on the knot, whether the boy was coming to the supper.
+
+Tobiah said there would be a lot of people. He said it about the way he might have mentioned rain. The skeps wanted watching, he added, and a keeper ought to stay on the Rise if a third lot went up, and he was not especially hungry. Ewan did not remind him that no swarm flew after dusk. He saw the boy's thumb working at the rim of the skep, over and over, where the straw had frayed. A guard bee that has once been knocked off the board is slow to walk out on it again.
+
+"There'll be oat cakes," said Ewan.
+
+"Hot?"
+
+"If you're early."
+
+Tobiah thought about this with enormous gravity and said that he might come as far as the steps. He walked down the Rise with propolis on his sleeves and the hum still in his ears, and the first sight that reached him was the space.
 
 There had been a ring around her on the night the ice broke, an arm wide, kept clear by nobody's decision. It was gone. People stood in it. A woman passed her the cheese without being asked. A child held up a fish scale on a finger for her to admire, and she admired it with grave attention.
 
@@ -19,6 +40,8 @@ She sat. She took the place at the end of the bench with her back to the harbor 
 They did not say much. They had said everything the day required. They had talked since dawn over planks and tarred line and the spring in the third strake, and they had talked about the swarms and the limes, and about nothing, which had turned out to take longer than either. They had not spoken of the Honey House or the jar. Neither of them had spoken of it since the evening her hand lay over his on the cloth, and the not speaking had grown into a room they both lived in.
 
 She picked the bones out of her trout with two fingers, quick and tidy, laying them in a row along the board's edge.
+
+Further down, past the pickle crocks, Tobiah sat on the top step of the harbor stair, which was as far as he had said, with an oat cake in each hand and a fisher's child explaining knots to him. He had not moved nearer. Nor had he gone home. When the child pulled at his sleeve to show him a better hitch, he let the sleeve be pulled, and bent his head over the twine as though it were a frame of new brood, and Ewan looked away quickly so as not to be caught seeing it. The boy would not have forgiven him.
 
 "You eat like you're marking a plank," he said.
 

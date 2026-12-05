@@ -1,0 +1,8 @@
+patch: ch23_b.md
+time: 2026-12-06 01:21 IST
+chapter: 23  blob now: bab9b955  blob expected: bab9b95
+words: 2118 to 2424
+WARNING: new text repeats 5-word runs already in the chapter: ['heel where the old keel', 'the heel where the old']
+WARNING: capitalized words not on the cast or place list: ['He', 'It', 'The']
+blob after: 74bf441ce62dfca7c114df4523d0e4cbf3e841ca
+STATUS: APPLIED, strict items clean
