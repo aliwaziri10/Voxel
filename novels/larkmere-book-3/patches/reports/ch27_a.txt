@@ -1,0 +1,6 @@
+patch: ch27_a.md
+time: 2026-12-06 02:43 IST
+chapter: 27  blob now: 9d84c8a2  blob expected: 9d84c8a2
+words: 2365 to 2367
+blob after: 8352cecc82cd81dc572190bbea3743c72ec2f200
+STATUS: APPLIED, strict items clean

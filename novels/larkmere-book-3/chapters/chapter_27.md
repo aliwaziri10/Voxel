@@ -46,7 +46,7 @@ She found that she had to look at the vise. The edge of the plank stood there un
 
 "They do."
 
-"I've the second row to weigh." But he did not get up at once. He sat on, and she sat on, with her father's box between her palms and her brother's shoulder a hand's width from her own, and neither of them moved until the sun had crossed the pegs.
+"I've the second row to weigh." But he did not get up at once. He sat on, and she sat on, with the box of her letters between her palms and her brother's shoulder a hand's width from her own, and neither of them moved until the sun had crossed the pegs.
 
 She slept that night on the loft floor by the stove with the box beside her head. Twice she woke and put out a hand to be sure of it, the way one checks a moored hull in weather, and each time it was there.
 

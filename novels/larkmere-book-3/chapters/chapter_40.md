@@ -86,11 +86,41 @@ They loaded the crates in the early sun with the water lapping the shingle. Tobi
 
 "Sound," he said. "All through."
 
+"The adze goes up on its pegs tonight," said Bryony. "In my father's yard."
+
+Abel grunted. "A tool in a roll is a boat on the hard," he said. "Hang it where it can see the water."
+
 Ottoline sat on her thwart by the wheelhouse door with her stick across her knees. She looked at Ewan. She looked at his shirt.
 
 "Button," said Ottoline.
 
 He looked down. Bryony made a small noise that she turned into a cough. Tobiah, in the bow, whistled one sharp note through his teeth, and the ring at Bryony's belt rang as she stepped over the thwart, and for once nobody on the shingle was in any doubt what was being said.
+
+Ottoline lifted her chin at the ring of keys on Bryony's belt, once, as she might have at a hive that had come through the winter, and said nothing at all.
+
+Tobiah had the brown boot-box open on the bow thwart between his knees, the twine hanging loose, and a page in his hand that he held to the light as if he were reading weather off it. Ewan knew the box. It had stood on the bench in the Honey House where Bryony had put it into his hands, and one morning the place was bare and he had asked nobody. He was glad the boy had gone for it himself.
+
+Bryony stopped at the wheelhouse corner with the rope still coiled in her fist. Ewan watched her take in the box, and the page, and her brother's ears, and he watched her decide. She went forward over the crates and sat down on the thwart beside the boy, with a hand's width of oak left between the two of them, and held out her hand.
+
+Tobiah kept his eyes on the page. He passed it sideways, and she took it and read it with her lips shut, and when she had finished she did not give it back. She reached into the box herself and drew out the next one, and he let her.
+
+"That one's long," he said.
+
+"Then read it slowly."
+
+"I am reading it slowly."
+
+Ewan stayed on the shingle by the Heron's side with the last crate at his feet. For years the box had sat under the boy's bed and the whole house had stepped round it. He had never once pictured it open in the sun, on the water, with the two of them bent over the same page.
+
+When the lid came down, Tobiah tied the twine, a turn and a turn and a tuck, the knot Ewan had taught him for tying a super down against the wind. He never glanced round to see who had noticed.
+
+"I'm building the loft stair," he said to the water. "Out of the elm from the quay. Don't help."
+
+"I wouldn't," said Bryony.
+
+"You would," said Tobiah.
+
+Ewan handed up the last crate and went over the side himself.
 
 The Heron backed off the stones and swung her bow to the Larkmere shore. It was the first crossing of the season, with forty jars of lime honey knocking in the crates and the sun in the whole width of the lake. Bryony stood at the wheel with her father's mark under her hand. Ewan stood close beside her, not touching, and then touching, his shoulder against hers, his hand at the small of her back, and she leaned an inch into it and did not take it away.
 
