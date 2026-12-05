@@ -8,6 +8,12 @@ He did not look at the shelves. He never needed to. Jar stood on jar along the w
 
 He had walked about all day like a man carrying a full super up a hill, sure of his feet and not of his hands. The first half of this frame had been cut with the morning in it. What was left would be cut with whatever the evening brought, and a day's cut makes one feeling, so it would all go into the same jars, the whole of one day, and the town would sit down to it.
 
+Tobiah had hung the straining cloths on the line at noon with his mouth shut, and said one thing only, to the line and not to him: "The whole town has had the spring cut. They know." He had gone on pegging as if he had remarked on the hour. Ewan had let it stand, as he let a swarm hang in the open until it chose.
+
+He took up the knife again, because his hands were not fit to be idle, and drew it along the cappings. The wax came away in one pale ribbon and curled over the blade, and under it the cells lay bared, brimmed to the edge and gleaming, each one holding a drop of the evening. He turned the frame to the window and the light went through it as through a plate of amber. A bee on the glass left off its walking to watch the knife. He ought to have let them out. He had a hand on the sash before he understood that he did not want to open anything today, not a window, not a door, not himself, and he took the hand away and went back to the comb.
+
+Outside the shut door the terrace was settling for the night, the long hum of the hives drawing down by degrees, and the cool had begun to come up off the lake and under the door in a thin stream that smelled of limes and wet stone. He stood in it with the knife and listened to the evening arrive. It had arrived on the same stone for as many dusks as he could count, and for all of them there had been one man in the room to hear it. He had thought it peace. It came to him, standing there, that it had not been peace but waiting, and that a man can wait so long in a room that he forgets it has a door.
+
 The latch lifted.
 
 It lifted short and flat-handed, and he knew it before the door cleared the frame. She came in sideways with her shoulder to the oak and shut the evening out behind her, with a bee already riding the sawdust on her collar. She had learned that without being shown. The roll hung off her shoulder with the thong loose and the flat pencil was behind her ear.
@@ -19,6 +25,8 @@ It lifted short and flat-handed, and he knew it before the door cleared the fram
 "And the one after. It's early for the limes." She watched the bee lift from her collar and cross to the window to join the others. "I want every seam in her closed before the wind decides for me."
 
 He took the cake from the shelf by the door, a pale slab in its cloth, and put it in her hands. Her fingers closed over the cloth and over his. She did not take her hands away, and he did not take his.
+
+She lifted the cloth to her face with his hand still under hers and breathed in once, and the corner of her mouth did what he had watched it do in the Sheds and had never been able to read. He could read it now. She had tasted a day of his, in the spring cut, and she had known him by it ever since. She had said nothing, and he had said nothing, and the wax lay warm between their palms.
 
 "There's wax on you," she said.
 
@@ -32,7 +40,11 @@ Her thumb crossed his jaw below the ear and came away pale. She looked at it. Th
 
 "I know."
 
+The slab of light had moved while they stood. It lay now along the edge of the bench and up the side of her coat, and in it the dust turned over and over in the still air, rising off the wax and the stone and the old oak of the shelves. A bee dropped from the window and walked across the back of her hand, over the pale scar, and she let it. He watched it cross the line as it would cross a crack in a hive wall, without pause or interest. She had come for wax, and she had it, and she was still standing in his light with a bee on her hand and had not yet gone.
+
 She looked at the frame on the bench, and at the knife and the curls of capping, and last at him, and he watched her face change by a small degree, as the note of a hive changes when the first forager comes in loaded. She set the wax cake down on the bench herself. When she straightened she stepped back until the stone stopped her.
+
+There was a moment, one, in which he could have stayed where he was. He knew what it would have looked like: the man who stays behind the bench with the knife and says a word about the limes. He had that sentence ready, and it sat on his tongue like capping over an empty cell. She stood with her back to the stone and her chin up, waiting for him to spend it, and he understood that she was holding the whole of the door open for him to go out by.
 
 He did not remember deciding to follow.
 
@@ -44,9 +56,13 @@ One hand let go of the shirt and travelled down his arm to the cuff of the left 
 
 Above her head the shelf took the shock of it. Glass chinked against glass along the wall, a small sound running from jar to jar and dying away, as the hum goes out of a hive from its edges at dusk. He heard it and he knew them all, every day on every shelf, and that every one of them was watching. Whatever he cut on a day like this would carry it. The town would taste it at their tables and know, and he could not make himself mind.
 
+On the top shelf the linen tied at the neck of the squat jar stirred in the small wind of their breathing, and lay still again. He kept his eyes down. It did not need to be looked at to be known.
+
 Beekeepers are taught young to open a hive with smoke. He had opened himself with none, and the bees had gone on with their work and let him stand in the hum. It was wonderful. It frightened him more than any swarm he had ever carried to a skep.
 
 Her breath came short and hot against his jaw, and his own was no better. The lime scent lay over everything, over the wax and the smoke and the dust of the stone, so thick he could taste it. The hand at his sleeve slid up and spread between his shoulder blades and drew him in, and the other stayed in his shirt.
+
+Late in that long minute the last of the light went off the bench. He felt it go, a small cooling at the back of his neck, and the room turned blue, and the jars along the wall stopped being glass and became shapes, each one a darker dark against the stone. The bees on the window had gone quiet. The lime scent stood in the room like weather before a storm, heavy and warm and holding still, and in it nothing in the world wanted anything but what it had.
 
 Iron struck the door.
 
@@ -63,6 +79,16 @@ Neither of them moved. Her fist was still in his shirt, her other hand lay sprea
 The door was a hand's thickness of oak. Bryony's mouth pressed tight and white with the effort of keeping shut, and her shoulders began to shake under his hands, and that was the end of him.
 
 They came apart laughing, with their breath hauling in and out. Her collar had turned half inside out. His shirt had pulled from his belt on one side, and a seam had begun to open under the arm. Sawdust had sifted from her hair onto his sleeve, and a pale smear of wax lay along her jaw, put there by a hand he did not remember lifting. He did not wipe it off.
+
+It came to him then, with his shirt in his fist, that the keys had been ringing up the path for a good while before the knock. They had rung louder than any ring needs to ring, one note to a step, from the house to the door, and neither of them had heard a note of it. She had given them the whole length of the path. She had walked up it announcing herself, and only then had she raised the ring.
+
+"Your jars are staring," Bryony said, when she could.
+
+"They're jars."
+
+"They each hold a day. Everyone in Larkmere knows that." She looked along the shelves with her collar still inside out.
+
+"Not one of them has ever kept a secret in its life." He pushed his shirt back into his belt with a hand that would not go straight. "That's the trouble with them."
 
 Outside, the keys went away down the path, one note to every step, at an old woman's pace, in no hurry at all.
 

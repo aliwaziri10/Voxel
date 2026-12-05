@@ -1,0 +1,7 @@
+patch: ch30_a.md
+time: 2026-12-06 02:21 IST
+chapter: 30  blob now: bec483b5  blob expected: bec483b5
+words: 1461 to 2367
+WARNING: capitalized words not on the cast or place list: ['He', 'She']
+blob after: 422ecb54efae9b115425bf5031af1e7f253bc38a
+STATUS: APPLIED, strict items clean
