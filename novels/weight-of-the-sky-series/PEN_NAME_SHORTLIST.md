@@ -27,7 +27,7 @@ Every first name and surname was searched as a whole word across all text files 
 10. Gabriel Rothgarde: clean.
 
 ## Still to check before publishing (not done)
-Trademarks, domain name and social handles for Garrett Ridley.
+KDP author page, trademarks, domain name and social handles for Garrett Ridley.
 
 ## Superseded
 Claude's own earlier list of 10 (Jonah Fairbourne and others) is dropped.
