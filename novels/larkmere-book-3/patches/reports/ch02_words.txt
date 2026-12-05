@@ -1,0 +1,10 @@
+patch: ch02_words.md
+time: 2026-12-05 17:30 IST
+chapter: 2  blob now: 286bdbe4  blob expected: 286bdbe
+words: 2319 to 2314
+WARNING: habit word in new text: 'pink' x2
+WARNING: habit word in new text: 'green' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['a moment with her eyes', 'along the hedge the willow', 'and stood a moment with', 'at the tips along the']
+WARNING: capitalized words not on the cast or place list: ["Ewan's", 'Hawthorn', 'It', 'Pink']
+blob after: b3cb3726679617f717dd94e2dd9c32fb4292a0f9
+STATUS: APPLIED, strict items clean
