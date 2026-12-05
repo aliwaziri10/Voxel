@@ -1,0 +1,6 @@
+patch: ch09_fix.md
+time: 2026-12-05 18:08 IST
+chapter: 9  blob now: 699b1cd3  blob expected: 699b1cd
+words: 2400 to 2400
+blob after: 8ebbf8b02332795170cc3984ec414a3c7b6f3615
+STATUS: APPLIED, strict items clean

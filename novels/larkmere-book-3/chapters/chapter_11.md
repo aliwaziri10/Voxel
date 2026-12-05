@@ -16,7 +16,7 @@ It lay there in one piece, black and enormous, the oak her father had chosen and
 
 The heel was as she had known it would be. She drove the awl in at the after end and it sank to the handle with no more resistance than a thumb through bread. Brown crumb clung to the point. She tried again a hand further forward and the wood held, and a hand beyond that it held better. She sat back on her heels with the awl in her fist.
 
-She had expected to feel differently. She had imagined this morning more than once, and in every version the keel lifted out and she was lighter for it, the way a boat rises when you take the ballast off. She was not lighter. A heavy weight of timber lay on the floor of her father's shed, and her work now began and not ended.
+She had expected to feel differently. She had imagined this morning more than once, and in every version the keel lifted out and she was lighter for it, the way a boat rises when you take the ballast off. She was not lighter. A heavy weight of timber lay on the floor of her father's shed, and her work, far from ending, had only now begun.
 
 The shock of the drop had opened the scarf joint a finger's width at the lower face.
 

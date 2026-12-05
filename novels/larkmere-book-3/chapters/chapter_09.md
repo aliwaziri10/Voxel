@@ -50,7 +50,7 @@ While the wax cooled a neighbor stopped on the path above the shingle with a bas
 
 Ewan did not look round. He went on rolling wax between his palms.
 
-The woman watched through the whole length of an oar. Her eyes traveled from the clean bead on the starboard side to the caulking iron, rested on the burnt ash of its handle, and came at last to Bryony's face.
+The woman watched far longer than a passing glance needed. Her eyes traveled from the clean bead on the starboard side to the caulking iron, rested on the burnt ash of its handle, and came at last to Bryony's face.
 
 "That's the Fairlie iron," she said.
 

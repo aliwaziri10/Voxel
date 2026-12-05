@@ -1,0 +1,6 @@
+patch: ch11_fix.md
+time: 2026-12-05 18:08 IST
+chapter: 11  blob now: 33c8f88a  blob expected: 33c8f88
+words: 2440 to 2442
+blob after: e9b79b180cd5372e6a657cb6360c669226c103ab
+STATUS: APPLIED, strict items clean
