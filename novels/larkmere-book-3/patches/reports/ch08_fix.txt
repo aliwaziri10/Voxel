@@ -1,0 +1,6 @@
+patch: ch08_fix.md
+time: 2026-12-05 17:49 IST
+chapter: 8  blob now: 8940d885  blob expected: 8940d88
+words: 2332 to 2335
+blob after: bb8226941233ef57a17dce8ff7dab4f078e6b572
+STATUS: APPLIED, strict items clean

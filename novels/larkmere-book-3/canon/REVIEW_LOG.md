@@ -45,6 +45,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.11 EXPANDED 2026-12-05 17:35 IST (patch ch11_b.md): 2243 to 2440 words; she measures the scarf by hand and sees the scale of the job; checker strict items clean; blob 33c8f88a.
 - ch.3 EXPANDED 2026-12-05 17:38 IST (patch ch03_fix.md): 2462 to 2401 words; she entered the hull and met the plane marks twice; merged into one; checker strict items clean; blob 4642f233.
 - ch.4 EXPANDED 2026-12-05 17:39 IST (patch ch04_fix.md): 2336 to 2334 words; Ewan carried two blocks and Tobiah a third, but the text later treats the basket block as the second; checker strict items clean; blob efb18e87.
+- ch.8 EXPANDED 2026-12-05 17:49 IST (patch ch08_fix.md): 2332 to 2335 words; Ottoline takes the veil away, so he cannot put it down later; fix the timing of the glance back; checker strict items clean; blob bb822694.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.
