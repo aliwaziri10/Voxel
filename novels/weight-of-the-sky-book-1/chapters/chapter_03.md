@@ -2,7 +2,7 @@
 
 The sack hit the paving and burst.
 
-I had not known it could. It was good canvas with the Winding House seal on it, and it split along one seam like a dropped melon, and a hundredweight of river sand went out across the Proving Court in a long brown fan. Some of it landed on Lowell's shoe. He looked down at it, and then up at me, and neither of us said anything, because there was nothing to say that the sand had not already said.
+I had not known it could. It was good canvas with the Winding House seal on it, and it split along one seam like a dropped melon, and a good deal of river sand went out across the Proving Court in a long brown fan. Some of it landed on Lowell's shoe. He looked down at it, and then up at me, and neither of us said anything, because there was nothing to say that the sand had not already said.
 
 My right arm hung at my side. It was shaking. It had held the sack out straight for perhaps a third of the glass, and then it had stopped working, the way a rope stops working when you cut it.
 
@@ -14,9 +14,9 @@ Nothing pressed on me at all. I only held a sack, and then I didn't.
 
 "Failed," said the Witness. She said it without cruelty, which was worse than if she had said it with. Her pen scratched once in the book.
 
-The gallery did not make a sound. I would have preferred a groan. Two rows of people had settled in to see a boy do something and now they all, together, found something else to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
+The gallery did not make a sound. I would have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
 
-Lucan Valcourt did not say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and he looked at the spilled sand, and for a moment he looked, I would swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
+Lucan Valcourt did not say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I would swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
 
 "Mr. Thale," said Lowell. "A word."
 
@@ -32,7 +32,7 @@ He took me to the far end of the court, by the low wall where the bean vines hun
 
 "You were the most stubborn candidate I have seen in thirty years," Lowell said. "I want you to know that I noticed. It is not a Gift, but it is not nothing. If you want a letter to the hauling guild, I will write it tonight."
 
-I wanted to say something that would make it easier for him. I always do. It is my worst habit, worse than the stubbornness, and I had been trained out of nothing.
+I wanted to make it easier for him. I always do. It is my worst habit, worse than the stubbornness, and I have never been cured of it.
 
 "At least my eyebrows are still on," I said.
 
@@ -40,19 +40,37 @@ Lowell's mouth moved a little. "They are very good eyebrows."
 
 Then he turned and went back to the Stone, because there were ten more names on the list, and I stood by the wall and looked at the drop for as long as I could stand it, which was not long.
 
-There is a cage that runs up from Terrace One for those who have finished. It is the plain one, with benches. I rode it alone. Behind me the bell rang for the next candidate, a girl named in a voice I did not catch, and I didn't turn around to see.
+There is a cage that runs up from Terrace One for those who have finished. It is the plain one, with benches. I rode it alone. Behind me the bell rang for the next candidate, a girl whose name I did not catch, and I didn't turn around to see.
 
 The cage climbed. The wall slid down past the open side in browns and greys. The air thinned out until my shoulders came up again, an inch, and I realized I had been carrying them low the whole time. I breathed in. It tasted like rain that had not arrived.
 
 Somewhere around the halfway point I started thinking about my mother.
 
-I did not decide to. It came up the way a bad smell comes up a stair. Isaura Thale. She had been gone since I was five. She had gone out on a night when the wind was rising, toward the Crown, with a pack and a measuring cord and no word to anyone, and she had not come back. People said all kinds of things. People always do. I had a brown coat in my head, and I had a voice that said my name, and I had a tune I could not name, and that was all of her I had.
+I did not decide to. It came up the way a bad smell comes up a stair. Isaura Thale. She had been gone since I was five. She had gone out on a night when the wind was rising, toward the Crown, with a pack and a measuring cord and no word to anyone, and she had not come back. People said all kinds of things. People always do. I had a green scarf in my head, and a voice that said my name, and a tune I could not name, and that was all of her I had.
 
-She would have said something now. She would have known what to say. She would have said:
+She would have said the right thing now. She would have known what it was. She would have said:
 
 I stopped. I took the thought by the scruff and set it down, the way you set down a cat that is about to get at the fish, and I did not let myself finish it. It had been getting at the fish for ten years.
 
 The cage lurched, and the cage hand, who had not looked at me once, said "Rim," and opened the gate.
+
+The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I would have gone straight past the notice board if I had not seen the clerk.
+
+It was the same clerk, the one with the paste pot. He was standing on a box in front of the board with a brush in his hand, slapping paste over yesterday's list so that he could stick up a fresh sheet. I could see my own name going under the paste, THALE, EMRYS, and the two words after it, and the red line beneath them, one stroke, torn through the paper.
+
+"Wait," I said.
+
+He looked down. He had a tired, honest, ink-stained face, and he plainly did not want to be spoken to by me.
+
+"The red line," I said. "Under my name. Did you draw it?"
+
+"Red?" He peered at it. "I don't own red. It's twice the price of black." He squinted harder. "I'd have remembered that. I put that list up myself, and it was black when I left it."
+
+"Then who?"
+
+"Not me," said the clerk, in the voice of a man who has been blamed for enough in his life. He laid the brush across the line, and the paste came down over it, and it was gone.
+
+I stood there looking at the blank wet paper longer than I should have. It was an odd thing to mind. I had spent a day dreading that line. Now that it was covered up, I minded that too.
 
 Cindra was waiting.
 
@@ -74,7 +92,21 @@ I took it.
 
 We pushed. The load was heavy. I took it on my legs.
 
-We were halfway across the yard when I heard the running. It was the particular sound of Fitch Pennywhistle running, which is the sound of a wardrobe going downstairs, and I turned my head to see him coming through the crowd with Linnea behind him, keeping pace by walking very fast and looking furious about it. They stopped a pace away. Fitch's chest was going like a bellows.
+For a while neither of us spoke, and the cart creaked, and the wheel house groaned behind us. Then Cindra said, to the road ahead of her, "Your father did the long route eleven years. Said it was the only honest way to see a city."
+
+"Did he hate it?"
+
+"Every morning. Whistled the whole way." She shifted her grip. "His coat's in the chest under my bed. The brown one. Smells of camphor. It'll fit you by autumn."
+
+I nearly let go of the handle. It was the coat. It was the coat I had been carrying in my head for twelve years, not knowing whose it was, and she had said it as casually as the price of lamp oil.
+
+"Mind the cobbles," said Cindra, and I minded them.
+
+We were halfway across the yard when I heard the running. It was the sound of Fitch Pennywhistle running, which is the sound of a wardrobe going downstairs, and I turned my head to see him coming through the crowd with Linnea behind him, keeping pace by walking very fast and looking furious about it. They stopped a pace away. Fitch's chest was going like a bellows.
+
+"They were still cutting names off the sheet," he panted. "I said I'd come back for my papers. I said it was an emergency. Linnea said I should say it was a medical matter."
+
+"It is," said Linnea. "You nearly died of running."
 
 He had his right hand pushed deep into his left sleeve, up to the elbow. I knew exactly why. There was a Loam Band on that wrist, and it had been on that wrist for about an hour, and he was hiding it from me.
 
