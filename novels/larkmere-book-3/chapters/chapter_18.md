@@ -8,14 +8,31 @@ Over the Far Shore the cloud that had stayed away all day had stopped staying. I
 
 He saw to the house next. He barred the shutters, banked the stove and told the kitchen that nobody was to put a nose out of doors until it had blown through.
 "The roofs are strapped," said Tobiah, already feeling for his boots.
+
 "Then they don't want you."
+
 "And who's to go if one lifts?"
+
 "I am. You'll stop with your aunt." The boy's ears warmed. He kicked the boot under the bench, not very far under, and sat where he could reach it.
+
 Ottoline had not been asked to stay in and did not trouble to answer. She heaved herself out of her chair by stages, took his coat from the peg and held it open. It was the coat that had been handed back to him at noon with the collar turned out and no word spoken about it. She held it as high as her back allowed, which was not high, so that he had to stoop and be dressed like a child. Then she lifted the taper from its hook and shut his fingers round it.
+
 "You'll be wanting that."
+
 "I'm going to look at a roof."
+
 "Then look at it by a good light." Her knotted hand stayed on his a moment longer than the taper needed. "And don't climb back up here in the thick of it to tell me you're alive. I shan't sit up."
+
 She drew her chair round to face the window before he had the latch lifted. He took the orchard way down, because the lantern would not light itself.
+
+
+
+
+
+
+
+
+
 
 On the shingle the wind laid the flame flat along the wick before he reached the wall. He turned his back to the lake, shut his coat round the taper and tried again, and again. The fourth try caught. He cupped the flame to the little iron door, worked it inside and shut the catch with a thumb that shook, and the green panel lit thin and steady behind its glass. Then the wind found the lantern, and it began to swing on its hook. The green light slid out across the stones and in again, out and in, the way a forager swings before a hive it has lost.
 

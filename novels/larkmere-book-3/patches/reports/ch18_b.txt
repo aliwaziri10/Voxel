@@ -1,0 +1,8 @@
+patch: ch18_b.md
+time: 2026-12-06 01:11 IST
+chapter: 18  blob now: aa713c7c  blob expected: aa713c7
+words: 2484 to 2484
+WARNING: new text repeats 5-word runs already in the chapter: ['a child then she lifted', 'a good light her knotted', 'a moment longer than the', 'a nose out of doors']
+WARNING: capitalized words not on the cast or place list: ['He', 'Her', 'She', 'The']
+blob after: 5f42ab8eab0812f96e5ab0d1a81fb615ed9c0bdf
+STATUS: APPLIED, strict items clean
