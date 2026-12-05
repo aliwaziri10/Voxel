@@ -1,0 +1,8 @@
+patch: ch21_b.md
+time: 2026-12-06 01:23 IST
+chapter: 21  blob now: 4b41d9d2  blob expected: 4b41d9d
+words: 2312 to 2315
+WARNING: new text repeats 5-word runs already in the chapter: ['quiet on the shingle that', 'the quiet on the shingle']
+STATUS: FAILED, chapter untouched
+  the specific: 0 to 1
+  banned words: kind 0 to 1

@@ -44,7 +44,7 @@ They went down together, with the pack riding on his back and neither willing to
 
 "How far on is she," he said, at the first bend, "in days."
 
-It was the old question. He had put it to her on the slip every evening, and he would not take a feeling for an answer, nor a hope. She counted it off against her stride. The ribs were fair and wanted nothing. The strakes were home to the fifth on both sides. There was the heel, where the old keel had gone soft along a forearm's length and she had cut back to sound wood and scarfed in new.
+It was the old question. He had put it to her on the slip every evening, and he would not take a feeling for an answer, nor a hope. She counted it off against her stride. The ribs were fair and wanted nothing. The strakes were home to the fifth on both sides. There was the heel, where the old keel had gone soft along a forearm's length and the new keel lay out on its trestles, waiting for its scarf to close.
 
 "What slope on your scarf?"
 

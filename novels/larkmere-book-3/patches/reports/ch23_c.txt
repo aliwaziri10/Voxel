@@ -1,0 +1,6 @@
+patch: ch23_c.md
+time: 2026-12-06 01:23 IST
+chapter: 23  blob now: 74bf441c  blob expected: 74bf441
+words: 2424 to 2427
+blob after: 9659d25b0e5d3bbeeb5baf815930da3b0bdfd47d
+STATUS: APPLIED, strict items clean

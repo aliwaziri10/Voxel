@@ -1,0 +1,7 @@
+patch: ch22_c.md
+time: 2026-12-06 01:23 IST
+chapter: 22  blob now: 720ef67a  blob expected: 720ef67
+words: 2297 to 2302
+WARNING: new text repeats 5-word runs already in the chapter: ['see whether it would be', 'to see whether it would', 'whether it would be wanted']
+blob after: 1bada05bdeb39cb1e4a92b7dd0fe11d1b20d3435
+STATUS: APPLIED, strict items clean
