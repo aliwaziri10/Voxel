@@ -1,0 +1,22 @@
+chapter: 12
+blob: 6c78612
+note: Tobiah in the kitchen, the Honey House door, the orchard and the limes, a moment in the loft
+---
+@before: The grass was wet to the knee.
+The kitchen was not empty. He had come down the stairs in his stockings with his boots in his hand, avoiding the two treads that talked, and he was halfway across the flags before the red eye of the stove showed him the shape at the table. Tobiah sat with a blanket round his shoulders and a cold cup in front of him. He had not lit a candle. By the look of his hair he had been to bed and given it up.
+
+Ewan stopped. A man crossing his own kitchen at that hour with his boots in his fist has very few things he can claim to be doing, and the boy was old enough to count them. The window beside the table looked straight down the slope. The green point sat in the middle of the lowest pane, with the yellow one over it.
+
+Tobiah turned his head to the window, and from the window to the boots.
+
+He offered no remark. He did not whistle, for he had told no lie. His jaw worked once. Ewan waited for the flat voice and the word about people who went off without troubling to write, and held himself ready to take it, since it had been earned by somebody and he was standing nearest. It did not come. The boy pushed back his chair, took the little brass lamp from the shelf, lit a spill at the stove and set the flame to the wick. He trimmed it low with great attention. Then he carried it to the sill beside the yard door, where a person coming home across the grass would see it from the second row of apples, and went upstairs with the blanket trailing, and shut his door.
+
+Ewan stood looking at the lamp until his feet were cold through the wool. He sat on the step to pull on his boots, and the laces took him far longer than laces should.
+
+The Honey House stood across the yard, and the path ran by its door. The door had swung open a hand's breadth on its old hinge. He put out his fingers to close it, and the smell reached him, wax and cold stone and old summers. Inside it was perfectly black. He could have walked it blind. He knew how many steps would bring him to the long board, and where the rows began, and how high a man had to raise his eyes to find the top shelf. He did not raise them. He fixed them on the latch, an ordinary iron latch with a spot of rust on the thumb plate, and gave it the whole of his attention while he drew the door to. It clicked. He tried it twice to be sure that it had caught, and the second time his knuckles were not quite steady.
+
+@after: The grass was wet to the knee.
+At the foot of the third row he stopped under a low bough and looked across the water. The Far Shore was only a thicker darkness lying along the lake, without a trunk or a wall to be made out in it. His hives sat over there in a line, each with its cluster loosening now, the queens laying, the first foragers asleep and stiff with the day's blossom. He placed them one by one from the hut end, as another man might say over the names of his household. Above them the lime wood stood in its young leaf. There were no buds a man could count yet, nothing to smell, no promise of a day. The limes would open when it suited them, and then there would be a week or two of roaring, and then the leaves would be only leaves again, and anything that was to be carried across would have to be carried before that. He had always liked them for it. Tonight it seemed to him a hard way for a tree to behave. He ducked the bough, got a shower of cold petals down his neck for his trouble, and went on down.
+
+@after: Her hair smelled of pitch and lake water
+By and by her free hand moved. It crept up the front of his coat, feeling its way over the damp petals still stuck there, and found the edge of the cloth, and shut. She did not draw him closer. There was no closer to be had. She only held the fold of wool in her fist as a person holds a branch on a steep bank, hard at first and then merely so as not to lose it. He looked down as far as his chin allowed and saw the old white scar stretched across her knuckles, and the black of the day's pitch round her nails, and a fresh split in the side of her thumb that nobody had tended. He wanted very much to take that thumb and put wax on it. His hand stirred on her back with the wish. He made it stay where it was, spread and warm and doing nothing, for a hive that has just let a keeper in will not bear to be tidied. Her fist tightened once, as though she had felt the wish pass, and he held his breath until it eased.
