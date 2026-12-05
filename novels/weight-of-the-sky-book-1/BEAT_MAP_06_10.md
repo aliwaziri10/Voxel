@@ -1,6 +1,6 @@
 # Beat Map, chapters 6 to 10: The Boy Who Would Not Sink
 
-DRAFT. beat_map_approved is not set. Continues BEAT_MAP.md. Dates follow CALENDAR.md and are written by season on the page.
+APPROVED under Zia's free hand, 2026-12-06 (beat_map_approved is SET, see STATUS.md). Continues BEAT_MAP.md. Dates follow CALENDAR.md and are written by season on the page.
 
 ## Chapter 6: No Band
 - Date: March 4.
