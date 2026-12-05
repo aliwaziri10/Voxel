@@ -1,0 +1,8 @@
+patch: ch07_b.md
+time: 2026-12-05 17:13 IST
+chapter: 7  blob now: 6592e81f  blob expected: 6592e81
+words: 2382 to 2384
+WARNING: new text repeats 5-word runs already in the chapter: ['a man who never spilled', 'had said those words at', 'her thumbnail into the seam', 'into the seam of her']
+WARNING: capitalized words not on the cast or place list: ['She']
+blob after: 1098e2b65a9ceda7c7747228184f5a29bbd60be6
+STATUS: APPLIED, strict items clean
