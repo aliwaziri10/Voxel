@@ -38,10 +38,11 @@ Decision: 8 books in two arcs of four.
 ## Critical review of the first plan (what was wrong, fixed 2026-12-05)
 1. The first design was a rope-and-knot system with a harbor world. A full-repo search (807 text files) showed it collides with Kindling Line, which already uses a ropewalk, bowline, tether and rope craft. The names Jory, Nessa, Rook, Vell, Marek, Odalys, Dunstan, Kettering and Keel are also in use in existing books. The design was dropped and rebuilt as depth and pressure.
 2. GitHub code search returned nothing even for a known word, so it cannot be trusted for name checks. The audit was done by downloading the repo and searching every file. Rerun it before locking any new name.
-3. Three rules a 13-year-old must be able to follow in one minute: see CANON_LOCK.md, "The rules in one minute". If a rule cannot fit there, cut it.
+3. Seven rules a 13-year-old must be able to say back in one minute: see CANON_LOCK.md, "The rules in one minute". If a rule cannot fit there, cut it. (Fixed 2026-12-06: this line said "three" while the list has seven.)
 4. Percy Jackson and Harry Potter share a missing-parent mystery. That is a genre convention. Avoid copying their specifics: no scar, no prophecy, no demigod parent, no sorting.
 5. Risk: eight books is about 320 chapters. The free-tier writer needs weeks per book (FACTORY_HANDOFF.md, honest limits). Nothing here has been run on the real writer.
 6. Open: Kindle Unlimited or wide must be decided before any chapter is posted free anywhere.
+7. Third review (2026-12-06): all five canon files were read together and the gaps were closed. See STATUS.md for the list of changes, which Zia must approve.
 
 ## Marketing rules
 - Comparison titles are progression fantasy. Never the word YA, never "school".
