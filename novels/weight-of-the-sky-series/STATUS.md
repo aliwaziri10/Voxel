@@ -1,6 +1,6 @@
 # Status: The Unsinking (folder: weight-of-the-sky-series)
 
-Updated 2026-12-06.
+Updated 2026-12-06. Read CANON_GUARD.md first.
 
 ## Names
 - Series title: The Unsinking. Two web searches showed no book series by that exact name; Amazon, trademarks and a repo-wide search are not checked.
@@ -13,6 +13,7 @@ Updated 2026-12-06.
 - 2026-12-05: canon drafted, name audit, second review.
 - 2026-12-06: third review; Rite order and Thin shelter fixes.
 - 2026-12-06: retitled; Book 1 retake and midpoint wording fixed; Trials and Ballast marks added.
+- 2026-12-06: canon guard added; Book 1 beat map draft, chapters 1 to 5.
 
 ## Gates
 - genre_contract_approved: SET (Zia, 2026-12-06).
@@ -21,9 +22,10 @@ Updated 2026-12-06.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Build book_config.json, VOICE_GUIDE.md, canon lock additions, HANDOFF.md and the Book 1 beat map in `novels/weight-of-the-sky-book-1/`, following `novels/BEAT_MAP_PROTOCOL.md` (name check against every Voxel novel, calendar with a date per chapter, 15 to 20 lines per chapter).
-2. Zia reviews the beat map before any chapter.
-3. Check the unchecked name items above.
+1. Zia reviews beat map chapters 1 to 5 in `novels/weight-of-the-sky-book-1/BEAT_MAP.md`.
+2. Map chapters 6 to 40, then add book_config.json, VOICE_GUIDE.md and HANDOFF.md.
+3. Zia sets beat_map_approved. Chapters follow, 5 at a time.
+4. Check the unchecked name items above.
 
 ## Not verified
 Nothing in this folder has been run through the writer.
