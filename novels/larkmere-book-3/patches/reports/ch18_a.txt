@@ -1,0 +1,8 @@
+patch: ch18_a.md
+time: 2026-12-06 01:09 IST
+chapter: 18  blob now: 4f049d57  blob expected: 4f049d5
+words: 2287 to 2484
+WARNING: new text repeats 5-word runs already in the chapter: ['and no word spoken about', 'at noon with the collar', 'because the lantern would not', 'collar turned out and no']
+WARNING: capitalized words not on the cast or place list: ['Her', 'She', 'The']
+blob after: aa713c7c5acd4364f35e0738b61d59589471d183
+STATUS: APPLIED, strict items clean

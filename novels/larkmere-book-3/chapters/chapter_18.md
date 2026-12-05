@@ -6,7 +6,16 @@ He was strapping the last roof on the terrace when the note changed. All afterno
 
 Over the Far Shore the cloud that had stayed away all day had stopped staying. It had turned the yellow-grey of old comb, and under it the lake was white at the edges. The orchard shivered from the crowns down. Blossom lifted off the boughs in sheets, and none of it fell.
 
-The house behind him had its shutters barred and its stove banked. He had seen to that first. Then he put on his coat, which she had handed back at noon with the collar turned out and no word spoken about it, and lifted the taper from its hook and took the orchard way down, because the lantern would not light itself.
+He saw to the house next. He barred the shutters, banked the stove and told the kitchen that nobody was to put a nose out of doors until it had blown through.
+"The roofs are strapped," said Tobiah, already feeling for his boots.
+"Then they don't want you."
+"And who's to go if one lifts?"
+"I am. You'll stop with your aunt." The boy's ears warmed. He kicked the boot under the bench, not very far under, and sat where he could reach it.
+Ottoline had not been asked to stay in and did not trouble to answer. She heaved herself out of her chair by stages, took his coat from the peg and held it open. It was the coat that had been handed back to him at noon with the collar turned out and no word spoken about it. She held it as high as her back allowed, which was not high, so that he had to stoop and be dressed like a child. Then she lifted the taper from its hook and shut his fingers round it.
+"You'll be wanting that."
+"I'm going to look at a roof."
+"Then look at it by a good light." Her knotted hand stayed on his a moment longer than the taper needed. "And don't climb back up here in the thick of it to tell me you're alive. I shan't sit up."
+She drew her chair round to face the window before he had the latch lifted. He took the orchard way down, because the lantern would not light itself.
 
 On the shingle the wind laid the flame flat along the wick before he reached the wall. He turned his back to the lake, shut his coat round the taper and tried again, and again. The fourth try caught. He cupped the flame to the little iron door, worked it inside and shut the catch with a thumb that shook, and the green panel lit thin and steady behind its glass. Then the wind found the lantern, and it began to swing on its hook. The green light slid out across the stones and in again, out and in, the way a forager swings before a hive it has lost.
 
@@ -108,7 +117,7 @@ He noticed the breathing a while after it had begun. Hers drew as his drew. He t
 
 "Mostly."
 
-She breathed out through her nose, which in her was a laugh, and the blanket stirred. Thunder rolled again, further off, and she did not flinch at it, and neither did he. The lake had a roar of its own that ran on under the rain and the thunder, a sound with no gaps in it. He thought of the hives on the terrace under their stones, every colony on the terrace clustered round its stores with the whole winter's patience in it, and found that the thought had steadied his hands. In the firelight he saw that her hands, in her lap under the wool, had stopped holding on to each other.
+She breathed out through her nose, which in her was a laugh, and the blanket stirred. Thunder rolled again, further off, and she did not flinch at it, and neither did he. The lake had a roar of its own that ran on under the rain and the thunder, a sound with no gaps in it. He thought of the hives on the terrace under their stones, every one of them clustered round its stores with the whole winter's patience in it, and found that the thought had steadied his hands. In the firelight he saw that her hands, in her lap under the wool, had stopped holding on to each other.
 
 When the wind fell for a moment he thought of the tarred line in the wedge box behind his head, and let the thought go by like a bee that has not decided. She mentioned nothing. Neither of them spoke of morning again.
 
