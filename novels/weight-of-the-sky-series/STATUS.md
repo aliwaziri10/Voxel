@@ -1,9 +1,9 @@
 # Status: The Weight of the Sky
 
-Updated 2026-12-05.
+Updated 2026-12-06.
 
 ## Pen name
-Roman Draymore (chosen by Claude from Zia's shortlist of 10, 2026-12-05; Zia may overrule). Details and audit in PEN_NAME_SHORTLIST.md. KDP author page, domain and social handles are not checked yet.
+Garrett Ridley (chosen by Zia, 2026-12-06). It replaces Roman Draymore, which Claude had picked from Zia's shortlist of 10 on 2026-12-05. Details and audit in PEN_NAME_SHORTLIST.md. KDP author page, domain and social handles are not checked yet.
 
 ## Series length decision (Zia asked 8 or 4, 2026-12-05)
 Decision: the plan stays at 8 books in two arcs, but only Arc One (Books 1 to 4) is committed. Arc Two (Books 5 to 8) is written only after Zia sees how Books 1 to 4 read and sell.
@@ -18,6 +18,7 @@ Not known: no sales data says 8 beats 4. Book 4 is a finished ending, so nothing
 - Name audit run 2026-12-05 on a download of the whole Voxel repo (807 text files). No name clash for any name in CANON_LOCK.md.
 - First design (rope and knots) discarded after the audit found it overlaps Kindling Line.
 - Operating mantra added at `OPERATING_MANTRA.md` and linked from `START_HERE.md` (Zia, 2026-12-05).
+- Pen name chosen by Zia, 2026-12-06: Garrett Ridley. Audit in PEN_NAME_SHORTLIST.md.
 
 ## Second review, 2026-12-05 (corrections made)
 1. Tier 7 renamed Obsidian to Flint: Kindling Line already has an "Obsidian Terrace".
@@ -34,8 +35,8 @@ Not known: no sales data says 8 beats 4. Book 4 is a finished ending, so nothing
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Zia approves or corrects the canon (and confirms or overrules the pen name).
-2. Check the KDP author page, domain and social handles for the pen name.
+1. Zia approves or corrects the canon. The pen name is settled.
+2. Check the KDP author page, domain and social handles for Garrett Ridley.
 3. Build book_config.json, VOICE_GUIDE.md and the Book 1 beat map for `novels/weight-of-the-sky-book-1/`, using `novels/BEAT_MAP_PROTOCOL.md`.
 4. Review the beat map before any chapter.
 
