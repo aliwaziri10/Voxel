@@ -1,0 +1,7 @@
+patch: ch04_expand.md
+time: 2026-12-05 14:59 IST
+chapter: 4  blob now: 2781bf86  blob expected: 2781bf86
+words: 1825 to 2336
+WARNING: capitalized words not on the cast or place list: ["Ewan's", "I'll"]
+blob after: 6175887534d43035be0b468795ca26ec39422012
+STATUS: APPLIED, strict items clean

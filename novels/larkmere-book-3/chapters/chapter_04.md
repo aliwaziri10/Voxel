@@ -14,7 +14,19 @@ He had decided on politeness. He had settled it in the dark, as a cluster settle
 
 Ewan walked on. A boy of seventeen who whistled when he lied could still read a man's back.
 
+"She'll want to know where you were," Tobiah said after a while, to the hedge.
+
+"She hasn't asked."
+
+"She will."
+
+"Then I'll say I was carrying wax."
+
+Tobiah snorted, a short unwilling sound, and shifted the block to his other arm. For the length of three ruts he walked at Ewan's shoulder instead of behind it, and then remembered himself and dropped back.
+
 At the bend the lane opened on Larkmere Water, and the Far Shore lay across it with the lime wood grey on its slope. His far hives sat under those bare branches, wrapped against the cold, and the hut beside them. The limes would open when the sun and the wet agreed. He had known them early and he had known them late, and no year had once consulted him. When the flow arrived the supers filled faster than one man could carry them, and the comb was cut that week, and whatever he was on the day of the cutting passed into the jar and up the Rise to the neighbors' tables. Then the crates had to cross the water, and one boat on Larkmere Water was broad enough to carry them, and she stood in the Net Sheds on her cradle with her heel gone soft.
+
+The buds on the nearest limes were still shut, small hard knots the pale color of an unripe apple, and he looked at them as he did every year, though he had never once got a number out of them. Hives could be read. Limes could only be waited for. A man who kept bees learned early to stand beside the thing he wanted and be no use to it, and he had been good at that too.
 
 The lantern hung on the seaward wall, its one green pane clouded with soot. It wanted wiping before dusk. He took his eyes off it and put them on the door.
 
@@ -56,7 +68,11 @@ She crossed to the bench, took the nearest block and pressed her thumbnail into 
 
 It was only wax. It kept nothing of the hand that had cast it. He had always counted that a mercy in the trade, and he counted it again now, watching her thumb.
 
+She breathed it in once more, and for an instant her face did a thing he could not read, a flinch at the corner of the mouth, as if the smell had reminded her of a taste. Then it was gone. She laid the curl on the bench with great care, as if it might spill.
+
 "I've hives to see to," Tobiah said, and whistled two notes through his teeth. He had never learned to lie with his mouth shut. He crossed the sill into the thin light with his shoulders set, and nobody stopped him.
+
+Through the open door Ewan watched him go up the lane, stiff in the back, hands empty. At the bend he stopped, without turning, as a forager checks at the lip of the hive before she trusts the air. He stood there long enough for the sleet to come across the hedge and spot his coat. Then he whistled one note through his teeth, short and cross, and went on toward the Rise, and Ewan found that he had been standing very still.
 
 Bryony watched the open door.
 
@@ -114,6 +130,8 @@ Out past the water doors the rotten ice at the lake's edge ground against the sh
 
 He let go. His hands were slow to learn it.
 
+The shed was quiet after the wedges, quieter than a shed should be. He tilted his head as he did over a hive in winter, to hear what the cold had left alive, and heard the lake knocking at the water doors, and the props taking the weight with a small dry tick, and under both a long hollow note from the opened side of the hull, the sound of a thing that has held its breath for a very long time and has been asked, without warning, to let it out.
+
 She crouched at the opening and put her thumb to the frame ends behind where the plank had been. The wood there was black at the feet. Her mouth pressed flat.
 
 "It's gone further than the keel," she said.
@@ -128,7 +146,11 @@ He did not move. He had no other plan.
 
 "It'll do," she said, and went down on one knee with his hive tool and scraped the black from the frame feet in long clean pulls. It was made for lifting propolis from a hive lid. It lifted the dead wood out of the Heron as well.
 
+She held it by the neck with her forefinger laid along the blade, which was the right hold for propolis and the wrong one for rotten oak, and she used it so anyway, and it did the work. He had seen that hold on every hive lid in the yard. He had not seen it in seven springs, and the hand that had it was the same hand, and the sight went through him as the first warm day goes through a cold colony, and every cell of him loosened a little.
+
 He stood with his hands still holding the shape of the bar. The basket still hung from his shoulders with a second block in it, and his arms had nothing to do. He set the basket on the bench.
+
+He laid his palm on the second block where it sat in the basket. It had kept the warmth of his back all down the lane, and it was the only warm thing in the shed that was his to touch. He took the palm away again.
 
 "The limes will open," he said. "Not on any date. When the weather says. The crates have to cross the water, and the Heron is the only boat that can carry them."
 
