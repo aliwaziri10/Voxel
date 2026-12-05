@@ -1,0 +1,8 @@
+patch: ch12_b.md
+time: 2026-12-05 18:11 IST
+chapter: 12  blob now: 6c786120  blob expected: 6c78612
+words: 1461 to 2329
+WARNING: habit word in new text: 'flat' x1
+WARNING: habit word in new text: 'green' x1
+blob after: 4e38a0811feb77af634af93e99c12b50bcf69c71
+STATUS: APPLIED, strict items clean
