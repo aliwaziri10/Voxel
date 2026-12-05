@@ -51,6 +51,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.12 EXPANDED 2026-12-05 18:11 IST (patch ch12_b.md): 1461 to 2329 words; Tobiah in the kitchen, the Honey House door, the orchard and the limes, a moment in the loft; checker strict items clean; blob 4e38a081.
 - ch.13 EXPANDED 2026-12-06 00:55 IST (patch ch13_a.md): 2145 to 2467 words; she reads the hull along the garboard line; her hand on the board at the door; checker strict items clean; blob 8ef8abd4.
 - ch.16 EXPANDED 2026-12-06 00:57 IST (patch ch16_a.md): 2031 to 2392 words; Ottoline's keys pass on the shingle during the steam; checker strict items clean; blob 506d70e3.
+- ch.17 EXPANDED 2026-12-06 01:08 IST (patch ch17_a.md): 1873 to 2329 words; Tobiah comes in with the plane while the town is in the shed; fix the garbled sentence about the cloud; checker strict items clean; blob 9b7d4d6e.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

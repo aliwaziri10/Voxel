@@ -1,0 +1,9 @@
+patch: ch17_a.md
+time: 2026-12-06 01:08 IST
+chapter: 17  blob now: a3f8af34  blob expected: a3f8af3
+words: 1873 to 2329
+WARNING: habit word in new text: 'did not look' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['along the far shore low', 'and grey the lake under', 'beyond the crowd the cloud', 'far shore low and grey']
+WARNING: capitalized words not on the cast or place list: ['It']
+blob after: 9b7d4d6e93dd6be602d610f1a8d65cbb1e010734
+STATUS: APPLIED, strict items clean

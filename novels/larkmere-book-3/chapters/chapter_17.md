@@ -28,7 +28,7 @@ He tipped his head at the door. "The Sheds were lit all night. The quay will hav
 
 "The quay talks."
 
-She crossed to the landward door and opened it herself. The wind off Larkmere Water pushed in at her ankles with the blossom riding on it. Beyond the crowd the cloud Ewan had predicted would hold off had held off, and it lay along the Far Shore low and grey, the lake under it the color of pewter. The morning stood on the shingle in a crowd: quay folk with their caps off, neighbors from the lanes behind the harbor, and each of them carrying an offering. A kettle, black on the bottom. A loaf in a cloth. Offcuts of ash and elm under a woman's arm like firewood. A coil of tarred line. At the front, a tin of nails.
+She crossed to the landward door and opened it herself. The wind off Larkmere Water pushed in at her ankles with the blossom riding on it. The rain Ewan had said would hold off had held off. Beyond the crowd the cloud lay along the Far Shore low and grey, the lake under it the color of pewter. The morning stood on the shingle in a crowd: quay folk with their caps off, neighbors from the lanes behind the harbor, and each of them carrying an offering. A kettle, black on the bottom. A loaf in a cloth. Offcuts of ash and elm under a woman's arm like firewood. A coil of tarred line. At the front, a tin of nails.
 
 She knew the man holding it. On the quay at ice-out he had voiced what he thought of her, low, and had not troubled to see that the wind failed to carry it, and the wind had carried it. Today he studied his boots. The tin shook once in his hands, and he pushed it at her without a word, and she took it, because her hands knew what to do with a tin before she did.
 
@@ -43,6 +43,22 @@ They filed in over the sill, wiping their boots on a floor of shavings, and stoo
 "Elm splits if you glare at it," Bryony replied. "I'll find a use."
 
 "She will," he told the kettle's steam. "She'll find three."
+
+Tobiah came in by the water doors, where nobody was standing. He had her father's smoothing plane held against his middle, the veil bunched under the other arm, and he was three strides over the sill before he understood what the shed was full of. He stopped dead. Heads turned. The tips of his ears took light like two coals under a bellows, and she saw him measure the distance back to the doors and find that a pair of quay women had already closed it, admiring the steam box.
+
+He did not look at them again. He walked straight across the shavings to her, as stiffly as if he were carrying a full bucket, and held out the plane.
+
+She set the tin down to take it. The iron stood a bare whisker proud of the sole. She turned it to the light from the door and sighted along the edge, and it showed no white line anywhere, which is how a dull place shows. He had turned off the burr. He had even wiped the cheeks. She tried it on the corner of the elm offcut nearest her hand, one short push, and a shaving rose out of the throat so thin that the grain of her thumb showed through it. The woman who owned the elm leaned in to watch it curl.
+
+Tobiah waited. He gazed at the rafters, at the boiler, at the nail man's boots, anywhere that was not the shaving, and he had forgotten to breathe. She could have told him it would do. She could have told him a great deal, with half the harbor standing by to carry it home, and watched him burn to the roots of his hair.
+
+"That's sharp," she said, to the iron, and gave the plane back.
+
+He took it. For a moment he stood turning the brass cap under his thumb, and then his eyes went round the room, over the loaf and the coil of line and all the bareheaded people standing about her father's work as if they had been asked to.
+
+"They didn't bring us anything," he said. "When you'd gone."
+
+It was said low, for her, and it had no whistle before or after it. He did not wait to be answered. He shouldered between the two women at the doors, who made way without being asked, and was off along the shingle with the plane held to his chest. She stood with her empty hand still open. There was no tool in the roll for that. She had thought of the town as shut against her and against nobody else, and had not once pictured a boy at a window on the Rise, watching for a kettle.
 
 She had learned in her father's yard that a dry roof means hands. She had counted two pairs. She studied the faces round the cradle now and counted again. A hull that has had a plank drawn keeps the shape of the gap for a long while, and the water finds it every season. She had reckoned herself pulled out of this shore as clean as that, and the hull closed over. She had not reckoned that the hull would keep her shape.
 
