@@ -1,0 +1,11 @@
+chapter: 5
+blob: ae2187b
+note: she counts the seasoned stock against the Heron's list and finds nothing to spare; her father's planing marks
+---
+@after: She drew a board out by its end
+Ringing was not the same as plenty. She dragged the stage stool to the stack, climbed it, and began to lay the Heron against the oak. The garboards first, both sides, and she chose them by eye and drew each one an inch proud of its neighbors so that it was spoken for. The strake above. The new length for the stem scarf, which wanted a crook in the grain and could not be cut from straight stuff. She found one crook at the back against the wall, only one, with a shake in its outer end that stopped a thumb's length short of where her saw would need to go. Then the frame feet. She went down the stack touching each board and saying its place under her breath, and when she reached the bottom her list ran out on the last sound plank. Beneath it lay nothing but the stickers and a split offcut fit for wedges.
+
+She went through it again from the garboards, hoping to have been careless. She had not been. There was enough for the Heron if no saw wandered, no plank cracked in the steam and no frame hid more rot than the awl had found. One spoiled cut and she would be a board short, with nothing under any roof on this shore to put in its place. She got down off the stool with care, as though the stack might hear her.
+
+@before: She set the plane down in its own outline
+A short end of oak was still clamped to the near leg of the bench, half dressed. She brushed it with her sleeve. The plane had crossed it in long overlapping passes, and every pass carried the thin raised thread the notch left behind. Near the far end the threads bunched and turned aside round a knot. Her father had never forced a knot. He skewed the plane, eased his weight back and came at it from the shoulder, and she could read the whole stoop of him in the curve, the left foot forward, the breath let out. The last pass stopped short. A shaving still stood curled in the mouth of the cut, brittle and brown, and when she touched it it broke. He had meant to come back to it. She laid her thumb along the thread and followed it as far as it went, and her thumb stayed there at the end.
