@@ -1,0 +1,10 @@
+patch: ch12_a.md
+time: 2026-12-05 18:10 IST
+chapter: 12  blob now: 6c786120  blob expected: 6c78612
+words: 1461 to 2331
+WARNING: habit word in new text: 'flat' x1
+WARNING: habit word in new text: 'green' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['as not to lose it', 'he had come down the', 'so as not to lose']
+STATUS: FAILED, chapter untouched
+  banned words: somebody 0 to 1
+  stock phrases: ['etched']
