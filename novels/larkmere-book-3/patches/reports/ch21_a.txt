@@ -1,0 +1,8 @@
+patch: ch21_a.md
+time: 2026-12-06 01:16 IST
+chapter: 21  blob now: 409b4622  blob expected: 409b462
+words: 1571 to 2312
+WARNING: new text repeats 5-word runs already in the chapter: ['at the back of her']
+WARNING: capitalized words not on the cast or place list: ["Bryony's", 'On', 'The']
+blob after: 4b41d9d29e5122c75a816a178b0c892577a63f43
+STATUS: APPLIED, strict items clean

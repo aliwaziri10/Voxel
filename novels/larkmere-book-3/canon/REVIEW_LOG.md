@@ -56,6 +56,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.18 EXPANDED 2026-12-06 01:11 IST (patch ch18_b.md): 2484 to 2484 words; restore paragraph breaks in the new dialogue; checker strict items clean; blob 5f42ab8e.
 - ch.19 EXPANDED 2026-12-06 01:13 IST (patch ch19_a.md): 1888 to 2366 words; the morning after the storm, Ottoline at the gable hole, canvas and nails from the quay; checker strict items clean; blob 425491e0.
 - ch.20 EXPANDED 2026-12-06 01:16 IST (patch ch20_b.md): 1874 to 2441 words; a swarm cell at dawn; a neighbor comes for a jar before the strings are tied; checker strict items clean; blob f57ae331.
+- ch.21 EXPANDED 2026-12-06 01:16 IST (patch ch21_a.md): 1571 to 2312 words; neighbors look at her on the walk back from the water door; Abel's letter after the tasting; checker strict items clean; blob 4b41d9d2.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

@@ -18,6 +18,14 @@ She went out into the glare, bent in the back and upright in everything else, an
 
 Bryony went back to the plank. The jar sat on the bench with its strip turned toward her, and she read it once and then tried not to: clover and hawthorn, and under that, dry, a wind from the south. She had tasted four jars at Ottoline's table, and she knew what a jar could do to a person. Those had been old days. This one had been cut with her in the valley.
 
+First the steam box wanted water, and she was glad of it. She took the two pails out by the water doors and down the shingle, and waded in to the ankles, and filled them where the lake ran clear over the stones.
+
+When she straightened there were people on the strand. A woman sat on an upturned boat with a net across her knees. Two others stood at the pump with their jugs, and the man with the tin was picking over the splinters of his hull, sorting what would burn from what might yet be planed. They all of them looked up. She had had looks on this shore before and knew how to carry them, chin down, eyes on the path, as she would carry a long plank through a narrow door. She hitched the pails and started back.
+
+No word came. That was usual. What was not usual was how long they went on looking. The netting needle had stopped halfway through its loop and stayed there. One of the women at the pump had let her jug fill and run over, and the water was spreading round her shoes, and she did not shift them. Her eyes were on Bryony's face and they were soft, and they slid from her face up the slope to the Rise, where the roof of the Honey House showed above the orchard, and came down again. The other woman opened her mouth, thought better of it, and touched her own breastbone with two fingers, absently, as if she had swallowed a crust.
+
+Bryony walked faster. The pails slopped. She told herself that they had heard about the coast letter, or that she had pitch on her cheek, and she did not put a hand up to find out. The man with the tin straightened as she came abreast of him. He took off his cap. He had not done it for her on the morning of the nails. He held it against his chest while she passed and appeared not to know that he had done it, and she was inside the water doors before he put it on again, having spilled the better part of a pail down her leg.
+
 She worked. The lap came down a shaving at a time, and the shavings curled off the iron and fell, and she ran the spokeshave over the same stretch of it a second time before she saw what she was doing. A strake taken too thin is a strake spoiled. She laid the tool down on the trestle and wiped her hands on her coat and went to the bench.
 
 The knot gave to a thumbnail, as a hitch will if you know which end to ask. She lifted the cloth and filled the spoon and held it level at her mouth for a moment, as she held a feeler over a lap while she waited for the light to tell her. Then she ate it.
@@ -37,6 +45,14 @@ The thought came late, with a cold edge, like a squall line crossing the lake fr
 She tried, briefly, to un-know it, as one tries to un-hear a note. The taste stayed where it was.
 
 "Ottoline," she said to the empty shed, in a voice that could not decide which way to go.
+
+She reached into the roll for the spokeshave's stone and her fingers met paper. Three things lay in the back pocket, and she knew them by the feel: the thin paring with its line of lead, the soft folds of the old woman's letter, and the small hard square, still crisp at the corners, that had come with the post. She had not opened it since the morning the town brought the kettle. She had not needed to. She opened it now, standing, with the taste of clover still at the back of her mouth, and the two would not sit together.
+
+"I am coming up to see the Heron. Do not tidy the yard for me." The black letters stood square on the sheet, every one plumb. "Your bench stands as you left it, oiled."
+
+On the morning it came, that line had pulled at her like a tide. There was a bench with her height built into it, and a rack where nobody moved her planes, and a master who would run his hand down a strake and tell her what was wrong with it and nothing whatever about what was in him. A person could work a lifetime beside that and never be asked for more than a true edge. She had thought it the safest berth in the world. She read the line again and waited for the pull, and it came, honestly, as strong as before. That was what frightened her. The honey had not cancelled it. She wanted the bench. She had also just swallowed a thing that had been burning here all the while she stood at it, and she could not now go back to her planes and suppose that nothing at this end of the road was cold when she was gone.
+
+Abel was coming. He would eat bread at any table that offered it. He would look from the spoon to her to the man on the Rise, for he missed very little that had a grain in it. She folded the sheet on its old creases, and it took two tries to make the corners meet, and slid it behind the others where she need not touch it.
 
 She got up and went back to the plank and stood over it with the spokeshave in her hand for as long as it takes the light to cross a board, and put the tool down again without touching the wood. The light turned long and gold across the shingle. The midges came up off the water in a haze. When she looked round, a thin green light lay across the doorsill, and the lantern on the seaward wall was lit. The taper had made no sound that she heard, and she did not ask who had held it. She had stopped asking about the lantern a good while ago, and the habit had gone the way of her other arguments, a plank at a time.
 
