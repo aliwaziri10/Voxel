@@ -8,13 +8,13 @@ Emrys has no Band. His marker is his Ballast: after each new Altitude he scratch
 ## ARC ONE: THE RIM (Books 1 to 4). A complete story. Series can stop here.
 
 ### Book 1: The Boy Who Would Not Sink
-Spring, age 15. Highmarch. Emrys fails the Rite of Descent a third time and is told he is finished. Fitch passes it the same day (Loam). By chapter 5 a storm on the Rim shows Emrys's weight slipping: a leak he cannot control or use. A Winding House loophole (a candidate with no Band may audit, with one late retake of the Rite if he breaks no rule) lets him enter. Lucan humiliates him; Anselm quietly trains him.
+Spring, age 15. Highmarch. Emrys fails the Rite of Descent a third time and is told he is finished. Fitch passes it the same day (Loam). By chapter 5 a storm on the Rim shows Emrys's weight slipping: a leak he cannot control or use. A Winding House loophole (a candidate with no Band may audit, with one late special sitting of the Rite if he breaks no rule; the loophole overrides the three-try limit) lets him enter. Lucan humiliates him; Anselm quietly trains him.
 - Antagonist: Ferrow's pressure on the Winding House; a ring of smugglers dropping loads into the Well.
 - Midpoint: a child slips off a ledge, Emrys grabs her, and her weight drops to nothing. Something has acted on a living body, which the Pressure Law says no Gift can do. This is his Letting Go.
 - Low point: Linnea is hurt in a collapse he could have prevented.
 - Trial: stop the smugglers' drop on the open ledges using Lightness, wits and Fitch's Loam.
 - Altitude 1 Lightness. Letting Go: he lets go of the ledge and of his promised retake to go after the child.
-- Ending hook: his mother's name is cut into a Crown pillar, freshly scratched.
+- Ending hook: his mother's name is cut into a Crown pillar, freshly scratched. (It was cut two nights earlier on Ferrow's order, to see who climbs to the Crown. Never explained in Book 1; revealed in Book 4.)
 
 ### Book 2: The Winding House
 Autumn, age 15 to 16 (his birthday falls in this book). The school term. Fitch takes the Clay Rite and passes. Emrys learns Draft in the open shaft.
@@ -38,7 +38,7 @@ Autumn, age 16 to 17 (birthday in this book). Highmarch is locked down. Lucan ch
 - Midpoint: Emrys finds a copy of his mother's survey with the Well depth crossed out.
 - Trial: break through the Granite and Slate of the lockdown to reach the Speaker.
 - Altitude 4 Unseat. Letting Go: he lets go of the belief that his mother left him.
-- Reveal R2: Isaura is alive and was taken Below, and the Speaker knows. Ending of Arc One is complete.
+- Reveal R2: Isaura is alive and was taken Below, and the Speaker knows. The fresh name on the pillar in Book 1 was cut on Ferrow's order as bait, and Emrys learns he was watched that night. Ending of Arc One is complete.
 
 ## ARC TWO: THE DEEP AND THE CROWN (Books 5 to 8)
 
@@ -64,8 +64,8 @@ Spring, age 18. Terrace 7 and 8. The party reaches the last Terrace. Deep Ache i
 - Altitude 7 Drop. Letting Go: he drops his plan to rescue his mother alone and trusts the party with the whole secret.
 - Reveal R4: what the Floor is, and that Isaura is held there.
 
-### Book 8: The Weight of the Sky
-Autumn, age 18 to 19 (birthday in this book). The Floor and the Crown.
+### Book 8: The Last Altitude
+Autumn, age 18 to 19 (birthday in this book). The Floor and the Crown. (Retitled 2026-12-06 from The Weight of the Sky.)
 - Antagonist: Harrowgate.
 - Trial: open the lid and face what the choice costs.
 - Altitude 8 Crown. Letting Go: he releases his own power for the final act.

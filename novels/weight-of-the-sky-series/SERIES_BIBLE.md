@@ -1,6 +1,6 @@
 # The Unsinking: Series Bible
 
-Series title: The Unsinking (changed 2026-12-06 from The Weight of the Sky, which other books already use; Zia left the change to Claude). The old title stays as the title of Book 8. The folder name is unchanged.
+Series title: The Unsinking (changed 2026-12-06 from The Weight of the Sky, which other books already use; Zia confirmed the change in chat 2026-12-06). Book 8 is retitled The Last Altitude (Zia gave a free hand, 2026-12-06). The folder name is unchanged.
 
 Third imprint. Pen name: Garrett Ridley (chosen by Zia, 2026-12-06). Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
 
@@ -15,7 +15,7 @@ Progression fantasy with a hard, rule-bound power system, a teenage lead, a trai
 - An academy or quest setting is allowed, but progression must be the central reader promise. Never market an ordinary magic-school novel as progression fantasy.
 - No invented sales projections. Dungeon Crawler Carl is not a typical result.
 - 6 to 8 novels in continuation. The hero gains power over time. Deep, mysterious canon so other profiles can write from it.
-- Target readers are aged 13 to 18, and the books are meant for everyone, in the way Percy Jackson and Harry Potter are read by children, teenagers and adults. No age label on the cover, blurb or marketing.
+- Target readers are aged 10 to 18 (Zia, 2026-12-06), and the books are meant for everyone, in the way Percy Jackson and Harry Potter are read by children, teenagers and adults. No age label on the cover, blurb or marketing. The book must keep the reader on their toes (WRITER_RULES.md, Pace).
 
 ## The series in one sentence
 Everyone in the world grows stronger by going down into the Well. Emrys Thale, fifteen, can only grow by going up.
@@ -44,7 +44,7 @@ Decision: 8 books in two arcs of four.
 ## Critical review of the first plan (fixed 2026-12-05)
 1. The first rope-and-knot design collided with Kindling Line and was dropped.
 2. GitHub code search cannot be trusted for name checks; search a full download of the repo before locking any new name.
-3. Seven rules a 13-year-old must be able to say back in one minute: see CANON_LOCK.md. If a rule cannot fit there, cut it.
+3. Seven rules a 10-year-old must be able to say back in one minute: see CANON_LOCK.md. If a rule cannot fit there, cut it.
 4. Avoid the specifics of Percy Jackson and Harry Potter: no scar, no prophecy, no demigod parent, no sorting.
 5. Risk: eight books is about 320 chapters. The free-tier writer needs weeks per book (FACTORY_HANDOFF.md). Nothing here has been run on the real writer.
 6. Open: Kindle Unlimited or wide must be decided before any chapter is posted free anywhere.

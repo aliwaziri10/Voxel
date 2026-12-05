@@ -1,8 +1,8 @@
-# Canon Lock: The Weight of the Sky
+# Canon Lock: The Unsinking
 
-Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; Rite order and Deep Ache shelter fixed; see STATUS.md).
+Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; Rite order and Deep Ache shelter fixed; see STATUS.md). Fourth review 2026-12-06: Rite defined, Emrys under Deep Ache, Floor line clarified, pillar name explained.
 
-## The rules in one minute (a 13-year-old must be able to say these back)
+## The rules in one minute (a 10-year-old must be able to say these back)
 1. Strength comes from Pressure. Pressure lives in the Well, a giant open pit.
 2. Delvers climb down the Well and pass a Rite on each Terrace. There are eight Terraces.
 3. Each Terrace gives one Gift. Gifts act on ground, stone, metal and tools. They never act on a living body.
@@ -21,12 +21,13 @@ Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. N
 ## Terms (use exactly these)
 - Pressure: the force Delvers draw from depth.
 - Terrace: a tier, 1 to 8. Delver: a person who has passed at least one Rite.
-- Rite: the test for a Terrace. Held at that Terrace's Rite Stone. The first Rite, the Rite of Descent, is held once each spring and a person may try once a year from age 13. The candidate holds a Gift under that Terrace's Pressure for the set time. A Witness one Terrace higher must be present. Terrace 8 needs three Witnesses. Who witnessed the very first Rites is a mystery the Winding House answers with "the Founders did". It is a clue, never explained until Book 6 (CLUE_LEDGER.md).
+- Rite: the test for a Terrace. Held at that Terrace's Rite Stone. The first Rite, the Rite of Descent, is held once each spring and a person may try once a year from age 13. In the Rite of Descent the candidate has no Gift yet: they lay a hand on the Stone, the Terrace's Pressure comes down on them, and they must hold a set load steady for the set time. Passing earns the Gift. At every later Rite the candidate must hold their current Gift in use against that Terrace's Pressure for the set time. A Witness one Terrace higher must be present. Terrace 8 needs three Witnesses. Who witnessed the very first Rites is a mystery the Winding House answers with "the Founders did". It is a clue, never explained until Book 6 (CLUE_LEDGER.md).
 - Gift: the one power a Terrace gives.
 - Reserve: how much Gift a Delver can use in a day. It refills with a night at depth.
 - Crush: using more than the Reserve. The Gift fails and the body aches for three days. A second Crush in the same moon locks the Terrace for a season.
 - Bends: weakness and aching from staying too far above your Terrace. See Debt.
 - Deep Ache (added 2026-12-06): going deeper than your own Terrace is allowed, but the Pressure there is too strong for you. One Terrace deeper than your own costs nothing. For each Terrace beyond that, your Reserve is halved (never below 1 draw a day). After three days at that depth the body aches as after a Crush, until you climb. This is why the Rim cannot follow in Books 5 to 7.
+- Emrys and Deep Ache (added 2026-12-06): Emrys has no Terrace and no Reserve, so for Deep Ache he counts as Terrace 0. The first Terrace of depth costs him nothing. For each Terrace beyond that, his Thinning fades at half the speed (never slower than a quarter). After three days at that depth he aches as after a Crush, until he climbs. Sheltered nights do not count toward the three days.
 - Thin shelter (added 2026-12-06): from Book 5, Emrys can hold his Thin field over his sleeping party. A night spent inside it does not count toward the three days. It does not restore a halved Reserve. Each sheltered night Thins him heavily, so he cannot do it many nights running without a Float. In sealed rock the field shrinks with the rest of Lift.
 - Band: a stone cuff of the Terrace's rock that every Delver wears. This is the on-page tier marker. Emrys wears none.
 - Lift, Altitude, Thinning, Float, Ballast, Letting Go: see below.
@@ -63,7 +64,7 @@ Lift is the opposite of Pressure. It reduces weight. The Pressure Law does not b
 | 8 | Crown | Restore what was buried (Book 8 only) |
 
 Cost: Thinning. Every use of Lift thins Emrys. He stays on the ground with Ballast, a belt of river stones. Too much use and he Floats: he rises and cannot come down until the Thinning fades, from hours to days.
-Limits: Lift works in open air, so it works along the open Well and above ground. Sealed rock and tunnels cut it to a quarter. It never acts below the Floor line (no one knows why).
+Limits: Lift works in open air, so it works along the open Well and above ground. Sealed rock and tunnels cut it to a quarter. It never acts below the Floor line (no one knows why). Something below the Floor may still answer Lift, as a response to it, never as Lift acting there (Book 8). The Floor line is the top of the Floor.
 Advancing: Emrys needs no Rite. An Altitude opens only after Letting Go, when in real danger he releases something he held tight, and it costs him. The Letting Go for each book is in BOOK_ARCS.md. He cannot choose when this happens, and he cannot skip an Altitude.
 Mastery (added 2026-12-06): inside each Altitude he gets better by practice and by Anselm's training: the heaviest thing he can lift, how long he can hold a Float and how fast his Thinning fades all grow through the book. This growth is tracked in the progression ledger (WRITER_RULES.md), never as numbers on the page.
 
@@ -98,3 +99,4 @@ Book 1 is spring. Each book starts about six months after the last: odd books in
 - Isaura Thale was a Surveyor of the Crown, not a Delver.
 - Emrys's father died in a cage fall when Emrys was 3.
 - Sorrel's weather sense is a sense, not a Gift.
+- The name "Isaura" cut fresh into a Crown pillar at the end of Book 1 was cut two nights earlier on Henrik Ferrow's order, to see who climbs to the Crown. It is revealed in Book 4 (BOOK_ARCS.md). Isaura did not cut it.

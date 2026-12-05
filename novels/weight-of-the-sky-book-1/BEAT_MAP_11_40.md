@@ -13,8 +13,8 @@ APPROVED under Zia's free hand, 2026-12-06 ("You have the approval of every chap
 13. Terrace One (Mar 23). First class descent by cage to Loam town: hanging gardens, rope markets, the Rite Stone. Fitch and Linnea pay their nights. Interior: Emrys sees the life he was refused. Hook: the stamped crate's twin sits in a Terrace One store.
 14. Yard Wager (Mar 28). Lucan wagers Emrys cannot cross the shaping field. Emrys wins by reading the ground, not power. Cost: Lucan is humiliated. Hook: Lucan promises to learn what Emrys hides.
 15. The Storeroom (Apr 1). The three trace the stamp to the Winding House stores; the unnamed storekeeper has a burned thumb. The crates hold raw Terrace rock, the stuff Bands are cut from. Hook: the storekeeper sees Linnea's notebook.
-16. Forged Cuffs (Apr 4). In the market a man wears a false Band and nearly dies under a load he cannot bear. This is the smuggling's price. Emrys tells Anselm. Hook: Anselm says report it; reporting means admitting a night out.
-17. The Report (Apr 7). Emrys tells Lowell the truth, including his own breach. Lowell delays punishment until after the retake. Ferrow takes charge of the inquiry and buries it. Hook: retake date posted, April 12.
+16. Forged Cuffs (Apr 4). In the market a man wears a false Band and nearly dies under a load he cannot bear. This is the smuggling's price. A leak lifts Emrys over a market stall just in time to reach the man (no control, no use; only Linnea sees it, and he lands badly). Emrys tells Anselm. Hook: Anselm says report it; reporting means admitting a night out.
+17. The Report (Apr 7). Emrys tells Lowell the truth, including his own breach. Lowell delays punishment until after the retake. Ferrow takes charge of the inquiry and buries it. Hook: the special late sitting is posted for April 12.
 18. The Missing Page (Apr 9). Linnea's notebook page about the leak is torn out. Suspicion splits the three; Fitch is hurt to be doubted. Hook: Lucan has seen the page.
 19. Eve of the Stone (Apr 11). Cindra sews Emrys a lighter shirt and heavier belt. Friends reconcile. Interior: he wants the Band more than he wants to be strange. Hook: Lucan says he will watch the retake and the sky.
 
@@ -45,4 +45,4 @@ APPROVED under Zia's free hand, 2026-12-06 ("You have the approval of every chap
 ## Resolution (38 to 40)
 38. Verdicts (May 12). The storekeeper takes the blame; Ferrow walks clean and smiling. Cindra's license is restored. Emrys is kept as auditor, never to retake the Rite.
 39. Other Direction (May 20). Linnea walks again with a stick. Anselm says there is more than one way to climb and admits he knew a Surveyor. Fitch begins studying for Clay. Lucan nods once, nothing more.
-40. Freshly Cut (May 31). A night climb below the Crown with Linnea, Fitch and Anselm, who stops at the first pillar. Emrys finds his mother's name cut into a pillar, freshly scratched. End on the name.
+40. Freshly Cut (May 31). A night climb below the Crown with Linnea, Fitch and Anselm, who stops at the first pillar. Emrys finds his mother's name cut into a pillar, freshly scratched; fresh stone chips lie on the ground, swept clear on one side, and nobody explains why. End on the name. (Locked: Ferrow had it cut two nights earlier as bait. Not explained in Book 1; see BOOK_ARCS.md, Book 4.)

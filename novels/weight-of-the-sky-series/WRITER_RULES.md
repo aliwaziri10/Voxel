@@ -1,13 +1,22 @@
-# Writer Rules: The Weight of the Sky
+# Writer Rules: The Unsinking
 
-Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it. Revised 2026-12-06 (third review).
+Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it. Revised 2026-12-06 (third review), fourth review 2026-12-06: readers aged 10 to 18, pace rules added.
 
 ## Voice
 - First person, past tense, Emrys narrating. Dry, observant, quick to joke, honest about being scared.
-- Short scenes with a hook at the end of every chapter. Plain words. A 13-year-old must follow every sentence.
+- Short scenes with a hook at the end of every chapter. Plain words. A 10-year-old must follow every sentence, and a 17-year-old must never feel talked down to.
 - No profanity. No slang that dates. No adult content. Violence is never graphic.
 - Friends have separate voices: Linnea precise and sarcastic, Fitch loud and kind, Brannoch gruff and dry.
 - Follow the charter's bans: no em dashes, no padding, and the banned-phrase and hedge-word lists in the charter.
+
+## Pace: keep the reader on their toes (added 2026-12-06)
+- Open every chapter inside a problem or a moment of action. Never open on weather or scenery alone.
+- Something must change in every chapter: a secret learned, a plan broken, a price paid or a friend turned.
+- Never two quiet chapters in a row. After a talking chapter, the next one moves.
+- At least one real laugh in every chapter, and a scare or a reversal at least every three chapters.
+- Raise danger with shorter sentences. Slow down only for the one emotional beat a chapter has earned.
+- Every chapter ends on a hook: a question, a reversal or a new danger. Never end on a summary or a moral.
+- Surprises must be fair. A twist has to trace back to clues already on the page (CLUE_LEDGER.md).
 
 ## The progression ledger (keep one file per book: `LEDGER.md`)
 Update after every chapter. Fields:

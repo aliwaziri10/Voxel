@@ -1,7 +1,6 @@
 # Beat Map: The Boy Who Would Not Sink (The Unsinking, Book 1)
 
-CHAPTERS 1 TO 5: APPROVED AND LOCKED by Zia, 2026-12-06. beat_map_approved for the whole book is not set. No chapter is written yet.
-Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page. Chapters 6 to 10 are in BEAT_MAP_06_10.md.
+CHAPTERS 1 TO 5: APPROVED AND LOCKED by Zia, 2026-12-06. beat_map_approved for the whole book is SET (STATUS.md, Zia, 2026-12-06). Chapter 1 is written; chapters 2 to 40 are not. Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page. Chapters 6 to 10 are in BEAT_MAP_06_10.md.
 Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 words, never cut a chapter for length, never pad.
 
 ## Chapter 1: Third Time
@@ -64,7 +63,7 @@ Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 word
 ## Chapter 5: The Audit
 - Date: March 3.
 - Plot: Anselm takes Emrys to Lowell and cites the rule that a candidate with no Band may audit.
-- Plot: Lowell allows it, with one late retake of the Rite if Emrys breaks no rule.
+- Plot: Lowell allows it. The audit rule overrides the three-try limit, so Emrys gets one special late sitting of the Rite, on a date Lowell sets, if he breaks no rule. Lowell says this aloud so the reader knows why a fourth attempt is possible.
 - Plot: Linnea, told about the storm, opens a notebook and writes the first entry.
 - Cast: Emrys, Anselm, Lowell, Linnea, Fitch, and Henrik Ferrow (45, Flint, the Speaker's enforcer), who objects.
 - World: the Winding House trains Delvers at the shaft gate. Auditing gives no Terrace and no Band.
