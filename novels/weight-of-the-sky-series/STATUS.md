@@ -7,27 +7,23 @@ Updated 2026-12-06. Read CANON_GUARD.md first.
 - Pen name: Garrett Ridley. Zia's Amazon Books search showed no results. KDP author page, trademarks, domain and social handles are not checked (PEN_NAME_SHORTLIST.md).
 
 ## Series length
-8 books in two arcs; only Arc One (Books 1 to 4) is committed. Arc Two is written only after Zia sees how Arc One reads and sells.
+8 books in two arcs; only Arc One (Books 1 to 4) is committed.
 
 ## Stamps
-- 2026-12-05: canon drafted, name audit, second review.
-- 2026-12-06: third review; Rite order and Thin shelter fixes.
-- 2026-12-06: retitled; Book 1 retake and midpoint wording fixed; Trials and Ballast marks added.
-- 2026-12-06: canon guard and calendar added.
-- 2026-12-06: Book 1 beat map chapters 1 to 5 APPROVED and locked by Zia.
-- 2026-12-06: chapters 6 to 10 mapped, draft.
+- 2026-12-06: canon, calendar and guard in place.
+- 2026-12-06: Book 1 beat map 1 to 40 approved (BEAT_MAP.md, BEAT_MAP_06_10.md, BEAT_MAP_11_40.md).
+- 2026-12-06: chapter 1 first draft saved; not proofread, word count not verified.
 
 ## Gates
-- genre_contract_approved: SET (Zia, 2026-12-06).
-- story_bible_approved: SET (Zia, 2026-12-06).
-- beat_map_approved: not set (chapters 1 to 5 of 40 approved).
+- genre_contract_approved: SET.
+- story_bible_approved: SET.
+- beat_map_approved: SET (Zia, 2026-12-06, free hand).
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Zia reviews chapters 6 to 10 (`novels/weight-of-the-sky-book-1/BEAT_MAP_06_10.md`).
-2. Map chapters 11 to 40, then add book_config.json, VOICE_GUIDE.md and HANDOFF.md.
-3. Zia sets beat_map_approved. Chapters follow, 5 at a time.
-4. Check the unchecked name items above.
+1. Proofread chapter 1 and check its word count.
+2. Write chapter 2 from BEAT_MAP.md, in order.
+3. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
 
-## Not verified
-Nothing in this folder has been run through the writer.
+## Note
+BEAT_MAP.md and BEAT_MAP_06_10.md headers still show older draft wording; this file's gate line is current.
