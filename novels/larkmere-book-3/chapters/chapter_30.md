@@ -70,7 +70,7 @@ It struck three times, hard, a ring of keys used as a fist, and the oak shook in
 
 "Supper is on the table," said Ottoline's voice outside, upright as a post. "Tobiah is about to eat all of it."
 
-Neither of them moved. Her fist was still in his shirt, her other hand lay spread across his back, and his mouth was still on hers. The stone was cold at her back and the shelf above them was still chinking faintly. The last time, the roof had gone up in a roar over their heads and the whole yard had answered. This time it was a door. She had a key for it, as she had a key for every door in Larkmere, and she had unhooked the ring from her belt and knocked with it instead.
+Neither of them moved. Her fist was still in his shirt, her other hand lay spread across his back, and his mouth was still on hers. The stone was cold at her back and the shelf above them was still chinking faintly. The last time, the roof had gone up in a roar over their heads and the whole yard had answered. This time it was a door. Ottoline had a key for it, as she had a key for every door in Larkmere, and she had unhooked the ring from her belt and knocked with it instead.
 
 "Coming," he said. It came out in a voice he did not own.
 

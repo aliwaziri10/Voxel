@@ -84,6 +84,8 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.36 EXPANDED 2026-12-06 10:12 IST (patch ch36_a.md): 3345 to 3344 words; Ewan voice has no boat or carpentry comparisons; four bowls not five; Abel has met Ewan before; checker strict items clean; blob c781e01e.
 - ch.39 EXPANDED 2026-12-06 10:12 IST (patch ch39_a.md): 2787 to 2785 words; the green light cannot come in the door before she lights the lantern; checker strict items clean; blob 1ae4fe89.
 - ch.40 EXPANDED 2026-12-06 10:12 IST (patch ch40_a.md): 2498 to 2487 words; honey line cut back; self-contradicting box sentence; first crossing was the night before; checker strict items clean; blob f022f483.
+- ch.30 EXPANDED 2026-12-06 10:26 IST (patch ch30_a.md): 2367 to 2367 words; "She had a key" read as Bryony; it is Ottoline; checker strict items clean; blob d8ffd3c4.
+- ch.40 EXPANDED 2026-12-06 10:26 IST (patch ch40_b.md): 2487 to 2492 words; in ch.27 Bryony puts the box into Ewan's hands and in ch.28 it sits on the Honey House bench, so the original history was right; checker strict items clean; blob 4cfaca19.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

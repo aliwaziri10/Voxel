@@ -1,0 +1,7 @@
+patch: ch40_b.md
+time: 2026-12-06 10:26 IST
+chapter: 40  blob now: f022f483  blob expected: f022f48
+words: 2487 to 2492
+WARNING: new text repeats 5-word runs already in the chapter: ['and he had asked nobody', 'bare and he had asked', 'bench in the honey house', 'had stood on the bench']
+blob after: 4cfaca19ad018de69bd8b78c41365afe438859d5
+STATUS: APPLIED, strict items clean

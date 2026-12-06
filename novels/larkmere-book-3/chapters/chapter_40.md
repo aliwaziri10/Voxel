@@ -98,7 +98,7 @@ He looked down. Bryony made a small noise that she turned into a cough. Tobiah, 
 
 Ottoline lifted her chin at the ring of keys on Bryony's belt, once, as she might have at a hive that had come through the winter, and said nothing at all.
 
-Tobiah had the brown boot-box open on the bow thwart between his knees, the twine hanging loose, and a page in his hand that he held to the light as if he were reading weather off it. Ewan knew the box. It had stood on the bench in the Honey House for one night, and the next morning the place was bare and he had asked nobody. He was glad the boy had gone for it himself.
+Tobiah had the brown boot-box open on the bow thwart between his knees, the twine hanging loose, and a page in his hand that he held to the light as if he were reading weather off it. Ewan knew the box. It had stood on the bench in the Honey House since the night Bryony put it into his hands, and one morning the place was bare and he had asked nobody. He was glad the boy had gone for it himself.
 
 Bryony stopped at the wheelhouse corner with the rope still coiled in her fist. Ewan watched her take in the box, and the page, and her brother's ears, and he watched her decide. She went forward over the crates and sat down on the thwart beside the boy, with a hand's width of oak left between the two of them, and held out her hand.
 
