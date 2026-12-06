@@ -22,6 +22,8 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-06: Book 1 chapter 4 first draft saved (2,326 words, whole-file count). Not yet proofread. Not yet checked against the pace rules by a second reader.
 - 2026-12-06: Book 1 chapter 5 pushed from a separate session (2,313 words). Chapters 6 to 8 first drafts saved (2,311, 2,337 and 2,392 words). Cross-chapter contradiction check run on chapters 1 to 7 (fixed in chapters 6 and 7); chapter 8 written to match. Chapters 2 to 8 not yet proofread.
 - 2026-12-06: Book 1 chapter 9 first draft saved (2,469 words), checked against chapters 7 and 8 and the ledger. Not yet proofread.
+- 2026-12-06: Book 1 chapters 10 to 12 exist in the repo (pushed by another session; chapter 12 revised to reach the floor, commit 23e1b82). LEDGER.md entries for them added from a full read; not proofread.
+- 2026-12-06: Book 1 chapter 13 written, proofread and stamped (2,453 words). It does not need a second proofread.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -30,9 +32,10 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Write chapter 10 from BEAT_MAP_06_10.md, in order.
-2. Proofread chapters 2 to 9.
-3. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
+1. Write chapter 14 from BEAT_MAP_11_40.md (Yard Wager), resolving the chapter 13 rope merchant hook in a few lines.
+2. Write chapter 15 (The Storeroom) and continue in order.
+3. Proofread chapters 2 to 12.
+4. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.
