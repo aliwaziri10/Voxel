@@ -20,6 +20,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-06: Book 1 chapter 1 proofread and stamped (2,475 words).
 - 2026-12-06: Book 1 chapters 2 and 3 first drafts saved (2,382 and 2,278 words). Not yet proofread.
 - 2026-12-06: Book 1 chapter 4 first draft saved (2,326 words, whole-file count). Not yet proofread. Not yet checked against the pace rules by a second reader.
+- 2026-12-06: Book 1 chapter 5 pushed from a separate session (2,313 words). Chapters 6 and 7 first drafts saved (2,202 and 2,318 words). Not yet proofread.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -28,8 +29,8 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Check chapter 4 against the pace rules in WRITER_RULES.md, then write chapter 5 from BEAT_MAP.md, in order.
-2. Proofread chapters 2 to 4.
+1. Write chapter 8 from BEAT_MAP_06_10.md, in order.
+2. Proofread chapters 2 to 7.
 3. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
 
 ## Open items for Zia
