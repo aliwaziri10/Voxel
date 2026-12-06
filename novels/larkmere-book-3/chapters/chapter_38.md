@@ -60,7 +60,7 @@ He did not understand it at first. He thought it a trick of the eye, a spark lef
 
 He was here. He was on this stone with a drowned coat steaming on a stick. Nobody in that town had a reason to climb to that hook, except one.
 
-His heart struck at his ribs and went on striking. He sat still with his hands out to the fire and let it. He had told her once, in the first spring week, that Ottoline lit it. It had been his first lie to her and it had cost him a winter of shame. Ottoline did not climb to that hook and had never been asked to. The flame stood up straight behind the glass, even and unhurried, with none of the sulk of a wick lit by an unsure hand. She had watched him do it. She must have watched him a good many times, with her back turned and her mouth shut, and she had learned the knack of it and said not a word.
+His heart struck at his ribs and went on striking. He sat still with his hands out to the fire and let it. He had told her once, in the first spring week, that Ottoline lit it. It had been his first lie to her and it had cost him a season of shame. Ottoline did not climb to that hook and had never been asked to. The flame stood up straight behind the glass, even and unhurried, with none of the sulk of a wick lit by an unsure hand. She had watched him do it. She must have watched him a good many times, with her back turned and her mouth shut, and she had learned the knack of it and said not a word.
 
 She did not know he was looking. That was not the point of it. He understood that as plainly as he had ever understood anything on a hive terrace in the morning: she had not lit it to be seen.
 

@@ -1,0 +1,6 @@
+patch: ch16_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 16  blob now: 506d70e3  blob expected: 506d70e3
+words: 2392 to 2394
+blob after: 545e9ba1cd798a25e8d5e930e1be8c37c4b206d3
+STATUS: APPLIED, strict items clean

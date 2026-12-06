@@ -14,7 +14,7 @@ The jar stood on the table. They had carried it up together, there being no good
 
 "Then you see to it. You're the one who goes about with smoke."
 
-He shut the door on the fire and turned the little iron key a quarter, and the flame stood up and began to behave. When he rose from his knees she was close behind him. She had taken off her coat. Her sleeves were pushed to the elbow and the flat pencil was still behind her ear, forgotten, and there was sawdust in her hair from a morning that seemed to belong to another year. She looked at him steadily for a long moment. Her eyes were swollen from crying and she had made no attempt to hide it.
+He shut the door on the fire and turned the little iron key a quarter, and the flame stood up and began to behave. When he rose from his knees she was close behind him. She had taken off her coat. Her sleeves were pushed to the elbow and the flat pencil was back behind her ear, fished from under the cradle and forgotten there, and there was sawdust in her hair from a morning that seemed to belong to another year. She looked at him steadily for a long moment. Her eyes were swollen from crying and she had made no attempt to hide it.
 
 "Take that off," she said. "You smell like a fire in a hedge."
 
@@ -82,7 +82,7 @@ He thought he had finished. He found that he had not. There was more behind it, 
 
 She waited.
 
-"I said neither," said Ewan. "You didn't come up, and I didn't come down. I heard the carrier's wheels on the road. I had the frame in my hands and the knife through the first of the cappings, and I could have set it on the board and run, and I'd have caught you before the bridge. I cut the comb."
+"I said neither," said Ewan. "You didn't come up, and I didn't come down. I heard your boots on the lane below the Rise. I had the frame in my hands and the knife through the first of the cappings, and I could have set it on the board and run, and I'd have caught you before the bridge. I cut the comb."
 
 The green light lay on her cheek. For a long while she did nothing but look at him, and he saw her take it in by inches, the carrier, the bridge, the knife going on through the wax. He thought she might hit him. He thought he might welcome it.
 

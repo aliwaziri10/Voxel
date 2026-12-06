@@ -1,0 +1,6 @@
+patch: ch40_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 40  blob now: 4cfaca19  blob expected: 4cfaca19
+words: 2492 to 2492
+blob after: 024fab405a55d354d6e4dbc94e866009bedcfd9e
+STATUS: APPLIED, strict items clean

@@ -1,0 +1,6 @@
+patch: ch29_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 29  blob now: 355fbe50  blob expected: 355fbe50
+words: 2308 to 2308
+blob after: e42a52ce61d05c15aedf6ec7613920291804d900
+STATUS: APPLIED, strict items clean

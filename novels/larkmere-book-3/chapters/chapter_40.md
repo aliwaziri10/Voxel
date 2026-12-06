@@ -36,7 +36,7 @@ He knelt and raked it up. His hands were clumsy with it, and he heard her shut t
 
 "No."
 
-She laughed. It was a short, startled, rough sound, and he turned on his knees and looked up at her. She was standing in her wet skirts in the red light with the canvas roll still at her hip and the pencil gone from behind her ear. He saw that she was shaking, all through, in small fine tremors, the way a hive thrums when the lid comes off in the cold. He stood. He was careful with his hands, as he was careful with every living thing, and he put them open at his sides, and she looked at them.
+She laughed. It was a short, startled, rough sound, and he turned on his knees and looked up at her. She was standing in her wet trousers in the red light with the canvas roll still at her hip and the pencil gone from behind her ear. He saw that she was shaking, all through, in small fine tremors, the way a hive thrums when the lid comes off in the cold. He stood. He was careful with his hands, as he was careful with every living thing, and he put them open at his sides, and she looked at them.
 
 "You can touch me," said Bryony. "You're allowed. I'm asking."
 

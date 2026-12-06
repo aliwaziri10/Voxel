@@ -1,0 +1,7 @@
+patch: ch36_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 36  blob now: c781e01e  blob expected: c781e01e
+words: 3344 to 3349
+WARNING: new text repeats 5-word runs already in the chapter: ['a woman walking it with', 'across her back she had', 'and a woman walking it', 'her back she had gone']
+STATUS: FAILED, chapter untouched
+  chapter would pass 3,000 words

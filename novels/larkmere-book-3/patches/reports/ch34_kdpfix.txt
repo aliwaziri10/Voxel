@@ -1,0 +1,7 @@
+patch: ch34_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 34  blob now: 0ba256ea  blob expected: 0ba256ea
+words: 2890 to 2899
+WARNING: habit word in new text: 'flat' x1
+blob after: c740487c5ce5a8d75ca1603870238619d0975c9c
+STATUS: APPLIED, strict items clean

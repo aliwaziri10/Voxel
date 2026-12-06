@@ -134,7 +134,7 @@ They would not open at first. She had to unclose them one finger at a time.
 
 She went over the side.
 
-The water took her to the knees, cold as a stone, and she did not feel it. She waded in. The shingle rolled under her boots and the fire got bigger, and the heat reached her face before she reached the shore. The ring of keys rang at her belt at every step. She came up out of the lake onto the stones with her skirt wet to the thigh, and he had not moved. He stood with his hands held out. His shirt was dark with the lake, and wax lay under his thumbnails, and there was smoke in the wet wool of him still.
+The water took her to the knees, cold as a stone, and she did not feel it. She waded in. The shingle rolled under her boots and the fire got bigger, and the heat reached her face before she reached the shore. The ring of keys rang at her belt at every step. She came up out of the lake onto the stones with her trousers wet to the thigh, and he had not moved. He stood with his hands held out. His shirt was dark with the lake, and wax lay under his thumbnails, and there was smoke in the wet wool of him still.
 
 She stopped one pace away. He looked at her face, and his whole body kept still, as it had in the lane, and he did not say her name.
 

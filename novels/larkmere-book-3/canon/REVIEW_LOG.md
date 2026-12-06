@@ -89,6 +89,13 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.32 EXPANDED 2026-12-06 10:27 IST (patch ch32_a.md): 2942 to 2941 words; Bryony is Tobiah's sister and is in the room, so Tobiah is the one who rowed over; Ewan voice has no measuring comparison; checker strict items clean; blob ae10b073.
 - ch.34 EXPANDED 2026-12-06 10:27 IST (patch ch34_a.md): 2890 to 2890 words; Ewan voice never uses boats or measuring; checker strict items clean; blob 0ba256ea.
 - ch.35 EXPANDED 2026-12-06 10:27 IST (patch ch35_a.md): 3325 to 3325 words; Bryony voice never uses honey comparisons; checker strict items clean; blob c2b57e3a.
+- ch.16 EXPANDED 2026-12-06 10:37 IST (patch ch16_kdpfix.md): 2392 to 2394 words; ch16 first-request wording; checker strict items clean; blob 545e9ba1.
+- ch.29 EXPANDED 2026-12-06 10:37 IST (patch ch29_kdpfix.md): 2308 to 2308 words; voice slip: her father in her own POV; checker strict items clean; blob e42a52ce.
+- ch.34 EXPANDED 2026-12-06 10:37 IST (patch ch34_kdpfix.md): 2890 to 2899 words; pencil continuity from ch33; remove carrier; checker strict items clean; blob c740487c.
+- ch.35 EXPANDED 2026-12-06 10:37 IST (patch ch35_kdpfix.md): 3325 to 3320 words; Abel leaves by climbing the thaw road from the last wall of the town (ch27); launch at dusk attribution; checker strict items clean; blob 6c84cbe6.
+- ch.38 EXPANDED 2026-12-06 10:37 IST (patch ch38_kdpfix.md): 2437 to 2437 words; a season, not a winter, of shame; checker strict items clean; blob eeac8076.
+- ch.39 EXPANDED 2026-12-06 10:37 IST (patch ch39_kdpfix.md): 2785 to 2785 words; Bryony wears trousers (ch28); checker strict items clean; blob 5e82646f.
+- ch.40 EXPANDED 2026-12-06 10:37 IST (patch ch40_kdpfix.md): 2492 to 2492 words; Bryony wears trousers (ch28); checker strict items clean; blob 024fab40.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

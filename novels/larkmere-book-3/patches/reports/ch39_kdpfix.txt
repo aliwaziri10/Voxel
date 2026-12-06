@@ -1,0 +1,6 @@
+patch: ch39_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 39  blob now: 1ae4fe89  blob expected: 1ae4fe89
+words: 2785 to 2785
+blob after: 5e82646f8d8b7ce74be0c11e4e0f374e5e51e8c3
+STATUS: APPLIED, strict items clean

@@ -4,7 +4,7 @@ She let go of his hand when the sun touched the orchard wall, and only because t
 
 "There's a board for the starboard garboard," she said, to the row of hives. "It wants steaming tonight, and the bend wants two pairs of hands. I can't hold it alone." Her jaw set round the next words. "I'm asking."
 
-It was the first request she had made of him since the thaw. He answered yes before she had finished, and she nodded once, the way a person nods at a sky that has held, and walked ahead of him through the gate.
+It was the first time she had said the word to him since the thaw. He answered yes before she had finished, and she nodded once, the way a person nods at a sky that has held, and walked ahead of him through the gate.
 
 They walked down the lane in the long gold light with the blossom lying thick in the ruts. He kept a step behind. His right hand still held the shape of hers, and he left it open at his side, because closing it would have lost the shape.
 

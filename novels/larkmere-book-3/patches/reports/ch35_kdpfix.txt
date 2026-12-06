@@ -1,0 +1,8 @@
+patch: ch35_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 35  blob now: c2b57e3a  blob expected: c2b57e3a
+words: 3325 to 3320
+WARNING: new text repeats 5-word runs already in the chapter: ['and his ash stick until', 'ash stick until the bend', 'bend took him and had', 'his ash stick until the']
+WARNING: capitalized words not on the cast or place list: ['The']
+blob after: 6c84cbe6619a0a7d8d7ac572018aad8db781da70
+STATUS: APPLIED, strict items clean

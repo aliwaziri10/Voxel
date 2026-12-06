@@ -1,0 +1,6 @@
+patch: ch38_kdpfix.md
+time: 2026-12-06 10:37 IST
+chapter: 38  blob now: 097ebae7  blob expected: 097ebae7
+words: 2437 to 2437
+blob after: eeac8076232e5b36ff416e7f5bf3bc7767f959fb
+STATUS: APPLIED, strict items clean
