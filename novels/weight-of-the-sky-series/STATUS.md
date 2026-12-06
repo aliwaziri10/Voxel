@@ -45,11 +45,9 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Write chapter 30 from BEAT_MAP_11_40.md (Telling, May 1, the sixty-second day of spring): Emrys gives Anselm and Lowell everything, saying Linnea's name in every sentence where she was there; Lowell believes him but Ferrow holds the inquiry; Lowell can act only if the smugglers are caught in the open; hook: the drop is set for the sixty-seventh day (May 6). Chapter 29 left these facts: Linnea is in the Rim infirmary with a splinted left leg (three weeks on her back, then a stick) and a Crush (no Bearing for a moon); Fitch's palms are red through the strips again; Emrys told Linnea the truth and she made him say what he got wrong (four fingers: did not tell her, did not tell Lowell, took the number at the worst moment, counted her cost and decided alone); the lantern figure counted them and knows their faces; the drop place is the shelf under the third lamp; no adult yet told of the tunnel or the real cause of the injury (the story is that she fell on the stair by the third lamp carrying dye jars); Emrys goes to find Anselm. Read chapter 29 in full first, then write, proofread and push chapter 30 before starting 31. Chapter 27 still has the open question of the drop date (packet A6); see Open items.
-2. Continue in order, one chapter at a time, proofread before pushing.
-3. Proofread chapters 2 to 12 in strict order (the Proofread column in the Book 1 LEDGER.md shows which are done).
-4. Add VOICE_GUIDE.md and book_config.json for Book 1.
-5. Merge LEDGER_PART2.md into LEDGER.md in one careful pass.
+1. Book 1: write chapter 34 (Cut Ropes). See the Book 1 HANDOFF.md state section.
+2. Proofread Book 1 chapters 2 to 12 in order.
+3. Add VOICE_GUIDE.md and book_config.json; merge LEDGER_PART2.md.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.

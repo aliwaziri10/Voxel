@@ -36,8 +36,11 @@ Before any write: call get_me and confirm the account is aliwaziri10. Check main
 - Word counts for chapters 1 to 15 were re-counted live (whole-file) on 2026-12-06 and are in the LEDGER.md table; chapters 16, 17, 18 and 23 were counted from the saved file before the push; chapters 19 to 22 were re-fetched and counted on 2026-12-07.
 - scripts/novel_guard.py was never run on this book because it has no writer_config.json. Checks were done by hand and by a small scan script (em dashes, hedge words, digits, "not X but Y", month and weekday names, full names, repeated words, anaphora).
 
-## Next steps, in order
-1. List chapters/ and recent commits first (another session may have written ahead). Then read chapters 26 and 27, write chapter 28, proofread it, show it in full, and push it with its LEDGER entry (and the table row) and STATUS update.
-2. Continue in order, one chapter at a time.
-3. Proofread chapters 2 to 12 in strict order.
-4. Add VOICE_GUIDE.md and book_config.json for this book.
+## State after chapter 33 (2026-12-07). Where this differs from anything above, this wins
+- Chapters 1 to 33 are in chapters/. 30 to 33 are proofread (scripted scan plus read by the writing session), rows and entries in LEDGER_PART2.md.
+- Next is chapter 34, Cut Ropes (May 6), then 35 to 40 per BEAT_MAP_11_40.md.
+- Chapter 33 ends with the storekeeper booting the sixth crate over, unlightened, onto Fitch's line. Fitch has one small draw left. A man's wrist is caught in the tail. Emrys is floating on a short tether tied by the storekeeper (cage hitch). The seventh crate (split corner, sacking) is on the shelf. The tall man holds the grille across the stair; Anselm is above it; Cindra and haulers are on the road.
+- Beat 34 has the storekeeper cut the anchor. Ferrow has not appeared on the ledge; Lucan warned of him in chapter 31. The "other gentleman" and the man below are unnamed.
+- New facts, not locked, for Zia: Speaker's order since day 40 puts the stores under Ferrow's seal (ch 30); Lucan overheard at the shed door (ch 31).
+- Still open for Zia: the relayed edit packet (A6, drop date) was never answered; chapters 30 to 33 follow the live beat map.
+- Chapters 2 to 12 are still not proofread. LEDGER_PART2.md still to be merged.
