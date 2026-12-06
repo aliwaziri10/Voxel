@@ -44,3 +44,4 @@ Before any write: call get_me and confirm the account is aliwaziri10. Check main
 - New facts, not locked, for Zia: Speaker's order since day 40 puts the stores under Ferrow's seal (ch 30); Lucan overheard at the shed door (ch 31).
 - Still open for Zia: the relayed edit packet (A6, drop date) was never answered; chapters 30 to 33 follow the live beat map.
 - Chapters 2 to 12 are still not proofread. LEDGER_PART2.md still to be merged.
+- UPDATE after chapter 34 (same session): chapter 34 is written, proofread and pushed. NEXT IS CHAPTER 35. Fitch let go with no Crush; sixth crate gone; tall man escaped through the arch; storekeeper still on the shelf with his knife; the seventh crate is snagged on a knob about three men below the shelf; the man with the bad back (unnamed) says he will testify; Emrys is on his tether reaching for his belt buckle.

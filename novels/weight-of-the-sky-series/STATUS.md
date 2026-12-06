@@ -45,7 +45,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Book 1: write chapter 34 (Cut Ropes). See the Book 1 HANDOFF.md state section.
+1. Book 1: write chapter 35 (Over the Lip). See the Book 1 HANDOFF.md state section.
 2. Proofread Book 1 chapters 2 to 12 in order.
 3. Add VOICE_GUIDE.md and book_config.json; merge LEDGER_PART2.md.
 
