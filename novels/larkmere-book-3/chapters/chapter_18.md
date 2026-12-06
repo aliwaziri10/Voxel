@@ -7,6 +7,7 @@ He was strapping the last roof on the terrace when the note changed. All afterno
 Over the Far Shore the cloud that had stayed away all day had stopped staying. It had turned the yellow-grey of old comb, and under it the lake was white at the edges. The orchard shivered from the crowns down. Blossom lifted off the boughs in sheets, and none of it fell.
 
 He saw to the house next. He barred the shutters, banked the stove and told the kitchen that nobody was to put a nose out of doors until it had blown through.
+
 "The roofs are strapped," said Tobiah, already feeling for his boots.
 
 "Then they don't want you."
@@ -24,15 +25,6 @@ Ottoline had not been asked to stay in and did not trouble to answer. She heaved
 "Then look at it by a good light." Her knotted hand stayed on his a moment longer than the taper needed. "And don't climb back up here in the thick of it to tell me you're alive. I shan't sit up."
 
 She drew her chair round to face the window before he had the latch lifted. He took the orchard way down, because the lantern would not light itself.
-
-
-
-
-
-
-
-
-
 
 On the shingle the wind laid the flame flat along the wick before he reached the wall. He turned his back to the lake, shut his coat round the taper and tried again, and again. The fourth try caught. He cupped the flame to the little iron door, worked it inside and shut the catch with a thumb that shook, and the green panel lit thin and steady behind its glass. Then the wind found the lantern, and it began to swing on its hook. The green light slid out across the stones and in again, out and in, the way a forager swings before a hive it has lost.
 
