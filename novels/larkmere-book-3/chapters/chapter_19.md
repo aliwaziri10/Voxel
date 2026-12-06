@@ -36,6 +36,8 @@ Bryony had meanwhile been round the Heron. She had done it with a dry rag and th
 
 Bryony had been about to say the same, in the same order, and found that it annoyed her.
 
+Ewan did not go. He set the skep down on the sill and sat by it, and said that a swarm which has settled hangs where it is until it chooses, and the orchard could spare him an hour.
+
 The quay arrived while she was still annoyed. They came singly this time, with less ceremony than on the morning of the kettle, being busy with their own roofs. A woman brought a roll of old sailcloth stiff with tar and let it fall by the door. A lad brought a pot of pitch with the stick standing in it. Last came the man with the tin, who had walked up past the splinters of his boat to get there. They lay all along the stones below the quay, the stem post standing up out of them. He did not turn his head to them on the way in or, she saw, on the way out.
 
 "Had these over," he said, and put a twist of broad-headed nails on the trestle.

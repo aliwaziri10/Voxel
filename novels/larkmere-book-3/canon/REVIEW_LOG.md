@@ -78,6 +78,9 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.34 EXPANDED 2026-12-06 09:55 IST (patch ch34_fix.md): 2892 to 2890 words; punctuation fix ("that one, one hard winter") and the lantern hangs on the seaward wall, not on the shingle, so the line says the lantern outside; checker strict items clean; blob 0b47dc12.
 - ch.33 EXPANDED 2026-12-06 09:59 IST (patch ch33_fix.md): 3032 to 3032 words; continuity with chapter 35 (the last two port sheer strakes are still to hang the next morning): she hangs plank after plank through the afternoon, the topsides run fair only as far as they are hung, and the lantern is outside on the wall, not on the shingle; checker strict items clean; blob 842965d7.
 - ch.35 EXPANDED 2026-12-06 09:59 IST (patch ch35_fix.md): 3315 to 3325 words; Abel leaves on foot by the thaw road (chapter 27), not by boat; Larkmere Water is a lake, so no tide tables, only weather signs; checker strict items clean; blob d3807d79.
+- ch.19 EXPANDED 2026-12-06 10:08 IST (patch ch19_b.md): 2366 to 2405 words; one line saying why Ewan stays on the sill while the canvas is fetched; checker strict items clean; blob 9c216fe7.
+- ch.22 EXPANDED 2026-12-06 10:08 IST (patch ch22_d.md): 2302 to 2302 words; split run-together paragraphs around the two swarms; checker strict items clean; blob e88fbd00.
+- ch.27 EXPANDED 2026-12-06 10:08 IST (patch ch27_a.md): 2367 to 2366 words; the cast has hung since the day before, so nobody says evening; checker strict items clean; blob 4ac24201.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

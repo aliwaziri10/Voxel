@@ -1,0 +1,7 @@
+patch: ch22_d.md
+time: 2026-12-06 10:08 IST
+chapter: 22  blob now: a06f3ec5  blob expected: a06f3ec
+words: 2302 to 2302
+WARNING: new text repeats 5-word runs already in the chapter: ['a busy morning on the', 'a dish it had been', 'about this with enormous gravity', 'and said that he might']
+blob after: e88fbd0097b72571b956ec1efcddeae63b1c4e2f
+STATUS: APPLIED, strict items clean

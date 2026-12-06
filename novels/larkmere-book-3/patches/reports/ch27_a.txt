@@ -1,6 +1,7 @@
 patch: ch27_a.md
-time: 2026-12-06 02:43 IST
-chapter: 27  blob now: 9d84c8a2  blob expected: 9d84c8a2
-words: 2365 to 2367
-blob after: 8352cecc82cd81dc572190bbea3743c72ec2f200
+time: 2026-12-06 10:08 IST
+chapter: 27  blob now: 8352cecc  blob expected: 8352cec
+words: 2367 to 2366
+WARNING: new text repeats 5-word runs already in the chapter: ["it'll go when it goes"]
+blob after: 4ac242016ab2a0c1b2aff54f5ecb1badbd8bd6fd
 STATUS: APPLIED, strict items clean

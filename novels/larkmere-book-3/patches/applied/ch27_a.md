@@ -1,6 +1,10 @@
 chapter: 27
-blob: 9d84c8a25f30897ff6ef02d6d4ae474d493162c0
-note: the box is Tobiah's boot-box of her letters, not her father's; fix the slip
+blob: 8352cec
+note: the cast has hung since the day before, so nobody says evening
 ---
-@replace: with her father's box between her palms
-@with: with the box of her letters between her palms
+@replace: "Ewan says leave it till evening. It'll go when it goes."
+@with: "Ewan says leave it. It'll go when it goes."
+@replace: "It's been the roof the whole afternoon."
+@with: "It's been the roof since yesterday."
+@replace: "You said evening."
+@with: "Tobiah said you'd leave it."

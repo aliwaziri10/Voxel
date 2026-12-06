@@ -42,7 +42,7 @@ He had not called her anything since she came back. It had been *you*, and it ha
 
 She found that she had to look at the vise. The edge of the plank stood there under its rule of light, true to a hair, and she studied it for a long minute, and when she could trust her face she looked round again. He had gone on sitting. That was the whole of what he had come to do, and he was doing it.
 
-"There's a cast hanging under the Honey House eaves," he said at last. "Ewan says leave it till evening. It'll go when it goes."
+"There's a cast hanging under the Honey House eaves," he said at last. "Ewan says leave it. It'll go when it goes."
 
 "They do."
 
@@ -122,9 +122,9 @@ It came off the eaves in a single dark rush, a brown storm of it, pouring past t
 
 They came apart the way a plank comes off the steam box, all at once and shaking. She had her hands over her mouth. He was bent half over with one fist braced on the bench and the other still held out, open, in the air where her face had been, and his shoulders were going. Tears ran into the creases at the corners of her eyes.
 
-"It's the roof," he got out. "It's been the roof the whole afternoon."
+"It's the roof," he got out. "It's been the roof since yesterday."
 
-"You said evening."
+"Tobiah said you'd leave it."
 
 "I said it'd go when it went."
 

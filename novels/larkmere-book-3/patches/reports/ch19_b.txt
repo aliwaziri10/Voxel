@@ -1,0 +1,6 @@
+patch: ch19_b.md
+time: 2026-12-06 10:08 IST
+chapter: 19  blob now: 425491e0  blob expected: 425491e
+words: 2366 to 2405
+blob after: 9c216fe758e4fcb4e9eee5d54fd493100abb209f
+STATUS: APPLIED, strict items clean
