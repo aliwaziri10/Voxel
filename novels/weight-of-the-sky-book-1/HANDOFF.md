@@ -3,7 +3,7 @@
 Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 
 ## Where we are
-- Chapters 1 to 34 are written. NEXT IS CHAPTER 35. Always list chapters/ and recent commits first.
+- Chapters 1 to 35 are written. NEXT IS CHAPTER 36. Always list chapters/ and recent commits first.
 - Proofread: 1 and 13 onward. NOT proofread: 2 to 12. LEDGER.md (one file) has the table and entries.
 
 ## Read first
@@ -17,8 +17,8 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 - Logs stay short: one line per stamp, one line per fix.
 - Free tools only. The Speaker is not shown or named without asking. The red line under Emrys's name stays unresolved.
 
-## State at end of chapter 34
-- Storekeeper (unnamed, burned thumb) is on the shelf with a knife. Tall man left through the arch. Man with bad back (unnamed) says he will testify. Fitch spent six draws, no Crush, palms open. Emrys is heavily Thinned, floating on a tether the storekeeper tied, reaching for his belt buckle. Seventh crate is snagged on a knob about three men below. Anselm is at the grille, Cindra and haulers on the road. Linnea is in the infirmary. Ferrow has not appeared on the ledge.
+## State at end of chapter 35
+- Emrys climbs down the cut line, ties the seventh crate with a cage hitch, sheds three Ballast stones (five left, marked stone status unstated), kicks off the wall in time with the wind; Cindra ropes him at the road; Fitch coming up; storekeeper held by haulers; crate on the road, not yet opened; Ferrow claims it under his seal. Lowell not yet arrived.
 
 ## Open for Zia
 - See STATUS.md, Open items.

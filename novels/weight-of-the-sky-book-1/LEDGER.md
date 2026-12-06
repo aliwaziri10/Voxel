@@ -40,6 +40,7 @@ Word counts are whole-file counts taken live from the repo on 2026-12-06 (chapte
 | 32 | May 6, sixty-seventh day, dusk | 2423 | Yes (2026-12-07) | scanned and read before push |
 | 33 | May 6, sixty-seventh day | 2388 | Yes (2026-12-07) | scanned and read before push |
 | 34 | May 6, sixty-seventh day | 2363 | Yes (2026-12-07) | scanned and read before push |
+| 35 | May 6, sixty-seventh day | 2335 | Yes (2026-12-07) | |
 
 ## Chapter entries
 
@@ -77,3 +78,4 @@ Word counts are whole-file counts taken live from the repo on 2026-12-06 (chapte
 - Ch 32 (May 6, sixty-seventh day, dusk): Fitch lured in as porter, ties the sling low, one turn at the rail; storekeeper ties Emrys to the rail with a cage hitch; swifts turn back; seven crates, not three; Emrys lets Fitch choose again; Cindra's neighbors on the road; storekeeper mentions an unnamed 'other gentleman'. No Lift used.
 - Ch 33 (May 6, sixty-seventh day): First crate rolls and spills rock in sight of the road; tall man bars the stair with the grille; storekeeper sends the rest over and Emrys is forced to lighten them (four more lost), floating on his tether; Fitch has used five of six draws (small ones, because lightened); storekeeper boots the sixth over unlightened; the seventh, split corner, still on the shelf.
 - Ch 34 (May 6, sixty-seventh day): Storekeeper cuts the anchor; Emrys gives up the evidence to lighten the sixth crate so Fitch can free the man's wrist and let go (six draws spent, no Crush); the man with the bad back says he will tell the headmaster about the cut and the knot; tall man leaves by the arch; storekeeper pushes the seventh crate over, it snags on a knob below; Emrys reaches for the Ballast buckle. Emrys still on his tether, heavily Thinned.
+- Ch 35 (May 6, sixty-seventh day): Emrys climbs down the cut line, ties the seventh crate with a cage hitch, sheds three Ballast stones (five left, marked stone status unstated), kicks off the wall in time with the wind; Cindra ropes him at the road; Fitch coming up; storekeeper held by haulers; crate on the road, not yet opened; Ferrow claims it under his seal. Lowell not yet arrived.
