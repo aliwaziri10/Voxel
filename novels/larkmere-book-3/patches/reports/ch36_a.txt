@@ -1,0 +1,8 @@
+patch: ch36_a.md
+time: 2026-12-06 10:12 IST
+chapter: 36  blob now: 262ed511  blob expected: 262ed51
+words: 3345 to 3344
+WARNING: new text repeats 5-word runs already in the chapter: ['a man lifting his hat', 'a man who has spent', 'and down as he might', 'down as he might a']
+WARNING: capitalized words not on the cast or place list: ['He', 'She']
+blob after: c781e01e1c3f036fad5302443467ac0c99fb5609
+STATUS: APPLIED, strict items clean

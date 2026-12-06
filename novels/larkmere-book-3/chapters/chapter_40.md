@@ -42,7 +42,7 @@ She laughed. It was a short, startled, rough sound, and he turned on his knees a
 
 He could not have said afterward who moved first.
 
-Her mouth was warm. It tasted of lake water and of the smoke that had got into his own coat, and under both of them was honey, clean and plain, and the plain honey was only sweet. He could not read it. He would never be able to read it, not in her and not in himself, and he found that he did not need to. He had what a man can have, which was her mouth under his, and her hands coming up his ribs under the wet linen, cold and then not cold, the pads of the fingers rough and sure, finding the places they remembered. He heard his breath go out of him. Her palm lay flat against his heart, and he knew she could feel it going, and he let her.
+Her mouth was warm. It tasted of lake water and of the smoke that had got into his own coat, and under both of them was honey, and it was only sweet. He could not read it. He would never be able to read it, not in her and not in himself, and he found that he did not need to. He had what a man can have, which was her mouth under his, and her hands coming up his ribs under the wet linen, cold and then not cold, the pads of the fingers rough and sure, finding the places they remembered. He heard his breath go out of him. Her palm lay flat against his heart, and he knew she could feel it going, and he let her.
 
 He found the scar across the back of her left hand and closed his own over it. He turned it and put his mouth to the inside of her wrist, where the pulse ran, quick and light as a forager against glass, and she made a low sound and her fingers went into his hair. She was humming. She did not know it. She had hummed over every tool in the Sheds, and now it came out of her throat against his, without a tune, only the warm note she made when her whole mind was one place.
 
@@ -98,7 +98,7 @@ He looked down. Bryony made a small noise that she turned into a cough. Tobiah, 
 
 Ottoline lifted her chin at the ring of keys on Bryony's belt, once, as she might have at a hive that had come through the winter, and said nothing at all.
 
-Tobiah had the brown boot-box open on the bow thwart between his knees, the twine hanging loose, and a page in his hand that he held to the light as if he were reading weather off it. Ewan knew the box. It had stood on the bench in the Honey House where Bryony had put it into his hands, and one morning the place was bare and he had asked nobody. He was glad the boy had gone for it himself.
+Tobiah had the brown boot-box open on the bow thwart between his knees, the twine hanging loose, and a page in his hand that he held to the light as if he were reading weather off it. Ewan knew the box. It had stood on the bench in the Honey House for one night, and the next morning the place was bare and he had asked nobody. He was glad the boy had gone for it himself.
 
 Bryony stopped at the wheelhouse corner with the rope still coiled in her fist. Ewan watched her take in the box, and the page, and her brother's ears, and he watched her decide. She went forward over the crates and sat down on the thwart beside the boy, with a hand's width of oak left between the two of them, and held out her hand.
 
@@ -122,7 +122,7 @@ When the lid came down, Tobiah tied the twine, a turn and a turn and a tuck, the
 
 Ewan handed up the last crate and went over the side himself.
 
-The Heron backed off the stones and swung her bow to the Larkmere shore. It was the first crossing of the season, with forty jars of lime honey knocking in the crates and the sun in the whole width of the lake. Bryony stood at the wheel with her father's mark under her hand. Ewan stood close beside her, not touching, and then touching, his shoulder against hers, his hand at the small of her back, and she leaned an inch into it and did not take it away.
+The Heron backed off the stones and swung her bow to the Larkmere shore. It was her first working crossing, with forty jars of lime honey knocking in the crates and the sun in the whole width of the lake. Bryony stood at the wheel with her father's mark under her hand. Ewan stood close beside her, not touching, and then touching, his shoulder against hers, his hand at the small of her back, and she leaned an inch into it and did not take it away.
 
 The town stood along the quay in the early light, the whole of it, as it had stood in the dusk with the ropes. The green lantern was burning still, small and steady above the Sheds wall, with nobody left to put it out.
 

@@ -62,13 +62,13 @@ Abel came up the Rise at the end of the afternoon, on foot, by the thaw road.
 
 Ewan saw him from the yard of the Honey House, where he was setting the crate down in the cool of the stone. There was a ringing first, Ottoline's keys, coming up the path ahead of her at the pace of a woman who had decided to arrive before anyone else did. Behind her walked a broad slow man in a heavy coat that was far too warm for the day. He carried a sack on one shoulder as if it weighed nothing. His hands hung at his sides, big and square and flat, like a pair of spades left against a wall for the evening, and above his left eye one eyebrow stood out white and thick against a face weathered the brown of an old rope.
 
-He stopped at the edge of the yard and looked at the hives. Then he looked at Ewan. It was a long, even look, level and unhurried, the look of a man who has spent his life running a hand down a long curve to see whether it will lie true.
+He stopped at the edge of the yard and looked at the hives. Then he looked at Ewan. It was a long, even look, level and unhurried, the look of a man who has spent his life judging other people's work by eye.
 
 "Marrick," he said.
 
 "Trent."
 
-"I said in the spring you kept a fair yard." He looked at Ewan's hands, at the wax under the nails and the old white stings along the wrists, and the eyebrow went up a quarter inch. "Hands like that, I'd say it's true."
+"I thought you kept a fair yard when I came up the first time." He looked at Ewan's hands, at the wax under the nails and the old white stings along the wrists, and the eyebrow went up a quarter inch. "Hands like that, I'd say it's true."
 
 "They keep themselves, mostly."
 
@@ -80,7 +80,7 @@ Ottoline's keys rang once, sharply, which meant she approved of nothing yet and 
 
 She was not early now. She came up the path from the Net Sheds as the light went amber, with the flat pencil behind her ear and sawdust in her hair and her boots full of the dust of the shore. She stopped at the gate. Ewan saw her see Abel. He saw her whole body take it in, shoulders and jaw and the hand that went at once to the thong of the canvas roll at her hip. Then she went on through the gate and said, "Abel," in a voice so flat and level that it might have been drawn with a rule.
 
-"Bryony." He looked her up and down, as he might a boat on the slip. "You've fitted the sheers."
+"Bryony." He looked her up and down, as he might a hive he had been asked to buy. "You've fitted the sheers."
 
 "The last of them. Yesterday."
 
@@ -100,7 +100,7 @@ Ewan said nothing either. His left hand lay on his knee under the table, and it 
 
 Then Ottoline rose.
 
-She went to the crate by the door and took out a jar and cut the string. She set a pan of water to warm at the back of the stove and stood the jar in it, and the room waited, and the smell of the lime came up out of the glass and filled the kitchen to the rafters. She poured it, when it ran, into five small bowls. She set one before Abel and one before Bryony and one before Tobiah, and one beside her own place. Before Ewan she put a spoon and a saucer of the plain dark honey from the old stock on the shelf, as she had done at every meal since he was a boy. A Marrick may eat no honey but his own plain stores. It was a rule older than the house.
+She went to the crate by the door and took out a jar and cut the string. She set a pan of water to warm at the back of the stove and stood the jar in it, and the room waited, and the smell of the lime came up out of the glass and filled the kitchen to the rafters. She poured it, when it ran, into four small bowls. She set one before Abel and one before Bryony and one before Tobiah, and one beside her own place. Before Ewan she put a spoon and a saucer of the plain dark honey from the old stock on the shelf, as she had done at every meal since he was a boy. A Marrick may eat no honey but his own plain stores. It was a rule older than the house.
 
 "It'll rain by morning," said Ottoline. She sat down with a rustle of keys and picked up her spoon. "Eat."
 
@@ -120,7 +120,7 @@ She had taken the honey. She sat with the spoon between her fingers and her lips
 
 Abel put down his spoon.
 
-He laid it on the table beside the bowl with great care, the way a man sets down a full cup he has no wish to spill. The small click of the metal on the wood was very loud. He did not speak. He looked at Ewan with the one white eyebrow raised and his heavy hands flat on either side of the bowl, and what was in the look was not anger and not pity, but a slow grave courtesy, like a man lifting his hat to a hull going out in weather. He had read it. Everyone at the table had. Fear and love together, laid down in one stroke, and not one word of it ever said.
+He laid it on the table beside the bowl with great care, the way a man sets down a full cup he has no wish to spill. The small click of the metal on the wood was very loud. He did not speak. He looked at Ewan with the one white eyebrow raised and his heavy hands flat on either side of the bowl, and what was in the look was not anger and not pity, but a slow grave courtesy, like a man lifting his hat to a swarm passing over the road. He had read it. Everyone at the table had. Fear and love together, laid down in one stroke, and not one word of it ever said.
 
 The stove ticked. Outside the window the lime hummed on in the last of the light.
 
@@ -140,4 +140,4 @@ She did not answer him. She did not move. The color came and went in her face an
 
 Nobody spoke.
 
-The silence went on. Five spoons lay in five small bowls, and the lime honey that Ottoline had warmed with such care stood in them going slowly cold, the gold clouding at the edges and drawing in, thread by thread, until it was quite still.
+The silence went on. Four spoons lay in four small bowls, and the lime honey that Ottoline had warmed with such care stood in them going slowly cold, the gold clouding at the edges and drawing in, thread by thread, until it was quite still.

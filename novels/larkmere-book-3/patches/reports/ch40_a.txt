@@ -1,7 +1,7 @@
 patch: ch40_a.md
-time: 2026-12-06 02:43 IST
-chapter: 40  blob now: 35195c93  blob expected: 35195c93
-words: 2085 to 2498
-WARNING: capitalized words not on the cast or place list: ["Bryony's", "Heron's"]
-blob after: 0ff45b2b281e37bc2d840f19fd8aabdf0e179ab1
+time: 2026-12-06 10:12 IST
+chapter: 40  blob now: 0ff45b2b  blob expected: 0ff45b2
+words: 2498 to 2487
+WARNING: new text repeats 5-word runs already in the chapter: ['and he had asked nobody', 'bare and he had asked', 'bench in the honey house', 'had stood on the bench']
+blob after: f022f483161ff38fc2f468707bc632e4acff11af
 STATUS: APPLIED, strict items clean

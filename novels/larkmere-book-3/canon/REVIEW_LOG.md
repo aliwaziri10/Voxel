@@ -81,6 +81,9 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.19 EXPANDED 2026-12-06 10:08 IST (patch ch19_b.md): 2366 to 2405 words; one line saying why Ewan stays on the sill while the canvas is fetched; checker strict items clean; blob 9c216fe7.
 - ch.22 EXPANDED 2026-12-06 10:08 IST (patch ch22_d.md): 2302 to 2302 words; split run-together paragraphs around the two swarms; checker strict items clean; blob e88fbd00.
 - ch.27 EXPANDED 2026-12-06 10:08 IST (patch ch27_a.md): 2367 to 2366 words; the cast has hung since the day before, so nobody says evening; checker strict items clean; blob 4ac24201.
+- ch.36 EXPANDED 2026-12-06 10:12 IST (patch ch36_a.md): 3345 to 3344 words; Ewan voice has no boat or carpentry comparisons; four bowls not five; Abel has met Ewan before; checker strict items clean; blob c781e01e.
+- ch.39 EXPANDED 2026-12-06 10:12 IST (patch ch39_a.md): 2787 to 2785 words; the green light cannot come in the door before she lights the lantern; checker strict items clean; blob 1ae4fe89.
+- ch.40 EXPANDED 2026-12-06 10:12 IST (patch ch40_a.md): 2498 to 2487 words; honey line cut back; self-contradicting box sentence; first crossing was the night before; checker strict items clean; blob f022f483.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

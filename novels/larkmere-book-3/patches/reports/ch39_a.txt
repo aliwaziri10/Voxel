@@ -1,0 +1,7 @@
+patch: ch39_a.md
+time: 2026-12-06 10:12 IST
+chapter: 39  blob now: ad1ea4d4  blob expected: ad1ea4d
+words: 2787 to 2785
+WARNING: new text repeats 5-word runs already in the chapter: ['came in along the floor', 'day came in along the', 'of the day came in', 'the day came in along']
+blob after: 1ae4fe89d3a338eb628517b82ed0efe2814e04db
+STATUS: APPLIED, strict items clean

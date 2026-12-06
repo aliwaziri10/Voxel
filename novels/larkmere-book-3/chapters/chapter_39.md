@@ -68,7 +68,7 @@ For a long time the old man looked at her. Then he nodded, once, slowly, the way
 
 "You'll have your own." He put the coat over his arm. "Light your lantern, girl. I'll not stand in the shed and watch you do it."
 
-She laughed. It came out cracked, from the bottom of her chest, and she put the back of her scarred hand against her mouth. He went out into the wet by the side door and left it ajar, and the green light from the end of the day came in along the floor.
+She laughed. It came out cracked, from the bottom of her chest, and she put the back of her scarred hand against her mouth. He went out into the wet by the side door and left it ajar, and the last grey light of the day came in along the floor.
 
 ---
 
