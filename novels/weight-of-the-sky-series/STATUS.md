@@ -37,6 +37,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-07: Book 1 chapter 27 (The Offer): a draft written in another session (2,118 words, no note tie-in, not proofread) was supplied by Zia. In the chapter 27 session it was checked against chapters 15, 18, 24, 25 and 26, the ledger and BEAT_MAP_11_40.md, then corrected, extended and proofread, stamped and pushed (2,579 words, whole-file count; the push was checked byte for byte against the proofread file); LEDGER.md row and entry added. It does not need a second proofread.
 - 2026-12-07: Book 1 chapter 28 (The Collapse) written, scanned and proofread (2,869 words live, commit 9111440). Its row and entry are in the new file `novels/weight-of-the-sky-book-1/LEDGER_PART2.md`, not in `LEDGER.md` (the main ledger is too large to rewrite safely on each push). Chapters 29 onward go in that file too until it is merged.
 - 2026-12-07: Book 1 chapter 29 (What I Did) written, scanned and proofread (2,642 words, saved file) and pushed; row and entry in `LEDGER_PART2.md`.
+- 2026-12-07: Book 1 chapters 30 to 34 proofread and pushed; ledger merged into LEDGER.md; handoff rewritten; chapter 20 typo fixed.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -47,12 +48,11 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 ## Next steps, in order
 1. Book 1: write chapter 35 (Over the Lip). See the Book 1 HANDOFF.md state section.
 2. Proofread Book 1 chapters 2 to 12 in order.
-3. Add VOICE_GUIDE.md and book_config.json; merge LEDGER_PART2.md.
+3. Add VOICE_GUIDE.md and book_config.json for Book 1.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.
 - Chapter 23 puts the Speaker's chair in the hall EMPTY (she "has given her leave" and will read the record). She is not named or seen. This is a new on-page fact; say if you want her present instead, or leave it.
-- Chapter 20 has one typo, "the whole bean curtain" in the vine passage (probably "vine curtain"). Not changed; the charter says to fix in the file, but that chapter is another session's, so it is flagged here for your call.
 - Chapter 24 shows Emrys learning on the page that Lift is a quarter in sealed rock (this matches CANON_LOCK and is not new canon, only first shown here).
 - Chapter 24 has Ferrow's pen start to move before the Granite elder asks for a roof, which hints that Ferrow knew to ask for it. It is left unstated. Say whether Ferrow should already know that Lift fades under a roof; if not, a later chapter can show the elder thought of it alone.
 - Chapter 26 adds small local facts (new, flagged, not locked): the baker's yard stands just short of the third lamp; the lamp watch may take a tagless cart and its load from a lane; a hand barrow is not named in the guild board, which says "carts"; the note's string carries a cage hitch, the knot of chapter 9's crate corner. The note's sender is deliberately not named; chapter 27 should make the storekeeper the offer-maker on the page without claiming he wrote the note unless you say so.

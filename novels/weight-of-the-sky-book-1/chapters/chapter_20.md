@@ -70,7 +70,7 @@ I do not know what I wanted. I know what I did. I held her wrist as I had held t
 
 She stopped falling.
 
-I did not stop. My own weight went on dragging at me, and the cold wall flew past, and I threw my left hand out sideways. The vines were there. They hang from the lip in great green curtains the length of a cage shaft, thick as ropes where the roots have gone to wood, and my fingers hit one and clamped, and the whole bean curtain went taut with a groan like a hauler's line under a full cart. The jerk nearly took my arm from its socket.
+I did not stop. My own weight went on dragging at me, and the cold wall flew past, and I threw my left hand out sideways. The vines were there. They hang from the lip in great green curtains the length of a cage shaft, thick as ropes where the roots have gone to wood, and my fingers hit one and clamped, and the whole vine curtain went taut with a groan like a hauler's line under a full cart. The jerk nearly took my arm from its socket.
 
 We hung.
 
