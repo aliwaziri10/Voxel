@@ -46,7 +46,7 @@ I heard Lowell before I saw him, because a man of fifty with a House Book clampe
 
 "I was about to."
 
-"Then I am before you." He opened the House Book against his hip. It is a very large book, and he held it as if it were the only steady thing in the world. "Page two. A load that stands on the lip road overnight is counted by the lamp watch before witnesses. It is the oldest line in the Book. The first headmaster wrote it down from the mouth of the first watchman, because the road was here before the House was."
+"Then I am before you." He opened the House Book against his hip. It is a large book, and he held it as if it were the only steady thing in the world. "Page two. A load that stands on the lip road overnight is counted by the lamp watch before witnesses. It is the oldest line in the Book. The first headmaster wrote it down from the mouth of the first watchman, because the road was here before the House was."
 
 "A custom."
 
@@ -70,7 +70,7 @@ I had expected a roar. The sound that came was worse. It was the sound of a crow
 
 "Mine is real," he said. Nobody had asked. "I held the Stone."
 
-"Is it?" said the woman beside him, very quietly. "Who cut it?"
+"Is it?" said the woman beside him, quietly. "Who cut it?"
 
 "The Winding House cut it."
 
@@ -82,13 +82,13 @@ Ferrow had taken out the small grey book. He wrote one short line in it, and whe
 
 "My book shows eleven crates of flawed stock condemned and returned to depth," he said, in the carrying voice of a man reading a notice. "This is a twelfth. It is not in my book. I am obliged to the haulers of the lip road for finding what was taken from them, and from the Speaker, under my own seal." He turned. "I regret to say that the man who kept my stores has been keeping a second book."
 
-The storekeeper stood between the two very large women with his burned hand hanging at his side. He had not spoken since the knife. He looked at Ferrow. He looked for a long while at the grey book, and at the line that had just gone into it, and at the thumb that held it open, and I thought I saw him count.
+The storekeeper stood between the two large women with his burned hand hanging at his side. He had not spoken since the knife. He looked at Ferrow. He looked for a long while at the grey book, and at the line that had just gone into it, and at the thumb that held it open, and I thought I saw him count.
 
 "I will tell the hall what I did," he said. His voice was a drawer closing.
 
 "I am sure you will," said Ferrow.
 
-"Take him," said Lowell to the old watchman, and the old watchman, who had never in his life taken anyone, took the storekeeper's elbow with the delicacy of a man lifting a hot dish. The two very large women had been told no such thing. They did not let go either.
+"Take him," said Lowell to the old watchman, and the old watchman, who had never in his life taken anyone, took the storekeeper's elbow with the delicacy of a man lifting a hot dish. The two large women had been told no such thing. They did not let go either.
 
 "And the arch," said Lowell. He had found his voice, and it had a floor under it. "The tall man went out through it. It runs to the stores. I will have it opened tonight."
 
@@ -150,6 +150,6 @@ We passed the lamp-oil street. In the long window of the infirmary a hand mirror
 
 I had nothing to signal with but my belt, so I turned the buckle to the nearest lamp and flashed it back.
 
-"Mistress Thale," said the rope-seller's elder boy, who had been given the end of the line to hold because nobody else wished to, in a very small voice, "it is getting harder to hold."
+"Mistress Thale," said the rope-seller's elder boy, who had been given the end of the line to hold because nobody else wished to, in a small voice, "it is getting harder to hold."
 
 Cindra looked up at me. Then she took the rope out of his hands and wound it twice round her own arm.
