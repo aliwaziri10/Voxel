@@ -6,6 +6,8 @@ Lucan Valcourt handed me a sack of sand and told me it weighed nothing.
 
 He said it to the whole yard, in his pleasant voice. It was the fourth day of spring, and the Winding House yard was full of people who could do what I could not. Candidates in clean shirts. A dozen older students in grey tunics. Delvers of every Terrace stretching in the thin sun with their Bands showing at the wrist: brown for Loam, mud-grey for Clay, and the dull blue-black of Slate on a woman who was lacing her boot one-handed because the other hand was holding up a barrel.
 
+Some of them were doing more than stretching. A Clay Delver by the water trough ran two fingers along a bent iron rail, and the metal straightened under her touch like a cat getting up from a nap. A man in Slate laid his palm flat on the cobbles, and a slab of paving the width of a door rose out of the ground, hung there upright and perfectly flat, and sank back into its own bed with a sound like a book closing. Nobody applauded. For them it was breakfast. I had been watching that sort of thing my whole life, and my mouth still wanted to open.
+
 I took the sack. The weight went through my arms and into my knees and kept going. It was not half of anything. If it was half a proving sack, then the Winding House had been lying to candidates for years.
 
 I had hauled the dawn route with Cindra, as arranged, and come in at the second bell with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They will watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
@@ -42,7 +44,7 @@ Lucan did not laugh. He waited until it had died, and then he spoke, quietly, in
 
 I stood there with my face on fire. I want to be honest about what happened next, because it is not to my credit. I decided to hit him.
 
-I did not do it. I only decided. It was a clear and splendid decision, and I looked at it from every side. Then, because it had been the habit of my whole spring, I counted what it would cost. One punch. The audit gone, that same hour. The sitting gone with it. Lowell's letter to the hauling guild, which he would have to write after all. Cindra's face when I came home. Fitch's face, which was worse. I added it up. It came to everything I had, and I had been given all of it three days ago, and for a moment the decision hung there, bright and expensive, like a lamp I could not afford to light.
+I did not do it. I only decided. It was a clear and splendid decision, and I looked at it from every side. Then, because it had been the habit of my whole spring, I counted what it would cost. One punch. The audit gone, that same hour. The sitting gone with it. Lowell's letter to the hauling guild, which he would have to write after all. Cindra's face when I came home. Fitch's face, which was worse. I added it up. It came to everything I had, and I had been given all of it the day before, and for a moment the decision hung there, bright and expensive, like a lamp I could not afford to light.
 
 I put it out.
 
@@ -100,7 +102,7 @@ Linnea had come back out. She had not been called, and she had not gone in. She 
 
 "You'll miss the hall."
 
-"I know the hall. I've been in it three days." She did not look up. "Fitch is telling them you were ill. He is telling them very badly. He said you had a swollen elbow, and then he said it was the other elbow."
+"I know the hall. I've sat in it two years." She did not look up. "Fitch is telling them you were ill. He is telling them very badly. He said you had a swollen elbow, and then he said it was the other elbow."
 
 I laughed. It surprised me. It came out of my chest like a hiccup, and I put a sack down and sat on it and laughed until my ribs, which had not forgiven the post, told me to stop. Linnea went on writing. The corner of her mouth was doing something she would have denied in court.
 

@@ -1,8 +1,8 @@
 # Chapter 7: River Stones
 
-Anselm Brannoch handed me a sack and told me to find eight stones that were not stupid.
+"Eight stones," said Anselm Brannoch, "and not one of them stupid."
 
-It was the fifth day of spring and not yet light. The grounds shed smelled of oil and wet rope and old pipe smoke, and the only lamp in it was the one he had not lit, hanging from a nail by the door. He had lit a candle instead, a stub on an upturned bucket, and in its light the shed looked like the inside of a very untidy mind. Rakes and brooms. Coils of rope in careful loops. A saw with a face. On the long bench lay a bundle of canvas strap, a curved needle and a spool of thread the color of an old tooth.
+He pushed an empty sack against my chest. It was the fifth day of spring and not yet light. The grounds shed smelled of oil and wet rope and old pipe smoke, and the only lamp in it was the one he had not lit, hanging from a nail by the door. He had lit a candle instead, a stub on an upturned bucket, and in its light the shed looked like the inside of a very untidy mind. Rakes and brooms. Coils of rope in careful loops. A saw with a face. On the long bench lay a bundle of canvas strap, a curved needle and a spool of thread the color of an old tooth.
 
 "What makes a stone stupid?" I asked.
 
@@ -12,7 +12,7 @@ It was the fifth day of spring and not yet light. The grounds shed smelled of oi
 
 "There is one stream."
 
-There is. It comes down off the hills behind Highmarch in a shallow brown braid, wanders along the edge of the Rim for half a mile, and goes over the lip of the Well in a thin white rope. At first light, with a sack on my shoulder and the grass wet to the knee, I stood on the bank and watched it go. The water ran to the edge, and tipped, and fell. It made no noise. After a few yards the white thread thinned and frayed and went to nothing, and the nothing took it, and I stood there thinking about how far it had to fall and whether it ever arrived.
+There is. It comes down off the hills behind Highmarch in a shallow brown braid, wanders along the edge of the Rim for half a mile, and goes over the lip of the Well in a thin white rope. At first light, with the sack on my shoulder and the grass wet to the knee, I stood on the bank and watched it go. The water ran to the edge, and tipped, and fell. It made no noise. After a few yards the white thread thinned and frayed and went to nothing, and the nothing took it, and I stood there thinking about how far it had to fall and whether it ever arrived.
 
 I took off my boots and went in.
 
@@ -120,7 +120,7 @@ He taught me to read the wind next, which I had thought I knew. He wet a finger 
 
 Then he taught me to fall. I should say that he taught me to be pushed, with his flat palm on my shoulder, by a man who weighed about as much as the belt and could still move me across a patch of earth with one finger. "No pretty falls," he said. "A pretty fall is a fall you planned. Tuck your chin. Spread it out. Roll over the shoulder, never the elbow, and when you stop, you name the nearest fixed thing before you check whether you are hurt." I rolled over a hundred times. I named a hundred posts. By the end my hips were already turning green, as Cindra would say they would, and I was gasping and grinning like a fool.
 
-We worked until the sun was up over the hill, and the first bell rang from the Winding House, and the yard began to fill. He taught me to find my feet when they went. He taught me to say, "Post," out loud. He never told me why. He never told me anything except what to do next, and I found, to my own astonishment, that it was enough.
+We worked until the sun was up over the hill, and the first bell rang from the Winding House, and the yard began to fill. Cindra had given me the morning off, which she called a loan and priced at two evenings. He taught me to find my feet when they went. He taught me to say, "Post," out loud. He never told me why. He never told me anything except what to do next, and I found, to my own astonishment, that it was enough.
 
 I should explain how strange that was. All my life, people had told me to do a thing again because I had failed at it. Nobody had ever told me to do a thing again because I was getting better. At the Stone, it had been the other way round. Here, I walked a wet plank for the eleventh time, and he said "Again," and I understood, a half a second after I understood anything, that he was saying it because the plank was possible. He thought I could do it. Not eventually. That morning.
 
@@ -142,7 +142,7 @@ She set the lamp down. She came across the kitchen in two strides and put one fi
 
 "He had me pick them."
 
-"They will rub your hips green by spring." She let it fall. Then she did not move. She stood very still, with her hand still half out, and her eyes had gone somewhere past me, to the dark window and the black ridge that you could not see in it.
+"They will rub your hips green by summer." She let it fall. Then she did not move. She stood very still, with her hand still half out, and her eyes had gone somewhere past me, to the dark window and the black ridge that you could not see in it.
 
 "Your mother asked me once where to find stones like that," said Cindra. "Heavy. Flat. River stones. She would not say what for."
 
