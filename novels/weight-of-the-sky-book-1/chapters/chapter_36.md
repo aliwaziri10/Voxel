@@ -66,7 +66,7 @@ Nobody said anything. The cage hand with the bar picked up a ring and turned it.
 
 "That is the cuff that split," said a thin voice. It was the porter from the market, past forty, pushing to the front with his bare wrist held out ahead of him as if he feared a person might take it. "That is what I paid a week of plate pay for. That is what I wore to carry a stove."
 
-I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, grey stone cuffs that had cost a person two nights a month at the lowest Terrace for years. A Loam hauler with a face like a boiled ham held his up to the light, and turned it over, and turned it back.
+I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, grey stone cuffs that each stood for a Rite held at the Stone. A Loam hauler with a face like a boiled ham held his up to the light, and turned it over, and turned it back.
 
 "Mine is real," he said. Nobody had asked. "I held the Stone."
 
@@ -134,7 +134,7 @@ Behind the lamps came the squeak of a barrow, and I knew without looking that a 
 
 "How long?" said Cindra.
 
-"I do not know." He said it flatly, and it was the first time I had ever heard him say it. "It ends when it ends."
+"I do not know." He said it flatly and did not dress it up. "It ends when it ends."
 
 "The boy is a hazard on the lip road," said Ferrow, to nobody, in the voice of a man remarking on the weather. "I should keep him where the House can see him, Idris."
 
