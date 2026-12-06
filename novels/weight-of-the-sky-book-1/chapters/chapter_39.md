@@ -118,7 +118,7 @@ It was the plainest sentence he had said to me in all the six weeks. I looked at
 
 Nobody moved. Fitch's book slid off his stomach and went down three steps on its own.
 
-"She came to the shed every autumn for twelve years, for oil. She had a cord at her belt, with tags." His voice was dry as dust. "She used to ask me what a ledge sounded like when you knocked the underside of it. I told her, and she wrote nothing down. She said she kept it all in the knots. She went down more than she went up. She said that a Surveyor who only climbs measures only the half of the thing she is paid to measure."
+"She came to the shed every autumn for twelve years, for oil. She had a cord at her belt, with tags." His voice was dry as dust. "She used to ask me what a ledge sounded like when you knocked the underside of it. I told her, and she wrote nothing down. She said she kept it all in the knots."
 
 "My mother," I said.
 
