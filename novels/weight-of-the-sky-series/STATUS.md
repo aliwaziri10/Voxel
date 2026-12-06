@@ -26,6 +26,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-06: Book 1 chapter 13 written, proofread and stamped (2,453 words). It does not need a second proofread.
 - 2026-12-06: Book 1 chapter 14 written, proofread and stamped (2,713 words). It does not need a second proofread.
 - 2026-12-06: Book 1 chapter 15 written, proofread and stamped (2,329 words). It does not need a second proofread. Book 1 LEDGER.md now opens with a Proofread status table (one row per chapter).
+- 2026-12-06: Book 1 chapter 16 (Forged Cuffs) written, proofread, stamped and pushed (2,697 words, commit 441a79b); LEDGER.md row and entry added. It does not need a second proofread.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -34,7 +35,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Write chapter 16 from BEAT_MAP_11_40.md (Forged Cuffs, April 4): in the market a man wears a false Band and nearly dies under a load he cannot bear; a leak lifts Emrys over a stall just in time (no control, no use; only Linnea sees; he lands badly); Emrys tells Anselm; hook: Anselm says report it, and reporting means admitting a night out. The storekeeper of chapter 15 has read Linnea's page headed EMRYS: WEIGHT.
+1. Write chapter 17 from BEAT_MAP_11_40.md (The Report, April 7): Emrys tells Lowell the truth, including his own breach (the lip road after dark, and the lie to Cindra about the crate corner is his to carry too). Lowell delays punishment until after the retake. Ferrow takes charge of the inquiry and buries it. Hook: the special late sitting is posted for April 12. Chapter 16 left the lamp watch holding the two pieces of the forged cuff and Emrys's name; Anselm said to tell Lowell about the cuff. Read chapters 15 and 16 in full first, then write, proofread and push chapter 17 before starting 18.
 2. Continue in order, one chapter at a time, proofread before pushing.
 3. Proofread chapters 2 to 12 in strict order (the Proofread column in the Book 1 LEDGER.md shows which are done).
 4. Add VOICE_GUIDE.md and book_config.json for Book 1.
