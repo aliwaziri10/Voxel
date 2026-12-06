@@ -52,6 +52,18 @@ A Clay mender had been working further up the stair, setting a loose stone in th
 
 The mender considered this and went back to his stone.
 
+While Anselm was busy with the rope, Linnea came down the stair, tapped the flour off her ledger, and slid a folded sheet into my hand without looking at me, as if she were passing a note in class.
+
+It was ruled in her small square hand. Three columns, headed OIL, WOOL and THE REST, with dates down the side, and a line at the bottom marked GRAND TOTAL, underlined twice.
+
+"For your aunt," she said. "I did the first month from what my mother says she charges. Correct me where I'm wrong. The weight ledger is in the dye vats, and the keeper is being asked politely what he was paid, so this is the only paperwork I have time for."
+
+"I only told you about the inspection at a corner," I said. "For about a minute."
+
+"A minute is plenty for a column." She went pink, and picked a bit of flour off her sleeve. "And nobody should have to do a grand total alone."
+
+I put the sheet inside my coat, where it had no business and fitted anyway.
+
 Anselm came down the stair to me, unclipped the rope, and looked me over. I was white from hair to boots. Fitch was white from boots to hair, the other way round, and had begun to sneeze.
 
 "Higher," said Anselm.
