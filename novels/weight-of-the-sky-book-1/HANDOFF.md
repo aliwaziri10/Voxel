@@ -20,5 +20,10 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 ## State at end of chapter 35
 - Emrys climbs down the cut line, ties the seventh crate with a cage hitch, sheds three Ballast stones (five left, marked stone status unstated), kicks off the wall in time with the wind; Cindra ropes him at the road; Fitch coming up; storekeeper held by haulers; crate on the road, not yet opened; Ferrow claims it under his seal. Lowell not yet arrived.
 
+## Next chapters
+- 36 Caught in the Open must resolve Ferrow claiming the crate under his seal (added in ch 35, not in the beat map; Zia has not objected or approved). Beat: Lowell and haulers take the smugglers with the crates open.
+- Then 37 to 40 per BEAT_MAP_11_40.md. After that, proofread chapters 2 to 12.
+- Chapters 30 to 35 were checked only by the session that wrote them.
+
 ## Open for Zia
 - See STATUS.md, Open items.
