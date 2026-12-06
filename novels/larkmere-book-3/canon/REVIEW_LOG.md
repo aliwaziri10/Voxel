@@ -96,6 +96,7 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.38 EXPANDED 2026-12-06 10:37 IST (patch ch38_kdpfix.md): 2437 to 2437 words; a season, not a winter, of shame; checker strict items clean; blob eeac8076.
 - ch.39 EXPANDED 2026-12-06 10:37 IST (patch ch39_kdpfix.md): 2785 to 2785 words; Bryony wears trousers (ch28); checker strict items clean; blob 5e82646f.
 - ch.40 EXPANDED 2026-12-06 10:37 IST (patch ch40_kdpfix.md): 2492 to 2492 words; Bryony wears trousers (ch28); checker strict items clean; blob 024fab40.
+- ch.36 EXPANDED 2026-12-06 10:52 IST (patch ch36_road.md): 3344 to 3342 words; Ewan did not watch her leave (ch34: he heard her boots below the Rise with the knife in his hand); the thaw road climbs out of the valley past the foot of the Rise (ch1); same length so the chapter stays under the ceiling; checker strict items clean; blob e19722b8.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

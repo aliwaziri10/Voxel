@@ -1,0 +1,7 @@
+patch: ch36_road.md
+time: 2026-12-06 10:52 IST
+chapter: 36  blob now: c781e01e  blob expected: c781e01e
+words: 3344 to 3342
+WARNING: new text repeats 5-word runs already in the chapter: ['her back she had gone']
+blob after: e19722b831566440463cf507f5f0873bc2e5e391
+STATUS: APPLIED, strict items clean
