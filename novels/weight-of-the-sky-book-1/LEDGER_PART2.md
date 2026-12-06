@@ -12,6 +12,7 @@ The main file `LEDGER.md` is very large and is rewritten whole on every change, 
 | 31 | May 3, sixty-fourth day | 2873 | Yes (2026-12-07) | scanned and read before push |
 | 32 | May 6, sixty-seventh day, dusk | 2423 | Yes (2026-12-07) | scanned and read before push |
 | 33 | May 6, sixty-seventh day | 2388 | Yes (2026-12-07) | scanned and read before push |
+| 34 | May 6, sixty-seventh day | 2363 | Yes (2026-12-07) | scanned and read before push |
 
 ## Chapter entries
 
@@ -21,3 +22,4 @@ The main file `LEDGER.md` is very large and is rewritten whole on every change, 
 - Ch 31 (May 3, sixty-fourth day): Plan: tail of rope one turn round the rail foot, Fitch bears rope only (told to open his hands), Emrys on a short tether takes weight once a crate swings clear, low sling so the jerk rolls it, Cindra's neighbors with hidden lamps, Anselm near the grille. Emrys asks Fitch; Fitch says yes. Lucan warns Ferrow knows the day. No Lift used.
 - Ch 32 (May 6, sixty-seventh day, dusk): Fitch lured in as porter, ties the sling low, one turn at the rail; storekeeper ties Emrys to the rail with a cage hitch; swifts turn back; seven crates, not three; Emrys lets Fitch choose again; Cindra's neighbors on the road; storekeeper mentions an unnamed 'other gentleman'. No Lift used.
 - Ch 33 (May 6, sixty-seventh day): First crate rolls and spills rock in sight of the road; tall man bars the stair with the grille; storekeeper sends the rest over and Emrys is forced to lighten them (four more lost), floating on his tether; Fitch has used five of six draws (small ones, because lightened); storekeeper boots the sixth over unlightened; the seventh, split corner, still on the shelf.
+- Ch 34 (May 6, sixty-seventh day): Storekeeper cuts the anchor; Emrys gives up the evidence to lighten the sixth crate so Fitch can free the man's wrist and let go (six draws spent, no Crush); the man with the bad back says he will tell the headmaster about the cut and the knot; tall man leaves by the arch; storekeeper pushes the seventh crate over, it snags on a knob below; Emrys reaches for the Ballast buckle. Emrys still on his tether, heavily Thinned.
