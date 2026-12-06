@@ -8,13 +8,17 @@ He said it to the whole yard, in his pleasant voice. It was the fourth day of sp
 
 I took the sack. The weight went through my arms and into my knees and kept going. It was not half of anything. If it was half a proving sack, then the Winding House had been lying to candidates for years.
 
-I had hauled the dawn route with Cindra, as arranged, and come in at the second bell with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. Lowell had given the senior students turns at running the morning drill, and the turn that day was Lucan's. I had not thought what that might mean. I was thinking about it now.
+I had hauled the dawn route with Cindra, as arranged, and come in at the second bell with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They will watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
+
+When I came through the yard arch, a thirteen-year-old with a sunburned nose nudged the boy beside him and whispered, quite audibly, "That's him. Three times." The other boy whispered back, "Does he know?" and I thought, it is hard to know how to answer that.
+
+Lowell had given the senior students turns at running the morning drill, and the turn that day was Lucan's. I had not thought what that might mean. I was thinking about it now.
 
 "The carry is simple," Lucan told the yard. "East wall to west wall, three sacks to a stack, on the chalk mark, before the glass runs out. Loam first. The rest of us make do." He looked around the lanes until he found me. "Thale in lane two. Since you audit, you'll want the full benefit."
 
 Nobody laughed. That was almost worse. They simply went on stretching, and a few of them found other places to look.
 
-Linnea was in lane four. She caught my eye, shook her head once, a quarter inch, and then lifted two sacks as if they were pillows and tucked one under each arm. Fitch was in lane three, beaming at his own wrist. A Loam Delver carries weight the way a river carries a leaf. The weight goes in and sits there, and the Delver goes on with the conversation.
+Linnea was in lane four. She caught my eye, shook her head once, a quarter inch, and then lifted two sacks as if they were pillows and tucked one under each arm. Fitch was in lane three, beaming at his own wrist. A Loam Delver carries weight the way a river carries a leaf. The weight goes in and sits there, and the Delver goes on with the conversation. He had already had one small accident that morning, when he had tried to hold the hall door for a group of first-years and the door had come with him. He had apologized to it, too.
 
 "Go," said Lucan, and turned the glass.
 
@@ -30,9 +34,9 @@ It landed in lane three. Fitch, who was bending to pat his stack into line, put 
 
 Then he did look up. "Oh," he said. "Sorry, Em. Reflex."
 
-The yard laughed. It was not a cruel sound, which made it much worse. It was the easy laugh of people who have watched something go wrong in a way they could never do themselves, and it started in the Delvers and ran across the candidates and out to the grey tunics.
+The yard laughed. It was not a cruel sound, which made it much worse. It was the easy laugh of people watching a thing go wrong in a way they could never do themselves, and it started in the Delvers and ran across the candidates and out to the grey tunics.
 
-Lucan did not laugh. He waited until it had died, and then he spoke, quietly, in the voice you use for a thing you have been saving.
+Lucan did not laugh. He waited until it had died, and then he spoke, quietly, in the voice you use for a line you have been saving.
 
 "An audit means you stand in the room, Thale. It doesn't mean you move the furniture."
 
@@ -50,7 +54,9 @@ The second book. I had forgotten, for a day, that there was one.
 
 "Done," Lucan told the yard. "Take the glass. Hall in a quarter hour. Thale." He did not look at me. "The sack is in lane three. It's the one you dropped."
 
-They went, in twos and threes, out of the sun and into the hall. Delvers shouldered through the door in their Bands. The older students followed with their hands in their pockets. Lane two was a single sack on the chalk and a second beside it, and a third, lying where Fitch had put it down, with a small boot print on one corner.
+They went, in twos and threes, out of the sun and into the hall. Delvers shouldered through the door in their Bands. The older students followed with their hands in their pockets. The Slate woman, the one with the barrel, passed close enough that I smelled her pipe, and she said, without breaking stride and without much sympathy, "Nobody carries their first full set. I dropped mine on a goat." Then she was through the door, and I never learned whether that was kindness or a warning about goats.
+
+Lane two was a single sack on the chalk and a second beside it, and a third, lying where Fitch had put it down, with a small boot print on one corner.
 
 Fitch stood by it. He was the last one left in the yard, apart from me.
 
@@ -78,7 +84,7 @@ I carried it to lane two. I had done it twice before, so I knew where my feet wo
 
 That was a stack. Three sacks high, on the mark, a very small distance after the glass had run out.
 
-I went back and did the other lanes. It was not required. Nobody had asked me. But the three stacks nearest the wall had been left untidy, and I could not stand to see them like that. I took the sacks apart and built them up again, with my back aching and the cold coming off the cobbles through my boots, one at a time, while the hall bell rang and the Delvers inside began their drill. It took a long while. The sun moved across the yard. A pigeon came down and watched me for several minutes with plain disappointment.
+I went back and did the other lanes. It was not required. Nobody had asked me. But the three stacks nearest the wall had been left untidy, and I could not stand to see them like that. I took the sacks apart and built them up again, with my back aching and the cold coming off the cobbles through my boots, one at a time, while the hall bell rang and the Delvers inside began their lesson. It took a long while. The sun moved across the yard. A pigeon came down and watched me for several minutes with plain disappointment.
 
 At some point I became aware of a scratching sound. I looked up.
 
@@ -92,9 +98,15 @@ Linnea had come back out. She had not been called, and she had not gone in. She 
 
 "It's a boy who finished the full set, alone, after everyone else, and didn't stop." She turned a page. "You'd be amazed what people write down about the first. Nobody ever records the second."
 
+"You'll miss the hall."
+
+"I know the hall. I've been in it three days." She did not look up. "Fitch is telling them you were ill. He is telling them very badly. He said you had a swollen elbow, and then he said it was the other elbow."
+
+I laughed. It surprised me. It came out of my chest like a hiccup, and I put a sack down and sat on it and laughed until my ribs, which had not forgiven the post, told me to stop. Linnea went on writing. The corner of her mouth was doing something she would have denied in court.
+
 I went back to the stacks.
 
-Somewhere above me a window moved. I did not look up. I knew whose it was, because the window at the top of the second stair looked straight down on the yard, and because I had felt the weight of a very still person standing behind the glass. Lowell. He had been there a while. He did not open the window and he did not call, and when I finally did look, there was nothing but a pane of grey sky and the long dark shape of the wheel.
+Above me a window moved. I did not look up. I knew whose it was, because the window at the top of the second stair looked straight down on the yard, and because I had felt the weight of a very still person standing behind the glass. Lowell. He had been there a while. He did not open the window and he did not call, and when I finally did look, there was nothing but a pane of grey sky and the long dark shape of the wheel.
 
 I finished the last stack as the bell rang for noon. I stood back. Three sacks high, nine stacks of them, on the chalk, the length of the wall.
 

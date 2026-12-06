@@ -22,7 +22,7 @@ I took it back to the shed.
 
 Anselm looked at it for about as long as it takes to read a sign. "That one has opinions," he said, and handed it back, and I went out again.
 
-I brought him eleven stones before he kept one. The twelfth was brown and veined and rather ugly, and I had almost walked past it, and he turned it over twice in his big scarred hand and put it on the bench. Then another. By the time the light had come properly, there were eight stones in a row on the bench, and I understood that I had learned something, though I could not have told you what.
+I brought him eleven stones before he kept one. The twelfth was brown and veined and rather ugly, and I had almost walked past it, and he turned it over twice in his big scarred hand and put it on the bench. Then another. By the time the light had come properly, there were eight stones in a row on the bench, and I understood that I had learned a thing, though I could not have told you what.
 
 "Now you sew," said Anselm.
 
@@ -30,11 +30,13 @@ I brought him eleven stones before he kept one. The twelfth was brown and veined
 
 "I said I would show you. Your hands. Not mine."
 
-He showed me. It was a belt of heavy canvas, as wide as my palm, with a pocket for each stone sewn flat to the strap, and a buckle from an old harness. I had never sewn anything in my life. My first pocket looked like a drunk had done it. He unpicked it without a word and handed the needle back. The second was better. By the fourth I had stopped stabbing myself, and by the sixth the stitches had begun to march in a line, and he stood over me with his arms folded and did not say that it was good. He only said, "Again," when it was not, and nothing at all when it was. I found I could tell the difference by the nothing.
+He showed me. It was a belt of heavy canvas, as wide as my palm, with a pocket for each stone sewn flat to the strap, and a buckle from an old harness. I had never sewn anything in my life. My first pocket looked like a drunk had done it. He unpicked it without a word and handed the needle back. The second was better. I put the needle through my thumb on the third, and swore, mildly, and he said, "Good. Now you know where it goes," and handed me a rag. By the fourth I had stopped stabbing myself, and by the sixth the stitches had begun to march in a line, and he stood over me with his arms folded and did not say that it was good. He only said, "Again," when it was not, and nothing at all when it was. I found I could tell the difference by the nothing.
+
+I noticed, while I sewed, that his hands were not quite steady when he threaded the needle for me. It was a small tremor, like a leaf in a draught. He saw me see it, and the needle went through the eye on the first try, as if to prove a point, and he did not look at me again for a while.
 
 When the last stone was sewn in, he buckled the belt around my waist, over my shirt, and stepped back.
 
-It weighed about as much as a small dog that had given up. I felt it settle on my hips, cold and solid, and for the first time since the ridge I felt something that I can only call ground. I took a step. I took another. I could feel every stone. It was a very odd comfort, to be tied to the world by the waist.
+It weighed about as much as a small dog that had given up. I felt it settle on my hips, cold and solid, and for the first time since the ridge I felt what I can only call ground. I took a step. I took another. I could feel every stone. It was a very odd comfort, to be tied to the world by the waist.
 
 "This is Ballast," said Anselm. "Not a Band. It marks nothing. It tells nobody anything. You will wear it under your coat, and you will not discuss it."
 
@@ -114,7 +116,11 @@ His eyes came up, quite slowly. I do not know what was in his face. It was not a
 
 I let the breath out. I lowered my hands.
 
-We worked until the sun was up over the hill, and the first bell rang from the Winding House, and the yard began to fill. He taught me to fall. I should say, he taught me to be pushed, with his flat palm on my shoulder, by a man who weighed about as much as the belt and could still move me across a patch of earth with one finger. He taught me to find my feet when they went. He taught me to say, "Post," out loud. He never told me why. He never told me anything except what to do next, and I found, to my own astonishment, that it was enough.
+He taught me to read the wind next, which I had thought I knew. He wet a finger and held it up, and told me to do the same, and then he made me stand at the shed corner with my eyes shut while he said "Now," and "Now," and "Now," each time a breath before a gust came. "Wind comes in bursts," he said. "There is a gap before each one, and the gap tells you how big the burst will be. Count it. A short gap means a small gust, and a long gap means a hard one. Your feet will want to know before your head does." By the fortieth Now I could feel the hairs on my arm lift a heartbeat before the air did. I did not know it was a skill. I only knew it made me feel like a very small animal who has learned a very large trick.
+
+Then he taught me to fall. I should say that he taught me to be pushed, with his flat palm on my shoulder, by a man who weighed about as much as the belt and could still move me across a patch of earth with one finger. "No pretty falls," he said. "A pretty fall is a fall you planned. Tuck your chin. Spread it out. Roll over the shoulder, never the elbow, and when you stop, you name the nearest fixed thing before you check whether you are hurt." I rolled over a hundred times. I named a hundred posts. By the end my hips were already turning green, as Cindra would say they would, and I was gasping and grinning like a fool.
+
+We worked until the sun was up over the hill, and the first bell rang from the Winding House, and the yard began to fill. He taught me to find my feet when they went. He taught me to say, "Post," out loud. He never told me why. He never told me anything except what to do next, and I found, to my own astonishment, that it was enough.
 
 I should explain how strange that was. All my life, people had told me to do a thing again because I had failed at it. Nobody had ever told me to do a thing again because I was getting better. At the Stone, it had been the other way round. Here, I walked a wet plank for the eleventh time, and he said "Again," and I understood, a half a second after I understood anything, that he was saying it because the plank was possible. He thought I could do it. Not eventually. That morning.
 
