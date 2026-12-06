@@ -10,7 +10,7 @@
   "word_floor_max": 2700,
   "chapters_dir": "chapters",
   "voice_guide_path": "VOICE_GUIDE.md",
-  "stage": "plan_complete_no_chapters_written",
+  "stage": "all_40_chapters_written_kdp_prep",
   "manual_gates": {
     "continuity_voice_canon_review_complete": false,
     "banned_word_sweep_complete": false,
@@ -35,6 +35,7 @@
     "ai_disclosure_text": null
   },
   "history": [
-    "2026-11-12: title locked as Keel and Comb. Canon lock, heat ladder, voice guide, writer command and 40 briefs written. Name audit run against every file in the repo: Bryony, Fairlie, Ewan, Marrick, Tobiah, Ottoline, Abel, Trent all 0 hits."
+    "2026-11-12: title locked as Keel and Comb. Canon lock, heat ladder, voice guide, writer command and 40 briefs written. Name audit run against every file in the repo: Bryony, Fairlie, Ewan, Marrick, Tobiah, Ottoline, Abel, Trent all 0 hits.",
+    "2026-12-06: all 40 chapters are on main (see canon/REVIEW_LOG.md for every stamp). Stage field corrected from plan_complete_no_chapters_written. No gate was changed: each stays false until Zia confirms it. Ch.22 paragraph breaks pushed by hand (blob b4d8e2dd); ch.36 road line fixed by patch ch36_road (blob e19722b8). Manuscript builder added at tools/build_manuscript.py (paperback PDF 6x9 for KDP, EPUB for Kindle); paste-ready workflow in WORKFLOW_BUILD_TO_PASTE.yml."
   ]
 }
