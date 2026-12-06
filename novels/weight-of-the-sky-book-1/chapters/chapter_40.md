@@ -50,13 +50,13 @@ I saw it as a line of lesser darkness, a long sag of links between posts, hung a
 
 The first pillar stood below it, as Anselm had said, and a long way below.
 
-It rose out of the ridge like a tooth. It was a plain grey pillar of cut stone, thicker than a barrel, taller than Fitch and a half again, and it leaned. I had seen that by lightning and believed that I had been mistaken. It leaned out, away from the Well, toward the rock of the mountain, like a tired man leaning on a wall. A line of old marks ran down the side that faced the path, small and square and worn nearly flat, each one a name or a mark.
+It rose out of the ridge like a tooth. It was a plain grey pillar of cut stone, thicker than a barrel, taller than Fitch and a half again, and it leaned. I had seen that by lightning and believed that I had been mistaken. It leaned out, away from the Well, toward the rock of the mountain, like a tired man leaning on a wall.
 
-"Surveyors," said Anselm.
+"It is only stone," said Anselm.
 
 They were the first words he had spoken since the shed. He had stopped three paces from the pillar, with his back to it, and he did not turn round.
 
-"Every one cuts her mark when she first measures a pillar. It is the old rule. A name, a year, and the length of the lean." His voice was level. "I do not go past this. I told you. This is as far as I go."
+"I do not go past this," he said. His voice was level. "I told you. This is as far as I go."
 
 "I know."
 
@@ -68,17 +68,21 @@ I went up to the stone and put my hand on it. It was cold and a little damp, and
 
 "Fitch," I said. "The lantern."
 
-He opened the shutter by a hair. The yellow hand went up the pillar, a long slow stroke, and the marks came out of the dark one by one. They were not names I knew. The oldest were so worn that they looked like scratches left by a thumbnail, and the newer ones stood in clean small capitals, each with a number beside it, and the numbers were the lean, a hand's breadth, a finger, less. Nine lines. Ten. The pillar had been measured by a great many people who had come with a cord and gone home, and each of them had left a line.
+He opened the shutter by a hair. The yellow hand went up the pillar, a long slow stroke, and the face that looked at the path came out of the dark. It was plain grey stone, cut square and weathered smooth, with a stain of damp down one edge and nothing else on it at all. I went over it with my eyes and then with my fingers, and it gave me nothing. Fitch held the light for me without being asked, as steady as a post, and Linnea, on his back, leaned out far enough to see the top and said that it was taller than a pillar had any right to be.
 
-I looked for hers. I looked for a long time. I went down the whole face with my eyes, and up it again, and back, and it was not there.
+"Perhaps it is not here," said Linnea, quietly, from Fitch's back. "Pillars have four faces."
 
-"She did not cut it here," said Linnea, quietly. "Perhaps she did not measure this one."
+I stood back and looked up at it as far as the lantern would go. It leaned, as I had seen by lightning, away from the Well and toward the rock, and the lean was not small. A man who hung a plumb line beside it would have lost the line in the stone.
 
-"She measured all of them. Cindra said she was twelve years a Surveyor."
+"Why does it lean that way?" said Fitch.
 
-"Then she cut it on a face you have not looked at."
+"Pillars do not lean," said Linnea. "That is what pillars are for." She wrote it down, by feel, in the dark, and underlined it twice.
 
-I did look. I went round to the other side.
+"Mind the edge," said Anselm, without turning, which was all he said. I took the edge to mean the ledge, and set my feet with care, the nearest fixed thing first, as I had been taught.
+
+"My mother walked every one of these for twelve years," I said. "I only wanted to see the whole of it."
+
+I went round to the other side.
 
 I do not know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard grey earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
 
@@ -120,6 +124,6 @@ Fitch bent. The slit of yellow widened by a finger, and the mirror threw its sma
 
 Under my cuff the cord lay against my arm, and every brass tag on it was blank. I had carried it for weeks, a knot to a hand's breadth, and the tags had never once held a word. I thought of that, kneeling there. A whole cord of silence, and now a single name in stone, as sharp as the day it was cut, that either was hers or wore her face. I could not tell which. I had never wanted so much to be told.
 
-Six letters, deep and even, in the small square capitals that the Surveyors use, each stroke bright as a drawn knife. There was no year beside them. There was no number for the lean. There was only the one word, cut low on the wrong side of the stone where nobody was ever meant to read it, and the dust of it was still sharp on my thumb when I touched it.
+Six letters, deep and even, in small square capitals, each stroke bright as a drawn knife. There was only the one word, cut low on the wrong side of the stone where nobody was ever meant to read it, and the dust of it was still sharp on my thumb when I touched it.
 
 ISAURA
