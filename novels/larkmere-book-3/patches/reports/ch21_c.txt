@@ -1,0 +1,5 @@
+patch: ch21_c.md
+time: 2026-12-06 10:05 IST
+chapter: 21  blob now: fb339183  blob expected: 4b41d9d
+STATUS: FAILED, chapter untouched
+  ValueError: the chapter changed since the patch was written, or no blob was given
