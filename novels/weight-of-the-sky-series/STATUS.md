@@ -25,6 +25,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-06: Book 1 chapters 10 to 12 exist in the repo (pushed by another session; chapter 12 revised to reach the floor, commit 23e1b82). LEDGER.md entries for them added from a full read; not proofread.
 - 2026-12-06: Book 1 chapter 13 written, proofread and stamped (2,453 words). It does not need a second proofread.
 - 2026-12-06: Book 1 chapter 14 written, proofread and stamped (2,713 words). It does not need a second proofread.
+- 2026-12-06: Book 1 chapter 15 written, proofread and stamped (2,329 words). It does not need a second proofread. Book 1 LEDGER.md now opens with a Proofread status table (one row per chapter).
 
 ## Gates
 - genre_contract_approved: SET.
@@ -33,10 +34,10 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Write chapter 15 from BEAT_MAP_11_40.md (The Storeroom, April 1): the three trace the stamp to the Winding House stores; unnamed storekeeper with a burned thumb; crates hold raw Terrace rock; hook: the storekeeper sees Linnea's notebook.
+1. Write chapter 16 from BEAT_MAP_11_40.md (Forged Cuffs, April 4): in the market a man wears a false Band and nearly dies under a load he cannot bear; a leak lifts Emrys over a stall just in time (no control, no use; only Linnea sees; he lands badly); Emrys tells Anselm; hook: Anselm says report it, and reporting means admitting a night out. The storekeeper of chapter 15 has read Linnea's page headed EMRYS: WEIGHT.
 2. Continue in order, one chapter at a time, proofread before pushing.
-3. Proofread chapters 2 to 12.
-4. Add VOICE_GUIDE.md, book_config.json and HANDOFF.md for Book 1.
+3. Proofread chapters 2 to 12 in strict order (the Proofread column in the Book 1 LEDGER.md shows which are done).
+4. Add VOICE_GUIDE.md and book_config.json for Book 1.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.
