@@ -1,0 +1,8 @@
+patch: ch33_fix.md
+time: 2026-12-06 09:59 IST
+chapter: 33  blob now: d4a34f5a  blob expected: d4a34f5a
+words: 3032 to 3032
+WARNING: new text repeats 5-word runs already in the chapter: ['enough to take the curve', 'hot enough to take the', 'off the steam box while', 'the lantern had been lit']
+WARNING: capitalized words not on the cast or place list: ['Outside']
+blob after: 842965d7843bfdd8530b509ef76cab681e853030
+STATUS: APPLIED, strict items clean

@@ -1,0 +1,7 @@
+patch: ch35_fix.md
+time: 2026-12-06 09:59 IST
+chapter: 35  blob now: 64329abe  blob expected: 64329abe
+words: 3315 to 3325
+WARNING: new text repeats 5-word runs already in the chapter: ['and had said nothing at', 'had looked at her as', 'had said nothing at all', 'he had looked at her']
+blob after: d3807d79efbf07dbc2098ff9d29970061ab0c85c
+STATUS: APPLIED, strict items clean
