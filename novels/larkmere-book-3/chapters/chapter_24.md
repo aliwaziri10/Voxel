@@ -106,7 +106,7 @@ Tobiah considered this. He had not had a drop of the spring himself; it had been
 
 "He took the jar away with him."
 
-"People take jars." Tobiah whistled a short note through his teeth. "The pie woman had a spoon of the spring on the quay and cried in her apron, and then she bought two more and said it was the onions."
+"People take jars." Tobiah whistled a short note through his teeth. "The woman with the onions had a spoon of the spring on the quay and cried in her apron, and then she bought two more and said it was the onions."
 
 Ewan could not think what answer a man made to that, and made none. What had Abel got, off that spoon? Whatever it was, the old man was carrying it down the hill against his hip, round and tied, where it knocked at every other step. Ewan said that the fifth hive wanted looking at. The boy glanced at him, and at the spoon, which he had no reason to be holding out of doors, and went off to look at it with his ears their ordinary color and the veil still under his arm, and the old man came into sight again below the second bend.
 

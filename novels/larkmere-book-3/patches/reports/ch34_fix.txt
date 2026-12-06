@@ -1,0 +1,8 @@
+patch: ch34_fix.md
+time: 2026-12-06 09:55 IST
+chapter: 34  blob now: bf91cd72  blob expected: bf91cd72
+words: 2892 to 2890
+WARNING: habit word in new text: 'green' x1
+WARNING: new text repeats 5-word runs already in the chapter: ['that one one hard winter']
+blob after: 0b47dc12cb734fe4ce771d424359534f8ef1266e
+STATUS: APPLIED, strict items clean

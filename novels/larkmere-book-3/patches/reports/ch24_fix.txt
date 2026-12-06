@@ -1,0 +1,7 @@
+patch: ch24_fix.md
+time: 2026-12-06 09:55 IST
+chapter: 24  blob now: 2bf6c4f7  blob expected: 2bf6c4f7
+words: 2396 to 2398
+WARNING: new text repeats 5-word runs already in the chapter: ['a spoon of the spring', 'had a spoon of the']
+blob after: dff8a63d0e31084af6e20623685443410722464f
+STATUS: APPLIED, strict items clean

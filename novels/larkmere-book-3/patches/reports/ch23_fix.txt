@@ -1,0 +1,7 @@
+patch: ch23_fix.md
+time: 2026-12-06 09:55 IST
+chapter: 23  blob now: 9659d25b  blob expected: 9659d25b
+words: 2427 to 2426
+WARNING: new text repeats 5-word runs already in the chapter: ['abel who had never in', 'had never in his life', 'in his life believed in', 'never in his life believed']
+blob after: 2bd8466a97660b803ac2e02a1e1f28d0058efe91
+STATUS: APPLIED, strict items clean

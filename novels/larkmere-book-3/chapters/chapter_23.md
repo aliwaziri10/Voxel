@@ -42,7 +42,7 @@ He held her at arm's length then and looked her over, the way he had looked at e
 
 They went down together, with the pack riding on his back and neither willing to say why he had come. She did not ask. In all her time at his bench she had never once got more out of Abel Trent by asking. The hill dropped away ahead of them to the grey slate roofs and the quay, and the lake laid out beyond like a plank of pewter. He looked at it a long moment. He put the stick down in front of him and went on.
 
-"How far on is she," he said, at the first bend, "in days."
+"How far on is she," he said, at the first bend.
 
 It was the old question. He had put it to her on the slip every evening, and he would not take a feeling for an answer, nor a hope. She counted it off against her stride. The ribs were fair and wanted nothing. The strakes were home to the fifth on both sides. There was the heel, where the old keel had gone soft along a forearm's length and the new keel lay out on its trestles, waiting for its scarf to close.
 
@@ -64,11 +64,11 @@ He walked a few paces on that. At his yard they had cut eight to one when a boat
 
 The white eyebrow went up and stayed up. She heard what she had said, and heard how it must sound from a woman who had once eaten her dinner behind a stack of larch so that nobody would sit by her. He did not remark on it.
 
-"And days," said Abel.
+"And the water," said Abel.
 
-"Twenty, if the weather holds. Thirty if it doesn't."
+"Till the limes, if the weather holds."
 
-"Thirty," said Abel, who had never in his life believed in weather holding. He did not say what he wanted the number for. He seemed to lay it by, as he laid by a good crook of oak in the rafters, against a use he was not ready to name, and her stomach drew tight under her belt, and she lengthened her step to get ahead of it.
+"If the weather holds," said Abel, who had never in his life believed in it. He did not say what he wanted the answer for. He seemed to lay it by, as he laid by a good crook of oak in the rafters, against a use he was not ready to name, and her stomach drew tight under her belt, and she lengthened her step to get ahead of it.
 
 And there, in the middle of the glad uncomplicated warmth of walking beside him, she found it. It was not a thought. It was a pressure under the breastbone, the first trace of a draft in a shed that had been shut tight. The coast yard walked beside her, in a coat, with a stick. It was his stoop and his pack and the long slip going down to the water. It was everything she had ever wanted from a day's work, and it was an hour behind the hill, and he had walked all that way, and he had not said why.
 

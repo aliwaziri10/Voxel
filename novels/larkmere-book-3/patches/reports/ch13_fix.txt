@@ -1,0 +1,7 @@
+patch: ch13_fix.md
+time: 2026-12-06 09:55 IST
+chapter: 13  blob now: 8ef8abd4  blob expected: 8ef8abd4
+words: 2467 to 2466
+WARNING: new text repeats 5-word runs already in the chapter: ['of chalk from the sill', 'stub of chalk from the']
+blob after: 4782cd0073207328f30ffbd6c11577d77e45ef79
+STATUS: APPLIED, strict items clean

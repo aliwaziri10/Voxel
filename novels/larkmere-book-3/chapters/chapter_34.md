@@ -66,7 +66,7 @@ So he let it be. He kept his hands on her back and did not rub or pat.
 
 "If I'd come up."
 
-She left it lying there. He looked past her shoulder at the wall, where the light from the shingle came between the boards and laid its green bars across the old plaster. He had made himself answer this a thousand times, on a thousand nights, and he had given himself many answers, most of them handsome. In one he caught her by the wrist. In another he walked down to the quay beside her with his hands in his pockets and said a thing so wise that she turned round. He had grown very fond of that one one hard winter. None of them was true, and he was too tired and too full of her to dress the true one.
+She left it lying there. He looked past her shoulder at the wall, where the light from the shingle came between the boards and laid its green bars across the old plaster. He had made himself answer this a thousand times, on a thousand nights, and he had given himself many answers, most of them handsome. In one he caught her by the wrist. In another he walked down to the quay beside her with his hands in his pockets and said a thing so wise that she turned round. He had grown very fond of that one, one hard winter. None of them was true, and he was too tired and too full of her to dress the true one.
 
 "I would have said go," he said.
 
@@ -136,4 +136,4 @@ She took them away and leaned toward him until her forehead came to rest against
 
 It was uncomfortable almost at once. His back began to complain. One of her feet must have gone to sleep, for he felt her flex it cautiously against the boards, and flex it again, without lifting her head by the breadth of a hair. He did not lift his. He had a notion that whichever of them sat up first would be taken to have meant it, and he saw from the stubborn set of her breathing that she had the same notion, and the corner of his mouth moved, and he felt hers move in answer.
 
-The stove ticked. The fire had settled to a red murmur and wanted another stick, and could want it. Across the table the empty jar stood beside the folded veil with its clean round mouth open to the room. Through the gap in the wall the lantern on the shingle burned green and did not waver, and its light lay over her knuckles and his, while her forehead rested warm now against his own and neither of them moved to undo it.
+The stove ticked. The fire had settled to a red murmur and wanted another stick, and could want it. Across the table the empty jar stood beside the folded veil with its clean round mouth open to the room. Through the gap in the wall the lantern outside burned green and did not waver, and its light lay over her knuckles and his, while her forehead rested warm now against his own and neither of them moved to undo it.
