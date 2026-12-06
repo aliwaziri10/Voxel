@@ -54,7 +54,7 @@ So I tried. I stood on the planks with my arms at my sides and thought, with all
 
 "It's science."
 
-I am not afraid of spiders. I am not afraid of much, which is a strange thing to say about a boy who spent the previous week clinging to a post, but there it is. I looked at the spider and the spider looked at me, and neither of us was impressed. The bead did not move. Linnea screwed the lid on with a snort of disgust and wrote something in the ledger with unusual force.
+I am not afraid of spiders. I am not afraid of much, which is a strange thing to say about a boy who spent the previous week clinging to a post, but there it is. I looked at the spider and the spider looked at me, and neither of us was impressed. The bead did not move. Linnea screwed the lid on with a snort of disgust and wrote a line in the ledger with unusual force.
 
 "Entry five," she said. "Spider: no effect."
 
@@ -62,29 +62,29 @@ Then the draught came up out of the dusk, thick with the smell of wet stone, and
 
 I should say that I had not been trying to do anything. I had given up. I was standing with my arms hanging, thinking about supper, and the smell of the Well went up my nose like a feather, and I sneezed.
 
-The floor went away.
+The floor went soft.
 
-It did not drop. The planks stayed exactly where they were. It was me that went. I felt the old, sick lurch in my stomach, the cage-drop lurch, and my boots, which had been standing flat on the oak, were suddenly standing on nothing in particular, and my heels came up, and then my toes, and I rose a hand's breadth off the platform and hung there, swaying, with the belt dragging at my hips like an anchor.
+It did not drop. The planks stayed exactly where they were. It was me that went. I felt the old, sick lurch in my stomach, the cage-drop lurch, and my boots, which had been standing flat on the oak, stopped pressing on it. I was still standing on the floor. I simply no longer weighed on it. The planks felt like a table under a thin cloth.
 
-The stones held me. That was the first thing I understood. They did not let me go far. I rose until the canvas strap went tight and the eight river stones bit into my ribs, and there I stopped, a boy-shaped bag on a short string, turning gently, with the warm draught leaning on my back.
+At my hips the eight river stones hung as heavy as ever, because they had not leaked a grain, and for the first time I understood what Anselm's belt was for. I was a boy-shaped bag with an anchor sewn to him. The anchor kept me down. It did not keep me still.
 
-And it was leaning toward the west door.
+And the draught was leaning toward the west door.
 
-"Em," said Fitch, in a very small voice.
+"Em," said Fitch, in a very small voice. "The bead."
 
 "I know."
 
-"Em, you're floating."
+"It's gone right to the bottom."
 
 "I know, Fitch."
 
-The draught took me. It was not a gale. It did not have to be. A boy who weighs only his belt is a leaf, and a leaf goes where the air goes, and the air was going through the weigh-house and out of the west door toward the rail and the dusk beyond it. I felt myself slide. My boots dragged along the oak. The belt scraped and clinked. The brass bead on the beam above me had dropped to the very bottom of its track, and in the corner of my eye I saw Linnea lunge for her ledger.
+The draught took me. It was not a gale. It did not have to be. A boy who weighs only his belt is a leaf with a pocketful of stones, and a leaf goes where the air goes, only slower. I felt myself slide. My boots skated along the oak. The belt scraped and clinked. The brass bead on the beam above me had dropped to the very bottom of its track, and in the corner of my eye I saw Linnea lunge for her ledger.
 
 "Fixed," I said, out loud, to nobody. "Fixed. Fixed."
 
-The nearest fixed thing was the post of the west door, a square oak upright as thick as my waist, six strides away and getting closer. I had not found it before. I had not looked. But my eyes had gone straight to it, as they had gone to the iron post behind the shed, and my arms went out before I told them to.
+The nearest fixed thing was the post of the west door, a square oak upright as thick as my waist, six strides away and getting closer. I had not looked for it before. I had not needed to. But my eyes had gone straight to it, as they had gone to the iron post behind the shed, and my arms went out before I told them to.
 
-I got both hands on it. The wood was cold and rough, and the draught pulled my legs out behind me like a flag, and for a long breath I hung off the side of that post with the whole dark drop of the Well forty paces away and my boots pointing at the rafters. I did not say please. I said, "Post," very clearly, three times, and held on.
+I got both hands on it. The wood was cold and rough, and the draught dragged my legs out sideways, boots skating on the oak, and for a long breath I hung off the side of that post with the whole dark drop of the Well forty paces away and eight stones pulling at my waist. I did not say please. I said, "Post," very clearly, three times, and held on.
 
 Fitch hit me like a wall.
 
@@ -110,7 +110,7 @@ And Linnea, who had every right in the world to be frightened, was not. She stoo
 
 "I am always serious. Count for me."
 
-I counted. It was the longest ten breaths of my life. The draught pushed and Fitch pulled and the post creaked, and I could feel the old weight begin to come back the way blood comes back into a numb foot, from the toes upward, with a great deal of complaint. First my boots dropped onto the planks. Then my knees. Then the rest of me, all at once, in a heap with Fitch on top of it.
+I counted. It was the longest ten breaths of my life. The draught pushed and Fitch pulled and the post creaked, and I could feel the old weight begin to come back the way blood comes back into a numb foot, from the toes upward, with a great deal of complaint. First my boots pressed into the planks. Then my knees. Then the rest of me, all at once, in a heap with Fitch on top of it.
 
 The bead slid back up the beam to its old notch and stopped.
 
@@ -128,11 +128,11 @@ Nobody moved for a while. The warm wind went on blowing through the shed. In the
 
 Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I had not seen on him in fifteen years. He was not laughing. His face was trying very hard to do four things at once.
 
-"You floated," he said.
+"You went light," he said.
 
 "A bit."
 
-"You floated, and I caught you, and I wasn't even thinking." He looked at his own hands. "Em, that wasn't Bearing. That was just me."
+"You went light, and I caught you, and I wasn't even thinking." He looked at his own hands. "Em, that wasn't Bearing. That was just me."
 
 "I know. Thank you."
 
