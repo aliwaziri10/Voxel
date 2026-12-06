@@ -1,0 +1,37 @@
+# Paste this file into the repo in the browser as:
+#   .github/workflows/build-keel-and-comb.yml
+# Then: Actions tab, "Build Keel and Comb manuscript", Run workflow.
+# When it finishes, open the run and download the artifact "keel-and-comb-manuscript".
+# It holds the 6 x 9 paperback interior PDF (KDP paperback) and the EPUB (Kindle eBook).
+name: Build Keel and Comb manuscript
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install fonts and Python packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-liberation
+          python3 -m pip install reportlab pypdf pyphen
+      - name: Build the PDF and the EPUB from the chapter files
+        working-directory: novels/larkmere-book-3
+        run: python3 -I tools/build_manuscript.py
+      - name: Keep the files
+        uses: actions/upload-artifact@v4
+        with:
+          name: keel-and-comb-manuscript
+          path: |
+            novels/larkmere-book-3/build/Keel_and_Comb_paperback_interior.pdf
+            novels/larkmere-book-3/build/Keel_and_Comb.epub
+          if-no-files-found: error
