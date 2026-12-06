@@ -47,8 +47,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 
 ## Next steps, in order
 1. Book 1: write chapter 36. See the Book 1 HANDOFF.md.
-2. Proofread Book 1 chapters 2 to 12 in order.
-3. Add VOICE_GUIDE.md and book_config.json for Book 1.
+2. Add VOICE_GUIDE.md and book_config.json for Book 1.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.

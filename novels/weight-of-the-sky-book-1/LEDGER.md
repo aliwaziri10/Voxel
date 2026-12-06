@@ -7,17 +7,17 @@ Word counts are whole-file counts taken live from the repo on 2026-12-06 (chapte
 | Ch | Date (day of spring) | Words | Proofread | Note |
 |----|----------------------|-------|-----------|------|
 | 1 | March 1 | 2,475 | Yes (2026-12-06) | |
-| 2 | March 2 | 2,382 | No | first draft |
-| 3 | March 2 | 2,278 | No | first draft; 22 under the floor, left unpadded per charter |
-| 4 | March 2 (night) | 2,326 | No | first draft |
-| 5 | March 3 | 2,313 | No | pushed from another session |
-| 6 | March 4 | 2,311 | No | first draft, revised |
-| 7 | March 5 | 2,337 | No | first draft, revised |
-| 8 | March 9 | 2,375 | No | first draft; entry below says 2,392, live count is 2,375 |
-| 9 | March 12 | 2,456 | No | first draft; entry below says 2,469, live count is 2,456 |
-| 10 | March 15 | 2,551 | No | read in full for continuity only |
-| 11 | March 15 | 2,307 | No | read in full for continuity only |
-| 12 | March 19 | 2,340 | No | revised to reach floor (commit 23e1b82); read for continuity only |
+| 2 | March 2 | 2,382 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 3 | March 2 | 2,278 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 4 | March 2 (night) | 2,326 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 5 | March 3 | 2,313 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 6 | March 4 | 2,311 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 7 | March 5 | 2,337 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 8 | March 9 | 2,375 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 9 | March 12 | 2,456 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 10 | March 15 | 2,551 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 11 | March 15 | 2,307 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
+| 12 | March 19 | 2,340 | Yes (per Zia, 2026-12-07) | no proofread commit in repo; do not redo |
 | 13 | March 23 | 2,453 | Yes (2026-12-06) | |
 | 14 | March 28 | 2,713 | Yes (2026-12-06) | under the 3,000 ceiling |
 | 15 | April 1 | 2,329 | Yes (2026-12-06) | |

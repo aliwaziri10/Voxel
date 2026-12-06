@@ -4,7 +4,7 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 
 ## Where we are
 - Chapters 1 to 35 are written. NEXT IS CHAPTER 36. Always list chapters/ and recent commits first.
-- Proofread: 1 and 13 onward. NOT proofread: 2 to 12. LEDGER.md (one file) has the table and entries.
+- Proofread: all chapters (2 to 12 on Zia's word, 2026-12-07; do not redo). LEDGER.md (one file) has the table and entries.
 
 ## Read first
 1. novels/EDITORIAL_CHARTER.md and novels/HUMAN_WRITING.md
@@ -22,7 +22,7 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 
 ## Next chapters
 - 36 Caught in the Open must resolve Ferrow claiming the crate under his seal (added in ch 35, not in the beat map; Zia has not objected or approved). Beat: Lowell and haulers take the smugglers with the crates open.
-- Then 37 to 40 per BEAT_MAP_11_40.md. After that, proofread chapters 2 to 12.
+- Then 37 to 40 per BEAT_MAP_11_40.md.
 - Chapters 30 to 35 were checked only by the session that wrote them.
 
 ## Open for Zia
