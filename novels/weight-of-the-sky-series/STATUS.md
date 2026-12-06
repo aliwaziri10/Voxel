@@ -27,6 +27,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-06: Book 1 chapter 14 written, proofread and stamped (2,713 words). It does not need a second proofread.
 - 2026-12-06: Book 1 chapter 15 written, proofread and stamped (2,329 words). It does not need a second proofread. Book 1 LEDGER.md now opens with a Proofread status table (one row per chapter).
 - 2026-12-06: Book 1 chapter 16 (Forged Cuffs) written, proofread, stamped and pushed (2,697 words, commit 441a79b); LEDGER.md row and entry added. It does not need a second proofread.
+- 2026-12-06: Book 1 chapter 17 (The Report) written, proofread, stamped and pushed (2,328 words, commit ee43be7); LEDGER.md row and entry added. It does not need a second proofread.
 
 ## Gates
 - genre_contract_approved: SET.
@@ -35,7 +36,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Write chapter 17 from BEAT_MAP_11_40.md (The Report, April 7): Emrys tells Lowell the truth, including his own breach (the lip road after dark, and the lie to Cindra about the crate corner is his to carry too). Lowell delays punishment until after the retake. Ferrow takes charge of the inquiry and buries it. Hook: the special late sitting is posted for April 12. Chapter 16 left the lamp watch holding the two pieces of the forged cuff and Emrys's name; Anselm said to tell Lowell about the cuff. Read chapters 15 and 16 in full first, then write, proofread and push chapter 17 before starting 18.
+1. Write chapter 18 from BEAT_MAP_11_40.md (The Missing Page, April 9): Linnea's notebook page about the leak is torn out. Suspicion splits the three; Fitch is hurt to be doubted. Hook: Lucan has seen the page. Chapter 17 left these facts: the storekeeper read the page headed EMRYS: WEIGHT in chapter 15 and Fitch now scrubs his vault; Ferrow took the curl of wood and says he will have the stores' book examined; Lowell has posted the special sitting for the forty-third day of spring; Emrys withheld the stores and the leak from Lowell; Cindra has not been told. Read chapters 16 and 17 in full first, then write, proofread and push chapter 18 before starting 19.
 2. Continue in order, one chapter at a time, proofread before pushing.
 3. Proofread chapters 2 to 12 in strict order (the Proofread column in the Book 1 LEDGER.md shows which are done).
 4. Add VOICE_GUIDE.md and book_config.json for Book 1.
