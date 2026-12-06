@@ -1,0 +1,6 @@
+patch: ch35_a.md
+time: 2026-12-06 10:27 IST
+chapter: 35  blob now: d3807d79  blob expected: d3807d7
+words: 3325 to 3325
+blob after: c2b57e3acf26c65f5bf576dff71e26e75df0079b
+STATUS: APPLIED, strict items clean

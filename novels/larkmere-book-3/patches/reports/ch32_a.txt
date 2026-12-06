@@ -1,0 +1,7 @@
+patch: ch32_a.md
+time: 2026-12-06 10:27 IST
+chapter: 32  blob now: dc051178  blob expected: dc05117
+words: 2942 to 2941
+WARNING: new text repeats 5-word runs already in the chapter: ['across and came back yellow', 'and came back yellow to', 'back yellow to the eyebrows', 'came back yellow to the']
+blob after: ae10b073ff48ac328f13ea4ac7e088283a391a08
+STATUS: APPLIED, strict items clean

@@ -86,6 +86,9 @@ Started 2026-12-04 IST by Claude chat, at Zia's request: fix everything, make it
 - ch.40 EXPANDED 2026-12-06 10:12 IST (patch ch40_a.md): 2498 to 2487 words; honey line cut back; self-contradicting box sentence; first crossing was the night before; checker strict items clean; blob f022f483.
 - ch.30 EXPANDED 2026-12-06 10:26 IST (patch ch30_a.md): 2367 to 2367 words; "She had a key" read as Bryony; it is Ottoline; checker strict items clean; blob d8ffd3c4.
 - ch.40 EXPANDED 2026-12-06 10:26 IST (patch ch40_b.md): 2487 to 2492 words; in ch.27 Bryony puts the box into Ewan's hands and in ch.28 it sits on the Honey House bench, so the original history was right; checker strict items clean; blob 4cfaca19.
+- ch.32 EXPANDED 2026-12-06 10:27 IST (patch ch32_a.md): 2942 to 2941 words; Bryony is Tobiah's sister and is in the room, so Tobiah is the one who rowed over; Ewan voice has no measuring comparison; checker strict items clean; blob ae10b073.
+- ch.34 EXPANDED 2026-12-06 10:27 IST (patch ch34_a.md): 2890 to 2890 words; Ewan voice never uses boats or measuring; checker strict items clean; blob 0ba256ea.
+- ch.35 EXPANDED 2026-12-06 10:27 IST (patch ch35_a.md): 3325 to 3325 words; Bryony voice never uses honey comparisons; checker strict items clean; blob c2b57e3a.
 
 ## OPEN FOR ZIA (editorial judgment, NOT changed)
 - Launch timeline: ch.35 morning to the launch in ch.39 is about three days on the page (ch.36 next day, ch.37 the day after, ch.38/39 launch day), while ch.35 says "a week". Now vague ("the whole week") so it reads as Bryony's pessimism; Zia may want it tightened.

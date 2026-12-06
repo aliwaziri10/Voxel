@@ -1,0 +1,7 @@
+patch: ch34_a.md
+time: 2026-12-06 10:27 IST
+chapter: 34  blob now: 0b47dc12  blob expected: 0b47dc1
+words: 2890 to 2890
+WARNING: new text repeats 5-word runs already in the chapter: ['no law of bees or']
+blob after: 0ba256ea44910821ca74807eb1356a982ab68e9f
+STATUS: APPLIED, strict items clean
