@@ -4,7 +4,7 @@ Updated 2026-12-07. Read CANON_GUARD.md first.
 
 ## Names
 - Series title: The Unsinking (confirmed by Zia in chat, 2026-12-06). Two web searches showed no book series by that exact name; Amazon, trademarks and a repo-wide search are not checked.
-- Book 8 title: The Last Altitude (replaces The Weight of the Sky).
+- Book 8 title: The Last Altitude.
 - Pen name: Garrett Ridley. Zia's Amazon Books search showed no results. KDP author page, trademarks, domain and social handles are not checked (PEN_NAME_SHORTLIST.md).
 
 ## Series length
