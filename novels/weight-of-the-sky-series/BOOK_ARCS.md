@@ -65,7 +65,7 @@ Spring, age 18. Terrace 7 and 8. The party reaches the last Terrace. Deep Ache i
 - Reveal R4: what the Floor is, and that Isaura is held there.
 
 ### Book 8: The Last Altitude
-Autumn, age 18 to 19 (birthday in this book). The Floor and the Crown. (Retitled 2026-12-06 from The Weight of the Sky.)
+Autumn, age 18 to 19 (birthday in this book). The Floor and the Crown.
 - Antagonist: Harrowgate.
 - Trial: open the lid and face what the choice costs.
 - Altitude 8 Crown. Letting Go: he releases his own power for the final act.
