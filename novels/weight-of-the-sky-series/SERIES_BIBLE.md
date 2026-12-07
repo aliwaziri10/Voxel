@@ -1,6 +1,6 @@
 # The Unsinking: Series Bible
 
-Series title: The Unsinking (changed 2026-12-06 from The Weight of the Sky, which other books already use; Zia confirmed the change in chat 2026-12-06). Book 8 is retitled The Last Altitude (Zia gave a free hand, 2026-12-06). The folder name is unchanged.
+Series title: The Unsinking (confirmed by Zia, 2026-12-06). Book 8 is retitled The Last Altitude (Zia gave a free hand, 2026-12-06). The folder name is unchanged.
 
 Third imprint. Pen name: Garrett Ridley (chosen by Zia, 2026-12-06). Written 2026-12-05. Read `novels/EDITORIAL_CHARTER.md` first, then this folder in this order: SERIES_BIBLE.md, CANON_LOCK.md, BOOK_ARCS.md, CLUE_LEDGER.md, WRITER_RULES.md, STATUS.md.
 
