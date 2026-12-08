@@ -26,7 +26,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 6. `novels/FACTORY_HANDOFF.md`
 7. `GENRE_DECISION.md`, `novels/FROZEN_DO_NOT_EDIT.md` (frozen books are never edited)
 8. Humanizer chain: `humanizer.py`, `test_humanizer.py`, `novels/HUMAN_WRITING.md`, `PROOFREAD_RULES.md`
-9. Third imprint (progression fantasy, pen name not chosen): `novels/the-unsinking-series/STATUS.md`, then the files it lists. No chapters before Zia sets the gates in that STATUS.md.
+9. Third imprint, The Unsinking (progression fantasy, pen name Garrett Ridley): `novels/the-unsinking-series/CANON_GUARD.md` first, then `novels/the-unsinking-series/STATUS.md` and the files it lists. Book 1 is complete; STATUS.md holds the current state and next steps.
 
 ## One-time setup: Claude Project with the repo files loaded (browser only)
 Goal: every chat opened inside the Project starts with the key files already loaded, so no session is clueless. DONE by Zia on 2026-10-24: the Project named "Github" now holds the files below and shows about 4 percent of project capacity used (plenty of room to add more). Check the Project's Context box first. If the files are listed, skip to "Keep it fresh". Added 2026-10-25: also tick `REPO_ACCESS_RULE.md` (step 5) and sync, so every chat sees the repo rule.
