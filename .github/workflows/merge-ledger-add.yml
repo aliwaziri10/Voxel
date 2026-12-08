@@ -1,0 +1,52 @@
+name: Merge ledger helper files
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Merge every LEDGER_ADD file into its ledger
+        run: |
+          set -e
+          python3 - <<'PY'
+          import glob, re, subprocess
+          for h in sorted(glob.glob('novels/*/LEDGER_ADD_*.md')):
+              a = open(h, encoding='utf-8').read()
+              parts = re.split(r'^##(TARGET|ROWS|ENTRIES|STATE)[ \t]*', a, flags=re.M)
+              d = {parts[i]: parts[i + 1] for i in range(1, len(parts), 2)}
+              target = d['TARGET'].strip()
+              rows = d.get('ROWS', '').strip('\n')
+              ents = d.get('ENTRIES', '').strip('\n')
+              ents = re.sub(r'\n(### Ch )', r'\n\n\1', ents)
+              t = open(target, encoding='utf-8').read()
+              lines = t.split('\n')
+              if rows:
+                  idx = [i for i, l in enumerate(lines) if re.match(r'^\| \d+ \|', l)]
+                  assert idx, 'no table rows found in ' + target
+                  assert idx[-1] - idx[0] + 1 == len(idx), 'table rows are not contiguous'
+                  lines[idx[-1] + 1:idx[-1] + 1] = rows.split('\n')
+              t = '\n'.join(lines)
+              if ents:
+                  t = t.rstrip('\n') + '\n\n' + ents + '\n'
+              for n in re.findall(r'^\| (\d+) \|', rows, flags=re.M):
+                  assert len(re.findall(r'^\| %s \|' % n, t, flags=re.M)) == 1, 'row %s' % n
+              for n in re.findall(r'^### Ch (\d+) ', ents, flags=re.M):
+                  assert len(re.findall(r'^### Ch %s ' % n, t, flags=re.M)) == 1, 'entry %s' % n
+              open(target, 'w', encoding='utf-8').write(t)
+              subprocess.check_call(['git', 'rm', '-q', h])
+              print('merged', h, 'into', target)
+          PY
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to merge"; exit 0; fi
+          git commit -m "Ledger: merge LEDGER_ADD helper files (rows and entries)"
+          git push
