@@ -122,7 +122,7 @@ I knelt down. My knees met the swept earth and I felt the cold of it come up thr
 
 Fitch bent. The slit of yellow widened by a finger, and the mirror threw its small hard moon up the pillar, and the cut stood out clean from the dark.
 
-Under my cuff the cord lay against my arm, and every brass tag on it was blank. I had carried it for weeks, a knot to a hand's breadth, and the tags had never once held a word. I thought of that, kneeling there. A whole cord of silence, and now a single name in stone, as sharp as the day it was cut, that either was hers or wore her face. I could not tell which. I had never wanted so much to be told.
+Under my sleeve the cord lay against my arm, and every brass tag on it was blank. I had carried it for weeks, a knot to a hand's breadth, and the tags had never once held a word. I thought of that, kneeling there. A whole cord of silence, and now a single name in stone, as sharp as the day it was cut, that either was hers or wore her face. I could not tell which. I had never wanted so much to be told.
 
 Six letters, deep and even, in small square capitals, each stroke bright as a drawn knife. There was only the one word, cut low on the wrong side of the stone where nobody was ever meant to read it, and the dust of it was still sharp on my thumb when I touched it.
 
