@@ -15,8 +15,8 @@ Updated 2026-12-08. Read CANON_GUARD.md first.
 Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensity rule are in WRITER_RULES.md.
 
 ## Where each book stands
-- Book 1, The Boy Who Would Not Sink: all 40 chapters are written and pushed (2,319 to 2,873 words each, all inside the 3,000 ceiling). LEDGER.md covers chapters 1 to 40. Chapters 2 to 12 are marked proofread per Zia with no proofread commit; do not redo them. Chapter 40's cord line was fixed on 2026-12-08 (commit 9b033ce2). Still to add: VOICE_GUIDE.md and book_config.json.
-- Book 2, The Winding House: chapters 1 to 10 are written and pushed (2026-12-08). Details in the-unsinking-book-2/HANDOFF.md and LEDGER.md.
+- Book 1, The Boy Who Would Not Sink: all 40 chapters are written and pushed (2,278 to 2,873 words each, counted live across all 40 on 2026-12-08; none over the 3,000 ceiling, chapter 3 is 22 words under the 2,300 floor). LEDGER.md covers chapters 1 to 40. Chapters 2 to 12 are marked proofread per Zia with no proofread commit; do not redo them. Chapter 40's cord line was fixed on 2026-12-08 (commit 9b033ce2). A scripted check found bells used as hours in chapters 6, 7, 9, 10 and 12; the lines are listed in the-unsinking-book-1/HANDOFF.md. Still to add: VOICE_GUIDE.md and book_config.json.
+- Book 2, The Winding House: chapters 1 to 15 are written and pushed (2026-12-08). Its LEDGER.md stops at chapter 11; chapters 12 to 15 are described in the-unsinking-book-2/HANDOFF.md until the ledger is updated.
 - Books 3 and 4: arc summaries only (BOOK_ARCS.md).
 
 ## Gates
@@ -26,9 +26,11 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensi
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Book 2 chapter 11 (Lucan's Price), then one chapter at a time.
-2. Books 3 and 4: arc-level plan with set pieces and the same ladder now; full chapter entries only when the book before is nearly written.
-3. Book 1: VOICE_GUIDE.md and book_config.json.
+1. Book 2 LEDGER.md: add rows and entries for chapters 12 to 15 and refresh its state sections (helper file merged by a one-time workflow, as done for Book 1).
+2. Book 2 chapter 16 (Three Columns), then one chapter at a time. Settle first that chapter 12 already put Linnea's table on the shed board (see the Book 2 HANDOFF.md, Next, item 2). The thread of Cindra's licence from chapter 13 has no payoff in any beat map; chapter 19 is the natural place.
+3. Second-session reads still owed in Book 2: chapters 9, 10, 11 and 15.
+4. Book 1: replace the bells used as hours (chapters 6, 7, 9, 10, 12), lift chapter 3 over the 2,300 floor, add VOICE_GUIDE.md and book_config.json.
+5. Books 3 and 4: arc-level plan with set pieces and the same ladder now; full chapter entries only when the book before is nearly written.
 
 ## Decided on Zia's behalf, 2026-12-08
 - Rising Intensity rule added to WRITER_RULES.md (commit 2417da1e, ZIA-APPROVED by delegation).
