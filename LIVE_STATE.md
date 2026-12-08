@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `47295807` (2026-12-08 16:57 IST).
+Built from commit `3b56a4ba` (2026-12-08 16:58 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,12 +26,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 15 | 15 | 2026-12-08 16:54 IST | 2026-12-08 16:56 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 10:19 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `3b56a4ba` 2026-12-08 16:58 IST: STATUS: fix stale Book 1 word range and Book 2 chapter count, update next steps, record Book 1 fixes
 - `47295807` 2026-12-08 16:57 IST: Book 1 HANDOFF: merge live edits, fix stale Book 2 status and word range, record bell-as-hour lines and chapter 3 floor
 - `f15a683c` 2026-12-08 16:56 IST: Book 2 HANDOFF: after chapter 15, stale lines removed, chapters 12 to 15 facts and next steps added
 - `a488b7b3` 2026-12-08 16:54 IST: Book 2: chapter 15, What Lucan Saw
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `82a6a3c6` 2026-12-08 11:32 IST: Book 2: chapter 11, Lucan's Price, written fresh
 - `21c76c61` 2026-12-08 10:19 IST: Book 2: chapter 7 two canon fixes, chapter 8 fixed, chapters 9 and 10 written; ledger, handoff, status updated
 - `b75eaaac` 2026-12-08 10:09 IST: Book 2 HANDOFF and CANON_LOCK: chapter 7 pushed, chapter 6 second-session proofread recorded, October 6 and November 14/20 dates corrected, next is ch
-- `c84df115` 2026-12-08 10:08 IST: Book 2 LEDGER: stamp chapter 6 second-session proofread, add chapter 7 row, state, flagged facts and entry
