@@ -1,0 +1,44 @@
+name: Live State
+
+on:
+  push:
+    paths-ignore:
+      - LIVE_STATE.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-state
+  cancel-in-progress: false
+
+jobs:
+  state:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build LIVE_STATE.md
+        run: python scripts/make_live_state.py
+
+      - name: Commit LIVE_STATE.md
+        run: |
+          git config user.name "live-state-bot"
+          git config user.email "live-state-bot@users.noreply.github.com"
+          git add LIVE_STATE.md
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "LIVE_STATE: auto-refresh after push"
+            git pull --rebase origin ${{ github.ref_name }}
+            git push origin ${{ github.ref_name }}
+          fi
