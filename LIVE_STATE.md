@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `197f520e` (2026-12-08 11:40 IST).
+Built from commit `fe448432` (2026-12-08 11:41 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 09:36 IST | ok |
-| `novels/the-unsinking-book-2` | 12 | 12 | 2026-12-08 11:40 IST | 2026-12-08 11:35 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 12 | 12 | 2026-12-08 11:41 IST | 2026-12-08 11:35 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 10:19 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `fe448432` 2026-12-08 11:41 IST: Book 2: chapter 12, four added beats to reach the word floor
 - `197f520e` 2026-12-08 11:40 IST: Book 2: chapter 12, The Pin
 - `13b4e1f0` 2026-12-08 11:35 IST: Book 2: chapter 11 stamped in ledger and handoff; show-in-chat rule recorded; next is chapter 12
 - `0c70874e` 2026-12-08 11:33 IST: Book 2: chapter 11, two added beats to reach the word floor
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `679b07dc` 2026-12-08 09:42 IST: ZIA-APPROVED: Book 2 chapter 6 (First Lessons), draft plus second-session edits, proofread against canon, beat map and writer rules
 - `d692d20e` 2026-12-08 09:36 IST: ZIA-APPROVED: Book 1 HANDOFF, record chapter 40 cord line fix and correct Book 2 status line
 - `20f86158` 2026-12-08 09:36 IST: ZIA-APPROVED: Book 2 HANDOFF, chapters 3 to 5 second-session proofread recorded, chapter 6 not in repo
-- `b5edf756` 2026-12-08 09:34 IST: Create live-state.yml
