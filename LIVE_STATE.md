@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0c7d0f18` (2026-12-08 17:18 IST).
+Built from commit `b00b2605` (2026-12-08 17:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `b00b2605` 2026-12-08 17:19 IST: Book 2 ledger additions for chapter 17 (helper file, to be merged into LEDGER.md)
 - `0c7d0f18` 2026-12-08 17:18 IST: Book 2: chapter 17, Ferrow's Visit (2,306 words, scanned clean)
 - `78343091` 2026-12-08 17:16 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `aefdeced` 2026-12-08 17:11 IST: Book 2 ledger additions for chapter 16 (helper file, to be merged into LEDGER.md)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9308f32d` 2026-12-08 11:52 IST: Book 2: chapter 12 proofread: Lucan reads the thumb cut, wall line, end beat added to reach the word floor (2,366 words)
 - `dfc200b6` 2026-12-08 11:52 IST: Book 2: chapter 13 proofread: rope continuity fixed, House-scale check fixed, tag tray, Fitch beat and clue link added to reach the word floor (2,439 
 - `dfd53a57` 2026-12-08 11:44 IST: Book 2: chapter 13, Haulers' Day
-- `fe448432` 2026-12-08 11:41 IST: Book 2: chapter 12, four added beats to reach the word floor
