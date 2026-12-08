@@ -43,10 +43,10 @@ Alive for the whole book: every name above. No death in Book 2.
 Book 2 is Year 1, autumn. No weekday or month names on the page; Emrys counts by season ("the third day of autumn").
 - September 1: chapters 1 and 2 (weigh-in, the roof, the missing oat scale).
 - Early October: Fitch's Clay Rite (about the middle of the term).
-- October 15: the Weighing Hall sitting, the midpoint (about chapters 19 to 21).
+- October 6 (the thirty-sixth day of autumn): the Weighing Hall sitting, the midpoint (about chapters 19 to 21). Corrected from October 15 on 2026-12-08 to match chapters 4 and 5 and BEAT_MAP.md.
 - October 20: Emrys turns 16 (about chapter 22).
 - November 10 to 14: the term ranking contest in the open shaft, the Trial, the fall, the Letting Go and Draft (about chapters 35 to 38).
-- November 28: Reveal R1 and the end of term (chapter 40).
+- November 14: Reveal R1 (chapter 39). November 20: end of term (chapter 40). Corrected from November 28 on 2026-12-08 to match BEAT_MAP_31_40.md.
 
 ## Clues and the reveal (CLUE_LEDGER.md is the source)
 - Clue 2a placed in chapter 1: a Slate cuff and a Loam cuff of the same width both weigh true against the brass House weight.
