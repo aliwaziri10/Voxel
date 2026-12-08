@@ -1,6 +1,6 @@
 # Writer Rules: The Unsinking
 
-Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it. Revised 2026-12-06 (third review), fourth review 2026-12-06: readers aged 10 to 18, pace rules added.
+Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in full (strict order, no padding, verify before trusting, fix in the file, stamp every chapter). These rules add to it. Revised 2026-12-06 (third review), fourth review 2026-12-06: readers aged 10 to 18, pace rules added. Rising Intensity rule added 2026-12-08.
 
 ## Voice
 - First person, past tense, Emrys narrating. Dry, observant, quick to joke, honest about being scared.
@@ -17,6 +17,12 @@ Binding on every profile and session. `novels/EDITORIAL_CHARTER.md` applies in f
 - Raise danger with shorter sentences. Slow down only for the one emotional beat a chapter has earned.
 - Every chapter ends on a hook: a question, a reversal or a new danger. Never end on a summary or a moral.
 - Surprises must be fair. A twist has to trace back to clues already on the page (CLUE_LEDGER.md).
+
+## Rising intensity (added 2026-12-08)
+- Every book is built as a ladder of set pieces. Each trial, scare or reversal costs more or risks more than the one before it, and the book's biggest set piece sits in the last fifth of the book.
+- The beat map gives every chapter an intensity from 1 to 5, with 5 as the Trial. A stretch of five chapters may not end lower than it began, unless its last chapter is the earned quiet one after a 4 or a 5.
+- Ten chapters on, the stakes must be higher on the page than they were ten chapters before: a bigger danger, a closer deadline, or a friend with more to lose.
+- No set piece repeats the shape of an earlier one in the same book (same place, same threat, same solution).
 
 ## The progression ledger (keep one file per book: `LEDGER.md`)
 Update after every chapter. Fields:
