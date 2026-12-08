@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b5edf756` (2026-12-08 09:34 IST).
+Built from commit `20f86158` (2026-12-08 09:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 07:22 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-2` | 5 | 5 | 2026-12-08 09:23 IST | 2026-12-08 09:14 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 5 | 5 | 2026-12-08 09:23 IST | 2026-12-08 09:36 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 09:14 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `20f86158` 2026-12-08 09:36 IST: ZIA-APPROVED: Book 2 HANDOFF, chapters 3 to 5 second-session proofread recorded, chapter 6 not in repo
 - `b5edf756` 2026-12-08 09:34 IST: Create live-state.yml
 - `41577f1c` 2026-12-08 09:33 IST: ZIA-APPROVED: START_HERE rule 0d, read LIVE_STATE.md first, old name removed, handoff before ending
 - `a8b61748` 2026-12-08 09:32 IST: ZIA-APPROVED: add make_live_state.py, writes LIVE_STATE.md (auto repo snapshot, no AI, no key)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `29d23c5d` 2026-12-08 09:04 IST: Book 2 chapter 5 (Page Eleven): written, scanned and pushed
 - `921facee` 2026-12-08 08:21 IST: Book 2 LEDGER: add chapter 4
 - `d9fad9e2` 2026-12-08 08:21 IST: Book 2 chapter 4 (The True Scale): written, scanned and pushed
-- `ba4669cc` 2026-12-08 08:19 IST: Book 2 LEDGER: new file, chapters 1 to 3
