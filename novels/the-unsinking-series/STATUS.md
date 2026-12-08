@@ -16,7 +16,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 
 ## Where each book stands
 - Book 1, The Boy Who Would Not Sink: all 40 chapters are written and pushed (2,319 to 2,873 words each, all inside the 3,000 ceiling, counted live 2026-12-08). LEDGER.md covers chapters 1 to 40 (rows and entries for 36 to 40 added 2026-12-08, commit b3a3dbb3). Chapters 36 to 40 were read in full and scanned on 2026-12-08 (clean). Chapters 2 to 12 are marked proofread per Zia in LEDGER.md with no proofread commit; do not redo them. Still to add: VOICE_GUIDE.md and book_config.json.
-- Book 2, The Winding House: chapters 1 and 2 only (pushed 2026-12-07 as supplied by Zia). No beat map, no canon lock, no ledger and no HANDOFF.md yet. Chapter 3 waits for the approved beat map (BEAT_MAP_PROTOCOL.md).
+- Book 2, The Winding House: chapters 1 and 2 only. Chapter 1 proofread and pushed 2026-12-08 (2,323 words, commit dd11829b, blob checked against the proofread file). Chapter 2 not proofread (2,191 words, under the floor; a weekday name and two bells-as-hours to fix). HANDOFF.md created in the book folder (commit da3b1393). No beat map, canon lock or ledger yet. Chapter 3 waits for the approved beat map (BEAT_MAP_PROTOCOL.md).
 - Books 3 and 4: arc summaries only (BOOK_ARCS.md).
 
 ## Gates
@@ -26,11 +26,12 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Book 2 canon lock and HANDOFF.md, written before any beats (BEAT_MAP_PROTOCOL.md steps 1 and 4). Audit every new name against all Voxel novels first.
-2. Book 2 beat map at full protocol density (15 to 20 lines per chapter) with a rising-intensity ladder, in batches of ten chapters, each batch approved by Zia before the next. Chapter 3 is written only after the map is approved.
-3. Books 3 and 4: arc-level plan with set pieces and the same ladder now; full chapter entries only when the book before is nearly written.
-4. Book 1: VOICE_GUIDE.md and book_config.json.
-5. Add a Rising Intensity rule to WRITER_RULES.md (locked file; needs Zia's approval in chat and a ZIA-APPROVED commit).
+1. Book 2 chapter 2: proofread and bring to the floor (flags in the Book 2 HANDOFF.md).
+2. Book 2 canon lock, written before any beats (BEAT_MAP_PROTOCOL.md steps 1 and 4). Chapters 1 and 2 add no new names; audit every name that appears in the beat map against all Voxel novels first.
+3. Book 2 beat map at full protocol density (15 to 20 lines per chapter) with a rising-intensity ladder, in batches of ten chapters, each batch approved by Zia before the next. Chapter 3 is written only after the map is approved.
+4. Books 3 and 4: arc-level plan with set pieces and the same ladder now; full chapter entries only when the book before is nearly written.
+5. Book 1: VOICE_GUIDE.md and book_config.json.
+6. Add a Rising Intensity rule to WRITER_RULES.md (locked file; needs Zia's approval in chat and a ZIA-APPROVED commit). Proposed wording was sent to Zia in chat on 2026-12-08.
 
 ## Open items for Zia
 - Who drew the red line under Emrys's name (chapter 1 hook, chapter 3 pasted over): unresolved on purpose.
@@ -41,3 +42,5 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - Chapter 40: the first pillar hums faintly under Emrys's palm with no Thin. CLUE_LEDGER.md puts the hum under the rock in Book 3, revealed by Thin. Say whether the early hum stays, or the Book 3 clue changes to build on it.
 - Chapter 40: Isaura's cord is under Emrys's cuff; earlier ledger entries put it above the elbow. Say if one should change.
 - Book 1 HANDOFF.md previously said chapter 40 adds new canon that Surveyors cut name, year and lean on pillars. The page does not say that. It was removed on 2026-12-08. If you want such a rule, say so and it goes in as new canon.
+- Book 2 chapter 1 adds the Weighing Hall (a sealed room under the wheel house where Ferrow will weigh Emrys mid-term). It is new and unlocked, and it suits the Book 2 midpoint. Say whether it stays.
+- Book 2 chapter 2 ends with the oat scale stolen from the grounds shed. Say who took it, or leave it for the beat map.
