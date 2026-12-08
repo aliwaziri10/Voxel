@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `99cedd43` (2026-12-08 10:07 IST).
+Built from commit `c84df115` (2026-12-08 10:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c84df115` 2026-12-08 10:08 IST: Book 2 LEDGER: stamp chapter 6 second-session proofread, add chapter 7 row, state, flagged facts and entry
 - `99cedd43` 2026-12-08 10:07 IST: Book 2 chapter 7 (The Open Shaft): written, scanned, proofread against canon and beat map (2,658 words)
 - `eb44dda6` 2026-12-08 10:06 IST: Book 2 chapter 6: second-session proofread, one muddy sentence in the slab scene fixed (2,363 words)
 - `d1c7fddc` 2026-12-08 09:43 IST: ZIA-APPROVED: Book 2 HANDOFF, chapter 6 pushed, what was fixed in the draft, next is chapter 7
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cd6c1146` 2026-12-08 09:22 IST: Book 2: chapter 3 second-session proofread (counted spans and bell-as-hour removed)
 - `e4fd682c` 2026-12-08 09:21 IST: Book 2: chapters 1 to 5 second-session proofread (counted spans and a bell-as-hour removed, one self-echo and one negative parallelism fixed, spelling
 - `6220eaa4` 2026-12-08 09:14 IST: ZIA-APPROVED: fix the one broken series path in the Book 2 beat map; handoff, status and ledger now describe a single Book 2 folder
-- `4e40dd6e` 2026-12-08 09:14 IST: ZIA-APPROVED: move Book 2 chapters 3 and 4, the four beat map files and the ledger into the-unsinking-book-2, content unchanged
