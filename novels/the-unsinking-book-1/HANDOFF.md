@@ -1,14 +1,19 @@
 # HANDOFF: The Unsinking, Book 1: The Boy Who Would Not Sink (folder the-unsinking-book-1)
 
-Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text. Updated 2026-12-08.
+Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text. Updated 2026-12-08 (third update).
 
 ## Where we are
-- Book 1 is complete: all 40 chapters are written and pushed (2,319 to 2,873 words each, counted live 2026-12-08).
+- Book 1 is complete: all 40 chapters are written and pushed (2,278 to 2,873 words each, counted live across all 40 chapters on 2026-12-08).
 - LEDGER.md covers chapters 1 to 40. Chapters 36 to 40 were read in full and scanned on 2026-12-08 (no em dashes, digits only in headings, no months, weekdays, bells, hedges or not-X-but-Y).
 - Chapter 40, one line changed 2026-12-08 (commit 9b033ce2): the cord line now says "under my sleeve", matching the cord above the elbow in earlier chapters. Nothing else in the chapter changed.
 - STATUS.md in the series folder is current. Read it with CANON_GUARD.md first.
-- Still to do for Book 1: VOICE_GUIDE.md and book_config.json.
-- Next book: The Winding House (the-unsinking-book-2). Checked live 2026-12-08: it has chapters 1 to 5 pushed, a full beat map, LEDGER.md and CANON_LOCK.md. Its own HANDOFF.md says where it stands.
+- Still to do for Book 1: VOICE_GUIDE.md and book_config.json, and the two fixes listed below.
+- Next book: The Winding House (the-unsinking-book-2). Checked live 2026-12-08: it has chapters 1 to 15 pushed, a full beat map, LEDGER.md (behind, see its HANDOFF.md) and CANON_LOCK.md. Its own HANDOFF.md says where it stands and is the place to work from.
+
+## Found by a scripted check of all 40 chapters on 2026-12-08, not yet fixed
+1. Bells used as hours, which the series style bans forbid: chapter 6 line 13 ("come in at the second bell"), chapter 7 line 123 ("the first bell rang from the Winding House"), chapter 9 lines 27 and 81 ("past the eighth bell", "after the eighth bell"), chapter 10 lines 65 and 73 ("after the eighth bell"), chapter 12 line 147 ("at the second bell"). The lip-road rule is a curfew; restate it by the lamps or the cage, not by a numbered bell, and keep the rule itself. Other bell mentions (cage bell, a bell for the next candidate, a bell on a mistake) are signals, not hours, and stay. Check chapters 6, 7, 9, 10 and 12 against the beat map before editing, and fix one chapter at a time in the file.
+2. Chapter 3 is 2,278 words, under the 2,300 floor. Add one short earned beat; do not pad.
+3. All other checks were clean: no em dashes, no digits in the body, no month or weekday names (the one hit in chapter 7 is the verb "march"), no chapter over 3,000 words.
 
 ## Where Book 1 ends (continuity for Book 2; every line is from the chapters, read 2026-12-08)
 - Emrys Thale, 15, no Band, narrator. Altitude 1 (Lightness) plus a new skill from chapter 39: lowering a load gently with Lift, up to about his own weight, wrist cold afterwards. Longest Float so far: about a day and a half (evening of May 6 to the grey before dawn on May 8), ended by the weight returning from the toes up.
@@ -21,9 +26,10 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text. Updated 20
 - The red line under Emrys's name stays unresolved.
 
 ## Zia's rules
-- One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up to 3,000. Seasons for dates, no digits in chapters. Free tools only. The Speaker is not shown or named without asking.
+- One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up to 3,000. Seasons for dates, no digits in chapters. No em dashes. Free tools only. The Speaker is not shown or named without asking.
 - Open questions for Zia are listed in the series STATUS.md, Open items.
 
 ## Process notes
 - LEDGER.md is about 91 KB. A full rewrite through the connector is unsafe. Add new rows and entries through a small helper file merged by a one-time workflow, as done on 2026-12-08 (the connector gets a 403 on workflow files; Zia pastes them in the web editor).
 - LEDGER_PART2.md is retired. Do not write there.
+- Every chapter is shown to Zia in full in the chat before it is pushed, then fetched back to confirm. Before overwriting any file, read its live version: another session may have changed it.
