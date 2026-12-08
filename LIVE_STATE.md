@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `aea3c4ae` (2026-12-08 23:51 IST).
+Built from commit `d5cb6123` (2026-12-08 23:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 18 | 18 | 2026-12-08 23:51 IST | 2026-12-08 17:19 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 18 | 18 | 2026-12-08 23:57 IST | 2026-12-08 17:19 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d5cb6123` 2026-12-08 23:57 IST: Book 2 errata: chapters 1 and 4, Emrys felt Lift fall to a quarter in the weigh-house behind the Proving Court (Book 1 chapter 24), not in the Proving
 - `aea3c4ae` 2026-12-08 23:51 IST: Book 2: chapter 18, Rehearsal (2,686 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensity 4.
 - `85abe979` 2026-12-08 18:19 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `9ad6bc73` 2026-12-08 17:19 IST: Book 2 HANDOFF: after chapter 17, current state block, ledger merge notes, next steps
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `47295807` 2026-12-08 16:57 IST: Book 1 HANDOFF: merge live edits, fix stale Book 2 status and word range, record bell-as-hour lines and chapter 3 floor
 - `f15a683c` 2026-12-08 16:56 IST: Book 2 HANDOFF: after chapter 15, stale lines removed, chapters 12 to 15 facts and next steps added
 - `a488b7b3` 2026-12-08 16:54 IST: Book 2: chapter 15, What Lucan Saw
-- `b33d835b` 2026-12-08 11:56 IST: Book 2: chapter 14, The Beam (2,392 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words)
