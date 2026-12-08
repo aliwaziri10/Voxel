@@ -16,7 +16,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensi
 
 ## Where each book stands
 - Book 1, The Boy Who Would Not Sink: all 40 chapters are written and pushed (2,319 to 2,873 words each, all inside the 3,000 ceiling). LEDGER.md covers chapters 1 to 40. Chapters 2 to 12 are marked proofread per Zia with no proofread commit; do not redo them. Chapter 40's cord line was fixed on 2026-12-08 (commit 9b033ce2). Still to add: VOICE_GUIDE.md and book_config.json.
-- Book 2, The Winding House: chapters 1 to 5 are written and pushed. Chapters 1 and 2 are proofread (2,323 words, commit dd11829b; 2,383 words, commit 705b806b). Chapter 5 is 2,319 words (commit 29d23c5d). The chapters, the full 40-chapter beat map, LEDGER.md, CANON_LOCK.md and HANDOFF.md are all in novels/the-unsinking-book-2/.
+- Book 2, The Winding House: chapters 1 to 10 are written and pushed (2026-12-08). Details in the-unsinking-book-2/HANDOFF.md and LEDGER.md.
 - Books 3 and 4: arc summaries only (BOOK_ARCS.md).
 
 ## Gates
@@ -26,7 +26,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensi
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Book 2 chapter 6 (First Lessons), then one chapter at a time.
+1. Book 2 chapter 11 (Lucan's Price), then one chapter at a time.
 2. Books 3 and 4: arc-level plan with set pieces and the same ladder now; full chapter entries only when the book before is nearly written.
 3. Book 1: VOICE_GUIDE.md and book_config.json.
 

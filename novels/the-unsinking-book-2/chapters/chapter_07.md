@@ -10,7 +10,7 @@ The toes of my boots hung over the edge of the open shaft, and Anselm had told m
 
 It was the fifth day of autumn, and the sun had not yet cleared the wheel house. I had signed the House Book at first light, which took one line and a pen that Lowell held out without looking up. Anselm had been waiting at the study door. "Grounds hours," he had said, and he had walked me across the yard and past the wheel house to the one place in the House I had spent my whole life walking round.
 
-Now I looked. The shaft was a square throat in the yard, as wide as a barn and railed on all four sides. The wall went down in great blocks of black stone, each block greener than the one above it. Then the green gave out, and then the blocks, and below that was grey. It was not mist. It was grey the way a held breath is grey, flat and without a floor, and I stopped looking for the bottom about as deep as the wheel house is tall.
+Now I looked. The shaft was a square throat in the yard, as wide as a barn and railed on all four sides. The wall went down in great blocks of black stone, each block greener than the one above it. Then the green gave out, and then the blocks, and below that was grey. It was grey the way a held breath is grey, flat and without a floor, and I stopped looking for the bottom about as deep as the wheel house is tall.
 
 "How deep?" I said.
 
@@ -50,7 +50,7 @@ I said the gate. I said it inside my head, the way I had said it under Lowell's 
 
 "It has opinions. Tell it I am not interested."
 
-I told it. The knee listened, with an ill grace. A bird crossed the shaft at the level of my chin, going from one side of the grey to the other as though it were a lane in the yard. I hated that bird. It did nothing at all, and did it better than I did.
+I told it. The knee listened, with an ill grace. A bird came over the yard wall, making for the far roofs. At the rail it swung wide, as birds always did at the Well, and went the long way round. I envied it. Nobody had told it to stand there with its toes over the edge.
 
 "Twenty-two."
 
@@ -78,7 +78,7 @@ Anselm got up off the bucket and stood over me with the broom.
 
 "You did not."
 
-"Basalt, in my second year. The ranking was the same, and so was the beam." He looked out at the iron. "I was sick over the side halfway. I am told it is still falling."
+"Loam, in my second year. The ranking was the same, and so was the beam." He looked out at the iron. "I was sick over the side halfway. I am told it is still falling."
 
 I laughed, and could not stop for a moment, and he waited with his face blank. It was the longest speech he had made to me that autumn, and I understood that it was a gift, and that he would deny it if I thanked him.
 

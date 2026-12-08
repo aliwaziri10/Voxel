@@ -1,6 +1,6 @@
 # HANDOFF: The Unsinking, Book 2, The Winding House (folder the-unsinking-book-2)
 
-Repo: aliwaziri10/Voxel. Updated 2026-12-08, after chapter 7. Read in this order: novels/EDITORIAL_CHARTER.md, the-unsinking-series/CANON_GUARD.md, WRITER_RULES.md (now with the Rising Intensity rule), the Book 2 section of BOOK_ARCS.md, this book's CANON_LOCK.md, the end-of-book summary in the-unsinking-book-1/HANDOFF.md, then this file, then the next chapter's entry in BEAT_MAP.md (or its continuation file) and the last rows of LEDGER.md. Also read LIVE_STATE.md at the repo root: a script rebuilds it after every push.
+Repo: aliwaziri10/Voxel. Updated 2026-12-08, after chapter 10. Read in this order: novels/EDITORIAL_CHARTER.md, the-unsinking-series/CANON_GUARD.md, WRITER_RULES.md (now with the Rising Intensity rule), the Book 2 section of BOOK_ARCS.md, this book's CANON_LOCK.md, the end-of-book summary in the-unsinking-book-1/HANDOFF.md, then this file, then the next chapter's entry in BEAT_MAP.md (or its continuation file) and the last rows of LEDGER.md. Also read LIVE_STATE.md at the repo root: a script rebuilds it after every push.
 
 ## Where we are
 - LIVE STATE (checked against LIVE_STATE.md and the GitHub file listing on 2026-12-08, before and after chapter 7; LIVE_STATE.md at commit d1c7fddc matched this file, the ledger and the chapters folder): everything for Book 2 is in this folder: chapters 1 to 7 in chapters/, BEAT_MAP.md (chapters 1 to 10), BEAT_MAP_11_20.md, BEAT_MAP_21_30.md, BEAT_MAP_31_40.md, LEDGER.md, CANON_LOCK.md and this file. Chapters 3 and 4, the beat maps and the ledger were first pushed under an old folder name by a session that did not know about the rename (commit e653f5d1). They were moved here on 2026-12-08 with content unchanged, the old folder was removed, and the one broken path in BEAT_MAP.md was fixed. Write only under the-unsinking-* folders.
@@ -32,5 +32,6 @@ Recorded in full in CANON_LOCK.md. In short: the Weighing Hall stays and is the 
 One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up to 3,000. Seasons for dates, no digits, no weekday or month names, no bells as hours. No em dashes. The Speaker is not shown or named without asking. When a story question is open, Claude decides and says so in one line; it does not park the question for Zia.
 
 ## Next
-1. Chapter 8 (The Scale Comes Home, September 9) from BEAT_MAP.md. Read chapter 7 first (and proofread it, since it has had no second-session read), then write, scan, push, stamp, and add the ledger row. Chapter 8 must keep the rule that Emrys uses nothing and that the scale's return is not explained.
-2. Chapters 1 to 6 have had a second-session proofread. Chapter 7 has not.
+1. Chapter 11 (Lucan's Price, September 15) from BEAT_MAP_11_20.md. Emrys has the pin, wrapped; the scale hangs under a rag with a nail in the pin's seat. Chapter 12 has Lucan see the pin in the shed, so chapter 11 or 12 must get it back there.
+2. Chapters 8 to 10 pushed 2026-12-08; 9 and 10 need a second-session read. Chapter 7 had its second read (bird and Basalt errors fixed).
+3. Flagged, not locked: the oat scale has a notch the Loam cuff reads to; Lowell has mended pens since childhood.
