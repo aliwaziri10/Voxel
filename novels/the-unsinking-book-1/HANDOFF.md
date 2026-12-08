@@ -5,9 +5,10 @@ Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text. Updated 20
 ## Where we are
 - Book 1 is complete: all 40 chapters are written and pushed (2,319 to 2,873 words each, counted live 2026-12-08).
 - LEDGER.md covers chapters 1 to 40. Chapters 36 to 40 were read in full and scanned on 2026-12-08 (no em dashes, digits only in headings, no months, weekdays, bells, hedges or not-X-but-Y).
+- Chapter 40, one line changed 2026-12-08 (commit 9b033ce2): the cord line now says "under my sleeve", matching the cord above the elbow in earlier chapters. Nothing else in the chapter changed.
 - STATUS.md in the series folder is current. Read it with CANON_GUARD.md first.
 - Still to do for Book 1: VOICE_GUIDE.md and book_config.json.
-- Next book: The Winding House (the-unsinking-book-2). It has chapters 1 and 2 only and no beat map. See the series STATUS.md, Next steps.
+- Next book: The Winding House (the-unsinking-book-2). Checked live 2026-12-08: it has chapters 1 to 5 pushed, a full beat map, LEDGER.md and CANON_LOCK.md. Its own HANDOFF.md says where it stands.
 
 ## Where Book 1 ends (continuity for Book 2; every line is from the chapters, read 2026-12-08)
 - Emrys Thale, 15, no Band, narrator. Altitude 1 (Lightness) plus a new skill from chapter 39: lowering a load gently with Lift, up to about his own weight, wrist cold afterwards. Longest Float so far: about a day and a half (evening of May 6 to the grey before dawn on May 8), ended by the weight returning from the toes up.
