@@ -1,0 +1,39 @@
+name: Rename series folders to The Unsinking
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Rename folders and fix every path reference
+        run: |
+          set -e
+          OLD="weight-of-the-""sky"
+          test -d "novels/${OLD}-series"
+          test -d "novels/${OLD}-book-1"
+          test -d "novels/${OLD}-book-2"
+          git mv "novels/${OLD}-series" novels/the-unsinking-series
+          git mv "novels/${OLD}-book-1" novels/the-unsinking-book-1
+          git mv "novels/${OLD}-book-2" novels/the-unsinking-book-2
+          FILES=$(grep -rlE "${OLD}" --exclude-dir=.git --exclude-dir=.github . || true)
+          echo "Files with old paths: $FILES"
+          for f in $FILES; do
+            sed -i "s/${OLD}-series/the-unsinking-series/g; s/${OLD}-book-1/the-unsinking-book-1/g; s/${OLD}-book-2/the-unsinking-book-2/g" "$f"
+          done
+          if grep -rniE "weight[ _-]of[ _-]the[ _-]sky" --exclude-dir=.git --exclude-dir=.github . ; then
+            echo "Old name still found, stopping."
+            exit 1
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "ZIA-APPROVED: series is The Unsinking, rename old-name folders to the-unsinking-series, the-unsinking-book-1, the-unsinking-book-2 and fix paths"
+          git push
