@@ -20,6 +20,8 @@ It was the fifteenth day of autumn. I had stood a hundred and forty at the lip o
 
 The pin was in my coat now, in its three turns of ledger paper. Anselm had stopped asking for it back on the thirteenth day, which in Anselm is permission. The scale hung in the shed under its rag, with a bent nail where the pin belonged, and the number on Linnea's wrist that morning had said fifty-six.
 
+I had gone through the list on the way across the yard, as Linnea had taught me to go through a list. Loam bears. Basalt makes stone run, and iron is not stone. Shale parts a thing along a line. Of all the Gifts in Highmarch, only Clay puts a thing back where it was, and of all the Clay hands, Lucan's was the one that had already mended House iron for me, a rotten bracket, before a hundred witnesses. It was not much to build on. It was what I had.
+
 "I need a thing done," I said, "and I think you are the only person in the House who can do it. I am going to ask plainly, because I have no other way to ask."
 
 "Then ask quickly. Someone may come."
@@ -83,6 +85,8 @@ That was the door, and I stood in front of it. Lowell had spoken the name of a G
 "Then leave it be. It would suit you."
 
 "Yes. I have thought of that." He said it flatly. "It is why I cannot be the one."
+
+He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it did not favour him.
 
 I looked at him. The coat was pressed again, and the mud on his knees looked like an accident that had happened to somebody else. I thought of the shed, and the needle standing a hair past its notch, and fifty-six on a girl's wrist, and a round room with no window.
 
