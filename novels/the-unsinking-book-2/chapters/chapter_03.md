@@ -22,7 +22,7 @@ I crouched beside her. At first it was only dust, grey and soft and old, the kin
 
 "Behind the beans," said Anselm.
 
-He had come to the shed door with his broom upright in his fist, and he said it to the doorpost. "The back path goes soft at the corner. I have meant to lay gravel there for nine years."
+He had come to the shed door with his broom upright in his fist, and he said it to the doorpost. "The back path goes soft at the corner. I have meant to lay gravel there longer than I care to say."
 
 "Thank you," I said.
 
@@ -58,7 +58,7 @@ The lines went on across the grass, toward the wheel house, with the wander in t
 
 "There you are."
 
-Lucan Valcourt stood at the end of the bean rows with his arms folded and his pressed coat creased down one side where somebody had made him sit for an hour and a quarter. He had come the long way round, I think, to avoid being seen coming. "Master Lowell has finished with the upper years. He has begun to ask where the auditor is. I said you were probably in a bean."
+Lucan Valcourt stood at the end of the bean rows with his arms folded and his pressed coat creased down one side where somebody had made him sit very still for a long while. He had come the long way round, I think, to avoid being seen coming. "Master Lowell has finished with the upper years. He has begun to ask where the auditor is. I said you were probably in a bean."
 
 "We are," said Fitch, "near one."
 
@@ -122,7 +122,7 @@ His mouth opened and closed. He looked at the board and the hoe and the chip of 
 
 Linnea gave it back. She did not say anything clever. I think that was the kindest thing I ever saw her do.
 
-"One thing more," said Lucan, buckling it on. He had gone a little red. "The noon bell has been and gone. Master Lowell is waiting, and he is not a patient man when he is waiting and Master Ferrow is sitting in his chair. If you are going to stand about in sheds, I should stand about faster."
+"One thing more," said Lucan, buckling it on. He had gone a little red. "Noon has been and gone. Master Lowell is waiting, and he is not a patient man when he is waiting and Master Ferrow is sitting in his chair. If you are going to stand about in sheds, I should stand about faster."
 
 "You said that very nearly like a friend," said Fitch.
 
