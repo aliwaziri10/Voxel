@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c6175214` (2026-12-08 17:11 IST).
+Built from commit `aefdeced` (2026-12-08 17:11 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `aefdeced` 2026-12-08 17:11 IST: Book 2 ledger additions for chapter 16 (helper file, to be merged into LEDGER.md)
 - `c6175214` 2026-12-08 17:11 IST: Book 2: chapter 16, Three Columns (2,397 words, scanned clean)
 - `d09fdd81` 2026-12-08 17:03 IST: Create merge-ledger-add.yml
 - `c3e91a51` 2026-12-08 17:02 IST: Book 2 ledger additions for chapters 12 to 15 (helper file, to be merged into LEDGER.md)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fe448432` 2026-12-08 11:41 IST: Book 2: chapter 12, four added beats to reach the word floor
 - `197f520e` 2026-12-08 11:40 IST: Book 2: chapter 12, The Pin
 - `13b4e1f0` 2026-12-08 11:35 IST: Book 2: chapter 11 stamped in ledger and handoff; show-in-chat rule recorded; next is chapter 12
-- `0c70874e` 2026-12-08 11:33 IST: Book 2: chapter 11, two added beats to reach the word floor
