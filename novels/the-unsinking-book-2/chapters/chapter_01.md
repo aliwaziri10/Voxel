@@ -136,6 +136,6 @@ A few people near the front laughed. Ferrow smiled at them too, at each in turn,
 
 "Page eleven," said Lowell, without joy.
 
-I had never been inside the Weighing Hall. Everyone knew it, the way everyone knew the cellar of a house they did not live in: a room cut into the living rock beneath the wheel house, with one door and no window. I had stood in the Proving Court in the spring and watched my own strength fall to a quarter under a roof, and Ferrow had been standing there watching, quite pleased.
+I had never been inside the Weighing Hall. Everyone knew it, the way everyone knew the cellar of a house they did not live in: a room cut into the living rock beneath the wheel house, with one door and no window. I had stood in the weigh-house behind the Proving Court in the spring and felt my own strength fall to a quarter under its roof of rock, and Ferrow had sat in the front row watching, quite pleased.
 
 He handed the belt back himself. It was cold from his hands. I looked down to buckle it on, and the page open in front of him showed over the edge of the grey book. It was ruled already, in the clerk's square hand: five lines, one for each stone, and a narrow column down the right headed marks. Beside the fourth line stood a single tally. The other four were blank. Below them, where there were no stones, he had ruled room for more.

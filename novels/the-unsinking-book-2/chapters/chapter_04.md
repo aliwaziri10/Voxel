@@ -52,7 +52,7 @@ The storekeeper's eyes went to the roof of the wheel house and back, and a look 
 
 Linnea went in first, planting her pole. Fitch followed, ducking, which he did at every door in Highmarch and at a few of the windows. I stood on the sill with my hand still on the iron.
 
-I had never been inside the Weighing Hall. But I had stood in the Proving Court in the spring, under a roof, and felt my strength fall to a quarter, and I knew the cold in my wrist as I knew the shape of my own teeth. It was a small cold, a coin held in the palm. It had been there when I woke, and on the roof, and in the shed, a patient nuisance that came and went with the weather.
+I had never been inside the Weighing Hall. But I had stood in the weigh-house behind the Proving Court in the spring, under its roof of rock, and felt my strength fall to a quarter, and I knew the cold in my wrist as I knew the shape of my own teeth. It was a small cold, a coin held in the palm. It had been there when I woke, and on the roof, and in the shed, a patient nuisance that came and went with the weather.
 
 I put my boot over the sill.
 
