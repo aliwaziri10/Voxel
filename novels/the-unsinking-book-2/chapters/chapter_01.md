@@ -22,7 +22,7 @@ I buckled it on. It had been a summer of small things. I had learned to let a sa
 
 "I read it three times." Fitch had read it four, aloud, with a bun. By order of the Speaker, and in consequence of the late matter of the false cuffs, every person within the House at the opening of term was to be weighed, Bands first, against the House weight, and entered in the stores' book. At the foot, in a clerk's small square hand: Master Ferrow to attend.
 
-"You are House while you audit," said Anselm. "Lowell wrote it in the Book. Henrik reads the Book."
+"You are House while you audit," said Anselm. "Lowell wrote it in the Book. Ferrow reads the Book."
 
 "I have no Band to weigh."
 
@@ -36,7 +36,7 @@ At the door he told me to say the gate to myself if I needed a thing to hold. It
 
 The line began at the table under the wheel house arch, crossed the whole yard, and went out through the gate as far as the jar man's barrow, which had chalked itself a new board in the night: STILL FOR A BOY. TERM PRICES.
 
-Cindra's cart stood beside it with the license plate nailed back on. She polished the plate every morning with her sleeve, in front of whoever happened to be looking. The sock hung from the rail. It had a heel now. It had no foot, but she had made a heel, and she tipped her head at me as I passed, as if to say that a person could go a long way on one.
+Cindra's cart stood beside it with the brass tag hung back on its rail. She polished the tag every morning with her sleeve, in front of whoever happened to be looking. The sock hung from the rail beneath it. It had a heel now. It had no foot, but she had made a heel. As I passed she pushed a bun into my coat pocket without looking, which was how she said good morning these days, and tipped her head at me as if to say that a person could go a long way on a heel.
 
 Linnea stood in the middle of the line with her ledger under one arm and her pole under the other. She still carried the pole. She used it for pointing now, mostly at me.
 
@@ -90,7 +90,7 @@ Ferrow wrote. A Clay Band, true. A Shale Band, true. Another Slate, a big flat-f
 
 "What?"
 
-"My mother's vat lid is slate. Cindra's whetstone is Loam rock. I have carried both across a yard, and a lump of slate the size of the whetstone weighs half again as much." Her pencil was already going. "Those two cuffs are the same width. They should not balance."
+"My mother's vat lid is slate. Cindra's whetstone is Loam rock. I have carried both across a yard, and a lump of slate the size of the whetstone weighs half again as much." Her pencil was already going. "Those two cuffs are the same width. They should not both come out true."
 
 "They cut them to," said Fitch.
 
@@ -108,7 +108,7 @@ She went up to the table when she was called, laid her Loam cuff on the pan, and
 
 "The hall found that the matter of the weights you carry is not before the hall." Ferrow said it fondly, like a line of a song. "I have thought about those words all summer. They are very exact. The hall may not weigh your weights. The House," and he inclined his head to Lowell, "is not the hall. Your belt, if you please."
 
-My hand went to the buckle to cover it. For a whole spring I had arranged my coat over those stones without ever deciding to, the way a man covers a sore tooth with his tongue. I put the hand in my pocket instead, on the bun, and took the belt off with the other. The bun had an E on it. It was stamped now, not thumbed, which meant that somebody in the lane had gone into the business of me.
+My hand went to the buckle to cover it. For a whole spring I had arranged my coat over those stones without ever deciding to, the way a man covers a sore tooth with his tongue. I put the hand in my pocket instead, on the bun, and took the belt off with the other. The bun had an E on it. It was stamped, not thumbed, ever since the baker had cut himself a stamp in the spring, which meant he had gone into the business of me and did not expect to stop.
 
 "It is the boy's own belt, Henrik," said Lowell. "It is not House stores."
 
