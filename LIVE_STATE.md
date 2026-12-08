@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `aefdeced` (2026-12-08 17:11 IST).
+Built from commit `0c7d0f18` (2026-12-08 17:18 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 16 | 16 | 2026-12-08 17:11 IST | 2026-12-08 16:56 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 17 | 17 | 2026-12-08 17:18 IST | 2026-12-08 16:56 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `0c7d0f18` 2026-12-08 17:18 IST: Book 2: chapter 17, Ferrow's Visit (2,306 words, scanned clean)
+- `78343091` 2026-12-08 17:16 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `aefdeced` 2026-12-08 17:11 IST: Book 2 ledger additions for chapter 16 (helper file, to be merged into LEDGER.md)
 - `c6175214` 2026-12-08 17:11 IST: Book 2: chapter 16, Three Columns (2,397 words, scanned clean)
 - `d09fdd81` 2026-12-08 17:03 IST: Create merge-ledger-add.yml
@@ -45,5 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `dfc200b6` 2026-12-08 11:52 IST: Book 2: chapter 13 proofread: rope continuity fixed, House-scale check fixed, tag tray, Fitch beat and clue link added to reach the word floor (2,439 
 - `dfd53a57` 2026-12-08 11:44 IST: Book 2: chapter 13, Haulers' Day
 - `fe448432` 2026-12-08 11:41 IST: Book 2: chapter 12, four added beats to reach the word floor
-- `197f520e` 2026-12-08 11:40 IST: Book 2: chapter 12, The Pin
-- `13b4e1f0` 2026-12-08 11:35 IST: Book 2: chapter 11 stamped in ledger and handoff; show-in-chat rule recorded; next is chapter 12
