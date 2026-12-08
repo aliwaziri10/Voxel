@@ -12,9 +12,11 @@ A board had been nailed to the gatepost in the night. By order of the House, it 
 
 The scale had been carried up from the stores. It stood on a stone plinth in the middle of the road, black iron, with a plank platform wide enough for a crate, and behind it at a small table sat the new storekeeper with ink to his wrists. I counted his fingers out of habit. Ten. There were forty carts ahead of us.
 
+Beside his book stood a tin tray, and in the tray lay six brass haulers' tags, each stamped with a cart number, each with a name scratched under it by a clerk in a hurry. I did not ask what the tray was for. Cindra looked at it once, and polished faster.
+
 "What happens if a load comes up wrong?" I said.
 
-Cindra was polishing the brass tag on the rail with her sleeve. She did not stop. "Then the load is wrong, and the hauler with it. A House scale has never been." The sleeve went round again. "A short load is a thief. A long queue is a late hauler. The House takes the tag for either. It gave mine back once. It does not do that twice."
+Cindra was polishing the brass tag on the rail with her sleeve. She did not stop. "Then the load is wrong, and the hauler with it. A House scale has never been wrong." The sleeve went round again. "A short load is a thief. A long queue is a late hauler. The House takes the tag for either. It gave mine back once. It does not do that twice."
 
 She said it flat, like a plate put down on a table, and went on polishing, and I understood that this was how she was frightened.
 
@@ -30,7 +32,7 @@ Linnea came down the line on her pole with the ledger open along her forearm and
 
 "Four and a quarter what?"
 
-"Minutes to a load. I have timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who is not already angry will be." She looked at the scale with her head on one side. "It is the House's own. I weighed a sack of oats on it at first light, and it read what the brass loaf reads, to the grain. I should like it noted that I could not find a fault. I should like it noted that I looked."
+"Minutes to a load. I have timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who is not already angry will be." She looked at the scale with her head on one side. "It is the House's own. I weighed a sack of oats on it at first light, and it agreed with our oat scale to the grain. I should like it noted that I could not find a fault. I should like it noted that I looked."
 
 "Then it is a true scale."
 
@@ -94,11 +96,21 @@ He lifted the crate down, still sullen. She had the lid off in a breath, with he
 
 The hauler looked at the storekeeper. The storekeeper, very carefully, wrote forty-nine. The hauler went away with his crate on his shoulder and a look I did not envy the cage hands.
 
+Fitch arrived then, up the line from the baker's with a warm loaf under each arm and the face of a man who has been told in the street that he missed something.
+
+"There was a sock," said Linnea, from beside the plinth, without lifting her pencil. "I have it in ink."
+
+"Was it a good sock?"
+
+"It was the heaviest nothing I ever saw weighed," I said, and he groaned with his whole chest and set a loaf on top of my crate for comfort. It was still hot. I held on to that for a moment, because it was the last simple thing the morning had in it.
+
 I was looking at the rope.
 
-It lay across the lid where he had dropped it, a plain hemp line, and the knot that held its end was not the half hitch of any hauler. It had a turn too many, a twist in it like a wrung cloth, with the tail tucked back under itself so that only a hand that had tied ten thousand could ever undo it. A cage hitch. I had seen that knot once before, in the spring, on a bit of string round a note at the third lamp, and the note had offered me a silver a crate.
+It lay on the plank where he had dropped it, a plain hemp line that nobody had thought to hand back, and the knot that held its end was not the half hitch of any hauler. It had a turn too many, a twist in it like a wrung cloth, with the tail tucked back under itself so that only a hand that had tied ten thousand could ever undo it. A cage hitch. I had seen that knot once before, in the spring, on a bit of string round a note at the third lamp, and the note had offered me a silver a crate.
 
 Cindra's hand came down on the rope and turned it over once. Her eyes came up and met mine. They went down again at once, and I could not tell how much she knew, and I understood that I was not going to be told on a road with a hundred haulers in it.
+
+A note with a cage hitch in its string had offered me a silver a crate. A crate with a cage hitch in its rope had come up eleven pounds light. I had not enough pieces to make a sentence of them, and Linnea, who would have, was forty carts down the line with her back to me.
 
 "Next," said the storekeeper.
 
