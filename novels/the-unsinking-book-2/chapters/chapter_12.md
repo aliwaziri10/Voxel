@@ -34,6 +34,14 @@ Anselm would not come in. He had said so at supper in five words, It is not my s
 
 We waited. I am no good at it. I had spent eleven mornings learning to stand still over a drop, and it turned out that standing still in a warm shed with a pin was harder, because there was nothing to fall into. Fitch counted his buns and found one more than he had left in the morning, and he looked at it with great suspicion. Linnea checked her twelve strokes. The lamp ticked. Somewhere across the yard a door banged, and all three of us looked at the latch, and Fitch said "Cook," and we looked away again.
 
+"What did he say, exactly?" said Fitch. "Before the no."
+
+I had promised to leave a good deal out. I left out his father and the cousins and the Band turning in his hands, and told them the rest: the nail, the two tales, the scale he would not win by. "He said that if he is first, he will be first over iron, with a beam under him and a hundred men watching."
+
+"That is a very Lucan sentence," said Fitch. "It has a coat on."
+
+"It also has a point," said Linnea, and wrote that down too, which I had not expected.
+
 Then the broom stopped.
 
 "Master Brannoch," said a voice in the dark, level and rather high.
@@ -86,11 +94,13 @@ We looked at the table. I have never in my life read a column so closely.
 
 I heard nothing. That is what I remember: no hum, no crack, nothing like the groan of Anselm's rock. Only Lucan's breath, which was slow, and the lamp. Then Fitch made a small noise, and I looked, and the pin was going soft under the hand. The bright flat clouded as breath clouds glass. The iron sagged, a hair, as a candle sags in a warm room, and drew itself together like a drop on a leaf, and he lifted his palm.
 
+The cold in my wrist, which stirs at every weight that shifts in a room, lay quite still. Nothing was being lifted or lowered. The iron was only being asked to be a different shape.
+
 It was a pin. It was whole. It lay on the ledger paper as round and plain as the day it was made, and the flat place was gone as if it had never been, and Lucan stood looking at it with his hand still held out, and his neck was going red from the collar.
 
 "One draw," he said. "Less." He sounded annoyed about that, too. He did not even sway. A Clay hand has more draws than that in a day, and he had not troubled his Reserve.
 
-"It is too bright," said Linnea.
+"It is too bright," said Linnea. "I said it must be the same pin, old skin and all."
 
 It was. The new skin on the pin was pale as a coin where the old was dark. "Anyone who looked would know."
 
@@ -125,6 +135,14 @@ He saw. He looked at the floor. Then he buckled the Band back on over his sleeve
 "I saw no one," said Anselm.
 
 Lucan went. I listened to his boots all the way to the arch, and he did not hurry them.
+
+"He is the only one of us who can be hurt by this," said Linnea at last, to the door. "Em can be weighed. I can be told off. Fitch can be fed. If Ferrow finds a Clay hand on that pin, there is only one Clay hand he need look for. So we do not talk about it. Not in the yard, not at supper, not to the sins boy."
+
+"Wyn would tell the water butt," said Fitch.
+
+"And the water butt would tell the cook. Em, you do not go near Lucan in the yard. No nods."
+
+"I will nod at the wall," I said.
 
 Nobody spoke. Then Linnea set the pin in its seat, with two fingers, as if it were glass, and lowered the arm onto it. The nail came out of the hole with a little rusty cry. She hung the scale, and it swung, and settled.
 
