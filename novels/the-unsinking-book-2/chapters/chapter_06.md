@@ -20,7 +20,7 @@ Beyond the last bench, in a chair that had not been there yesterday, sat Ferrow.
 
 The girl shut her eyes. The slab gave one dry knock, like a knuckle on a door, and a hairline came out of the chalk and ran toward me. It was quicker than a person would believe. It ran with a sound like a bean pod splitting, and in the same instant the cold in my wrist stood up.
 
-I had not asked it to. It came up the bones of my forearm in a rush, eager and unasked. Under Lowell's roof it was a quarter of itself, and even that was more than enough to whip my hand and half the slab clear of the crack. I could feel the exact shape of the hair it would take. At the back of the room a pen was waiting to be told what I did with it.
+I had not asked it to. It came up the bones of my forearm in a rush, eager and unasked. Under Lowell's roof it was a quarter of itself, and even that was more than enough to whip my hand and half the slab clear of the crack. I knew to the finger how far it would throw my hand. At the back of the room a pen was waiting to be told what I did with it.
 
 I said the gate. I did not move.
 
