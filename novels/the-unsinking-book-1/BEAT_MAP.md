@@ -1,6 +1,6 @@
 # Beat Map: The Boy Who Would Not Sink (The Unsinking, Book 1)
 
-CHAPTERS 1 TO 5: APPROVED AND LOCKED by Zia, 2026-12-06. beat_map_approved for the whole book is SET (STATUS.md, Zia, 2026-12-06). Chapter 1 is written; chapters 2 to 40 are not. Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page. Chapters 6 to 10 are in BEAT_MAP_06_10.md.
+CHAPTERS 1 TO 5: APPROVED AND LOCKED by Zia, 2026-12-06. beat_map_approved for the whole book is SET (STATUS.md, Zia, 2026-12-06). Chapter 1 is written; chapters 2 to 40 are not. Read `novels/the-unsinking-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page. Chapters 6 to 10 are in BEAT_MAP_06_10.md.
 Style: first person past, Emrys. No em dashes, no profanity, 2,300 to 2,700 words, never cut a chapter for length, never pad.
 
 ## Chapter 1: Third Time

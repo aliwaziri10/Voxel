@@ -1,4 +1,4 @@
-# Status: The Unsinking (folder: weight-of-the-sky-series)
+# Status: The Unsinking (folder: the-unsinking-series)
 
 Updated 2026-12-07. Read CANON_GUARD.md first.
 
@@ -35,7 +35,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules in WRITER_RULES.md.
 - 2026-12-07: Book 1 chapter 25 (Limits) was pushed by another session (commit 00c7a60, "written, scanned and proofread", 2,318 words, re-counted live) with no LEDGER.md or STATUS entry. In the chapter 26 session it was read in full and its row and entry were added.
 - 2026-12-07: Book 1 chapter 26 (Cindra's Cart) written, proofread, stamped and pushed (2,709 words, commit 9c2cb55; the push was checked byte for byte against the proofread file); LEDGER.md row and entry added. It does not need a second proofread.
 - 2026-12-07: Book 1 chapter 27 (The Offer): a draft written in another session (2,118 words, no note tie-in, not proofread) was supplied by Zia. In the chapter 27 session it was checked against chapters 15, 18, 24, 25 and 26, the ledger and BEAT_MAP_11_40.md, then corrected, extended and proofread, stamped and pushed (2,579 words, whole-file count; the push was checked byte for byte against the proofread file); LEDGER.md row and entry added. It does not need a second proofread.
-- 2026-12-07: Book 1 chapter 28 (The Collapse) written, scanned and proofread (2,869 words live, commit 9111440). Its row and entry are in the new file `novels/weight-of-the-sky-book-1/LEDGER_PART2.md`, not in `LEDGER.md` (the main ledger is too large to rewrite safely on each push). Chapters 29 onward go in that file too until it is merged.
+- 2026-12-07: Book 1 chapter 28 (The Collapse) written, scanned and proofread (2,869 words live, commit 9111440). Its row and entry are in the new file `novels/the-unsinking-book-1/LEDGER_PART2.md`, not in `LEDGER.md` (the main ledger is too large to rewrite safely on each push). Chapters 29 onward go in that file too until it is merged.
 - 2026-12-07: Book 1 chapter 29 (What I Did) written, scanned and proofread (2,642 words, saved file) and pushed; row and entry in `LEDGER_PART2.md`.
 - 2026-12-07: Book 1 chapters 30 to 34 proofread and pushed; ledger merged into LEDGER.md; handoff rewritten; chapter 20 typo fixed.
 

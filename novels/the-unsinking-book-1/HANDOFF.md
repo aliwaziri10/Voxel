@@ -1,4 +1,4 @@
-# HANDOFF: The Unsinking, Book 1 (folder weight-of-the-sky-book-1)
+# HANDOFF: The Unsinking, Book 1 (folder the-unsinking-book-1)
 
 Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text.
 
