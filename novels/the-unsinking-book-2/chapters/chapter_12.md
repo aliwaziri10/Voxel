@@ -64,7 +64,7 @@ Lucan came in sideways, the way a man enters a room he has promised his mother h
 
 He had already put out his hand. It stopped in the air.
 
-I do not think he meant to look. He looked as you look at a thing that has been placed where your eye will land, and Linnea had placed it with great care. The flat place shone up out of the dark iron, no longer than a barley grain, bright as a drop of water. He bent over it. He did not touch it. He put his face a hand's breadth from the shelf and stayed there, and for a long time the only sound was the lamp.
+I do not think he meant to look. He looked as you look at a thing that has been placed where your eye will land, and Linnea had placed it with great care. The flat place shone up out of the dark iron, no longer than a barley grain, bright as a drop of water. He bent over it. He did not touch it. He put his face a hand's breadth from the shelf and stayed there, and for a long time the only sound was the lamp. His eyes went from the pin to the cut across my thumb, where the scab still pulled, and I watched him put the two together as quickly as Linnea ever did.
 
 "That was not filed," he said.
 
@@ -134,7 +134,7 @@ He saw. He looked at the floor. Then he buckled the Band back on over his sleeve
 
 "I saw no one," said Anselm.
 
-Lucan went. I listened to his boots all the way to the arch, and he did not hurry them.
+Lucan went. I listened to his boots all the way to the arch, and he did not hurry them. I thought of the middle of the beam, and of eleven starts, and of a boy who had walked out of the dark to put iron right and leave before anyone could thank him. It is a cramped courage, and I think nobody had ever left him room for another.
 
 "He is the only one of us who can be hurt by this," said Linnea at last, to the door. "Em can be weighed. I can be told off. Fitch can be fed. If Ferrow finds a Clay hand on that pin, there is only one Clay hand he need look for. So we do not talk about it. Not in the yard, not at supper, not to the sins boy."
 
@@ -143,6 +143,8 @@ Lucan went. I listened to his boots all the way to the arch, and he did not hurr
 "And the water butt would tell the cook. Em, you do not go near Lucan in the yard. No nods."
 
 "I will nod at the wall," I said.
+
+"Nod gently," said Fitch. "Walls remember."
 
 Nobody spoke. Then Linnea set the pin in its seat, with two fingers, as if it were glass, and lowered the arm onto it. The nail came out of the hole with a little rusty cry. She hung the scale, and it swung, and settled.
 
