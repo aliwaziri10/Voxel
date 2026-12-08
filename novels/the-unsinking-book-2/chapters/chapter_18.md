@@ -42,7 +42,7 @@ It was Ferrow's voice. It was the shape of it, with the music taken out, the way
 
 "You are pale," said Anselm. "Have you slept? I do worry. A boy so young, and so much asked of him. I find the Hall very restful, and I should so like you to find it so."
 
-Linnea's pencil slipped. I held the hook. I held it with the whole front of my head, and I knew I was grinning, and then I was not. It was the last two words that did it. He had said them so gently. A boy who has spent a season waiting to be struck does not know where to put kindness, and the cold came up behind my eyes like heat from a stove, and the needle ran a hair short of the notch and stood there.
+Linnea's pencil slipped. I held the hook. I held it with the whole front of my head, and I knew I was grinning, and then I was not. It was the last line that did it. He had said it so gently. A boy who has spent a season waiting to be struck does not know where to put kindness, and the cold came up behind my eyes like heat from a stove, and the needle ran a hair short of the notch and stood there.
 
 "Short," said Linnea quietly. "By a hair. That is a leak."
 
