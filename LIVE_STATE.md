@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b00b2605` (2026-12-08 17:19 IST).
+Built from commit `9ad6bc73` (2026-12-08 17:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 17 | 17 | 2026-12-08 17:18 IST | 2026-12-08 16:56 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 17 | 17 | 2026-12-08 17:18 IST | 2026-12-08 17:19 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `9ad6bc73` 2026-12-08 17:19 IST: Book 2 HANDOFF: after chapter 17, current state block, ledger merge notes, next steps
 - `b00b2605` 2026-12-08 17:19 IST: Book 2 ledger additions for chapter 17 (helper file, to be merged into LEDGER.md)
 - `0c7d0f18` 2026-12-08 17:18 IST: Book 2: chapter 17, Ferrow's Visit (2,306 words, scanned clean)
 - `78343091` 2026-12-08 17:16 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b33d835b` 2026-12-08 11:56 IST: Book 2: chapter 14, The Beam (2,392 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words)
 - `9308f32d` 2026-12-08 11:52 IST: Book 2: chapter 12 proofread: Lucan reads the thumb cut, wall line, end beat added to reach the word floor (2,366 words)
 - `dfc200b6` 2026-12-08 11:52 IST: Book 2: chapter 13 proofread: rope continuity fixed, House-scale check fixed, tag tray, Fitch beat and clue link added to reach the word floor (2,439 
-- `dfd53a57` 2026-12-08 11:44 IST: Book 2: chapter 13, Haulers' Day
