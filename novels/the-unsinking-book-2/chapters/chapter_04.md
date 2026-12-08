@@ -116,7 +116,7 @@ I had crossed one sill. I had said nothing. I had stood there.
 
 He wrote it down anyway.
 
-"I came also," said Ferrow, "to fix the day. It is a small courtesy, and the Book asks it of me. The auditor will be weighed on the thirty-sixth day of autumn, in this Hall, on the true scale, with the yard scale standing by. That gives Master Thale thirty-five days to prepare. I should hate for anyone to say he was not given time." He tilted his head toward Lowell's study across the yard. "Master Lowell is waiting, and he is a man who minds waiting. I should not like to keep him."
+"I came also," said Ferrow, "to fix the day. It is a small courtesy, and the Book asks it of me. The auditor will be weighed on the thirty-sixth day of autumn, in this Hall, on the true scale, with the yard scale standing by. That gives Master Thale a good month to prepare. I should hate for anyone to say he was not given time." He tilted his head toward Lowell's study across the yard. "Master Lowell is waiting, and he is a man who minds waiting. I should not like to keep him."
 
 "And the oat scale?" said Linnea. "It belongs to Master Brannoch."
 

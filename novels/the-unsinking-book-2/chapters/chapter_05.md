@@ -4,7 +4,7 @@
 
 He had not looked up. He sat behind his desk with the House Book open under one hand and a pen in the other, and he had counted our boots on the stair, which a headmaster can do. The low sun came through the window behind him and laid his shadow across the floor to our feet.
 
-Lucan stood against the bookcase with his hands behind his back. He had gotten there first, and the pressed coat had not helped him. He had the look of a boy who has been asked to describe a bracket for the third time.
+Lucan stood against the bookcase with his hands behind his back. He had got there first, and the pressed coat had not helped him. He had the look of a boy who has been asked to describe a bracket for the third time.
 
 "We were looking for the oat scale," said Linnea, before anyone could stop her.
 
@@ -104,9 +104,9 @@ Lowell turned to me. "You may decline. It costs you nothing but the good opinion
 
 "The Book does allow it," said Ferrow, "though I find the yard remembers."
 
-I thought about it for as long as it takes to read a notice. I had no Band. I had no Gift I could show anyone without losing everything, and the boy waiting for my answer could shape iron as if it were warm wax. A sensible person would have said no and gone to supper. Across the room the man in the armchair, who had counted me on a roof that morning for doing nothing, sat with his pen over the grey book and waited to see what I would do with a choice.
+I thought about it for the length of one breath. I had no Band. I had no Gift I could show anyone without losing everything, and the boy waiting for my answer could shape iron as if it were warm wax. A sensible person would have said no and gone to supper. Across the room the man in the armchair, who had counted me on a roof that morning for doing nothing, sat with his pen over the grey book and waited to see what I would do with a choice.
 
-But I had been refused by a stone three times in front of the whole of Highmarch, and I had learned that a boy who has been refused by a stone does not take his refusals from a coat.
+But I had been refused by a stone in front of the whole of Highmarch, and I had learned that a boy who has been refused by a stone does not take his refusals from a coat.
 
 "I accept," I said.
 
