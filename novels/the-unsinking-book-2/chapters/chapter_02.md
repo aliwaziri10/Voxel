@@ -78,7 +78,7 @@ He thought about it. He passed me the satchel, and I hung it from my belt buckle
 
 That was when the slate went.
 
-It was not a crack this time. It was a whole sheet of the roof, the size of a door, letting go together with a long rushing sigh. The boy's boots went out from under him. My arm went straight and my shoulder lit like a lamp. The gutter tore loose from its iron and tumbled away past us in a shriek, and then there was nothing under either of us at all.
+This was no crack. A whole sheet of the roof, the size of a door, let go together with a long rushing sigh. The boy's boots went out from under him. My arm went straight and my shoulder lit like a lamp. The gutter tore loose from its iron and tumbled away past us in a shriek, and then there was nothing under either of us at all.
 
 We swung. The rope snapped taut. Below me Fitch grunted, one low animal note, and I heard cobbles shift.
 
@@ -118,7 +118,7 @@ He opened the book, wrote one line, and closed it.
 
 "And you, young man," he said, to the boy, who had stopped crying to stare. "Nobody will weigh you today. Go and find Master Lowell." He turned to Lucan, who had gone as stiff as a pillar. "Clay, and very neat. Thank you, Master Valcourt."
 
-Lucan said nothing. He had gone pale under the hot iron of his collar, and I understood why. Everyone in the yard had been counted. Nobody had been counted before this morning as though it mattered, and now every one of us had been, and by the same man, in the same small hand.
+Lucan said nothing. He had gone pale under the hot iron of his collar, and I understood why. Everyone in the yard had been counted. Nobody had ever been counted before as though it mattered, and now every one of us had been, by the same man, in the same small hand.
 
 On his way back to his place in the line he went by me close enough that I heard it, low and cross, meant for nobody. "The hitch was clean." Then he was three places ahead again with his neck stiff, and I was left holding a compliment I had no idea where to put.
 
@@ -136,7 +136,7 @@ Linnea caught my sleeve as the line began to shuffle forward again. She had not 
 
 "A scale is not a Gift."
 
-Lowell kept the upper years until the sun stood over the wheel house and a quarter hour past it, which suited us. Fitch went with a bun in each pocket and his cuff in his fist. We came to the grounds shed by the back path, past the beans, with Linnea limping on her pole and talking all the way about density, a word I did not like the sound of.
+Lowell kept the upper years until the sun stood over the wheel house and a little past it, which suited us. Fitch went with a bun in each pocket and his cuff in his fist. We came to the grounds shed by the back path, past the beans, with Linnea limping on her pole and talking all the way about density, a word I did not like the sound of.
 
 Anselm was in the yard outside with his broom, sweeping a patch of cobbles that was already clean. He did not look round. The shed door stood open.
 

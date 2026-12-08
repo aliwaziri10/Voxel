@@ -76,7 +76,7 @@ Three places ahead of us stood Lucan Valcourt, in a coat that someone had presse
 
 "He is practicing," said Linnea. "Leave him be."
 
-By the time we reached the arch I could see the table. It was a long board on trestles, and at the near end stood a beam scale of black iron, hip high, with a pan hung from each arm. In the left pan sat the House weight, a squat brass cylinder the size of a loaf, with a ring on top and one side worn bright by hands. Behind the scale a young man with ink to his wrists was unbuckling Bands, setting them in the right pan and reading the beam. He was the new storekeeper. The old one had gone below to the cut gangs, and this one had all ten fingers and showed them to anyone who looked at him, as a point in his favor.
+By the time we reached the arch I could see the table. It was a long board on trestles, and at the near end stood a beam scale of black iron, hip high, with a pan hung from each arm. In the left pan sat the House weight, a squat brass cylinder the size of a loaf, with a ring on top and one side worn bright by hands. Behind the scale a young man with ink to his wrists was unbuckling Bands, setting them in the right pan and reading the beam. He was the new storekeeper. The old one had gone below to the cut gangs, and this one had all ten fingers and showed them to anyone who looked at him, as a point in his favour.
 
 At the far end sat Ferrow, in a clean grey coat, with the small grey book shut under his palm and the pleasant look of a man at a christening. Lowell stood behind his chair with the House Book under his arm and the look of a man at a different sort of occasion.
 
