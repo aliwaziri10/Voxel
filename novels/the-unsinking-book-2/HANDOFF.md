@@ -1,33 +1,30 @@
 # HANDOFF: The Unsinking, Book 2, The Winding House (folder the-unsinking-book-2)
 
-Repo: aliwaziri10/Voxel. Created 2026-12-08. Read in this order: novels/EDITORIAL_CHARTER.md, the-unsinking-series/CANON_GUARD.md, WRITER_RULES.md, the Book 2 section of BOOK_ARCS.md, the end-of-book summary in the-unsinking-book-1/HANDOFF.md, then this file.
+Repo: aliwaziri10/Voxel. Updated 2026-12-08. Read in this order: novels/EDITORIAL_CHARTER.md, the-unsinking-series/CANON_GUARD.md, WRITER_RULES.md (now with the Rising Intensity rule), the Book 2 section of BOOK_ARCS.md, this book's CANON_LOCK.md, the end-of-book summary in the-unsinking-book-1/HANDOFF.md, then this file.
 
 ## Where we are
-- Chapters 1 and 2 are in the repo (supplied by Zia, pushed 2026-12-07).
-- Chapter 1 (Five Stones and a Mark): proofread and stamped 2026-12-08, 2,323 words, commit dd11829b. Fixes: "license plate" became the brass tag hung on the cart rail (Book 1 chapter 11 calls it a tag on a short chain); the bun in his pocket is now handed over by Cindra on the page, and the stamped E ties back to the baker's stamp in Book 1 chapter 37; Anselm says "Ferrow reads the Book" (he never calls Ferrow by first name in Book 1, and calls Lowell by surname); Linnea's line reads "should not both come out true". Floor reached by the bun beat and the stamp line, not by padding.
-- Chapter 2 (Nothing at All): NOT proofread. Counted 2,191 words, under the 2,300 floor. Known flags: the line "It is a Tuesday" names a weekday (CALENDAR.md: no weekdays); "the second bell" and "the noon bell" use bells as hours (ledger rule: no bells as hours). Fix these in the chapter 2 session, and add a real sub-beat for the floor, not filler.
-- No beat map, canon lock or ledger for Book 2 yet. Chapter 3 is not written until Zia approves the beat map (BEAT_MAP_PROTOCOL.md).
+- Chapter 1 (Five Stones and a Mark): proofread and stamped 2026-12-08, 2,323 words, commit dd11829b. Fixes: the license plate became the brass tag on the cart rail (Book 1 chapter 11); the bun in his pocket is now handed over by Cindra on the page and the stamped E ties to the baker's stamp in Book 1 chapter 37; Anselm says "Ferrow reads the Book"; Linnea's line reads "should not both come out true".
+- Chapter 2 (Nothing at All): proofread and stamped 2026-12-08, 2,383 words, commit 705b806b. Fixes: the weekday joke became "a light breakfast"; both bells-as-hours rewritten; a vague "said something" made concrete. Two real sub-beats added for the floor: Fitch counts his own draws and stopped before a Crush (character beat), and Lucan mutters "The hitch was clean" (relationship beat).
+- CANON_LOCK.md written (commit 735416ed). Names audited by grep over the whole cloned repo: Perrin Vey, Osric Valcourt and Wyn are unused anywhere.
+- Rising Intensity rule added to the series WRITER_RULES.md (commit 2417da1e).
+- No beat map and no LEDGER.md yet. Chapter 3 is not written until the beat map's first batch is done.
 
-## Name audit
-Chapters 1 and 2 introduce no new proper names. The storekeeper, the first-year boy and the upper-year girl are all unnamed. Any name that appears in the beat map must be audited against every novel folder in the repo first.
+## Decisions made on Zia's behalf (his instruction of 2026-12-08)
+Recorded in full in CANON_LOCK.md. In short: the Weighing Hall stays and is the midpoint; Perrin Vey took the oat scale on Ferrow's order and it is in the Weighing Hall; Ferrow knew Lift fades under a roof; the lantern shape in Book 1 chapter 28 was the tall gloved man; the Speaker is not shown; the early hum in Book 1 chapter 40 stays; the Surveyor rule is not canon; the red line under Emrys's name stays unresolved; Isaura's cord stays above the elbow (Book 1 chapter 40 now says "under my sleeve", commit 9b033ce2).
 
 ## Facts the two chapters put on the page (flagged, not locked)
 - Date: the first day of autumn. Weigh-in morning, then noon the same day.
-- Belt: five stones, one mark, on the fourth stone from the buckle (dark, pale vein, one scratch from Cindra's needle). Eight in the spring, three lost over the lip. Emrys can rise a little on purpose and cannot steer.
+- Belt: five stones, one mark, on the fourth stone from the buckle. Emrys can rise a little on purpose and cannot steer.
 - Anselm orders Emrys to use nothing today. "Say the gate" is the nearest-fixed-thing rule from Book 1 chapter 7, used as a held word.
-- Weighing Hall: a room cut into the rock under the wheel house, one door, no window. Ferrow will weigh "the auditor" there in the middle of the term with his belt and five stones (House Book page eleven). This sets up the Book 2 midpoint (Lift at a quarter in a sealed hall).
-- Ferrow's grey book is ruled with five lines for five stones and a marks column, one tally against the fourth line, and room ruled below for more.
-- Clue placed (Book 2 clue 2, first part): a Slate cuff and a Loam cuff of the same width both weigh true against the brass House weight, and Linnea notices they should not. Still to place: the Rite Stones are warm only at night; the Pressure Law does not bind Lift (contrast scene with Lucan, per CLUE_LEDGER.md).
-- Fitch goes down to the Clay Stone (Terrace Two) in the middle of the term, with Lowell's agreement.
-- Lucan wears his Clay Band outside the sleeve, gives Emrys his second nod, and in chapter 2 softens an iron bracket into a step to help the rescue.
-- Cindra's brass tag is back on the cart rail. She winds the footless sock round Emrys's torn palm in chapter 2.
-- Chapter 2 ends with the oat scale gone from the grounds shed on the morning the whole House is weighed. Anselm did not take it. Who did is open.
-- Ferrow counts that Emrys used nothing on the roof: "a column all by himself". He now has a reason to keep counting.
+- Weighing Hall: a room cut into the rock under the wheel house, one door, no window. Ferrow will weigh the auditor there in the middle of the term with the belt and five stones (House Book page eleven).
+- Clue 2a placed in chapter 1 (Slate and Loam cuffs of equal width both weigh true). Still to place: the Rite Stones warm only at night; the Pressure Law does not bind Lift (contrast scene with Lucan).
+- Fitch takes the Clay Rite mid-term. Lucan gives two small kindnesses (a bracket step, a muttered compliment) and is still a rival.
+- Chapter 2 ends with the oat scale gone from the grounds shed.
 
 ## Zia's rules (unchanged)
-One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up to 3,000. Seasons for dates, no digits, no weekday or month names. No em dashes. The Speaker is not shown or named without asking. The red line under Emrys's name stays unresolved.
+One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up to 3,000. Seasons for dates, no digits, no weekday or month names, no bells as hours. No em dashes. The Speaker is not shown or named without asking. When a story question is open, Claude decides and says so in one line; it does not park the question for Zia.
 
 ## Next
-1. Proofread chapter 2 (flags above).
-2. Book 2 canon lock, written before any beats.
-3. Book 2 beat map in batches of ten chapters, each batch approved by Zia, with the rising-intensity ladder. Chapter 3 waits for the first approved batch.
+1. Book 2 beat map, batch one (chapters 3 to 12), at full protocol density (BEAT_MAP_PROTOCOL.md step 2), with an intensity level per chapter (Rising Intensity rule). Later batches in tens.
+2. Start LEDGER.md for Book 2 with rows for chapters 1 and 2.
+3. Write chapter 3 only once batch one is on the repo.
