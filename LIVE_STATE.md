@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `679b07dc` (2026-12-08 09:42 IST).
+Built from commit `5e34ccba` (2026-12-08 09:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `5e34ccba` 2026-12-08 09:43 IST: ZIA-APPROVED: Book 2 LEDGER, add chapter 6, correct chapter 2 to 5 counts from live data, record the second-session proofread
 - `679b07dc` 2026-12-08 09:42 IST: ZIA-APPROVED: Book 2 chapter 6 (First Lessons), draft plus second-session edits, proofread against canon, beat map and writer rules
 - `d692d20e` 2026-12-08 09:36 IST: ZIA-APPROVED: Book 1 HANDOFF, record chapter 40 cord line fix and correct Book 2 status line
 - `20f86158` 2026-12-08 09:36 IST: ZIA-APPROVED: Book 2 HANDOFF, chapters 3 to 5 second-session proofread recorded, chapter 6 not in repo
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a4ede5c8` 2026-12-08 09:07 IST: Book 2 LEDGER: add chapter 5, correct chapter 1 and 2 counts and status from live data
 - `e7bf66c2` 2026-12-08 09:06 IST: Book 2 HANDOFF: chapter 5 pushed, live state of the split between the-unsinking-book-2 and weight-of-the-sky-book-2
 - `91651655` 2026-12-08 09:06 IST: STATUS: Book 2 chapters 1 to 5 pushed, chapters 3 and 4 plus beat map and ledger sit in old-name folder, folder decision open
-- `29d23c5d` 2026-12-08 09:04 IST: Book 2 chapter 5 (Page Eleven): written, scanned and pushed
