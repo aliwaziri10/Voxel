@@ -6,7 +6,9 @@
 
 **Rule 0c (Zia, 2026-12-05): read `OPERATING_MANTRA.md` before EVERY task: think before you code, keep it simple, touch only what is required, do not stop until the goal is reached.**
 
-Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py).
+**Rule 0d (Zia, 2026-12-08): the series is The Unsinking. The old name "The Weight of the Sky" has been removed from the repo; never create a file or folder with it. Read `LIVE_STATE.md` right after this file: a script rebuilds it after every push, so it shows what is really in the repo (chapter counts, last pushes, old-name guard, and a STALE flag when chapters were pushed after the last handoff). Before you end, update the `HANDOFF.md` or `STATUS.md` in the folder you worked in. If `LIVE_STATE.md` shows STALE for your folder, fixing that comes first. Zia must never have to explain what the previous session did.**
+
+Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py, "Unseen King" or "unthinking" = The Unsinking).
 
 ## Rules Zia set (2026-10-22)
 1. Before acting, read the repo yourself. Reading is always allowed and expected. Do not ask Zia what a file says.
@@ -18,6 +20,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 
 ## Reading order for any Voxel or novel factory work
 0. `OPERATING_MANTRA.md`
+0a. `LIVE_STATE.md`
 1. `REPO_ACCESS_RULE.md`
 2. `novels/EDITORIAL_CHARTER.md`
 3. `novels/FACTORY_SESSION_HANDOFF.md`
@@ -35,7 +38,7 @@ Goal: every chat opened inside the Project starts with the key files already loa
 2. On the right, click **+** next to **Context**.
 3. Click **GitHub**.
 4. Choose repo `aliwaziri10/Voxel` (search for it if not shown).
-5. In the main list, tick ONLY these files, no folders: `REPO_ACCESS_RULE.md`, `START_HERE.md`, `GENRE_DECISION.md`, `PLAYBOOK.md`, `PROOFREAD_RULES.md`, `PROOFREAD_UPGRADE_HANDOFF.md`, `ARCHITECTURE.md`, `humanizer.py`.
+5. In the main list, tick ONLY these files, no folders: `REPO_ACCESS_RULE.md`, `START_HERE.md`, `LIVE_STATE.md`, `GENRE_DECISION.md`, `PLAYBOOK.md`, `PROOFREAD_RULES.md`, `PROOFREAD_UPGRADE_HANDOFF.md`, `ARCHITECTURE.md`, `humanizer.py`.
 6. Click the folder name **novels** (the word, not its checkbox) and tick ONLY: `EDITORIAL_CHARTER.md`, `FACTORY_SESSION_HANDOFF.md`, `FACTORY_ADDENDUM.md`, `FACTORY_DECISIONS.md`, `FACTORY_HANDOFF.md`, `HUMAN_WRITING.md`, `FROZEN_DO_NOT_EDIT.md`, `PIPELINE_SPEC.md`. Never tick the whole `novels` folder: it is 276 percent of the size limit.
 7. Click the black **Add files** button at the TOP RIGHT of the picker (not the bottom). Confirm the files appear in the Context box.
 
@@ -44,6 +47,7 @@ Goal: every chat opened inside the Project starts with the key files already loa
 - Open every new factory chat INSIDE the Project, not from the main New button.
 - A Project keeps its own memory, separate from Zia's general memory.
 - Sync can hang on some accounts. If it does, tell Zia and fall back to reading files with the GitHub connector.
+- `LIVE_STATE.md` is rebuilt by `.github/workflows/live-state.yml` (script: `scripts/make_live_state.py`). No AI and no key: it only reads git history. Sessions read it with the GitHub connector, so it is always current even when the Project copy is old.
 
 ## Tools that do not work for Zia
 claude-mem (thedotmack/claude-mem) is a Claude Code terminal plugin. It cannot be installed from the browser. Do not suggest it again.
