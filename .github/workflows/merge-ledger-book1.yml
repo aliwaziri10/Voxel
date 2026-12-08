@@ -1,0 +1,41 @@
+name: Merge Book 1 ledger chapters 36 to 40
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Merge rows and entries into LEDGER.md
+        run: |
+          set -e
+          python3 - <<'PY'
+          base = 'novels/the-unsinking-book-1/'
+          t = open(base + 'LEDGER.md', encoding='utf-8').read()
+          a = open(base + 'LEDGER_ADD_36_40.md', encoding='utf-8').read()
+          assert '- Ch 36 ' not in t, 'chapter 36 entry already present'
+          rows = a.split('##ROWS\n')[1].split('##ENTRIES\n')[0].strip('\n')
+          ents = a.split('##ENTRIES\n')[1].strip('\n')
+          lines = t.split('\n')
+          idx = [i for i, l in enumerate(lines) if l.startswith('| 35 |')]
+          assert len(idx) == 1, 'row 35 not found exactly once'
+          lines[idx[0] + 1:idx[0] + 1] = rows.split('\n')
+          t = '\n'.join(lines).rstrip('\n') + '\n' + ents + '\n'
+          for n in range(36, 41):
+              assert t.count('| %d |' % n) == 1, 'table row %d' % n
+              assert t.count('- Ch %d ' % n) == 1, 'entry %d' % n
+          open(base + 'LEDGER.md', 'w', encoding='utf-8').write(t)
+          PY
+          git rm -q novels/the-unsinking-book-1/LEDGER_ADD_36_40.md
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Book 1 ledger: add rows and entries for chapters 36 to 40 (read in full and scanned 2026-12-08)"
+          git push
