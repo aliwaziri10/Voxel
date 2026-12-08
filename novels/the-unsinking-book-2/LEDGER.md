@@ -9,7 +9,7 @@ Started 2026-12-08, after chapters 1 to 3 were already written. Continuity only;
 | 2 | Nothing at All | Sept 1 | 2,383 | Proofread and stamped 2026-12-08 (commit 705b806b; two real sub-beats added for the floor, per HANDOFF.md). Live word count checked 2026-12-08. |
 | 3 | Two Thin Lines | Sept 1 | 2,438 | Written, scanned (no em dashes, digits or hedge words) and pushed 2026-12-08 (commit 067df18). |
 | 4 | The True Scale | Sept 1 | 2,394 | Written, scanned (no em dashes, digits, hedge words or unaudited names) and pushed 2026-12-08 (commit d9fad9e). |
-| 5 | Page Eleven | Sept 1 | 2,319 | Written, scanned (no em dashes, digits, month or weekday names, bells or hedge words) and pushed 2026-12-08 (commit 29d23c5d). Lives in novels/the-unsinking-book-2/chapters/, not in this folder. |
+| 5 | Page Eleven | Sept 1 | 2,319 | Written, scanned (no em dashes, digits, month or weekday names, bells or hedge words) and pushed 2026-12-08 (commit 29d23c5d). |
 
 ## Emrys (state at the end of the last logged chapter)
 - Altitude: 1 (Lightness). Draft opens only in chapter 36.

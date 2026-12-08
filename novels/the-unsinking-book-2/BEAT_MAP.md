@@ -1,6 +1,6 @@
 # Beat Map: The Winding House (The Unsinking, Book 2)
 
-Written 2026-12-08 on Zia's order, after chapters 1 to 3 were already in the repo. Chapters 1 to 3 are WRITTEN; this map records what they establish and plans chapters 4 to 40. Zia: confirm or change this map in chat; until then it is the working plan. Read `novels/weight-of-the-sky-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page (Emrys counts by season, for example "the thirty-sixth day of autumn"). Chapters 11 to 20 are in BEAT_MAP_11_20.md, 21 to 30 in BEAT_MAP_21_30.md, 31 to 40 in BEAT_MAP_31_40.md.
+Written 2026-12-08 on Zia's order, after chapters 1 to 3 were already in the repo. Chapters 1 to 3 are WRITTEN; this map records what they establish and plans chapters 4 to 40. Zia: confirm or change this map in chat; until then it is the working plan. Read `novels/the-unsinking-series/CANON_GUARD.md` first. Dates follow CALENDAR.md and are written by season on the page (Emrys counts by season, for example "the thirty-sixth day of autumn"). Chapters 11 to 20 are in BEAT_MAP_11_20.md, 21 to 30 in BEAT_MAP_21_30.md, 31 to 40 in BEAT_MAP_31_40.md.
 Style: first person past, Emrys. No em dashes, no profanity, no digits on the page, 2,300 to 2,700 words, ceiling 3,000, never cut a chapter for length, never pad.
 
 ## Book 2 frame (from BOOK_ARCS.md and CLUE_LEDGER.md)
