@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `dfc200b6` (2026-12-08 11:52 IST).
+Built from commit `9308f32d` (2026-12-08 11:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `9308f32d` 2026-12-08 11:52 IST: Book 2: chapter 12 proofread: Lucan reads the thumb cut, wall line, end beat added to reach the word floor (2,366 words)
 - `dfc200b6` 2026-12-08 11:52 IST: Book 2: chapter 13 proofread: rope continuity fixed, House-scale check fixed, tag tray, Fitch beat and clue link added to reach the word floor (2,439 
 - `dfd53a57` 2026-12-08 11:44 IST: Book 2: chapter 13, Haulers' Day
 - `fe448432` 2026-12-08 11:41 IST: Book 2: chapter 12, four added beats to reach the word floor
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `eb44dda6` 2026-12-08 10:06 IST: Book 2 chapter 6: second-session proofread, one muddy sentence in the slab scene fixed (2,363 words)
 - `d1c7fddc` 2026-12-08 09:43 IST: ZIA-APPROVED: Book 2 HANDOFF, chapter 6 pushed, what was fixed in the draft, next is chapter 7
 - `5e34ccba` 2026-12-08 09:43 IST: ZIA-APPROVED: Book 2 LEDGER, add chapter 6, correct chapter 2 to 5 counts from live data, record the second-session proofread
-- `679b07dc` 2026-12-08 09:42 IST: ZIA-APPROVED: Book 2 chapter 6 (First Lessons), draft plus second-session edits, proofread against canon, beat map and writer rules
