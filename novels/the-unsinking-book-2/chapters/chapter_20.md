@@ -26,6 +26,8 @@ I counted the steps because I could not help it. There were twenty-one. The cold
 
 The Hall was as I remembered it, which is to say it was round and black and had no echo. The great beam hung from its chains over the plate in the floor, and on the stone dais beside it the brass loaf sat in its pan with one side worn bright by hands. There were people in it, and not one of them made a sound, because the rock ate it. Lowell stood at the edge of the dais with the House Book under his arm and a face like a shut door. The storekeeper sat at a small table with ink to his wrists. I counted his fingers. Ten. Linnea had a stool by the wall and her chained ledger open across her knee, with her pencil laid along the page like a knife on a cloth. Fitch had come in behind me and stopped in the doorway with one hand in his pocket on a bun. Somewhere in the dark to the left, past where the lamps reached, I knew without looking that an old man was standing with a broom and not being there.
 
+Lowell had opened the House Book across his arm, and his thumb lay over the lower half of page eleven, where it had lain on the first day of autumn. I wondered for the first time what was under it. Fitch, in the doorway, had taken his hand out of his pocket and was holding it empty in front of him, as if he had put down a bun and could not remember where.
+
 Beside the great beam, on a trestle, stood the oat scale.
 
 I knew the pan. Five scratches on the rim, and a long mark across the fourth. It looked smaller down here, as a familiar face does in a strange town. The pin sat in its seat, the colour of the hook, and I did not look at it for longer than I would have looked at any pin.
@@ -94,7 +96,9 @@ I stepped onto the plate. The arm swung. It slid, and slowed, and found the notc
 
 "True," said the storekeeper. It cracked in the middle. "It is true."
 
-Ferrow wrote two lines. I watched the pen. The first was long and the second was short, and I could not read either, and I thought I had never seen anyone write so slowly who was in so little doubt of what he meant. Then he ruled a narrow column down the margin of the page, no wider than a thumb, and at the head of it, in his small grey hand, he wrote nothing yet.
+I looked at him. He did not look at me. His ten fingers lay flat on the table, perfectly still, and I thought of a figure drying on a road, and could not tell whether he was afraid of the man in the grey coat or for me.
+
+Ferrow wrote two lines. I watched the pen. I have read upside down since I was small, a hauler's habit, and I read the first: it began with my name and the word weighed, and went on for some time. The second was one word long, and Ferrow's glove came down over it before I could see what it was, and I thought I had never seen anyone write so slowly who was in so little doubt of what he meant. Then he ruled a narrow column down the margin of the page, no wider than a thumb, and at the head of it, in his small grey hand, he wrote nothing yet.
 
 "That will do, Master Thale," he said. "Thank you."
 
@@ -106,6 +110,6 @@ Twenty-one steps. I counted them again. On the twentieth I felt the cold turn ov
 
 I put my hand flat on the doorpost. I said it, before the next step, with the whole of my body, and I heard it. The post was iron-hard and cold and as old as the House, and I put my weight on it, and my heels came back to the stone with a small click like a latch. I stood in a doorway at first light with the pewter sky over me, shaking, and I was a boy again.
 
-Behind me, below, in the Hall that does not echo, Ferrow spoke. He said it gently. He said it pleasantly, to nobody in particular, in the voice of a man who has just finished a good breakfast, and I do not know how it climbed twenty-one steps in a room that eats sound, except that it did.
+Behind me, below, in the Hall that does not echo, Ferrow spoke. He said it gently. He said it pleasantly, to the room, in the voice of a man who has just finished a good breakfast, and I do not know how it climbed twenty-one steps in a room that eats sound, except that it did.
 
 "Two scales, two readings, a hair apart. We shall weigh again at the end of term."
