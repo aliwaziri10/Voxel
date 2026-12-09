@@ -32,7 +32,7 @@ The watch came along. He was an old man with a staff and a lantern on a pole and
 
 "Load?"
 
-"None. It is empty. I am mending something."
+"None. It is empty. I am mending a belt."
 
 "Empty cart, standing, after the last lamp." He wrote it on the slate. His chalk squeaked. "Witness?"
 
@@ -80,6 +80,12 @@ It was the belt I knew. It was five pockets in a row, each with its flap, each s
 
 I put it on. The five stones took their old places against my hips, and the sixth hung at the end like a held breath, and the whole belt settled with the small hard tug that I had stopped noticing in the spring and had noticed every day since. I had not thought how much I had missed the pull of it until I felt it come back.
 
+"Eat before," said Cindra. "Porridge, with salt. Not a bun. Fitch will press one on you, and a bun at that hour sits in the stomach like a stone you did not choose. Wear the boots with the thick soles, because stone floors take the heat out of a person through the feet. When you stand on the dais, look at the beam and not at the man. A beam cannot smile at you." She counted these on her fingers, one, two, three, as she counted rope. "And do not run. If it goes wrong, walk. I have never known a man caught by a scale who was not caught running."
+
+"It will not go wrong."
+
+"No," she said. "I merely like to have the boots ready."
+
 Neither of us said anything for a while. The lamp above us ticked as it burned. A moth had come out, late in the year, and was going round and round the glass in a slow white circle, as though it meant to wear the lantern smooth.
 
 "Cindra."
@@ -108,7 +114,7 @@ I looked at my knees. I looked at the belt, and the stones, and the empty pocket
 
 "I am angry with her," I said.
 
-It came out in the same flat voice, and it sounded worse than I had feared. I had thought it for a year and never said it, because there was no one to say it to, and because saying it seemed to make it something I had chosen. I felt hot. I felt as I had felt on the beam, with my heels coming up and nothing under me, except that this time there was no wind and no one holding my belt.
+It came out in the same flat voice, and it sounded worse than I had feared. I had thought it for a year and never said it, because there was no one to say it to, and because saying it seemed to make it a choice I had made. I felt hot. I felt as I had felt on the beam, with my heels coming up and nothing under me, except that this time there was no wind and no one holding my belt.
 
 "I am angry with her, and I am ashamed of it. She is out there, and she is alive, or her name is, and she cut it on a rock for somebody to find, and she did not come up. And I am sitting here with a belt of river stones feeling sorry that she did not say goodbye."
 
