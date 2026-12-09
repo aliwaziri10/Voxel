@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e432bfbd` (2026-12-09 11:16 IST).
+Built from commit `1f9cb7c9` (2026-12-09 11:18 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 19 | 19 | 2026-12-09 11:16 IST | 2026-12-08 17:19 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 19 | 19 | 2026-12-09 11:16 IST | 2026-12-09 11:18 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `1f9cb7c9` 2026-12-09 11:18 IST: Book 2: ledger helper for chapters 18 and 19; handoff updated after chapter 19
 - `e432bfbd` 2026-12-09 11:16 IST: Book 2: chapter 19, one added beat to reach the word floor, two hedge words fixed
 - `088c7bcd` 2026-12-09 00:10 IST: Book 2: chapter 19, The Night Before, proofread against canon and pushed
 - `13b07e66` 2026-12-08 23:59 IST: Book 2: chapter 18, proofread fix (one line: "last two words" corrected to "last line")
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c6175214` 2026-12-08 17:11 IST: Book 2: chapter 16, Three Columns (2,397 words, scanned clean)
 - `d09fdd81` 2026-12-08 17:03 IST: Create merge-ledger-add.yml
 - `c3e91a51` 2026-12-08 17:02 IST: Book 2 ledger additions for chapters 12 to 15 (helper file, to be merged into LEDGER.md)
-- `3b56a4ba` 2026-12-08 16:58 IST: STATUS: fix stale Book 1 word range and Book 2 chapter count, update next steps, record Book 1 fixes
