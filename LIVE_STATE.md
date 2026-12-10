@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8cbcbbe5` (2026-12-10 18:53 IST).
+Built from commit `98581a13` (2026-12-10 20:21 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-10 18:52 IST | 2026-12-10 18:53 IST | ok |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-10 20:21 IST | 2026-12-10 18:53 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `98581a13` 2026-12-10 20:21 IST: Book 2 ch12: fix Em's-hand continuity with ch9
 - `8cbcbbe5` 2026-12-10 18:53 IST: Book 2 HANDOFF: update to after chapter 40, record fixes done, list remaining second-read work
 - `01e0363c` 2026-12-10 18:52 IST: Book 2 ch13: fix Linnea position continuity (beside the plinth, not forty carts down); American spelling (favor, neighbors)
 - `1b71cee3` 2026-12-10 18:48 IST: Book 2 ch28: Lowell addresses Fitch as Pennywhistle (not Brannoch); American spelling (practiced)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d22ee16a` 2026-12-10 11:04 IST: Book 2: chapter 34, The Ranking (about 2,330 words, scanned clean). Intensity 4. Day: the seventy-first day of autumn. Story decisions: Ferrow repaint
 - `7563a0d7` 2026-12-10 11:02 IST: Book 2: chapter 33, The Night Before the Shaft (about 2,370 words, scanned clean: no em dashes, digits, month or weekday names, bells, hedge words). I
 - `7f8104cc` 2026-12-10 10:51 IST: Book 2: chapter 32, Ferrow's Offer (2,349 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words, British spe
-- `a714fc27` 2026-12-10 10:47 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
