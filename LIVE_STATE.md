@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c2924399` (2026-12-10 10:45 IST).
+Built from commit `a1674bbb` (2026-12-10 10:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a1674bbb` 2026-12-10 10:45 IST: Book 2 ledger additions for chapters 29 to 31 (helper file, to be merged into LEDGER.md)
 - `c2924399` 2026-12-10 10:45 IST: Book 2: chapter 31, Practice Fall (2,315 words, scanned clean)
 - `f6a96349` 2026-12-10 10:43 IST: Book 2: chapter 30, The Night Lucan Came (2,320 words, scanned clean)
 - `77bd42f5` 2026-12-10 10:41 IST: Book 2: chapter 29, What Anselm Will Say (2,327 words, scanned clean)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `177ecbfc` 2026-12-09 11:22 IST: Book 2: chapter 20 stamped (ledger helper) and handoff updated after chapter 20
 - `7e1981ba` 2026-12-09 11:21 IST: Book 2: chapter 20, four added beats to reach the word floor, one banned word fixed
 - `c1921fe8` 2026-12-09 11:21 IST: Book 2: chapter 20, The Weighing (midpoint)
-- `1f9cb7c9` 2026-12-09 11:18 IST: Book 2: ledger helper for chapters 18 and 19; handoff updated after chapter 19
