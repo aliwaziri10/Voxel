@@ -28,6 +28,9 @@ Still open:
 8. The beat maps for chapters 21 to 40 have no intensity levels. Levels used through chapter 31: 16 and 17 at 3; 18 at 4; 19 at 2; 20 at 5; 29 and 30 at 3; 31 at 4. Chapter 36 is the book's peak (5). Backfill the levels for 32 to 40 from the chapters.
 9. Repeated phrases: "did not look at me" is reported about 17 times across the book (from an earlier session's scan, not re-checked live). Thin it on a read.
 
+## Continuity pass, 2026-12-10 night
+Fixed and pushed (commit 383182a): chapters 14, 21, 22, 27, 28, 31, 36, 38, and British spellings (colour, favour, honour, practised, travelled, draught, centre) in all chapters. This closes item 2 above. Left as written on purpose: the mark on the nail (chapter 27) and Linnea explaining R1 (chapter 39). Not done: the review's 22 smaller continuity items and 3 Book 1 checks (their text is not in the repo notes; Zia has the list), and the second reads in item 5.
+
 ## Ledger merge (how helper files work)
 Chapter rows and entries are added as small helper files named LEDGER_ADD_<chapters>.md (format: ##TARGET with the ledger path, ##ROWS, ##ENTRIES, ##STATE). Zia runs the "Merge ledger helper files" workflow from the Actions page (workflow_dispatch, one click; the connector gets a 403 on workflow files, so Zia created it in the web editor). It merges files in name order and deletes them afterwards. Check LEDGER.md after each run: rows must be contiguous and there must be no duplicate row or entry. Never rewrite LEDGER.md whole except from a verified copy. If a push fails with a 409, the branch moved (the live-state bot pushes after every push); retry.
 
