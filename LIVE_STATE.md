@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `065147f3` (2026-12-10 10:14 IST).
+Built from commit `ef6f9e29` (2026-12-10 10:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 25 | 25 | 2026-12-10 10:14 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 26 | 26 | 2026-12-10 10:33 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ef6f9e29` 2026-12-10 10:33 IST: Book 2 chapter 26: Lucan's Father (proofread, about 2,430 words, scanned clean)
 - `065147f3` 2026-12-10 10:14 IST: Book 2: chapter 25, The Clay Stone (about 2,450 words, scanned clean); ledger helper for chapter 25
 - `f8f7aee0` 2026-12-10 10:10 IST: Book 2: chapter 24 (Warm at Night); chapter 23 one-line continuity fix (Fitch's empty hand at the Hall door); ledger helper for chapters 23 and 24
 - `e8ccd5c0` 2026-12-10 09:56 IST: Book 2: chapter 23, The Clay Primer (about 2,590 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Day
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `13b07e66` 2026-12-08 23:59 IST: Book 2: chapter 18, proofread fix (one line: "last two words" corrected to "last line")
 - `d5cb6123` 2026-12-08 23:57 IST: Book 2 errata: chapters 1 and 4, Emrys felt Lift fall to a quarter in the weigh-house behind the Proving Court (Book 1 chapter 24), not in the Proving
 - `aea3c4ae` 2026-12-08 23:51 IST: Book 2: chapter 18, Rehearsal (2,686 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensity 4.
-- `85abe979` 2026-12-08 18:19 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
