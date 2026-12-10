@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `cfc2b0e0` (2026-12-10 11:14 IST).
+Built from commit `dd47e136` (2026-12-10 11:35 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 36 | 36 | 2026-12-10 11:14 IST | 2026-12-10 10:46 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 37 | 37 | 2026-12-10 11:35 IST | 2026-12-10 10:46 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `dd47e136` 2026-12-10 11:35 IST: Book 2: chapter 37, What Everyone Saw (proofread: spelling draught to breeze, one merged dialogue paragraph split; no other changes). Intensity 4. The
 - `cfc2b0e0` 2026-12-10 11:14 IST: Book 2: chapter 36, The Fall (Altitude 2, Draft opens; 2,305 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge
 - `dbf8b032` 2026-12-10 11:10 IST: Book 2: chapter 35, The Beam (2,351 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words, counted spans). I
 - `d22ee16a` 2026-12-10 11:04 IST: Book 2: chapter 34, The Ranking (about 2,330 words, scanned clean). Intensity 4. Day: the seventy-first day of autumn. Story decisions: Ferrow repaint
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `11aa709d` 2026-12-10 10:36 IST: Book 2 chapter 28: The New Rule (proofread, about 2,400 words, scanned clean)
 - `6ec5fad0` 2026-12-10 10:34 IST: Book 2 chapter 27: Sixteen (proofread, about 2,440 words, scanned clean)
 - `ef6f9e29` 2026-12-10 10:33 IST: Book 2 chapter 26: Lucan's Father (proofread, about 2,430 words, scanned clean)
-- `065147f3` 2026-12-10 10:14 IST: Book 2: chapter 25, The Clay Stone (about 2,450 words, scanned clean); ledger helper for chapter 25
