@@ -22,7 +22,7 @@ Under it ran Lowell's name, in his round hand.
 
 "A good deal. About as much as a first-year, I think. It depends."
 
-"It does not depend, because it says equal mass. So the weight is the same, and the person is not." She lifted the pole out of the crook of her arm and laid it against the board, and her voice went flat, the way it does when she is angry enough to be exact. "Think about who carries it. A boy who works in Loam, with a Reserve in his legs and his back, who has hauled barrows since he could walk. A girl in Slate whose whole Gift is the weight of a hand on stone. They carry it and they are glad of it. A load that size across a beam is a thing they have practised all term without knowing."
+"It does not depend, because it says equal mass. So the weight is the same, and the person is not." She lifted the pole out of the crook of her arm and laid it against the board, and her voice went flat, the way it does when she is angry enough to be exact. "Think about who carries it. A boy who works in Loam, with a Reserve in his legs and his back, who has hauled barrows since he could walk. A girl in Slate whose whole Gift is the weight of a hand on stone. They carry it and they are glad of it. A load that size across a beam is a thing they have practiced all term without knowing."
 
 "And a person who is light," said Fitch, slowly.
 
@@ -74,11 +74,11 @@ Fitch took out the stub of chalk he keeps for the bench and began working it out
 
 Lowell came out onto the step then with a hammer in one hand, which I had not known he owned. He had driven one last nail into the corner of the notice, and he straightened and looked down at the yard with the expression of a man at a funeral who has been told to hold the door.
 
-"The Carry will be practised on the open beam at the east shaft," he said. His voice was thin and even. "Each contestant will have two trial crossings before the seventy-first day, under supervision. The first trial is the day after tomorrow. You will be called by name."
+"The Carry will be practiced on the open beam at the east shaft," he said. His voice was thin and even. "Each contestant will have two trial crossings before the seventy-first day, under supervision. The first trial is the day after tomorrow. You will be called by name."
 
 "Master Lowell," said Fitch, and put his hand up like a first-year, which in fairness he nearly was. "Is the weight the same for everyone? Does it say what it is?"
 
-"It is a House weight, Brannoch's boy. It is certified."
+"It is a House weight, Pennywhistle. It is certified."
 
 "Certified by whom?"
 
