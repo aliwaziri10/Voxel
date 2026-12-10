@@ -6,7 +6,7 @@ The line at the lip-road gate had been growing since before light, and by the ti
 
 STILL FOR A BOY, said the board on his barrow, as it had said all autumn. Under it ran TERM PRICES. Under that, in fresh chalk, he had added ANGRY PRICES, with a copper marked after each word to show where the climb had reached. The haulers paid it anyway, and swore, and drank what they had paid for. I could not decide whether he was a thief or a prophet.
 
-It was the twenty-first day of autumn. Anselm had sent me. "Your aunt asked for a pair of hands and a pair of boots," he had said at dawn, leaning on his broom. "I have no use for either until the beans come in. Grounds hours may be spent on the grounds' neighbours." It was the longest sentence I had heard from him in a week, and the only permission that had ever come with a joke in it.
+It was the twenty-first day of autumn. Anselm had sent me. "Your aunt asked for a pair of hands and a pair of boots," he had said at dawn, leaning on his broom. "I have no use for either until the beans come in. Grounds hours may be spent on the grounds' neighbors." It was the longest sentence I had heard from him in a week, and the only permission that had ever come with a joke in it.
 
 A board had been nailed to the gatepost in the night. By order of the House, it said, in consequence of the audit of the stores, every load bound for the cage was to be weighed at the gate upon the House scale and entered in the book before the cage might take it. The seal at the bottom was the size of a plum. Beside the post stood a stool with a grey cushion on it and nobody sitting there. Ferrow does not need to be somewhere to be there.
 
@@ -64,7 +64,7 @@ Cindra put down her crates.
 
 She did it slowly, one on top of another, on the cobbles. Then she took the sock off its hook on the rail and walked to the front of the line with it in her fist, like a woman going to a funeral where she meant to be on time. The haulers made way. They always did.
 
-"Master Storekeeper," she said. She did not raise her voice. Cindra's voice never goes up. It goes level, and the noise around it falls in like water into a well. "A favour. Weigh this."
+"Master Storekeeper," she said. She did not raise her voice. Cindra's voice never goes up. It goes level, and the noise around it falls in like water into a well. "A favor. Weigh this."
 
 She held up the sock.
 
@@ -110,7 +110,7 @@ It lay on the plank where he had dropped it, a plain hemp line that nobody had t
 
 Cindra's hand came down on the rope and turned it over once. Her eyes came up and met mine. They went down again at once, and I could not tell how much she knew, and I understood that I was not going to be told on a road with a hundred haulers in it.
 
-A note with a cage hitch in its string had offered me a silver a crate. A crate with a cage hitch in its rope had come up eleven pounds light. I had not enough pieces to make a sentence of them, and Linnea, who would have, was forty carts down the line with her back to me.
+A note with a cage hitch in its string had offered me a silver a crate. A crate with a cage hitch in its rope had come up eleven pounds light. I had not enough pieces to make a sentence of them, and Linnea, who would have, was bent over her ledger beside the plinth with her back to me.
 
 "Next," said the storekeeper.
 
