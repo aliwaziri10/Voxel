@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d2e48474` (2026-12-10 20:50 IST).
+Built from commit `24dbb8f3` (2026-12-10 20:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-10 20:50 IST | 2026-12-10 20:40 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-10 20:51 IST | 2026-12-10 20:40 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
 - `d2e48474` 2026-12-10 20:50 IST: Book 2 ch7: Lucan's heel leaves the bright scrape at the middle (origin of the scrape in ch22, 30, 31, 35)
 - `f077c4c9` 2026-12-10 20:50 IST: Book 2 ch14: ledge runs back when Lucan's hand leaves the iron (Clay by touch)
 - `a05ff9f0` 2026-12-10 20:40 IST: Book 2 HANDOFF: record continuity and spelling pass
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8db8c2bf` 2026-12-10 12:08 IST: Book 2 chapter 39 (Three Columns, One Page): Reveal R1, written, scanned, proofread against beat map and canon (2,469 words)
 - `b05363e4` 2026-12-10 11:43 IST: Book 2: chapter 38, Page Eleven Again (2,637 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensi
 - `dd47e136` 2026-12-10 11:35 IST: Book 2: chapter 37, What Everyone Saw (proofread: spelling draught to breeze, one merged dialogue paragraph split; no other changes). Intensity 4. The
-- `cfc2b0e0` 2026-12-10 11:14 IST: Book 2: chapter 36, The Fall (Altitude 2, Draft opens; 2,305 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge
