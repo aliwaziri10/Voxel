@@ -64,7 +64,7 @@ From behind and to the right came a hum, four notes and no end. Fitch was giving
 
 "Five more," said Lucan. He said it to the air, very low, and I think he did not know he had spoken. "Then the scrape."
 
-I saw it come up, a short bright smear in the black the width of a heel. Last night's lantern had made it a story. In the noon light it was only a scratch, worn where a boy had gone down on his knee in his first year with a full bucket, and had been made to get up and finish.
+I saw it come up, a short bright smear in the black the width of a heel. Last night's lantern had made it a story. In the noon light it was only a scratch, left by a boy's heel on the fifth night of term, when he had gone down on his knee at the middle of the beam, and had got up, and had gone out again.
 
 Lucan's heel found it.
 
