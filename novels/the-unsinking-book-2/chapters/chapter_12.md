@@ -76,7 +76,7 @@ I do not think he meant to look. He looked as you look at a thing that has been 
 
 "A Gift does not touch a thumb, but it will touch iron." He straightened. His eyes went across the board at the back, to the three columns and the twelve strokes, and he read it as he read a list, from the top, rock by rock, down to the foot, and then he read the foot again. "Twelve."
 
-"Twelve. Three kinds of rock, four times, in a different order each time, with Em's hand not on any of them." Linnea's voice had gone small and neat. "Each one a hair past the notch. The scale is not broken. It has been told what to say."
+"Twelve. Three kinds of rock, four times, in a different order each time, with Em's hand on them only once, and hers turned away." Linnea's voice had gone small and neat. "Each one a hair past the notch. The scale is not broken. It has been told what to say."
 
 "By whom?"
 
