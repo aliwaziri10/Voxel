@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e8ccd5c0` (2026-12-10 09:56 IST).
+Built from commit `f8f7aee0` (2026-12-10 10:10 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 23 | 23 | 2026-12-10 09:56 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 24 | 24 | 2026-12-10 10:10 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f8f7aee0` 2026-12-10 10:10 IST: Book 2: chapter 24 (Warm at Night); chapter 23 one-line continuity fix (Fitch's empty hand at the Hall door); ledger helper for chapters 23 and 24
 - `e8ccd5c0` 2026-12-10 09:56 IST: Book 2: chapter 23, The Clay Primer (about 2,590 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Day
 - `7970b37f` 2026-12-09 19:20 IST: Book 2: chapter 22, Dawn at the Shaft, from Zia's pasted draft, checked against BEAT_MAP_21_30.md and chapters 18, 20 and 21 and fixed (pan-lid echo, 
 - `a5ca2eca` 2026-12-09 18:57 IST: Book 2: chapter 21, The Hair (2,326 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensity 3. Day
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `aea3c4ae` 2026-12-08 23:51 IST: Book 2: chapter 18, Rehearsal (2,686 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensity 4.
 - `85abe979` 2026-12-08 18:19 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `9ad6bc73` 2026-12-08 17:19 IST: Book 2 HANDOFF: after chapter 17, current state block, ledger merge notes, next steps
-- `b00b2605` 2026-12-08 17:19 IST: Book 2 ledger additions for chapter 17 (helper file, to be merged into LEDGER.md)
