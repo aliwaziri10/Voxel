@@ -140,7 +140,7 @@ He went out again. Ten paces, fifteen, twenty. Stopped. Stood. The shake. The tu
 
 On the fifth start the iron betrayed him.
 
-I did not see it go. I saw only his left boot turn on the wet at the very middle, the heel sliding out from under him as a plank slides on ice. He dropped. He came down flat along the iron with both arms and both knees around it, in a sound like a sack of meal thrown on a table, and the strap on his shoulder slid, and the sack on his chest slid after it, and went over the side.
+I did not see it go. I saw only his left boot turn on the wet at the very middle, the heel sliding out from under him as a plank slides on ice. He dropped. He came down flat along the iron with both arms and both knees around it, in a sound like a sack of meal thrown on a table, and his heel dragged across the black and left a bright scrape there the width of a heel, where the wet iron lost its skin. The strap on his shoulder slid, and the sack on his chest slid after it, and went over the side.
 
 It fell without a noise. I listened for three breaths, then four, and it did not land, and I thought of what Anselm had said that morning and did not laugh.
 
