@@ -80,7 +80,7 @@ The line came up out of the grey with a crack. I felt the whole length of it sin
 
 "Too late," I said.
 
-Hands came down the wall. Linnea's pole hooked my belt, and the line went up hand over hand, Fitch's and another pair that was not Fitch's, quick and hard and shaking, and the lip came down to meet us. I was dragged over it on my face. The hands on the rope beside Fitch's were Lucan's. He had hauled bare-handed on the hemp, and when he let go the skin came away from his palms in two red strips. He saw me looking and shut his fists. I held on to Wyn the whole way, and when I let him go the cold went out of his coat all at once and his weight came back. He sat down on the stone with a thump and a squeak.
+Hands came down the wall. Linnea's pole hooked my belt, and the line went up hand over hand, Fitch's and another pair that was not Fitch's, quick and hard and shaking, and the lip came down to meet us. I was dragged over it on my face. The hands on the rope beside Fitch's were Lucan's. He had let go of the iron to take them, and the ledge had run back into the beam the moment his palm left it, with a long thin ring, as a drawer shuts. He had hauled bare-handed on the hemp, and when he let go the skin came away from his palms in two red strips. He saw me looking and shut his fists. I held on to Wyn the whole way, and when I let him go the cold went out of his coat all at once and his weight came back. He sat down on the stone with a thump and a squeak.
 
 I tried to stand. My boots left the stones by the thickness of a thumb, and the belt dragged them down again with a tug like a hand on my collar.
 
@@ -116,7 +116,7 @@ Fitch had slid down the rail post onto the stones with the line still round his 
 
 Lucan had gone back to the foot of the beam.
 
-He stood there with his torn right hand flat on the iron again. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out still stood under the beam in the dusk, and as I watched it sagged and drew itself back along its own stem, like wax into a candle, and was gone. The beam was only a beam. He took his hand off it as though it had burned him.
+He stood there with his torn right hand flat on the iron again. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. He pressed, and nothing came. The great ledge he had drawn out was long gone, and the beam was only a beam. He took his hand off it as though it had burned him.
 
 He looked at Wyn, and at the line, and at me. He looked at the shaft last.
 
