@@ -36,7 +36,7 @@ Each bowl stood. That was the odd thing. The walls rose under his thumbs, and fo
 
 "You never do. It is why you are useful, and why I keep the ledger."
 
-It was true, and I was a little ashamed that it had taken a ledger to say it. A Loam hand takes weight. That is the whole of Loam, the first Terrace's entire business, and Fitch had spent his autumn taking weight off other people. He had carried Linnea's pole the week her wrist swelled, and my sack to the shed, and Wyn the whole length of the yard asleep, with the satchel swinging. He had stood in the doorway of the Hall on the thirty-sixth morning with a bun in his empty hand, and nobody had told him to come. His hands knew one way to hold a thing, which was to take it onto himself. The primer said ask, and wait. His hands said, give it here.
+It was true, and I was a little ashamed that it had taken a ledger to say it. A Loam hand takes weight. That is the whole of Loam, the first Terrace's entire business, and Fitch had spent his autumn taking weight off other people. He had carried Linnea's pole the week her wrist swelled, and my sack to the shed, and Wyn the whole length of the yard asleep, with the satchel swinging. He had stood in the doorway of the Hall on the thirty-sixth morning with his hand held out empty in front of him, as if he had put down a bun, and nobody had told him to come. His hands knew one way to hold a thing, which was to take it onto himself. The primer said ask, and wait. His hands said, give it here.
 
 "Fitch," I said.
 
