@@ -86,7 +86,7 @@ That was the door, and I stood in front of it. Lowell had spoken the name of a G
 
 "Yes. I have thought of that." He said it flatly. "It is why I cannot be the one."
 
-He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it did not favour him.
+He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it did not favor him.
 
 I looked at him. The coat was pressed again, and the mud on his knees looked like an accident that had happened to somebody else. I thought of the shed, and the needle standing a hair past its notch, and fifty-six on a girl's wrist, and a round room with no window.
 
@@ -114,7 +114,7 @@ It was so far from what I had expected that I answered with the truth. "At the c
 
 He was quiet long enough for a wren to land on the bean rail and think better of it.
 
-"My father comes at the end of term," he said. He said it to the beans. "He comes to read the list. He does not come to see me, you understand. He comes to read it, and I am printed there somewhere. If I am at the head, I am a Valcourt for another year. If I am anywhere else..." He shrugged one shoulder, with a stiffness that had been practised. "There are cousins. There are always cousins. A House does not keep a son who comes second. It keeps the name and finds another boy to wear it."
+"My father comes at the end of term," he said. He said it to the beans. "He comes to read the list. He does not come to see me, you understand. He comes to read it, and I am printed there somewhere. If I am at the head, I am a Valcourt for another year. If I am anywhere else..." He shrugged one shoulder, with a stiffness that had been practiced. "There are cousins. There are always cousins. A House does not keep a son who comes second. It keeps the name and finds another boy to wear it."
 
 I did not know what to do with my face, so I did nothing with it. The shaft had taught me that much.
 

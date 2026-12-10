@@ -20,7 +20,7 @@ Terrace Two was a town cut into the wall rather than built against it. The house
 
 The Rite court lay at the end of the street, cut back into the rock like a half moon, with a bench along the curved wall and a single lamp on a hook. In the middle of it stood the Clay Stone.
 
-I had expected a cousin of the Loam Stone, grey and the height of a table, with a crack across the top like a river on a map. This was the same height and the same squat shape and had nothing else in common. It was the colour of wet brick, and smooth, and where the Loam Stone had its crack this one had a shallow hollow in the top, the size of a hand, polished by every palm that had ever been laid in it. It looked like the place on a bench where somebody has been sitting.
+I had expected a cousin of the Loam Stone, grey and the height of a table, with a crack across the top like a river on a map. This was the same height and the same squat shape and had nothing else in common. It was the color of wet brick, and smooth, and where the Loam Stone had its crack this one had a shallow hollow in the top, the size of a hand, polished by every palm that had ever been laid in it. It looked like the place on a bench where somebody has been sitting.
 
 Beside it, on a stool, sat the Shale girl. I knew the ink on her sleeves before I knew her face.
 
@@ -50,7 +50,7 @@ Then he stood up.
 
 He did it quite smoothly. He stood up and took three steps across the floor of the court with his eyes wide open and nobody in them, and he put out his right hand toward the hollow in the top of the Stone, palm down, the way a man puts out a hand for a banister in his own house.
 
-I had his sleeve before I had decided to. I caught the cloth at the elbow and hauled, and in the same movement my other hand went out to save my own balance and came down flat on the flank of the Stone, and I stood there with one fist in Fitch's sleeve and one palm on the brick-coloured stone, and the Stone was warm.
+I had his sleeve before I had decided to. I caught the cloth at the elbow and hauled, and in the same movement my other hand went out to save my own balance and came down flat on the flank of the Stone, and I stood there with one fist in Fitch's sleeve and one palm on the brick-colored stone, and the Stone was warm.
 
 It was not the warmth of a lamp. It was not the warmth of a wall that has had the sun on it, either; there was no sun within a mile of that rock, and the lamp was on the far side of the court. It was close and even and alive, like the flank of a horse that has just been brought in from a run. It was warm as a place where somebody has been sitting, and has just got up.
 
@@ -120,7 +120,7 @@ Fitch stood up too. It took him two tries. He was grey in the face and his hair 
 
 The Witness took the glass from its hook on the wall, a long glass with grey sand in it, and set it upright on the ledge beside the Stone. She did not turn it. She stood looking at the Stone for a moment, and then at me, and then at the Stone.
 
-I had not planned to. I walked over to it while she was looking, and I laid two fingers against the brick-coloured flank, quickly, as a man tests the iron.
+I had not planned to. I walked over to it while she was looking, and I laid two fingers against the brick-colored flank, quickly, as a man tests the iron.
 
 It was cold.
 

@@ -118,7 +118,7 @@ He took one. He broke a bit off, and ate it, standing there with his gloves on a
 
 "No. It weighs people. I am told it is much more alarming."
 
-I have tried since to hate him cleanly, as one hates a man who has never been kind. It cannot be done. He had taken a bun from a frightened child and eaten it as if it were an honour, and he had meant the thanks. I could see that he meant it. That was what made the book under his arm so hard to look at: a man who could be gentle with a boy under a bench and still rule a column for a boy on a beam, and see no quarrel between the two.
+I have tried since to hate him cleanly, as one hates a man who has never been kind. It cannot be done. He had taken a bun from a frightened child and eaten it as if it were an honor, and he had meant the thanks. I could see that he meant it. That was what made the book under his arm so hard to look at: a man who could be gentle with a boy under a bench and still rule a column for a boy on a beam, and see no quarrel between the two.
 
 He went to the door. The light took him, and for a moment I saw him only as a shape, a clean thin shape with the small grey book against his chest, and the broom did not move, and the dust stood in the air as if it did not dare fall.
 

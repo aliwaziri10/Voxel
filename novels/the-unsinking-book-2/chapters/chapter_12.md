@@ -80,7 +80,7 @@ I do not think he meant to look. He looked as you look at a thing that has been 
 
 "By whom?"
 
-Nobody answered. I had promised Lowell nothing, because he had asked me for nothing, and I had learned from him exactly how much that cost. Lucan looked from face to face, and I watched him do the arithmetic that Linnea had done in the study. There are eight Gifts. Seven of them cannot make that edge. He was a Valcourt. He had grown up in rooms where people said a great deal by saying nothing, and he did not say the name either. His face went the colour of the ash in the stove, and then he turned his back on all of us and faced the shelf.
+Nobody answered. I had promised Lowell nothing, because he had asked me for nothing, and I had learned from him exactly how much that cost. Lucan looked from face to face, and I watched him do the arithmetic that Linnea had done in the study. There are eight Gifts. Seven of them cannot make that edge. He was a Valcourt. He had grown up in rooms where people said a great deal by saying nothing, and he did not say the name either. His face went the color of the ash in the stove, and then he turned his back on all of us and faced the shelf.
 
 "The day he is weighed," he said, to the iron. "They stand it beside the true one."
 
@@ -108,7 +108,7 @@ It was. The new skin on the pin was pale as a coin where the old was dark. "Anyo
 
 We all jumped. Fitch dropped the bun. Anselm's voice came through the crack as flat as a plank. "The lamp glass. I have not said anything. I am sweeping."
 
-Linnea lifted the lamp's chimney and drew the pin across the black on its inside, once, twice, and brought it out the colour of the hook. She held it up beside the scale's arm. You could not have told them apart.
+Linnea lifted the lamp's chimney and drew the pin across the black on its inside, once, twice, and brought it out the color of the hook. She held it up beside the scale's arm. You could not have told them apart.
 
 "I did not do this," said Lucan.
 

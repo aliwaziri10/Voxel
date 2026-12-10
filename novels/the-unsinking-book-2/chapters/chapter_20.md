@@ -6,7 +6,7 @@ I ate the porridge. I ate it with salt, and I wore the boots with the thick sole
 
 "Cindra said a great many things in a lane in the dark. I have it from Linnea." He put the bun in his pocket with the others, tenderly. "I shall keep it warm."
 
-It was the thirty-sixth day of autumn, and the sky over the wheel house was the colour of a pewter plate. The thumb of Lift I had carried to bed was gone, as Linnea's pencil mark on the shed wall said it should be, and I walked to the Hall with five stones against my hips and the sixth pocket hanging empty at the end of the belt like a question nobody had asked.
+It was the thirty-sixth day of autumn, and the sky over the wheel house was the color of a pewter plate. The thumb of Lift I had carried to bed was gone, as Linnea's pencil mark on the shed wall said it should be, and I walked to the Hall with five stones against my hips and the sixth pocket hanging empty at the end of the belt like a question nobody had asked.
 
 There was no crowd. I had feared a crowd. The House had been told it was a matter of audit, and the House, which dislikes an audit as a cat dislikes a bath, had found business elsewhere. There was the wheel house, and the arch, and in the rock behind the arch the Hall's one door, standing open on a stair that went down into the dark.
 
@@ -30,7 +30,7 @@ Lowell had opened the House Book across his arm, and his thumb lay over the lowe
 
 Beside the great beam, on a trestle, stood the oat scale.
 
-I knew the pan. Five scratches on the rim, and a long mark across the fourth. It looked smaller down here, as a familiar face does in a strange town. The pin sat in its seat, the colour of the hook, and I did not look at it for longer than I would have looked at any pin.
+I knew the pan. Five scratches on the rim, and a long mark across the fourth. It looked smaller down here, as a familiar face does in a strange town. The pin sat in its seat, the color of the hook, and I did not look at it for longer than I would have looked at any pin.
 
 "Good morning, Master Thale."
 

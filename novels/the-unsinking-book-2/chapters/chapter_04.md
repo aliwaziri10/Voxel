@@ -60,7 +60,7 @@ It went out like a candle.
 
 I do not mean it hurt. It was worse than that. It was the same as when a clock stops in a quiet house, and the whole room goes on listening for it. The cold in my wrist did not fade. It stopped, between one breath and the next, and what was left was a small clean hollow, the size of a coin, where it had been.
 
-"Em," said Linnea, from somewhere ahead. "You have gone a very odd colour."
+"Em," said Linnea, from somewhere ahead. "You have gone a very odd color."
 
 "It is the lamp."
 

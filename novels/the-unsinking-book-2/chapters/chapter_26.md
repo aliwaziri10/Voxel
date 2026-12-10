@@ -132,7 +132,7 @@ He came in. He did not hurry, and he did not look at anything longer than a cler
 
 The eyes passed on. Ferrow had come in behind him and stayed just inside the door, and his own eyes found Fitch's wrist, and the ash on the grey cuff, and rested there with great kindness, the way eyes rest on a child's drawing. He said nothing. That was the only thing that made me sorry about the ash.
 
-By then Lucan's father had finished with the shed. He had finished with it the way a buyer finishes with a barn he has been told is for sale. His eyes came to me. They travelled down me, unhurried, to the belt, and stayed there: five river stones in five pockets, one of them with a scratch from my aunt's needle, and the sixth pocket at the end, new and stiff and empty. He looked at it a good while. I stood where I was and was asked nothing, which was worse than being asked.
+By then Lucan's father had finished with the shed. He had finished with it the way a buyer finishes with a barn he has been told is for sale. His eyes came to me. They traveled down me, unhurried, to the belt, and stayed there: five river stones in five pockets, one of them with a scratch from my aunt's needle, and the sixth pocket at the end, new and stiff and empty. He looked at it a good while. I stood where I was and was asked nothing, which was worse than being asked.
 
 Then he spoke, and he did not speak to me. He spoke pleasantly, to the grey figure at his shoulder.
 

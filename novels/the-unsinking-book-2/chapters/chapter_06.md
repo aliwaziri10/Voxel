@@ -4,7 +4,7 @@ My hand lay flat on a slab of slate at the front of the long room, and a girl fr
 
 Nobody had asked me. When the long room filled on the second morning of autumn, Lowell had said the auditor sat at the front so that the House might see him, and when the first lesson came round to the law of the Gifts he had looked along his benches, past a great many hopeful faces, and settled on the one boy in the room who could not be accused of helping. "The auditor will do," he said. "He has no Band, and therefore no Gift to get in the way."
 
-The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a chalk line down the middle of it, and the line ran a finger's width from my thumb. The Shale girl stood at the far end with her palm on the stone and her tongue between her teeth. She was an upper year with ink on her sleeve and a plait as thick as a bell rope, and she had gone the colour of the chalk.
+The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a chalk line down the middle of it, and the line ran a finger's width from my thumb. The Shale girl stood at the far end with her palm on the stone and her tongue between her teeth. She was an upper year with ink on her sleeve and a plait as thick as a bell rope, and she had gone the color of the chalk.
 
 "Cleaving," said Lowell. "The third Terrace. A Shale hand lays a line in stone, and the stone parts along it, as far as the hand intends and no farther. Master Thale, you will keep your hand where it is."
 
@@ -82,7 +82,7 @@ She had sat by the window with her pole against the wall and her ledger open fla
 
 "When?"
 
-"Miss Drummond." He said it kindly, the way a man closes a door on a draught, and for the first time that morning I saw his thumb go to the corner of the House Book and press it flat. "Not now."
+"Miss Drummond." He said it kindly, the way a man closes a door on a draft, and for the first time that morning I saw his thumb go to the corner of the House Book and press it flat. "Not now."
 
 She lowered her hand and wrote in the ledger. I could read it from where I sat, because her writing was large when she was angry. NOT NOW, it said, and she underlined it twice, and under that, smaller: Not now means there is a later. Find it.
 

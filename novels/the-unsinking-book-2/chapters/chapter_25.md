@@ -40,7 +40,7 @@ His hand stopped sliding.
 
 "Dough forgives." The sweat stood on his forehead in beads, and his jaw was clenched so hard that the cords in his neck stood out like rope. "The baker does not. The baker does not. A thumb. I can look at a thumb." He fixed his eyes on the bright flat worn in the lip of the hollow, the size of a thumbnail, and he said it again, and again, and the sack came up a finger's breadth, and the hand went back into its dish and stayed.
 
-I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from grey to the colour of milk.
+I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from grey to the color of milk.
 
 I had been waiting for the sourness to arrive, and it had not arrived. That was the thing I noticed, standing there with my back against the cold rock. In the spring I had stood at the rail of the Loam court and been sick with envy, and the sickness had been there before the Pressure had even come, a sour hot lump high in my chest that I had not been able to swallow. I had put my hand on my stomach more than once that morning, without meaning to, waiting for it. It was not there. I felt the whole of the Pressure on my shoulders, and the cold under the roof, and the long ache of the night in my eyes, and not a trace of the sourness anywhere. There was nothing in me but the wish that the last of the sand would hurry.
 
@@ -94,7 +94,7 @@ I want to set down what I felt, because I did not expect it, and because I will 
 
 "Master Pennywhistle," said the Witness, quietly.
 
-He lifted his head. She was standing over us with a small iron-bound box in her hands, the one that had stood under the bench all night, and she had opened its lid. There was a cuff inside, laid on a cloth. It was cut from a grey stone the colour of dried mud, split down one side like a ring with a gap, and it looked a good deal plainer than the thing it stood for.
+He lifted his head. She was standing over us with a small iron-bound box in her hands, the one that had stood under the bench all night, and she had opened its lid. There was a cuff inside, laid on a cloth. It was cut from a grey stone the color of dried mud, split down one side like a ring with a gap, and it looked a good deal plainer than the thing it stood for.
 
 "By the rule," she said, "you put it on yourself."
 

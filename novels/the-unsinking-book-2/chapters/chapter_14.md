@@ -40,7 +40,7 @@ I will not describe the sound. He went down on his side and slid, and the far ed
 
 "He is going over!" someone shouted on the stair. Then there was the noise of three pairs of good boots leaving.
 
-I was at six paces, and the iron had never been so long. Behind me the beam gave a ring like a plucked string, and I looked back along it. Lucan stood at the beam's foot with his right palm flat on the iron and his Band shining on his sleeve. He had dropped his sack. All the colour had gone out of his face, and he was staring at his own hand as if it were a dog he had to call.
+I was at six paces, and the iron had never been so long. Behind me the beam gave a ring like a plucked string, and I looked back along it. Lucan stood at the beam's foot with his right palm flat on the iron and his Band shining on his sleeve. He had dropped his sack. All the color had gone out of his face, and he was staring at his own hand as if it were a dog he had to call.
 
 The iron answered him.
 
@@ -114,9 +114,9 @@ I looked up at the wheel house. Window after window, all of them dark. The stair
 
 Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I do not think it is allowed to be this sort of tired." "And you were not light," he said to me, with his head still on his knees. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he did not stop.
 
-Lucan had not moved.
+Lucan had gone back to the foot of the beam.
 
-He stood at the foot of the beam with his right hand still flat on the iron. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out still stood under the beam in the dusk, and as I watched it sagged and drew itself back along its own stem, like wax into a candle, and was gone. The beam was only a beam. He took his hand off it as though it had burned him.
+He stood there with his torn right hand flat on the iron again. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out still stood under the beam in the dusk, and as I watched it sagged and drew itself back along its own stem, like wax into a candle, and was gone. The beam was only a beam. He took his hand off it as though it had burned him.
 
 He looked at Wyn, and at the line, and at me. He looked at the shaft last.
 

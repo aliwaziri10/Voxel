@@ -30,7 +30,7 @@ Under it ran Lowell's name, in his round hand.
 
 I stood in front of the notice with the whole yard at my back and thought about the brass loaf.
 
-I had not thought of it in days. It sat in the left pan of the Weighing Hall scale in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House it had weighed down the pan and sent me away with a grey Band and the word *light*. That loaf was a thing of the Hall. It would never leave the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with grey wax by a man with a small grey book.
+I had not thought of it in days. It sat in the left pan of the Weighing Hall scale in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House it had weighed down the pan and sent me away with no Band and the word *light*. That loaf was a thing of the House. Nobody would ever strap it to a contestant. It belonged to the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with grey wax by a man with a small grey book.
 
 It was not a rule for a contest. It was a rule for me.
 

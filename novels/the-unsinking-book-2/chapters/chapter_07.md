@@ -130,7 +130,7 @@ He was good. He had the beam the way a person has a stair he has climbed all his
 
 He stopped.
 
-It was the middle. He stood on the exact centre of the beam, with grey on either hand and nothing under his boots, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
+It was the middle. He stood on the exact center of the beam, with grey on either hand and nothing under his boots, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
 
 He stood for the length of a long breath. Then, in four careful steps, he turned himself round on the iron, as one turns a loaded cart in a narrow lane, and walked back to the near rail. He did not run. He stepped off the lip and stood there with his hands on his knees.
 
@@ -156,7 +156,7 @@ Out on the beam Lucan lay still. Then he lifted his head. He pulled himself up a
 
 He was at the last pace of the beam before he saw me.
 
-He stopped. His face had gone the colour of the iron. His hand, the right one, had gone to his Band and was holding it, and I saw that it shook. He looked at me at the wheel house corner with my arm still out in front of me, and he looked at my hand, and I put it down.
+He stopped. His face had gone the color of the iron. His hand, the right one, had gone to his Band and was holding it, and I saw that it shook. He looked at me at the wheel house corner with my arm still out in front of me, and he looked at my hand, and I put it down.
 
 I opened my mouth. I remembered that he had said do not say anything, in the yard and again in Lowell's study, and I shut it again.
 

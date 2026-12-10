@@ -6,7 +6,7 @@ The clay took the request under advice. It slumped on the board between his palm
 
 "That is twelve," said Linnea, from the bench. She did not look up from her ledger. "The other eleven are on the shelf if you wish to say goodbye."
 
-They stood on the plank above her head in a row, drying to the colour of old bread. Each was wrong in its own way. One leaned like a tired man against a wall. One had sides as thin as a leaf and a base as thick as a boot. One had been meant for a cup, I think, and had lost heart halfway up and become a chimney.
+They stood on the plank above her head in a row, drying to the color of old bread. Each was wrong in its own way. One leaned like a tired man against a wall. One had sides as thin as a leaf and a base as thick as a boot. One had been meant for a cup, I think, and had lost heart halfway up and become a chimney.
 
 It was the fortieth day of autumn, and Fitch had been at it since the long room let out. He was clay to the elbows. He had a grey streak down one cheek and a smear on his ear where he had pushed back his hair, and he had taken great care, I noticed, to keep the buns in his pockets out of it, which told me how seriously he meant the business. Lowell's primer lay open at his elbow under a stone, a thin grey book with one corner gone.
 
@@ -22,7 +22,7 @@ Linnea slid the primer across the bench with one finger and read it in the voice
 
 "That is the same as not waiting."
 
-He had no Clay Gift yet, and would have none until the Stone gave it to him, so the clay could not have answered him if it had wished to. That was what he was practising: the hand, the patience, the shape of asking. I watched him set a fresh lump on the board and draw it up between his thumbs into a wall, and for the better part of a quarter hour I thought I was watching a boy fail. Then I saw that I was not.
+He had no Clay Gift yet, and would have none until the Stone gave it to him, so the clay could not have answered him if it had wished to. That was what he was practicing: the hand, the patience, the shape of asking. I watched him set a fresh lump on the board and draw it up between his thumbs into a wall, and for the better part of a quarter hour I thought I was watching a boy fail. Then I saw that I was not.
 
 Each bowl stood. That was the odd thing. The walls rose under his thumbs, and for a breath, two, three, the bowl stood as handsomely as any in the baker's window, with Fitch's hands cupped round it like a man warming them at a fire. Then he took his hands away, and it sat down.
 
@@ -118,7 +118,7 @@ Lowell stood there with the House Book under his arm and a smear of dust on one 
 
 "It is a start."
 
-"The Stone does not ask for bowls," said Lowell. "It is as well." He shifted the Book under his arm. "You were asking a favour of the auditor, I think."
+"The Stone does not ask for bowls," said Lowell. "It is as well." He shifted the Book under his arm. "You were asking a favor of the auditor, I think."
 
 Fitch stood up so fast that the stool went over. "The night before the Rite. The vigil. He is House while he audits. Can he go down?"
 

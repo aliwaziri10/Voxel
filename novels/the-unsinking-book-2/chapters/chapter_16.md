@@ -80,7 +80,7 @@ On the notch. Not a hair past it, not a hair short. On the first notch, which a 
 
 Outside, in the yard, iron began to roll on stone.
 
-It was not loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the colour of the chip, and Fitch, who is always the first to say that a thing is only a hand truck, did not say it.
+It was not loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the color of the chip, and Fitch, who is always the first to say that a thing is only a hand truck, did not say it.
 
 The truck came down the back path. It passed the beans. It slowed, beside the shed wall, near enough that I could hear a man breathing over the handles and a small dry cough that I had last heard say "True." The lamp swung in my fist, and I made it be still.
 
@@ -112,7 +112,7 @@ I held the lamp. I had a thought I did not like, and I said it to the flame. "If
 
 "Wait," said Linnea. "I have a column for that. It is not this column. Do not say it where the girl can hear."
 
-But the girl had heard. She stood by the door with her inked fingers wrapped round her wrist, her face gone the colour of the chip, and she did not say a word until Linnea had thanked her and given her the cuff back and counted out the bun. Then she took them both, and stood there, and did not go.
+But the girl had heard. She stood by the door with her inked fingers wrapped round her wrist, her face gone the color of the chip, and she did not say a word until Linnea had thanked her and given her the cuff back and counted out the bun. Then she took them both, and stood there, and did not go.
 
 "May I say a thing?" she said.
 

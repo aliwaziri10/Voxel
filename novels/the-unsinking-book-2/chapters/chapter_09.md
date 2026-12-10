@@ -52,7 +52,7 @@ The door banged open on the arrangement. Wyn came through it backwards, towing h
 
 Fitch gazed at him with open admiration. "He is a loss to the baker."
 
-Linnea took the Slate cuff by its edges. She did not put it straight on the scale. She laid it on the board in place of Fitch's, against her own, and waited. The board hung level. She swapped her own cuff for Fitch's, so that Loam faced Slate the other way about, and it hung level again. Then she traded the ends, in case the board itself favoured one side. I had never seen anyone take such pains to be told the same thing.
+Linnea took the Slate cuff by its edges. She did not put it straight on the scale. She laid it on the board in place of Fitch's, against her own, and waited. The board hung level. She swapped her own cuff for Fitch's, so that Loam faced Slate the other way about, and it hung level again. Then she traded the ends, in case the board itself favored one side. I had never seen anyone take such pains to be told the same thing.
 
 "Three," she said. "All alike. Would anyone care to dispute it?"
 

@@ -68,7 +68,7 @@ I opened my eyes without being told. The yard had started, as it does, all at on
 
 "They are looking at their tea."
 
-I had my eyes on the beam instead, which was worse. It ran out from the foot of the rail into the grey, flat and black and no wider than two hands. At the middle of it the iron had a fresh bright scrape the width of a heel, where the damp had not yet dulled it, and I thought of a boy going out and stopping, and standing, and coming back, again and again in the dusk with nobody to see him. I looked away from it.
+I had my eyes on the beam instead, which was worse. It ran out from the foot of the rail into the grey, flat and black and no wider than two hands. At the middle of it the iron had a bright scrape the width of a heel, which the damp had not managed to dull, and I thought of a boy going out and stopping, and standing, and coming back, again and again in the dusk with nobody to see him. I looked away from it.
 
 The gust came without a warning.
 
@@ -114,7 +114,7 @@ It rose. It went up in a slow curl on the breath of the Well, a hand above the r
 
 "The sun is on the east wall."
 
-"And warm things climb. The wall warms, the air along it climbs, and the breath of the Well leans after it. It is a draught in a chimney. Any boy who has sat by a hearth has felt it, and nobody has ever called it a Gift."
+"And warm things climb. The wall warms, the air along it climbs, and the breath of the Well leans after it. It is a draft in a chimney. Any boy who has sat by a hearth has felt it, and nobody has ever called it a Gift."
 
 "Is this the second thing?" I said. "Past Lightness. Does it ride the breath like that?"
 

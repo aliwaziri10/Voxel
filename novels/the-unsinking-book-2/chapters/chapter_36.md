@@ -48,7 +48,7 @@ I pushed off the beam.
 
 I did it as one steps off a stair that is not there, and I was not afraid, and I cannot explain that to anyone and have stopped trying. The beam went up past my face. The wall went by on my right in a roar of black blocks and the cold breath beat in my eyes. And I fell faster than he did.
 
-I had five river stones on my belt and a House weight on my back. All autumn I had cursed every one of them. Now I was glad of each as a drowning man is glad of a rope. Lucan had dropped his sack, and he was only a boy in a shirt, and I came down on him through the air.
+I had five river stones on my belt and a House weight on my back. All autumn I had cursed every one of them. Now I was glad of each as a drowning man is glad of a rope. Lucan had dropped his sack, and he was only a boy in a shirt and waistcoat, and I came down on him through the air.
 
 He was below me, turning slowly, a pale back against the dark. His mouth was open. I think he was saying a word to the shaft. Then he turned, and his eyes found me coming, and what crossed his face was neither hope nor surprise. It was the look of a man who has been told the rope will not hold and sees it holding.
 
@@ -76,6 +76,6 @@ Above us, a long way up, the sky was a white ribbon with a rim of faces round it
 
 At the near rail Fitch had gone over to the knee, and three haulers had him by the belt and the collar and were hauling him back like a sack of meal. At the gap, where he had sat on his bucket every dawn of the term, an old man stood with a broom held upright in both hands, and he did not wave. He had said nothing. He said it very clearly. Nobody made a sound. A hundred people, and the whole House, and the Masters in their long dark coats, and the haulers in leather with their carts drawn up wheel to wheel, and not one of them breathed loud enough for me to hear. Even Linnea had stopped. The silence came down the shaft like snow. On the black blocks beside us a small bright spot of brass light was shaking, thrown down the shaft from a cart rail in a woman's hand.
 
-Lucan moved against my chest. He had not let go of my shirt. He lay with his face turned into my coat and one hand knotted in the wool, and his whole body was shaking in long slow shudders, as a horse's does after a run. His hair was full of black dust. He did not look up.
+Lucan moved against my chest. He had not let go of my coat. He lay with his face turned into my coat and one hand knotted in the wool, and his whole body was shaking in long slow shudders, as a horse's does after a run. His hair was full of black dust. He did not look up.
 
 "You did that on purpose," he said into my coat.

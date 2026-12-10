@@ -118,7 +118,7 @@ I looked up.
 
 She had not moved from the board. She had one hand flat on her ledger and the other at her wrist, and she was looking at neither of us. She looked, I thought, like a clerk who has found a coin in the ink.
 
-"When I dropped the chain, I went down on my knees among the papers. You saw that. What you did not see was where I went down. The oat scale was on its trestle beside the beam, and Ferrow's book was on the end of the trestle, because he had put it there to take off his gloves. He took them off to wipe his hands. He wipes his hands after everything. He did it while you were walking out, and the whole Hall was watching your back, and I was on my knees at the foot of the trestle an arm's length from the page."
+"When I dropped the chain, I went down on my knees among the papers. You saw that. What you did not see was where I went down, or that I was slow to get up again. The oat scale was on its trestle beside the beam, and Ferrow's book was on the end of the trestle, because he had put it there to take off his gloves. He took them off to wipe his hands. He wipes his hands after everything. He did it while you were walking out, and the whole Hall was watching your back, and I was on my knees at the foot of the trestle an arm's length from the page."
 
 "Linnea," said Anselm.
 

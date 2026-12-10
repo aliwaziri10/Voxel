@@ -18,7 +18,7 @@ Fitch knelt at the near stanchion with the hauler's line in both fists. It was a
 
 "We shall find out," said Fitch, "very carefully, and not far."
 
-Wyn held the lantern. He had it in both hands, high, at the full length of his arms, and the light shook in it as the flame of a candle shakes in a draught. His satchel was on his back. He had been told the satchel might stay at home. He had said that it would be much worse at home.
+Wyn held the lantern. He had it in both hands, high, at the full length of his arms, and the light shook in it as the flame of a candle shakes in a draft. His satchel was on his back. He had been told the satchel might stay at home. He had said that it would be much worse at home.
 
 The sack lay at my feet. It was Linnea's, the wet sand sack, the same as before, with the weight of a first-year sewn into it. I had learned its shape. I bent, and took it into my arms, and settled it against the belt with the stones either side, and dropped my elbows as Anselm had said, so that the whole of it sat in my hips and not my hands. It did not grow lighter. It grew honest.
 
@@ -58,7 +58,7 @@ My left foot went off the iron into nothing.
 
 I did not scream. I have been asked since, and I have been quite sure of it. What I did was hold. The sack was in my arms, and I held it, as one holds a child that has been handed over a wall, and the rope came tight with a sound I have never heard before or since, a long hard hum like a bowstring, and I swung.
 
-Far off across the dark, thin and high and perfectly clear, a note began. It was the far stanchion. It took the strain of the rope as I swung, and it sang, a single small note like a wet finger on the rim of a glass, and I knew with the part of me that was not terrified that every word Lucan had said had been true.
+Far off across the dark, thin and high and perfectly clear, a note began. It was the far stanchion. It took the shock that ran down the iron as I struck, and it sang, a single small note like a wet finger on the rim of a glass, and I knew with the part of me that was not terrified that every word Lucan had said had been true.
 
 I swung out and down, in a great slow arc under the beam, with the iron going over my head like a ceiling and the dark going up on all sides. The lantern light fell away above me and became small. I could see Wyn's face, a pale round coin with a mouth in it, and Linnea's hand on the rail, and between them the long black line of the beam like a pencil mark across the night. And below, nothing. Nothing at all. The shaft went down and down, a throat, and the cold came up out of it past my ankles and said, in a small friendly voice, that it could help.
 

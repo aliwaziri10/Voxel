@@ -90,7 +90,7 @@ Linnea did not answer at once. She turned back a page in her ledger, and then an
 
 "Master Wyn would say the figures, and then he would say that the scale had eaten them." Lowell shook his head. "And you will not put a first-year between yourself and that chair. I forbid it."
 
-"I was not going to." She shut the ledger. A little colour had come into her face. "I had not thought it through."
+"I was not going to." She shut the ledger. A little color had come into her face. "I had not thought it through."
 
 "No. You are frightened. So am I." He said it simply, and neither of us knew where to look.
 

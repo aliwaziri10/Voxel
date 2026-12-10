@@ -2,7 +2,7 @@
 
 The first thing Perrin Vey took from us at the head of the stair was Linnea's chain.
 
-He did it with an apology, which made it worse. He stood under the wheel house arch in the grey before sunrise on the seventy-third day of autumn, with a flat basket on his arm and his ten inky fingers spread along its rim, like a man proving he had nothing up his sleeves, and he said that by order of the auditor there was to be no loose iron below the sill.
+He did it with an apology, which made it worse. He stood under the wheel house arch in the grey before sunrise on the seventy-third day of autumn, with a flat basket on his arm and his ten inky fingers spread along its rim, like a man proving he had nothing up his sleeves, and he said that by order of Master Ferrow there was to be no loose iron below the sill.
 
 "It is not loose," said Linnea. "It is attached to a ledger."
 

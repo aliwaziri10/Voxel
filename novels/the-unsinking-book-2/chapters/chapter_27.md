@@ -102,7 +102,7 @@ It was a river stone, the length of my thumb and flat as a coin, smooth and pale
 
 "No."
 
-"You always scratch them. You did the first five with the needle, before I came up."
+"You always scratch them. You did the fourth with the needle, before I came up."
 
 "I did." She picked up her basket again so that her hands would have a task. "I stood at the washing stones this morning for an hour with the needle in my fingers, and I could not think what to put. A line for a day, a line for a year, I have done all those. It did not seem right to put anything on it that I had decided." She looked at the stone, not at me. "It is yours to mark. When you know what for. Do not put it in the belt until you do. It can ride in your pocket, and wait."
 
