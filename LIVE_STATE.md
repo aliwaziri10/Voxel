@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8db8c2bf` (2026-12-10 12:08 IST).
+Built from commit `27c527b9` (2026-12-10 12:09 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `27c527b9` 2026-12-10 12:09 IST: Ledger helper for chapter 39 (merge workflow)
 - `8db8c2bf` 2026-12-10 12:08 IST: Book 2 chapter 39 (Three Columns, One Page): Reveal R1, written, scanned, proofread against beat map and canon (2,469 words)
 - `b05363e4` 2026-12-10 11:43 IST: Book 2: chapter 38, Page Eleven Again (2,637 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensi
 - `dd47e136` 2026-12-10 11:35 IST: Book 2: chapter 37, What Everyone Saw (proofread: spelling draught to breeze, one merged dialogue paragraph split; no other changes). Intensity 4. The
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c2924399` 2026-12-10 10:45 IST: Book 2: chapter 31, Practice Fall (2,315 words, scanned clean)
 - `f6a96349` 2026-12-10 10:43 IST: Book 2: chapter 30, The Night Lucan Came (2,320 words, scanned clean)
 - `77bd42f5` 2026-12-10 10:41 IST: Book 2: chapter 29, What Anselm Will Say (2,327 words, scanned clean)
-- `11aa709d` 2026-12-10 10:36 IST: Book 2 chapter 28: The New Rule (proofread, about 2,400 words, scanned clean)
