@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `11aa709d` (2026-12-10 10:36 IST).
+Built from commit `77bd42f5` (2026-12-10 10:41 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 28 | 28 | 2026-12-10 10:36 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 29 | 29 | 2026-12-10 10:41 IST | 2026-12-09 11:22 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `77bd42f5` 2026-12-10 10:41 IST: Book 2: chapter 29, What Anselm Will Say (2,327 words, scanned clean)
 - `11aa709d` 2026-12-10 10:36 IST: Book 2 chapter 28: The New Rule (proofread, about 2,400 words, scanned clean)
 - `6ec5fad0` 2026-12-10 10:34 IST: Book 2 chapter 27: Sixteen (proofread, about 2,440 words, scanned clean)
 - `ef6f9e29` 2026-12-10 10:33 IST: Book 2 chapter 26: Lucan's Father (proofread, about 2,430 words, scanned clean)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1f9cb7c9` 2026-12-09 11:18 IST: Book 2: ledger helper for chapters 18 and 19; handoff updated after chapter 19
 - `e432bfbd` 2026-12-09 11:16 IST: Book 2: chapter 19, one added beat to reach the word floor, two hedge words fixed
 - `088c7bcd` 2026-12-09 00:10 IST: Book 2: chapter 19, The Night Before, proofread against canon and pushed
-- `13b07e66` 2026-12-08 23:59 IST: Book 2: chapter 18, proofread fix (one line: "last two words" corrected to "last line")
