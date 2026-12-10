@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `24dbb8f3` (2026-12-10 20:51 IST).
+Built from commit `dd2fa3a0` (2026-12-10 20:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `dd2fa3a0` 2026-12-10 20:51 IST: Book 2 ch31: scrape origin matches ch7; rope length twenty paces (Emrys is mid-beam, not forty out)
 - `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
 - `d2e48474` 2026-12-10 20:50 IST: Book 2 ch7: Lucan's heel leaves the bright scrape at the middle (origin of the scrape in ch22, 30, 31, 35)
 - `f077c4c9` 2026-12-10 20:50 IST: Book 2 ch14: ledge runs back when Lucan's hand leaves the iron (Clay by touch)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `27c527b9` 2026-12-10 12:09 IST: Ledger helper for chapter 39 (merge workflow)
 - `8db8c2bf` 2026-12-10 12:08 IST: Book 2 chapter 39 (Three Columns, One Page): Reveal R1, written, scanned, proofread against beat map and canon (2,469 words)
 - `b05363e4` 2026-12-10 11:43 IST: Book 2: chapter 38, Page Eleven Again (2,637 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensi
-- `dd47e136` 2026-12-10 11:35 IST: Book 2: chapter 37, What Everyone Saw (proofread: spelling draught to breeze, one merged dialogue paragraph split; no other changes). Intensity 4. The
