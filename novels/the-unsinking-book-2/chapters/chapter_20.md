@@ -66,7 +66,7 @@ I unbuckled it. I had done it a thousand times, and my fingers did not know how.
 
 I took the belt from the hook and buckled it on, and stepped up onto the iron plate in the floor, and the plate said nothing at all.
 
-The Hall did not hum. The beam did not stir. It hung on its chains over my head with the loaf in its pan at the far end of the arm, and Ferrow, in his gloves, slid a small brass weight along the arm one notch and another, and the arm swung and found its balance by degrees, as a sleeper finds a position. I made my face into a thing that looks at a beam. I said the gate, in the place where my wrist had always answered, and nothing answered, and I said it again, and knew that I was saying it to a locked door.
+The Hall did not hum. The beam did not stir. It hung on its chains over my head with the brass loaf waiting on its dais beside the plate, and Ferrow, in his gloves, slid a small brass weight along the arm one notch and another, and the arm swung and found its balance by degrees, as a sleeper finds a position. I made my face into a thing that looks at a beam. I said the gate, in the place where my wrist had always answered, and nothing answered, and I said it again, and knew that I was saying it to a locked door.
 
 The arm rose a hair.
 
