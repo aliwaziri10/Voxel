@@ -40,7 +40,7 @@ At the fifteenth pace Fitch began to hum. I could not see him. I could hear, fro
 
 "Eighteen," said Linnea, in a voice so level that it had stopped being her own. "Nineteen. Em, you are keeping to the right. Good. That is good."
 
-The scrape came up out of the dark under the lantern's last reach, a short bright smear on the black iron, the width of a heel. I knew it at once, from a drawing on the back of a sheet. A boy had gone down on his knee there with a full bucket and the iron had taken it. I stepped over it, and my heart went through my chest like a nail through a board, and I thought of nothing at all but the two paces after.
+The scrape came up out of the dark under the lantern's last reach, a short bright smear on the black iron, the width of a heel. I knew it at once, from a drawing on the back of a sheet. A boy had gone down there on the fifth night of term with a sack on his chest, and I had watched him do it from the corner of the wheel house. I stepped over it, and my heart went through my chest like a nail through a board, and I thought of nothing at all but the two paces after.
 
 One. Two.
 
@@ -72,7 +72,7 @@ It was a dull flat sound, like a mallet on a post. A white light went up the leg
 
 "Haul," said Fitch.
 
-I do not know how he did it. I have a very clear picture of his face in the lantern light when they got me over the stanchion. It was running with sweat and perfectly calm, and his hands on the line had gone the color of tallow, and his Loam was in them still like a hum in a wire. He had held the whole of me and a first-year's weight of sand across a drop, at the end of forty paces of rope, one-handed for the last of it, and he said, when I was down on the stone, only: "Well. That is how much."
+I do not know how he did it. I have a very clear picture of his face in the lantern light when they got me over the stanchion. It was running with sweat and perfectly calm, and his hands on the line had gone the color of tallow, and his Loam was in them still like a hum in a wire. He had held the whole of me and a first-year's weight of sand across a drop, at the end of twenty paces of rope, one-handed for the last of it, and he said, when I was down on the stone, only: "Well. That is how much."
 
 I sat. Wyn set the lantern on the flags with the air of a man laying down the last of a long argument. Linnea was on her knees beside me with her pole across her lap and her hands going over my shin, quick and cold, without asking, and when she touched the place she said a word I had not known she knew.
 
