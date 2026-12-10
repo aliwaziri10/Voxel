@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f9617d9f` (2026-12-10 20:52 IST).
+Built from commit `3f36a0a3` (2026-12-10 20:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `3f36a0a3` 2026-12-10 20:52 IST: Book 2 ch20: brass loaf stays on its dais in the Hall (matches ch4 and ch38)
 - `f9617d9f` 2026-12-10 20:52 IST: Book 2 ch35: scrape origin matches ch7 (Lucan's heel, fifth night of term)
 - `dd2fa3a0` 2026-12-10 20:51 IST: Book 2 ch31: scrape origin matches ch7; rope length twenty paces (Emrys is mid-beam, not forty out)
 - `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7a146b92` 2026-12-10 12:11 IST: Ledger helper for chapter 40 (merge workflow)
 - `47a86e95` 2026-12-10 12:11 IST: Book 2 chapter 40 (The Third Terrace): written, scanned, proofread against beat map and canon (2,745 words)
 - `27c527b9` 2026-12-10 12:09 IST: Ledger helper for chapter 39 (merge workflow)
-- `8db8c2bf` 2026-12-10 12:08 IST: Book 2 chapter 39 (Three Columns, One Page): Reveal R1, written, scanned, proofread against beat map and canon (2,469 words)
