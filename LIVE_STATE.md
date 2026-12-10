@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f077c4c9` (2026-12-10 20:50 IST).
+Built from commit `d2e48474` (2026-12-10 20:50 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d2e48474` 2026-12-10 20:50 IST: Book 2 ch7: Lucan's heel leaves the bright scrape at the middle (origin of the scrape in ch22, 30, 31, 35)
 - `f077c4c9` 2026-12-10 20:50 IST: Book 2 ch14: ledge runs back when Lucan's hand leaves the iron (Clay by touch)
 - `a05ff9f0` 2026-12-10 20:40 IST: Book 2 HANDOFF: record continuity and spelling pass
 - `383182a6` 2026-12-10 20:40 IST: Book 2: continuity fixes (ch14, 21, 22, 27, 28, 31, 36, 38) and American spelling across chapters
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b05363e4` 2026-12-10 11:43 IST: Book 2: chapter 38, Page Eleven Again (2,637 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words). Intensi
 - `dd47e136` 2026-12-10 11:35 IST: Book 2: chapter 37, What Everyone Saw (proofread: spelling draught to breeze, one merged dialogue paragraph split; no other changes). Intensity 4. The
 - `cfc2b0e0` 2026-12-10 11:14 IST: Book 2: chapter 36, The Fall (Altitude 2, Draft opens; 2,305 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge
-- `dbf8b032` 2026-12-10 11:10 IST: Book 2: chapter 35, The Beam (2,351 words, scanned clean: no em dashes, digits, month or weekday names, bells as hours, hedge words, counted spans). I
