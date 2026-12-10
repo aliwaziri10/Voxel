@@ -21,7 +21,7 @@ Done on 2026-12-10:
 3. Chapter 13: Linnea stays beside the plinth, the "forty carts down the line" slip is gone; "favour" and "neighbours" became American (commit 01e0363c).
 4. Chapters 19 and 20 (2,295 and 2,284 words): Zia accepted them as they are. No padding.
 Still open:
-2. Spelling: Book 1 and chapters 26 to 31 use American spellings (color, offense); chapters 1 to 25 still have British spellings in places (colour, honour, offence, neighbour, favour, practised). "grey" is the book's house spelling and stays. Run a pass over chapters 1 to 25 except 13 and 28.
+2. Spelling: DONE in commit 383182a and re-verified clean (see Revise check). "grey" is the book's house spelling and stays.
 5. Chapters 9, 10, 11, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30 and 31 have no second-session read, and chapters 32 to 40 have none either.
 6. Chapter 29 says the first trial was "two days ago" (day fifty-six). Chapter 28 says it is "the day after tomorrow" from day fifty-four, which fits. Nothing to fix.
 7. Chapter 31 has Fitch holding a rope with his Loam. Confirm on a second read that this fits the Bearing rule (Loam bears load, holds an endured weight).
@@ -31,6 +31,10 @@ Still open:
 ## Continuity pass, 2026-12-10 night
 Fixed and pushed (commit 383182a): chapters 14, 21, 22, 27, 28, 31, 36, 38, and British spellings (colour, favour, honour, practised, travelled, draught, centre) in all chapters. This closes item 2 above. Left as written on purpose: the mark on the nail (chapter 27) and Linnea explaining R1 (chapter 39).
 Second batch, same night, each pushed on its own: chapter 12 (Em's hand, 98581a1); chapter 14 (ledge runs back when Lucan's hand leaves the iron, f077c4c); chapter 7 (Lucan's heel leaves the bright scrape at the middle, d2e4847); chapters 30, 31, 35 (scrape origin matches chapter 7; chapter 31 rope is twenty paces, 24dbb8f, dd2fa3a, f9617d9); chapter 20 (brass loaf stays on its dais, 3f36a0a). Verified live against HEAD 93f7013 on 2026-12-10 (IST night): no British spellings remain in chapters 1 to 40 (grey stays); chapter 27 says the fourth stone; chapter 28 has no "grey Band" and no "Brannoch's boy"; the brass loaf sits on its dais in chapters 4, 20 and 38; chapter 21 Linnea kneeling and chapter 36 coat and waistcoat read consistently; chapter 39 no longer uses "the auditor". Not done: the review's 22 smaller continuity items and 3 Book 1 checks (their text is not in the repo notes; Zia has the list), and the second reads in item 5.
+
+## Revise check, 2026-12-10 (IST night, session after the second batch)
+CONFIRMED live (clone of HEAD 6142171 lineage, grep over chapters 1 to 40): zero em dashes; no digits in prose (only chapter titles); no month or weekday names; no "particular", "the specific", "the kind of" or "some/something" hedges; no bells as hours; no British spellings (grey stays). Shortest chapters 20 (2,282) and 19 (2,295), accepted by Zia. Beam facts agree: the Carry beam is forty paces (chapters 29, 30); in chapter 31 Emrys hangs mid-beam at the end of twenty paces of rope; Lucan's heel scrape is the same in chapters 7, 22, 30, 31 and 35. "Brannoch" is used only for Anselm.
+STILL OPEN, cannot be done from the repo: the review's list B (22 smaller continuity items), list D (3 items that need Book 1) and the exact wording of the review's item 12 ("the auditor", chapters 38 and 39). Their text exists only in Zia's pasted review. Next session: ask Zia (or the other profile) to paste list B and D, then fix in strict chapter order, one push per chapter, fetching each live first. Do not reopen list A; it is verified.
 
 ## Ledger merge (how helper files work)
 Chapter rows and entries are added as small helper files named LEDGER_ADD_<chapters>.md (format: ##TARGET with the ledger path, ##ROWS, ##ENTRIES, ##STATE). Zia runs the "Merge ledger helper files" workflow from the Actions page (workflow_dispatch, one click; the connector gets a 403 on workflow files, so Zia created it in the web editor). It merges files in name order and deletes them afterwards. Check LEDGER.md after each run: rows must be contiguous and there must be no duplicate row or entry. Never rewrite LEDGER.md whole except from a verified copy. If a push fails with a 409, the branch moved (the live-state bot pushes after every push); retry.
@@ -43,6 +47,6 @@ One chapter at a time: write, proofread, push, stamp. 2,300 to 2,700 words, up t
 
 ## Next
 1. Run the merge workflow so all the helper files land (Zia, one click); then check LEDGER.md for contiguous rows and no duplicates.
-2. Finish the spelling pass over chapters 1 to 25 (item 2 above), one chapter per push, fetching each live first.
+2. The spelling pass is DONE (verified clean, see Revise check). Get list B and list D from Zia and fix them in chapter order.
 3. Second reads of the unread chapters (item 5), then the Fitch rope check (item 7) and the beat map levels (item 8).
 4. The GitHub "Tests" workflow fails on every push; the cause has not been read. It is not from any file in this folder.
