@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `70689e69` (2026-12-11 18:31 IST).
+Built from commit `00b68811` (2026-12-12 01:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `00b68811` 2026-12-12 01:24 IST: Book 3 LEDGER: rows 13 to 17 from live chapter text, belt note updated (Linnea Clay since ch15)
 - `70689e69` 2026-12-11 18:31 IST: Book 3 ch17: The Shelf
 - `9ee42eff` 2026-12-11 18:29 IST: Book 3 ch16: Down the Stair
 - `bda2e9ad` 2026-12-11 18:18 IST: Book 3 HANDOFF: status checked against live folder (chapters 1 to 15), missing ledger rows and beat map 31 to 40 noted, chapter 15 facts
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a5e0bed1` 2026-12-11 16:57 IST: Book 3 ch13: restore dropped sentence in the promise paragraph
 - `0b840e9e` 2026-12-11 16:56 IST: Book 3 ch13: The Stone at Night (scanned, checked against canon and beat map)
 - `97c897c5` 2026-12-11 16:53 IST: Book 3 HANDOFF: status after chapter 12, facts added by chapters 8 to 12
-- `67dcc46e` 2026-12-11 16:53 IST: Book 3 ledger: rows 9 to 12
