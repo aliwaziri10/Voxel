@@ -8,7 +8,9 @@
 
 **Rule 0d (Zia, 2026-12-08): the series is The Unsinking. The old name "The Weight of the Sky" has been removed from the repo; never create a file or folder with it. Read `LIVE_STATE.md` right after this file: a script rebuilds it after every push, so it shows what is really in the repo (chapter counts, last pushes, old-name guard, and a STALE flag when chapters were pushed after the last handoff). Before you end, update the `HANDOFF.md` or `STATUS.md` in the folder you worked in. If `LIVE_STATE.md` shows STALE for your folder, fixing that comes first. Zia must never have to explain what the previous session did.**
 
-Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py, "Unseen King" or "unthinking" = The Unsinking).
+**Rule 0e (Zia, 2026-12-11, said many times before): NEVER tell Zia what is done, open, written, pushed or fixed from a HANDOFF, STATUS, LEDGER, a summary or your own memory. Those files go stale the moment the next profile pushes. Every status statement must come from the live repo read in THIS session: `LIVE_STATE.md`, the folder listing, the chapter files themselves, the commit you just made. Treat a HANDOFF or LEDGER as notes about WHY, never as proof of WHAT IS DONE. If a HANDOFF says "open" or "waiting", check the live repo for it first; another profile has probably done it. If something is genuinely open and you can do it, do it now, then report; do not announce a plan. Every fix must also be matched everywhere else the changed fact appears (other chapters, canon files, ledgers, beat maps, Book 1) in the same pass.**
+
+Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py, "Unseen King", "Unsung King" or "unthinking" = The Unsinking).
 
 ## Rules Zia set (2026-10-22)
 1. Before acting, read the repo yourself. Reading is always allowed and expected. Do not ask Zia what a file says.
@@ -29,7 +31,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 6. `novels/FACTORY_HANDOFF.md`
 7. `GENRE_DECISION.md`, `novels/FROZEN_DO_NOT_EDIT.md` (frozen books are never edited)
 8. Humanizer chain: `humanizer.py`, `test_humanizer.py`, `novels/HUMAN_WRITING.md`, `PROOFREAD_RULES.md`
-9. Third imprint, The Unsinking (progression fantasy, pen name Garrett Ridley): `novels/the-unsinking-series/CANON_GUARD.md` first, then `novels/the-unsinking-series/STATUS.md` and the files it lists. Book 1 is complete; STATUS.md holds the current state and next steps.
+9. Third imprint, The Unsinking (progression fantasy, pen name Garrett Ridley): `novels/the-unsinking-series/CANON_GUARD.md` first, then `novels/the-unsinking-series/STATUS.md` and the files it lists. Book 1 is complete; STATUS.md holds the current state and next steps (check it against LIVE_STATE.md and the folders before repeating any of it to Zia).
 
 ## One-time setup: Claude Project with the repo files loaded (browser only)
 Goal: every chat opened inside the Project starts with the key files already loaded, so no session is clueless. DONE by Zia on 2026-10-24: the Project named "Github" now holds the files below and shows about 4 percent of project capacity used (plenty of room to add more). Check the Project's Context box first. If the files are listed, skip to "Keep it fresh". Added 2026-10-25: also tick `REPO_ACCESS_RULE.md` (step 5) and sync, so every chat sees the repo rule.
@@ -47,7 +49,7 @@ Goal: every chat opened inside the Project starts with the key files already loa
 - Open every new factory chat INSIDE the Project, not from the main New button.
 - A Project keeps its own memory, separate from Zia's general memory.
 - Sync can hang on some accounts. If it does, tell Zia and fall back to reading files with the GitHub connector.
-- `LIVE_STATE.md` is rebuilt by `.github/workflows/live-state.yml` (script: `scripts/make_live_state.py`). No AI and no key: it only reads git history. Sessions read it with the GitHub connector, so it is always current even when the Project copy is old.
+- `LIVE_STATE.md` is rebuilt by `.github/workflows/live-state.yml` (script: `scripts/make_live_state.py`). No AI and no key: it only reads git history. Sessions read it with the GitHub connector, so it is always current even when the Project copy is old. The Project copy of any file can be old: always fetch the live file with the connector before stating anything about the repo.
 
 ## Tools that do not work for Zia
 claude-mem (thedotmack/claude-mem) is a Claude Code terminal plugin. It cannot be installed from the browser. Do not suggest it again.
