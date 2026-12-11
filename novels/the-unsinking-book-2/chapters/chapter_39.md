@@ -46,7 +46,7 @@ There was nothing else. I looked for the rest of it. There was a line under it, 
 
 "Another thing decides it," I said. I had said it in the shed, and it sounded smaller in this room.
 
-"Another thing decides it." She slid her hand to the second sheet. "Sheet two. The Rite Stones are warm at night. You put your palm on the Clay Stone on the lowest level and it was warm as a horse in the dark, and cold at first light. There is no kiln. There is no flue. There is no pipe. You looked." She looked up at me. "And here is a Stone that gives back a weight at the middle of the night, written down in the Book by a man whose signature I cannot read. Those are the same Stones, Em. It is one Stone, and it does one thing at one hour, and the House has been cutting its Bands to it for longer than anyone can remember. That is not geology. That is a clock."
+"Another thing decides it." She slid her hand to the second sheet. "Sheet two. The Rite Stones are warm at night. You put your palm on the Clay Stone on Terrace Two and it was warm as a horse in the dark, and cold at first light. There is no kiln. There is no flue. There is no pipe. You looked." She looked up at me. "And here is a Stone that gives back a weight at the middle of the night, written down in the Book by a man whose signature I cannot read. Those are the same Stones, Em. It is one Stone, and it does one thing at one hour, and the House has been cutting its Bands to it for longer than anyone can remember. That is not geology. That is a clock."
 
 The door creaked behind us. I thought it was Lowell, and it was not. It was Fitch, edging round the door sideways with a bun in each fist and his face the color of the bun, in the manner of a boy who has been told to come in quietly and has taken it to mean as slowly as possible.
 
@@ -74,11 +74,9 @@ She did not touch it. She took her hand away from the second sheet, and put it b
 
 Fitch opened his mouth. He shut it. His bun, which had been on its way to his mouth as well, stopped halfway and stayed there.
 
-"A natural thing does not keep a ledger," said Linnea. "Rain does not put a tally in a column. A hill does not agree with a hill. A rock that is warm in the night is warm all day or it is not warm, and it does not match its warmth to a clause." Her voice had stopped being flat. It had gone very quiet and very sharp, like a plank that is about to be given its first real weight. "Bands equal at every Terrace, because the Bands are cut to a number. The Stones warm at the middle of the night, because the Stones are told to. The Gifts stop short of a body, because there is a rule that a Gift will stop short of a body. And the one thing the rule cannot touch is a boy's weight, because nobody who wrote the rule thought to write Em into it."
+"A natural thing does not keep a ledger," said Linnea. "Rain does not put a tally in a column." Her voice had stopped being flat. It had gone very quiet and very sharp, like a plank that is about to be given its first real weight. She looked at the three sheets, and then at the brown page, and did not say what lay between them.
 
-Nobody moved.
-
-"Pressure is not weather," said Linnea. "Somebody made the rules, and somebody wrote them down. And this is the writing." Her finger came down on the brown page at last, and it did not shake.
+"Pressure is not weather," she said. "Somebody made the rules, and somebody wrote them down. And this is the writing." Her finger came down on the brown page at last, and it did not shake.
 
 I had thought I knew what that moment would be like. I had thought of it for two months, in the dark, with the sheets spread in my head. I had thought it would be loud.
 
