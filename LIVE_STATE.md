@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `70ee6b8f` (2026-12-11 08:02 IST).
+Built from commit `0efe8ae5` (2026-12-11 08:02 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0efe8ae5` 2026-12-11 08:02 IST: Book 2 ch1: yard weight is a copy of the House weight (true loaf stays in the Hall, per ch4, 20, 28, 38); American spelling (favor)
 - `70ee6b8f` 2026-12-11 08:02 IST: Book 2 ch28: Lowell's hand cramped (matches ch6); no Band for Emrys; yard weight is a twin of the true loaf; Lucan's walk = every dusk with a full gra
 - `18fc6248` 2026-12-11 08:00 IST: Book 2 ch27: Cindra says she did the fourth stone with the needle (matches ch1: only the fourth has a mark)
 - `46f65725` 2026-12-11 07:59 IST: Book 2 ch14: fix Lucan continuity (ledge draws back when he lets go of the beam to haul; no hand still on the iron after skinning palms); American spe
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f077c4c9` 2026-12-10 20:50 IST: Book 2 ch14: ledge runs back when Lucan's hand leaves the iron (Clay by touch)
 - `a05ff9f0` 2026-12-10 20:40 IST: Book 2 HANDOFF: record continuity and spelling pass
 - `383182a6` 2026-12-10 20:40 IST: Book 2: continuity fixes (ch14, 21, 22, 27, 28, 31, 36, 38) and American spelling across chapters
-- `98581a13` 2026-12-10 20:21 IST: Book 2 ch12: fix Em's-hand continuity with ch9
