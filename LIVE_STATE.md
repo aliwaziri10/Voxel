@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `6d3587b6` (2026-12-11 17:06 IST).
+Built from commit `eb35f33e` (2026-12-11 17:40 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `eb35f33e` 2026-12-11 17:40 IST: Book 2 ledger helper: rows and entries for chapters 18, 21, 22, 26 to 28, 32 to 38 (from live reads)
 - `6d3587b6` 2026-12-11 17:06 IST: Book 3 ch15: Held
 - `1cbe5b39` 2026-12-11 16:58 IST: Book 3 ch14: The Set Time (scanned, checked against canon and beat map)
 - `a5e0bed1` 2026-12-11 16:57 IST: Book 3 ch13: restore dropped sentence in the promise paragraph
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e047c87f` 2026-12-11 16:48 IST: Book 3 ch10: Loam Town Lamps
 - `9508a98c` 2026-12-11 16:48 IST: Book 2 chapter 40: fix age slip (name known since the spring, not since fourteen)
 - `e3c00023` 2026-12-11 16:47 IST: Book 3 ch9: The Cage (checked against canon and beat map; two small edits)
-- `3770489d` 2026-12-11 12:25 IST: The Thin Place: write chapter 8, What Ferrow Sent (2,44x words, scan clean); ledger row
