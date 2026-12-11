@@ -144,7 +144,7 @@ He hauled hand over hand, like a man bringing up a bucket from a deep well. Pull
 
 The weight came back all at once. It came back as it had in the weigh-house, from the toes upward, and then the rest, and I dropped the last three strides onto the edge of the stair and landed on my knees with the iron ring ringing and Anselm's fist knotted in the back of my coat.
 
-Nobody spoke. The warm wind went on blowing out of the Well as if nothing had happened. The mender's ladder stood empty. He had gone to his dinner at the second bell, which was the only luck we had that day.
+Nobody spoke. The warm wind went on blowing out of the Well as if nothing had happened. The mender's ladder stood empty. He had gone to his dinner at noon, which was the only luck we had that day.
 
 Anselm let go of my coat. He did not say "Again." He sat down on the stair. I had never seen him sit down. He sat with his hands on his knees and looked at the rope, at the clip, at the eight stones on my belt, with the face of a man doing a sum he did not want to finish. His hands were shaking. It was not the small tremor I had seen in the shed. This was the whole hand.
 
