@@ -10,9 +10,9 @@ I turned round. It was a pig, about the size of a loaf, standing on the lane wit
 
 "I do not want to be chosen by a pig."
 
-The pig gazed up at him with its pebbles. Fitch broke off the end of the bun, very slowly, as one feeds a bomb, and held it out. The pig took it. The crust vanished into its snout and did not come out again, and the pig made a sound like a pleased pot, and walked in a circle three times and lay down.
+The pig gazed up at him with its pebbles. Fitch broke off the end of the bun, very slowly, as one feeds a hungry dog of unknown temper, and held it out. The pig took it. The crust vanished into its snout and did not come out again, and the pig made a sound like a pleased pot, and walked in a circle three times and lay down.
 
-We had come into Clay town in the middle of the afternoon, five hours down the cart ramp with the Wardens at our heels and a hauler's cheer still ringing in our ears. I had thought Loam town was strange. I had thought, God help me, that I knew what a town on a ledge looked like.
+We had come into Clay town in the middle of the afternoon, five hours down the cart ramp with the Wardens at our heels and a hauler's cheer still ringing in our ears. I had thought Loam town was strange. I had thought I knew what a town on a ledge looked like.
 
 Clay town had no corners.
 
@@ -22,7 +22,7 @@ Everywhere I looked, someone was shaping something. A woman on a doorstep drew a
 
 "It is like being inside a bread oven," said Sorrel, who had not yet decided whether she liked it. The open sky was a long way up here, with the walls of the Well rising on every side, and the town sat under it like a nest. "It has no edges. I keep waiting to hit one."
 
-"You will not," said Fitch. He had gone a little pink. "It is meant to be soft. It is the first thing they teach you. A corner is where the weight sits wrong." He spread his big hands in front of him and looked at them. "I have been shaping iron for a week and I have not once thought of that. It is a very good rule."
+"You will not," said Fitch. He had gone a little pink. "It is meant to be soft. It is the first thing they teach you. A corner is where the weight sits wrong." He spread his big hands in front of him and looked at them. "I have been shaping iron for half a year and I have not once thought of that. It is a very good rule."
 
 "What does it say about Fitch," said Linnea, "that he finds a rule about corners moving."
 
@@ -36,7 +36,7 @@ I did not like that Ferrow knew where it was.
 
 The keeper's house stood a little apart from the rest, at the head of a lane that ran out onto a lip of bare rock. It had a round door painted blue. The door stood open, and out of it, thin and steady as a kettle, came the sound of a man humming.
 
-He was sitting on a low stool in the middle of a room that was only a room because someone had made it one. He had his back to us and a lump of wet clay on a wheel in front of him, and his hands were never still. They went up the sides of the lump as a man's hands go up a drainpipe, quick, light, and sure, and with every pass the lump grew taller and thinner and the hum went up half a note. He was about sixty, round in the shoulder, with white hair cropped like a cap, and the backs of his hands were gray with old clay all the way to the wrist.
+He was sitting on a low stool in the middle of a room that was only a room because someone had made it one. He had his back to us and a lump of wet clay on a wheel in front of him, and his hands were never still. They went up the sides of the lump as a man's hands go up a drainpipe, quick, light, and sure, and with every pass the lump grew taller and thinner and the hum went up half a note. He was about sixty, round in the shoulder, with white hair cropped like a cap, and the backs of his hands were grey with old clay all the way to the wrist.
 
 "Master Tarn," said Linnea.
 
@@ -84,7 +84,7 @@ She kept them back. The candle burned.
 
 At the lowest quarter of the second third, the left knee went.
 
-It was a small thing. It was a flinch. A flick of the muscle, a little hitch, as if the joint had been surprised by something it had been expecting all along. It went a finger's width out of line, and the weight in her arms tilted, and I watched her whole body understand it in the space of a breath, and put it right. She hauled the knee back by will. She locked it. She finished the third.
+It was a small thing. It was a flinch. A flick of the muscle, a little hitch, as if the joint had been surprised by what it had been expecting all along. It went a finger's width out of line, and the weight in her arms tilted, and I watched her whole body understand it in the space of a breath, and put it right. She hauled the knee back by will. She locked it. She finished the third.
 
 The candle passed the second black band and she set the weight down.
 
@@ -106,7 +106,7 @@ She laughed. It was short and ugly and astonished, and I saw him smile.
 
 She told me later, on the way to supper, on a bridge with no joint in it, with the Well gone dark below us and the lamps coming on in the round windows one by one. She said it with her hands on the rail and her pole under her arm, and she did not look at me.
 
-"I want it for two reasons," she said. "I want you to know both. The first one is that I want it. I have wanted a Gift since I was nine. I was Loam by the grace of a dead aunt and a lucky Stone, and I have been the dull one of the three of us for years. Fitch has Clay. You have the sky. I have a ledger."
+"I want it for two reasons," she said. "I want you to know both. The first one is that I want it. I have wanted a Gift since I was small. I was Loam by a lucky Stone, and I have been the dull one of the three of us for years. Fitch has Clay. You have the sky. I have a ledger."
 
 "The ledger is the best of the three."
 
@@ -120,7 +120,7 @@ I did not say anything. There was nothing I could say that was not a hand on the
 
 Sorrel found us there. She came running along the arch with a mud bird in her cupped palms.
 
-It was the size of a sparrow. It had wings, tucked close, the color of a ripe plum, and a tail with five delicate points, and when she stopped in front of us it opened its beak and said something very small and soft that was not a word. She was out of breath. She had her whole face lit.
+It was the size of a sparrow. It had wings, tucked close, the color of a ripe plum, and a tail with five delicate points, and when she stopped in front of us it opened its beak and said a very small soft sound that was not a word. She was out of breath. She had her whole face lit.
 
 "A girl made it for me," she said. "A Clay girl, about my size, with no front teeth. I did not ask her to." She turned her hands so that the lamp caught it. "Look. It has feet. It has the little claws. I did not know a person could make a thing that small."
 
