@@ -182,7 +182,7 @@ I looked at the Band. I looked at the pig, which had waddled out into the middle
 
 She asked for the pole.
 
-Tarn brought it to her in both hands, as he had laid it down, and she took it from him and sat for a moment with it across her knees. It was a plain ash pole as long as she was tall, with a cap of black iron on the foot, about the size of a closed fist. She had carried it for two years. It had stood in my room at the Winding House on the night I could not sleep. It had held the door of a cage. She laid her palm on the cap and held it a moment.
+Tarn brought it to her in both hands, as he had laid it down, and she took it from him and sat for a moment with it across her knees. It was a plain ash pole as long as she was tall, with a cap of black iron on the foot, about the size of a closed fist. She had carried it since the collapse. It had stood in my room at the Winding House on the night I could not sleep. It had held the door of a cage. She laid her palm on the cap and held it a moment.
 
 Then she twisted, and the cap came off in her hand.
 
