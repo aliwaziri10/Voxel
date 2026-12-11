@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `97e2d410` (2026-12-11 08:05 IST).
+Built from commit `43a492a2` (2026-12-11 08:05 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `43a492a2` 2026-12-11 08:05 IST: Book 2 ch9: Wyn's Slate friend is an upper-year (a second-year would wear Loam)
 - `97e2d410` 2026-12-11 08:05 IST: Book 2 ch8: fix broken dialogue punctuation ("a better test." Her knee cracked)
 - `0efe8ae5` 2026-12-11 08:02 IST: Book 2 ch1: yard weight is a copy of the House weight (true loaf stays in the Hall, per ch4, 20, 28, 38); American spelling (favor)
 - `70ee6b8f` 2026-12-11 08:02 IST: Book 2 ch28: Lowell's hand cramped (matches ch6); no Band for Emrys; yard weight is a twin of the true loaf; Lucan's walk = every dusk with a full gra
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
 - `d2e48474` 2026-12-10 20:50 IST: Book 2 ch7: Lucan's heel leaves the bright scrape at the middle (origin of the scrape in ch22, 30, 31, 35)
 - `f077c4c9` 2026-12-10 20:50 IST: Book 2 ch14: ledge runs back when Lucan's hand leaves the iron (Clay by touch)
-- `a05ff9f0` 2026-12-10 20:40 IST: Book 2 HANDOFF: record continuity and spelling pass
