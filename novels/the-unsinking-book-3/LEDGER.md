@@ -8,5 +8,6 @@
 | 4 | March 7 | Rim lip | 2, light to heavy after the fall, two Draft flights, cleared by climbing time | none used | 0 | 3c (Sorrel feels him, not air) |
 | 5 | March 10 | Cage platform | 2, light (Lightness on the hauler, up to own weight) | none used | 0 | |
 | 6 | March 13 | Winding House long room and Stores | 2, none, none | none used | 0 | none (TRUE stamp planted, not a ledger clue) |
+| 7 | March 16 | Rim lip road, dawn training | 2, none, none (cold begun in the wrists, stopped by Cindra's word) | none used | 0 | none |
 
-Belt: five river stones plus the sewn pale stone; two marks. No Band. No Letting Go yet. Linnea: Loam, left knee weak, carries pole; has decided to take the Clay Rite with Ferrow as Witness. Fitch: Clay.
+Belt: five river stones plus the sewn pale stone; two marks. No Band. No Letting Go yet. Linnea: Loam, left knee weak, carries pole (never leans on it); has decided to take the Clay Rite with Ferrow as Witness; in training (ch7) holds past the second ring and falls before the third, three tries, left boot must not brace on the block's footing. Fitch: Clay.
