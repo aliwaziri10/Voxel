@@ -96,7 +96,7 @@ Neither of us said anything for a while. The lamp above us ticked as it burned. 
 
 I had not known I was going to ask. I had not asked in the spring, or all summer, or on any of the evenings when the question sat in my mouth like a stone in a boot. I heard it come out, small and level, and I felt the cold of the cobbles come up through me and settle behind my ribs.
 
-Cindra did not look at me. She went on looking at the moth, and her hands, which had never once in my life been still, lay in her lap with the needle hand over the other.
+Cindra went on looking at the moth, and her hands, which had never once in my life been still, lay in her lap with the needle hand over the other.
 
 "No, she did not," she said. "She went out on a night when the wind was rising, the year you were five, with her pack and her cord, and I have been angry about the missing word for ten years."
 
