@@ -10,11 +10,11 @@ Fitch and Linnea were at the front, shoulder to shoulder, with a first-year pres
 
 "Read it yourself," said Linnea. "It does not get better aloud."
 
-The notice was on the board outside the long room, pinned flat at all four corners on a clean sheet of House paper, and the hand was Lowell's, large and round and upright. It had the plain look of a thing written to be obeyed. I read it once from the top, and then again from the bottom, as one walks a path twice to be sure of where it goes.
+The notice was on the board outside the long room, pinned flat at all four corners on a clean sheet of House paper, and the hand was Lowell's, cramped and upright. It had the plain look of a thing written to be obeyed. I read it once from the top, and then again from the bottom, as one walks a path twice to be sure of where it goes.
 
 *By order of the House, and in accordance with the Book, the ranking contest of the seventy-first day shall include a Carry. Each contestant shall carry one House weight, sealed and certified, across the open beam of the east shaft, from the near stanchion to the far, without setting it down. The weight shall be of equal mass for every contestant. Order of crossing shall be drawn. Rank shall be entered by the time and the steadiness of the crossing together. This order is posted for the information of all contestants, who are reminded that the Carry is part of the Book.*
 
-Under it ran Lowell's name, in his round hand.
+Under it ran Lowell's name, in his cramped hand.
 
 "Equal mass for every contestant," said Fitch, at last. "That is fair. It says so. It is fair."
 
@@ -30,7 +30,7 @@ Under it ran Lowell's name, in his round hand.
 
 I stood in front of the notice with the whole yard at my back and thought about the brass loaf.
 
-I had not thought of it in days. It sat in the left pan of the Weighing Hall scale in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House it had weighed down the pan and sent me away with no Band and the word *light*. That loaf was a thing of the House. Nobody would ever strap it to a contestant. It belonged to the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with grey wax by a man with a small grey book.
+I had not thought of it in days. It sat in the left pan in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House its twin had weighed down the pan and sent me away with no Band and the word *light*. The true loaf was a thing of the Hall. It would never leave the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with grey wax by a man with a small grey book.
 
 It was not a rule for a contest. It was a rule for me.
 
@@ -50,7 +50,7 @@ Lucan had come out of the long room door in his pressed coat, alone. He stopped 
 
 "How do you know?"
 
-"I have walked it." He did not look at me. "In the first year, with a bucket. It was empty, and I walked it anyway."
+"I have walked it." He did not look at me. "Every dusk since the term began, with a grain sack. It was full, and I walked it anyway."
 
 He turned and went back inside, straight as a rule. A quiet followed him. I saw one of the second-years, a thick boy who had thrown a bun at my head in the second week, take a very small step backward, and I knew it was not from me.
 
@@ -130,6 +130,6 @@ I followed her. I had gone three steps when a hand caught my sleeve from the sid
 
 I went back. I pushed through the last of the crowd to the board, past a second-year who looked at my face and let me, and I bent until my own nose was level with the foot of the sheet, as Wyn's had been.
 
-Below Lowell's large round signature, as small and square as a row of seeds, in the hand that I had seen on a note burned in a stove four days earlier, was a single line.
+Below Lowell's cramped signature, as small and square as a row of seeds, in the hand that I had seen on a note burned in a stove four days earlier, was a single line.
 
 *Master Thale to carry the weight unassisted.*
