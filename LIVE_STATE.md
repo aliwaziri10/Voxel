@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `301f5bd0` (2026-12-10 20:58 IST).
+Built from commit `46f65725` (2026-12-11 07:59 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-10 20:52 IST | 2026-12-10 20:58 IST | ok |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 07:59 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `46f65725` 2026-12-11 07:59 IST: Book 2 ch14: fix Lucan continuity (ledge draws back when he lets go of the beam to haul; no hand still on the iron after skinning palms); American spe
+- `ead57758` 2026-12-11 07:59 IST: Book 2 ch12: fix cuff-test continuity (Em's hand on them once, Linnea turned away, per ch9); American spelling (color)
 - `301f5bd0` 2026-12-10 20:58 IST: Book 2 HANDOFF: revise check stamp, open items B and D, next steps for the other profile
 - `6142171f` 2026-12-10 20:56 IST: Book 2 HANDOFF: stamp second continuity batch and live verification
 - `3f36a0a3` 2026-12-10 20:52 IST: Book 2 ch20: brass loaf stays on its dais in the Hall (matches ch4 and ch38)
@@ -45,5 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `98581a13` 2026-12-10 20:21 IST: Book 2 ch12: fix Em's-hand continuity with ch9
 - `8cbcbbe5` 2026-12-10 18:53 IST: Book 2 HANDOFF: update to after chapter 40, record fixes done, list remaining second-read work
 - `01e0363c` 2026-12-10 18:52 IST: Book 2 ch13: fix Linnea position continuity (beside the plinth, not forty carts down); American spelling (favor, neighbors)
-- `1b71cee3` 2026-12-10 18:48 IST: Book 2 ch28: Lowell addresses Fitch as Pennywhistle (not Brannoch); American spelling (practiced)
-- `7a146b92` 2026-12-10 12:11 IST: Ledger helper for chapter 40 (merge workflow)
