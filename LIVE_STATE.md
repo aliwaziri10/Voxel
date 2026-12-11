@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d82a622e` (2026-12-11 18:15 IST).
+Built from commit `d6c4ff9b` (2026-12-11 18:16 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d6c4ff9b` 2026-12-11 18:16 IST: START_HERE: add Rule 0e (status only from live repo, never from handoffs, ledgers or memory; match every fix everywhere)
 - `d82a622e` 2026-12-11 18:15 IST: Book 2 HANDOFF: second reads recorded as done per Zia; add cascade-check rule for every fix
 - `e7b95ae8` 2026-12-11 18:08 IST: Book 2 HANDOFF: correct stale status (ledger merged and complete, END_STATE.md added, second-read notes)
 - `76e66686` 2026-12-11 17:56 IST: Book 2 end-of-book state note (replaces the stale top sections of LEDGER.md for planning)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ec1c71b9` 2026-12-11 16:52 IST: Book 3 ch11: fix breath sentence, remove stray hedge
 - `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
 - `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
-- `c8ac5962` 2026-12-11 16:51 IST: Book 3 ch12: Clay Town
