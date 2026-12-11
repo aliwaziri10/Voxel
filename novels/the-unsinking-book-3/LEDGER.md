@@ -3,7 +3,7 @@
 | Ch | Date | Where | Emrys: Altitude, Thinning, Lift use | Reserve / Crush | Days at depth | Clues |
 |----|------|-------|-------------------------------------|-----------------|---------------|-------|
 | 1 | March 2 | Terrace One landing | 2, none, none | none used | 0 | 3c |
-| 2 | March 2 | Winding House | 2, none, none | none used | 0 | |
+| 2 | March 2 | Winding House | 2, none, none | none used | 0 | 3c |
 | 3 | March 3 | Winding House | 2, none, none | none used | 0 | |
 | 4 | March 7 | Rim lip | 2, light to heavy after the fall, two Draft flights, cleared by climbing time | none used | 0 | 3c (Sorrel feels him, not air) |
 | 5 | March 10 | Cage platform | 2, light (Lightness on the hauler, up to own weight) | none used | 0 | |
