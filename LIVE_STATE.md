@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a71b1183` (2026-12-12 01:43 IST).
+Built from commit `b0ea4027` (2026-12-12 01:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:43 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-11 18:15 IST | ok |
 | `novels/the-unsinking-book-3` | 20 | 20 | 2026-12-12 01:43 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `b0ea4027` 2026-12-12 01:43 IST: Book 1 ch6: replace bell-as-hour ("second bell") with "sunup" per series style rule
 - `a71b1183` 2026-12-12 01:43 IST: Book 3 ch20: The Cold Room, midpoint (2,240 words). Vask cleaves the gallery roof from behind the bolted door; Dross, Brindle and Fitch fail to stop t
 - `5abacf8f` 2026-12-12 01:41 IST: Book 3 ch19: The Rib Gallery (2,285 words). Written to BEAT_MAP_11_20: Lift a quarter in sealed rock, Sorrel deaf, Dross counts lamps, staged sound Ri
 - `7f3fe0ce` 2026-12-12 01:37 IST: Book 3 ch18: Counting (2,950 words). Proofread against BEAT_MAP_11_20, CANON_LOCK and ch5/ch17: two chalked Ribs kept from Vask, Haskell's warning hon
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e7b95ae8` 2026-12-11 18:08 IST: Book 2 HANDOFF: correct stale status (ledger merged and complete, END_STATE.md added, second-read notes)
 - `76e66686` 2026-12-11 17:56 IST: Book 2 end-of-book state note (replaces the stale top sections of LEDGER.md for planning)
 - `9493691f` 2026-12-11 17:50 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
-- `eb35f33e` 2026-12-11 17:40 IST: Book 2 ledger helper: rows and entries for chapters 18, 21, 22, 26 to 28, 32 to 38 (from live reads)
