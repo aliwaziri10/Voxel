@@ -42,7 +42,7 @@ I walked the rail.
 
 I walked it slowly, from the drill post to the far fence, with Fitch trailing me and chewing, and I did what Anselm had made me do on the stair. Where is the stone cut, and where is it only wet? I looked into the ground and not at it. A face of smooth stone is a lie. Take the lip, not the face.
 
-The field had two skins. Most of it was the dull gloss I had seen from the edge, perfect and smooth, pressed flat by a Gift until it shone. In between there were patches of a different kind. They were rough, brown, and ordinary, the colour of the yard as I had always known it, and each one was about the size of a pair of knees.
+The field had two skins. Most of it was the dull gloss I had seen from the edge, perfect and smooth, pressed flat by a Gift until it shone. In between there were patches of a different kind. They were rough, brown, and ordinary, the color of the yard as I had always known it, and each one was about the size of a pair of knees.
 
 I stopped on the rail.
 
