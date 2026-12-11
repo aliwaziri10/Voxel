@@ -134,7 +134,7 @@ The hollow I had felt on the sill of the Hall came back to me, though my wrist w
 
 "Then do not let it stand there," I said.
 
-"On whose word? Yours? You are the thing being weighed." She was not unkind about it. "We shall need a better test," Her knee cracked and she did not wince. She shut the ledger on her pencil. "We shall need more than one witness, and witnesses that cannot all be mistaken in the same way. I shall think of it."
+"On whose word? Yours? You are the thing being weighed." She was not unkind about it. "We shall need a better test." Her knee cracked and she did not wince. She shut the ledger on her pencil. "We shall need more than one witness, and witnesses that cannot all be mistaken in the same way. I shall think of it."
 
 "When?" said Fitch.
 
