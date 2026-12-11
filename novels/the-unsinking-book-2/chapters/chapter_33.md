@@ -4,7 +4,7 @@ The knot slid undone with a small, sad sigh, and the sack came down on my foot.
 
 "Sorry," said Fitch. He said it to the sack.
 
-He knelt on the shed floor with Cindra's cord in both fists and looked at the loop he had made as a baker looks at a loaf that has refused to rise. It was the cord off her cart, as thick as my thumb, and it had held a first-year over the Well and me under a beam. It had never slipped. That was what it was for.
+He knelt on the shed floor with Cindra's cord in both fists and looked at the loop he had made as a baker looks at a loaf that has refused to rise. It was the cord off her cart, as thick as my wrist, and it had held a first-year over the Well and me under a beam. It had never slipped. That was what it was for.
 
 "The cage hitch does not slip," he said. "She told me a cage will go down on it with a full load of candles, and the candles will arrive in the order they left. I have tied it nine times and it has let go nine times. It is not the hitch. It is me."
 
@@ -51,6 +51,8 @@ She took a paper from inside her coat, folded in four, and flattened it on the b
 "Six heats. Forty names, and ten of them first-years who do not know what they have agreed to. They cross one at a time, as in the trial, near stanchion to far, and the clerk puts his thumb on every sack and keeps the time and the steadiness. Fitch is in the first."
 
 "I did not draw first," said Fitch, to the oats. "First drew me."
+
+"There is one new thing, and it is a kindness. The House will sling a net under the whole length of the beam for the day, which it never did for a single practice night. Master Vey says it is so that nobody may call the contest careless." Her mouth went flat. "I say it is so that nobody may call it a funeral."
 
 "Under the six heats there is a ruled line." Her finger went down the page and stopped. "And under the line, by itself, in the same hand: Page nineteen. Valcourt and Thale."
 
