@@ -96,7 +96,7 @@ Lowell was on his feet. His hat was in his hands and the House Book under his ar
 
 "The Rite is the only door the House has," he said. "I ask that this one stay ajar. I ask it for a boy who left a ledge to catch a child, and gave up the one thing he had asked of this town since he could walk."
 
-"The hall does not give twice," said the clerk, not unkindly. "It is not a favour. It is the Rite."
+"The hall does not give twice," said the clerk, not unkindly. "It is not a favor. It is the Rite."
 
 "Then I ask nothing," said Lowell, and sat down. He sat down very slowly, like a man lowering a heavy sack, and I wanted to tell him that I did not mind. It was not true yet. It was only going to be.
 
