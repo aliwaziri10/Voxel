@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0b840e9e` (2026-12-11 16:56 IST).
+Built from commit `a5e0bed1` (2026-12-11 16:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 13 | 13 | 2026-12-11 16:56 IST | 2026-12-11 16:53 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 13 | 13 | 2026-12-11 16:57 IST | 2026-12-11 16:53 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a5e0bed1` 2026-12-11 16:57 IST: Book 3 ch13: restore dropped sentence in the promise paragraph
 - `0b840e9e` 2026-12-11 16:56 IST: Book 3 ch13: The Stone at Night (scanned, checked against canon and beat map)
 - `97c897c5` 2026-12-11 16:53 IST: Book 3 HANDOFF: status after chapter 12, facts added by chapters 8 to 12
 - `67dcc46e` 2026-12-11 16:53 IST: Book 3 ledger: rows 9 to 12
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3770489d` 2026-12-11 12:25 IST: The Thin Place: write chapter 8, What Ferrow Sent (2,44x words, scan clean); ledger row
 - `eba3842f` 2026-12-11 12:21 IST: The Thin Place: write chapter 7, The Pole (2,580 words, scan clean); ledger row
 - `fab1b877` 2026-12-11 09:24 IST: The Thin Place: handoff update, chapter 6 written and stamped
-- `667be017` 2026-12-11 09:24 IST: The Thin Place: ledger row for chapter 6
