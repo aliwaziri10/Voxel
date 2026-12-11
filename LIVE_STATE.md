@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `18a3f044` (2026-12-11 09:24 IST).
+Built from commit `667be017` (2026-12-11 09:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `667be017` 2026-12-11 09:24 IST: The Thin Place: ledger row for chapter 6
 - `18a3f044` 2026-12-11 09:24 IST: The Thin Place: write chapter 6, The Witness Problem (2,563 words, scan clean)
 - `c7b1ef47` 2026-12-11 09:12 IST: Book 3: HANDOFF and LEDGER for chapters 1 to 5
 - `0022efee` 2026-12-11 09:11 IST: Book 3 ch4 Draft on the Lip, ch5 The Man Who Lost a Step; grey spelling in ch1-3
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d2398cfc` 2026-12-11 08:09 IST: Book 2 ch39: Clay Stone is on Terrace Two; trim Linnea's R1 speech so the page and sheets carry the proof (canon lock: never from a character explaini
 - `5cbdc736` 2026-12-11 08:08 IST: Book 2 ch38: "the fourteenth" -> seventy-fifth day; Ferrow is the Examiner, not "the auditor" (auditor = Emrys)
 - `b8fa6704` 2026-12-11 08:08 IST: Book 2 ch33: cord is wrist-thick (matches ch31); add the House net slung under the beam for the contest (first net, none in practice)
-- `662b017e` 2026-12-11 08:07 IST: Book 2 ch25: Fitch's Loam Band is grey, not brown (matches ch8)
