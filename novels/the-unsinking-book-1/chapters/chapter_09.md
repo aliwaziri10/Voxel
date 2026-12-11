@@ -24,7 +24,7 @@ She laughed, once, through her teeth. Then she set her feet and breathed out, an
 
 I ran.
 
-The lip road is a good road in daylight. It runs along the Rim for a mile, with the rail on one side and the backs of the warehouses on the other, and lamps on iron poles every two hundred paces, so that haulers can keep working after the shaft bells. It was past the eighth bell. The lamps were lit, one, two, three, each in its own small yellow room of light, and past the third the road went on into plain dark.
+The lip road is a good road in daylight. It runs along the Rim for a mile, with the rail on one side and the backs of the warehouses on the other, and lamps on iron poles every two hundred paces, so that haulers can keep working after the shaft bells. It was well past lamp-lighting. The lamps were lit, one, two, three, each in its own small yellow room of light, and past the third the road went on into plain dark.
 
 I should tell you that I had begun a habit that week. Anselm had put it in me, and it had grown on its own. I could not walk anywhere without finding the nearest fixed thing. I counted lamp posts as I passed them. I said them under my breath.
 
@@ -78,7 +78,7 @@ The watchman came down the road with his lantern low. He was a wide man in a wid
 
 He did not look at the paving. He did not look at me.
 
-"Lamps, boy," he said, to the dark in general. "Haulers keep to the lamps after the eighth bell. It is written up."
+"Lamps, boy," he said, to the dark in general. "Haulers keep to the lamps after lamp-lighting. It is written up."
 
 It took me a moment to understand that he was talking to me. He had known I was there all along. Then he turned and went back toward his hut, whistling through his teeth, and the lantern shrank and went out of the road like a closing eye.
 
