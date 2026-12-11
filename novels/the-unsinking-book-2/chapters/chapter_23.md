@@ -114,7 +114,7 @@ Lowell stood there with the House Book under his arm and a smear of dust on one 
 
 "It is missing a corner, Master Lowell."
 
-"It was missing that on the sixth day. I have made my peace with the corner." He took the book from under its stone and held it a moment in both hands, and looked along the shelf at the twelve brown ruins, and I saw the corner of his mouth do what it does in the study, a small reluctant movement. "Is that crockery?"
+"It was missing that on the second day. I have made my peace with the corner." He took the book from under its stone and held it a moment in both hands, and looked along the shelf at the twelve brown ruins, and I saw the corner of his mouth do what it does in the study, a small reluctant movement. "Is that crockery?"
 
 "It is a start."
 
