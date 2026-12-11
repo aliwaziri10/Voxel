@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e0ab80b3` (2026-12-11 16:51 IST).
+Built from commit `a9b0ac96` (2026-12-11 16:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 12 | 12 | 2026-12-11 16:51 IST | 2026-12-11 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 12 | 12 | 2026-12-11 16:52 IST | 2026-12-11 09:24 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
 - `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
 - `c8ac5962` 2026-12-11 16:51 IST: Book 3 ch12: Clay Town
 - `74847c0a` 2026-12-11 16:50 IST: Book 3 ch11: The Cart Ramp
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c7b1ef47` 2026-12-11 09:12 IST: Book 3: HANDOFF and LEDGER for chapters 1 to 5
 - `0022efee` 2026-12-11 09:11 IST: Book 3 ch4 Draft on the Lip, ch5 The Man Who Lost a Step; grey spelling in ch1-3
 - `f1250479` 2026-12-11 09:10 IST: Book 3 ch3: Page Twelve
-- `adf31107` 2026-12-11 09:09 IST: Book 3 ch2: The Barometer
