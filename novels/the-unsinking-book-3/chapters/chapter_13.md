@@ -94,7 +94,7 @@ I breathed in. "Yes."
 
 "Do not help. Not a hand. Not a word. Not a finger on the weight, nor a look at the weight, nor a clever sentence at the bottom of the second third about how well I am doing. If I go down, you stand where you are and you let me go down. I will not have it any other way."
 
-I looked at her. The dark made her face a pale blur with two bright points, and her hand on my arm did not shake, and I thought of the things I had promised in my life. I had promised Cindra that I would come back. I had promised Anselm to say the gate. I had promised myself a hundred things on the Rim, in the dark, that I would never say aloud.
+I looked at her. The dark made her face a pale blur with two bright points, and her hand on my arm did not shake, and I thought of the things I had promised in my life. I had promised Cindra that I would come back. I had promised Anselm to say the gate. I had promised myself a hundred things on the Rim, in the dark, that I would never say aloud. They had all been promises about the thing that I would do.
 
 This was a promise about the thing that I would not.
 
