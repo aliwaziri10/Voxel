@@ -62,7 +62,7 @@ A cold finger slid down my back. If he knew about the leak, I was finished, and 
 
 "Linnea likes numbers," I said. It was true. It was also all I meant to say. "You could ask her. Bring a chair."
 
-"So I am told. She is a careful girl. Careful girls keep careful notes." He turned the page. "The twelfth. After the eighth bell."
+"So I am told. She is a careful girl. Careful girls keep careful notes." He turned the page. "The twelfth. After lamp-lighting."
 
 The room got smaller.
 
@@ -70,7 +70,7 @@ The room got smaller.
 
 I looked at that for a long moment. The hut had been empty. The watchman had never looked at me. Somebody had told him all the same, or told Ferrow, and I put that away to count later, with the lamps, the posts and a thousand other things I could not afford to think about in a chair.
 
-"The rule stands on the ninth page of the House Book," said Ferrow, "which Master Lowell keeps, and which Master Lowell, I notice, is not reading at present." By the window the headmaster's knees seemed to grow more interesting. "No auditor shall be abroad on the lip road after the eighth bell, beyond the lamps. One broken rule ends an audit, and the retake with it. Your headmaster said so himself, in front of me, on the third day of spring. I have it here in my own hand."
+"The rule stands on the ninth page of the House Book," said Ferrow, "which Master Lowell keeps, and which Master Lowell, I notice, is not reading at present." By the window the headmaster's knees seemed to grow more interesting. "No auditor shall be abroad on the lip road after lamp-lighting, beyond the lamps. One broken rule ends an audit, and the retake with it. Your headmaster said so himself, in front of me, on the third day of spring. I have it here in my own hand."
 
 "I fetched a wheel pin for my aunt," I said. "She was holding a loaded cart over the edge. That is the whole of what I will say about the third lamp."
 
