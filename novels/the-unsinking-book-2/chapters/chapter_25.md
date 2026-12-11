@@ -78,7 +78,7 @@ It was not a good laugh. It was cracked and high and a little wet, and it went o
 
 "She will anyway."
 
-"Yes," said Fitch, and for a while he did not say anything else. Then he lifted his arm, with the old brown Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I am the same Terrace as Lucan now."
+"Yes," said Fitch, and for a while he did not say anything else. Then he lifted his arm, with the old grey Loam Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I am the same Terrace as Lucan now."
 
 "You are."
 
@@ -102,7 +102,7 @@ Fitch got up, and it took two tries. He wiped his palm down his shirt. He took t
 
 "Huh," said Fitch.
 
-I watched his hands. They did not tip. They bobbed, and steadied, and stood level at the end of his arms, the brown cuff and the grey, as even as a beam.
+I watched his hands. They did not tip. They bobbed, and steadied, and stood level at the end of his arms, the old cuff and the new, as even as a beam.
 
 "It weighs the same," he said.
 
