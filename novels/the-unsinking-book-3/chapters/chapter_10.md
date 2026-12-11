@@ -32,7 +32,7 @@ He had come up behind us the way he does, with no sound at all. His gloves were 
 
 The cage master looked at the hand. I watched him weigh a man's rank against a man's rope, and I watched the rank win, as it does. He cut the tag from the eye with his own knife and laid it in the glove.
 
-Ferrow slid it between two pages of the grey book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp at dawn. Tonight, I am told, there are lamps."
+Ferrow slid it between two pages of the grey book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp on the second dawn, when the Stores has sent a rope and I have had my answers. Tonight, I am told, there are lamps."
 
 He walked away. Brindle fell in behind him with a fresh apple from nowhere. Dross, who had finally reached the last strand, said "Eleven," to nobody, and looked as though he wished he had not.
 
@@ -52,7 +52,7 @@ The lodging was on the far side of the town, a long way round, and the shortest 
 
 Sorrel stopped at the mouth of it.
 
-Beyond her the arcade went on under a low painted roof, lit like a church, thick with people and the smell of frying. I had put my foot into it before I noticed she had not come. When I turned, she was standing with her fists in her sack coat and her feet planted, and her flat little face had gone the shade of paper.
+Beyond her the arcade went on under a low painted roof, lit like a long hall, thick with people and the smell of frying. I had put my foot into it before I noticed she had not come. When I turned, she was standing with her fists in her sack coat and her feet planted, and her flat little face had gone the shade of paper.
 
 "Not in there," she said.
 
@@ -64,7 +64,7 @@ I looked at Linnea. Linnea looked at the map in her head, where the long way rou
 
 "The rail road," she said. "Dross can count it. We shall all be a great deal more patient than we want to be."
 
-Sorrel walked it with her hand on my sleeve, on the outer rail, in the open wind with the whole dark Well opening out beside her, and she did not let go until we were under the lodging's lamp. I did not say a word about it. I did not need to. A girl who could feel a storm three minutes before it came had spent a month under the Winding House's roof being deaf, and I had called it a quirk. It was not a quirk. It was an injury that nobody could see.
+Sorrel walked it with her hand on my sleeve, on the outer rail, in the open wind with the whole dark Well opening out beside her, and she did not let go until we were under the lodging's lamp. I did not say a word about it. I did not need to. A girl who could feel a storm three minutes before it came had spent weeks under the Winding House's roof being deaf, and I had called it a quirk. It was not a quirk. It was an injury that nobody could see.
 
 ---
 
@@ -138,7 +138,7 @@ I stopped chewing.
 
 "Covered with what?" said Linnea.
 
-"Iron, my father says. Shale iron. A very great deal of it, and the price of it dropping, and he says that is not right." He looked from one of us to the other and saw our faces, and stopped. "I have said something I should not."
+"Iron, my father says. Shale iron. A very great deal of it, and the price of it dropping, and he says that is not right." He looked from one of us to the other and saw our faces, and stopped. "I have said a thing I should not."
 
 "No," I said. "You have said exactly what you should. Thank you for the onion."
 
@@ -176,7 +176,7 @@ She went to sleep like a stone going into a pond. I sat on the slates for a long
 
 ---
 
-We went down to the landing at first light for the cart ramp, all seven of us and the dawn wind coming up cold off the Well.
+Ferrow's questions took the whole of the next day. He asked them of the cage master, the landing clerk and the Stores man, who came up by the lift cart looking like a boiled egg, and he asked them in a voice so kind that grown men sweated. By the second dawn the new rope was hung, nobody had answered anything, and we went down to the landing at first light for the cart ramp, all seven of us, with the wind coming up cold off the Well.
 
 The cage was closed. A new rope hung from the wheel house like a long pale snake, and the cage master was on the platform with his arms folded, glaring at it. Beyond the platform, drawn up along the landing rail where the Shale road came in, stood a single cart.
 
@@ -206,6 +206,6 @@ The carter slapped the canvas down. His hand was shaking.
 
 "I was told to keep it covered, sir," he said, to the road. "I was told by a man who was told. That is all I have."
 
-I did not say a word. Behind me Linnea was already writing, in her ruled hand, in the ledger, in the column she had kept for six years of a tally that did not change. She did not need to look at the iron twice. She had copied the broken Rib from a hauler's pocket, and she knew what a clean seam looked like.
+I did not say a word. Behind me Linnea was already writing, in her ruled hand, in the ledger, in the column she had kept for six years of a tally that did not change. She did not need to look at the iron twice. I carried the broken Rib shell from the hauler's leg in a rag in my coat, and she had turned it over in her hands a dozen times. She knew what a clean seam looked like.
 
-"Em," she said, and she was whispering. "It is going up. All of it. It is going the wrong way."
+"Em," she said, and she was whispering. "It is going up. All of it. And nobody is counting."
