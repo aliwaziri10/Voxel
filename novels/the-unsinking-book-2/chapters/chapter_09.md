@@ -40,7 +40,7 @@ The door banged open on the arrangement. Wyn came through it backwards, towing h
 
 "Got it how?" said Anselm.
 
-"It belongs to my friend. He is a second-year. He is a very big friend." Wyn held it to his chest. "He says I may have it until the lesson, and no longer, and if there is a scratch on it he will put me in the water butt."
+"It belongs to my friend. He is an upper-year. He is a very big friend." Wyn held it to his chest. "He says I may have it until the lesson, and no longer, and if there is a scratch on it he will put me in the water butt."
 
 "And what did your very big friend get?" said Linnea, who had evidently arranged this too.
 
