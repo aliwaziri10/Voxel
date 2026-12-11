@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `384b104f` (2026-12-12 01:48 IST).
+Built from commit `498db96f` (2026-12-12 01:48 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `498db96f` 2026-12-12 01:48 IST: Book 2 ch19: thin repeated "did not look at me" (Cindra goes on looking at the moth)
 - `384b104f` 2026-12-12 01:48 IST: Book 2 ch16: thin repeated "did not look at me" (two places)
 - `ee122897` 2026-12-12 01:47 IST: Book 2 ch13: thin repeated "did not look at me" (storekeeper keeps his eyes on his book)
 - `66a48cb6` 2026-12-12 01:46 IST: Book 1 ch40: American spelling (neighbour -> neighbor)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5abacf8f` 2026-12-12 01:41 IST: Book 3 ch19: The Rib Gallery (2,285 words). Written to BEAT_MAP_11_20: Lift a quarter in sealed rock, Sorrel deaf, Dross counts lamps, staged sound Ri
 - `7f3fe0ce` 2026-12-12 01:37 IST: Book 3 ch18: Counting (2,950 words). Proofread against BEAT_MAP_11_20, CANON_LOCK and ch5/ch17: two chalked Ribs kept from Vask, Haskell's warning hon
 - `ed9dd948` 2026-12-12 01:25 IST: Book 3 ch15: pole line fixed ("carried it since the collapse", not "two years"); evidence Book 1 ch29 splints and ch39 pole after the infirmary fortni
-- `8de37ad4` 2026-12-12 01:24 IST: Book 3 LEDGER: restore dropped 3c entry in row 2 (slip in previous commit)
