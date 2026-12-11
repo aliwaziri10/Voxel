@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b8fa6704` (2026-12-11 08:08 IST).
+Built from commit `5cbdc736` (2026-12-11 08:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `5cbdc736` 2026-12-11 08:08 IST: Book 2 ch38: "the fourteenth" -> seventy-fifth day; Ferrow is the Examiner, not "the auditor" (auditor = Emrys)
 - `b8fa6704` 2026-12-11 08:08 IST: Book 2 ch33: cord is wrist-thick (matches ch31); add the House net slung under the beam for the contest (first net, none in practice)
 - `662b017e` 2026-12-11 08:07 IST: Book 2 ch25: Fitch's Loam Band is grey, not brown (matches ch8)
 - `2af9e3b0` 2026-12-11 08:06 IST: Book 2 ch23: primer corner was already gone on the second day (matches ch6)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `301f5bd0` 2026-12-10 20:58 IST: Book 2 HANDOFF: revise check stamp, open items B and D, next steps for the other profile
 - `6142171f` 2026-12-10 20:56 IST: Book 2 HANDOFF: stamp second continuity batch and live verification
 - `3f36a0a3` 2026-12-10 20:52 IST: Book 2 ch20: brass loaf stays on its dais in the Hall (matches ch4 and ch38)
-- `f9617d9f` 2026-12-10 20:52 IST: Book 2 ch35: scrape origin matches ch7 (Lucan's heel, fifth night of term)
