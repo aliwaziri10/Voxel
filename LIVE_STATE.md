@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2af9e3b0` (2026-12-11 08:06 IST).
+Built from commit `662b017e` (2026-12-11 08:07 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:06 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:07 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `662b017e` 2026-12-11 08:07 IST: Book 2 ch25: Fitch's Loam Band is grey, not brown (matches ch8)
 - `2af9e3b0` 2026-12-11 08:06 IST: Book 2 ch23: primer corner was already gone on the second day (matches ch6)
 - `cda9f1d5` 2026-12-11 08:06 IST: Book 2 ch10: eleventh day (pin came out on day 10); merge doubled Linnea dialogue tag
 - `43a492a2` 2026-12-11 08:05 IST: Book 2 ch9: Wyn's Slate friend is an upper-year (a second-year would wear Loam)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3f36a0a3` 2026-12-10 20:52 IST: Book 2 ch20: brass loaf stays on its dais in the Hall (matches ch4 and ch38)
 - `f9617d9f` 2026-12-10 20:52 IST: Book 2 ch35: scrape origin matches ch7 (Lucan's heel, fifth night of term)
 - `dd2fa3a0` 2026-12-10 20:51 IST: Book 2 ch31: scrape origin matches ch7; rope length twenty paces (Emrys is mid-beam, not forty out)
-- `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
