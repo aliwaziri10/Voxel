@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7cf6a293` (2026-12-12 01:46 IST).
+Built from commit `66a48cb6` (2026-12-12 01:46 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `66a48cb6` 2026-12-12 01:46 IST: Book 1 ch40: American spelling (neighbour -> neighbor)
 - `7cf6a293` 2026-12-12 01:46 IST: Book 1 ch38: American spelling (favour -> favor)
 - `a8639efb` 2026-12-12 01:46 IST: Book 1 ch14: American spelling (colour -> color)
 - `fd53f6fc` 2026-12-12 01:45 IST: Book 1 ch12: replace "at the second bell" (bell as hour) with "at noon"
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8de37ad4` 2026-12-12 01:24 IST: Book 3 LEDGER: restore dropped 3c entry in row 2 (slip in previous commit)
 - `00b68811` 2026-12-12 01:24 IST: Book 3 LEDGER: rows 13 to 17 from live chapter text, belt note updated (Linnea Clay since ch15)
 - `70689e69` 2026-12-11 18:31 IST: Book 3 ch17: The Shelf
-- `9ee42eff` 2026-12-11 18:29 IST: Book 3 ch16: Down the Stair
