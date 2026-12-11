@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `cda9f1d5` (2026-12-11 08:06 IST).
+Built from commit `2af9e3b0` (2026-12-11 08:06 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,6 +32,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `2af9e3b0` 2026-12-11 08:06 IST: Book 2 ch23: primer corner was already gone on the second day (matches ch6)
 - `cda9f1d5` 2026-12-11 08:06 IST: Book 2 ch10: eleventh day (pin came out on day 10); merge doubled Linnea dialogue tag
 - `43a492a2` 2026-12-11 08:05 IST: Book 2 ch9: Wyn's Slate friend is an upper-year (a second-year would wear Loam)
 - `97e2d410` 2026-12-11 08:05 IST: Book 2 ch8: fix broken dialogue punctuation ("a better test." Her knee cracked)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f9617d9f` 2026-12-10 20:52 IST: Book 2 ch35: scrape origin matches ch7 (Lucan's heel, fifth night of term)
 - `dd2fa3a0` 2026-12-10 20:51 IST: Book 2 ch31: scrape origin matches ch7; rope length twenty paces (Emrys is mid-beam, not forty out)
 - `24dbb8f3` 2026-12-10 20:51 IST: Book 2 ch30: scrape comes from Lucan's slip on the fifth night of term (matches ch7 and ch22)
-- `d2e48474` 2026-12-10 20:50 IST: Book 2 ch7: Lucan's heel leaves the bright scrape at the middle (origin of the scrape in ch22, 30, 31, 35)
