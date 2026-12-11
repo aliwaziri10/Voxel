@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `07c16450` (2026-12-11 08:24 IST).
+Built from commit `a5a9d5d4` (2026-12-11 08:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a5a9d5d4` 2026-12-11 08:24 IST: Book 3 BEAT_MAP.md chapters 1 to 10 (working plan, Zia delegated)
 - `07c16450` 2026-12-11 08:24 IST: Book 3 (The Thin Place): CANON_LOCK.md, names audited, mechanics and DELEGATED decisions
 - `d8ebc4ea` 2026-12-11 08:10 IST: Book 2 ch40: "The days since the beam" (only ten days); lowercase east gate (matches ch38, 39)
 - `d2398cfc` 2026-12-11 08:09 IST: Book 2 ch39: Clay Stone is on Terrace Two; trim Linnea's R1 speech so the page and sheets carry the proof (canon lock: never from a character explaini
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `70ee6b8f` 2026-12-11 08:02 IST: Book 2 ch28: Lowell's hand cramped (matches ch6); no Band for Emrys; yard weight is a twin of the true loaf; Lucan's walk = every dusk with a full gra
 - `18fc6248` 2026-12-11 08:00 IST: Book 2 ch27: Cindra says she did the fourth stone with the needle (matches ch1: only the fourth has a mark)
 - `46f65725` 2026-12-11 07:59 IST: Book 2 ch14: fix Lucan continuity (ledge draws back when he lets go of the beam to haul; no hand still on the iron after skinning palms); American spe
-- `ead57758` 2026-12-11 07:59 IST: Book 2 ch12: fix cuff-test continuity (Em's hand on them once, Linnea turned away, per ch9); American spelling (color)
