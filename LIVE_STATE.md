@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `deb9e52f` (2026-12-12 01:44 IST).
+Built from commit `0902bd35` (2026-12-12 01:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:44 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:45 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-11 18:15 IST | ok |
 | `novels/the-unsinking-book-3` | 20 | 20 | 2026-12-12 01:43 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0902bd35` 2026-12-12 01:45 IST: Book 1 ch10: replace "after the eighth bell" (bell as hour, two places) with "after lamp-lighting"
 - `deb9e52f` 2026-12-12 01:44 IST: Book 1 ch9: replace "past the eighth bell" and "after the eighth bell" (bells as hours) with lamp-lighting
 - `6508c8ee` 2026-12-12 01:44 IST: Book 1 ch7: replace "the first bell rang from the Winding House" (bell as hour) with "the House bell rang"
 - `b0ea4027` 2026-12-12 01:43 IST: Book 1 ch6: replace bell-as-hour ("second bell") with "sunup" per series style rule
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `bda2e9ad` 2026-12-11 18:18 IST: Book 3 HANDOFF: status checked against live folder (chapters 1 to 15), missing ledger rows and beat map 31 to 40 noted, chapter 15 facts
 - `d6c4ff9b` 2026-12-11 18:16 IST: START_HERE: add Rule 0e (status only from live repo, never from handoffs, ledgers or memory; match every fix everywhere)
 - `d82a622e` 2026-12-11 18:15 IST: Book 2 HANDOFF: second reads recorded as done per Zia; add cascade-check rule for every fix
-- `e7b95ae8` 2026-12-11 18:08 IST: Book 2 HANDOFF: correct stale status (ledger merged and complete, END_STATE.md added, second-read notes)
