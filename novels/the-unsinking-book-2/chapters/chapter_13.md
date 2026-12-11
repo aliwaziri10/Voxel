@@ -124,4 +124,4 @@ He did it with one neat line, as a clerk strikes an error, and wrote a second fi
 
 A load entered lighter than its tally is a short load, and a short load is a thief.
 
-Cindra was coiling her rope with her back to the table. She had not seen. The storekeeper did not look at me. He looked at his book, and he held his ten fingers perfectly still, and the second figure dried.
+Cindra was coiling her rope with her back to the table. She had not seen. The storekeeper kept his eyes on his book, and he held his ten fingers perfectly still, and the second figure dried.
