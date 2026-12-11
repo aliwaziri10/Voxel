@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `ec1c71b9` (2026-12-11 16:52 IST).
+Built from commit `67dcc46e` (2026-12-11 16:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `67dcc46e` 2026-12-11 16:53 IST: Book 3 ledger: rows 9 to 12
 - `ec1c71b9` 2026-12-11 16:52 IST: Book 3 ch11: fix breath sentence, remove stray hedge
 - `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
 - `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `667be017` 2026-12-11 09:24 IST: The Thin Place: ledger row for chapter 6
 - `18a3f044` 2026-12-11 09:24 IST: The Thin Place: write chapter 6, The Witness Problem (2,563 words, scan clean)
 - `c7b1ef47` 2026-12-11 09:12 IST: Book 3: HANDOFF and LEDGER for chapters 1 to 5
-- `0022efee` 2026-12-11 09:11 IST: Book 3 ch4 Draft on the Lip, ch5 The Man Who Lost a Step; grey spelling in ch1-3
