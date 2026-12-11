@@ -22,7 +22,7 @@ I had not heard Lowell stand. He was at my elbow, tall and tired, with a sheaf o
 
 "Yes, Master Lowell."
 
-"Take it off, please. The Shale does not like to be leaned on." He did not look at me. He looked at the floor under the bench, where there was now a clean pale patch the size of a loaf and nothing else. He looked for a long time, with his jaw shut and his eyes very steady, the way a man looks at a letter he has not decided to open. "That slab has been in this room since before I had a beard," he said at last. "A corner of it is forever coming off. I never notice. I should be glad if nobody carried the dust out on his coat."
+"Take it off, please. The Shale does not like to be leaned on." His eyes went to the floor under the bench, where there was now a clean pale patch the size of a loaf and nothing else. He looked for a long time, with his jaw shut and his eyes very steady, the way a man looks at a letter he has not decided to open. "That slab has been in this room since before I had a beard," he said at last. "A corner of it is forever coming off. I never notice. I should be glad if nobody carried the dust out on his coat."
 
 "No, Master Lowell."
 
@@ -126,6 +126,6 @@ Fitch said, very gently, "You have not cheated."
 
 The latch fell behind her. Wyn went after her, with the satchel, and a bun held out like a lantern.
 
-Linnea took the sheet off the board and folded it in four and put it in the ledger. She did not look at me. She looked at the oat scale, hanging quiet on its hook with the notch shining under the lamp, and then at the tin pan, and the window, and the dark mass of the wheel house against the sky.
+Linnea took the sheet off the board and folded it in four and put it in the ledger. Her eyes went to the oat scale, hanging quiet on its hook with the notch shining under the lamp, and then to the tin pan, and the window, and the dark mass of the wheel house against the sky.
 
 "He did not take the scale to stop us counting," she said. "He took it because he had finished."
