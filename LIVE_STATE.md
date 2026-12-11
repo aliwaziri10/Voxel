@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `eb35f33e` (2026-12-11 17:40 IST).
+Built from commit `76e66686` (2026-12-11 17:56 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `76e66686` 2026-12-11 17:56 IST: Book 2 end-of-book state note (replaces the stale top sections of LEDGER.md for planning)
+- `9493691f` 2026-12-11 17:50 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `eb35f33e` 2026-12-11 17:40 IST: Book 2 ledger helper: rows and entries for chapters 18, 21, 22, 26 to 28, 32 to 38 (from live reads)
 - `6d3587b6` 2026-12-11 17:06 IST: Book 3 ch15: Held
 - `1cbe5b39` 2026-12-11 16:58 IST: Book 3 ch14: The Set Time (scanned, checked against canon and beat map)
@@ -46,5 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c8ac5962` 2026-12-11 16:51 IST: Book 3 ch12: Clay Town
 - `74847c0a` 2026-12-11 16:50 IST: Book 3 ch11: The Cart Ramp
 - `e047c87f` 2026-12-11 16:48 IST: Book 3 ch10: Loam Town Lamps
-- `9508a98c` 2026-12-11 16:48 IST: Book 2 chapter 40: fix age slip (name known since the spring, not since fourteen)
-- `e3c00023` 2026-12-11 16:47 IST: Book 3 ch9: The Cage (checked against canon and beat map; two small edits)
