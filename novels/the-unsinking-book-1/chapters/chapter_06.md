@@ -10,7 +10,7 @@ Some of them were doing more than stretching. A Clay Delver by the water trough 
 
 I took the sack. The weight went through my arms and into my knees and kept going. It was not half of anything. If it was half a proving sack, then the Winding House had been lying to candidates for years.
 
-I had hauled the dawn route with Cindra, as arranged, and come in at the second bell with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They will watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
+I had hauled the dawn route with Cindra, as arranged, and come in at sunup with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They will watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
 
 When I came through the yard arch, a thirteen-year-old with a sunburned nose nudged the boy beside him and whispered, quite audibly, "That's him. Three times." The other boy whispered back, "Does he know?" and I thought, it is hard to know how to answer that.
 
