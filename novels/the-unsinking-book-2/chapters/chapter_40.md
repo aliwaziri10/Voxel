@@ -30,9 +30,9 @@ She stopped. She stood at the far end of the long room, under the high window, w
 
 Fitch put the bun in his mouth whole, which is how he weeps.
 
-It was the eighty-first day of autumn, and the yard was full of carts. They stood nose to tail down the lip road with their shafts up, houses' carts, with houses' names on the boards and houses' men on the box, and the whole of Highmarch had come to the East Gate to see its sons and daughters go home for the dark of the year. Boys in new coats with trunks. Girls with ink on their cuffs and ribbons already coming loose. Parents in the good hats they keep for being proud in. Somebody's mother was crying on somebody's shoulder, and somebody's father was telling the whole yard what he thought of the ranking.
+It was the eighty-first day of autumn, and the yard was full of carts. They stood nose to tail down the lip road with their shafts up, houses' carts, with houses' names on the boards and houses' men on the box, and the whole of Highmarch had come to the east gate to see its sons and daughters go home for the dark of the year. Boys in new coats with trunks. Girls with ink on their cuffs and ribbons already coming loose. Parents in the good hats they keep for being proud in. Somebody's mother was crying on somebody's shoulder, and somebody's father was telling the whole yard what he thought of the ranking.
 
-I stood at the rail of the open shaft with my hands on the cold iron and watched them go. Nobody looked at me. That was new. The weeks since the beam had been one long look, a hundred faces turning together like sunflowers, and it had worn off in a day, the way a trick wears off when the people have seen it twice. They had decided, I think, that if they did not name what they had seen then it had not been so. It was the kindest thing they could have done. It had cost them nothing, and it would last until the first of them had a bad dream.
+I stood at the rail of the open shaft with my hands on the cold iron and watched them go. Nobody looked at me. That was new. The days since the beam had been one long look, a hundred faces turning together like sunflowers, and it had worn off in a day, the way a trick wears off when the people have seen it twice. They had decided, I think, that if they did not name what they had seen then it had not been so. It was the kindest thing they could have done. It had cost them nothing, and it would last until the first of them had a bad dream.
 
 The beam was gone from the shaft. They had taken the broken leaves down on the second day with ropes and a great deal of shouting, and the two stanchions stood either side of the grey like gateposts with no gate. The air still came up. It always would.
 
@@ -140,7 +140,7 @@ A shadow fell across the notice from behind my shoulder, and I did not need to t
 
 "Master Thale." Ferrow's voice was as warm as a stove. He stood at my elbow in his clean grey coat with the book shut under his arm and his gloves on, and he did not look at the paper. He looked at me, and at the pole, and at Fitch, and the bun. "A good term. A very full one. I should say that none of us will forget it." His smile arrived. "I look forward to the spring. I find it is such a very long way down, and I should be sorry to go it alone."
 
-He bowed. He went away across the yard toward the East Gate, slow and unhurried, and the carts opened for him as water opens round a stone.
+He bowed. He went away across the yard toward the east gate, slow and unhurried, and the carts opened for him as water opens round a stone.
 
 I turned back to the notice. I do not know why. I think I wanted to read it a third time, in case it had learned to say a kinder thing. It said what it had said. The party, the Terrace, the names, the grey ink.
 
