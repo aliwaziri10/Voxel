@@ -54,7 +54,7 @@ Nobody heard me. Sorrel's face turned toward me, and I saw that she had seen the
 
 It came up the road.
 
-I have said before that I have never heard anything like the Well's breath, and I was wrong, because I had never seen one. I saw it now. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a hand along a table, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
+I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a hand along a table, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
 
 It did not tip. It slid. The mule was gone from the shafts, and the long cart rolled backward under the push of the wind with its wheels screaming on the stone, and the child on the tailboard went with it, still sitting, still holding her bundle, with her mouth wide open and no sound coming out.
 
@@ -116,7 +116,7 @@ The carter arrived, very out of breath, with the mule behind him and his face th
 
 "I paid her a loaf last week. I thought it was a fine joke." He put his hand over his mouth. "I will pay her a loaf every day of my life."
 
-Sorrel had come down off the wall. She stood a little way off with her fists in her coat, staring at him, and she looked embarrassed and furious, as though somebody had caught her with something stolen.
+Sorrel had come down off the wall. She stood a little way off with her fists in her coat, staring at him, and she looked embarrassed and furious, as though somebody had caught her with a stolen pie.
 
 "A loaf is enough," she said. "I will take two."
 
