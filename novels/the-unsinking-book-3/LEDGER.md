@@ -9,5 +9,6 @@
 | 5 | March 10 | Cage platform | 2, light (Lightness on the hauler, up to own weight) | none used | 0 | |
 | 6 | March 13 | Winding House long room and Stores | 2, none, none | none used | 0 | none (TRUE stamp planted, not a ledger clue) |
 | 7 | March 16 | Rim lip road, dawn training | 2, none, none (cold begun in the wrists, stopped by Cindra's word) | none used | 0 | none |
+| 8 | March 18, evening | Winding House gear shed | 2, none, none | none used | 0 | none (rope with no Stores tag, tied by Vey's hitch; TRUE-stamped false coin to Sorrel; Lucan's note) |
 
 Belt: five river stones plus the sewn pale stone; two marks. No Band. No Letting Go yet. Linnea: Loam, left knee weak, carries pole (never leans on it); has decided to take the Clay Rite with Ferrow as Witness; in training (ch7) holds past the second ring and falls before the third, three tries, left boot must not brace on the block's footing. Fitch: Clay.
