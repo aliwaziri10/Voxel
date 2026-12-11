@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d6c4ff9b` (2026-12-11 18:16 IST).
+Built from commit `bda2e9ad` (2026-12-11 18:18 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-11 18:15 IST | ok |
-| `novels/the-unsinking-book-3` | 15 | 15 | 2026-12-11 17:06 IST | 2026-12-11 16:53 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 15 | 15 | 2026-12-11 17:06 IST | 2026-12-11 18:18 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `bda2e9ad` 2026-12-11 18:18 IST: Book 3 HANDOFF: status checked against live folder (chapters 1 to 15), missing ledger rows and beat map 31 to 40 noted, chapter 15 facts
 - `d6c4ff9b` 2026-12-11 18:16 IST: START_HERE: add Rule 0e (status only from live repo, never from handoffs, ledgers or memory; match every fix everywhere)
 - `d82a622e` 2026-12-11 18:15 IST: Book 2 HANDOFF: second reads recorded as done per Zia; add cascade-check rule for every fix
 - `e7b95ae8` 2026-12-11 18:08 IST: Book 2 HANDOFF: correct stale status (ledger merged and complete, END_STATE.md added, second-read notes)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `67dcc46e` 2026-12-11 16:53 IST: Book 3 ledger: rows 9 to 12
 - `ec1c71b9` 2026-12-11 16:52 IST: Book 3 ch11: fix breath sentence, remove stray hedge
 - `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
-- `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
