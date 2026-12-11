@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `67dcc46e` (2026-12-11 16:53 IST).
+Built from commit `97c897c5` (2026-12-11 16:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 12 | 12 | 2026-12-11 16:52 IST | 2026-12-11 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 12 | 12 | 2026-12-11 16:52 IST | 2026-12-11 16:53 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `97c897c5` 2026-12-11 16:53 IST: Book 3 HANDOFF: status after chapter 12, facts added by chapters 8 to 12
 - `67dcc46e` 2026-12-11 16:53 IST: Book 3 ledger: rows 9 to 12
 - `ec1c71b9` 2026-12-11 16:52 IST: Book 3 ch11: fix breath sentence, remove stray hedge
 - `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fab1b877` 2026-12-11 09:24 IST: The Thin Place: handoff update, chapter 6 written and stamped
 - `667be017` 2026-12-11 09:24 IST: The Thin Place: ledger row for chapter 6
 - `18a3f044` 2026-12-11 09:24 IST: The Thin Place: write chapter 6, The Witness Problem (2,563 words, scan clean)
-- `c7b1ef47` 2026-12-11 09:12 IST: Book 3: HANDOFF and LEDGER for chapters 1 to 5
