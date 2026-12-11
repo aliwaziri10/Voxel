@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `adf31107` (2026-12-11 09:09 IST).
+Built from commit `f1250479` (2026-12-11 09:10 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:10 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 2 | 2 | 2026-12-11 09:09 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-book-3` | 3 | 3 | 2026-12-11 09:10 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f1250479` 2026-12-11 09:10 IST: Book 3 ch3: Page Twelve
 - `adf31107` 2026-12-11 09:09 IST: Book 3 ch2: The Barometer
 - `ef9465d2` 2026-12-11 09:08 IST: Book 3 ch1: The Hail Girl
 - `157ff707` 2026-12-11 08:27 IST: Book 3 BEAT_MAP_21_30.md chapters 21 to 30 (Shale town, the Master, the climb begins)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2af9e3b0` 2026-12-11 08:06 IST: Book 2 ch23: primer corner was already gone on the second day (matches ch6)
 - `cda9f1d5` 2026-12-11 08:06 IST: Book 2 ch10: eleventh day (pin came out on day 10); merge doubled Linnea dialogue tag
 - `43a492a2` 2026-12-11 08:05 IST: Book 2 ch9: Wyn's Slate friend is an upper-year (a second-year would wear Loam)
-- `97e2d410` 2026-12-11 08:05 IST: Book 2 ch8: fix broken dialogue punctuation ("a better test." Her knee cracked)
