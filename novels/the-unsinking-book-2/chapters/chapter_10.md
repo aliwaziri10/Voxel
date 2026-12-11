@@ -6,9 +6,7 @@ I was carrying the pin in my fist, wrapped in a leaf from Linnea's ledger, and b
 
 "Your column is bleeding me."
 
-"Give it here." She stopped by the arch, tore another leaf, and wrapped the thing three times, tight, while I sucked my thumb. It was a very small cut. I had not felt it happen, which was the part I did not care for. "Do not squeeze it. It is a pin. It has no business being able to do that."
-
-"It cuts because it was made to," said Linnea. She tied the end of the paper with a thread from her sleeve, and pulled the knot harder than a knot needs. "I weighed with that scale on the ninth. I knew it was wrong, and I stood there asking about hooks and pans, and the last thing I looked at properly was the smallest."
+"Give it here." She stopped by the arch, tore another leaf, and wrapped the thing three times, tight, while I sucked my thumb. It was a very small cut. I had not felt it happen, which was the part I did not care for. "Do not squeeze it. It is a pin. It has no business being able to do that. It cuts because it was made to." She tied the end of the paper with a thread from her sleeve, and pulled the knot harder than a knot needs. "I weighed with that scale on the ninth. I knew it was wrong, and I stood there asking about hooks and pans, and the last thing I looked at properly was the smallest."
 
 "You looked at it before anyone else did."
 
@@ -18,7 +16,7 @@ I was carrying the pin in my fist, wrapped in a leaf from Linnea's ledger, and b
 
 She considered this with real attention, as if it might be a thing she ought to have tried. "No," she said. "That was almost sensible, Em. Do not let it go to your head."
 
-It was the twelfth day of autumn. We had waited a day, because Linnea said that a person who runs to a headmaster with a thing in her hand has not yet thought about it, and she had spent the day thinking. The scale hung in the shed with a bent nail where its pin should be and a rag over the whole of it. Anselm had said we might borrow the pin until noon. He had not said what would happen after noon, and neither of us had asked.
+It was the eleventh day of autumn. We had waited a day, because Linnea said that a person who runs to a headmaster with a thing in her hand has not yet thought about it, and she had spent the day thinking. The scale hung in the shed with a bent nail where its pin should be and a rag over the whole of it. Anselm had said we might borrow the pin until noon. He had not said what would happen after noon, and neither of us had asked.
 
 I signed the House Book first, since it was owed. Lowell held out the pen without looking up, as he did every morning, and I wrote my name under yesterday's, and he drew the Book back toward him. Then he saw that I had not gone, and that Linnea was in the doorway on her pole.
 
