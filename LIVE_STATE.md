@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c8ac5962` (2026-12-11 16:51 IST).
+Built from commit `e0ab80b3` (2026-12-11 16:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
 - `c8ac5962` 2026-12-11 16:51 IST: Book 3 ch12: Clay Town
 - `74847c0a` 2026-12-11 16:50 IST: Book 3 ch11: The Cart Ramp
 - `e047c87f` 2026-12-11 16:48 IST: Book 3 ch10: Loam Town Lamps
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0022efee` 2026-12-11 09:11 IST: Book 3 ch4 Draft on the Lip, ch5 The Man Who Lost a Step; grey spelling in ch1-3
 - `f1250479` 2026-12-11 09:10 IST: Book 3 ch3: Page Twelve
 - `adf31107` 2026-12-11 09:09 IST: Book 3 ch2: The Barometer
-- `ef9465d2` 2026-12-11 09:08 IST: Book 3 ch1: The Hail Girl
