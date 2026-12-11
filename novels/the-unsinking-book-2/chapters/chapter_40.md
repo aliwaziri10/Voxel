@@ -96,7 +96,7 @@ THALE, E. AUDITOR.
 
 PENNYWHISTLE, F. DELVER (CLAY). WITNESS.
 
-And beside the Auditor, in a small neat hand, in grey ink, a name I had known since I was fourteen.
+And beside the Auditor, in a small neat hand, in grey ink, a name I had known since the spring.
 
 FERROW, H. EXAMINER.
 
