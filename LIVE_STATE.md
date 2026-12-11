@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d2398cfc` (2026-12-11 08:09 IST).
+Built from commit `d8ebc4ea` (2026-12-11 08:10 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,13 +25,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:09 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:10 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d8ebc4ea` 2026-12-11 08:10 IST: Book 2 ch40: "The days since the beam" (only ten days); lowercase east gate (matches ch38, 39)
 - `d2398cfc` 2026-12-11 08:09 IST: Book 2 ch39: Clay Stone is on Terrace Two; trim Linnea's R1 speech so the page and sheets carry the proof (canon lock: never from a character explaini
 - `5cbdc736` 2026-12-11 08:08 IST: Book 2 ch38: "the fourteenth" -> seventy-fifth day; Ferrow is the Examiner, not "the auditor" (auditor = Emrys)
 - `b8fa6704` 2026-12-11 08:08 IST: Book 2 ch33: cord is wrist-thick (matches ch31); add the House net slung under the beam for the contest (first net, none in practice)
@@ -46,4 +47,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `46f65725` 2026-12-11 07:59 IST: Book 2 ch14: fix Lucan continuity (ledge draws back when he lets go of the beam to haul; no hand still on the iron after skinning palms); American spe
 - `ead57758` 2026-12-11 07:59 IST: Book 2 ch12: fix cuff-test continuity (Em's hand on them once, Linnea turned away, per ch9); American spelling (color)
 - `301f5bd0` 2026-12-10 20:58 IST: Book 2 HANDOFF: revise check stamp, open items B and D, next steps for the other profile
-- `6142171f` 2026-12-10 20:56 IST: Book 2 HANDOFF: stamp second continuity batch and live verification
