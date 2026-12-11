@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a5a9d5d4` (2026-12-11 08:24 IST).
+Built from commit `2927eae7` (2026-12-11 08:25 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `2927eae7` 2026-12-11 08:25 IST: Book 3 BEAT_MAP_11_20.md chapters 11 to 20 (Clay Rite, Shale town, midpoint)
 - `a5a9d5d4` 2026-12-11 08:24 IST: Book 3 BEAT_MAP.md chapters 1 to 10 (working plan, Zia delegated)
 - `07c16450` 2026-12-11 08:24 IST: Book 3 (The Thin Place): CANON_LOCK.md, names audited, mechanics and DELEGATED decisions
 - `d8ebc4ea` 2026-12-11 08:10 IST: Book 2 ch40: "The days since the beam" (only ten days); lowercase east gate (matches ch38, 39)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0efe8ae5` 2026-12-11 08:02 IST: Book 2 ch1: yard weight is a copy of the House weight (true loaf stays in the Hall, per ch4, 20, 28, 38); American spelling (favor)
 - `70ee6b8f` 2026-12-11 08:02 IST: Book 2 ch28: Lowell's hand cramped (matches ch6); no Band for Emrys; yard weight is a twin of the true loaf; Lucan's walk = every dusk with a full gra
 - `18fc6248` 2026-12-11 08:00 IST: Book 2 ch27: Cindra says she did the fourth stone with the needle (matches ch1: only the fourth has a mark)
-- `46f65725` 2026-12-11 07:59 IST: Book 2 ch14: fix Lucan continuity (ledge draws back when he lets go of the beam to haul; no hand still on the iron after skinning palms); American spe
