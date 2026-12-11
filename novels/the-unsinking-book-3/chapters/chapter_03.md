@@ -54,7 +54,7 @@ Dross counted slates, and it seemed that he had counted a great deal else beside
 
 "Then she will be of the utmost use out of doors," said Lowell. "The Third Terrace has a long stair."
 
-He said it in the mildest voice, and Ferrow looked at him, and for the space of a few breaths neither man moved. I did not understand what had passed between them. I only saw that Ferrow's gloved thumb, which had been rubbing the spine of the small gray book, had stopped.
+He said it in the mildest voice, and Ferrow looked at him, and for the space of a few breaths neither man moved. I did not understand what had passed between them. I only saw that Ferrow's gloved thumb, which had been rubbing the spine of the small grey book, had stopped.
 
 "An auditor names," said Lowell. "A headmaster only writes. Master Thale? You have a clerk to name and a Hand. I should be obliged if you would do it before the ink thickens."
 
@@ -108,7 +108,7 @@ She came out from behind me to watch her own name arrive. She followed the pen a
 
 "May I?" said Ferrow.
 
-He did not wait to be told. He leaned across the desk with his own pen, the gray ink one, and drew the notice toward him by a corner. "The Examiner is also permitted his attendants. Page twelve, the third article, if Miss Drummond cares to check me. I should be sorry to go all that way with nobody to carry my chair." The pen scratched. He blew on the page and turned it round.
+He did not wait to be told. He leaned across the desk with his own pen, the grey ink one, and drew the notice toward him by a corner. "The Examiner is also permitted his attendants. Page twelve, the third article, if Miss Drummond cares to check me. I should be sorry to go all that way with nobody to carry my chair." The pen scratched. He blew on the page and turned it round.
 
 DROSS. BRINDLE. ATTENDANTS OF THE EXAMINER.
 

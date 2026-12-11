@@ -72,7 +72,7 @@ I had no Terrace, no Band and no Gift, and I had once spent a whole autumn being
 
 "Who cannot?"
 
-"Him. The gray one." She dropped her voice, though there was only the barrow to hear. "He counts people. The haulers said. If he takes you to be counted you go in a house with a number on the door, and you get a number, and they do not do your number till they have done all the numbers before it. And there is always more numbers." Her chin shook once and she clamped it. "I would be the last one."
+"Him. The grey one." She dropped her voice, though there was only the barrow to hear. "He counts people. The haulers said. If he takes you to be counted you go in a house with a number on the door, and you get a number, and they do not do your number till they have done all the numbers before it. And there is always more numbers." Her chin shook once and she clamped it. "I would be the last one."
 
 I did not know whether any of that was true. I knew that Ferrow was patient, that he wrote things down, and that the things he wrote down had a way of coming to find a person later. I knew that he had written about her for what seemed a very long time.
 
@@ -86,7 +86,7 @@ I did not know whether any of that was true. I knew that Ferrow was patient, tha
 
 The door banged.
 
-She was behind the sacks before I had turned my head. It was only Anselm Brannoch, about seventy years old, wide in the shoulder and gray all over, with his broom upright in his fist. He had been a Basalt Delver once and could make stone run like gravy. These days he swept. He stood in the doorway and looked at the oats on the floor, and then at the open sack, and then for rather a long time at me.
+She was behind the sacks before I had turned my head. It was only Anselm Brannoch, about seventy years old, wide in the shoulder and grey all over, with his broom upright in his fist. He had been a Basalt Delver once and could make stone run like gravy. These days he swept. He stood in the doorway and looked at the oats on the floor, and then at the open sack, and then for rather a long time at me.
 
 "Mice," he said.
 
