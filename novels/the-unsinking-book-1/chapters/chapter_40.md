@@ -20,7 +20,7 @@ Anselm went in front. He had put on the old brown coat that he kept at the back 
 
 We met the watch at the second bend.
 
-A lantern came down the ridge road toward us, swinging, with a slow uneven step under it. Fitch shut the slit of ours so fast that he burned his thumb on the shutter and said a word into his coat. Anselm did not stop. He walked on at the same pace and held up one hand, as a man holds a hand to a neighbour across a street.
+A lantern came down the ridge road toward us, swinging, with a slow uneven step under it. Fitch shut the slit of ours so fast that he burned his thumb on the shutter and said a word into his coat. Anselm did not stop. He walked on at the same pace and held up one hand, as a man holds a hand to a neighbor across a street.
 
 "Evening, Master," said the old man of the lamp watch, the one who owed Cindra for a winter. He lifted his lantern and looked at us one by one: Anselm, the large coat that was Fitch with a pole sticking out of it, the boy beside them with his hands in his sleeves. He looked at the pole for a good while. "Cold for the season."
 
