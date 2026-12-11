@@ -86,7 +86,7 @@ Lowell shut the House Book. It made the sound of a door in a house where everyon
 
 "The House is satisfied," he said.
 
-"The auditor is satisfied," said Ferrow, "which is the House." He bowed to the beam, and to Lowell, and last and least to me, and went up the twenty-one steps with the small grey book held flat against his coat. Vey gathered his papers and followed with the quick short steps of a man leaving a room before he can be asked to stay.
+"The Examiner is satisfied," said Ferrow, "which is the House." He bowed to the beam, and to Lowell, and last and least to me, and went up the twenty-one steps with the small grey book held flat against his coat. Vey gathered his papers and followed with the quick short steps of a man leaving a room before he can be asked to stay.
 
 I climbed after them with my hand on the wall. The nearer I came to the top, the more I felt the lift of having passed, a bright light feeling that went up my legs like froth up a pail. On the twenty-first step my heels left the stone by a finger, and I put my palm on the old doorpost and said "Post" aloud, in Anselm's flat voice, and the post did not mind. I had passed. I distrusted it at once, as one distrusts a stair that has been too kind. Nothing that goes right in front of that man goes right for nothing. He had counted it, and he had counted it at the same speed he would have counted a failure.
 
@@ -128,6 +128,6 @@ It was not a pause for breath. Linnea does not pause for breath; she breathes wh
 
 Lowell looked at her for a long moment. A thing that was nearly respect got as far as his mouth and was sent back.
 
-"The fourteenth," he said. "At first light the term's weights are sealed at the east gate by the auditor's thumb, and Henrik does not trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I am a poor shutter of books." He closed it now, though, with the flat of his hand, and I have never seen anything shut so reluctantly. "Bring your sheets, Master Drummond. Bring the boy who eats. And do not read it aloud on the stair."
+"The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik does not trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I am a poor shutter of books." He closed it now, though, with the flat of his hand, and I have never seen anything shut so reluctantly. "Bring your sheets, Master Drummond. Bring the boy who eats. And do not read it aloud on the stair."
 
 Linnea took up her ledger and held it against her chest. She did not look at me. She had stopped on the word Stone, and I did not need her to tell me which of her three sheets it belonged to.
