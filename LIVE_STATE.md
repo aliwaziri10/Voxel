@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e7b95ae8` (2026-12-11 18:08 IST).
+Built from commit `d82a622e` (2026-12-11 18:15 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-11 18:08 IST | ok |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 16:48 IST | 2026-12-11 18:15 IST | ok |
 | `novels/the-unsinking-book-3` | 15 | 15 | 2026-12-11 17:06 IST | 2026-12-11 16:53 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d82a622e` 2026-12-11 18:15 IST: Book 2 HANDOFF: second reads recorded as done per Zia; add cascade-check rule for every fix
 - `e7b95ae8` 2026-12-11 18:08 IST: Book 2 HANDOFF: correct stale status (ledger merged and complete, END_STATE.md added, second-read notes)
 - `76e66686` 2026-12-11 17:56 IST: Book 2 end-of-book state note (replaces the stale top sections of LEDGER.md for planning)
 - `9493691f` 2026-12-11 17:50 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a9b0ac96` 2026-12-11 16:52 IST: Book 3 ch10: calendar fix (second dawn), continuity fixes
 - `e0ab80b3` 2026-12-11 16:51 IST: Book 3 ch12: continuity and style fixes (grey, Fitch's Clay timeline, Linnea backstory)
 - `c8ac5962` 2026-12-11 16:51 IST: Book 3 ch12: Clay Town
-- `74847c0a` 2026-12-11 16:50 IST: Book 3 ch11: The Cart Ramp
