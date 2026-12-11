@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `157ff707` (2026-12-11 08:27 IST).
+Built from commit `ef9465d2` (2026-12-11 09:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-08 07:48 IST | 2026-12-08 16:57 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-11 08:10 IST | 2026-12-10 20:58 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 0 | 0 | never | never | no chapters here |
+| `novels/the-unsinking-book-3` | 1 | 1 | 2026-12-11 09:08 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ef9465d2` 2026-12-11 09:08 IST: Book 3 ch1: The Hail Girl
 - `157ff707` 2026-12-11 08:27 IST: Book 3 BEAT_MAP_21_30.md chapters 21 to 30 (Shale town, the Master, the climb begins)
 - `2927eae7` 2026-12-11 08:25 IST: Book 3 BEAT_MAP_11_20.md chapters 11 to 20 (Clay Rite, Shale town, midpoint)
 - `a5a9d5d4` 2026-12-11 08:24 IST: Book 3 BEAT_MAP.md chapters 1 to 10 (working plan, Zia delegated)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `43a492a2` 2026-12-11 08:05 IST: Book 2 ch9: Wyn's Slate friend is an upper-year (a second-year would wear Loam)
 - `97e2d410` 2026-12-11 08:05 IST: Book 2 ch8: fix broken dialogue punctuation ("a better test." Her knee cracked)
 - `0efe8ae5` 2026-12-11 08:02 IST: Book 2 ch1: yard weight is a copy of the House weight (true loaf stays in the Hall, per ch4, 20, 28, 38); American spelling (favor)
-- `70ee6b8f` 2026-12-11 08:02 IST: Book 2 ch28: Lowell's hand cramped (matches ch6); no Band for Emrys; yard weight is a twin of the true loaf; Lucan's walk = every dusk with a full gra
