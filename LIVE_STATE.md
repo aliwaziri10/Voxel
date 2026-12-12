@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `449f7401` (2026-12-12 10:44 IST).
+Built from commit `1bc86c12` (2026-12-12 10:46 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `1bc86c12` 2026-12-12 10:46 IST: The Thin Place: ledger rows 25 to 29 (rows 25 to 28 were missing)
 - `449f7401` 2026-12-12 10:44 IST: Book 3 ch29: Flight One (2,576 words, intensity 4); scan clean; Sorrel calls the first breath, Brindle Stands (three draws, eleven left), Vask's hand 
 - `28e4e1a5` 2026-12-12 10:33 IST: Book 3 ch28: The Plan at the Foot (2,537 words, intensity 3); scan clean; Linnea's order of march, Emrys three flights behind with Sorrel, Ferrow goes
 - `c66041a1` 2026-12-12 09:41 IST: Book 3 BEAT_MAP_31_40.md: chapters 31 to 40 (the Stair, the Letting Go, the Speaker's order); needed before chapter 31
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `77d8f1fd` 2026-12-12 09:21 IST: Book 3 ch24: Brindle is a man (canon): fix she/her/girl to he/his/man in Ferrow's lines; evidence CANON_LOCK Brindle tag and ch16, 17, 20 use he
 - `a638be05` 2026-12-12 06:44 IST: Book 3: add chapter 24, A Walk on the Shelf
 - `763080bb` 2026-12-12 06:43 IST: Book 3: add chapter 23, The Old Wall
-- `cd27b948` 2026-12-12 06:42 IST: Book 3: add chapter 22, The Reckoner
