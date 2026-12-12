@@ -90,7 +90,7 @@ Fitch rose out of the shadows beside him like a hill getting up, one finger to h
 
 Linnea was in the long room with the lamp turned low and the ledger on her knee. She had plainly not been to bed. She looked at me, and at Sorrel, and last at Lucan, and her face did not change in the least.
 
-"Gone four hours and a bit," she said. "Three went out. Four came in. I do not care for the arithmetic of that shape. Where is Brannoch?"
+"Gone four hours and a bit," she said. "Two went out. Three came in. I do not care for the arithmetic of that shape. Where is Brannoch?"
 
 "Sweeping," I said.
 
