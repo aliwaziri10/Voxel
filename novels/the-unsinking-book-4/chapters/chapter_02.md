@@ -14,7 +14,7 @@ The hand's width of dark closed. A latch dropped on the far side of it. The cler
 
 We ran.
 
-I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a grey gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that is five," and for some reason people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said something about his dignity. The brass goose said nothing, but it rode very high.
+I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a grey gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that is five," and people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said a word about his dignity. The brass goose said nothing, but it rode very high.
 
 The Upper Street runs down from the Hall to the shaft gate in one long hill, and I knew it as well as I know my own hand, and I did not recognize it. Carts had stopped where they stood. A woman was shaking a wet sheet out of a window and had forgotten to shake it. At every corner a Granite Warden stood like a post with his palms turned down and his face gone slack and strange, and the cobbles around his boots had a still, heavy look, as if the street had been nailed to the hill.
 
@@ -24,11 +24,11 @@ The Upper Street runs down from the Hall to the shaft gate in one long hill, and
 
 "This week it is today."
 
-I heard the first wall before I saw it. It made a low, patient, grinding sound, like a very large animal turning over in its sleep, and behind us the stone rose out of the street in a smooth grey slab, already knee high and climbing. Two Wardens knelt at its foot with their hands flat on the cobbles. They did not look up as we jumped it. Sorrel took it in one bound. Linnea took it in a kind of furious hop, with her brace ringing off the stone and her mouth set in a thin line that I knew better than to help. I went over third and Fitch came last, with Lowell dangling, and the slab caught his heel on the way up and took the shine off his boot.
+I heard the first wall before I saw it. It made a low, patient, grinding sound, like a very large animal turning over in its sleep, and behind us the first wall rose out of the street in a smooth grey slab, already knee high and climbing. Two Wardens knelt at its foot with their hands flat on the cobbles. They did not look up as we jumped it. Sorrel took it in one bound. Linnea took it in a kind of furious hop, with her brace ringing off the stone and her mouth set in a thin line that I knew better than to help. I went over third and Fitch came last, with Lowell dangling, and the slab caught his heel on the way up and took the shine off his boot.
 
 "That is one," said Dross, in a voice like a boy reciting.
 
-The second wall was at the lamp arch, and it was a good deal higher by the time we got to it. We went over it on top of a baker's cart that some brave man had left standing against it, and Fitch put his foot straight through the bottom of a bread basket and did not stop to apologize. Behind us the first wall was already past the height of a man. The stone had a clean cold smell, like a cellar, and the whole street shuddered every time a new slab came up out of it. I could feel each one in my boots.
+The second wall was at the lamp arch, and it was a good deal higher by the time we got to it. We went over it on top of a baker's cart that a brave man had left standing against it, and Fitch put his foot straight through the bottom of a bread basket and did not stop to apologize. Behind us the first wall was already past the height of a man. The stone had a clean cold smell, like a cellar, and the whole street shuddered every time a new slab came up out of it. I could feel each one in my boots.
 
 "That is two," said Dross. "Do not stop. Do not look back. I was told that nobody should look back."
 
@@ -102,13 +102,13 @@ He got to his feet, dusted down his coat, and went to the gap.
 
 "It did not throw it," said the boy, very small.
 
-"It is the first thing that I will write," said Dross. "You are to go back up the street and stand with the third rank and not speak to anyone. That is an order. That is," he added, with something that on another face might have been a smile, "one true thing and one convenient one. Go."
+"It is the first thing that I will write," said Dross. "You are to go back up the street and stand with the third rank and not speak to anyone. That is an order. That is," he added, with a look that on another face might have been a smile, "one true thing and one convenient one. Go."
 
 I heard the boy's boots go away on the far side. I heard a long sniff. It sat in my stomach like a stone.
 
 "My arm hurts," said Dross, to nobody. Then he turned, brushed his sleeve, and walked with great dignity up to the gate of the Winding House, where a man in a grey coat was standing on the step.
 
-He had been standing there for some time, I think. He had a grey book in one hand and his gloves on, and he was smiling, and the winding wheel stood still on the roof behind his head. I had never in my life been so glad to see a person and so sure that I should not be.
+He had been standing there for a good while, I think. He had a grey book in one hand and his gloves on, and he was smiling, and the winding wheel stood still on the roof behind his head. I had never in my life been so glad to see a person and so sure that I should not be.
 
 "Ah," said Henrik Ferrow. "Master Thale. And all of you. Early. I had not thought the third wall would let you through."
 
