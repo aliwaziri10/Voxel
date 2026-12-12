@@ -10,6 +10,8 @@
 
 **Rule 0e (Zia, 2026-12-11, said many times before): NEVER tell Zia what is done, open, written, pushed or fixed from a HANDOFF, STATUS, LEDGER, a summary or your own memory. Those files go stale the moment the next profile pushes. Every status statement must come from the live repo read in THIS session: `LIVE_STATE.md`, the folder listing, the chapter files themselves, the commit you just made. Treat a HANDOFF or LEDGER as notes about WHY, never as proof of WHAT IS DONE. If a HANDOFF says "open" or "waiting", check the live repo for it first; another profile has probably done it. If something is genuinely open and you can do it, do it now, then report; do not announce a plan. Every fix must also be matched everywhere else the changed fact appears (other chapters, canon files, ledgers, beat maps, Book 1) in the same pass.**
 
+**Rule 0f (Zia, 2026-12-12): NEVER answer in a rush. Before every answer, check each claim against the live files or sources, and label it read, counted or guessed. Never present a guess as a fact. Never give a score, comparison or number you did not measure (no invented ratings against Harry Potter or Percy Jackson). If you noticed a problem while working (for example a wrong name in a chapter), tell Zia in the same reply. If you cannot verify something, say so plainly instead of sounding sure.**
+
 Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by voice (names come out garbled: "Ivy Castle" = Ivy Cassel, "Alif" = Elif, "humanizer pie" = humanizer.py, "Unseen King", "Unsung King" or "unthinking" = The Unsinking).
 
 ## Rules Zia set (2026-10-22)
@@ -32,6 +34,7 @@ Repo: `aliwaziri10/Voxel`. Owner: Zia, browser-only, no terminal, dictates by vo
 7. `GENRE_DECISION.md`, `novels/FROZEN_DO_NOT_EDIT.md` (frozen books are never edited)
 8. Humanizer chain: `humanizer.py`, `test_humanizer.py`, `novels/HUMAN_WRITING.md`, `PROOFREAD_RULES.md`
 9. Third imprint, The Unsinking (progression fantasy, pen name Garrett Ridley): `novels/the-unsinking-series/CANON_GUARD.md` first, then `novels/the-unsinking-series/STATUS.md` and the files it lists. Book 1 is complete; STATUS.md holds the current state and next steps (check it against LIVE_STATE.md and the folders before repeating any of it to Zia).
+10. New books and series: `novels/PACE_AND_VOICE_METHOD.md`.
 
 ## One-time setup: Claude Project with the repo files loaded (browser only)
 Goal: every chat opened inside the Project starts with the key files already loaded, so no session is clueless. DONE by Zia on 2026-10-24: the Project named "Github" now holds the files below and shows about 4 percent of project capacity used (plenty of room to add more). Check the Project's Context box first. If the files are listed, skip to "Keep it fresh". Added 2026-10-25: also tick `REPO_ACCESS_RULE.md` (step 5) and sync, so every chat sees the repo rule.
