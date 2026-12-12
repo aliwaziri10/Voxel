@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8868e7e0` (2026-12-12 09:21 IST).
+Built from commit `7352b2a5` (2026-12-12 09:22 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 24 | 24 | 2026-12-12 09:21 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 24 | 24 | 2026-12-12 09:22 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `7352b2a5` 2026-12-12 09:22 IST: Book 3 ch19: "twelve days" to "thirteen days" (shell carried since March 10, so March 23 is day thirteen)
 - `8868e7e0` 2026-12-12 09:21 IST: Book 3 ch24: finish Brindle fix (man, his apple) in Ferrow's line missed by the previous commit
 - `77d8f1fd` 2026-12-12 09:21 IST: Book 3 ch24: Brindle is a man (canon): fix she/her/girl to he/his/man in Ferrow's lines; evidence CANON_LOCK Brindle tag and ch16, 17, 20 use he
 - `a638be05` 2026-12-12 06:44 IST: Book 3: add chapter 24, A Walk on the Shelf
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a8639efb` 2026-12-12 01:46 IST: Book 1 ch14: American spelling (colour -> color)
 - `fd53f6fc` 2026-12-12 01:45 IST: Book 1 ch12: replace "at the second bell" (bell as hour) with "at noon"
 - `0902bd35` 2026-12-12 01:45 IST: Book 1 ch10: replace "after the eighth bell" (bell as hour, two places) with "after lamp-lighting"
-- `deb9e52f` 2026-12-12 01:44 IST: Book 1 ch9: replace "past the eighth bell" and "after the eighth bell" (bells as hours) with lamp-lighting
