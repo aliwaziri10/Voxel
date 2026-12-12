@@ -58,11 +58,11 @@ That was Sorrel. She was a flight below me and a long way off, and she should no
 
 I looked at Linnea.
 
-I think I have never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the grey light in her eyes. I looked at the ink on her chin that had been there since the autumn and that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
+I think I have never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the grey light in her eyes. I looked at the smudge of ink on her chin that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
 
 "Nine," said Sorrel.
 
-I thought of a hand opening on a beam in the rain, a long time ago, a hand that had belonged to somebody else's idea of me. I thought of a wrist in a rope on a fifth stair, and a boy who weighed only his belt. I thought that all my life I had been taught to hold, and nobody had ever taught me what it was for, and now I knew, and it was this.
+I thought of a hand opening on a beam in the autumn. I thought that all my life I had been taught to hold, and nobody had ever taught me what it was for, and now I knew, and it was this.
 
 "Six," said Sorrel.
 
@@ -78,11 +78,11 @@ I saw her go. I saw her fall past the face of the flight, one long turn in the g
 
 The iron post of the fifth landing took her.
 
-There had been a rail there once, along the turn-side edge, and a long stretch of it had gone before the audit, so that only the stumps stood up out of their sockets like the teeth of a comb. She struck across two of them with her left side. I heard the brace ring on the iron, one flat clear note, and I understood in my belly that it had taken the whole of the blow, that the knee she had hidden for a week had gone into the post and the post had held, and then the grey sleeve of her coat went over the edge of the landing and did not go any farther.
+There had been a rail there once, along the turn-side edge, and a long stretch of it had gone before the audit, so that only the stumps stood up out of their sockets like the teeth of a comb. She struck across two of them with her left side. I heard the brace ring on the iron, one flat clear note, and I understood in my belly that it had taken the whole of the blow, that the bad knee had gone into the post and the post had held, and then the grey sleeve of her coat went over the edge of the landing and did not go any farther.
 
 She lay there.
 
-At the head of the fifth flight a lantern was burning in the middle of the day, and beside it, kneeling, a man in a grey coat had put out one gloved hand and stopped. He did not touch her. He knelt with his hand in the air a finger's breadth above her shoulder, and his face turned up toward me was the colour of ash, and for the first and the last time in all the time I knew him, Henrik Ferrow looked like a man who did not know what to do.
+At the head of the fifth flight a lantern was burning in the middle of the day, and beside it, kneeling, a man in a grey coat had put out one gloved hand and stopped. He did not touch her. He knelt with his hand in the air a finger's breadth above her shoulder, and his face turned up toward me was the color of ash, and for the first and the last time in all the time I knew him, Henrik Ferrow looked like a man who did not know what to do.
 
 I did not breathe. I do not think anyone on that wall breathed.
 
@@ -110,9 +110,9 @@ They had not moved. Garrick Vask knelt in the open hatch with both his palms lai
 
 "I had meant to be quick," said Vask. "I am so very sorry."
 
-I knew what he meant. He had been about to cut. His hands were on the root of the landing, a long arm's length from my chest, and in the next breath he would have begun, as a baker begins on a loaf, with a long steady pressure, and the seam would have run its bright line through the last of the sixth landing's iron.
+I knew what he meant. He had been about to cut. His hands were on the root of the landing, two hands from my ribs, and in the next breath he would have begun, as a baker begins on a loaf, with a long steady pressure, and the seam would have run its bright line through the last of the sixth landing's iron.
 
-It was an arm's length. My ring was a hand's breadth.
+It was two hands. My ring was one.
 
 I did not think. I did a thing I had never done. I reached for the edge of the cold place that I could feel, as one reaches for the rim of a cup, and I pushed.
 
@@ -128,13 +128,13 @@ Vask's palms were laid on the iron, and the iron lay quietly under them, and not
 
 My feet came up off the landing.
 
-It cost me at once. It was not the old cost, the finger's breadth of float that the ache had given me. It was a thin, cold, silvery pull through the soles of my boots and up my legs, a weight going out of my bones a hand at a time, and I felt it as a man feels a coin leave his pocket that he cannot afford. I had spent something. I did not yet know what it would be called. I only knew it was spent, and that I was holding the ring by an act of will, a hand wide and no wider, as steady as a candle in a draught.
+It cost me at once. It was not the old cost, the finger's breadth of float that the ache had given me. It was a thin, cold, silvery pull through the soles of my boots and up my legs, a weight going out of my bones a hand at a time, and I felt it as a man feels a coin leave his pocket that he cannot afford. I had spent something. I did not yet know what it would be called. I only knew it was spent, and that I was holding the ring by an act of will, two hands wide and no wider, as steady as a candle in a draught.
 
 "Em," said Sorrel, from the flight. She had come up the last of the steps on her hands and knees, and she was kneeling in the dust beside my head, with a fist in my belt and her face as white as a plate. "That is thirty. That is the second breath. Hold the rail."
 
 The Well breathed out.
 
-It came up the wall of the Stair, and it was big, bigger than the first, and the whole sixth landing leaned out into the drop, dust pouring off its lip in a long pale stream. The rail stumps sang. Fitch flung himself across Dross. Brindle knelt in the middle of the slab with his hands flat and his eyes shut and the tears running into his collar, and the stone beneath him did not so much as tremble. I lay in the middle of it all with my hands spread and the ring in my fists, and I held it.
+It came up the wall of the Stair, and it was big, bigger than the first, and the whole sixth landing leaned out into the drop, dust pouring off its lip in a long pale stream. The rail stumps sang. Fitch flung himself across Dross. Brindle knelt in the middle of the slab with his hands flat and his eyes shut and the tears running into his collar, and the stone beneath him did not so much as tremble. I lay in the middle of it all with my hands spread and the ring steady about me, and I held it.
 
 It leaned back. The note dropped. The wind sagged out of my coat.
 
