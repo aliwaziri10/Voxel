@@ -44,6 +44,36 @@ The cold came into my fingers. There was not a Gift being used in the room, so n
 
 I had heard it. I had sat on the bench and watched his thumb stop on the handle, and thought what an odd nervous man he was, and gone off to worry about my own affairs. I let go of the chair.
 
+Someone knocked.
+
+It was three knocks, evenly spaced, and after the third a voice said, "That is three." Sorrel had the door open before Lowell could tell her not to.
+
+Dross stood on the step. His right arm was strapped across his chest, and he had a new hat which did not fit him. In his left hand was a folded paper with a grey seal. He looked at none of us. He fixed his eyes on the wall above the desk and recited.
+
+"I am to take the Master of Stores to the Speaker's Office by the morning cage, which goes at the turn of the next glass," said Dross. "I am to take any written order in his possession. I am to take them unless the audit of the House is closed, under the hand of the Headmaster, with the Auditor's column read into it."
+
+Vey made a small noise and held his hat against his stomach.
+
+"Is it closed?" said Dross.
+
+"It is not," said Lowell.
+
+"Then I am obliged to begin." Dross swallowed. "I was told to wait a count of five hundred, as a courtesy. I was not told how quickly to count it." He shut his eyes. "One."
+
+He left a very long space after it.
+
+Fitch moved first. He planted himself in the doorway, filling it from post to post. "You can count in the passage," he said. "There is half a plate out there."
+
+"Two," said Dross from the passage, gratefully.
+
+Lowell was already at the desk. His pen would not take. He shook it, swore under his breath by the Book, and trimmed the nib with hands that were not as quick as they had been. Vey watched the glass on the shelf, where the sand was running. If he went up in that cage with the paper in his pocket, no line in any book of ours would say that he had been ordered. There would be a clerk with inky hands who had stamped thirty-one carts of iron, and nothing else.
+
+"They will say I thought of it," said Vey. "Sir, they will say it was me."
+
+"They may try," said Lowell. "Sit still."
+
+"Forty," said Dross. "Forty-one. I have lost my place. I shall go back to thirty."
+
 Lowell opened the House Book. He turned the pages without hurry, found the place, and shut it again without reading from it.
 
 "Here is what the House will say," said Lowell. "It will say that the Ribs of the Third were cut, that the iron was sold, and that it passed the Stores under the House mark. It will say that Mr. Vey pressed the mark on a written order, unsigned. It will say the order is lodged here." He laid his hand on the goose. "It will not say who wrote it, since we do not know. And it will not say anything about Master Thale."
@@ -64,6 +94,8 @@ Lowell opened the House Book. He turned the pages without hurry, found the place
 
 Lowell was a long moment in answering. He had taught me most of what I knew about telling the two apart, and I watched him not enjoy it. "So you did," he said at last. "Miss Drummond has the second column. I have not asked her to leave a word out of it, and I shall not. I am asking what goes in the first." He turned his chair. "Read it to me, please. All of it that is yours."
 
+"Two hundred and sixty," said the passage.
+
 Linnea stood. She propped herself on the pole and held the ledger open in her good hand, and she read in her driest voice, with no more feeling than if it had been a list of oats.
 
 "Iron, thirty-one carts by the lower spur, paid for by the Stores, by order. Stair, eight flights, fallen. Dead on the Stair, none. Vask, taken. Ribs, the count of the Shelf attached, one bound with a collar, not yet done properly." She turned the page. Her wrist shook and she steadied it against her side. "The Auditor thinned the Pressure. The Auditor let go of the clerk. The landing stood. The clerk fell one flight."
@@ -73,6 +105,24 @@ She stopped there. No one moved. I looked at the carpet and the pieces of plate.
 "There is one more line," said Linnea. She did not look down to read it. She looked at me, full in the face, for the first time since the shaft gate. "I do not forgive. I record."
 
 She shut the ledger. It made a small flat thump, very like a stamp.
+
+"Four hundred and twelve," said Dross.
+
+Lowell was writing as she spoke the last words, fast, his sleeve dragging in the wet ink. He reached the foot of the page and turned the Book round on the desk. "The Auditor signs," he said.
+
+The pen was in front of me. The line above my name said what the House swore to, and I was nowhere in it, not the hatch, not the ring. If I signed, it would be true as far as it went. If I did not, Vey went up the Rim alone with his paper. I looked at Linnea. She had her own column shut under her arm.
+
+"I have it," she said. "All of it. Sign."
+
+"Four hundred and eighty-nine," said Dross. "Four hundred and ninety."
+
+I signed. The nib spat. Lowell blew on the page, slid the written order between the leaves, shut the Book on it and leaned both forearms on the cover.
+
+"Closed," he said.
+
+Fitch stood aside. Dross looked in at the Book, and at the man leaning on it, and let out a long breath. "That is five hundred," he said, though it was not. He put the grey seal back in his coat. At the step he paused, without turning round. "The Examiner will ask why I counted so slowly," he said. "I shall tell him that my arm hurt." He thought about it. "It does hurt. That is one true thing."
+
+He went. Vey sat with his face in his hat and shook.
 
 I had still not answered her question. I had lain awake with it. Now she stood looking at me and waiting to see what I would do with that line, and all I could do was nod, because it was true, and because a thing recorded is at least a thing that somebody means to keep.
 
