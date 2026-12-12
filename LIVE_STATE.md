@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7352b2a5` (2026-12-12 09:22 IST).
+Built from commit `18ab7322` (2026-12-12 09:23 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `18ab7322` 2026-12-12 09:23 IST: Book 3 LEDGER: rows 18 to 24 from the live chapter text (chapters 18 to 24)
 - `7352b2a5` 2026-12-12 09:22 IST: Book 3 ch19: "twelve days" to "thirteen days" (shell carried since March 10, so March 23 is day thirteen)
 - `8868e7e0` 2026-12-12 09:21 IST: Book 3 ch24: finish Brindle fix (man, his apple) in Ferrow's line missed by the previous commit
 - `77d8f1fd` 2026-12-12 09:21 IST: Book 3 ch24: Brindle is a man (canon): fix she/her/girl to he/his/man in Ferrow's lines; evidence CANON_LOCK Brindle tag and ch16, 17, 20 use he
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7cf6a293` 2026-12-12 01:46 IST: Book 1 ch38: American spelling (favour -> favor)
 - `a8639efb` 2026-12-12 01:46 IST: Book 1 ch14: American spelling (colour -> color)
 - `fd53f6fc` 2026-12-12 01:45 IST: Book 1 ch12: replace "at the second bell" (bell as hour) with "at noon"
-- `0902bd35` 2026-12-12 01:45 IST: Book 1 ch10: replace "after the eighth bell" (bell as hour, two places) with "after lamp-lighting"
