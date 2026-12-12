@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `cd27b948` (2026-12-12 06:42 IST).
+Built from commit `763080bb` (2026-12-12 06:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 22 | 22 | 2026-12-12 06:42 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 23 | 23 | 2026-12-12 06:43 IST | 2026-12-11 18:18 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `763080bb` 2026-12-12 06:43 IST: Book 3: add chapter 23, The Old Wall
 - `cd27b948` 2026-12-12 06:42 IST: Book 3: add chapter 22, The Reckoner
 - `b4e53932` 2026-12-12 06:35 IST: Book 3: add chapter 21, What Fitch Could Not Shape
 - `498db96f` 2026-12-12 01:48 IST: Book 2 ch19: thin repeated "did not look at me" (Cindra goes on looking at the moth)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6508c8ee` 2026-12-12 01:44 IST: Book 1 ch7: replace "the first bell rang from the Winding House" (bell as hour) with "the House bell rang"
 - `b0ea4027` 2026-12-12 01:43 IST: Book 1 ch6: replace bell-as-hour ("second bell") with "sunup" per series style rule
 - `a71b1183` 2026-12-12 01:43 IST: Book 3 ch20: The Cold Room, midpoint (2,240 words). Vask cleaves the gallery roof from behind the bolted door; Dross, Brindle and Fitch fail to stop t
-- `5abacf8f` 2026-12-12 01:41 IST: Book 3 ch19: The Rib Gallery (2,285 words). Written to BEAT_MAP_11_20: Lift a quarter in sealed rock, Sorrel deaf, Dross counts lamps, staged sound Ri
