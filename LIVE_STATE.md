@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a71bee8a` (2026-12-12 12:09 IST).
+Built from commit `04d20d70` (2026-12-12 12:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 4 | 4 | 2026-12-12 12:09 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-book-4` | 4 | 4 | 2026-12-12 12:38 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `04d20d70` 2026-12-12 12:38 IST: Book 4 ch4 proofread: remove "in particular", "something terrible", "something I could not put a name to", "some time"; fix stone count (bricks, not f
 - `a71bee8a` 2026-12-12 12:09 IST: Book 4 ch4: The Ridge Road (Brindle at the gate, Anselm at the stile, the leaning pillars, Lucan)
 - `858093ca` 2026-12-12 12:08 IST: Book 4 ch3: House Rules (the register, Linnea's two columns, the Slate boy on the step, Anselm gone)
 - `7afe312f` 2026-12-12 12:07 IST: Book 4 ch2: Closed (the Slate walls, the Slate boy, Fitch stuck, Ferrow at the House door)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6edc98b1` 2026-12-12 11:44 IST: Book 3 ch38: The Long Way Up
 - `cf4f5f2f` 2026-12-12 11:42 IST: Book 3 ch37: add sub-beats (Shelf turns on Vask; wrenched top Rib; Linnea holds the rope)
 - `4ffcc999` 2026-12-12 11:41 IST: Book 3 ch37: The Top of the Stair
-- `61ca6983` 2026-12-12 11:40 IST: Book 3 ch36: The Last Flight
