@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2fb03ec0` (2026-12-12 11:54 IST).
+Built from commit `8a46196a` (2026-12-12 11:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -33,6 +33,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `8a46196a` 2026-12-12 11:57 IST: START_HERE: add Rule 0f (verify before answering, no invented scores) and link PACE_AND_VOICE_METHOD.md
 - `2fb03ec0` 2026-12-12 11:54 IST: Add PACE_AND_VOICE_METHOD.md (voice, tempo, scoring method for all future books)
 - `cffe1a2b` 2026-12-12 11:47 IST: Book 3 ch40: The Measure (finale)
 - `41daee7a` 2026-12-12 11:45 IST: Book 3 ch39: add the counting race (Dross comes for Vey before the audit is closed)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fd9cc872` 2026-12-12 11:24 IST: Book 3 ch33: remove invented glasses and beard, fix Fitch's grip (sleeve only), drop "something", add two short beats
 - `c8b7d163` 2026-12-12 11:23 IST: Book 3 ch33: The Breath (sixth landing drops, Linnea over the edge, Vask's face at the hatch)
 - `c7acadcd` 2026-12-12 11:22 IST: Book 3 ch32: Ferrow at the Fifth (proofread: Ferrow rule reworded to match his position on the fifth landing; some/something hedges removed)
-- `f44d1206` 2026-12-12 11:00 IST: Book 3 ch31: Brindle Counts His Draws (intensity 4); scan clean; the party returns to the fourth landing, Linnea straps the cut core, Emrys's fear lap
