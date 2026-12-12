@@ -56,7 +56,13 @@ She had never said so much about my father in my hearing, in all of thirteen yea
 
 I took the tag off the hook myself. It was cold. I do not know what I had expected. It weighed nothing, being brass, and it was stamped so deep that I could read it with my thumb, and it came away from the board with a small bright click. I put it into her apron pocket, and she put her hand over the pocket and kept it there.
 
-"It goes home with me," she said. "In my pocket. Not in theirs."
+With the other hand she reached out and rubbed the black tag on the right with her thumb, once, the way you rub a child's cheek to get the dirt off. It did not get any cleaner.
+
+"He would have said I was being sentimental," she said.
+
+"He would have said you were being slow."
+
+"He would." It was very nearly a laugh. "He said it every morning of my life, at the foot of the cage stair, while I looked for my gloves." She took her hand away from the board. "It goes home with me. In my pocket. Not in theirs."
 
 "Em." Sorrel's voice came in at the door, flat and sharp and certain. "Now. It is coming now."
 
@@ -82,9 +88,15 @@ The breath went out of the pit as slowly as it had come in. The cages hung and s
 
 I knew what she meant. I put it away in the part of my head where Linnea's ledger lives.
 
+On the cellar steps Dross sat up slowly from where he had thrown himself across the sacks, and I saw that his lips were moving. "I have lost count," he said, in a voice of hollow wonder. "That has never happened. Not once in my life."
+
+"Twenty-one," said the hauler with the face like a boot, from the wall, without moving his lips.
+
+"Twenty-one," said Dross, with enormous relief, and began again from the top.
+
 At ninety-one the relief came: four Wardens at a trot from the Hall side, and in the middle of them a clerk with spectacles and a cold, holding a paper out in front of him like a hot dish. The first man took one look at the kneeling Warden, clapped him on the back and took over the Standing without a word. The other three came across the platform toward the cage house, where a woman in a leather apron was walking out of the door with her hand over her pocket.
 
-Something dropped over my head from behind. It was a barley sack. It smelled of dust and oats, and Fitch's voice said in my ear, very low, "I am netting you like a goose. Please do not take it personally."
+A sack dropped over my head from behind. It smelled of dust and oats, and Fitch's voice said in my ear, very low, "I am netting you like a goose. Please do not take it personally."
 
 I stood in the dark inside the sack, with the rope round my ankle and a hand like a ham on each of my shoulders, and I heard the clerk sneeze, and I heard the paper rustle. I heard boots stop.
 
