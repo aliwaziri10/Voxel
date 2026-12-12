@@ -30,11 +30,11 @@ I was ready for a great many questions. I had not thought of that one.
 
 I said nothing.
 
-"And young Brindle. She keeps a small grey book, and I understand that it is mostly about birds, which cannot be the whole of it. I am told she brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I should like to have seen his face. I am fond of a girl who takes one side and eats her apple on it."
+"And young Brindle. He keeps a small grey book, and I understand that it is mostly about birds, which cannot be the whole of it. I am told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I should like to have seen his face. I am fond of a girl who takes one side and eats her apple on it."
 
-"She is not often wrong," I said, before I could stop myself.
+"He is not often wrong," I said, before I could stop myself.
 
-"No. I do not think she is." He did not look at me. "A Gift is a hand, Master Thale. That is how I have always put it to the young ones, when they are frightened. It is a hand, and it is attached to a person, and it does as the person asks it. It does not choose. It cannot be turned against us unless a person turns it." He paused, quite gently, as though to let me catch him up. "I have tried to see yours. I have been trying for some time. I find I cannot."
+"No. I do not think he is." He did not look at me. "A Gift is a hand, Master Thale. That is how I have always put it to the young ones, when they are frightened. It is a hand, and it is attached to a person, and it does as the person asks it. It does not choose. It cannot be turned against us unless a person turns it." He paused, quite gently, as though to let me catch him up. "I have tried to see yours. I have been trying for some time. I find I cannot."
 
 The wind lifted. I put my hands in my sleeves, and found that the cold I had carried out of the alcove was still in them, thin and small, and that I was holding them very still.
 
