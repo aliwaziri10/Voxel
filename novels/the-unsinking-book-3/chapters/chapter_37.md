@@ -1,0 +1,133 @@
+# Chapter 37: The Top of the Stair
+
+The man who had just saved all our lives was the one I least wanted to thank.
+
+He did not give me the chance. Garrick Vask knelt on the head landing with his hands in his lap, and Henrik Ferrow looked past him, down the last flight, to where Fitch was coming up one step at a time with a Warden on his back and Linnea pushing from below.
+
+"Do come along, Pennywhistle," said Ferrow. "I believe you have very little time."
+
+He had less than that. Fitch got his chest over the top step and rolled Brindle off onto the Shelf like a barrel. He turned, on his knees, and took Linnea by both forearms, and she let him. He hauled. Her boots cleared the edge, the brace struck sparks on the lip, and behind her the eighth flight sighed and leaned out from the wall, with her iron bridge still lying across the middle of it, and went.
+
+It went quite slowly. All of it did, at the end. We lay or knelt where we were and watched the Shale Stair finish falling. The seventh landing held out longest, the one that Brindle had held. It stood alone on the face of the wall with no steps above it and none below, like a shelf put up for a single jar. Then the Rib under it, which had never been cut, let out a groan, and the weight of everything that had been torn from it took it too. It turned over once. It dropped into the grey.
+
+No sound came back up.
+
+The people of the Shelf stood in their doorways and at the mouths of the cut-stone yards. None of them cheered. A woman had a pot in her hand with the lid still on. That Stair was how they went to market. It was how their grandmothers had gone to market. Maud Haskell walked out to the edge with her bone sticks in her apron and looked down at the clean square holes going away below her, one under another, and counted them with her thumb.
+
+"Seven," said Haskell. She shut her eyes. "And nobody on them."
+
+That was when my legs went up.
+
+I had been holding the rail post. I still had it, with one hand, and the rest of me rose gently off the Shelf and tipped over, until my boots were higher than my head and my coat fell down about my ears. Sorrel had my belt. She weighed nothing to speak of, and in a moment her feet were off the ground too.
+
+The ache was in me right down to the teeth. It was the fourth dawn's ache that I had carried all day, and on top of it was the other thing, the silver pull, the price of the ring. Either one by itself I might have managed. Together they were like being poured out of a jug.
+
+"Post," I said. "I have a post."
+
+The post was not a good one. It had lost its footing along with the Stair. It came out of its socket with a little grating noise and went up with me.
+
+"Ah," I said.
+
+A hand closed round my ankle.
+
+It was a gloved hand, very firm and very gentle. I hung upside down at the end of it and looked along my own body into the face of Henrik Ferrow, who was holding his lantern in the other hand and smiling up at me with every sign of pleasure.
+
+"Not yet, Master Thale," said Ferrow. "I should not like to lose you to the sky."
+
+I would have given all five of my river stones to kick him. I did not. He was the only thing between me and a very long fall upward, and he knew it, and he let me think about it for as long as he liked. Sorrel thought about it too. She climbed down me, hand over hand, until she could reach his sleeve, and took hold of that instead.
+
+"I bit that hand once," said Sorrel.
+
+"I remember it vividly."
+
+"I still have the teeth."
+
+"Then we shall both be careful," said Ferrow. He did not loosen his grip. He turned his head. "Warden Dross, if you are able. The Master of the Ribs."
+
+Dross got to his feet. His right arm hung wrong, and his hat was somewhere below Terrace Two, and his weight had come back to him on the top step, so that he walked like a man wading. He stood over Vask and drew a long breath.
+
+"Garrick Vask," he said. "You are to be held. That is one. You are to be taken up. That is two. I have no cord and only one arm, so I will be obliged if you do not do anything. That is three."
+
+"Of course," said Vask. He held up both wrists, close together, to make it easier. "My dear fellow, that looks very painful. You should have it strapped. There is clean linen in my office, in the second drawer."
+
+Haskell spat on the stone beside his knee. He gave her a sad, patient look.
+
+"I am sorry about the Stair, Maud."
+
+"Are you."
+
+"I had meant it to be empty."
+
+"You had not," said Haskell. "I counted who was on it."
+
+Ferrow let the silence run. Then he said, "The Speaker's Office will want you," in the voice in which one mentions that supper is on the table.
+
+Vask's face changed. It was a small change and it did not last. The warmth went out of it from the middle, and for a moment there was only a heavy man of fifty, very frightened, looking at Ferrow as if to ask whether this had been the arrangement. Ferrow looked back pleasantly and told him nothing at all. Vask nodded. He got up without being asked. He went quietly between Dross and two men of the Shelf toward the grey door at the end of the yards, with his hands held out in front of him, and at the door he stopped to let them go through first.
+
+That was the last I saw of him.
+
+Fitch came with the rope that nobody had wanted and tied one end round my middle and the other to his own belt. He tested the knot twice.
+
+"There," he said. "Now you can go up as much as you like. You will only take me with you, and I have eaten a great deal."
+
+"You have not eaten anything since noon."
+
+"I had a great deal saved."
+
+Ferrow opened his glove. I rose a yard, fetched up hard against the rope, and hung there bobbing over Fitch's head. From there I could see the whole Shelf, and the line of the Ribs running away along its edge, and every one that rang wrong, and I looked for Linnea.
+
+She was sitting on a mounting block by the wall of the nearest yard. She had a length of rail iron across her knees, a piece that had come away at the top when the flight fell. Her hands moved along it. The metal grew round and straight under them, and she thinned it here and thickened it there, and shaped a flat cap for the foot and a knob for her palm. She took great pains over the knob. When it was done she planted it, pulled herself up it, and stood.
+
+I hauled myself down the rope until my chin was level with hers.
+
+"Linnea," I said.
+
+She looked at the knot on Fitch's belt. She looked at Sorrel. She looked at the holes where the Stair had been. She looked everywhere that there was to look, very thoroughly, and she did not look at me.
+
+"I did the sum," I said. "You were right. There were five."
+
+"I am generally right."
+
+"I thought you were dead."
+
+"For how long?"
+
+"I do not know. About one breath."
+
+"Then you have had much the easier morning." She shifted her weight on the pole. Her mouth was still bloody at the corner, and her voice, when it came again, was not her ledger voice at all. It was small. "You let go of me."
+
+"You told me to."
+
+"I did not. I told you to choose. You will please not tidy it."
+
+I had nothing to say to that. Part of me wanted her to tell me it was all right. It would have been the worst thing she could have done, because it was not, and I had opened my hands, and I would open them again if it were put to me the same way. I did not want to be forgiven for it. I did not think I could bear not to be. There I hung between the two, which is a stupid place for a person to be, and about as useful as where the rest of me was.
+
+"He let go of you," said Fitch.
+
+We both looked at him. He was busy with the rope and did not raise his eyes.
+
+"I held on to the rest," said Fitch. "That was how it was done. It took the two of us, and I am not going to stand here and hear it told as if I was not there. I had a sleeve."
+
+Linnea opened her mouth, and shut it. For a moment her chin was not steady. She reached into his coat without asking, found nothing in the first pocket and nothing in the second, and stood with her hand in the third.
+
+"You have no buns," she said.
+
+"No."
+
+"None at all?"
+
+"It has been a very bad day, Linnea."
+
+She left her hand where it was a little longer. Then she took it out and turned her back on both of us and began to walk, step and pole, step and pole, toward the Reckoning House. She did not wait. I watched her go from the end of my string. Lowell had told me once, in the autumn, that I should have to decide which of them I trusted. I had decided long ago. It had not crossed my mind that she would have to decide it too.
+
+Sorrel tugged my coat. "She is cross," she said.
+
+"I can see that."
+
+"Cross is good. People are not cross with a person they have finished with." She considered. "I think. I have not had many."
+
+Ferrow had not gone after his prisoner. He was standing where I had left him, a yard below my boots, watching Brindle, who lay on his side by the wall with his knees drawn up and his face the color of ash. Brindle would not be fit for anything for three days. Anyone could see it. One large hand was pressed flat over the front of his coat.
+
+Ferrow reached up without looking and took hold of my ankle again, although the rope was perfectly sound. It was not for my safety. It was so that I could not drift out of hearing.
+
+"A very full morning," he said. "Four Gifts, and then five, and then none. A great many things to set down. I find my own memory is not what it was." He turned his head toward the Wardens, and his voice grew very kind. "Brindle. Your little grey book, if you please."
