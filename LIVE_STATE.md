@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `17cea5cc` (2026-12-12 11:44 IST).
+Built from commit `41daee7a` (2026-12-12 11:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 39 | 39 | 2026-12-12 11:44 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 39 | 39 | 2026-12-12 11:45 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `41daee7a` 2026-12-12 11:45 IST: Book 3 ch39: add the counting race (Dross comes for Vey before the audit is closed)
 - `17cea5cc` 2026-12-12 11:44 IST: Book 3 ch39: The Ledger of the Stair
 - `6edc98b1` 2026-12-12 11:44 IST: Book 3 ch38: The Long Way Up
 - `cf4f5f2f` 2026-12-12 11:42 IST: Book 3 ch37: add sub-beats (Shelf turns on Vask; wrenched top Rib; Linnea holds the rope)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f44d1206` 2026-12-12 11:00 IST: Book 3 ch31: Brindle Counts His Draws (intensity 4); scan clean; the party returns to the fourth landing, Linnea straps the cut core, Emrys's fear lap
 - `20545354` 2026-12-12 10:55 IST: Book 3 ch30: The Hatch (2,2xx words, intensity 4); scan clean; Vask speaks through a slit in Dross's slab at the second landing, offers Emrys a room i
 - `085b82dc` 2026-12-12 10:53 IST: Book 3 ch29 proofread: Linnea laid out the plan at the foot that morning (ch28), not "the night before"
-- `1bc86c12` 2026-12-12 10:46 IST: The Thin Place: ledger rows 25 to 29 (rows 25 to 28 were missing)
