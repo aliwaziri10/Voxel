@@ -82,7 +82,7 @@ The stone throat was empty.
 
 I have said that I felt each Rib knock as a weight. I did not need to knock this one. It was a hollow stone tube from the floor of the gallery to the roof, as wide as a barrel and smooth as the inside of a cup, and where the iron had been there was nothing, no bar, no bracket, no rust. Down one wall of the tube ran a single line, as bright as new silver, perfectly flat, from top to bottom, as if someone had drawn a thumbnail down butter.
 
-One stroke. I knew it. I had carried a piece of it in a rag for twelve days.
+One stroke. I knew it. I had carried a piece of it in a rag for thirteen days.
 
 "Do not touch it," said Linnea. She did not whisper. She did not need to. "Master Dross. Master Brindle. I should like you to see this, and to note that you saw it."
 
