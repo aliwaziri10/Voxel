@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f5c5238b` (2026-12-13 01:03 IST).
+Built from commit `0c2af874` (2026-12-13 01:03 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 7 | 7 | 2026-12-13 01:03 IST | 2026-12-12 12:46 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 7 | 7 | 2026-12-13 01:03 IST | 2026-12-13 01:03 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `0c2af874` 2026-12-13 01:03 IST: Book 4 handoff: through ch7, with ch7 proofread fixes queued
 - `f5c5238b` 2026-12-13 01:03 IST: Book 4 ch7: Fourteen Hours of Soup (a hundred and three in the House, Vey records every cup, Sorrel counts the Well slowing, third ledger column COSTS
 - `b9195487` 2026-12-12 13:35 IST: Book 4 ch2 hedge fixes: some reason, something about, some brave man, something that, some time
 - `95cc4dc7` 2026-12-12 12:46 IST: Book 4 ch6 floor fix: add Cindra/black-tag beat and Dross losing count, remove hedge opener; LEDGER and HANDOFF updated through ch6
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f5cf209c` 2026-12-12 11:58 IST: Book 3 ch40: Terrace 8 is Adamant, not Obsidian (matches CANON_LOCK)
 - `8a46196a` 2026-12-12 11:57 IST: START_HERE: add Rule 0f (verify before answering, no invented scores) and link PACE_AND_VOICE_METHOD.md
 - `2fb03ec0` 2026-12-12 11:54 IST: Add PACE_AND_VOICE_METHOD.md (voice, tempo, scoring method for all future books)
-- `cffe1a2b` 2026-12-12 11:47 IST: Book 3 ch40: The Measure (finale)
