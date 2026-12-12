@@ -134,7 +134,7 @@ He opened the satchel and took out a roll of cord. It was not the cord he had th
 
 The notches were cut deep and each was bound with a thread. They rose past my knee and past my belt. The one for Slate went by the seventh pocket, and the pebble turned so hot against my hip that I drew in my breath. Granite. Basalt. I saw Anselm's eyes follow that one and leave it. Flint.
 
-"Obsidian," said Linnea. "That is eight." She stopped. "That is all there are."
+"Adamant," said Linnea. "That is eight." She stopped. "That is all there are."
 
 The clerk went on unrolling.
 
