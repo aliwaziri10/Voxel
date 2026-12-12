@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `20545354` (2026-12-12 10:55 IST).
+Built from commit `f44d1206` (2026-12-12 11:00 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 30 | 30 | 2026-12-12 10:55 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 31 | 31 | 2026-12-12 11:00 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f44d1206` 2026-12-12 11:00 IST: Book 3 ch31: Brindle Counts His Draws (intensity 4); scan clean; the party returns to the fourth landing, Linnea straps the cut core, Emrys's fear lap
 - `20545354` 2026-12-12 10:55 IST: Book 3 ch30: The Hatch (2,2xx words, intensity 4); scan clean; Vask speaks through a slit in Dross's slab at the second landing, offers Emrys a room i
 - `085b82dc` 2026-12-12 10:53 IST: Book 3 ch29 proofread: Linnea laid out the plan at the foot that morning (ch28), not "the night before"
 - `1bc86c12` 2026-12-12 10:46 IST: The Thin Place: ledger rows 25 to 29 (rows 25 to 28 were missing)
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `18ab7322` 2026-12-12 09:23 IST: Book 3 LEDGER: rows 18 to 24 from the live chapter text (chapters 18 to 24)
 - `7352b2a5` 2026-12-12 09:22 IST: Book 3 ch19: "twelve days" to "thirteen days" (shell carried since March 10, so March 23 is day thirteen)
 - `8868e7e0` 2026-12-12 09:21 IST: Book 3 ch24: finish Brindle fix (man, his apple) in Ferrow's line missed by the previous commit
-- `77d8f1fd` 2026-12-12 09:21 IST: Book 3 ch24: Brindle is a man (canon): fix she/her/girl to he/his/man in Ferrow's lines; evidence CANON_LOCK Brindle tag and ch16, 17, 20 use he
