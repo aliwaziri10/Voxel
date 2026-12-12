@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `36401950` (2026-12-12 12:45 IST).
+Built from commit `95cc4dc7` (2026-12-12 12:46 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 6 | 6 | 2026-12-12 12:45 IST | 2026-12-12 12:40 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 6 | 6 | 2026-12-12 12:46 IST | 2026-12-12 12:46 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `95cc4dc7` 2026-12-12 12:46 IST: Book 4 ch6 floor fix: add Cindra/black-tag beat and Dross losing count, remove hedge opener; LEDGER and HANDOFF updated through ch6
 - `36401950` 2026-12-12 12:45 IST: Book 4 ch6: The Cage Platform (barley run, the tally board, the Well's breath, the gap in the Standing, Cindra named); ch5 fix: arithmetic line (two o
 - `fbdbd5cf` 2026-12-12 12:40 IST: Book 4 ch5: What Lucan Brought (the Watch Order, four names, Linnea's column, the door under the Under Street); add LEDGER.md and HANDOFF.md
 - `04d20d70` 2026-12-12 12:38 IST: Book 4 ch4 proofread: remove "in particular", "something terrible", "something I could not put a name to", "some time"; fix stone count (bricks, not f
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cffe1a2b` 2026-12-12 11:47 IST: Book 3 ch40: The Measure (finale)
 - `41daee7a` 2026-12-12 11:45 IST: Book 3 ch39: add the counting race (Dross comes for Vey before the audit is closed)
 - `17cea5cc` 2026-12-12 11:44 IST: Book 3 ch39: The Ledger of the Stair
-- `6edc98b1` 2026-12-12 11:44 IST: Book 3 ch38: The Long Way Up
