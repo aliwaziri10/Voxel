@@ -60,7 +60,7 @@ I heard it then, the ring of the brace against the rock. It was the iron on her 
 
 I was already running.
 
-I will say that I did not decide it. I had a hand on the rail and then I had nothing on it, and there was a flight of steps in front of me, thirty of them, going up into the dust, and Sorrel's fist tore out of my belt and she shouted something I did not hear. I took one stride. My boots left the stone. The ache had put them a finger's breadth off the Stair at dawn, and a flight is a long thing to cross when one cannot push against it.
+I will say that I did not decide it. I had a hand on the rail and then I had nothing on it, and there was a flight of steps in front of me, thirty of them, going up into the dust, and Sorrel's fist tore out of my belt and she shouted a word I did not hear. I took one stride. My boots left the stone. The ache had put them a finger's breadth off the Stair at dawn, and a flight is a long thing to cross when one cannot push against it.
 
 "Post," I said, out loud, like a fool. "Rail."
 
@@ -82,15 +82,21 @@ It came up my arms in one rush, as it had at the third landing, and the hum rose
 
 I took the stairs. I took the next ten steps on my hands. I came over the lip of the flight on my belly with my coat in tatters and the stone ripping at my elbows, and I saw the landing.
 
-It was not where it had been. It had gone down a hand, as I had known it would, and tilted; the turn-side corner had no rail on it at all. Fitch lay on his stomach at the head of the steps with both fists locked in the back of Linnea's coat, and his face was the color of cold porridge. Dross was flat against the wall with his arms spread, as if he meant to hold it up. Brindle knelt in the middle of the landing with his palms pressed to the stone, his eyes shut, his mouth moving, and the stone under his hands was very still.
+It was not where it had been. It had gone down a hand, as I had known it would, and tilted; the turn-side corner had no rail on it at all. Fitch lay on his stomach at the head of the steps with one fist closed on a torn strip of Linnea's sleeve and the other flat on the stone, and his face was the color of cold porridge. Dross was flat against the wall with his arms spread, as if he meant to hold it up. Brindle knelt in the middle of the landing with his palms pressed to the stone, his eyes shut, his mouth moving, and the stone under his hands was very still.
 
-That was the Standing. He was holding the landing up. Every grain of it, the whole sheet of the sixth landing, hung on one large man's silence.
+"Em," said Fitch, without turning his head. "I do not wish to complain. I should like it noted that I have a sleeve."
+
+"I see it."
+
+"It is not a great deal of her."
+
+That was the Standing, under Brindle's hands. He was holding the landing up. Every grain of it, the whole sheet of the sixth landing, hung on one large man's silence. For the first time since the Winding House his mouth was empty. He opened one eye as I went past, and looked at my hands, and then at my face, and shut it again.
 
 And Linnea was over the edge.
 
 She hung from the broken lip with her left hand sunk wrist-deep in the iron, which had run soft under her fingers like warm dough and closed about her wrist in a cuff. Her right arm was out to the side. Her pole was gone. Below her there was nothing at all, only the grey, and a long way down the white square of a cloud that had no business being under us. Her brace rang on the face of the landing with every breath she took, and her left knee was bent at an angle that I did not look at.
 
-She looked up. Her face was the color of paper, and her glasses were gone, and she looked quite ordinary and quite young.
+She looked up. Her face was the color of paper, and she looked quite ordinary and quite young.
 
 "Em," said Linnea. "I told you to stay below."
 
@@ -136,7 +142,7 @@ From below me, thin, and very exact, I heard Sorrel's voice, high and level, fro
 
 A hatch in the wall beside us swung open.
 
-It did not creak. It opened like a cupboard door in a well-kept house, quietly, on oiled hinges, and from the dark behind it came a warm yellow light, the light of a lamp turned low, and it lit a face from underneath. It was a broad, tidy, apologetic face, with gentle eyes and a grey beard cut close, and it looked out into the daylight for the first time since the foot of the Stair as a man looks out of a kitchen window to see whether it has begun to rain.
+It did not creak. It opened like a cupboard door in a well-kept house, quietly, on oiled hinges, and from the dark behind it came a warm yellow light, the light of a lamp turned low, and it lit a face from underneath. It was a broad, tidy, apologetic face, with gentle eyes, and it looked out into the daylight for the first time since the foot of the Stair as a man looks out of a kitchen window to see whether it has begun to rain.
 
 He set both hands flat on the iron of the landing, one on either side of the cut, and I felt the stone under my ribs take a breath.
 
