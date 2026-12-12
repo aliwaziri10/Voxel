@@ -2,7 +2,7 @@
 
 The trouble with leaving a house that is being counted is that somebody has to give the counter something to count.
 
-"Eleven loaves in the larder," said Fitch, in the passage, in a loud clear voice, to nobody in particular. "That is what the cook told me. Eleven. I thought it was a good number, until I thought about it."
+"Eleven loaves in the larder," said Fitch, in the passage, in a loud clear voice, to the passage at large. "That is what the cook told me. Eleven. I thought it was a good number, until I thought about it."
 
 At the front door, Dross's head came up like a dog's at a whistle. "Eleven," he said.
 
@@ -16,7 +16,7 @@ At the front door, Dross's head came up like a dog's at a whistle. "Eleven," he 
 
 "I was not asking you."
 
-We went out through the wash yard, past the pump and the long lines of sheets, and over the back wall where the ivy was thickest. I had Cindra's rope off my ankle and my belt of river stones buckled tight, and the stones held me down like four bricks on a tablecloth, though not by much. Every step I took, my boots wanted to leave the ground a little, and I had to put them down hard. Sorrel walked ahead of me in her cut-down coat with her hands in her sleeves. She had stopped talking when we left the House, which was how I knew she was frightened.
+We went out through the wash yard, past the pump and the long lines of sheets, and over the back wall where the ivy was thickest. I had Cindra's rope off my ankle and my belt of river stones buckled tight, and the stones held me down like bricks on a tablecloth, though not by much. Every step I took, my boots wanted to leave the ground a little, and I had to put them down hard. Sorrel walked ahead of me in her cut-down coat with her hands in her sleeves. She had stopped talking when we left the House, which was how I knew she was frightened.
 
 Highmarch at dusk was the strangest place I have ever walked through. Nothing moved. The lamps had been lit as usual, but nobody was under them. Every window was shuttered and every door was shut, and in the side lanes the great grey Slate walls stood across the ends of the streets like giants who had sat down to wait. At every crossing a Granite Warden stood with his palms turned to the ground, and I could feel the street holding still under each one, heavy and stiff, as if the whole city had been told to hold its breath. We kept to the lanes. We went the long way, by the tanners' backs and the old bell yard, where nobody goes, and the road began to tilt upward under us.
 
@@ -82,11 +82,11 @@ Sorrel sat on the wall on his other side and put her head back and shut her eyes
 
 "No," said Anselm. "It is not."
 
-For some time none of us said anything. Behind the pillars the evening light was going out. Every one of the great stones leaned away from the Well, black against the grey, like a ring of people who have all seen something terrible behind them and are trying not to turn round.
+For a while none of us said anything. Behind the pillars the evening light was going out. Every one of the great stones leaned away from the Well, black against the grey, like a ring of people who have all seen the same terrible thing behind them and are trying not to turn round.
 
 "I have not been past this stile in thirty years," said Anselm.
 
-I had known that. I had not known it in the way a person knows something when he hears it said aloud in that voice. "Cindra said you took your good coat out of the chest."
+I had known that. I had not known it in the way a person knows a fact when he hears it said aloud in that voice. "Cindra said you took your good coat out of the chest."
 
 "I wore it the last time I went in." He did not look at me. "I thought that I ought to wear it the next."
 
@@ -120,6 +120,6 @@ He was sixteen. He had a good coat that was ruined by ridge dust, and his fair h
 
 "What do you want?" I said.
 
-I had hated Lucan Valcourt for a year and a half. I had hung off a beam over a drop with him, and let go of that hate, and it had cost me something I could not put a name to. I looked at his blue lips and his shaking hands and his face, which was not proud at all, and I did not know what I felt.
+I had hated Lucan Valcourt for a year and a half. I had hung off a beam over a drop with him, and let go of that hate, and it had cost me more than I had told anyone. I looked at his blue lips and his shaking hands and his face, which was not proud at all, and I did not know what I felt.
 
 "My father signed the order that closed the city," said Lucan. "I watched him do it. He used the good pen." He took a breath that shook. "He signed another one last week. Nobody has heard of it yet. It is a list of names, and he has underlined four of them, and one is a woman who hauls to the cage platform. It has your aunt's name on it, Thale."
