@@ -30,6 +30,14 @@ Perrin Vey measured the barley. He was a thin, stooping man with ten fingers per
 
 At the long table Lowell sat with the brass goose on his knee and the House Book open on the goose, reading aloud to the eleven children. They understood none of it. They listened anyway, in a row on the floor with their chins on their knees, because he did the voices, and when he came to the part about the Founders and the Well he did a very bad bear, and a small girl at the end of the row laughed so hard that she fell over and had to be set up again. I stood in the door and watched it, and for the length of a breath I forgot that the whole city had been nailed shut.
 
+On my way through the hall I met Fitch coming the other way with a bowl in each hand and the expression of a man smuggling treasure. He had left the kettle to Vey and the paddle to the Warden, which I took to be a measure of how serious it was.
+
+"Not for me," he said. "The one at the gate. He has been standing there since noon, and nobody has fed him. I asked Dross, and Dross says it is not forbidden, only unrecorded, and Vey says that is worse."
+
+"Which boy?"
+
+"Slate," said Fitch. "The same one. He is not one of ours and he is not one of theirs, and I think a person should be one of somebody's at supper." He went out into the yard with the soup held in front of him like a lantern. Through the window I watched the boy at the gate take the bowl in both hands, look round as though it might be a trap, and drink it so fast that he coughed. Fitch pounded his back. They did not speak. It was the kindest thing I saw all day, and nobody wrote it down.
+
 Then I went to find Sorrel, because she had not come down for soup.
 
 She was on the roof of the Winding House, beside the great wheel that did not turn. I had to climb out through the clerk's window and along a ledge that Fitch could never have used, with a bowl in one hand and my belt of stones dragging at my hip, and the lightness tugging at me all the way. Up there the wind had room. The Well breathed out below us, a long grey exhalation that moved the washing in every yard in Highmarch, and Sorrel sat cross-legged on the slates with her eyes shut and her lips moving.
@@ -64,7 +72,7 @@ He picked up the broom.
 
 Linnea was in the long room at the end of the table, with the lamp turned down and the ledger flat in front of her and her bad leg stretched out on a second chair. She had not eaten. There was a bowl at her elbow that Fitch had put there, with a spoon standing in it, and the soup had developed a skin. She did not look up when I came in.
 
-"You were eleven counts too slow at the lip," she said. "Sorrel reported it. I have written it."
+"You went up a full hand at the lip before Sorrel talked you down," she said. "Sorrel reported it. I have written it."
 
 "I know. I am sorry. The crack was mine."
 
@@ -96,8 +104,8 @@ The night was very still. The Well breathed in. It was a long time coming, a lon
 
 I looked down into the street. The lamps below were burning low, and the cobbles at the foot of the House were wet and shining, and across the lane, black against the lamplight, stood the Slate boy's wall. It was the low one, the one I had stopped, with the door lowered into it for the cart.
 
-At dusk it had stood twenty paces from our gate.
+At dusk it had stood a street's width from our gate.
 
-It stood ten now. I could see the clean pale scar it had drawn across the cobbles as it came, a fresh stripe of bare stone, and while I watched, it moved again. It was not fast. It crept forward the width of a hand, without a sound, with nobody touching it that I could see, and the little door in its middle slid closed like an eyelid.
+It stood half of that now. I could see the clean pale scar it had drawn across the cobbles as it came, a fresh stripe of bare stone, and while I watched, it moved again. It was not fast. It crept forward the width of a hand, without a sound, with nobody touching it that I could see, and the little door in its middle slid closed like an eyelid.
 
 "It is not breathing," said Sorrel. Her voice was perfectly flat, the way it gets when she is most afraid. "It is being pushed."
