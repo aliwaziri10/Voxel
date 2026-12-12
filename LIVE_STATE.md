@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `883b164f` (2026-12-12 11:39 IST).
+Built from commit `f009c2c7` (2026-12-12 11:40 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 34 | 34 | 2026-12-12 11:39 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 35 | 35 | 2026-12-12 11:40 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f009c2c7` 2026-12-12 11:40 IST: Book 3 ch35: What the Thin Can Do
 - `883b164f` 2026-12-12 11:39 IST: Book 3 ch34 proofread: fix ring distance (two hands, not an arm), muddled memory line, ink and knee details, American spelling
 - `2611e098` 2026-12-12 11:26 IST: Book 3 ch34: Let Go (the Letting Go; Altitude 3 opens; Linnea falls one flight and lives)
 - `fd9cc872` 2026-12-12 11:24 IST: Book 3 ch33: remove invented glasses and beard, fix Fitch's grip (sleeve only), drop "something", add two short beats
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c66041a1` 2026-12-12 09:41 IST: Book 3 BEAT_MAP_31_40.md: chapters 31 to 40 (the Stair, the Letting Go, the Speaker's order); needed before chapter 31
 - `353d9bb0` 2026-12-12 09:40 IST: Book 3 ch27: The Fourth Dawn (2,449 words, intensity 3); scan clean; Haskell gives the old plan of the Stair, not a second stick (fixes flag 3)
 - `c1f404b1` 2026-12-12 09:39 IST: Book 3 ch26: Tea with the Master (2,396 words, intensity 4); scan clean; Vask's offer, Emrys holds the field back, Ferrow's sentence echoed
-- `fe4e3c18` 2026-12-12 09:37 IST: Book 3 ch25: The Tally Office (2,757 words, intensity 4); scan clean, Vey knot and Plug nothing, Brindle looks at a wall
