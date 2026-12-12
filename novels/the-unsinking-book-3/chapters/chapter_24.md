@@ -30,7 +30,7 @@ I was ready for a great many questions. I had not thought of that one.
 
 I said nothing.
 
-"And young Brindle. He keeps a small grey book, and I understand that it is mostly about birds, which cannot be the whole of it. I am told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I should like to have seen his face. I am fond of a girl who takes one side and eats her apple on it."
+"And young Brindle. He keeps a small grey book, and I understand that it is mostly about birds, which cannot be the whole of it. I am told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I should like to have seen his face. I am fond of a man who takes one side and eats his apple on it."
 
 "He is not often wrong," I said, before I could stop myself.
 
