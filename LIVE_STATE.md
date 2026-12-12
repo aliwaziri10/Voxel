@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c66041a1` (2026-12-12 09:41 IST).
+Built from commit `28e4e1a5` (2026-12-12 10:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,13 +26,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 27 | 27 | 2026-12-12 09:40 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 28 | 28 | 2026-12-12 10:33 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `28e4e1a5` 2026-12-12 10:33 IST: Book 3 ch28: The Plan at the Foot (2,537 words, intensity 3); scan clean; Linnea's order of march, Emrys three flights behind with Sorrel, Ferrow goes
 - `c66041a1` 2026-12-12 09:41 IST: Book 3 BEAT_MAP_31_40.md: chapters 31 to 40 (the Stair, the Letting Go, the Speaker's order); needed before chapter 31
 - `353d9bb0` 2026-12-12 09:40 IST: Book 3 ch27: The Fourth Dawn (2,449 words, intensity 3); scan clean; Haskell gives the old plan of the Stair, not a second stick (fixes flag 3)
 - `c1f404b1` 2026-12-12 09:39 IST: Book 3 ch26: Tea with the Master (2,396 words, intensity 4); scan clean; Vask's offer, Emrys holds the field back, Ferrow's sentence echoed
@@ -47,4 +48,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `763080bb` 2026-12-12 06:43 IST: Book 3: add chapter 23, The Old Wall
 - `cd27b948` 2026-12-12 06:42 IST: Book 3: add chapter 22, The Reckoner
 - `b4e53932` 2026-12-12 06:35 IST: Book 3: add chapter 21, What Fitch Could Not Shape
-- `498db96f` 2026-12-12 01:48 IST: Book 2 ch19: thin repeated "did not look at me" (Cindra goes on looking at the moth)
