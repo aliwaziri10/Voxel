@@ -92,7 +92,7 @@ The Stair came back to its place with a sound I liked less than the swaying, a l
 
 "It is a breath, Warden," said Linnea. "It is not an irregularity. It is the weather."
 
-They went on. That was the part I had not understood when I stood in the cold the night before, and heard her lay it out in the dust: that the front party would simply go on, thirty steps at a time, and I would stand at the foot and be a stone. I was not allowed on the Stair until Fitch stood on the third landing. Two flights, sixty steps, and I counted every one with Dross, a hundred and seventy breaths of it by my own reckoning, and I have never in my life wanted a number to be smaller. At each landing I moved my thumb on the bone. The second cut was one of the long ones. I did not like having my thumb in it.
+They went on. That was the part I had not understood when I stood in the cold at the foot of the Stair, and heard her lay it out in the dust: that the front party would simply go on, thirty steps at a time, and I would stand at the foot and be a stone. I was not allowed on the Stair until Fitch stood on the third landing. Two flights, sixty steps, and I counted every one with Dross, a hundred and seventy breaths of it by my own reckoning, and I have never in my life wanted a number to be smaller. At each landing I moved my thumb on the bone. The second cut was one of the long ones. I did not like having my thumb in it.
 
 "You count the heads," said Sorrel, at about the hundredth breath.
 
