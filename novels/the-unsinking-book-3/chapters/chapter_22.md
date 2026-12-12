@@ -38,6 +38,12 @@ I counted. I could not help it. It is a habit I have caught from Dross, along wi
 
 "The cleanest I have seen. A Delver's work. A good one."
 
+"Then why do they ring true?" said Linnea. "Two of the forty rang wrong yesterday. The rest rang like bells."
+
+"Because he is careful, and I do not say it kindly." Haskell took a short iron plug from her sleeve and set it on the table, a thick stub as long as my hand, dark with grease. "He cuts the core through a hand above the foot and a hand below the head, and draws the middle out in lengths. Then he drives a plug like this into each end and greases it in, and the Rib rings true to anyone who knocks. It stands. It will go on standing until it is asked to carry. Thirty-eight of the forty he has done so. Two he did in haste, in the cold of one night, and you have heard them."
+
+I looked at the plug. It was a small ugly thing, and it had held up a piece of the world for two winters by being polite.
+
 I looked at the figures. They were not the figures of a woman who has made a mistake and is writing it down. They were the figures of a woman who has found a mistake and means to show it to somebody.
 
 "You wrote to the Stair," said Linnea.
