@@ -18,7 +18,7 @@ The cage master read it twice, with his lips. Then he grunted and chalked THALE 
 
 "Quickly now," Lowell said to me, lower, and shut the Book. "Master Ferrow is at the Speaker's office until evening. I'd like you a long way down when he comes back, and a long way up if he sends for you. Brannoch asked for this, too. In writing. I've known him thirty years and I didn't know he owned a pen."
 
-I thought of Anselm sitting on the stair with his hands on his knees. He had not said one word to me since. That morning I had found my belt on the shed step with every stone checked, and no note.
+I thought of Anselm sitting on the stair with his hands on his knees. He hadn't said one word to me since. That morning I had found my belt on the shed step with every stone checked, and no note.
 
 "Get in, Em," said Linnea. "We're being stared at."
 
@@ -96,7 +96,7 @@ We ate at an eating house two ledges down, a place with a low ceiling, a hundred
 
 Linnea went with him, because she was a Band and the table was for Bands. She turned in the doorway and gave me a look so full of apology that I had to wave her on.
 
-I sat at a bench by the wall. A tired girl brought me a bowl and said, "A copper, lad," and I paid it, and she went off again, and I ate. It was good stew. I want that on the record. The beans were from the hanging gardens and they were the best beans I have ever had in my life, and I ate them alone, and I watched my two friends laugh under the lamps at a table I couldn't sit at, and it didn't hurt the way I had thought it would. It was duller than that, and it went deeper.
+I sat at a bench by the wall. A tired girl brought me a bowl and said, "A copper, lad," and I paid it, and she went off again, and I ate. It was good stew. I want that on the record. The beans were from the hanging gardens and they were the best beans I've ever had in my life, and I ate them alone, and I watched my two friends laugh under the lamps at a table I couldn't sit at, and it didn't hurt the way I had thought it would. It was duller than that, and it went deeper.
 
 I had never wanted to be strong. I had wanted a bench.
 

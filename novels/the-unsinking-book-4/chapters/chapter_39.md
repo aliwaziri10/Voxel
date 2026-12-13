@@ -12,9 +12,9 @@ On the plate was a bun. It was a small hard brown bun, and it had a currant in t
 
 "Fitch."
 
-"I've not eaten a bite. I looked at it every night. It was the hardest thing that I have ever done, and I have sat on three Wardens." He gave a gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you'd take the first bite, so that I know it has been done."
+"I've not eaten a bite. I looked at it every night. It was the hardest thing that I've ever done, and I've sat on three Wardens." He gave a gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you'd take the first bite, so that I know it has been done."
 
-I took the first bite. I nearly lost a tooth. It was, without exception, the best bun that I have ever eaten, and I told him so, and he went red to the roots of his hair, and ate the other half in two swallows with his eyes shut.
+I took the first bite. I nearly lost a tooth. It was, without exception, the best bun that I've ever eaten, and I told him so, and he went red to the roots of his hair, and ate the other half in two swallows with his eyes shut.
 
 They had all come. I should have known that they would. They came in one after another, as I lay there with my face full of currant, as if there had been a signal. Sorrel had written out the price of barley in nine towns, in her best hand, with a border, and she gave it to me folded in four and said that it was the most useful thing that she knew. Lucan gave me a note. It was from his father. It said, *Many happy returns of the day. The enclosed has been checked,* and the enclosed was a good pen. Lucan stood in the doorway with his scarf pulled up while I read it and said that if I made one remark he would leave.
 
@@ -98,7 +98,7 @@ It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that
 
 I looked up.
 
-"I was twenty-eight," said the Speaker. "I didn't understand it. I have written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I didn't understand, and I tell you that in the whole of them there aren't twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. I should like you to. I've never shown them to anyone."
+"I was twenty-eight," said the Speaker. "I didn't understand it. I've written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I didn't understand, and I tell you that in the whole of them there aren't twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. I should like you to. I've never shown them to anyone."
 
 I read it for three hours.
 
@@ -106,7 +106,7 @@ I won't set down all that was in those books. It was a great deal. It was the lo
 
 And the Speaker told me, standing at her window with her back to us all, the rest of it. She told it as Anselm had, flatly, in order, as a woman reads out a will. She didn't leave out the thing that I should have liked to hear her leave out, which was that she had been afraid of me since the day that I was five.
 
-"You have the weight," said the Speaker. "I didn't know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I don't mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he's the heaviest child I have ever seen."
+"You have the weight," said the Speaker. "I didn't know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I don't mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he's the heaviest child I've ever seen."
 
 I didn't say anything. I was holding the little grey book, and I couldn't feel my hands.
 
@@ -134,4 +134,4 @@ I stood up. I put the little grey book on the desk, carefully, in the exact plac
 
 "Yes. I thought that you would." She drew a long breath. She looked past me at Lowell, and at Linnea with her ledger, and at the great grey window with the Well behind it. Her mouth did a thing that I shouldn't have expected from it. It wasn't a smile. It was very nearly the opposite.
 
-"In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I should like to see what it is that I have been guarding."
+"In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I should like to see what it is that I've been guarding."

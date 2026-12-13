@@ -12,7 +12,7 @@ She didn't wobble. She didn't call out. She simply went still all at once, the w
 
 "Em," she said.
 
-I was already climbing up beside her. "What is it?"
+I was already climbing up beside her. "What's it?"
 
 "That's not the Well." Her face had no color in it. She was staring down the ramp, along the wall, at the next long bend below us, where a loaded cart was crawling up the grade with a brown mule leaning into the shafts. "It's not weather either. I don't know what it is. It has a wrong shape." She swallowed. "It's coming up the road, Em. It's coming up the road under the cart."
 
@@ -36,7 +36,7 @@ The carter stopped dead and looked up the road at her.
 
 Dross made a small sound behind us. Brindle's apple stopped halfway to his mouth. I saw Ferrow, a little way back, take one slow step toward the rail, and fold his hands behind him, and watch.
 
-Nobody watched the cart. I noticed it then, as I have noticed it since, with the cold coming up my spine. They were looking at the girl, all three of them, and not at the road. They had come down the ramp to see what Sorrel would do.
+Nobody watched the cart. I noticed it then, as I've noticed it since, with the cold coming up my spine. They were looking at the girl, all three of them, and not at the road. They had come down the ramp to see what Sorrel would do.
 
 "The Says?" said the carter, faint and far off.
 
@@ -68,7 +68,7 @@ He hadn't moved. He stood with his apple at his mouth and his broad face blank, 
 
 I took my hand off my belt.
 
-I've thought about that second more than I have thought about almost anything. It wasn't a choice. It was only a sort of stop, as when a man puts his foot out for a stair that isn't there. Then I ran on, with nothing in my hands, and I heard Linnea shout "Fitch!" behind me in a voice I had never heard from her.
+I've thought about that second more than I've thought about almost anything. It wasn't a choice. It was only a sort of stop, as when a man puts his foot out for a stair that isn't there. Then I ran on, with nothing in my hands, and I heard Linnea shout "Fitch!" behind me in a voice I had never heard from her.
 
 Fitch went by me like a landslide.
 

@@ -60,7 +60,7 @@ The pipe ended in a tank of black stone with a little grey daylight lying on top
 
 On the floor by the wheel sat a man.
 
-He was small and bald, in a grey smock, with a lantern that had burned out and a flask and the heel of a loaf, and he had the largest ears that I have ever seen on a human being. He had been asleep. When two drowned children came up out of his tank he opened his eyes and looked at us, and didn't scream. He put his hands over his ears.
+He was small and bald, in a grey smock, with a lantern that had burned out and a flask and the heel of a loaf, and he had the largest ears that I've ever seen on a human being. He had been asleep. When two drowned children came up out of his tank he opened his eyes and looked at us, and didn't scream. He put his hands over his ears.
 
 "Not so loud," said the pipe-man.
 

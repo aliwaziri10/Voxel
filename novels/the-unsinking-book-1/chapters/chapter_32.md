@@ -60,9 +60,9 @@ Far above, at the top of the stair, there was the road. I couldn't see it from t
 
 Cindra wasn't looking down. I knew her by her blue arms.
 
-I looked along the rail for a tall thin man in grey, or for a neat one who cuts his food very small, and found neither. I had carried Lucan's warning back up the stairs of the infirmary with the water jug. Linnea heard it twice. Then she said that a boy who is tied by the waist to a rail, with a hundred neighbors looking at the knot, is a hard boy to call a smuggler, and that I was to make sure the knot was seen. She said it was a thin answer. We hadn't found a fatter one.
+I looked along the rail for a tall thin man in grey, or for a neat one who cuts his food very small, and found neither. I had carried Lucan's warning back up the stairs of the infirmary with the water jug. Linnea heard it twice. Then she said that a boy who's tied by the waist to a rail, with a hundred neighbors looking at the knot, is a hard boy to call a smuggler, and that I was to make sure the knot was seen. She said it was a thin answer. We hadn't found a fatter one.
 
-"What is it, Auditor?"
+"What's it, Auditor?"
 
 "The wind," I said, and came away from the rail.
 

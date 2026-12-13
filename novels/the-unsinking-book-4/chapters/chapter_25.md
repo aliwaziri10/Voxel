@@ -56,7 +56,7 @@ I went. I stopped a long pace short of the stile, which is as far as a man can r
 
 "That you stay." He looked past me at the plate. "Inside that ring, where I can see you, until the fiftieth day of autumn. On that day the Speaker will receive you at the Office, as she has wished to do since the summer. It's your birthday, you know. She remembered it herself."
 
-I counted. It's a habit that I have caught from Sorrel. "That's thirty-three days."
+I counted. It's a habit that I've caught from Sorrel. "That's thirty-three days."
 
 "You count well. Your mother did too."
 
@@ -140,7 +140,7 @@ Sorrel didn't cry. She said the price of barley to herself, twice, very quietly,
 
 I stood beside her and looked at the little door in the grey wall, and I knew what I had done. I had sold thirty-three days of my life for soup. It was the most expensive soup in the world, and I could think of no other way to have bought it. I knew exactly what Linnea would write in the third column, and I knew that she would write it without a single remark, which is the worst way of all.
 
-Ferrow rose when the light began to turn yellow. He folded the grey book into his coat and had the chair lifted. He didn't leave at once. He stood with his glove on the top of the stile, which wasn't dancing now, and he spoke as a man does who is giving back change.
+Ferrow rose when the light began to turn yellow. He folded the grey book into his coat and had the chair lifted. He didn't leave at once. He stood with his glove on the top of the stile, which wasn't dancing now, and he spoke as a man does who's giving back change.
 
 "One thing more, which isn't in the paper, because it's not a term but a courtesy. The plate keeps its own hours. If you wake in the night and hear it begin, don't walk toward it."
 

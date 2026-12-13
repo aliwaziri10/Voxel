@@ -6,7 +6,7 @@ The knot slid undone with a small, sad sigh, and the sack came down on my foot.
 
 He knelt on the shed floor with Cindra's cord in both fists and looked at the loop he had made as a baker looks at a loaf that has refused to rise. It was the cord off her cart, as thick as my wrist, and it had held a first-year over the Well and me under a beam. It had never slipped. That was what it was for.
 
-"The cage hitch doesn't slip," he said. "She told me a cage will go down on it with a full load of candles, and the candles will arrive in the order they left. I have tied it nine times and it has let go nine times. It's not the hitch. It's me."
+"The cage hitch doesn't slip," he said. "She told me a cage will go down on it with a full load of candles, and the candles will arrive in the order they left. I've tied it nine times and it has let go nine times. It's not the hitch. It's me."
 
 "It's the sack," said Linnea, without turning round. "A round thing in a loop is a thing arguing with the loop."
 
@@ -48,7 +48,7 @@ He washed at the bucket, loudly, and came back wiping his face on his sleeve, an
 
 She took a paper from inside her coat, folded in four, and flattened it on the bench with the heel of her hand. It had gone up on the long room door that evening in the clerk's small square hand, and she had copied it before the ink was dry and then, to be safe, copied the copy.
 
-"Six heats. Forty names, and ten of them first-years who don't know what they have agreed to. They cross one at a time, as in the trial, near stanchion to far, and the clerk puts his thumb on every sack and keeps the time and the steadiness. Fitch is in the first."
+"Six heats. Forty names, and ten of them first-years who don't know what they've agreed to. They cross one at a time, as in the trial, near stanchion to far, and the clerk puts his thumb on every sack and keeps the time and the steadiness. Fitch is in the first."
 
 "I didn't draw first," said Fitch, to the oats. "First drew me."
 
@@ -80,7 +80,7 @@ Linnea put down the pole.
 
 "Yes."
 
-"Good. I should have worried if you said no." She said it to the board. "A boy who is offered a bed after a season in a borrowed one, and doesn't want it, is lying or is a saint, and I've never met either. What did you tell him?"
+"Good. I should have worried if you said no." She said it to the board. "A boy who's offered a bed after a season in a borrowed one, and doesn't want it, is lying or is a saint, and I've never met either. What did you tell him?"
 
 "No."
 
@@ -124,7 +124,7 @@ He wiped his eyes. Then the laugh went out of him, and he sat with his hands ope
 
 "Now the three," said Linnea.
 
-She stood and took the sheets down off the wall, one, two, three, and laid them in a row on the bench under the lamp, and squared their edges with the flat of her hand. "I've kept these in three places for two months, as one keeps three quarrelsome relations in three rooms, so that they'll not compare notes. Tonight I have put them in one room."
+She stood and took the sheets down off the wall, one, two, three, and laid them in a row on the bench under the lamp, and squared their edges with the flat of her hand. "I've kept these in three places for two months, as one keeps three quarrelsome relations in three rooms, so that they'll not compare notes. Tonight I've put them in one room."
 
 She read them in the dull voice she reads dates in, and the dullness made it worse.
 

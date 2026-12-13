@@ -126,7 +126,7 @@ Anselm had come out of the shed during the noise. I hadn't seen him. He stood at
 
 "No."
 
-"Mm." He leaned the broom against the wall. It was the first time since the stair that he had said more than three words to me. "Before light tomorrow, at the shed. We were not finished." He turned to go in, and then, without looking round, he said the thing I had not heard since the day on the stair. "Again."
+"Mm." He leaned the broom against the wall. It was the first time since the stair that he had said more than three words to me. "Before light tomorrow, at the shed. We were not finished." He turned to go in, and then, without looking round, he said the thing I hadn't heard since the day on the stair. "Again."
 
 He went in, and shut the door.
 
@@ -136,4 +136,4 @@ I washed at the pump. Linnea held my coat and the ledger and a towel, and wrote 
 
 "You don't have to."
 
-"I keep it." His eyes went to my belt, and held there. "You think you're very clever. You went over my field as if it were a street. A boy who fails the Stone three times doesn't read ground like that. So you have been taught, or you were born with a thing nobody has told me about, and I'll find out which." He said it without heat, which was worse than if he had said it with. "Ferrow thinks you're hiding a secret, and so do I. The only difference is that I mean to learn what it is before he does."
+"I keep it." His eyes went to my belt, and held there. "You think you're very clever. You went over my field as if it were a street. A boy who fails the Stone three times doesn't read ground like that. So you've been taught, or you were born with a thing nobody has told me about, and I'll find out which." He said it without heat, which was worse than if he had said it with. "Ferrow thinks you're hiding a secret, and so do I. The only difference is that I mean to learn what it is before he does."

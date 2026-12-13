@@ -30,7 +30,7 @@ I said nothing. My boots had come a finger's breadth off the landing, and Sorrel
 
 There was a small sound at the crack. It was thin and clean, a tearing, like a page turned slowly along a ruler. The slit was growing as he spoke, a hair at a time, so that he might see out as well as hear.
 
-"Everything on this Stair that's not stone is held up by a Gift," said Vask. "The Warden and his apple. The tall one and his slabs. The big boy and his iron, and the young lady with her brace. It's a handsome arrangement, and it stands only as long as nobody on it is afraid. You've been afraid on every stair since the Rim, Master Thale. I felt it in the gallery. It went through my hands like a hand gone to sleep, all the way to the wrist." The tearing went on, hair by hair. "You'll be frightened again before noon. I need not lift a finger for that. I need only wait until you're afraid in the wrong place, and a Warden will let go of a landing with four people on it, and nobody will have cut anything at all. It'll have been the weather."
+"Everything on this Stair that's not stone is held up by a Gift," said Vask. "The Warden and his apple. The tall one and his slabs. The big boy and his iron, and the young lady with her brace. It's a handsome arrangement, and it stands only as long as nobody on it's afraid. You've been afraid on every stair since the Rim, Master Thale. I felt it in the gallery. It went through my hands like a hand gone to sleep, all the way to the wrist." The tearing went on, hair by hair. "You'll be frightened again before noon. I need not lift a finger for that. I need only wait until you're afraid in the wrong place, and a Warden will let go of a landing with four people on it, and nobody will have cut anything at all. It'll have been the weather."
 
 It went into me like a dropped plate, because it was true. Linnea had said it herself, in the dust, in front of Dross: the most dangerous thing on the Stair, and on our side. She had said it kindly. He said it kindly too. I couldn't tell the two kindnesses apart.
 
@@ -44,7 +44,7 @@ It went into me like a dropped plate, because it was true. Linnea had said it he
 
 "It's a hole." She had both fists in my belt now, and I felt her pull. "I'm not cold. I'm angry. It's a different thing, and it doesn't take tea."
 
-I wanted it. That's the part I have to put down, since I have put down the rest. I wanted the room with the lamp and the locked door and nobody in it that I could hurt. Everything I had been so careful of, the breathing, the counting, the three flights, could be put down in one stroke, and I stood on a Stair that was a wager and felt the offer like a cup of water. My hand came up. I don't remember deciding it. It came up and lay flat on Dross's slab, which was cold and smooth as a roof slate in winter.
+I wanted it. That's the part I have to put down, since I've put down the rest. I wanted the room with the lamp and the locked door and nobody in it that I could hurt. Everything I had been so careful of, the breathing, the counting, the three flights, could be put down in one stroke, and I stood on a Stair that was a wager and felt the offer like a cup of water. My hand came up. I don't remember deciding it. It came up and lay flat on Dross's slab, which was cold and smooth as a roof slate in winter.
 
 "Seven," said Sorrel.
 

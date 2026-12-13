@@ -36,7 +36,7 @@ This was true, and it was the difficulty. If I let go with both hands I'd rise, 
 
 "He's floating," said Sorrel.
 
-"Then he has time to listen." The old man's face appeared over the edge, grey and upside down. "Hold what you have got and don't squirm. I've been saving something up. Now is as good as any, since you can't walk away from it."
+"Then he has time to listen." The old man's face appeared over the edge, grey and upside down. "Hold what you've got and don't squirm. I've been saving something up. Now is as good as any, since you can't walk away from it."
 
 He lowered a coil of hauling line. Sorrel caught the end and passed it twice round my chest with great speed and tied a hauler's knot, and he took the slack round the barrow shaft and let me stay where I was.
 
@@ -54,7 +54,7 @@ I worked it out while the vine swayed. A bad night's Thinning that would have be
 
 "And the aching?"
 
-"Three days there, and your body will give out as a Crush gives out. You'll not be able to lift a spoon. It doesn't matter how clever you have been. It doesn't matter who needs you." He wasn't smiling now. His face had gone red from hanging, but he didn't draw back. "Don't be there on the fourth day."
+"Three days there, and your body will give out as a Crush gives out. You'll not be able to lift a spoon. It doesn't matter how clever you've been. It doesn't matter who needs you." He wasn't smiling now. His face had gone red from hanging, but he didn't draw back. "Don't be there on the fourth day."
 
 "What if we aren't finished?"
 

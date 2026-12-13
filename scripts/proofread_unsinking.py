@@ -25,7 +25,8 @@ def case(old, new):
 KEEP = ["matter of the weights you carry is not before the hall",
  "Wherever the Book says he, it is to be read as whoever", "but only that it is true",
  "It is for the safety of all", "Em, do not. *Do not.*", "because you will it to",
- "Would you have had me come round", "nobody in it will be asked"]
+ "Would you have had me come round", "nobody in it will be asked",
+ "It is not my shed", "What would you have told me", "Who is told", "One who is no Delver", "WHAT IS THERE", "what is there"]
 KEEP_PARAGRAPH = ["who is not a Delver", "\"The sitting is lost,\""]
 
 def swap(text, table, after="", guard=False):
@@ -52,13 +53,32 @@ def contract(t):
     t = re.sub(r'(["“])Let us\b', r"\1Let's", t)
     return swap(t, NOT)
 
+# second pass: "I have ever seen", "who is", "What is", "what I am doing"
+PART2 = r"(?:(?:ever|never|just|only|already|also|since) )?(?:been|got|seen|heard|had|done|read|told|found|come|gone|made|given|taken|known|brought|kept|left|said|thought|put|burst|lost|swept|written|rewritten|spent|drawn|sworn|tied|felt|meant|caught|hung|run|lain|let|flown|sat|eaten|shown|worn|[a-z]{3,}ed)\b"
+DOING = r"(?:afraid|doing|going|holding|called|handing|asked|about|thinking)\b"
+
+def extra(t):
+    for a, b in HAVE.items():
+        t = re.sub(r"\b(?:%s|%s)\b(?= %s)" % (a, a[0].upper() + a[1:], PART2), lambda m, b=b: case(m[0], b), t)
+    t = re.sub(r"\b([Ww]ho) is\b(?= [a-zA-Z])", r"\1's", t)
+    t = re.sub(r'(^|["“] ?|[.?!] )What is\b(?= [a-zA-Z])', r"\1What's", t)
+    for a, b in BE.items():
+        t = re.sub(r"\b%s\b(?= %s)" % (a, DOING), lambda m, b=b: case(m[0], b), t)
+    return t
+
+def narration(p):
+    # a paragraph that counts words: leave anything quoted exactly as it is
+    bits = re.split(r'("[^"]*"|“[^”]*”)', p)
+    return "".join(b if i % 2 else extra(contract(b)) for i, b in enumerate(bits))
+
 def paragraph(p):
-    if p.startswith(("#", "<!--")) or COUNTS.search(p) or any(k in p for k in KEEP_PARAGRAPH):
+    counting = bool(COUNTS.search(p))
+    if p.startswith(("#", "<!--")) or any(k in p for k in KEEP_PARAGRAPH):
         return p
     for i, k in enumerate(KEEP):
         p = p.replace(k, "\x00%d\x00" % i)
     bits = re.split(r"(\*[^*\n]+\*)", p)
-    p = "".join(b if i % 2 else contract(b) for i, b in enumerate(bits))
+    p = "".join(b if i % 2 else (narration(b) if counting else extra(contract(b))) for i, b in enumerate(bits))
     for i, k in enumerate(KEEP):
         p = p.replace("\x00%d\x00" % i, k)
     return p

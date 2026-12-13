@@ -68,7 +68,7 @@ Fitch looked at the peg. It took him a while, and I watched the understanding ar
 
 "Fitch." Linnea put the notebook away with great care, the way you put away a receipt. "I'm not saying you took it. You couldn't draw a page out of a book like that if you were paid. You burst sacks."
 
-"I have burst four sacks this week and paid for every one," said Fitch, with dignity.
+"I've burst four sacks this week and paid for every one," said Fitch, with dignity.
 
 "I'm asking what you told the storekeeper."
 

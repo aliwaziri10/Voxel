@@ -18,7 +18,7 @@ They hauled me down and I came fighting, and when I was on the leads I took Luca
 
 "Let go of me," I said.
 
-"I have let go of you. It's you that has hold."
+"I've let go of you. It's you that has hold."
 
 "She has a broken leg. She has a fever. He has six men."
 

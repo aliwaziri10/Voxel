@@ -72,7 +72,7 @@ He turned on the bench, so that he sat full toward me. I think it was the first 
 
 "A Slate hand and a Granite hand together, from above. Forty men, for three days. It wouldn't open again from this side, not by any Gift, and I don't think it would call anyone ever again." He watched me. "She doesn't wish to. She's afraid of that circle, and she's afraid of what lies under it, and she's more afraid of you. She told me that if you stood on the right side of it on the fiftieth day, she would hold her hand. If you didn't, she wouldn't."
 
-"What is the right side?"
+"What's the right side?"
 
 "I don't know." He gave a small, dry, wretched laugh. "I don't think that she does."
 
@@ -124,7 +124,7 @@ She held it to the lamp. She read it twice. I watched her go over it with her pe
 
 "So he lied."
 
-"No." She said it slowly. "It was true when he wrote it. He hadn't told you. He wrote it down in plain words on the leaf, eleven years ago, that he *would,* and then he left it standing there, in his own hand, saying that he had, for eleven years. A thing in a grey book is the truth. It doesn't matter if it hasn't happened yet." She looked up. "He didn't change a word of what she said. He only corrected himself. It's the first time that I have ever known him to do it."
+"No." She said it slowly. "It was true when he wrote it. He hadn't told you. He wrote it down in plain words on the leaf, eleven years ago, that he *would,* and then he left it standing there, in his own hand, saying that he had, for eleven years. A thing in a grey book is the truth. It doesn't matter if it hasn't happened yet." She looked up. "He didn't change a word of what she said. He only corrected himself. It's the first time that I've ever known him to do it."
 
 "What does that mean?"
 

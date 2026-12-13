@@ -20,7 +20,7 @@ Vey didn't need to look. "Stamp what comes up from the Third," he said. "Stamp i
 
 "And you didn't ask?"
 
-"Who would I ask? There was no name." He looked round at us, one after another, as if one of us might tell him. "It was good paper. It was very good paper, sir. A man doesn't send back good paper to ask who it is from. He thinks, somebody up there knows what he is doing. He thinks, if it were wrong, they wouldn't dare to write it down."
+"Who would I ask? There was no name." He looked round at us, one after another, as if one of us might tell him. "It was good paper. It was very good paper, sir. A man doesn't send back good paper to ask who it is from. He thinks, somebody up there knows what he's doing. He thinks, if it were wrong, they wouldn't dare to write it down."
 
 "How many times did you press it?"
 
@@ -72,7 +72,7 @@ Lowell was already at the desk. His pen wouldn't take. He shook it, swore under 
 
 "They may try," said Lowell. "Sit still."
 
-"Forty," said Dross. "Forty-one. I have lost my place. I shall go back to thirty."
+"Forty," said Dross. "Forty-one. I've lost my place. I shall go back to thirty."
 
 Lowell opened the House Book. He turned the pages without hurry, found the place, and shut it again without reading from it.
 

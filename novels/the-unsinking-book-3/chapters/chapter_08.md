@@ -92,7 +92,7 @@ She was looking at what I held.
 
 My aunt took it from me. She didn't take the turns, only the cord about its middle, and she turned the hitch in her fingers and read it, and her mouth went thin. I hadn't seen her touch a knot for years without saying a thing about it. She said nothing for as long as I could have counted twelve.
 
-"That's a cage man's knot," she said at last. "Whoever tied it is afraid it'll not hold. That makes him the right man to tie it." She set it down with great care. "Keep it dry. Don't let it near that man's hand." She dug in her coat. "A person in a plain slate coat put this into my fist on the platform, with the lamp-oil receipt, and was gone before I got my mouth open. I thought it was a bill."
+"That's a cage man's knot," she said at last. "Whoever tied it's afraid it'll not hold. That makes him the right man to tie it." She set it down with great care. "Keep it dry. Don't let it near that man's hand." She dug in her coat. "A person in a plain slate coat put this into my fist on the platform, with the lamp-oil receipt, and was gone before I got my mouth open. I thought it was a bill."
 
 It was a square of paper folded flat and small, with no seal and no name. I opened it under the lamp. A pen had been used on it with a great deal of anger. The hand was upright and pressed so hard that it had gone through the paper at the foot, in a tear shaped like a V.
 
@@ -120,7 +120,7 @@ Linnea took the paper from me by its edge. She read it with her finger an inch a
 
 "Then I shall take it as one."
 
-"Who is V?" said Sorrel.
+"Who's V?" said Sorrel.
 
 "A boy I once wished the worst on," I said, "and who walked straight anyway."
 

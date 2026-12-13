@@ -2,7 +2,7 @@
 
 "Don't let go," the girl said again, and I told her I was working on it.
 
-My left hand was going numb on the vine. The old bean root had held my weight and the belt's, and the roots creaked at every sway, a long green sound like a loaded cart on a bad axle. Below my boots the Well went down and down. It breathes out at noon, as I have said, and what came up the wall just then smelled of cold iron and wet stone and far away. The girl hung off the end of my right arm like a flag. When the wind dropped, she sank to the length of her sleeve. When it rose, she lifted her boots and giggled.
+My left hand was going numb on the vine. The old bean root had held my weight and the belt's, and the roots creaked at every sway, a long green sound like a loaded cart on a bad axle. Below my boots the Well went down and down. It breathes out at noon, as I've said, and what came up the wall just then smelled of cold iron and wet stone and far away. The girl hung off the end of my right arm like a flag. When the wind dropped, she sank to the length of her sleeve. When it rose, she lifted her boots and giggled.
 
 She had stopped being frightened. I envied her.
 

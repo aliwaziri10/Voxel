@@ -96,7 +96,7 @@ The noise died by degrees.
 
 "A Gift works in the dark," said the Shale woman. "Ask any Delver. If it's his, it'll work in the dark."
 
-I said yes before Lowell could open his mouth. I'd like to say I weighed it. I had never been so pleased with myself in my life, and a boy who is pleased with himself says yes to anything that has a roof.
+I said yes before Lowell could open his mouth. I'd like to say I weighed it. I had never been so pleased with myself in my life, and a boy who's pleased with himself says yes to anything that has a roof.
 
 I noticed one more thing, and I didn't know what to do with it. Ferrow's pen had started to move before the old man finished speaking. He didn't look up. He didn't look surprised. He wrote as if he were filling in a line he had ruled himself.
 
@@ -136,7 +136,7 @@ I shut my mouth.
 
 "And the scale says it can't be trusted any longer," said the Slate elder, with a faint cough that might have been satisfaction.
 
-"A boy who is light for a girl in the wind," said the Granite elder, "and heavy for a bag under a roof." He didn't say it unkindly. He said it plainly, and he said it to the roof. "I have no more questions."
+"A boy who's light for a girl in the wind," said the Granite elder, "and heavy for a bag under a roof." He didn't say it unkindly. He said it plainly, and he said it to the roof. "I have no more questions."
 
 Lowell stood up. He closed the House Book on his thumb, and when he spoke his voice was steady. "The proof is given," he said. "It says what it says. The hall will have the record, in full, with the figures."
 

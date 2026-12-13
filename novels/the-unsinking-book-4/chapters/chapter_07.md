@@ -50,7 +50,7 @@ She was on the roof of the Winding House, beside the great wheel that didn't tur
 
 "Longer how?"
 
-"Between breaths. At noon the Well waited a short count. Now it waits a long one. And when it comes it comes harder." She took the bowl and warmed her hands on it. "It's like a man who is saving up."
+"Between breaths. At noon the Well waited a short count. Now it waits a long one. And when it comes it comes harder." She took the bowl and warmed her hands on it. "It's like a man who's saving up."
 
 I didn't like that. I didn't like how exact it was. I sat down beside her on the cold slates and thought about the cracks that fear leaves in stone, and about two Wardens swaying at the lip for ninety counts with nobody coming, and I didn't say anything for a while.
 
@@ -72,7 +72,7 @@ He picked up the broom.
 
 Linnea was in the long room at the end of the table, with the lamp turned down and the ledger flat in front of her and her bad leg stretched out on a second chair. She hadn't eaten. There was a bowl at her elbow that Fitch had put there, with a spoon standing in it, and the soup had developed a skin. She didn't look up when I came in.
 
-"You went up a full hand at the lip before Sorrel talked you down," she said. "Sorrel reported it. I have written it."
+"You went up a full hand at the lip before Sorrel talked you down," she said. "Sorrel reported it. I've written it."
 
 "I know. I'm sorry. The crack was mine."
 
@@ -94,7 +94,7 @@ I didn't know what to say. I said, "He's a good person."
 
 "I know. I've recorded it." She picked up the spoon at last and ate one mouthful of cold soup with great composure, and I saw that her hand was shaking. "Eat something, Thale. It's the only instruction I have for tonight."
 
-I ate. It was the best soup I have ever had, and nobody had to tell me that.
+I ate. It was the best soup I've ever had, and nobody had to tell me that.
 
 I was in the passage on my way to bed, half asleep on my feet, with the lightness pulling at my heels, when Sorrel came down the stairs three at a time with her hair on end and her boots in her hand. She caught my sleeve. It was well past midnight, and the House had gone quiet except for the kettle and a clerk snoring somewhere above us, and she didn't say anything. She pulled me up the stair by the arm, and out through the window, and along the ledge to the roof.
 

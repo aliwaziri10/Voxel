@@ -126,7 +126,7 @@ He was a long time answering. "You'll put it back as you found it."
 
 "I'll put it back exactly as I found it. That's the trouble with how I found it."
 
-He took the weight of the arm in one hand and the pan in the other. Linnea set her thumbnail under the head of the little iron peg and eased it out. It came without any fight at all. A pin that has sat in its seat for longer than I have been alive ought to stick, and squeal, and want a tap. This one slid out like a spoon from honey.
+He took the weight of the arm in one hand and the pan in the other. Linnea set her thumbnail under the head of the little iron peg and eased it out. It came without any fight at all. A pin that has sat in its seat for longer than I've been alive ought to stick, and squeal, and want a tap. This one slid out like a spoon from honey.
 
 It was dark from end to end, the same old brown-black as the hook, and I couldn't see anything wrong with it. Linnea carried it to the door, pushed the door open with the end of her pole, and held the pin up in the plain daylight between her finger and thumb. She turned it slowly.
 

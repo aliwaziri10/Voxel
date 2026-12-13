@@ -176,4 +176,4 @@ I was feeling in my pocket when I heard the pen.
 
 It's a small noise. In that silence it carried very well. Ferrow had the grey book open on his knee and he was writing in it, in grey ink, at his ease. He wrote for what seemed a long time. He blotted the line. Then he raised his eyes, past me, past the Witness and the headmaster and the whole dripping court, and they came to rest on the small figure with her hand out.
 
-"Who is that child?" said Ferrow, to nobody at all.
+"Who's that child?" said Ferrow, to nobody at all.

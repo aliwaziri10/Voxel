@@ -28,7 +28,7 @@ Linnea had already sat down on a block of cut stone at the foot of the Stair wit
 
 "The Stair," she said. "Seven landings, counted from where we stand. Fourteen cores, two to a landing, one at the turn side and one at the head side. I shall say this once, to all of you together, because I'll have to say it again to Warden Dross whether I wish to or not, and he will tell the Examiner what the Examiner knows already." She looked up. "Dross, you may keep your face as it is."
 
-"I report what I am asked to report," said Dross, stiffly. He stood with his hands clasped behind him as if the dust might do him harm.
+"I report what I'm asked to report," said Dross, stiffly. He stood with his hands clasped behind him as if the dust might do him harm.
 
 "Then I'm asking you to report it correctly. Three things. First, Garrick Vask can reach every one of the fourteen cores from behind the wall, and he can't cut what he can't reach. Second, he's a tidy man. His page named three landings, the second, the fourth and the sixth, on the turn side, and I believe the page. I don't believe the day it was written. He has had a night to think, and a man who writes down his plans also crosses them out." She tapped the pole in the dust. "Third. Emrys Thale is the most dangerous thing on this Stair, and he's on our side."
 
@@ -60,7 +60,7 @@ Linnea didn't smile. She had said it as she says the price of oats, and it went 
 
 Linnea turned the pole to the head of her dust ladder.
 
-"The front party. Dross first, because he counts, and he tries every step with his boot. Brindle on the outer side, tapping the parapet, because he listens. Then me. Then Fitch, who is the strongback. He carries the rope, he carries me over anything that has been cut, and he carries the loaf."
+"The front party. Dross first, because he counts, and he tries every step with his boot. Brindle on the outer side, tapping the parapet, because he listens. Then me. Then Fitch, who's the strongback. He carries the rope, he carries me over anything that has been cut, and he carries the loaf."
 
 "I have the rope," said Fitch. He had forty fathoms of House rope across one shoulder, the rope Ferrow had given us in the gear shed, with a cage hitch at the end of it that I tried not to look at. "I have the loaf. And I have Linnea."
 
@@ -130,7 +130,7 @@ I said nothing at all.
 
 "And if I can't?"
 
-"Then count the steps again." She put out her hand and with two fingers straightened the collar of my coat, a thing she hadn't done since the Winding House. "You're not the thing on this Stair that will hurt me, Em. Hold on to that. What will hurt me is a man with a cleaver's hands and a tidy mind. You're only what he is afraid of. I find that's a very good thing to be, in the circumstances."
+"Then count the steps again." She put out her hand and with two fingers straightened the collar of my coat, a thing she hadn't done since the Winding House. "You're not the thing on this Stair that will hurt me, Em. Hold on to that. What will hurt me is a man with a cleaver's hands and a tidy mind. You're only what he's afraid of. I find that's a very good thing to be, in the circumstances."
 
 She went back round the stack, and her brace clicked on the stone, and I stayed one moment longer with my back to the dust. The plan was sound. It depended on my being afraid of the right thing at the right distance, and I had never in my life been afraid of anything on purpose.
 

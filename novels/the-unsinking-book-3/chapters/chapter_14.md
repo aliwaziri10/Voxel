@@ -52,7 +52,7 @@ At the Stone she stopped. She handed her pole to Tarn, who took it in both hands
 
 "The candle is lit," said Tarn.
 
-His voice was not the voice of the man who had hummed over a bowl. It was a thin high carrying voice, the voice of the rite itself, and it rang oddly off the shelf of rock overhead. "The Book gives a set time and a set load. The set time is one burn of this candle, from the top to the foot. The set load is the weight you see. The candidate holds the Gift she has, which is Loam, which is Bearing, against the Pressure of this Terrace, and she holds it with her hand on the Stone, and she does not put it down. The Witness stands for the Book. At the last breath the Witness speaks one word." He drew in air. "Miss Drummond. Take the load."
+His voice wasn't the voice of the man who had hummed over a bowl. It was a thin high carrying voice, the voice of the rite itself, and it rang oddly off the shelf of rock overhead. "The Book gives a set time and a set load. The set time is one burn of this candle, from the top to the foot. The set load is the weight you see. The candidate holds the Gift she has, which is Loam, which is Bearing, against the Pressure of this Terrace, and she holds it with her hand on the Stone, and she does not put it down. The Witness stands for the Book. At the last breath the Witness speaks one word." He drew in air. "Miss Drummond. Take the load."
 
 She bent. She took the strap in her right hand.
 

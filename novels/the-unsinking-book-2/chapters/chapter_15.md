@@ -20,7 +20,7 @@ He went. I'll say for Wyn that he walked off like a boy who has been given an im
 
 Anselm came through the yard gate as the last lamp caught. He had a can of oil in each hand and the broom over his shoulder, and he stopped inside the arch as a man stops who has smelled smoke. He looked at the lip of the shaft, where the line lay in a wet coil. He looked at the beam. He looked at Fitch's sleeves, which had stopped smoking and still smelled of it, and at my right hand, which I was holding in my left as though it belonged to someone else.
 
-"I heard the rope from the gate," he said. "A rope has a note when it's loaded wrong. Who is hurt?"
+"I heard the rope from the gate," he said. "A rope has a note when it's loaded wrong. Who's hurt?"
 
 "Nobody," said Linnea. "That's the difficulty."
 
@@ -100,7 +100,7 @@ I looked at the column. It was white. It seemed to me that the whole shed had st
 
 "Cost," she said. "Em."
 
-"Cold, first. It goes down my arm and out of my fist into whatever I am holding, and when I take it back it comes up again, and I feel that part for a good while." I turned my hand over. "Then the other. I go light. Not as the boy did. Slowly, all through. It fades."
+"Cold, first. It goes down my arm and out of my fist into whatever I'm holding, and when I take it back it comes up again, and I feel that part for a good while." I turned my hand over. "Then the other. I go light. Not as the boy did. Slowly, all through. It fades."
 
 "By?"
 

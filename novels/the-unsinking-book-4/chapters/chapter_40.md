@@ -92,7 +92,7 @@ It was cold. That's all. It was cold, flat, grey, worn rock, with a skin of dust
 
 I went on. Five. Six. The note climbed and the pillars took it up, one by one, round the whole ring, until the air was a ringing with no bell in it. I could feel it in my teeth. I could feel it in the long bone of my arm where the cord lay. It was exactly as it had been on the night when I walked. It was a great slow patient thing, counting in threes, and it knew who I was.
 
-And I was afraid. I'll say it. I was more afraid than I have ever been, and I have hung from a bracket over three thousand fathoms of dark. I stood in the middle of that singing and I looked for the thing in me that would walk. I looked for it everywhere. I searched myself like a man turning out his pockets in a house that's on fire.
+And I was afraid. I'll say it. I was more afraid than I've ever been, and I've hung from a bracket over three thousand fathoms of dark. I stood in the middle of that singing and I looked for the thing in me that would walk. I looked for it everywhere. I searched myself like a man turning out his pockets in a house that's on fire.
 
 It wasn't there.
 
@@ -166,7 +166,7 @@ Linnea sat down beside me on the stone. She had taken the pole out of the earth.
 
 "I don't know what to call it," she said.
 
-"What is it for?"
+"What's it for?"
 
 "Things that aren't recorded yet." She looked at the cord in my hand. "I should like to read that, Thale. I have a flour bin lid and a mile of waxed hemp and a very great deal of the winter."
 

@@ -64,7 +64,7 @@ I nodded back. I felt my own neck go hot.
 
 His father said a few words I couldn't hear. Lucan got into the carriage. The door shut, and the grey horses leaned into the traces, and he looked back out of the window once, over his shoulder, as the wheels began to turn, and then the carriage was in the gate and the gate was empty.
 
-"Second," said Fitch, at my other elbow. He had come up with his mouth full. "He ranked second, and his father took him home in a carriage without a name on it, and I think it's the saddest thing I have ever seen. Em. Do you think he will come back?"
+"Second," said Fitch, at my other elbow. He had come up with his mouth full. "He ranked second, and his father took him home in a carriage without a name on it, and I think it's the saddest thing I've ever seen. Em. Do you think he will come back?"
 
 "I don't know."
 
@@ -76,7 +76,7 @@ His father said a few words I couldn't hear. Lucan got into the carriage. The do
 
 "That's the right thing to be afraid of."
 
-"You're only saying that because you're a coward who is also brave." He put the paper away, and looked at me sidelong, and his eyes were suddenly bright. "I shall go down first and I shall tell the rock you said hello."
+"You're only saying that because you're a coward who's also brave." He put the paper away, and looked at me sidelong, and his eyes were suddenly bright. "I shall go down first and I shall tell the rock you said hello."
 
 "Don't tell the rock anything."
 
@@ -102,7 +102,7 @@ FERROW, H. EXAMINER.
 
 I read it twice. The second time I read it the way Linnea reads, with a finger an inch above the paper, so that I shouldn't mistake a letter. It didn't change. It said that in the spring the boy who had been last on the list in autumn, who hadn't been a Delver, who had been told by a whole hall that the Rite was closed to him for good, would go down to the Third Terrace under the eye of the man who had written that line.
 
-"The Third Terrace," said Linnea, quietly. "Shale. A Shale Gift cleaves. It parts the rock along a line, and the rock obeys. Lowell taught us that the first morning. That's the whole of a Shale hand." She didn't take her eyes from the paper. "A party that goes into Shale needs Witnesses of the Second to stand for anyone who goes below it. It's a rule of the Book. It has always been a rule. That's Fitch. They have put Fitch in because the Book needs him, and it's the first time in my life I've been sorry for a man being needed."
+"The Third Terrace," said Linnea, quietly. "Shale. A Shale Gift cleaves. It parts the rock along a line, and the rock obeys. Lowell taught us that the first morning. That's the whole of a Shale hand." She didn't take her eyes from the paper. "A party that goes into Shale needs Witnesses of the Second to stand for anyone who goes below it. It's a rule of the Book. It has always been a rule. That's Fitch. They've put Fitch in because the Book needs him, and it's the first time in my life I've been sorry for a man being needed."
 
 "I'm a very good Witness," said Fitch, with immense dignity. "I shall stand where I'm told, and I shall eat my buns."
 

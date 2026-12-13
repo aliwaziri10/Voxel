@@ -8,7 +8,7 @@ He didn't say why. I think that he didn't know. He sat with his big hands hangin
 
 "In threes," said Linnea.
 
-"In threes. And she said what I have told you. 'Then someone is counting.' She said it quite calmly. She was the calmest person I ever met. And then she said, 'And I should very much like to know to whom.'"
+"In threes. And she said what I've told you. 'Then someone is counting.' She said it quite calmly. She was the calmest person I ever met. And then she said, 'And I should very much like to know to whom.'"
 
 Fitch had edged closer to Lucan without noticing. Lucan didn't seem to mind.
 
@@ -60,7 +60,7 @@ It was beginning to grow grey in the east. I hadn't noticed. A pale seam had ope
 
 "With the figure struck through," I said.
 
-"Aye. In red ink. And beside it, in the margin, in a very good hand, two words. *Depth not known.*" His jaw worked. "They did not say that she was wrong. Do you understand? They never said it was wrong. A Surveyor can bear to be told that she is wrong. They said only that it was not known. And in the same week her commission at the Crown was ended, and the line she had made was sent for, and taken away in a closed cart."
+"Aye. In red ink. And beside it, in the margin, in a very good hand, two words. *Depth not known.*" His jaw worked. "They didn't say that she was wrong. Do you understand? They never said it was wrong. A Surveyor can bear to be told that she's wrong. They said only that it wasn't known. And in the same week her commission at the Crown was ended, and the line she had made was sent for, and taken away in a closed cart."
 
 "Where?" said Lucan, low.
 

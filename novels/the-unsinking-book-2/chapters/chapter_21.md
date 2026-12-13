@@ -50,7 +50,7 @@ Anselm sank the axe in the block, and it took him two tries, and he left it stan
 
 "You didn't let me. It was an order."
 
-"I stood in that corner and I let a boy of mine walk down twenty-one steps to be weighed by Henrik Ferrow with a post for a rope. I told you to stop at the top. That's not teaching. That's putting a plank across a river and wishing." He sat down on an upturned crate, in two parts. "Give me the axe. No. Take it. You split. A man who is angry should be given an axe, and so should a boy who is afraid, and I find I'm both of them. Split, and I'll talk, and nobody is to look at my face."
+"I stood in that corner and I let a boy of mine walk down twenty-one steps to be weighed by Henrik Ferrow with a post for a rope. I told you to stop at the top. That's not teaching. That's putting a plank across a river and wishing." He sat down on an upturned crate, in two parts. "Give me the axe. No. Take it. You split. A man who's angry should be given an axe, and so should a boy who's afraid, and I find I'm both of them. Split, and I'll talk, and nobody is to look at my face."
 
 I took the axe. It was heavy and ordinary and dry-handled, and I set a short length of ash on the block and brought the blade down on it, and it fell in two. I set the next piece up. The cold in my wrist, awake again in the open morning, lay quiet and warm as a cat. It wasn't the stopped thing of the Hall. I hadn't known how much I would love it for being merely alive. My right arm ached from the shoulder to the fingertips, the dull flat ache of a limb that has been held in snow, and I didn't mind it at all.
 
@@ -126,7 +126,7 @@ She hadn't moved from the board. She had one hand flat on her ledger and the oth
 
 I thought of Ferrow's bare hands, an arm's length from her ear, and of five people and a scale who might have turned round. "If he had turned, Miss Drummond," said Anselm, low, "I should have been very sorry about a stool."
 
-"He did not turn." She turned her wrist over. On the pale inside of it, under the dates, in the smallest hand I have ever seen on a person, was a single word. She held it out to us, one at a time, as a jeweler shows a ring.
+"He did not turn." She turned her wrist over. On the pale inside of it, under the dates, in the smallest hand I've ever seen on a person, was a single word. She held it out to us, one at a time, as a jeweler shows a ring.
 
 "It is in his square hand," she said. "The second line. One word, and no more."
 

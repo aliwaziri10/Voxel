@@ -50,7 +50,7 @@ We looked down. The pig had followed us. It sat in the doorway with its chin on 
 
 Linnea blinked. "Stand, sir?"
 
-"A candle for the Rite burns in thirds. A Loam hand holds its weight under the Clay Pressure for the first, and finds out in the second what it has been lying to itself about, and by the third it has either remembered how to be stubborn or it hasn't." His eyes came up at last, and they were pale and gentle, and I thought for a moment I was being looked at by a old stone. "I'd like to see how you do it. Not for the House. For me. I've kept this Stone forty years. I should like to know what I am handing a thing to."
+"A candle for the Rite burns in thirds. A Loam hand holds its weight under the Clay Pressure for the first, and finds out in the second what it has been lying to itself about, and by the third it has either remembered how to be stubborn or it hasn't." His eyes came up at last, and they were pale and gentle, and I thought for a moment I was being looked at by a old stone. "I'd like to see how you do it. Not for the House. For me. I've kept this Stone forty years. I should like to know what I'm handing a thing to."
 
 She didn't answer for a moment. Then she set her pole against the wall.
 
@@ -132,11 +132,11 @@ The bird shook out its wings. It rose a hand's breadth into the air above her pa
 
 None of us said a thing. Under the lamp Linnea had gone absolutely still, with her pencil above the page, and I saw her read the sentence in her head over and over, as a woman reads a bill. Then she wrote it down. She wrote the words as Sorrel had said them, and a line under them, and then, for the first time that I had ever seen, she took the pencil and drew a second line under the first.
 
-"What is that?" said Sorrel.
+"What's that?" said Sorrel.
 
 "A column," said Linnea. "I keep a column."
 
-"What is in it?"
+"What's in it?"
 
 "Things I've not yet worked out." She put the pencil away. "I don't wish to work this one out tonight."
 

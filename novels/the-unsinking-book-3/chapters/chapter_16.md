@@ -16,7 +16,7 @@ Sorrel was sitting on the parapet with her legs hanging over the Well, which tur
 
 An old woman in a brown coat came up the lane with a basket on her arm. I had last seen her at the Rite, holding a mud goat. She didn't speak to us. She bent, scooped the pig into the basket as one scoops a loaf from an oven, and told it, "You're too fond of people. It'll be the death of you." The pig screamed all the way back through the gate. Fitch watched it go with one hand flat on his chest, like a man seeing off a ship.
 
-"We have lost a quarter of an hour to a pig, Mr. Pennywhistle," said Henrik Ferrow.
+"We've lost a quarter of an hour to a pig, Mr. Pennywhistle," said Henrik Ferrow.
 
 He stood a little apart in his clean grey coat, with his gloves on again and the small grey book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light isn't. Shall we?"
 

@@ -34,7 +34,7 @@ Linnea was quiet for a moment. "I know. I have a column for them."
 
 "What does it say?"
 
-"It says that I don't know what they have been told." She tapped the ledger. "WHAT THE HOUSE SAYS. WHAT IS THERE. We know what the Office says to us. We have no idea what it says to them. A person who is pushing a wall because he believes in it can be asked one question. A person who is pushing it because he is afraid can be asked another."
+"It says that I don't know what they've been told." She tapped the ledger. "WHAT THE HOUSE SAYS. WHAT IS THERE. We know what the Office says to us. We have no idea what it says to them. A person who's pushing a wall because he believes in it can be asked one question. A person who's pushing it because he's afraid can be asked another."
 
 "I'll go," I said. "If it stops them. If I go to the Office, they go home to their mothers."
 
@@ -48,7 +48,7 @@ She didn't argue. She lifted her pole and set the iron foot of it down on the to
 
 "I know how to speak to Slate," said a voice behind us.
 
-Lucan had come up with a slice of bread in one hand and the scarf wound three times round his neck. He had the look of a boy who has been rehearsing a sentence for a while and has decided to say it before it spoils. "At the Winding House, the Slate prefects talked through the dormitory wall at night. A word said against stone goes into the palms of anyone who has their hands on the other side. They used it to cheat at cards." He bit the bread. "I have lost a great deal of money to it."
+Lucan had come up with a slice of bread in one hand and the scarf wound three times round his neck. He had the look of a boy who has been rehearsing a sentence for a while and has decided to say it before it spoils. "At the Winding House, the Slate prefects talked through the dormitory wall at night. A word said against stone goes into the palms of anyone who has their hands on the other side. They used it to cheat at cards." He bit the bread. "I've lost a great deal of money to it."
 
 "They would hear you," said Linnea slowly. "And so would the grey Warden who walks round them."
 
@@ -68,7 +68,7 @@ Lucan put his lips almost against the stone. When he spoke it was in a voice I h
 
 "Hands on the wall," he said. "Hands on the wall. Anyone."
 
-Nothing. I counted ten breaths. Then, out of the stone itself, so faint and ticklish that it might have been the buzz of a fly in a cupped hand, a voice said, "Who is there?"
+Nothing. I counted ten breaths. Then, out of the stone itself, so faint and ticklish that it might have been the buzz of a fly in a cupped hand, a voice said, "Who's there?"
 
 "A friend," said Lucan. "Is anyone near you?"
 
@@ -126,13 +126,13 @@ Fitch put both hands over his face.
 
 "After the House," said the voice.
 
-My cold went. It went out of me all at once, the way water goes out of a basin, and the ring went with it. The wall woke. I felt it wake under my palm, the hum swelling up through my wrist like a shout, and somewhere on the far side a man's boots stopped on the cobbles, and a man's voice, mild and curious, said, "Who is speaking?"
+My cold went. It went out of me all at once, the way water goes out of a basin, and the ring went with it. The wall woke. I felt it wake under my palm, the hum swelling up through my wrist like a shout, and somewhere on the far side a man's boots stopped on the cobbles, and a man's voice, mild and curious, said, "Who's speaking?"
 
 "Nobody," said the girl, in a perfectly calm voice, and then nothing else.
 
 I was in the air. I don't remember rising. I remember the straw dropping away under my cheek and Lucan's hand clamped on my belt and the rafters of the gatehouse coming at my face, and I remember Linnea's pole swinging across and the iron foot of it hooking my coat. And I remember, above all, Dross.
 
-He hadn't been there. He was there now, between the split planks and the yard, with his ledger held up in front of him like a shield and his face as stern as a stone. He walked up to the gate. He looked at the oak. And in the loudest voice I have ever heard him use, he began to count the planks.
+He hadn't been there. He was there now, between the split planks and the yard, with his ledger held up in front of him like a shield and his face as stern as a stone. He walked up to the gate. He looked at the oak. And in the loudest voice I've ever heard him use, he began to count the planks.
 
 "That's one," said Dross. "That's two. That's a split plank, which is an irregularity. That's three."
 

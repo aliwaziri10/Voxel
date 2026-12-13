@@ -50,7 +50,7 @@ There was Lucan, who had seen the carts loaded at dusk with a Warden sitting on 
 
 "Then it's three pieces of a thing that he can't make any other shape."
 
-"It's a fine page," said Lucan, reading it upside down. "What is it for? There's no court. The Speaker is the court. My father sits under her, and he would read this and finish a letter about it."
+"It's a fine page," said Lucan, reading it upside down. "What's it for? There's no court. The Speaker is the court. My father sits under her, and he would read this and finish a letter about it."
 
 "It's not for a court." Linnea looked at the lantern by the stile, pale now in the daylight. "Thale. What did he say that he was proud of?"
 
@@ -98,7 +98,7 @@ It was a dreadful smile. She had studied it.
 
 "Were there carts?" I shouted. "Three carts! You liar!"
 
-"Stop," said Linnea. "You have lost. The moment that you call him a liar he has something to be hurt about, and he will go and be hurt about it instead. Ask. Only ask. Then shut your mouth, however long it takes."
+"Stop," said Linnea. "You've lost. The moment that you call him a liar he has something to be hurt about, and he will go and be hurt about it instead. Ask. Only ask. Then shut your mouth, however long it takes."
 
 "How long will it take?"
 

@@ -18,7 +18,7 @@ Linnea had gone in first, because she was the smallest of the three of us who ha
 
 "I'm out. I've been out since supper."
 
-I came across the yard fast, and quietly, as a boy runs who has been told to run quietly by a girl on a wall. Sorrel sat on the slab beside the sill, swinging her boots. She had a heel of bread in each hand, and she had refused, with heat, to go in. "I'm not going in a box," she had said. "I'll sit where I can feel the sky. I'm the only one here who is any use at all, and it isn't for this." She looked at Fitch's boots, and then at me, and she didn't look pleased.
+I came across the yard fast, and quietly, as a boy runs who has been told to run quietly by a girl on a wall. Sorrel sat on the slab beside the sill, swinging her boots. She had a heel of bread in each hand, and she had refused, with heat, to go in. "I'm not going in a box," she had said. "I'll sit where I can feel the sky. I'm the only one here who's any use at all, and it isn't for this." She looked at Fitch's boots, and then at me, and she didn't look pleased.
 
 "I'm for weather," she said. "I'm not for Wardens."
 
@@ -62,7 +62,7 @@ I went in through the window head first, and Fitch caught me by the coat on the 
 
 The tally office smelled of cold tea and iron and ink. Linnea had a candle stub, lit from a flint, and she had put it in a saucer on the desk where the window couldn't see it. A desk, a stool, a long shelf of ledgers in black covers; a low chest under the shelf; a rack of keys on pegs. A kettle stood on a small iron stove in the corner, and the stove was warm. I noticed that. I put it away to think about.
 
-"We have an hour," said Linnea, "if Dross is the only one who is counting. Fitch, you may eat that bun now. Em, hold the candle. Don't look at me. Look at the page."
+"We have an hour," said Linnea, "if Dross is the only one who's counting. Fitch, you may eat that bun now. Em, hold the candle. Don't look at me. Look at the page."
 
 She had the book open already. She had found it without being told, because it was the only one on the shelf that had been thumbed, and she turned the pages as she read, with a pencil in her teeth, running her finger an inch above the paper. I held the candle. I looked at the page, and I didn't understand it for a long moment, because I had been expecting it to be difficult.
 

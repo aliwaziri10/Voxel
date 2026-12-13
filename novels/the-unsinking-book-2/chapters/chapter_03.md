@@ -22,7 +22,7 @@ I crouched beside her. At first it was only dust, grey and soft and old, the kin
 
 "Behind the beans," said Anselm.
 
-He had come to the shed door with his broom upright in his fist, and he said it to the doorpost. "The back path goes soft at the corner. I have meant to lay gravel there longer than I care to say."
+He had come to the shed door with his broom upright in his fist, and he said it to the doorpost. "The back path goes soft at the corner. I've meant to lay gravel there longer than I care to say."
 
 "Thank you," I said.
 
@@ -82,7 +82,7 @@ I've seen Lucan angry, and I've seen him proud, and I've seen him still when a r
 
 "She will only weigh it," said Fitch.
 
-"That's what I am afraid of."
+"That's what I'm afraid of."
 
 "Please," I said.
 

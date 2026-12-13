@@ -68,7 +68,7 @@ Anselm hadn't said a word all morning. He sat against his pillar with his hat on
 
 I walked away from him. I didn't get far. There isn't far to get in a ring of pillars.
 
-Ferrow came at noon, as he had said. He's a man who is always exactly on time, and I have since come to think it the most unpleasant thing about him. The chair came behind him, empty, and behind the chair came Dross.
+Ferrow came at noon, as he had said. He's a man who's always exactly on time, and I've since come to think it the most unpleasant thing about him. The chair came behind him, empty, and behind the chair came Dross.
 
 Dross didn't look well. He had the ledger under his bad arm and he was counting the stones of the path under his breath, and when he reached the stile he didn't stop counting. He only went quieter.
 
@@ -92,7 +92,7 @@ It sounded almost kind. It was a thing that could be agreed to. I saw Fitch's fa
 
 I didn't need the paper. "Nobody takes Anselm Brannoch from the Winding House while this paper stands."
 
-"From the Winding House," said Linnea. She turned her face to the stile. "He's not in it. He won't be in it until he has walked down that path and through the gate. What is he on the path, Examiner?"
+"From the Winding House," said Linnea. She turned her face to the stile. "He's not in it. He won't be in it until he has walked down that path and through the gate. What's he on the path, Examiner?"
 
 Ferrow didn't answer at once. He looked at her for a long moment with real interest, as a man looks at a tool that he would like to own.
 
@@ -142,7 +142,7 @@ It was the girl from the third rank.
 
 I got water into her. She pushed the cup away and caught hold of my sleeve.
 
-"They have put tables at the wall," she said. "On the House side. There's a new door, a little one, only our height. There's bread. There's soup with fat on it." Her eyes were enormous. "And a woman reading out names, and the names of our mothers, and the streets where they live."
+"They've put tables at the wall," she said. "On the House side. There's a new door, a little one, only our height. There's bread. There's soup with fat on it." Her eyes were enormous. "And a woman reading out names, and the names of our mothers, and the streets where they live."
 
 "How many have gone?"
 

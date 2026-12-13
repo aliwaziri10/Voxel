@@ -122,7 +122,7 @@ He was tall. That was what I saw first, and it made the skin go cold along my ar
 
 "Auditor," he said.
 
-He had a mild voice, almost kind. He held out his closed hand, and I held out mine, because I did not know what else to do, and he dropped into it a copper tag, round, stamped with a wheel and eight spokes. On the back, scratched with a point, was one word. Sixty-seventh.
+He had a mild voice, almost kind. He held out his closed hand, and I held out mine, because I didn't know what else to do, and he dropped into it a copper tag, round, stamped with a wheel and eight spokes. On the back, scratched with a point, was one word. Sixty-seventh.
 
 "Dusk," said the tall man. "The shelf under the third lamp. You'll know the way down." His eyes were brown and showed nothing. "I hear you count the steps."
 

@@ -30,7 +30,7 @@ Inside it was a stub of candle in a tin with a hinged lid. He crouched in the ro
 
 "A copy," said Lucan. "In my hand. I couldn't take the original. My father counts what is on his desk the way Dross counts people." He glanced at Sorrel, who hadn't let go of my belt. "I've read that desk upside down since I was seven. It's the only schooling he ever gave me."
 
-"What is it called?" said Anselm.
+"What's it called?" said Anselm.
 
 "A Watch Order. It's very polite." Lucan didn't look at the paper. He had it by heart, and the paper was only there so that I'd believe him. "The word protected occurs twice. The persons named are to be kept safe within the walls of Highmarch, by road, shaft, wall or Gift, against the dangers of the Well's breathing. Any attempt of theirs to leave is to be reported to the Office at once. It goes out to the gates with the next change of the guard. In two days. Perhaps three." He turned the sheet to the flame and read the way a clerk reads a bill. "Cindra Thale, hauler, the cage platform. Perrin Vey, Master of Stores, the Winding House. Idris Lowell, headmaster, the Winding House."
 
@@ -116,7 +116,7 @@ He wrote it. She laid the two together beside the lamp and went over them with a
 
 Nobody laughed. I think Fitch nearly did, and was ashamed of it. Linnea's pen stopped over the page and stayed stopped for a little time.
 
-"I can't find the other side of that," she said at last. "I have put it on the right and marked it unexplained. Unexplained isn't the same as false, Valcourt. I'd like you to know that I know the difference."
+"I can't find the other side of that," she said at last. "I've put it on the right and marked it unexplained. Unexplained isn't the same as false, Valcourt. I'd like you to know that I know the difference."
 
 "Thank you," said Lucan, stiffly.
 
@@ -126,7 +126,7 @@ Fitch had come round the table with a bun in each hand. He put the larger into L
 
 "I don't eat buns," said Lucan.
 
-Fitch looked at him with real grief. "That's the saddest sentence I have ever heard."
+Fitch looked at him with real grief. "That's the saddest sentence I've ever heard."
 
 After a long moment Lucan ate it. He ate it slowly, with his eyes shut, and I don't think anyone in that room was fooled about what it was to him.
 

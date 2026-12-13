@@ -100,7 +100,7 @@ He dug in his coat with his free hand and held out my cap, wet through, with a l
 
 It came out all in one piece, so there would be nowhere to get a grip on it, the same way I say things about my father. Anselm let it stand for a moment. The rain ran off his head.
 
-"I have swept up after a great many slips," he said. "That wasn't one."
+"I've swept up after a great many slips," he said. "That wasn't one."
 
 I had asked for one pair of eyes. Here they were, and I found I wasn't ready for them. I looked past his shoulder, up the slope, at the pillars where they stood leaning in the dark, and I heard my own voice go small.
 

@@ -100,7 +100,7 @@ I heard it come out of me, very quiet. It was the one thing in the whole room th
 
 Ferrow said, from beside her chair, "I cut it."
 
-He didn't look at me. He looked at the floor, a little in front of my feet. I have never heard a man say three words more carefully.
+He didn't look at me. He looked at the floor, a little in front of my feet. I've never heard a man say three words more carefully.
 
 "On the Speaker's order. Two nights before. To see who climbed to the Crown." His gloved hands moved against one another. "You climbed, Master Thale. You went up in the dark by yourself with your weight leaking off you like a lamp in a window, and you stood in front of that name for a quarter of an hour. I watched you from the thorn. I wrote down the time."
 
@@ -124,7 +124,7 @@ I looked at her. She was as white as paper.
 
 I shut it.
 
-It was the hardest thing I have ever done. It was like closing a door against a crowd that's also yourself. The cold had a will in it now, a joy, a wideness, that hadn't been there before, and it didn't wish to go back in the box. I pulled it in by the roots, and the sweat ran down my face, and the Wardens' boots bit into the planks again with a groan that I felt in my teeth.
+It was the hardest thing I've ever done. It was like closing a door against a crowd that's also yourself. The cold had a will in it now, a joy, a wideness, that hadn't been there before, and it didn't wish to go back in the box. I pulled it in by the roots, and the sweat ran down my face, and the Wardens' boots bit into the planks again with a groan that I felt in my teeth.
 
 "Thank you," said the Speaker.
 

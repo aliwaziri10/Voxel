@@ -46,7 +46,7 @@ So there it was. We had shut the Book to keep Vey safe, and in shutting it we ha
 
 "You're a boy of no Terrace," said the clerk. "The House doesn't hold a Band for you. No House does. It was looked up."
 
-Anselm hadn't moved. He stood by the door with both hands on the head of the broom. "I have swept out better clerks," he said.
+Anselm hadn't moved. He stood by the door with both hands on the head of the broom. "I've swept out better clerks," he said.
 
 "Very likely, sir."
 

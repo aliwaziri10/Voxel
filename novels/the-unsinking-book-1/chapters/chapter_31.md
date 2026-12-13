@@ -6,7 +6,7 @@ Fitch looked wounded. He had chalked the shelf under the third lamp on the floor
 
 "Which part?"
 
-"The rail. You have drawn it all the way along. It stops a stride short of the stair. There's a gap at that end with nothing in it but air." She was flat on her back, as ordered, and could see the floor only by means of Cindra's hand mirror, which she held out over the side of the cot. "If you plan on a rail that isn't there, you'll lean on it."
+"The rail. You've drawn it all the way along. It stops a stride short of the stair. There's a gap at that end with nothing in it but air." She was flat on her back, as ordered, and could see the floor only by means of Cindra's hand mirror, which she held out over the side of the cot. "If you plan on a rail that isn't there, you'll lean on it."
 
 Fitch rubbed out the end of the rail with his heel. It was the sixty-fourth day of spring. The window stood open on the lamp-oil street, and the tall physician had already told us twice that the floor of her infirmary wasn't a slate. The third time she only looked at it, stepped over the grille, and went to see to the old man's eye.
 
@@ -72,7 +72,7 @@ Anselm thought about it with the spike in the air. "A man can't get at the nails
 
 "Who sets the sling?"
 
-"The man on the shelf who is told to."
+"The man on the shelf who's told to."
 
 All of us looked at the floor. In the chalk drawing there were two crates and a grille and no person to tie anything.
 
@@ -188,6 +188,6 @@ I set the jug down carefully on the stones.
 
 "Why are you telling me?"
 
-"I'm not helping you. Don't stand there looking as if I were. I'll not be on your ledge, I'll not carry your rope, and if anyone asks I've been fetching water." He got as far as the corner of the wall and stopped with his back to me. "He said one thing more. He said it to my father, not to me. He said a crate seen in the open is a very fine thing, provided one is careful who is standing beside it when the lamps come out."
+"I'm not helping you. Don't stand there looking as if I were. I'll not be on your ledge, I'll not carry your rope, and if anyone asks I've been fetching water." He got as far as the corner of the wall and stopped with his back to me. "He said one thing more. He said it to my father, not to me. He said a crate seen in the open is a very fine thing, provided one is careful who's standing beside it when the lamps come out."
 
 He went round the corner. The wet sheets swung after him. I stood by the pump with my hand dripping, and through the window above I could hear Fitch practicing his face, and Linnea telling him that it was terrible.

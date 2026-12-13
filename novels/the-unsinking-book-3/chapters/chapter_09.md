@@ -72,7 +72,7 @@ She hadn't made a sound. She sat on the floor with her head up and her mouth a l
 
 "Em," she said.
 
-"What is it?"
+"What's it?"
 
 "Big one." She wasn't looking at me. She was looking at the opening on the shaft side, where the grey went down and down. "From the Well. It's coming up the wall on the left. It hasn't got here yet." She swallowed. "Three minutes. It'll take us sideways into the rock."
 

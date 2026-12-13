@@ -30,7 +30,7 @@ Linnea turned from the board. "You left the door off the latch for a Valcourt, a
 
 "Nothing means anything until it's written down. After that it means what the handwriting says." She considered the door. "It's a good door. I should have thought of it."
 
-Anselm would not come in. He had said so at supper in five words, It is not my shed, which was a lie of the most careful kind. It was his shed, and had been since before any of us was born, and he meant to be able to say, if anyone asked, that he had not been inside it that evening. He sat on the step in the dark with the broom across his knees and swept nothing, steadily, so that anyone passing would hear the broom and think no more.
+Anselm wouldn't come in. He had said so at supper in five words, It is not my shed, which was a lie of the most careful kind. It was his shed, and had been since before any of us was born, and he meant to be able to say, if anyone asked, that he hadn't been inside it that evening. He sat on the step in the dark with the broom across his knees and swept nothing, steadily, so that anyone passing would hear the broom and think no more.
 
 We waited. I'm no good at it. I had spent eleven mornings learning to stand still over a drop, and it turned out that standing still in a warm shed with a pin was harder, because there was nothing to fall into. Fitch counted his buns and found one more than he had left in the morning, and he looked at it with great suspicion. Linnea checked her twelve strokes. The lamp ticked. Somewhere across the yard a door banged, and all three of us looked at the latch, and Fitch said "Cook," and we looked away again.
 

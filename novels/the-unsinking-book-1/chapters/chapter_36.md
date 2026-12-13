@@ -16,7 +16,7 @@ She had one hand flat on my back, and she didn't take it away. With the other sh
 
 "Mistress Thale." He didn't look up from the wax. "Your license is suspended. I should be careful where I put my hands."
 
-"I have put it where it stands. This is the lip road, and the lip road is the town's. I've hauled on it nineteen years."
+"I've put it where it stands. This is the lip road, and the lip road is the town's. I've hauled on it nineteen years."
 
 "Then you know that a seal doesn't stop at a lamp post."
 
@@ -24,7 +24,7 @@ She had one hand flat on my back, and she didn't take it away. With the other sh
 
 A rustle went through the lamps. The road was packed to the rail, a hundred people and more, and they had their lights up now, out of their coats. One man at the back had been slow about it, and his coat was smoking. Cindra had said they would be very well lit. She had been right, and the two Hobbs women were beating the fire out of his sleeve with a wet apron while he apologized to it.
 
-The old man of the lamp watch limped out of the crowd. He was the one who owed Cindra for a winter. He took off his hat and put it on again, which is what he does when he is afraid.
+The old man of the lamp watch limped out of the crowd. He was the one who owed Cindra for a winter. He took off his hat and put it on again, which is what he does when he's afraid.
 
 "Sir," he said. "Begging your pardon. When a load stands on this road overnight, the watch counts it, before witnesses. It's what we do." He swallowed. "I'm obliged to see what that one is."
 
@@ -74,11 +74,11 @@ I had expected a roar. The sound that came was worse. It was the sound of a crow
 
 "The Winding House cut it."
 
-"Yes," said the woman. "That's what I am thinking."
+"Yes," said the woman. "That's what I'm thinking."
 
 A hundred wrists went up to a hundred lights. In all my life I had never heard Highmarch go quiet, and it did it then.
 
-Ferrow had taken out the small grey book. He wrote one short line in it, and when he lifted his head his face had changed. It was grave now, and a little weary, the face of a man who is sorry to have been right.
+Ferrow had taken out the small grey book. He wrote one short line in it, and when he lifted his head his face had changed. It was grave now, and a little weary, the face of a man who's sorry to have been right.
 
 "My book shows eleven crates of flawed stock condemned and returned to depth," he said, in the carrying voice of a man reading a notice. "This is a twelfth. It's not in my book. I'm obliged to the haulers of the lip road for finding what was taken from them, and from the Speaker, under my own seal." He turned. "I regret to say that the man who kept my stores has been keeping a second book."
 

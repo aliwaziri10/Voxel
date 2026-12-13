@@ -90,7 +90,7 @@ That was the last I saw of him.
 
 Fitch came with the rope that nobody had wanted and tied one end round my middle and the other to his own belt. He tested the knot twice.
 
-"There," he said. "Now you can go up as much as you like. You'll only take me with you, and I have eaten a great deal."
+"There," he said. "Now you can go up as much as you like. You'll only take me with you, and I've eaten a great deal."
 
 "You've not eaten anything since noon."
 
@@ -138,7 +138,7 @@ My hands went cold all by themselves. I felt the ring try to open, wide, hungry,
 
 "It's cut!" I shouted. "It's cut high and sound low! From my knee down it's whole!"
 
-Haskell didn't waste a breath answering. I heard her calling for the iron, any iron, and I heard boots running, and then the scrape of the hand carts. Down over the edge past my shoulder came one of Vask's own cut bars with the tag still on it. TRUE, said the tag. Fitch lay on his stomach above me and took the end of it in his fists, and it went soft, and he fed it down. I caught it and walked it round the pillar with my feet. He fed another. He made a collar. It was the ugliest thing I have ever seen, lumpy as porridge, with his thumb marks all along it, and he drew it tight from the sound stone below to the sound stone behind.
+Haskell didn't waste a breath answering. I heard her calling for the iron, any iron, and I heard boots running, and then the scrape of the hand carts. Down over the edge past my shoulder came one of Vask's own cut bars with the tag still on it. TRUE, said the tag. Fitch lay on his stomach above me and took the end of it in his fists, and it went soft, and he fed it down. I caught it and walked it round the pillar with my feet. He fed another. He made a collar. It was the ugliest thing I've ever seen, lumpy as porridge, with his thumb marks all along it, and he drew it tight from the sound stone below to the sound stone behind.
 
 The Rib ticked once. It ticked again, a long way apart. The grit stopped running.
 

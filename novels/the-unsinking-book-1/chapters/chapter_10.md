@@ -66,7 +66,7 @@ A cold finger slid down my back. If he knew about the leak, I was finished, and 
 
 The room got smaller.
 
-"The lip road, beyond the third lamp, in the dark. Into the watchman's hut and out of it again. One copper, left on a stool beside a very fat cat." He tilted his head. "I don't often meet honesty in a boy who is breaking a rule. It makes me curious."
+"The lip road, beyond the third lamp, in the dark. Into the watchman's hut and out of it again. One copper, left on a stool beside a very fat cat." He tilted his head. "I don't often meet honesty in a boy who's breaking a rule. It makes me curious."
 
 I looked at that for a long moment. The hut had been empty. The watchman had never looked at me. Somebody had told him all the same, or told Ferrow, and I put that away to count later, with the lamps, the posts and a thousand other things I couldn't afford to think about in a chair.
 

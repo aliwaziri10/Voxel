@@ -6,7 +6,7 @@ My knee folded on the fourth hall step, and Fitch caught me under the arm withou
 
 "You told me it was up a hill twice on the way."
 
-"That was the lane. This is the hill." He set me on my feet like a jar he had been entrusted with. "Stand. You have to stand. They read the findings standing, Linnea says, and sit you down only if you have lost."
+"That was the lane. This is the hill." He set me on my feet like a jar he had been entrusted with. "Stand. You have to stand. They read the findings standing, Linnea says, and sit you down only if you've lost."
 
 The hall stood above the lip road on a shelf of its own, a long high room with benches to the rail and a floor worn into dips by a great many anxious boots. At the head of it stood a chair under a grey cloth. Nobody sat in it. The Speaker never comes, Lowell had told me in the yard, because a finding that comes down the stairs in a sealed paper can't be argued with by the man who wrote it. A clerk reads it, and the room does what it likes about the rest.
 

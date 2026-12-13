@@ -72,7 +72,7 @@ His voice broke on it. He turned to the Witness. I saw his hands fly apart and t
 
 Nothing happened.
 
-I want to set that down exactly. The candle was out. The set time had ended. The Book says that at the last breath the Witness speaks one word, and until he speaks it the candidate must hold, for the Rite is not over until it is said. She stood with her hand on the Stone and the iron in her fist and the whole weight of the Terrace on her spine, and Henrik Ferrow stood at her shoulder with his hands behind his back and looked at the dead stand with an expression of mild and courteous interest, and said nothing at all.
+I want to set that down exactly. The candle was out. The set time had ended. The Book says that at the last breath the Witness speaks one word, and until he speaks it the candidate must hold, for the Rite isn't over until it's said. She stood with her hand on the Stone and the iron in her fist and the whole weight of the Terrace on her spine, and Henrik Ferrow stood at her shoulder with his hands behind his back and looked at the dead stand with an expression of mild and courteous interest, and said nothing at all.
 
 One breath went by.
 
@@ -94,7 +94,7 @@ A sound rose in the crowd. It wasn't a word. It was the sound a field makes when
 
 I said nothing, because she was right.
 
-I knew it as certainly as I have ever known anything. He wasn't forgetting. He wasn't hesitating. He was standing in a bright cold morning in front of a thousand people with a smile on his face and a small grey book in the crook of his arm, and he was giving a girl the choice that Tarn had warned us of the night before. She could set down the iron, and break the Rite, and have it written. Or she could stand, and go on standing, and go grey, and pay.
+I knew it as certainly as I've ever known anything. He wasn't forgetting. He wasn't hesitating. He was standing in a bright cold morning in front of a thousand people with a smile on his face and a small grey book in the crook of his arm, and he was giving a girl the choice that Tarn had warned us of the night before. She could set down the iron, and break the Rite, and have it written. Or she could stand, and go on standing, and go grey, and pay.
 
 "Seven," said Dross. "Eight."
 
@@ -118,7 +118,7 @@ I don't know why it was that count and not another. I think a man can stand agai
 
 The Rite broke over us like a wave.
 
-I don't remember much of the next minute. A roar went up from the crowd, and I think it was the loudest sound I have ever heard from people who had spent a whole morning silent. A hundred hands came together. The mud ducks scattered. The goat bolted. Fitch let out a bellow like a bull and lifted me clean off the ground, belt and boots and all, and set me down again, and tried to lift Sorrel, who bit him.
+I don't remember much of the next minute. A roar went up from the crowd, and I think it was the loudest sound I've ever heard from people who had spent a whole morning silent. A hundred hands came together. The mud ducks scattered. The goat bolted. Fitch let out a bellow like a bull and lifted me clean off the ground, belt and boots and all, and set me down again, and tried to lift Sorrel, who bit him.
 
 Linnea set down the iron.
 
@@ -214,7 +214,7 @@ It lay across the Stone, with no cap, plain ash, a thing of no use to anybody no
 
 "Say it again."
 
-"You did it on your own, Linnea," I said, and my voice didn't work, "and it was the best thing I have ever seen."
+"You did it on your own, Linnea," I said, and my voice didn't work, "and it was the best thing I've ever seen."
 
 She looked at me for a moment. Then she put her forehead against my shoulder, quickly, once, and straightened, and was Linnea.
 
@@ -232,4 +232,4 @@ The crowd made way. Everybody did. He walked up to Linnea with that quiet easy w
 
 "Thank you, sir."
 
-"I hope Terrace Three will agree with you." He smiled. It was a small smile, a little rueful, the smile of a man who is sorry to be the one to say it. "It's not as kind as Terrace Two."
+"I hope Terrace Three will agree with you." He smiled. It was a small smile, a little rueful, the smile of a man who's sorry to be the one to say it. "It's not as kind as Terrace Two."

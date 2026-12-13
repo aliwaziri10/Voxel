@@ -28,7 +28,7 @@ He was the young footman who had carried the tray. He stood with his mouth openi
 
 Lucan spoke his name. He said it low, without any haste, and it wasn't a name I had ever heard, and I don't think the boy had ever heard it from that mouth. The shout stopped where it was.
 
-"You know what I am called, sir," said the boy.
+"You know what I'm called, sir," said the boy.
 
 "I asked the cook, the night we had the bird." Lucan held himself upright in his stockings. "I haven't come to take anything. I'm going into my father's study. You may wake the house, if you think you should. I won't blame you."
 
@@ -58,7 +58,7 @@ They looked like ears.
 
 I put my hand flat against the wall beside the frame. I didn't float. I stayed exactly where I was, heavier than I had been all autumn, and looked at row after row of my own threes.
 
-"What is it?" said Lucan.
+"What's it?" said Lucan.
 
 "Nothing. It's how she wrote."
 
@@ -70,7 +70,7 @@ A line had been drawn through it.
 
 It was one stroke, long and black and perfectly level, made with a good pen and a ruler. It went through every word of her answer and stopped exactly at the end of the last one. Beside it, in another writing, small and clear and beautifully even, was written DEPTH NOT KNOWN.
 
-"The Well has no known depth," said Lucan slowly. He said it in the voice of a boy saying a lesson. "That's the first thing on the first page of the first book. I have written it out for punishment." He swallowed. "No living person has seen the Floor."
+"The Well has no known depth," said Lucan slowly. He said it in the voice of a boy saying a lesson. "That's the first thing on the first page of the first book. I've written it out for punishment." He swallowed. "No living person has seen the Floor."
 
 "She didn't see it," I said. "She heard it."
 

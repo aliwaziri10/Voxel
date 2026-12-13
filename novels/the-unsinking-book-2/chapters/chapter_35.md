@@ -24,7 +24,7 @@ A hundred people did a sum at once, and I heard it. It sounded like pigeons shif
 
 Fitch had my sack by then. He had taken it from the clerk's thumb and the clerk's grey wax, and he knelt at the near stanchion with Cindra's cord in both fists, and he didn't look up. He passed it over my shoulder and down across my back and through the neck of the sack, and I felt the loop settle against the bone.
 
-"Nine times it let go," he said, to the knot. "This one won't. I have sworn at it, and it's frightened of me now."
+"Nine times it let go," he said, to the knot. "This one won't. I've sworn at it, and it's frightened of me now."
 
 "Is that how a hitch works?"
 

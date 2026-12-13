@@ -80,7 +80,7 @@ At last Ferrow stopped counting and looked at the beam for a long while, and not
 
 "Weighed true," he said, "and I'm bound to say so."
 
-He wrote it. I read it upside down, as I have read since I was small. The line began with my name and the word weighed and went on in his small grey hand for exactly as long as it needed, and the word true stood in it, and the glove didn't come down over any of it. In the margin the narrow column he had ruled in the autumn was still headed with nothing. I couldn't decide whether an empty head was better than a hidden word.
+He wrote it. I read it upside down, as I've read since I was small. The line began with my name and the word weighed and went on in his small grey hand for exactly as long as it needed, and the word true stood in it, and the glove didn't come down over any of it. In the margin the narrow column he had ruled in the autumn was still headed with nothing. I couldn't decide whether an empty head was better than a hidden word.
 
 Lowell shut the House Book. It made the sound of a door in a house where everyone has gone out.
 

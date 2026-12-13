@@ -154,7 +154,7 @@ The man in the doorway was neat from his collar to his heels. He was a person yo
 
 "The House has never struck it out."
 
-"The Speaker takes a close interest in who is brought near the training of the Terraces. She prefers rules that mean what they say." He smiled. "Three is three. I only ask what it means if three isn't."
+"The Speaker takes a close interest in who's brought near the training of the Terraces. She prefers rules that mean what they say." He smiled. "Three is three. I only ask what it means if three isn't."
 
 "The House Book is mine to keep," said Lowell, evenly.
 

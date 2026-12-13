@@ -18,7 +18,7 @@ With the second row behind them it went a hand's width. With the third it went o
 
 "Three rows," said Linnea. "Thale, write it. Three rows, one hand, ten counts."
 
-I wrote it. I had been writing for her since first light, because she couldn't close her fingers, and it was the worst work I have ever been given. It wasn't that the words were hard. It was her book. Nobody else had ever put a mark in it that she hadn't stood over, and she stood over every one of mine, and breathed.
+I wrote it. I had been writing for her since first light, because she couldn't close her fingers, and it was the worst work I've ever been given. It wasn't that the words were hard. It was her book. Nobody else had ever put a mark in it that she hadn't stood over, and she stood over every one of mine, and breathed.
 
 "Your threes look like ears," she said.
 
@@ -54,7 +54,7 @@ Lucan found me in the passage before noon. He had dough in his hair and the gree
 
 "You want to bribe forty children with soup."
 
-"I want them to know that there's somebody on this side of the wall who is real," said Lucan. "They've been told about a fever. It's very hard to be afraid of a fever that has sent you supper."
+"I want them to know that there's somebody on this side of the wall who's real," said Lucan. "They've been told about a fever. It's very hard to be afraid of a fever that has sent you supper."
 
 Cindra would have thought of it before either of us. I looked at the great kettle. It was a third full. I looked at the gate, and at the top of the wall behind it, which stood as high as the second windows of the House.
 
@@ -82,7 +82,7 @@ Round the far corner came the Warden.
 
 "That's one window!" said a very loud voice beside my ear. Dross had come up the ladder behind us. He thrust his whole head and shoulders out over the sill, waving the ledger. "That's one window, open, which isn't in my inventory! I wish to report it, sir! I've been detained with an unrecorded window!"
 
-The Warden stopped. He looked up. "Who is that?"
+The Warden stopped. He looked up. "Who's that?"
 
 "Dross, sir, Slate, fourth rank. There's a second window. That's two. I must ask whether the Office was aware of the second window, because if the Office wasn't aware, then I shall need a form."
 
@@ -118,11 +118,11 @@ She was quiet for so long that I thought the wall had woken. "Nobody has said th
 
 We did it all on the floor of the long room that night, without the dough. Linnea stood them in their rows in the dark and had them walk to their places, again and again, until the children from the lower lanes could do it with their eyes shut. Vey wrote down each name and its row. Lowell went last among them with the goose and patted people on the shoulder in a general way. I wrote what she told me to write. Near midnight she had me turn back to the first page of the day, and she looked at it for a long while.
 
-"You have put my name," she said.
+"You've put my name," she said.
 
 "Where?"
 
-"At the top. Linnea says. All day I've been dictating, and you have written Linnea says."
+"At the top. Linnea says. All day I've been dictating, and you've written Linnea says."
 
 "It's what was happening."
 

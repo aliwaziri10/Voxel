@@ -18,7 +18,7 @@ Now I looked. The shaft was a square throat in the yard, as wide as a barn and r
 
 "That's not a number."
 
-"It's the one I was given." He shifted on the bucket. "I have swept this yard fifty years and learned which questions it answers. That's not one."
+"It's the one I was given." He shifted on the bucket. "I've swept this yard fifty years and learned which questions it answers. That's not one."
 
 Across the throat of it, from the rail on my side to the rail on the far, ran a single iron beam. It was black, flat on top, and no wider than my two hands laid side by side. The cages had hung from it once, in the years when the hoist ran. The hoist had been chained and the cages carried below, and nobody had taken the beam down, because nobody wished to be the person who did it. Anselm had paced it for me on the way across the yard, in the voice of a man giving the price of a loaf. Forty paces, rail to rail.
 

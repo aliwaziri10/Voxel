@@ -26,7 +26,7 @@ We had come out at dusk by the clerk's window, the three of us, and Linnea had s
 
 It had been her plan and Vey's. The cistern that fed the Terraces stood on the roof of the Hall, in a stone tank the size of a barn, with a bronze valve at either end. One feeds the pipe that runs under our wall. The other feeds a second pipe, an old one, which comes down the north side of the Terraces and ends in the House's own cellar behind a bricked-up arch. Vey had found it in a drawing in the stores, forty years old and spotted with damp. Nobody had used it since Anselm's father was a boy.
 
-"The north valve is shut," Vey had said. "It has been shut since the drawing. If somebody opens it, the old pipe will run, and the cellar will fill, and the House will have water. I have drawn it. I have drawn it twice."
+"The north valve is shut," Vey had said. "It has been shut since the drawing. If somebody opens it, the old pipe will run, and the cellar will fill, and the House will have water. I've drawn it. I've drawn it twice."
 
 "It's bronze," Linnea had said, and looked at Lucan.
 
@@ -72,7 +72,7 @@ The cistern was on the roof of the Hall, as Vey had drawn it. It was bigger than
 
 Lucan put his palm on the north valve.
 
-"It'll be stiff," he said. He closed his eyes. I saw the Clay run down his arm, the faint warm flush that comes on him as it does on a man who is lifting something heavy, and the bronze under his hand softened and began to sag, a little, like butter by a fire. He gave a long, slow turn, and a longer one, and the wheel came round. "Now."
+"It'll be stiff," he said. He closed his eyes. I saw the Clay run down his arm, the faint warm flush that comes on him as it does on a man who's lifting something heavy, and the bronze under his hand softened and began to sag, a little, like butter by a fire. He gave a long, slow turn, and a longer one, and the wheel came round. "Now."
 
 The water went down with a roar.
 

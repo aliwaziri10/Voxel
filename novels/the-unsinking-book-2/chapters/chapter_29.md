@@ -22,11 +22,11 @@ My forearms still had the sack's shape in them.
 
 "Altitudes open after a Letting Go." I said it to the far stanchion. "It happened once. On the ledge, in the spring. I didn't choose it and I didn't know I was doing it. The next one will come the same way, and I can't make it, and I can't ask for it, and I have thirteen days." I didn't need to look at Linnea's wrist to know the number. She had worn it up her sleeve every day since the notice: thirteen, and under it twenty-three. "I'm not asking you to teach me. You say it can't be taught. I'm asking what you know."
 
-"I know a great deal. Most of it is about beans."
+"I know a great deal. Most of it's about beans."
 
 "Anselm."
 
-"Boy." He didn't raise his voice. He shifted the broom across his knees, a small movement, the kind he makes when he's deciding how much of a thing he is willing to be seen carrying. "You've been to the Hall. You have felt your wrist go silent and you've said the gate until it wore a groove. You've crossed that beam with a sack, which is a thing I didn't teach you, because I didn't know it was coming. You're asking me for the rest of the road, and I tell you I've not walked it, and you don't believe me."
+"Boy." He didn't raise his voice. He shifted the broom across his knees, a small movement, the kind he makes when he's deciding how much of a thing he is willing to be seen carrying. "You've been to the Hall. You've felt your wrist go silent and you've said the gate until it wore a groove. You've crossed that beam with a sack, which is a thing I didn't teach you, because I didn't know it was coming. You're asking me for the rest of the road, and I tell you I've not walked it, and you don't believe me."
 
 "I believe you."
 
@@ -58,7 +58,7 @@ Anselm didn't answer. He sat on the bucket with his back to the arch and his fac
 
 "You don't draw any."
 
-"Then I came for the broom." He set it upright between his knees and rested both hands on the top of it. "I'll tell you what I will tell you, and then you'll carry that sack another twenty breaths and go to bed. You've asked what you let go of. I don't know. It's yours. Nobody hands it over on a plate. But I'll tell you what I know of the shape, because I once stood beside a man who held the plate." He paused. "Whatever you are going to let go of, it's not a thing you've got to the end of holding."
+"Then I came for the broom." He set it upright between his knees and rested both hands on the top of it. "I'll tell you what I will tell you, and then you'll carry that sack another twenty breaths and go to bed. You've asked what you let go of. I don't know. It's yours. Nobody hands it over on a plate. But I'll tell you what I know of the shape, because I once stood beside a man who held the plate." He paused. "Whatever you're going to let go of, it's not a thing you've got to the end of holding."
 
 I stood with that. It was a sentence that arrives in one piece and then takes a long time to be understood, like a dropped stone you hear land after you've stopped listening.
 
@@ -80,9 +80,9 @@ I stood with that. It was a sentence that arrives in one piece and then takes a 
 
 "Standing here."
 
-"Then keep on." He tilted his head at the sack. "And carry it in the hips. You have it in the arms, as a boy carries a pail he is afraid of spilling. Carry it as you would a sleeping child. You don't grip a sleeping child. You make a seat of yourself, and you let the weight sit there, and you walk as if you didn't wish it to wake."
+"Then keep on." He tilted his head at the sack. "And carry it in the hips. You have it in the arms, as a boy carries a pail he's afraid of spilling. Carry it as you would a sleeping child. You don't grip a sleeping child. You make a seat of yourself, and you let the weight sit there, and you walk as if you didn't wish it to wake."
 
-I tried it. I let the sack settle against the belt, with the stones either side of it, and dropped my elbows, and the whole weight went down through my hips and into my legs. It didn't grow lighter. It grew more honest. It was the difference between a man who is shouting and a man who is merely loud.
+I tried it. I let the sack settle against the belt, with the stones either side of it, and dropped my elbows, and the whole weight went down through my hips and into my legs. It didn't grow lighter. It grew more honest. It was the difference between a man who's shouting and a man who's merely loud.
 
 "Better," said Anselm. "If it comes to the worst, and the Book is silent on it, set it down on the iron between your feet, and straighten before you lift again. Don't drop it. A man who flinches drops. And the notice doesn't say what happens if you do." He said it quite gently. "I intend that you shall find out in a yard and not on a beam."
 
@@ -100,7 +100,7 @@ I had a name in my fist, and it had my hand's whole strength behind it.
 
 Anselm didn't ask. He had the grace never to ask. He sat very still on his bucket, with his face to the grey and his two hands on the broom, and for a long moment neither of us said a word.
 
-My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I have ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam didn't shake. No grey wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I didn't mind who knew.
+My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I've ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam didn't shake. No grey wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I didn't mind who knew.
 
 "There," said Anselm. "Now you know what the rule costs."
 

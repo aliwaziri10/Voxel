@@ -12,7 +12,7 @@ Linnea had been given leave to walk as far as the pump and back, and by the time
 
 Fitch was three steps below, on his back in the dust, with a flour sack under each shoulder and a third across his stomach, reading a book held up against the sky. He didn't look round. He had been lying like that, one stair behind her, for the whole of the morning, and I gathered that he considered it a post.
 
-"What is that?" I said.
+"What's that?" I said.
 
 "A primer." He turned a page with the corner of one finger. His hands had healed pink and tender, with a new grain on the palm like the skin of a plum. "Clay. The first one, for the second year. Lowell lent it."
 
@@ -38,7 +38,7 @@ She reached the landing at the top and sat down on it all at once, as if a strin
 
 Fitch had been quiet for as long as it takes a large boy to remember a thing. Then he said, from the dust, in a very small voice: "I'm glad it was you and not me, with the leg. And I'm sorry that I'm glad."
 
-"That's the nicest thing you have ever said," said Linnea.
+"That's the nicest thing you've ever said," said Linnea.
 
 "I know. I'm going to be very embarrassed in about a minute."
 
@@ -88,7 +88,7 @@ He sat on the top step, a pace from us, and put his hands on his knees. He looke
 
 "It wasn't. You came down the cut line. You lowered a crate on a rope that wasn't there. You Floated to the gate and sat with your head full of birds." The wind drew in, and his sleeve moved. "Every time you have used the thing, you have used it to go away from a place. That's only the half of it."
 
-"What is the other half?"
+"What's the other half?"
 
 "Down. Slowly. With the load." He tapped one knuckle on the stone step between us. "There's more than one way to climb, and a good half of them go down."
 
@@ -150,4 +150,4 @@ He got to his feet. It took him a little while. He stood with his hand on the ra
 
 "It seems so."
 
-"I don't think you have ever had a hand at the other end of the rope," she said, "until now." She went on writing, and didn't say anything else, and the sun came all the way through the seam and lay across the ledge, grey and gold, with nothing at all in the sky above it.
+"I don't think you've ever had a hand at the other end of the rope," she said, "until now." She went on writing, and didn't say anything else, and the sun came all the way through the seam and lay across the ledge, grey and gold, with nothing at all in the sky above it.

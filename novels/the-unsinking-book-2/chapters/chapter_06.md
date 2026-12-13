@@ -132,7 +132,7 @@ I looked. Valcourt, L. stood at the head in the same fair script. Beside it, out
 
 "Lucan?"
 
-"Lucan writes a round hand, and he would sooner eat the list." She looked at the margin for a long moment. "It's the other one. The small square hand from the gate notice, the one that wrote Master Ferrow to attend. I've read that notice more often than I have read the Book."
+"Lucan writes a round hand, and he would sooner eat the list." She looked at the margin for a long moment. "It's the other one. The small square hand from the gate notice, the one that wrote Master Ferrow to attend. I've read that notice more often than I've read the Book."
 
 "Not mine," said Lucan.
 

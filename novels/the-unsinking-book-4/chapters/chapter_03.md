@@ -54,7 +54,7 @@ He lowered it. There wasn't a word in it that I could have put my finger on, and
 
 "It's a very reasonable notice," said Lowell.
 
-"It's the most reasonable notice that I have ever seen," said Linnea. She had the ledger open on her knee. She turned to a new page and ruled it down the middle, with the edge of her pole for a straightedge, and headed the left column in her small cold hand. WHAT THE HOUSE SAYS. She headed the right column WHAT IS THERE. We had done it in the spring, on the Stair. I hadn't expected to see it again so soon.
+"It's the most reasonable notice that I've ever seen," said Linnea. She had the ledger open on her knee. She turned to a new page and ruled it down the middle, with the edge of her pole for a straightedge, and headed the left column in her small cold hand. WHAT THE HOUSE SAYS. She headed the right column WHAT IS THERE. We had done it in the spring, on the Stair. I hadn't expected to see it again so soon.
 
 "Left," she said. "Closed for safety. The Well breathes harder than ever. Rations fair." She wrote them in, one under the other. "Right. The gates were ready before the doors of the Hall shut. Dross: 'I was told it was for next week.' Sorrel: the breath is longer than in spring, and it holds the top. The Speaker named one person." She paused, with the pen over the page. "Left has three lines. Right has four. I don't like how fast it is growing."
 
@@ -64,13 +64,13 @@ He lowered it. There wasn't a word in it that I could have put my finger on, and
 
 By midmorning the House had settled into the shape of a siege, which is to say that it smelled of soup. Cindra had taken over the kitchen. She had come across to us from the cage platform at a run when the winding wheel stopped, since a hauler with no cage to haul to is a hauler with opinions, and she had spent the night teaching the cook how to stretch a sack of oats over three days without anybody noticing. She caught my arm as I went by with an empty bucket and turned my wrist over in her red hands.
 
-"What is this?"
+"What's this?"
 
 The ink had faded to a brown smear, but the shape of the letters was still there under the skin, a faint backward EMRYS in the creases. I had hoped nobody would look.
 
 "The cord," I said. "At the Office. It came off on me."
 
-"Ink doesn't come off on a person who is standing still." She said it very low, and she didn't let go. "Say it plainly. It's me, not the Speaker."
+"Ink doesn't come off on a person who's standing still." She said it very low, and she didn't let go. "Say it plainly. It's me, not the Speaker."
 
 I said it plainly. I told her all of it, the warm cord, the wet name, the pebble gone hot. She heard it out with her face shut, and then took a lump of lye soap from the shelf and scrubbed my wrist until it smarted, hard, the way she would have scrubbed a pot.
 
@@ -102,7 +102,7 @@ By dusk I couldn't stand it. I took one of Fitch's buns from the tin without ask
 
 The boy looked at the bun as if it might be a trap. Then he took it in both hands and ate the whole of it in three bites, like a dog. He hadn't eaten since yesterday, I think.
 
-"They say it was my Gift," he said, when he could. "They don't say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens don't give out. He says a Warden who gives out on a wall has no business in a grey coat. I can't go home until I know what I did. I have lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
+"They say it was my Gift," he said, when he could. "They don't say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens don't give out. He says a Warden who gives out on a wall has no business in a grey coat. I can't go home until I know what I did. I've lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
 
 I opened my mouth. The truth was right there. It sat on my tongue, plain and small and entirely mine to give him: it wasn't you, it was me. I had a ring of cold in my palm and I put it on your wall, and your wall is the only wall in Highmarch that stands at that height, and every hour you stand here I'm the reason.
 
@@ -126,7 +126,7 @@ He nodded slowly and sat looking at his hands. I got up. I went back inside, and
 
 "You think I don't know that?"
 
-"I think you know it and don't like it, which is a different thing." She looked at the ledger. She didn't write in it. "I have put a tick on the right. Only a tick. No words. If anyone reads this book, it's a tick."
+"I think you know it and don't like it, which is a different thing." She looked at the ledger. She didn't write in it. "I've put a tick on the right. Only a tick. No words. If anyone reads this book, it's a tick."
 
 I stood there a moment and then sat down all at once on the floor. My boots were coming off the boards again. They had been drifting up all afternoon, a hand's width at the worst, and Cindra had tied a loop of her hauling rope round my ankle and made the other end fast to the leg of the bench, as she had done once before. It was humiliating. It was also useful, because it meant that for the first time in two days I could hold something still.
 

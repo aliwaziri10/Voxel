@@ -32,7 +32,7 @@ I came round the stack slowly. She sat on the floor with her back to the bins an
 
 "I'm Emrys."
 
-"I didn't ask what you are called. I asked nothing. I said what you are." Her eyes went to the door behind me, to the latch, to the gap under the planks, and back. "Is the thin one still counting?"
+"I didn't ask what you're called. I asked nothing. I said what you are." Her eyes went to the door behind me, to the latch, to the gap under the planks, and back. "Is the thin one still counting?"
 
 "He's up to the stores."
 
@@ -40,7 +40,7 @@ I came round the stack slowly. She sat on the floor with her back to the bins an
 
 I sat down on an upturned pail, well away from the door, so that she could get to it before I could. Cindra had taught me that with a mule. I found the bun in my pocket, the one I had meant to give her on the landing, and it had been sat on in the cage and was now the shape of a river stone. I put it on the floor between us. It vanished.
 
-"What is your name?" I said.
+"What's your name?" I said.
 
 "That's for after the bun."
 

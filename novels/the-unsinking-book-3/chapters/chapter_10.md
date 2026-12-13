@@ -72,7 +72,7 @@ We had been in the road a quarter of an hour when the trouble found Fitch.
 
 It found him at a stall with a sack on it. A big man in a Loam Band, with arms like two sides of bacon, was taking wagers from the crowd and handing out onions to the ones who lost. The sack was a House weight sack, grey leather with a square stamp, and the game was to lift it off the board with one hand, walk it twelve paces, and set it down without a groan.
 
-"A Clay Band," said the big man, spotting Fitch's wrist, and the road went quiet around us. "What is a Clay boy doing in the Loam fair? Come to show us how it is done?"
+"A Clay Band," said the big man, spotting Fitch's wrist, and the road went quiet around us. "What's a Clay boy doing in the Loam fair? Come to show us how it is done?"
 
 "I only wanted an onion," said Fitch.
 
@@ -126,7 +126,7 @@ It was a boy of about fourteen with his left arm in a sling and a paper cone of 
 
 "I remember. How is it?"
 
-"Broken. Mended. I passed." He held up the cone to me with great ceremony, like a man handing over a bar of gold. "The re-run. They turned the glass. I put my hand on it with the other arm and I held. It's the only thing in my life I have ever done right." He had gone red to the ears. "I wanted to say it. Nobody else would let me near you."
+"Broken. Mended. I passed." He held up the cone to me with great ceremony, like a man handing over a bar of gold. "The re-run. They turned the glass. I put my hand on it with the other arm and I held. It's the only thing in my life I've ever done right." He had gone red to the ears. "I wanted to say it. Nobody else would let me near you."
 
 I took an onion. It was scalding, and wonderful, and I could think of nothing to say, so I ate it, and burned my tongue, and he laughed at me.
 

@@ -62,7 +62,7 @@ So I told her about Ferrow and the grey book, and the curl of wood he had taken,
 
 "Yes."
 
-"A man who is sure of his fish doesn't tell the boy about the hook." She laid the shirt flat and smoothed it, hard, as if it had been rude to her. "Good. Then he's not sure. Hold out your arm."
+"A man who's sure of his fish doesn't tell the boy about the hook." She laid the shirt flat and smoothed it, hard, as if it had been rude to her. "Good. Then he's not sure. Hold out your arm."
 
 I held it out. She measured it against the sleeve with the flat of her hand, and the hand found the cord under my cuff, rolled above the elbow where Anselm had told me to wear it.
 
@@ -102,15 +102,15 @@ I took the packet. The pins were iron, bright, and exactly right. "I'm sorry," I
 
 "I count slowly." His round face worked. "I'm still a little hurt. I'll be hurt until supper, and then I'll be better, because there's going to be supper." He studied his boots. "I told him about the coat. You said to say nothing, and I told him about the coat. He gave me a bun and I forgot what a bun is for."
 
-"What is a bun for?"
+"What's a bun for?"
 
 "Eating. And remembering that the man who gives you one wants a favor back." He looked up. "I've started telling him the floor is very clean. He seems to find it dull."
 
 Linnea came up the lane behind him with a book the size of a chopping board under one arm and a length of cart chain looped around her waist.
 
-"What is that?"
+"What's that?"
 
-"A notebook." She unhooked the chain, and I saw that it ran to the spine. "It's large so that it can't be taken quietly, and chained so that it can't be taken at all. I have rewritten the page from memory. It took me the night, and it's right."
+"A notebook." She unhooked the chain, and I saw that it ran to the spine. "It's large so that it can't be taken quietly, and chained so that it can't be taken at all. I've rewritten the page from memory. It took me the night, and it's right."
 
 "I don't doubt it."
 
@@ -142,7 +142,7 @@ I walked them to the end of the lane. Fitch went off down the hill with the buck
 
 "And don't be heroic tomorrow. If it's not your day, it's not your day. There's a thing after it, and a thing after that."
 
-"That's the least comforting speech I have ever heard."
+"That's the least comforting speech I've ever heard."
 
 "I know." She went.
 

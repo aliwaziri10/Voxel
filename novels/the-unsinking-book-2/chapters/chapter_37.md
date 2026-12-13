@@ -90,7 +90,7 @@ He came the long way round, past the wheel and not through the haulers, and stop
 
 "I am."
 
-"I know you are. It's the best lie I have ever told, and every word of it was true." He put a finger inside his collar and pulled, as though his neck had been caught telling the truth. "On the ledge I said you did that on purpose."
+"I know you are. It's the best lie I've ever told, and every word of it was true." He put a finger inside his collar and pulled, as though his neck had been caught telling the truth. "On the ledge I said you did that on purpose."
 
 "I heard."
 
@@ -128,7 +128,7 @@ Inside, the lamp was turned to a bean. Before I lay down, Linnea stood me agains
 
 I lay on the bench with the belt buckled round its leg, and the rest of me rose and stopped, an inch off the planks, with a clean line of yellow running under my shoulders. It didn't hurt. It was only strange, like lying on a bed I had stopped believing in. Wyn slept in the oats with a bun in his fist.
 
-I didn't sleep. I lay with my right hand open on my chest and went looking for it, as you go looking in a coat for a thing you have carried all winter. The pocket was empty. I turned it out. There was a groove in my palm, shallow now and going pale, and nothing lay in the groove. I tried the name. It was Lucan. It was only Lucan, a boy in a blanket, and the name weighed what a name weighs. I couldn't remember what the other had weighed. I could remember being proud of carrying it, which is a different thing from the thing itself.
+I didn't sleep. I lay with my right hand open on my chest and went looking for it, as you go looking in a coat for a thing you've carried all winter. The pocket was empty. I turned it out. There was a groove in my palm, shallow now and going pale, and nothing lay in the groove. I tried the name. It was Lucan. It was only Lucan, a boy in a blanket, and the name weighed what a name weighs. I couldn't remember what the other had weighed. I could remember being proud of carrying it, which is a different thing from the thing itself.
 
 "Boy," said Anselm, from the step. The broom went tock on the cobbles outside.
 

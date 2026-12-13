@@ -14,7 +14,7 @@ It came up the goat path with all the loose stone on the hill rattling out from 
 
 "Then take it off the cart before he drops it."
 
-Dross stopped at the stile. He hadn't been told to, but he stopped, as people do before a wall they have been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He didn't look at it for long. He looked at it the way you look at a dog that hasn't yet decided whether you're a guest.
+Dross stopped at the stile. He hadn't been told to, but he stopped, as people do before a wall they've been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He didn't look at it for long. He looked at it the way you look at a dog that hasn't yet decided whether you're a guest.
 
 "I'm to go no farther," he said. "The Examiner was most clear. The Wardens will keep the foot of the path, and you're not to be alarmed by their lanterns." He unslung a heavy bundle from his shoulder and held it out at arm's length, over the wall. "Your belt, Master Thale. I counted the stones on the way up. There are five. I counted them a second time, and a third, in case the second had been wrong."
 
@@ -48,7 +48,7 @@ Nobody said a word. Lucan had put down the shafts. Fitch stood with a sack of ba
 
 It was Cindra who spoke. She had been propped on her door against the nearest pillar with three blankets round her and a face the color of tallow, and she lifted her voice in the same tone in which she had once told a cage master where to put his license.
 
-"Anselm Brannoch," she said. "I have lain on this door for the whole of a day with a broken leg and the fever coming. I'll not lie here all night watching you stand on that path like a post. Thirty years is a long time to stand outside a gate. Come in before the soup is cold."
+"Anselm Brannoch," she said. "I've lain on this door for the whole of a day with a broken leg and the fever coming. I'll not lie here all night watching you stand on that path like a post. Thirty years is a long time to stand outside a gate. Come in before the soup is cold."
 
 He looked at her. His whole old face worked, and then it went still. He took a long breath. He put his left foot on the first stone, and his right foot on the second, and stepped over the wall.
 
@@ -80,7 +80,7 @@ He frowned. He put out his tongue between his teeth, and pressed, and breathed, 
 
 He did it again. Lucan tried it on the iron tire of the cart wheel, which a Clay hand can soften with a touch, and got nothing. He tried it on a nail and got nothing, and sat down on the ground very suddenly with his mouth a little open, the way a person sits down in a room that has been rearranged.
 
-"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I'll not test until I have eaten." She looked up. "That's why the Wardens couldn't Stand. It's a trick of the ground, and the ground isn't Ferrow's. The whole ring is dead."
+"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I'll not test until I've eaten." She looked up. "That's why the Wardens couldn't Stand. It's a trick of the ground, and the ground isn't Ferrow's. The whole ring is dead."
 
 "And the boy?" said Lucan. He didn't look at me. "Thale."
 
@@ -158,4 +158,4 @@ He looked at me. I had never seen so much fear in a face that I trusted.
 
 Nobody spoke. Linnea sat up slowly, with her bandaged hands in her lap, and I saw her face change as she heard it. She didn't ask the question. She didn't need to. Every one of us was thinking it, and it hung in the cold air between the pillars like a held breath.
 
-"Come to the fire, lad," said Anselm. He got to his feet, and held out his hand. "I have run out of ways to wait."
+"Come to the fire, lad," said Anselm. He got to his feet, and held out his hand. "I've run out of ways to wait."

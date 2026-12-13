@@ -120,7 +120,7 @@ Ferrow rose and brushed the grey book as if it had been dusty, and smiled around
 
 Lowell sent Linnea and Fitch to supper. He told Fitch to take Wyn, and not to let him confess to the cook. Fitch lifted the boy the way he would lift a tray of rolls and carried him out asleep, with the satchel swinging, and Linnea followed on her pole. At the door she stopped.
 
-"I have written down that you're a fool," she said, low, so that only I heard. "I did it in ink."
+"I've written down that you're a fool," she said, low, so that only I heard. "I did it in ink."
 
 Then it was the two of us and the sinking sun, and the bun in its saucer, and I stood there and thought of Lucan's hand. It had gone to his Band the moment he spoke and held it the way a hauler holds a rope in a wind. I had seen that, and I had gone on seeing his coat. He had gone red, but under the red he had gone as pale as I had on the sill of the Hall. I had said yes to a boy who looked as frightened as I felt, and I didn't know what of.
 

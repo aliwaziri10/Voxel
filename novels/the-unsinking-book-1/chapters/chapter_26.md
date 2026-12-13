@@ -114,7 +114,7 @@ I sat. I could feel the chair but not my legs.
 
 "Not past the third lamp." I thought that would help. It didn't.
 
-"In your father's coat, with a thing the hall hasn't finished arguing about, and nobody there to say stop." Her voice didn't go up. Cindra's voice never goes up. It goes level, and then it goes low, and that's when the pots in the house stand very still. "Do you know what Master Ferrow is reading tonight? A record. Every line of it is a thing you did by daylight, in front of a Witness, with Fitch on a rope and Linnea at a desk. You have written a page of your own in the dark, for a baker. Do you know what it will say? That the auditor hauls for coin with a thing he swears he can't do."
+"In your father's coat, with a thing the hall hasn't finished arguing about, and nobody there to say stop." Her voice didn't go up. Cindra's voice never goes up. It goes level, and then it goes low, and that's when the pots in the house stand very still. "Do you know what Master Ferrow is reading tonight? A record. Every line of it is a thing you did by daylight, in front of a Witness, with Fitch on a rope and Linnea at a desk. You've written a page of your own in the dark, for a baker. Do you know what it will say? That the auditor hauls for coin with a thing he swears he can't do."
 
 "I didn't swear."
 

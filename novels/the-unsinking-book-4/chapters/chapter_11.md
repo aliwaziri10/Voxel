@@ -48,7 +48,7 @@ The clerk, from a safe distance, held it out at arm's length. Vey didn't take it
 
 The grey Warden looked at the clerk. The clerk looked at his handkerchief. "On the first day of the closure," he said. "At noon."
 
-"That's what I have written," said Vey. "I have it here. I wrote it in the ledger in my own hand, with a stamp." He opened the ledger on his forearm. I saw Linnea come down the steps behind him with her pole, as noiselessly as a cat. "The paper declares the Winding House a place of shelter for the duration of the closure, under the seal of the Master of Stores. I'm the Master of Stores. It's my seal. The persons sheltered here are therefore in my keeping, and it's entered in the ledger that nobody has departed." He looked up. "I've not written down any departures. A thing that's not recorded hasn't happened. I'll not be told in a month that anyone left."
+"That's what I've written," said Vey. "I have it here. I wrote it in the ledger in my own hand, with a stamp." He opened the ledger on his forearm. I saw Linnea come down the steps behind him with her pole, as noiselessly as a cat. "The paper declares the Winding House a place of shelter for the duration of the closure, under the seal of the Master of Stores. I'm the Master of Stores. It's my seal. The persons sheltered here are therefore in my keeping, and it's entered in the ledger that nobody has departed." He looked up. "I've not written down any departures. A thing that's not recorded hasn't happened. I'll not be told in a month that anyone left."
 
 "That's not how a record works," said the clerk.
 
@@ -90,7 +90,7 @@ Whisk.
 
 Whisk, whisk. The clerk took a long step back. Anselm took one forward. It was a slow dance, and a silent one, and it went on across the whole width of the yard, until the clerk's heel struck the base of the pump and he sat down in the trough.
 
-A hundred and three people drew breath. I don't think I have ever heard such a silence. Then, somewhere at the back, a clerk from the Hall who had been asleep on our stair for three days began to clap. It was one pair of hands. Then it was ten. Then it was the whole yard, and the goats, and the children, and I saw Dross standing by the well with his ledger open and his pencil raised, and the look on his face was the look of a man who has been given a number he couldn't have invented.
+A hundred and three people drew breath. I don't think I've ever heard such a silence. Then, somewhere at the back, a clerk from the Hall who had been asleep on our stair for three days began to clap. It was one pair of hands. Then it was ten. Then it was the whole yard, and the goats, and the children, and I saw Dross standing by the well with his ledger open and his pencil raised, and the look on his face was the look of a man who has been given a number he couldn't have invented.
 
 "That is," said Dross, softly, "a great many."
 
@@ -114,7 +114,7 @@ The young Warden had sat down on the other end of the trough, beside the puddle 
 
 "We have won," said Fitch, from the kitchen door, in his own voice, with the shawl in his hand. "I'd like that on the record. I was very convincing."
 
-"You were a wide woman with a cold," said Linnea. She was writing. "I have put it under WHAT THE HOUSE SAYS. I have put the soup fever under WHAT IS THERE, with a question mark."
+"You were a wide woman with a cold," said Linnea. She was writing. "I've put it under WHAT THE HOUSE SAYS. I've put the soup fever under WHAT IS THERE, with a question mark."
 
 I'd like to say that it was a triumph. It was a morning, and then it was noon, and the House ate its soup and the children drew Anselm on the flags with chalk, a large man with a very small broom. And at the third breath after noon, at the dark count, which we had come to listen for as one listens for a footstep on the stair, Sorrel came down from the roof with her boots in her hand and her face as white as milk.
 

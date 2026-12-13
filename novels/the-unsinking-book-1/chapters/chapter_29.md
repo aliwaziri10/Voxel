@@ -10,11 +10,11 @@ I want to begin there, because it was the first thing I understood on the sixtie
 
 "I only wanted to say."
 
-"Don't tell me it wasn't my fault." He didn't look up. "I held nothing. That was the rule. Hold nothing, shout if a lantern comes. I held nothing for so long my hands went to sleep, and then I heard the roof, and I was down the steps before I knew I had legs, and she was." He stopped. "I'm the one who talks, Em. I talked all week. I said nothing all night. It's horrible. It's the worst feeling I have ever had."
+"Don't tell me it wasn't my fault." He didn't look up. "I held nothing. That was the rule. Hold nothing, shout if a lantern comes. I held nothing for so long my hands went to sleep, and then I heard the roof, and I was down the steps before I knew I had legs, and she was." He stopped. "I'm the one who talks, Em. I talked all week. I said nothing all night. It's horrible. It's the worst feeling I've ever had."
 
 The infirmary stood beside the lamp-oil street, a long whitewashed room that smelled of vinegar and tallow and wet wool. It was kept by two physicians who had no Gifts and said so. A bone isn't stone or metal, and no Gift acts on flesh, so in Highmarch a broken leg is mended the old way, with a splint, a stout rope, a very strong person and a great deal of waiting. They had set Linnea's at first light. I had heard it through the wall, a short high sound, and then nothing, and Fitch had put his face in his bandaged hands and rocked.
 
-I had carried her to the dye shop in the dark. Her mother had opened the door in her nightgown, looked at the three of us, said one word that I will not write, and then done the sensible thing and sent a lamp boy running for the physicians. Fitch had said she fell on the stair by the third lamp, in the wind. His ears had turned the color of beetroot. Her mother had looked from him to me the way a woman looks at jars she suspects of leaking, and had said nothing, and had put the kettle on.
+I had carried her to the dye shop in the dark. Her mother had opened the door in her nightgown, looked at the three of us, said one word that I'll not write, and then done the sensible thing and sent a lamp boy running for the physicians. Fitch had said she fell on the stair by the third lamp, in the wind. His ears had turned the color of beetroot. Her mother had looked from him to me the way a woman looks at jars she suspects of leaking, and had said nothing, and had put the kettle on.
 
 The tall physician in the leather apron had come out at the end of the morning. She had grey hair cropped like a boy's and hands that smelled of lye, and she spoke to the corridor in general.
 
@@ -48,7 +48,7 @@ I opened it on the sill. The pages were soft and grey at the edges, and the last
 
 "Say what?"
 
-"What you have been rehearsing since the stair. I can hear it. You breathe in small pieces."
+"What you've been rehearsing since the stair. I can hear it. You breathe in small pieces."
 
 I had been rehearsing. I had it in order, as I always have things in order, and it went out of my head like water out of a split jar. I sat with my hands between my knees and said it in no order at all.
 

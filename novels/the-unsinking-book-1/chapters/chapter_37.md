@@ -62,7 +62,7 @@ She made them set the cot in the dust at the foot of the post. She held the mirr
 
 "Four arms," said Fitch, from the soup. "And a bit."
 
-"It's the wind, then. It's holding you where it likes. When it turns for good, so will you." She looked at me in the mirror, and her mouth changed. "I have put the sixty-seventh day in the book. All of it, from the lip to the road. It's the only entry in which you didn't do anything stupid by yourself."
+"It's the wind, then. It's holding you where it likes. When it turns for good, so will you." She looked at me in the mirror, and her mouth changed. "I've put the sixty-seventh day in the book. All of it, from the lip to the road. It's the only entry in which you didn't do anything stupid by yourself."
 
 "That's not true."
 

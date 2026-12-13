@@ -78,7 +78,7 @@ Nobody answered, so he said it again, louder, to the storekeeper himself. "You c
 
 "You wound it there."
 
-"I have a wife," said the man, as if that settled the question of who had wound what. He turned his head and found me, hanging in the air with my boots drifting. "The big one could have let go. Any man would. He sat there with his hands coming to pieces because of my wrist, and he doesn't even know what I am called."
+"I have a wife," said the man, as if that settled the question of who had wound what. He turned his head and found me, hanging in the air with my boots drifting. "The big one could have let go. Any man would. He sat there with his hands coming to pieces because of my wrist, and he doesn't even know what I'm called."
 
 "What are you called?" said Fitch, from the floor, with real interest.
 

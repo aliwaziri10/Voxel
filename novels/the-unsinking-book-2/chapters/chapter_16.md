@@ -80,7 +80,7 @@ On the notch. Not a hair past it, not a hair short. On the first notch, which a 
 
 Outside, in the yard, iron began to roll on stone.
 
-It wasn't loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the color of the chip, and Fitch, who is always the first to say that a thing is only a hand truck, didn't say it.
+It wasn't loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the color of the chip, and Fitch, who's always the first to say that a thing is only a hand truck, didn't say it.
 
 The truck came down the back path. It passed the beans. It slowed, beside the shed wall, near enough that I could hear a man breathing over the handles and a small dry cough that I had last heard say "True." The lamp swung in my fist, and I made it be still.
 
@@ -122,7 +122,7 @@ But the girl had heard. She stood by the door with her inked fingers wrapped rou
 
 Fitch said, very gently, "You haven't cheated."
 
-"No." She tried to smile and failed. "I think somebody else has. I think they've been doing it for longer than we have been counting." She went to the door, and stopped, and looked at me, and I saw that she had understood a good deal more of what I had said to the flame than I had meant her to. "I'm only a Shale girl," she said. "I shall not tell. But I should hurry."
+"No." She tried to smile and failed. "I think somebody else has. I think they've been doing it for longer than we've been counting." She went to the door, and stopped, and looked at me, and I saw that she had understood a good deal more of what I had said to the flame than I had meant her to. "I'm only a Shale girl," she said. "I shall not tell. But I should hurry."
 
 The latch fell behind her. Wyn went after her, with the satchel, and a bun held out like a lantern.
 

@@ -26,9 +26,9 @@ He took me to the far end of the court, by the low wall where the bean vines hun
 
 "I know the rule."
 
-"I know you know it. Three attempts. After the third, the Winding House takes your name off its rolls, and the Delver houses won't take you, and the cage masters won't carry you below the gate. I didn't make that rule, and I've argued against it more than once, and I have lost." He folded his hands. "You're finished, Mr. Thale. As a candidate. I'm sorry."
+"I know you know it. Three attempts. After the third, the Winding House takes your name off its rolls, and the Delver houses won't take you, and the cage masters won't carry you below the gate. I didn't make that rule, and I've argued against it more than once, and I've lost." He folded his hands. "You're finished, Mr. Thale. As a candidate. I'm sorry."
 
-*Finished.* It's a strange word. It sounds like a door being closed by someone who is being careful with the latch.
+*Finished.* It's a strange word. It sounds like a door being closed by someone who's being careful with the latch.
 
 "You were the most stubborn candidate I've seen in thirty years," Lowell said. "I want you to know that I noticed. It's not a Gift, but it's not nothing. If you want a letter to the hauling guild, I'll write it tonight."
 

@@ -74,9 +74,9 @@ Fitch's strap slid off the crack and hung from his fist like a ribbon. He stared
 
 She hadn't moved. She stood under the great grey belly of stone with her face turned up and her chin lifted, and I understood, a long time before I should have, that she wasn't afraid of the roof. She was afraid of me.
 
-"Em," she said. She spoke very quietly and very exactly. "Whatever you are doing, don't stop doing it until I'm out from under this. Do you understand? Don't stop and don't breathe out."
+"Em," she said. She spoke very quietly and very exactly. "Whatever you're doing, don't stop doing it until I'm out from under this. Do you understand? Don't stop and don't breathe out."
 
-"I don't know what I am doing."
+"I don't know what I'm doing."
 
 "Then do it harder."
 
@@ -110,7 +110,7 @@ I lay on the Shelf. The stone was warm. There was dust in my mouth and my eyes, 
 
 Nobody spoke. I could hear Fitch breathing.
 
-I did not feel strong. I want that set down, because I have heard since what I was supposed to have felt. I felt like a candle that someone has pinched out with wet fingers: small, and warm, and smoking a little, and not at all pleased to be asked what had happened. I could hear Sorrel, a few paces off, saying one word over and over to the ground, and when I lifted my head I saw that she was laughing, and crying, and counting the birds that did not cross the Well. Linnea sat against the wall with her brace out straight and her face in her hands.
+I didn't feel strong. I want that set down, because I've heard since what I was supposed to have felt. I felt like a candle that someone has pinched out with wet fingers: small, and warm, and smoking a little, and not at all pleased to be asked what had happened. I could hear Sorrel, a few paces off, saying one word over and over to the ground, and when I lifted my head I saw that she was laughing, and crying, and counting the birds that didn't cross the Well. Linnea sat against the wall with her brace out straight and her face in her hands.
 
 My heels were off the floor. I noticed that last. I was lying on my face, and the toes of my boots were lifting a finger's breadth, as feathers lift in a draft, and they wouldn't go down.
 

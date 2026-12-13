@@ -80,7 +80,7 @@ Fitch opened his mouth. He shut it. His bun, which had been on its way to his mo
 
 I had thought I knew what that moment would be like. I had thought of it for two months, in the dark, with the sheets spread in my head. I had thought it would be loud.
 
-It was the quietest thing that had ever happened to me. I stood in the study and the floor under my boots didn't move, and yet the whole of the world went a hair out of true, as a floor does when you have walked on it all your life and have only just seen the level. Everything was where it had been. The desk, the blotter, the goose. The grey man at the gate with his thumb. Only I knew now that every one of those things had been placed, and that someone had stood in a room somewhere with a pen and decided where.
+It was the quietest thing that had ever happened to me. I stood in the study and the floor under my boots didn't move, and yet the whole of the world went a hair out of true, as a floor does when you've walked on it all your life and have only just seen the level. Everything was where it had been. The desk, the blotter, the goose. The grey man at the gate with his thumb. Only I knew now that every one of those things had been placed, and that someone had stood in a room somewhere with a pen and decided where.
 
 I put my hand on the desk. It was warm. It was only the sun on the wood.
 

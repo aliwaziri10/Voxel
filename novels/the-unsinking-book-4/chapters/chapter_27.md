@@ -64,7 +64,7 @@ He went on. He didn't look at her, and I saw his shoulders drop by the width of 
 
 "And you went," said Lucan.
 
-"I went." He drew a breath. "I felt it at the third step. You have felt it. The Gift goes out of you like water out of a bath, and you stand there, a man, an ordinary man, with no more in you than a baker. I laughed. I thought it was a wonderful joke. I had been a Delver for twenty years, and I didn't know what I was without the stone."
+"I went." He drew a breath. "I felt it at the third step. You've felt it. The Gift goes out of you like water out of a bath, and you stand there, a man, an ordinary man, with no more in you than a baker. I laughed. I thought it was a wonderful joke. I had been a Delver for twenty years, and I didn't know what I was without the stone."
 
 "What could you do?" said Fitch. He asked it softly, as a boy asks about a dead brother. "Before."
 
@@ -104,7 +104,7 @@ Lucan gave a short, startled laugh, and then put his hand over his mouth, and I 
 
 The fire cracked. Beyond the stile the wind went through the thorn, and the pillars leaned out over all of us, black and silent, with the grey light of the coming dawn still a long way off.
 
-"That's why I didn't cross," said Anselm. "You've thought it was fear. I have let you. It was that the plate knows me. I was afraid that if I stood in it again, it would call me, and I should walk, and not stop, and there would be nobody to say no."
+"That's why I didn't cross," said Anselm. "You've thought it was fear. I've let you. It was that the plate knows me. I was afraid that if I stood in it again, it would call me, and I should walk, and not stop, and there would be nobody to say no."
 
 "You said no tonight," I said. "You said it for me."
 

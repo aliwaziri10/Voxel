@@ -40,7 +40,7 @@ She let the curtain fall. For a time the only sounds were the wheels and Dross t
 
 "Do you think it's a trap?"
 
-"I think a person who is lying doesn't mind being measured. He minded." She turned the pole in her hands. "He hated the column. He hated it for a whole evening and sat through it anyway. That's not what a liar does. That's what a person does who has made up his mind and is afraid of the price." She looked at me then, plainly, which she seldom did. "I don't say I trust him. I say that I have run out of columns, Thale, and I find it very uncomfortable. And if tonight comes to what I think it comes to, I shall not be able to rule a line for your aunt either. I want you to know that I know."
+"I think a person who's lying doesn't mind being measured. He minded." She turned the pole in her hands. "He hated the column. He hated it for a whole evening and sat through it anyway. That's not what a liar does. That's what a person does who has made up his mind and is afraid of the price." She looked at me then, plainly, which she seldom did. "I don't say I trust him. I say that I've run out of columns, Thale, and I find it very uncomfortable. And if tonight comes to what I think it comes to, I shall not be able to rule a line for your aunt either. I want you to know that I know."
 
 "Know what?"
 

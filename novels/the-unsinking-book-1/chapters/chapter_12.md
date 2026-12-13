@@ -76,7 +76,7 @@ At my wrist his hand stopped.
 
 The cuff had ridden up with the tugging. The cord lay on my skin, dark and waxed, with its brass tags in a row.
 
-"What is that?"
+"What's that?"
 
 "A cord."
 

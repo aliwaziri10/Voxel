@@ -82,7 +82,7 @@ Someone had knocked three and three to her from the bottom of the Well. And she,
 
 "Anselm."
 
-"I know." He was looking at my wrist. His face was wet, and I don't think that it was the wind. "I know, lad. I have felt it come up the line the last three times. I didn't dare."
+"I know." He was looking at my wrist. His face was wet, and I don't think that it was the wind. "I know, lad. I've felt it come up the line the last three times. I didn't dare."
 
 "She didn't leave," I said.
 
@@ -106,7 +106,7 @@ The line went slack.
 
 It went slack so suddenly that Anselm's arm flew up. We were no longer being drawn. We hung in the middle of the dark, he and I, in a small round hush with the wind turned gentle, turning slowly, and nothing under us at all. I was still holding him. I was holding his coat and my own arm with the cord on it, and my feet were pointed down at three thousand fathoms of dark, and I wasn't afraid.
 
-I'd like to say that I wasn't tired. I was more tired than I have ever been. My hands shook. My knees had turned to water. But the cold in me didn't run. It lay open and quiet round the two of us, like a pool, and I knew that I could have taken it back or let it go, as I chose, and I chose to lift.
+I'd like to say that I wasn't tired. I was more tired than I've ever been. My hands shook. My knees had turned to water. But the cold in me didn't run. It lay open and quiet round the two of us, like a pool, and I knew that I could have taken it back or let it go, as I chose, and I chose to lift.
 
 We rose. It was easy. It was so easy that Anselm made a noise as we went.
 

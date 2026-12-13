@@ -26,7 +26,7 @@ I had been keeping it, because I couldn't help it. It had been forty on the fift
 
 I looked. It was brown and grey and ragged along one vane, and it was standing straight up from my fingers like a flag in a gale, in a wind I could hardly feel on my skin.
 
-"What is the air doing?"
+"What's the air doing?"
 
 "Going up."
 

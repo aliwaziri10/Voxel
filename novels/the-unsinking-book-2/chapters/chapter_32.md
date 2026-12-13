@@ -52,7 +52,7 @@ A bed. It's a plain word. I had slept in a long room among the whole year for si
 
 "It wouldn't make me a Delver," I said.
 
-"No. A post isn't a Band. Nobody can give you a Band, Master Thale. The Rite is closed to you, and I didn't close it, and I'm sorry for it. But a person who is House is a person." He glanced down at the page. "And there's your aunt."
+"No. A post isn't a Band. Nobody can give you a Band, Master Thale. The Rite is closed to you, and I didn't close it, and I'm sorry for it. But a person who's House is a person." He glanced down at the page. "And there's your aunt."
 
 The cold came up past the wall, and I felt every hair on my arms stand up toward it.
 
@@ -64,7 +64,7 @@ I looked at the shaft. I looked at one green block in the far wall, and I held o
 
 "A line." He turned the book on his arm, so that I could see it, and it was ruled in his square hand, an empty line near the foot of a page with a place for a name below it. "One line, in your own hand, signed. An account of what you did on the evening of the twenty-fourth day, at the open shaft, when a boy slipped on the beam. I don't ask what it was. I shouldn't dream of asking. Only that it be written down by the person who did it, once, so that the House has it, and a House that has it in writing is a House that can stand behind a man." He smiled. "You'll see how kind it is. I don't even say what word."
 
-He had not said it, and he would not. I understood that. He had stood in the shed with a sealed sack and asked a boy to steady a hook, and he had learned what he needed, and he had spent a month working out how to make me hand it to him in ink. A line in my own hand. Not what he had seen, or heard, or counted. What I had said. I thought of the grey book in the Hall, and the narrow column ruled down its margin with nothing at the head, and the one word he had written under his glove. One dip was already in it. I did not know what the other would be. I knew it would be me, and it would be in my own writing.
+He hadn't said it, and he wouldn't. I understood that. He had stood in the shed with a sealed sack and asked a boy to steady a hook, and he had learned what he needed, and he had spent a month working out how to make me hand it to him in ink. A line in my own hand. Not what he had seen, or heard, or counted. What I had said. I thought of the grey book in the Hall, and the narrow column ruled down its margin with nothing at the head, and the one word he had written under his glove. One dip was already in it. I didn't know what the other would be. I knew it would be me, and it would be in my own writing.
 
 It was the kindest thing anyone in the House had ever offered me, and it was a trap with a bed in it.
 

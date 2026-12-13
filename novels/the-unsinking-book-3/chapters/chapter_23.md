@@ -20,7 +20,7 @@ I don't know how better to say it. The rock had been taken out in rows. Each sco
 
 She had come up behind us without a sound, the bone stick held across her shawl. She looked at Linnea's page and then at Linnea, and her face didn't change, yet I thought a draught went through it, as through a house.
 
-"I have written it," said Linnea, quite gently. "I'm sorry. I find that I can't write the other thing."
+"I've written it," said Linnea, quite gently. "I'm sorry. I find that I can't write the other thing."
 
 "Then write that a girl wrote it, and that the Reckoner told her not to." Haskell turned and put her stick against the rock. "My grandmother brought me here when I was nine years old. She said the wall was older than the Rite. Those were her words. Before the Rite. I asked what she meant and she said that I should ask her again when I was old enough to be answered, and she died in the winter, and I wasn't."
 
@@ -36,7 +36,7 @@ Sorrel had come as far as the mouth of the alcove and stopped. It was a deep nic
 
 "Is that the breath?" said Linnea.
 
-"It's a bad one. It has a long way to come." She rocked on her heels. "You may go in and do whatever it is you have come to do. I shall stay out here with the sky."
+"It's a bad one. It has a long way to come." She rocked on her heels. "You may go in and do whatever it is you've come to do. I shall stay out here with the sky."
 
 I went in.
 
@@ -60,13 +60,13 @@ Outside, Sorrel spoke sharply.
 
 "What is?" said Haskell.
 
-"It's him. It's him that's going. I can feel the Well breathe and there's a breath coming and it doesn't come from over my head. It comes from in there." She had her eyes open now, and she stared at me past the others with the look of a person who has put her ear to a door and heard her own name. "Em. Whatever you are doing, don't stop. Don't stop, and don't do it more."
+"It's him. It's him that's going. I can feel the Well breathe and there's a breath coming and it doesn't come from over my head. It comes from in there." She had her eyes open now, and she stared at me past the others with the look of a person who has put her ear to a door and heard her own name. "Em. Whatever you're doing, don't stop. Don't stop, and don't do it more."
 
 I didn't know how to do either. I stood with my hands on the rock and the hum in my teeth, and out in the open air the Well's breath came down over the Shelf with its long cold sigh, and I felt it come. I felt it as a thing, and not as a wind. It rolled in at the mouth of the alcove and over the scoops, and the wall answered it.
 
 That's the only way I can say it. The hum answered. The note under my feet rose to meet the breath, a half step and then a whole step, and held there with the wind on it like a voice answering a voice in a long hall. And then the breath went out again, and the hum went down with it, a little slower, and I stood in the stillness afterwards with the cold going out of my hands, and my own heart so loud I thought they must hear it.
 
-I wanted, more than anything I have wanted since I was a child, to put my ear against the stone.
+I wanted, more than anything I've wanted since I was a child, to put my ear against the stone.
 
 I knew exactly what I would hear. I knew it the way you know the end of a song you've never sung. I'd lean in, and the hum would be there, and it would be a voice, and it would say a word. I stood with my forehead an inch from the wall and I couldn't do it. I didn't think the wall would harm me. I thought the wall would answer.
 

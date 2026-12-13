@@ -30,7 +30,7 @@ Each bowl stood. That was the odd thing. The walls rose under his thumbs, and fo
 
 "Of what?" I said.
 
-"Of six." She tapped the ledger with the pencil. "He's spending his Loam on crockery. Every time a wall starts to go, he takes its weight into his hands as if it were a sack, and holds it up, and the bowl looks as if it is doing well. When he lets go, the clay finds out it has been carried all along." She laid the pencil down. "Five draws since breakfast, on a thing that doesn't come up to my boot. He's not to have the sixth."
+"Of six." She tapped the ledger with the pencil. "He's spending his Loam on crockery. Every time a wall starts to go, he takes its weight into his hands as if it were a sack, and holds it up, and the bowl looks as if it's doing well. When he lets go, the clay finds out it has been carried all along." She laid the pencil down. "Five draws since breakfast, on a thing that doesn't come up to my boot. He's not to have the sixth."
 
 "I didn't know I was doing it," said Fitch.
 

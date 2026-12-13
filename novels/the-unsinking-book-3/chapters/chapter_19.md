@@ -58,7 +58,7 @@ It was a bar of black iron as thick as my body, running up out of sight and down
 
 I laid my hand on the iron instead. It was cold and a little greasy, and the grease was fresh. The dust on the floor of the gallery was white and thick and undisturbed. Here, round the hatch, it had been swept in a neat half circle, as a housewife sweeps the step before company comes.
 
-I took my hand off the iron and wiped it on my coat. Linnea, who had been watching me, looked at the half circle, and then at the white dust beyond it, which lay thick and level and hadn't been walked on since the last snow. Nobody tends forty cores and leaves the floor like that. Nobody who is telling the truth has so little to carry.
+I took my hand off the iron and wiped it on my coat. Linnea, who had been watching me, looked at the half circle, and then at the white dust beyond it, which lay thick and level and hadn't been walked on since the last snow. Nobody tends forty cores and leaves the floor like that. Nobody who's telling the truth has so little to carry.
 
 "Master Vask," she said, in her pleasant voice, the one that's much worse than her rude one. "The Book requires me to walk the whole gallery. Every hatch, every lamp. I'm a clerk, you see. It's a sad trade. Do you mind if we walk it end to end?"
 
@@ -76,7 +76,7 @@ It was a small thing. The glass was dark and the hook was bare. Dross stopped un
 
 "The hatch is open," said Linnea.
 
-It was open by a finger's breadth. The iron plate stood off the wall as a door stands that has been shut by somebody in a hurry, and a thin cold air breathed out of the gap, and under it the white dust on the floor was trampled to a grey paste by many boots. She didn't ask. She put her fingers to the edge of the plate and drew it wide, and Fitch, who is very kind and doesn't know his own size, held up the lamp from the next hook.
+It was open by a finger's breadth. The iron plate stood off the wall as a door stands that has been shut by somebody in a hurry, and a thin cold air breathed out of the gap, and under it the white dust on the floor was trampled to a grey paste by many boots. She didn't ask. She put her fingers to the edge of the plate and drew it wide, and Fitch, who's very kind and doesn't know his own size, held up the lamp from the next hook.
 
 The stone throat was empty.
 

@@ -8,7 +8,7 @@ It was a small noise, a dry clack on stone, but the Reckoning House was a place 
 
 "They're all heavier than they look," said Haskell. "Count it as a lesson. Most of the House hasn't learned it."
 
-It was not yet full light. She had led us there along the back of the Shelf in a grey that was hardly day, her shawl pulled tight and her stick tapping the rock in front of her, and she had not said one word on the way. Sorrel had come with us as far as the door, looked up at the low roof, and sat down on the step outside with a heel of bread, where she could, she said, keep an ear on the real sky. She was the only one of us who did not have to go in.
+It wasn't yet full light. She had led us there along the back of the Shelf in a grey that was hardly day, her shawl pulled tight and her stick tapping the rock in front of her, and she hadn't said one word on the way. Sorrel had come with us as far as the door, looked up at the low roof, and sat down on the step outside with a heel of bread, where she could, she said, keep an ear on the real sky. She was the only one of us who didn't have to go in.
 
 The Reckoning House was one room cut square into the rock, with a ceiling I could have touched on tiptoe. A long table stood in the middle, scarred all over with little notches, as a butcher's block is scarred, and along every wall ran racks, and in every rack stood bone sticks, hundreds of them, pale and yellow and brown, each with its own pattern of cuts down the side. Under the racks, on shelves that bowed in the middle, lay the ledgers. Most were bound in leather gone black. A few were bound in nothing at all, only tied with cord. One at the end had a tree growing out of a crack in its spine, a thin white root that had found the paper and gone to work.
 
@@ -28,7 +28,7 @@ She opened it to a page near the back. The columns were small, the figures plain
 
 On the next page, the crosses stopped. In their place, in a different ink, ran a column of figures, and beside the figures a word, written over and over. *Cut. Cut. Cut.*
 
-I counted. I couldn't help it. It's a habit I have caught from Dross, along with a number of other things.
+I counted. I couldn't help it. It's a habit I've caught from Dross, along with a number of other things.
 
 "Forty-three," said Linnea, who had counted faster.
 
@@ -50,7 +50,7 @@ I looked at the figures. They weren't the figures of a woman who has made a mist
 
 "I wrote four times. The Speaker's office, the Stores, the Master of the Walls, and once to a man I knew in the Hall of Records who has since been moved." She took a bundle from under the table, four letters tied with a string, and put it down by the ledger. "These are the answers."
 
-They were all the same. I do not mean that they said the same thing. I mean that each of them had a different hand and a different seal, and at the bottom of each, in the same square red ink, the same stamp had been pressed, one word in a plain frame.
+They were all the same. I don't mean that they said the same thing. I mean that each of them had a different hand and a different seal, and at the bottom of each, in the same square red ink, the same stamp had been pressed, one word in a plain frame.
 
 TRUE.
 
@@ -94,7 +94,7 @@ Linnea didn't take offence. She took out her pencil, and her book, and went down
 
 Nobody spoke. Haskell raised the lamp until I could see the whole turn of the Stair above us, going up and round into the black.
 
-"There's a day coming," she said, "when the whole Shelf goes up it, behind the Speaker, in good coats. I don't know the date. The Examiner knows it. I think the Master of the Ribs knows it better. And I think the Master needs the audit, Auditor, because the iron in the Stair can't be cut by a man the House is watching. It can be cut by a man who is helping the Auditor to climb."
+"There's a day coming," she said, "when the whole Shelf goes up it, behind the Speaker, in good coats. I don't know the date. The Examiner knows it. I think the Master of the Ribs knows it better. And I think the Master needs the audit, Auditor, because the iron in the Stair can't be cut by a man the House is watching. It can be cut by a man who's helping the Auditor to climb."
 
 I understood her then. It went through me slowly, like cold water through a coat.
 

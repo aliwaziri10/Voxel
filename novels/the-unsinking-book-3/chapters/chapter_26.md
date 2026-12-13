@@ -14,7 +14,7 @@ He poured four cups from the chipped spout, and held one out to me, and I didn't
 
 "Why?"
 
-"Because of yesterday." He said it quite simply. "A Gift is a hand. I stood behind a door in the gallery with the stone running under my palms like water, and I asked it for a line, as I have asked it ten thousand times, and it wasn't there. I've not felt that since I was twelve and had a fever. It didn't wake until I was a street away." He looked at his hands. "I didn't care for it. I should be obliged if I didn't feel it again in my own office."
+"Because of yesterday." He said it quite simply. "A Gift is a hand. I stood behind a door in the gallery with the stone running under my palms like water, and I asked it for a line, as I've asked it ten thousand times, and it wasn't there. I've not felt that since I was twelve and had a fever. It didn't wake until I was a street away." He looked at his hands. "I didn't care for it. I should be obliged if I didn't feel it again in my own office."
 
 I looked at the hands, and I saw that they weren't quite still.
 
@@ -68,7 +68,7 @@ I breathed in. I let it out. It was like pulling a coat off a hook, and I did it
 
 "It is I who should say it." His voice wasn't steady. He took up the teapot and put it down again. "You have a remarkable thing, Master Thale. I didn't think so on the first night, when I only saw a thin boy in a coat. I didn't think of it as a thing a town might use." He looked at me. "A town doesn't need Gifts. A town needs Ribs. A boy who can put a hand over a man's Gift as one puts a hand over a candle might be useful to a town that has been robbed. There's a place in the wall that no Examiner has ever found. If you wished one day to be somewhere that nobody counted you, I could show it to you."
 
-It was the kindest offer I have ever been made, and I knew it for a trap in the moment it was said, as one knows the edge of a stair in the dark. I felt the longing go through me like a draught. I didn't say no for a long time.
+It was the kindest offer I've ever been made, and I knew it for a trap in the moment it was said, as one knows the edge of a stair in the dark. I felt the longing go through me like a draught. I didn't say no for a long time.
 
 "I'm the Auditor," I said at last. "I can't sign what isn't true."
 
@@ -80,7 +80,7 @@ It was the kindest offer I have ever been made, and I knew it for a trap in the 
 
 "You'll let us walk out," said Linnea.
 
-"Of course I will. I couldn't cut a thing within ten paces of your friend if I tried." He said it without bitterness. "I should be very glad, Miss Drummond, if you'd think of me as a man who made a poor bargain and offered a fair one. It's all I have ever tried to be."
+"Of course I will. I couldn't cut a thing within ten paces of your friend if I tried." He said it without bitterness. "I should be very glad, Miss Drummond, if you'd think of me as a man who made a poor bargain and offered a fair one. It's all I've ever tried to be."
 
 We went to the door. Fitch went first, and put his shoulder through the opening as if he expected a wall, and the night air came in, cold and clean and smelling of stone. I heard Sorrel's boots hit the dust. I heard her breathe, long and shaking, the way a person breathes who has held it for an hour. Linnea went out after him on her pole, and her brace clicked on the sill.
 

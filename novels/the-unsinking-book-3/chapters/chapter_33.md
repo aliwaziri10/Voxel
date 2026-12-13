@@ -64,7 +64,7 @@ I'll say that I didn't decide it. I had a hand on the rail and then I had nothin
 
 "Post," I said, out loud, like a fool. "Rail."
 
-I took the rail in both hands. It was the parapet, a low wall of cut stone with a worn top, and I hauled on it the way I had hauled on a plank, hand over hand, with my boots trailing behind me like the tail of a kite. I wasn't running. I was climbing a wall sideways. It was the stupidest, slowest, most graceful thing I have ever done, and it got me up four steps, then eight, with the stone grating the skin off my palms and the wind coming in a second long pull behind me.
+I took the rail in both hands. It was the parapet, a low wall of cut stone with a worn top, and I hauled on it the way I had hauled on a plank, hand over hand, with my boots trailing behind me like the tail of a kite. I wasn't running. I was climbing a wall sideways. It was the stupidest, slowest, most graceful thing I've ever done, and it got me up four steps, then eight, with the stone grating the skin off my palms and the wind coming in a second long pull behind me.
 
 "Master Thale," said Ferrow, from below.
 
@@ -138,7 +138,7 @@ It wasn't a joke. It was the plainest thing she had ever said to me. Below the b
 
 From below me, thin, and very exact, I heard Sorrel's voice, high and level, from the middle of the flight.
 
-"Thirty, Em. Thirty before the second breath. Whatever you are going to do, do it in thirty."
+"Thirty, Em. Thirty before the second breath. Whatever you're going to do, do it in thirty."
 
 A hatch in the wall beside us swung open.
 

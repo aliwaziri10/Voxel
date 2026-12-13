@@ -114,7 +114,7 @@ A note with a cage hitch in its string had offered me a silver a crate. A crate 
 
 "Next," said the storekeeper.
 
-Our six went onto the plank together, stacked, and the beam leaned and settled. I stood at the corner of the table with the last crate still on my shoulder. Cindra had gone back to her cart to coil her rope, which is what she does with her hands when she is thinking. The storekeeper read the beam, and read the lids, where Cindra had chalked her own tally in her own plain figures, and I saw his lips make the word before he said it.
+Our six went onto the plank together, stacked, and the beam leaned and settled. I stood at the corner of the table with the last crate still on my shoulder. Cindra had gone back to her cart to coil her rope, which is what she does with her hands when she's thinking. The storekeeper read the beam, and read the lids, where Cindra had chalked her own tally in her own plain figures, and I saw his lips make the word before he said it.
 
 "True," he said, and wrote.
 

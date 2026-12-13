@@ -12,13 +12,13 @@ I watched his hand in the dish, and I thought of my own palm on the flank of tha
 
 "Then carry it."
 
-She stepped back to her stool and took up her pen. Last night she had not written one word. Now the nib was already moving, small and fast, and I understood that a Witness writes down a Rite and nothing else, and that the nothing else had been for all the hours that came before it.
+She stepped back to her stool and took up her pen. Last night she hadn't written one word. Now the nib was already moving, small and fast, and I understood that a Witness writes down a Rite and nothing else, and that the nothing else had been for all the hours that came before it.
 
 I stood against the curved wall with my arms folded and my hands under them, so that nobody would see what they were doing. For a breath, two, nothing happened at all.
 
 Then the Pressure came.
 
-You can't see it. I've said so before, and it's still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who is only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
+You can't see it. I've said so before, and it's still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who's only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
 
 I felt it too, though only a little. My shoulders, already dragged down a second inch by the rock, went down a third, and I leaned my back against the wall to keep it from showing. It was the faintest edge of what he was holding, and it was enough to make my teeth hurt.
 
@@ -124,4 +124,4 @@ I didn't move. Fitch smiled at her vaguely, with the foolish happy face of a boy
 
 "House weight again," said the Shale girl.
 
-She said it quietly. She said it the way a person says the last word of a sentence in a language she has not finished learning, as though she had meant to say another thing, and had put those words in its place, and was now waiting to see whether anyone had noticed.
+She said it quietly. She said it the way a person says the last word of a sentence in a language she hasn't finished learning, as though she had meant to say another thing, and had put those words in its place, and was now waiting to see whether anyone had noticed.

@@ -42,7 +42,7 @@ Her voice came from below my chin, close, level. She had stopped scrabbling. She
 
 "It's the only kind there is." Her eyes didn't leave my face. "You've done this before. You did it on a beam, in the autumn, with a boy hanging from your belt. You opened your hand. It's only a hand, Em. It's the easiest thing you own."
 
-"It's not." My voice broke on the word. "It's the hardest thing I own. It's the only thing I have ever been good at, holding on. Anselm made me into a person who holds on. I have a belt of stones for it."
+"It's not." My voice broke on the word. "It's the hardest thing I own. It's the only thing I've ever been good at, holding on. Anselm made me into a person who holds on. I have a belt of stones for it."
 
 "Then I'm afraid you've been well taught," said Linnea, "and now you have to be taught the other half."
 
@@ -144,4 +144,4 @@ I rolled over, and I got my face over the edge, and I looked down.
 
 Linnea lay on the fifth landing on her back across the stumps of the broken rail. The brace was twisted on her left knee at an angle that no knee was made to take. Her braid had come undone. Her coat was open, and her chest was moving, up and down, up and down, and a thread of blood ran from the corner of her mouth into her hair.
 
-She was alive. She was breathing. She was lying exactly where she had landed, with Ferrow's lantern throwing a small round light on her face, and she was looking up at me, up the whole long flight of the Stair, with her whole face, and she did not say one word.
+She was alive. She was breathing. She was lying exactly where she had landed, with Ferrow's lantern throwing a small round light on her face, and she was looking up at me, up the whole long flight of the Stair, with her whole face, and she didn't say one word.

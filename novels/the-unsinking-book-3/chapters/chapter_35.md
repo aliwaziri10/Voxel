@@ -60,7 +60,7 @@ The slab came up. It came slowly, a flat grey tongue of rock, and Vask snatched 
 
 "Up," said Fitch. "He's going up. Why is he going up?"
 
-"Because that's where we are going," said Linnea.
+"Because that's where we're going," said Linnea.
 
 The slab stopped at the lintel. Dross let his hand fall and lay with his cheek on the stone. "That's irregular," he whispered. "I've never counted at a person before."
 
@@ -130,7 +130,7 @@ Fitch had him up before he could say anything more.
 
 "Sixty," said Sorrel. "Fifty-nine. Don't stop to be hurt."
 
-Brindle reached the seventh landing. He went to the middle of it, got down on both knees, and put his hands flat on the stone. He did not try to hold all of it. I saw him choose. He crawled to the wall side, where the landing met the rock, and laid his palms one on each side of a single joint, and shut his eyes, and said his one silent word.
+Brindle reached the seventh landing. He went to the middle of it, got down on both knees, and put his hands flat on the stone. He didn't try to hold all of it. I saw him choose. He crawled to the wall side, where the landing met the rock, and laid his palms one on each side of a single joint, and shut his eyes, and said his one silent word.
 
 The stone went still under him. I felt it from the steps, a dead calm, as if the landing had been nailed to the whole Well.
 

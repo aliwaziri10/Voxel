@@ -56,7 +56,7 @@ The cold came down my arm, and it was a thin cold, as a quarter of anything is t
 
 "I understand a boy who doesn't like to be hurried." He put the straw back over the crate with great care, one wisp at a time. "The sixty-seventh day of spring, at dusk. Not before and not after. A man will find you, and you'll be told the place when you're standing in it. If you don't come, there will be no crates, and I shall have been mistaken in a boy, which has happened to better men."
 
-I nodded, as a boy nods who is considering. It was easy. I was very cold.
+I nodded, as a boy nods who's considering. It was easy. I was very cold.
 
 That was when I saw the door. It stood in the back wall behind the iron pen, a low arch I hadn't noticed in the spring, when crates had been stacked in front of it. It had a new padlock on it, bright as a coin among the old black iron, and a smear of fresh mortar around the frame. I looked away at once. I don't think he saw me look. I don't think he missed much.
 
@@ -158,4 +158,4 @@ I want that known. I said it, and I meant it, which is a fact I've had a good de
 
 Linnea looked at me a moment longer. Then she turned to a clean page of the chained book, wrote THE SIXTY-SEVENTH DAY at the top of it, and underlined it twice, which is what she does when she has stopped arguing and started on the work.
 
-"It's the stupidest plan I have ever been asked to improve," she said.
+"It's the stupidest plan I've ever been asked to improve," she said.

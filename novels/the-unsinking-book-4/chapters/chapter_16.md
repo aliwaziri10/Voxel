@@ -32,7 +32,7 @@ That was when Sorrel came down the ladder at a run, which she had never done in 
 
 Linnea passed the rope round my waist twice and knotted it in front, where I could see it. She hooked the iron foot of her pole through my belt. Lucan and Fitch took the rope behind her, one on either side, braced on the slates with their boots against the chimney, and Dross stood at the end with his ledger open and his pencil held up, as a man stands at a launching.
 
-"I shall count the paces," he said. "I'm not recording who is on the other end of them."
+"I shall count the paces," he said. "I'm not recording who's on the other end of them."
 
 The wind stopped.
 
@@ -50,7 +50,7 @@ I had thought I'd be afraid. I was, a little, in the way that one is afraid of a
 
 "That's ten paces," said Dross, from a long way below. "That's twenty. That's twenty-five, and it's a very great deal."
 
-"Can you see?" Linnea called. Her voice was thin and clear. "Thale. What is there?"
+"Can you see?" Linnea called. Her voice was thin and clear. "Thale. What's there?"
 
 I turned over in the air, slowly, like a leaf on a pond. And I looked at Highmarch.
 
@@ -62,7 +62,7 @@ Over its black skin the air was shimmering, in long slow ripples, as it does ove
 
 She hadn't put out the fire.
 
-"The Hall," shouted Linnea. "What is there?"
+"The Hall," shouted Linnea. "What's there?"
 
 "The top windows all face the Well," I called. "Every one. None of them looks at the city." I didn't know why that made my skin go cold. It made it go cold.
 
@@ -110,7 +110,7 @@ She took them off slowly, one and then the other, and held them up in front of h
 
 A boy beside her woke. He looked at her. He looked at the wall. Then, one after another, down the whole line, forty pairs of hands came up off the stone, until all of the third rank were kneeling in the lane with their palms held up to the sky like people feeling for rain, and the wall stood behind them, and the Warden slept.
 
-"Thale!" Linnea called. "What is it? What do you see?"
+"Thale!" Linnea called. "What's it? What do you see?"
 
 I couldn't answer. I had no breath.
 

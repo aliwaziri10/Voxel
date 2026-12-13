@@ -16,7 +16,7 @@ If I came over, the paper was done. No Warden crosses the stile would be done wi
 
 "You can be in the chair there."
 
-I knew that she was right. I hated her for it for about a minute, which is a long while to hate a person who is leaning on a pole because her own legs have had enough. Then I took my hands off the stone.
+I knew that she was right. I hated her for it for about a minute, which is a long while to hate a person who's leaning on a pole because her own legs have had enough. Then I took my hands off the stone.
 
 We went to the drop. All of us who could stand went, and Fitch dragged Cindra on her door after him so that she shouldn't be left, and set her where she could see. The girl with the plait lay on her stomach at the edge. Anselm came last and stood a little apart.
 
@@ -68,7 +68,7 @@ The gate swung. The bar must have fallen on the flags, for Sorrel flinched. Ligh
 
 "Dross," said Sorrel.
 
-"What is he doing?"
+"What's he doing?"
 
 "Counting." Her eyes opened. "He's counting very loud. He's standing on a barrel, I think. He's doing it so loud that his voice cracks." She looked at me. "Why is he doing it so loud?"
 
@@ -102,11 +102,11 @@ I held it before I understood. He let himself down on his knees in front of me, 
 
 I pushed up my sleeve. It had been on my arm so long that it had left its own pattern in the skin. He didn't take it off. He turned my arm toward the fire and set his great blunt thumb on the first knot.
 
-"You have worn it for a keepsake," said Anselm. "It's a page. A single knot is ten fathoms. A doubled knot is a hundred. Where she has tied in a bit of the red thread, she went back and measured again." His thumb walked up my arm. "Feel it. Don't look. She read it in the dark."
+"You've worn it for a keepsake," said Anselm. "It's a page. A single knot is ten fathoms. A doubled knot is a hundred. Where she has tied in a bit of the red thread, she went back and measured again." His thumb walked up my arm. "Feel it. Don't look. She read it in the dark."
 
 I shut my eyes. Under my finger there was a knot, and a knot, and a fat one, and then a place where the hemp had been worried soft, as though a person had stood a long while with it between her fingers.
 
-"What is that?"
+"What's that?"
 
 "That's where she was thinking." He drew my sleeve down and buttoned the cuff. "You'll learn the rest by yourself. Cindra has the market sums. It's the same hand."
 
@@ -122,7 +122,7 @@ When I looked up he was already past me with his brown coat buttoned to the neck
 
 "You'll tell him."
 
-"I have shown that I'm very good at not telling." His mouth went crooked. "It's my one Gift that the plate didn't take."
+"I've shown that I'm very good at not telling." His mouth went crooked. "It's my one Gift that the plate didn't take."
 
 I scrambled up and caught his coat. I had no cold in my hands and no weight worth the name, and he was a large old man who had hauled stone, and I hung on him like a child. I said things. I said that I was still angry, that he wasn't allowed to go while I was angry, that he had to stay and be shouted at, that he owed me years of it. I said that he had taught me to fall and hadn't taught me anything about this.
 

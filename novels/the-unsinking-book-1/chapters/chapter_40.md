@@ -54,7 +54,7 @@ It rose out of the ridge like a tooth. It was a plain grey pillar of cut stone, 
 
 "It's only stone," said Anselm.
 
-They were the first words he had spoken since the shed. He had stopped three paces from the pillar, with his back to it, and he did not turn round.
+They were the first words he had spoken since the shed. He had stopped three paces from the pillar, with his back to it, and he didn't turn round.
 
 "I don't go past this," he said. His voice was level. "I told you. This is as far as I go."
 

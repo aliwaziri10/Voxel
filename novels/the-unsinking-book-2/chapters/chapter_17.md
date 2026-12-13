@@ -2,7 +2,7 @@
 
 Master Ferrow was standing in the door of the grounds shed with a leather sack in one gloved hand, and Anselm hadn't stopped sweeping, which was how I knew he was afraid.
 
-It was the thirty-third day of autumn, just after first light, and I had been inside the shed for the length of a yawn. I had come for my hours. The auditor keeps hours with the groundskeeper, the Book says so, and I had spent the eight days since the trough doing the dullest work I could find so that nobody could say I had been anywhere else. I had measured myself against the pencil mark on the wall as I came in. Level. I had thanked the wall, silently, and picked up the bean poles. Anselm had set me a hundred of them to sort by length. A boy who is sorting poles, he said, is a boy who isn't being anything else.
+It was the thirty-third day of autumn, just after first light, and I had been inside the shed for the length of a yawn. I had come for my hours. The auditor keeps hours with the groundskeeper, the Book says so, and I had spent the eight days since the trough doing the dullest work I could find so that nobody could say I had been anywhere else. I had measured myself against the pencil mark on the wall as I came in. Level. I had thanked the wall, silently, and picked up the bean poles. Anselm had set me a hundred of them to sort by length. A boy who's sorting poles, he said, is a boy who isn't being anything else.
 
 Now the poles lay across my arms like a drowned man's, and Ferrow stood against the light with his coat clean as a fresh page, and the broom went on, tock, tock, tock, on a floor that had been swept before I came.
 
@@ -74,7 +74,7 @@ The arm went down again. This time I knew what to do with the hook, and what to 
 
 In three days I'd stand on a black plate in a round room that didn't echo, with the cold in my wrist gone out like a candle, and he would watch a needle that wasn't a tin pan's. This was the rehearsal. He had given me the examination early, in a shed that smelled of beans, and let me pass it, and the passing felt worse than failing would have. It told me he had only wanted to know what I was made of before he decided what to build.
 
-I didn't take my hand from the hook. I had forgotten that I could. The cold went out of my wrist, slowly, as it does when I have said the gate enough, and I felt my knees come back to me like a loan. It hadn't gone into the iron. It had gone nowhere. It had stood at the door and I hadn't opened it.
+I didn't take my hand from the hook. I had forgotten that I could. The cold went out of my wrist, slowly, as it does when I've said the gate enough, and I felt my knees come back to me like a loan. It hadn't gone into the iron. It had gone nowhere. It had stood at the door and I hadn't opened it.
 
 "It reads true," said Ferrow. "It didn't read true on the ninth day, I understand. It read a hair heavy, a hair heavy on everything, and for several days." He laid the pen down along the page, as one lays a spoon. "Instruments do wander, Master Brannoch. And then, in my experience, someone mends them. It's a curious thing. A scale that has been wrong can't mend itself. Somebody must put a hand to it." He didn't look at me. He looked at Anselm, and the look had a long patience in it, the look of a man who has all the time in the world and a small book. "Do you know who put a hand to this one?"
 
@@ -88,7 +88,7 @@ I didn't take my hand from the hook. I had forgotten that I could. The cold went
 
 "I read it. Twice."
 
-Four words. I would not have thought four words could be so heavy. They went into the shed like four stones into a well and none of us heard them land.
+Four words. I'd not have thought four words could be so heavy. They went into the shed like four stones into a well and none of us heard them land.
 
 "Good." Ferrow lifted the sack out of the pan, and the needle sprang up and trembled and sank back to rest, as a tired animal does. "A true scale is a comfort. Don't you find? In a world of men who say what they like, there's one thing in the yard that says what it weighs."
 
@@ -100,7 +100,7 @@ Four words. I would not have thought four words could be so heavy. They went int
 
 There was a long, long silence. The satchel didn't move. Then a boy's voice, thin and entirely without hope, said, "I wasn't listening."
 
-"I should be very much surprised if you were." Ferrow crouched, with a fine, neat movement, and looked under the bench. I saw the top of his head and the grey of his shoulder, and I saw Wyn's face rise in the dark below him like a pale small moon. "What is your name?"
+"I should be very much surprised if you were." Ferrow crouched, with a fine, neat movement, and looked under the bench. I saw the top of his head and the grey of his shoulder, and I saw Wyn's face rise in the dark below him like a pale small moon. "What's your name?"
 
 "Wyn."
 

@@ -114,7 +114,7 @@ Neither of us said anything for a good while. He let go of the buckle by degrees
 
 I looked at my hands. They were shaking, and they were light. I could feel the cold sitting in my wrist like a hot stone in a pocket, thin and spent, and I knew I'd find myself a thumb above the pencil mark at the shed wall before the night was done.
 
-"That's what I am afraid of," said Anselm. "Not the scale. The scale will weigh you or it'll not, and Ferrow will write what he writes. I'm afraid of the stair. A quarter is nothing. A quarter feels like nobody home. And then you climb out into the light, and the whole of it comes up through you at once, with a grey coat at your elbow being kind."
+"That's what I'm afraid of," said Anselm. "Not the scale. The scale will weigh you or it'll not, and Ferrow will write what he writes. I'm afraid of the stair. A quarter is nothing. A quarter feels like nobody home. And then you climb out into the light, and the whole of it comes up through you at once, with a grey coat at your elbow being kind."
 
 "What do I do?"
 
@@ -142,7 +142,7 @@ I stood against the wall. She didn't ask. She drew a short bar across the plank 
 
 "I was there."
 
-"He said it was cast to the House weight in the stores. A thing cast to a weight is weighed against a pattern, and the pattern in this House is the loaf." She laid the pencil along the line. "The Bands come from the loaf. The sack came from the loaf. Your belt, on the first morning, was set against the loaf in a pan by a young storekeeper who told us that nobody has said who cast it, or who may ask. I have spent a month on why a Slate cuff weighs what a Loam cuff weighs, and I think I was looking at the wrong end of it."
+"He said it was cast to the House weight in the stores. A thing cast to a weight is weighed against a pattern, and the pattern in this House is the loaf." She laid the pencil along the line. "The Bands come from the loaf. The sack came from the loaf. Your belt, on the first morning, was set against the loaf in a pan by a young storekeeper who told us that nobody has said who cast it, or who may ask. I've spent a month on why a Slate cuff weighs what a Loam cuff weighs, and I think I was looking at the wrong end of it."
 
 "Which end?"
 

@@ -106,7 +106,7 @@ TRUE.
 
 I had seen that square before. I stood with a coil across my arms trying to say where, and couldn't, which is a poor feeling in an Auditor. Then it came. The oat sacks in the grounds shed carried it, low in one corner. So did a hem of grey sacking that I had once watched lie out on a shed floor with half a letter showing, while a Warden looked at it for three breaths and then at the ceiling. Sorrel's coat. It was only a Stores mark. Everything the House handed out had one. I couldn't have said why a word on a hem should trouble me, only that it did, the way a stair troubles you when you've counted fourteen steps all your life and tonight there are thirteen.
 
-"What is the stamp for?" I said.
+"What's the stamp for?" I said.
 
 "For?" Vey set it on the bench. "Every article leaves the Stores under it. It says the Stores have counted the thing and it's as listed. It says that it's true."
 

@@ -100,7 +100,7 @@ The sheets slid past us like white walls. The yard fell away. I saw the roofs of
 
 Then Cindra came out of the wash house with a clothes prop in her hands, as calmly as if she were fetching the milk. She hooked the end of the rope with the fork of the prop, planted her feet, and began to haul.
 
-"You're a very large kite," she said, hand over hand, "and I have flown them all my life. Down. Down. Come down, the pair of you. Fitch Pennywhistle, you're a counterweight to nothing, you great fool, you're only keeping him company."
+"You're a very large kite," she said, hand over hand, "and I've flown them all my life. Down. Down. Come down, the pair of you. Fitch Pennywhistle, you're a counterweight to nothing, you great fool, you're only keeping him company."
 
 I came down by degrees, with Fitch bumping gently along the line of sheets beside me, and my heels touched stone, and my knees gave way. Cindra caught me under the arms. She smelled of onions and soap. She didn't say anything for a moment, and then she said, very quietly, into my hair, "Don't ever do that again," and I understood that she didn't mean the Float.
 

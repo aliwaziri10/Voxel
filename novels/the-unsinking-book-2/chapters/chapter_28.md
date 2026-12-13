@@ -18,15 +18,15 @@ Under it ran Lowell's name, in his cramped hand.
 
 "Equal mass for every contestant," said Fitch, at last. "That's fair. It says so. It's fair."
 
-"It's the fairest thing I have ever read," said Linnea. "I could frame it. Fitch, how much does a House weight weigh?"
+"It's the fairest thing I've ever read," said Linnea. "I could frame it. Fitch, how much does a House weight weigh?"
 
 "A good deal. About as much as a first-year, I think. It depends."
 
 "It doesn't depend, because it says equal mass. So the weight is the same, and the person isn't." She lifted the pole out of the crook of her arm and laid it against the board, and her voice went flat, the way it does when she's angry enough to be exact. "Think about who carries it. A boy who works in Loam, with a Reserve in his legs and his back, who has hauled barrows since he could walk. A girl in Slate whose whole Gift is the weight of a hand on stone. They carry it and they're glad of it. A load that size across a beam is a thing they've practiced all term without knowing."
 
-"And a person who is light," said Fitch, slowly.
+"And a person who's light," said Fitch, slowly.
 
-"A person who is light has the same sack and half the legs under it. The weight doesn't know that. It's equal to everybody, which is the beauty of it. It's equal in the way that the cold is equal to a man in a coat and a man without one." She shut her mouth. A muscle ticked at the corner of it. "It's a very honest rule. I'll say that for it."
+"A person who's light has the same sack and half the legs under it. The weight doesn't know that. It's equal to everybody, which is the beauty of it. It's equal in the way that the cold is equal to a man in a coat and a man without one." She shut her mouth. A muscle ticked at the corner of it. "It's a very honest rule. I'll say that for it."
 
 I stood in front of the notice with the whole yard at my back and thought about the brass loaf.
 
@@ -98,7 +98,7 @@ It didn't need me to fail. It only needed me to choose. Whichever I picked, he g
 
 "Say it plainly."
 
-"Plainly." She looked at the notice and not at me. "Lift takes weight off. The rule says every contestant must carry a House weight. It's the first rule in the House that was ever written to find out what the weight does when you are holding it. Whatever you do, you answer him."
+"Plainly." She looked at the notice and not at me. "Lift takes weight off. The rule says every contestant must carry a House weight. It's the first rule in the House that was ever written to find out what the weight does when you're holding it. Whatever you do, you answer him."
 
 "And if I do nothing?"
 

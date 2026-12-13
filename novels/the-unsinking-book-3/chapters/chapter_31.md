@@ -8,7 +8,7 @@ I stopped with one boot on the first step of the third flight. Sorrel stopped be
 
 "They're all going down." I could hear it now, the way one hears a table dragged across the room above. Boots, and the dry tap of a pole, and Fitch's heavy tread with a hitch in it. "That's seven. That's six." The count came down the wall toward us a step at a time, like a man backing out of a cold bath. Then Linnea's voice, thin and precise, came down the pipe with every edge still on it.
 
-"Back to the fourth landing, all of you. Warden Brindle, a large one. I'll say why when I have sat down."
+"Back to the fourth landing, all of you. Warden Brindle, a large one. I'll say why when I've sat down."
 
 "That's irregular," said Dross.
 
@@ -120,11 +120,11 @@ I leaned my forehead against the cold wall. Above, a long way up, I heard Dross'
 
 "Small," said Dross. "That's one. That's seven. I'm only saying it."
 
-"I know what you are doing. Thank you."
+"I know what you're doing. Thank you."
 
 I don't know how long we waited. I know that Sorrel counted breaths and kept the number to herself, and that the wind didn't turn. I know that somewhere above me Fitch spoke in a low voice and Linnea answered, and that he spoke again, and she laughed once, a short, cracked laugh. I know that I stood with my face against the stone and the cold running out of my fingers a little at a time.
 
-"I've done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I've finished the strap. It's the ugliest thing I have ever made, and I once made a pig."
+"I've done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I've finished the strap. It's the ugliest thing I've ever made, and I once made a pig."
 
 "It's sound," said Dross, after a moment, in a strangled voice. "It's exceedingly ugly, and it's sound."
 

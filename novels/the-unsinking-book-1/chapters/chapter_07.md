@@ -66,7 +66,7 @@ At the tenth he began calling.
 
 I froze, on the plank, in the middle. "What?"
 
-"Fixed. What is the nearest fixed thing? Name it and reach it. Now."
+"Fixed. What's the nearest fixed thing? Name it and reach it. Now."
 
 "The barrel!"
 
@@ -110,7 +110,7 @@ I let go of the post.
 
 I wanted to ask about the Crown. I had it ready. I had been carrying it since the ridge, and I had the words in order: the pillars, the lean, the way you turned the lantern down as if they were asleep. I got as far as drawing the breath.
 
-His eyes came up, quite slowly. I don't know what was in his face. It wasn't anger. It was closer to the look of a man who is holding a heavy door shut with his back and has been asked, politely, whether there's anything behind it.
+His eyes came up, quite slowly. I don't know what was in his face. It wasn't anger. It was closer to the look of a man who's holding a heavy door shut with his back and has been asked, politely, whether there's anything behind it.
 
 "Hands lower," said Anselm. "You're carrying them like a man being robbed."
 

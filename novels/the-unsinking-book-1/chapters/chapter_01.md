@@ -162,4 +162,4 @@ I ran my eye down the column. Mine was directly under his. THALE, EMRYS. After i
 
 I was ready for that. I had been ready for it all week, and I had a joke prepared.
 
-I was not ready for the line. Someone had drawn it under my name and under those two words, one stroke, pressed so hard that the point had torn the paper. The clerk's ink was black. The line was red, and when Linnea reached past me and touched the end of it, her finger came away wet.
+I wasn't ready for the line. Someone had drawn it under my name and under those two words, one stroke, pressed so hard that the point had torn the paper. The clerk's ink was black. The line was red, and when Linnea reached past me and touched the end of it, her finger came away wet.

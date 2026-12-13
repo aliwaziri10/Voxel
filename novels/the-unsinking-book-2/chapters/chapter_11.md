@@ -2,7 +2,7 @@
 
 I had the sentence ready, every word of it, and then I came round the end of the bean rows and found Lucan Valcourt pulling up weeds.
 
-He wasn't doing it well. He had a fistful of green in one hand and a long white root dangling from it, and I'm no gardener, but I have eaten in Anselm's shed often enough to know a bean when I see one hanging upside down. Lucan looked at it. He looked about him. Then he made a hole with two fingers, pushed the bean back into the ground, and patted the earth round it with great tenderness. It leaned over at once and lay down.
+He wasn't doing it well. He had a fistful of green in one hand and a long white root dangling from it, and I'm no gardener, but I've eaten in Anselm's shed often enough to know a bean when I see one hanging upside down. Lucan looked at it. He looked about him. Then he made a hole with two fingers, pushed the bean back into the ground, and patted the earth round it with great tenderness. It leaned over at once and lay down.
 
 "It's dead," I said.
 

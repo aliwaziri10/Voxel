@@ -76,11 +76,11 @@ I was glad of her, then, more than I can say. She had bitten him at the Winding 
 
 Not a muscle moved in his face. "How right it is."
 
-I had meant to be careful. I had meant to be a clerk, one of the people who write down what they have been told and give nothing back. But my hands were cold and my heart was going like a hammer, and I had spent half the morning being talked to kindly by a man in a wall. I heard my own voice go flat, as Sorrel's goes.
+I had meant to be careful. I had meant to be a clerk, one of the people who write down what they've been told and give nothing back. But my hands were cold and my heart was going like a hammer, and I had spent half the morning being talked to kindly by a man in a wall. I heard my own voice go flat, as Sorrel's goes.
 
 "Do you know what Garrick Vask is doing?"
 
-"Ah." He folded his gloved hands over the book. "I know what is written in the Book, Master Thale. A Master of the Ribs is House, as an Auditor is House while he audits. The Book is evenhanded. It's the only thing I have ever known that is." He tilted his head. "I should be very sorry to find that someone had broken it."
+"Ah." He folded his gloved hands over the book. "I know what is written in the Book, Master Thale. A Master of the Ribs is House, as an Auditor is House while he audits. The Book is evenhanded. It's the only thing I've ever known that is." He tilted his head. "I should be very sorry to find that someone had broken it."
 
 "That's not an answer."
 

@@ -54,7 +54,7 @@ He had reached the hut. He stood by the empty doorway and looked in at the fire 
 
 "Sit in it," said Cindra.
 
-"I had hoped that we might have this conversation without raised voices. The Headmaster asked after you. He's quite well. He has been explaining the Founders to the Speaker since yesterday, and I believe that she's beginning to feel it." He stepped round a thorn. "Master Thale, you have one boot, and you have the look of a boy who is about to come down. Set her in the chair. Nobody will touch you. You may walk beside it."
+"I had hoped that we might have this conversation without raised voices. The Headmaster asked after you. He's quite well. He has been explaining the Founders to the Speaker since yesterday, and I believe that she's beginning to feel it." He stepped round a thorn. "Master Thale, you have one boot, and you have the look of a boy who's about to come down. Set her in the chair. Nobody will touch you. You may walk beside it."
 
 It was true that I was about to come down. The door dipped. Sorrel felt it and didn't look back, only leaned harder, and began in her flat voice on the price of barley, and on the third word of it the door came up again an inch.
 

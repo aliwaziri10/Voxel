@@ -100,7 +100,7 @@ She knew what I meant. Her eyes went to the cage hands, and to the windows. "In 
 
 I told the hauler what I was going to do, because I'd have wished to be told. He didn't understand it and said yes. I slid my arms under his back and his knees, as Cindra showed me, and let the cold come up into my wrists. Lightness is the oldest thing I have and the plainest. I can't take away more than my own weight. He was a big man, and with that much gone from him he was still no feather, but he was a load a person could carry up a stair if the person didn't talk. Cindra held the bad leg level and went up backward.
 
-On the third step he felt it. His whole body went rigid, and he threw an arm round my neck. "What is that? What have you done? I'm falling up."
+On the third step he felt it. His whole body went rigid, and he threw an arm round my neck. "What's that? What have you done? I'm falling up."
 
 "You're not. I have you."
 

@@ -92,7 +92,7 @@ I breathed in. "Yes."
 
 "What?"
 
-"Don't help. Not a hand. Not a word. Not a finger on the weight, nor a look at the weight, nor a clever sentence at the bottom of the second third about how well I am doing. If I go down, you stand where you are and you let me go down. I'll not have it any other way."
+"Don't help. Not a hand. Not a word. Not a finger on the weight, nor a look at the weight, nor a clever sentence at the bottom of the second third about how well I'm doing. If I go down, you stand where you are and you let me go down. I'll not have it any other way."
 
 I looked at her. The dark made her face a pale blur with two bright points, and her hand on my arm didn't shake, and I thought of the things I had promised in my life. I had promised Cindra that I'd come back. I had promised Anselm to say the gate. I had promised myself a hundred things on the Rim, in the dark, that I'd never say aloud. They had all been promises about the thing that I'd do.
 
@@ -112,7 +112,7 @@ She nodded slowly. Her eyes were wet again, and she let them be. "That," said Li
 
 She leaned her head on my shoulder. We sat there, two people on a ledge, with the Well breathing in and out below us and the warm Stone at our backs, and we didn't decide anything at all, and I've thought since that it was the best hour of the whole descent. She didn't say I'd be fine. I didn't say she would. There was a pig, somewhere behind us on the lane, giving one small woof in its sleep. The lamps of Clay town hung on the dark behind us, round and yellow, like a string of lanterns for a festival nobody had told us about.
 
-"You know," said Linnea, into my coat, "I have written down what I am afraid of. I made a table. There are three columns. In the first I put the thing that could happen, and in the second I put the chance, and in the third I put what I will do." She sniffed. "I want you to know that the third column is the same for all of them."
+"You know," said Linnea, into my coat, "I've written down what I'm afraid of. I made a table. There are three columns. In the first I put the thing that could happen, and in the second I put the chance, and in the third I put what I will do." She sniffed. "I want you to know that the third column is the same for all of them."
 
 "What does it say?"
 

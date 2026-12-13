@@ -130,7 +130,7 @@ My ring wouldn't come. I felt for it and found only the silver ache and my own h
 
 "I'm so very sorry," said Vask, to the stone.
 
-Ferrow stood perfectly still. He did not raise his voice. I do not believe that he has ever had to. He looked down at the back of the broad tidy head, and said one word, as quietly as one reads a name from a list.
+Ferrow stood perfectly still. He didn't raise his voice. I don't believe that he has ever had to. He looked down at the back of the broad tidy head, and said one word, as quietly as one reads a name from a list.
 
 "Garrick."
 

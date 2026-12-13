@@ -26,7 +26,7 @@ I was ready for a great many questions. I hadn't thought of that one.
 
 "He's well," I said.
 
-"I'm glad. I should be sorry to think I had troubled him. He came to me last night with a report, as you may know, and a very good one. It was exact. He gave me the hour, the place, the number of persons in the gallery, and a count of the lamps." Ferrow shook his head with fondness. "I don't think I have ever had a Warden count the lamps. He has a fine mind. He wears his Band as a man wears an honest coat. It doesn't sit well on him, you'll have noticed. It sits on him as a debt sits."
+"I'm glad. I should be sorry to think I had troubled him. He came to me last night with a report, as you may know, and a very good one. It was exact. He gave me the hour, the place, the number of persons in the gallery, and a count of the lamps." Ferrow shook his head with fondness. "I don't think I've ever had a Warden count the lamps. He has a fine mind. He wears his Band as a man wears an honest coat. It doesn't sit well on him, you'll have noticed. It sits on him as a debt sits."
 
 I said nothing.
 

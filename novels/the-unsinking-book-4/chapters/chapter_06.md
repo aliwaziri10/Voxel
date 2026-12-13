@@ -70,7 +70,7 @@ I ran. My boots barely touched the planks.
 
 She was still at the very edge with her legs over the drop, and she had her eyes shut and both hands pressed to her ears, which is what she does when it's close. Behind me the haulers were already flat against the wall, each with one arm hooked round a post. The two Wardens at the anchor blocks had gone rigid. I had time to take her under the arms and drag her back across the stone, and then the Well breathed in.
 
-I have felt it from the Stair, and from a tunnel, and from a roof. I had never felt it from a place with nothing between me and the pit. It wasn't a wind. It was a long cold push out of the dark, as if a giant had leaned his whole weight against the lid, and every chain on the platform sang one note, and the six cages swung out on their frames together and came back and struck. The Standing took it. I could feel it take it, the heavy stone under my boots gripping hard, and I was glad of it, glad of every pound.
+I've felt it from the Stair, and from a tunnel, and from a roof. I had never felt it from a place with nothing between me and the pit. It wasn't a wind. It was a long cold push out of the dark, as if a giant had leaned his whole weight against the lid, and every chain on the platform sang one note, and the six cages swung out on their frames together and came back and struck. The Standing took it. I could feel it take it, the heavy stone under my boots gripping hard, and I was glad of it, glad of every pound.
 
 Then I was frightened. It came up through me like a dropped bucket, small and cold and fast.
 
@@ -88,7 +88,7 @@ The breath went out of the pit as slowly as it had come in. The cages hung and s
 
 I knew what she meant. I put it away in the part of my head where Linnea's ledger lives.
 
-On the cellar steps Dross sat up slowly from where he had thrown himself across the sacks, and I saw that his lips were moving. "I have lost count," he said, in a voice of hollow wonder. "That has never happened. Not once in my life."
+On the cellar steps Dross sat up slowly from where he had thrown himself across the sacks, and I saw that his lips were moving. "I've lost count," he said, in a voice of hollow wonder. "That has never happened. Not once in my life."
 
 "Twenty-one," said the hauler with the face like a boot, from the wall, without moving his lips.
 

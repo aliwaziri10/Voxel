@@ -22,7 +22,7 @@ I saw her face turn up, small and white. I saw her look at the yard, at the trou
 
 "Lie down," said Linnea. "Backs to the stair. Feet on the backs in front. Make yourselves a beam."
 
-They did it. It was the most extraordinary sight I have ever looked down on. The back row lay with their shoulders against the bottom step, which was bedded in the rock, and set their feet against the shoulders of the middle row, and the middle row set their feet against the shoulders of the front, and the front row, lying on their backs with their arms straight up over their heads, put their palms against the foot of the wall. Vey lay in the second row with his ledger on his chest. The carter's wife had the baby tied to her front and was pushing with her heels. There was no weight in any of it. It didn't need weight. It needed legs, and a thing behind them that wouldn't move.
+They did it. It was the most extraordinary sight I've ever looked down on. The back row lay with their shoulders against the bottom step, which was bedded in the rock, and set their feet against the shoulders of the middle row, and the middle row set their feet against the shoulders of the front, and the front row, lying on their backs with their arms straight up over their heads, put their palms against the foot of the wall. Vey lay in the second row with his ledger on his chest. The carter's wife had the baby tied to her front and was pushing with her heels. There was no weight in any of it. It didn't need weight. It needed legs, and a thing behind them that wouldn't move.
 
 "Push," said Linnea.
 

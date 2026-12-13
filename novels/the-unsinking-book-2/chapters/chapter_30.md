@@ -100,7 +100,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "Why are you telling me this?"
 
-"I don't know." He drew a last small line, with great care, and set the pencil down parallel to the paper, as Lowell does with his pen. "I think it's because I'm not sure I can win by any other way than the way I am going to. And I think I'd like there to be one fair thing on that beam."
+"I don't know." He drew a last small line, with great care, and set the pencil down parallel to the paper, as Lowell does with his pen. "I think it's because I'm not sure I can win by any other way than the way I'm going to. And I think I'd like there to be one fair thing on that beam."
 
 "You've told no one what you saw," I said. "On the beam, in the autumn."
 

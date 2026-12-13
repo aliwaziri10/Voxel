@@ -106,7 +106,7 @@ Three. The pipe said two.
 
 "The sixth time she has told me no. I counted. There were five at the top of the coal cellar stair." My voice came out odd. "She's a very consistent woman."
 
-"I have written it down as consistent," said Linnea.
+"I've written it down as consistent," said Linnea.
 
 Nobody said anything. The great low roar went on and on in the iron. Fitch scratched his ear with the handle of the ladle, and Lucan looked at the vaulting, and Dross turned his lamp a little down, as a man does in a room where somebody is being decent.
 
@@ -128,7 +128,7 @@ Anselm stood at the top with the broom on his shoulder and the yard dark behind 
 
 "You knew?" I said.
 
-"I know where it goes." He put his scarred hand flat on the iron, beside mine. "It runs up from the Hall tank, a mile and a half of it under the hill, to the spring-house below the shoulder of the Crown. The spring-house is ten paces from the hut door. The Hall built its tank across the line a long time after, and the north valve shut the old pipe off. Open it, and the spring has a straight way down to us." He lifted the hand. "A pipe is a long ear, lad. It carries what is said into it to the one who is listening at the far end. It carries it to everyone who is listening in between."
+"I know where it goes." He put his scarred hand flat on the iron, beside mine. "It runs up from the Hall tank, a mile and a half of it under the hill, to the spring-house below the shoulder of the Crown. The spring-house is ten paces from the hut door. The Hall built its tank across the line a long time after, and the north valve shut the old pipe off. Open it, and the spring has a straight way down to us." He lifted the hand. "A pipe is a long ear, lad. It carries what is said into it to the one who's listening at the far end. It carries it to everyone who's listening in between."
 
 "There's nobody in between," said Linnea. "There's a tank and a valve."
 

@@ -114,7 +114,7 @@ It was the dreadful tune from Lowell's stair. He hummed it through his teeth, in
 
 "You aren't the one holding," said Fitch, which was true, and hummed louder.
 
-It helped me. I couldn't feel the stone and I could barely feel the crate, but I could hear where the tune was, and when it got to the part where it went wrong I knew I was still lying on the shelf under the third lamp and hadn't yet drifted off to wherever cold people drift. I hung on to that wrong note as hard as I have ever hung on to a rail. I think he knew. He sang it wrong in the same place every time, and I don't believe he could have done that by accident.
+It helped me. I couldn't feel the stone and I could barely feel the crate, but I could hear where the tune was, and when it got to the part where it went wrong I knew I was still lying on the shelf under the third lamp and hadn't yet drifted off to wherever cold people drift. I hung on to that wrong note as hard as I've ever hung on to a rail. I think he knew. He sang it wrong in the same place every time, and I don't believe he could have done that by accident.
 
 "Sixth," said the storekeeper.
 

@@ -36,7 +36,7 @@ The watch came along. He was an old man with a staff and a lantern on a pole and
 
 "Empty cart, standing, after the last lamp." He wrote it on the slate. His chalk squeaked. "Witness?"
 
-"The auditor of the House," said Cindra, "who is standing in the road because he is a boy and hasn't been told to go to bed."
+"The auditor of the House," said Cindra, "who's standing in the road because he is a boy and hasn't been told to go to bed."
 
 The old man held his lantern up to my face. I didn't know him. A lamp watchman carries his face under a hat, and all of them look like one old man at a distance. He looked at me for some time. Then he looked at the belt in Cindra's lap, and the stones in their pockets, and his face changed, very slightly, as a man's face does when a song he knew as a child comes round the corner.
 
@@ -62,7 +62,7 @@ It was the belt I knew. It was five pockets in a row, each with its flap, each s
 
 "I haven't sewn three more pockets," said Cindra. "In the spring I hadn't decided whether I would. I've decided. A person who sews three pockets for three stones that have gone down a hole is telling the hole she means to feed it. But one." She turned the pocket in the light. "One is a different thing. One isn't a promise to the hole. One is a promise to you."
 
-"What is it for?"
+"What's it for?"
 
 "It's for the next stone."
 
@@ -70,7 +70,7 @@ It was the belt I knew. It was five pockets in a row, each with its flap, each s
 
 "There's always a next stone. It doesn't come when you ask. It comes when the weight is ready to go on, and you don't choose the day." She laid the belt across my knees. It was heavier than I remembered, and warm from her lap. "It's not to be filled until you've earned it. Don't put a pebble in to make it feel better. A pebble in a pocket is a lie, and the pocket will know."
 
-"How will I know that I have earned it?"
+"How will I know that I've earned it?"
 
 "You'll not. I shall."
 

@@ -132,7 +132,7 @@ Ferrow took the belt himself. The beam fell hard on its side, as it should, beca
 
 A few people near the front laughed. Ferrow smiled at them too, at each in turn, a good smile that asked nothing and never reached the book.
 
-"Then it'll be a short count," he said, "for a boy who is up before the lamps." He slid the stone home, flap and all, and wrote one line. "I do like to know how a column begins. The brass weight is for Bands, Master Thale. For persons the House keeps its true scale in the Weighing Hall, under the wheel house. We shall weigh the auditor there in the middle of the term, with his belt and the same number of stones. A formality. Idris will say that it's in the Book."
+"Then it'll be a short count," he said, "for a boy who's up before the lamps." He slid the stone home, flap and all, and wrote one line. "I do like to know how a column begins. The brass weight is for Bands, Master Thale. For persons the House keeps its true scale in the Weighing Hall, under the wheel house. We shall weigh the auditor there in the middle of the term, with his belt and the same number of stones. A formality. Idris will say that it's in the Book."
 
 "Page eleven," said Lowell, without joy.
 

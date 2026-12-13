@@ -28,7 +28,7 @@ Linnea picked up her pole. She set the foot of it on the stone, got her weight o
 
 "She threw her pole," said Fitch, still sitting. He rubbed his middle. "Did you see? She can't stand without it, and she threw it."
 
-I had seen. I watched her go and I did not dare to make anything of it. She had not said one word to me since the Reckoning House. We had slept two nights in the same guest hall, and she had lain with her face to the wall, and at breakfast she had asked Sorrel to pass the salt that was beside my hand.
+I had seen. I watched her go and I didn't dare to make anything of it. She hadn't said one word to me since the Reckoning House. We had slept two nights in the same guest hall, and she had lain with her face to the wall, and at breakfast she had asked Sorrel to pass the salt that was beside my hand.
 
 Ferrow climbed ahead of us. He had gone up the lower spur of the ramp at dawn on the day after the Trial with his lantern, his Wardens and his prisoner's papers, and we came after by the same road, the only one there was now. Vask had been taken up in the night. Dross told us so, and told us that he couldn't tell us any more than that. It was the first time I had known Dross refuse to count a thing.
 

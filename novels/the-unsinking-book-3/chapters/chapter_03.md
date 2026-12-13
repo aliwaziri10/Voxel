@@ -88,7 +88,7 @@ She worked it out. "Down is you going too," she said. "The number house isn't."
 
 "Sorrel," I said to Lowell. "For Weather Hand." Then I turned round. I didn't have to look far for the clerk. She already had the chained ledger open on her knee, as she had kept it open through every bad day I could remember, and she was busy not looking up. "Linnea. If you will."
 
-"If I will," said Linnea. "I've carried your figures for two years without pay. I have written down your weight, your bruises and the night you were sick in your own hat. I took it that I was appointed."
+"If I will," said Linnea. "I've carried your figures for two years without pay. I've written down your weight, your bruises and the night you were sick in your own hat. I took it that I was appointed."
 
 "Is that yes?"
 
@@ -144,11 +144,11 @@ The others trooped out after him. Linnea was already explaining to Sorrel that a
 
 I shut it. Lowell hadn't got up. He sat looking at the notice, at the fence posts, and he rubbed his eyes with his finger and thumb.
 
-"You think I have put her in danger," he said.
+"You think I've put her in danger," he said.
 
 "Yes."
 
-"I have. I have put her on a stair at the Third Terrace to keep her out of a place I like even less, and I have used you to do it, and Miss Drummond to read it out. If it goes badly I shall not be able to say that anyone made me." He closed the Book on its ribbon. "He had two attendants ready. You heard him cite the article without turning to it. A man doesn't carry that about with him by chance. He came to this study meaning to send people down beside you, and the child was a pleasant accident."
+"I have. I've put her on a stair at the Third Terrace to keep her out of a place I like even less, and I have used you to do it, and Miss Drummond to read it out. If it goes badly I shall not be able to say that anyone made me." He closed the Book on its ribbon. "He had two attendants ready. You heard him cite the article without turning to it. A man doesn't carry that about with him by chance. He came to this study meaning to send people down beside you, and the child was a pleasant accident."
 
 I stood with my hand on the latch. All winter I had thought that Lowell was the one who saw round the corners. It hadn't occurred to me that he might see round them, and go on anyway, and be frightened.
 

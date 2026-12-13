@@ -2,7 +2,7 @@
 
 By the time the sun cleared the east wall, the shaft had a crowd round it like a wound has flies.
 
-I had never seen the whole House in one place. I had seen the Weighing Hall full, and the long room at supper, and the stair at the changing of the classes, but the House with its coat on and its face washed, standing on the lip of the open shaft in the cold with its breath going up in a hundred small flags, was a different animal. First-years in rows on the low step, whispering. Second-years at the rail, arms folded, pretending the thing was beneath them. Masters in a line under the east awning in their long dark coats, and a clerk at the near stanchion with a slate and a stub of chalk and a face like a closed door. Haulers along the back, in leather, with their carts drawn up wheel to wheel, and on the nearest cart, on the driver's board with a flask between her boots, Cindra, who lifted one hand to me as a person lifts a hand to a boy who is about to be hanged.
+I had never seen the whole House in one place. I had seen the Weighing Hall full, and the long room at supper, and the stair at the changing of the classes, but the House with its coat on and its face washed, standing on the lip of the open shaft in the cold with its breath going up in a hundred small flags, was a different animal. First-years in rows on the low step, whispering. Second-years at the rail, arms folded, pretending the thing was beneath them. Masters in a line under the east awning in their long dark coats, and a clerk at the near stanchion with a slate and a stub of chalk and a face like a closed door. Haulers along the back, in leather, with their carts drawn up wheel to wheel, and on the nearest cart, on the driver's board with a flask between her boots, Cindra, who lifted one hand to me as a person lifts a hand to a boy who's about to be hanged.
 
 It was the seventy-first day of autumn. The wrist that Linnea kept pushed up on the rail said today, and under it, ten.
 
@@ -44,7 +44,7 @@ It was. The short white bar that Master Vey had drawn on the day of Ferrow's wal
 
 "I shall. He will thank me, and put it under his slate, and not read it." She wrote four small words on her wrist anyway, under the ten, where the ink would last.
 
-I put my hands on the rail. The iron was cold under them and the cold went all the way to my elbows, and I felt it with strange attention, as you feel a stair you are about to be sent down in the dark. I could have been afraid. I looked for the fear and it wasn't where I had left it. Under my feet the cobbles were firm, and the wind was in the right quarter, from the east and a little north, and I knew exactly what it would do to a sack carried on the right shoulder at the middle of a forty-pace beam. I didn't know how I knew. It was only there, like a word that comes to you in the right language.
+I put my hands on the rail. The iron was cold under them and the cold went all the way to my elbows, and I felt it with strange attention, as you feel a stair you're about to be sent down in the dark. I could have been afraid. I looked for the fear and it wasn't where I had left it. Under my feet the cobbles were firm, and the wind was in the right quarter, from the east and a little north, and I knew exactly what it would do to a sack carried on the right shoulder at the middle of a forty-pace beam. I didn't know how I knew. It was only there, like a word that comes to you in the right language.
 
 "I'm steady," I said. "I don't know why."
 

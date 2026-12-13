@@ -68,7 +68,7 @@ The crate went over the rail. It was too wide for the gap. Its lower end struck 
 
 "Quiet."
 
-They stopped. They stood with their heads up like deer. I stopped too. I stood so still that I could hear the belt, eight stones settling against my hip, and I thought, you idiot, you wonderful idiot, you have worn a bag of rocks into a smuggler's yard.
+They stopped. They stood with their heads up like deer. I stopped too. I stood so still that I could hear the belt, eight stones settling against my hip, and I thought, you idiot, you wonderful idiot, you've worn a bag of rocks into a smuggler's yard.
 
 Then a light came bobbing up the road behind me. It was the watchman's lantern, swinging from his hand and throwing great leaning shadows over the rail posts, and the two shapes dropped the crate's rope through their gloves, fast, hissing, and ran. They didn't run toward the lamps. They went along the dark stretch the other way, and the dark closed over them as if it had been waiting.
 

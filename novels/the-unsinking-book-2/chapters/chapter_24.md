@@ -96,7 +96,7 @@ The Witness didn't move. She looked at the page on her board with her pen above 
 
 I went back to the bench and sat down.
 
-The long grey end of the night was the worst of it, and I won't make it better than it was. Fitch fought sleep in a dozen small ways, with his boot heels and his teeth and a handful of cold water from the cup by the door, and between the fights he talked, in a flat tired voice that didn't sound like him. He talked about the barrow. He talked about his mother again, and the cart he had pushed as a small boy, and what a stone looks like when you have carried it and what it looks like when you haven't. Once he stopped in the middle of a word and sat with his mouth a little open, and I pinched his arm hard, and he said "Thank you" with great dignity and went on.
+The long grey end of the night was the worst of it, and I won't make it better than it was. Fitch fought sleep in a dozen small ways, with his boot heels and his teeth and a handful of cold water from the cup by the door, and between the fights he talked, in a flat tired voice that didn't sound like him. He talked about the barrow. He talked about his mother again, and the cart he had pushed as a small boy, and what a stone looks like when you've carried it and what it looks like when you haven't. Once he stopped in the middle of a word and sat with his mouth a little open, and I pinched his arm hard, and he said "Thank you" with great dignity and went on.
 
 "Em. Tell me about the crack."
 
@@ -114,7 +114,7 @@ I looked at the hollow in the top of the Clay Stone, worn by a thousand palms. I
 
 "A thumb," said Fitch. He said it as if it were a good bun. "I can look at a thumb."
 
-The lamp went out by itself a little before the light came. The court was not dark, because the far end of the street had begun to turn grey, and a long wedge of cold daylight was sliding down the opposite wall of the Well, slow as a tide, until it reached the gap at the end of the street and laid a pale square on the floor at the Witness's feet. She stood up. Her pen was in her hand and her page was blank. I do not think she had written one word since I came into the court.
+The lamp went out by itself a little before the light came. The court wasn't dark, because the far end of the street had begun to turn grey, and a long wedge of cold daylight was sliding down the opposite wall of the Well, slow as a tide, until it reached the gap at the end of the street and laid a pale square on the floor at the Witness's feet. She stood up. Her pen was in her hand and her page was blank. I don't think she had written one word since I came into the court.
 
 Fitch stood up too. It took him two tries. He was grey in the face and his hair stood up on one side, and his Loam Band had slid down to the bones of his wrist, and he held himself in the grey square of light with his heels together like a boy being measured for a coat. He hadn't touched the Stone. He hadn't slept. I thought of the barrow, and the rope, and the best barrow in the House, and I thought that I had never seen anyone look so entirely like a person who was going to do it.
 
