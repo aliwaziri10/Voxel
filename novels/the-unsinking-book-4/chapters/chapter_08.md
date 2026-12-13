@@ -22,7 +22,7 @@ Linnea wrote it down. She underlined it twice, and she smiled, a thin small smil
 
 "So the weakest moment," I said, "is the count before the relief arrives."
 
-"At every gate in the city, at the same moment, and Sorrel can tell us when it falls because it follows the breath." She turned the tablecloth so that I could see it. "Four gates, one shaft. Four posts, one postern. Each has a gap. Each gap is a little longer than yesterday, because the Well is slowing and the Wardens are being asked to hold for longer. I have called it the dark count."
+"At every gate in the city, at the same moment, and Sorrel can tell us when it falls because it follows the breath." She turned the tablecloth so that I could see it. "Three gates, one shaft, one postern. Each has a gap. Each gap is a little longer than yesterday, because the Well is slowing and the Wardens are being asked to hold for longer. I have called it the dark count."
 
 "The Droop," said Fitch.
 
