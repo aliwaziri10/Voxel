@@ -56,7 +56,7 @@ I made them go. There were columns. The first had the seasons, spring and autumn
 
 They looked like ears.
 
-I put my hand flat against the wall beside the frame. I did not float. I stayed exactly where I was, heavier than I have been all autumn, and looked at row after row of my own threes.
+I put my hand flat against the wall beside the frame. I did not float. I stayed exactly where I was, heavier than I had been all autumn, and looked at row after row of my own threes.
 
 "What is it?" said Lucan.
 

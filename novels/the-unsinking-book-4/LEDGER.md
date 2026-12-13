@@ -55,5 +55,14 @@ The Speaker will receive Emrys at the Office, answer questions about the Well, t
 - Ch.15 2496: proofread 2026-12-13.
 - Ch.16 2701: proofread 2026-12-13.
 
+## After chapter 20 (night of day 16)
+- ch.17: rehearsal with dough; Linnea's palms bandaged, Emrys writes her ledger (his threes "look like ears"); soup swung over the wall to the third rank; Sorrel: the breath is coming tonight.
+- ch.18: the long breath came at night. The House pushed lying down, braced on the stair. The wall swung across the Upper Street and set. About forty third-rank children came in to the House. Ferrow (Flint) is not lightened by the breath.
+- ch.19: Lowell walked out under article the ninth, wearing Ferrow's coat; Book thrown back to the House (goose stays); Vey entered him under OWED. Ferrow sent Lucan his father's pen: Delver Valcourt is summoned to the Office. Ferrow hinted he knows the children's mothers' addresses.
+- ch.20: heist. Lucan softened the study lock and left the pen crooked; kept copy of his childhood letter in the desk drawer (left there). Clue 4a PLACED: Isaura's fair copy, her depth "three thousand and thirty fathoms to the Floor" struck through, "depth not known" beside it; under the frame: "Sounding witnessed, and the cord held, by A. Brannoch." Emrys copied it on a tailor's bill. Ends with the front door unbolting.
+- Emrys: Thinning heavier and slower to fade after the week's lifting.
+- Canon note (DELEGATED): the depth figure is Isaura's sounding; nobody has seen the Floor.
+- Stamps (live wc): ch.17 2332, ch.18 2400, ch.19 2322, ch.20 2241 (written and scanned 2026-12-13; no separate second-read).
+
 ## Open for a sweep
-- Nothing open through chapter 16.
+- Chapters 17 to 20 need a second read by fresh eyes.
