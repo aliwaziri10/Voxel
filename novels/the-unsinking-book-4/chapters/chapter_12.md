@@ -22,7 +22,9 @@ The Warden below had turned. I saw his face come round and up, a pale smear unde
 
 "That is the third roof," said Lucan, when he could speak. "I counted. It is the third, and I have used every sentence I know."
 
-We had come out at dusk by the clerk's window, the three of us, and Linnea had stood at the foot of the stair with her pole and said nothing at all, which was worse than anything she could have said. It had been her plan and Vey's. The cistern that fed the Terraces stood on the roof of the Hall, in a stone tank the size of a barn, with a bronze valve at either end. One feeds the pipe that runs under our wall. The other feeds a second pipe, an old one, which comes down the north side of the Terraces and ends in the House's own cellar behind a bricked-up arch. Vey had found it in a drawing in the stores, forty years old and spotted with damp. Nobody had used it since Anselm's father was a boy.
+We had come out at dusk by the clerk's window, the three of us, and Linnea had stood at the foot of the stair with her pole and said nothing at all, which was worse than anything she could have said. Dross had been sitting there with his ledger open on his knees, detained. "I am to count what comes in and what goes out of this House," he had said, to the ceiling. "I cannot be expected to count what goes over it." Then he had turned his chair to face the wall and begun, very loudly, to count the bricks.
+
+It had been her plan and Vey's. The cistern that fed the Terraces stood on the roof of the Hall, in a stone tank the size of a barn, with a bronze valve at either end. One feeds the pipe that runs under our wall. The other feeds a second pipe, an old one, which comes down the north side of the Terraces and ends in the House's own cellar behind a bricked-up arch. Vey had found it in a drawing in the stores, forty years old and spotted with damp. Nobody had used it since Anselm's father was a boy.
 
 "The north valve is shut," Vey had said. "It has been shut since the drawing. If somebody opens it, the old pipe will run, and the cellar will fill, and the House will have water. I have drawn it. I have drawn it twice."
 
@@ -32,7 +34,21 @@ So we went by the roofs, because the streets belonged to the Wardens and the roo
 
 "Left," said Sorrel. "The ridge, not the valley. The valley is wet."
 
-There is a way of walking on a roof, which is to walk on the beams and not on the tiles, and I had never known it. Sorrel knew it as she knew everything about the air. She went along the ridge-line of the tanners' loft as lightly as a bird, and across the spine of the Salt Hall, and over the gap beyond it, and each time she reached back and took Lucan's hand and he took mine and I lightened us both, and we went across, and I was very much afraid and said nothing of it.
+There is a way of walking on a roof, which is to walk on the beams and not on the tiles, and I had never known it. Sorrel knew it as she knew everything about the air. She went along the ridge-line of the tanners' loft as lightly as a bird, and across the spine of the Salt Hall, and each time we came to a gap she reached back and took Lucan's hand and he took mine and I lightened us both, and we went across, and I was very much afraid and said nothing of it.
+
+We stopped for a breath behind a chimney stack on the Salt Hall, where the wind could not find us. Lucan sat with his knees drawn up and the scarf in his lap, looking out over the city, and for a while he said nothing. Below us the lamps ran down the Terraces in rows, and the Slate walls stood across them like black bars.
+
+"I wrote to him once," he said. "When I was eleven. I put it on his desk, under the pen. It said that I should like to be asked what I thought." He turned the scarf over. "It came back the next morning, with the spelling corrected."
+
+I did not know what to say. I said, "It was a good letter."
+
+"It was a terrible letter. There were four errors." He almost smiled. "He was right about every one of them. That is what I cannot forgive." He put the scarf round his neck again, three turns. "Do not tell Drummond I said so. She will put it in a column."
+
+"She has a column for it," said Sorrel, from the dark. "It is called Lucan."
+
+"That is not funny."
+
+"It is a little funny," said Sorrel, which, from her, was a laugh.
 
 The fear came at the fifth roof. I had not expected it. It came in the form of a cold flat calm. I was crossing a gutter above a lamp, and the tile under my boot tilted, and I thought, as plainly as a bell, that I was going to fall and the fall was a long one. And the thought sent the cold out of me in one long flood. My boots left the slates. Lucan, who had hold of me, left them too.
 
@@ -82,7 +98,9 @@ Then she shut it. She turned her eyes down to the stone, and put her palms again
 
 She had not seen anyone. I think she had decided it a long time ago, as Dross had, and the Warden at the lip, and Brindle with his apple. It is the one Gift that every rank has. I did not know until that night how many people in Highmarch were using it.
 
-We went down through the clerk's window, and the water was already running in the pump, and Linnea was waiting at the foot of the stair with a lamp and the ledger. She looked at the three of us, at the scarf hanging from Sorrel's fist in a green rope, at the slate dust on our knees. She did not ask. She held out the pen to Lucan, as she had in the coal cellar, and said, "Every roof. Every count."
+We went down through the clerk's window, and the water was already running in the pump, and Vey stood at the spout with the old drawing in both hands and the water coming out into the trough in a thick bright rope, and he was crying openly, with great dignity, as a man weeps who has been right about a thing for forty years and has not once been thanked. "It works," he said. "It is not recorded that it did not."
+
+Linnea was waiting at the foot of the stair with a lamp and the ledger. She looked at the three of us, at the scarf hanging from Sorrel's fist in a green rope, at the slate dust on our knees. She did not ask. She held out the pen to Lucan, as she had in the coal cellar, and said, "Every roof. Every count."
 
 "There were children at the wall," I said.
 
