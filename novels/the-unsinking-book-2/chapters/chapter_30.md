@@ -2,15 +2,15 @@
 
 I had my thumb on the mark of the nail before I knew whose boot was on the step.
 
-It was the sixty-second day of autumn, an hour past the lamp watch's last round, and I was sitting alone in the grounds shed with the oat scale for company and the lamp turned down to a bean. I could not sleep. I had stopped trying a week ago, as one stops arguing with a clock. I had the nail from Anselm in my hand and I was turning it over, over, as a boy turns a coin he has been told is lucky, and the latch lifted without a knock, and a lantern with its shutter nearly closed put one thin line of yellow across the floor.
+It was the sixty-second day of autumn, an hour past the lamp watch's last round, and I was sitting alone in the grounds shed with the oat scale for company and the lamp turned down to a bean. I couldn't sleep. I had stopped trying a week ago, as one stops arguing with a clock. I had the nail from Anselm in my hand and I was turning it over, over, as a boy turns a coin he has been told is lucky, and the latch lifted without a knock, and a lantern with its shutter nearly closed put one thin line of yellow across the floor.
 
 "You are awake," said Lucan Valcourt.
 
 "I am always awake. It is the term."
 
-He stood in the door with his coat buttoned to the chin, as if the cold were a thing he was refusing to give a fair hearing. His hands were out of their linen at last. The skin across the knuckles was new and pink and shining, and he held them a little away from his sides, the way a man holds a pair of good gloves he is not yet sure he has been allowed to wear. He looked about the shed, at the poles and the bench and the oats, as if it were a room in a house where he had once been very ill.
+He stood in the door with his coat buttoned to the chin, as if the cold were a thing he was refusing to give a fair hearing. His hands were out of their linen at last. The skin across the knuckles was new and pink and shining, and he held them a little away from his sides, the way a man holds a pair of good gloves he isn't yet sure he has been allowed to wear. He looked about the shed, at the poles and the bench and the oats, as if it were a room in a house where he had once been ill.
 
-At the far wall, in the oats, Wyn lay curled with his satchel for a pillow and one hand open on a bun, snoring with great decorum. Lucan looked at him as at a clock he had not been told about.
+At the far wall, in the oats, Wyn lay curled with his satchel for a pillow and one hand open on a bun, snoring with great decorum. Lucan looked at him as at a clock he hadn't been told about.
 
 "Does he sleep here?"
 
@@ -24,7 +24,7 @@ At the far wall, in the oats, Wyn lay curled with his satchel for a pillow and o
 
 "Sit," I said. "The bucket is clean. The other is Wyn's. He leaves his sins in it."
 
-He sat on the clean one. It complained, as the buckets do, and he started, and then looked at it with such grave offense that I laughed, once, and was sorry, because it was the first time I had laughed in his presence and I did not know what it would cost me. He did not smile. But his shoulders came down a hair from his ears, and he set the lantern on the floor between us with the shutter turned to the wall.
+He sat on the clean one. It complained, as the buckets do, and he started, and then looked at it with such grave offense that I laughed, once, and was sorry, because it was the first time I had laughed in his presence and I didn't know what it would cost me. He didn't smile. But his shoulders came down a hair from his ears, and he set the lantern on the floor between us with the shutter turned to the wall.
 
 "Is that still true?" He nodded at the scale on its hook.
 
@@ -52,11 +52,11 @@ Lucan was quiet for a moment. "That is a fair thing to say," he said. "It is not
 
 "No." He took it as he had taken the bucket, with a start and then a stillness. "You have not."
 
-I had a name in my fist. I knew it was there now, and I could not open the hand. He sat on my bucket in the lantern's thin light with his new skin and his creased shoulders, and I saw him quite clearly: not the boy in the yard who had told me where to stand, nor the boy at the beam in my head, waiting to see me cross, but a third boy, younger and thinner and very tired, who had walked an empty beam with an empty bucket in his first year because somebody had told him that a Valcourt did not go round. I saw him, and I could not hate him. I sat there trying, out of habit, and nothing came. And I could not forgive him either, and that was worse. It was like finding that a door I had leaned on for a month was not locked and I still could not make myself go through.
+I had a name in my fist. I knew it was there now, and I couldn't open the hand. He sat on my bucket in the lantern's thin light with his new skin and his creased shoulders, and I saw him quite clearly: not the boy in the yard who had told me where to stand, nor the boy at the beam in my head, waiting to see me cross, but a third boy, younger and thinner and very tired, who had walked an empty beam with an empty bucket in his first year because somebody had told him that a Valcourt didn't go round. I saw him, and I couldn't hate him. I sat there trying, out of habit, and nothing came. And I couldn't forgive him either, and that was worse. It was like finding that a door I had leaned on for a month wasn't locked and I still couldn't make myself go through.
 
 "I do not want to win by you falling," said Lucan.
 
-He said it low, to the floor, quickly, as one drops a coin down a well. I do not think he had meant to say it. I think it had been the thing he came to say, and it had come out sideways, the way the true thing does.
+He said it low, to the floor, quickly, as one drops a coin down a well. I don't think he had meant to say it. I think it had been the thing he came to say, and it had come out sideways, the way the true thing does.
 
 I turned the nail over on the bench. It lay there with its fine bright mark, straight and silent, a thing that holds what is hung on it. I thought: I have been hanging a great deal on this boy, and I never once asked whether he could bear it.
 
@@ -68,7 +68,7 @@ I turned the nail over on the bench. It lay there with its fine bright mark, str
 
 "You are not obliged to say it."
 
-"I am not saying it to be kind," I said. "You told me where to stand. You said the beam was narrower than it looks from the yard."
+"I'm not saying it to be kind," I said. "You told me where to stand. You said the beam was narrower than it looks from the yard."
 
 "It is."
 
@@ -84,7 +84,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "And the far stanchion?"
 
-"Is loose." He did not look at me. "Not much. Not so a person would see. When the weight comes onto it, it sings. A small note. You will hear it before you feel it. If it sings, you are across. Go on. Do not look down."
+"Is loose." He didn't look at me. "Not much. Not so a person would see. When the weight comes onto it, it sings. A small note. You will hear it before you feel it. If it sings, you are across. Go on. Do not look down."
 
 "And what will you do?" I said. "With your own Gift."
 
@@ -96,7 +96,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "What does your father want from the beam?"
 
-"He wants it certified true. He says the whole House shall see that I crossed an honest one." Lucan almost smiled, and did not. "He showed me his seal at supper. He carries a small one now, in his waistcoat. It is the same grey as Ferrow's wax."
+"He wants it certified true. He says the whole House shall see that I crossed an honest one." Lucan almost smiled, and didn't. "He showed me his seal at supper. He carries a small one now, in his waistcoat. It is the same grey as Ferrow's wax."
 
 "Why are you telling me this?"
 
@@ -106,15 +106,15 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "I have told no one." He looked affronted at the need to ask. "I should like it recorded, in whatever book keeps such things, that I am extremely good at it. I have not told Fitch. I have not told the clerk. I have not told my own face in the glass."
 
-"There is a bun in the satchel by his hand," I said. "He will tell you it is a sin. It is the only bread in this shed that is not a week old."
+"There's a bun in the satchel by his hand," I said. "He will tell you it's a sin. It's the only bread in this shed that isn't a week old."
 
-Lucan looked at the sleeping boy for a while. Then, with the air of a man robbing a church, he took one bun from the open satchel, broke it in two, and held out half to me. We ate in silence, the two of us, in the lantern's thin light, with the wind going by the window. It was a very honest bun.
+Lucan looked at the sleeping boy for a while. Then, with the air of a man robbing a church, he took one bun from the open satchel, broke it in two, and held out half to me. We ate in silence, the two of us, in the lantern's thin light, with the wind going by the window. It was a honest bun.
 
 The lantern guttered. Somewhere outside a door banged and a voice called along the yard, and the two of us sat very still, as boys do, until the sound had gone down the yard and away.
 
 "Thank you," I said.
 
-"Do not." He stood, and did up the top button of his coat, which had not come undone. "I will cross first or second. I do not know yet. They draw the list, and my father has been to see the clerk. I would not trust the draw." He took up the lantern. At the door he stopped with his hand on the latch and his back to me, very straight, and he did not turn round.
+"Do not." He stood, and did up the top button of his coat, which hadn't come undone. "I will cross first or second. I do not know yet. They draw the list, and my father has been to see the clerk. I would not trust the draw." He took up the lantern. At the door he stopped with his hand on the latch and his back to me, very straight, and he didn't turn round.
 
 "There is another thing. It is why I really came."
 

@@ -36,7 +36,7 @@ We rode up through the Terraces in a closed box that smelled of leather and bees
 
 She let the curtain fall. For a time the only sounds were the wheels and Dross turning a page.
 
-"If it is a trap," she said then, very low, so that it passed under the noise of the horses, "it is a good one, and I should like it recorded that I thought of it first."
+"If it is a trap," she said then, low, so that it passed under the noise of the horses, "it is a good one, and I should like it recorded that I thought of it first."
 
 "Do you think it is a trap?"
 
@@ -56,7 +56,7 @@ The Valcourt house stood at the top of the highest Terrace, a long grey building
 
 The table would have seated twenty. It was set for four, two on each side, with a place laid at the head and another at the foot, and in front of the great carved chair at the head, across a plate of white china, lay a long black pen.
 
-It was a very good pen. I didn't need to be told whose.
+It was a good pen. I didn't need to be told whose.
 
 "My father is detained at the Office," said Lucan, in a perfectly level voice. "He sends his regrets. He sends his pen." He sat down at the foot of the table, as far from the chair as the room would allow, and didn't look at it. "He is very strict about the pen. I am told to see that it is not moved."
 
@@ -64,7 +64,7 @@ It was a very good pen. I didn't need to be told whose.
 
 "Once. By me, when I was ten." He turned his spoon over. "He knew at once. It was not the pen. It was the angle."
 
-There was a light under the door at the far end of the room. It was a thin line of yellow on the floorboards, and as I watched it a shadow passed across it, slow, a pair of feet, and was gone. A moment later, from behind the wall, very faint and dry, I heard a scratching. It was the sound of a pen being drawn across paper by a hand that was in no hurry at all.
+There was a light under the door at the far end of the room. It was a thin line of yellow on the floorboards, and as I watched it a shadow passed across it, slow, a pair of feet, and was gone. A moment later, from behind the wall, faint and dry, I heard a scratching. It was the sound of a pen being drawn across paper by a hand that was in no hurry at all.
 
 I looked at Lucan. He was looking at his soup spoon.
 

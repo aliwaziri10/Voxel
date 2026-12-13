@@ -62,11 +62,11 @@ Cindra would have thought of it before either of us. I looked at the great kettl
 
 "More," said Fitch, from the kitchen door. He was eating a piece of the experiment. "I have been weighed against it. It was a very hurtful afternoon."
 
-We went to the gatehouse when the shift changed. Sorrel had the roof, with her handkerchief. Linnea couldn't hold her pole, so she had had it lashed along her forearm with bandage, and she stood at the foot of the ladder like a knight in a very poor year. Fitch carried the kettle up the stair on a yoke. It took him a long time, and he said several things about the stair.
+We went to the gatehouse when the shift changed. Sorrel had the roof, with her handkerchief. Linnea couldn't hold her pole, so she had had it lashed along her forearm with bandage, and she stood at the foot of the ladder like a knight in a poor year. Fitch carried the kettle up the stair on a yoke. It took him a long time, and he said several things about the stair.
 
 I hadn't lifted anything heavy since the roofs. I laid both hands on the iron belly of the kettle and let the weight go out of it, a little and then a little more, and felt it go out of me at the same rate, so that as the kettle grew light my heels grew light with it. It's the oldest thing I can do. It's also the dearest. By the time the yoke slid off Fitch's shoulder of its own accord my boots were two fingers clear of the boards.
 
-"Rope," said Fitch, and had it round my ankle before I could ask. He had become very quick.
+"Rope," said Fitch, and had it round my ankle before I could ask. He had become quick.
 
 The plan was to stand at the window, swing the kettle out on the rope's other end, and let it down on the far side among the children while the grey Warden was at the other corner. It was a good plan, and it lasted as long as it took the kettle to leave the window. A thing that weighs next to nothing doesn't swing. It wanders. It went out over the wall in a slow dreamy way, turning, with its lid chattering, and a little gust came round the gatehouse and took it sideways toward the lane, where the Warden's lamp post stood.
 
@@ -90,7 +90,7 @@ The Warden stopped. He looked up. "Who is that?"
 
 "I cannot go inside, sir. I am inside. It is the difficulty."
 
-It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She didn't drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before, with water, perhaps. Children who aren't allowed to eat grow very clever at it.
+It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She didn't drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before, with water, perhaps. Children who aren't allowed to eat grow clever at it.
 
 The kettle came back empty. I brought it up light and fast, and Fitch took it over the sill, and somebody had scratched a mark in the soot on its side with a fingernail. It was a small round bowl with a line over it.
 

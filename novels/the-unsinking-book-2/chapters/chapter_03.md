@@ -6,7 +6,7 @@
 
 "You are standing next to it with your whole self. Back."
 
-Fitch backed. He did it the way he did most things, all at once and a little too far, and a sack of oats on the shelf behind him sighed and sat down. Linnea did not look round. She had her face a hand's breadth from the floor and her ledger open on the boards, and the light from the door lay across the dust at a long low slant, which is the only light a person can read dust by.
+Fitch backed. He did it the way he did most things, all at once and a little too far, and a sack of oats on the shelf behind him sighed and sat down. Linnea didn't look round. She had her face a hand's breadth from the floor and her ledger open on the boards, and the light from the door lay across the dust at a long low slant, which is the only light a person can read dust by.
 
 "There," she said.
 
@@ -46,7 +46,7 @@ The corner of the back path was a smear of black mud where the bean rows ran out
 
 The lines went on across the grass, toward the wheel house, with the wander in the left one as faithful as a dog's tail. I stood and looked along them. Past the arch, past the long board where the table had stood that morning, the wheel house itself rose up grey and heavy over the hole in the rock where the Weighing Hall lay under it. One door. No window.
 
-"It is going the wrong way," I said. "If you wanted to hide a scale, you would put it in the beans."
+"It's going the wrong way," I said. "If you wanted to hide a scale, you would put it in the beans."
 
 "Or the ditch," said Fitch. "Or the Well. Nobody checks the Well."
 
@@ -54,15 +54,15 @@ The lines went on across the grass, toward the wheel house, with the wander in t
 
 "That is the same thing."
 
-"It is not the same thing at all. Hush." But she did not say what the difference was. She stood chewing the end of her pencil, which she does when a thing has two edges and she has found only one.
+"It is not the same thing at all. Hush." But she didn't say what the difference was. She stood chewing the end of her pencil, which she does when a thing has two edges and she has found only one.
 
 "There you are."
 
-Lucan Valcourt stood at the end of the bean rows with his arms folded and his pressed coat creased down one side where somebody had made him sit very still for a long while. He had come the long way round, I think, to avoid being seen coming. "Master Lowell has finished with the upper years. He has begun to ask where the auditor is. I said you were probably in a bean."
+Lucan Valcourt stood at the end of the bean rows with his arms folded and his pressed coat creased down one side where somebody had made him sit still for a long while. He had come the long way round, I think, to avoid being seen coming. "Master Lowell has finished with the upper years. He has begun to ask where the auditor is. I said you were probably in a bean."
 
 "We are," said Fitch, "near one."
 
-Lucan looked at the snapped pole. He looked at the lines. His eyes went along them to the wheel house and came back, and his face did a very small thing around the mouth that I had not seen it do before. I do not know what it was. It might have been the start of a thought.
+Lucan looked at the snapped pole. He looked at the lines. His eyes went along them to the wheel house and came back, and his face did a very small thing around the mouth that I hadn't seen it do before. I don't know what it was. It might have been the start of a thought.
 
 "That is a hand truck," he said. "Cage hands use them. My father's cage hands, I mean. They are always breaking an axle."
 
@@ -72,7 +72,7 @@ Lucan looked at the snapped pole. He looked at the lines. His eyes went along th
 
 "Finding a scale," said Linnea. "And a way to weigh your wrist."
 
-I have seen Lucan angry, and I have seen him proud, and I have seen him very still when a roof fell down, but I had never seen him look at Linnea the way he did then. It was the look of a man who has been asked for a loan by a bailiff.
+I have seen Lucan angry, and I have seen him proud, and I have seen him still when a roof fell down, but I had never seen him look at Linnea the way he did then. It was the look of a man who has been asked for a loan by a bailiff.
 
 "I beg your pardon?"
 
@@ -94,7 +94,7 @@ He turned his head to me, slowly. It was the third time in my life he had looked
 
 We did it inside the shed, because the light was better and because Anselm's broom had a way of stopping when we passed. The shelf had a long thin board on it that had once held seed trays. Linnea laid the board across the handle of a hoe lying on the floor, and shuffled it with her boot until it hung level, and the two ends rocked and settled. She put Fitch's Loam cuff on one end, a hand from the tip. She put Lucan's Clay cuff on the other, a hand from the tip.
 
-The board did not move.
+The board didn't move.
 
 "Huh," said Fitch.
 
@@ -120,7 +120,7 @@ The board went down on that side so hard that it slapped the floor, and Fitch's 
 
 His mouth opened and closed. He looked at the board and the hoe and the chip of slate, and I watched him go and look for the answer in his head and find a shelf with nothing on it. "My father told me," he said at last. "When I got the cuff. I never looked it up." And he held out his hand for the Band with his chin up, which on Lucan is the same as saying sorry.
 
-Linnea gave it back. She did not say anything clever. I think that was the kindest thing I ever saw her do.
+Linnea gave it back. She didn't say anything clever. I think that was the kindest thing I ever saw her do.
 
 "One thing more," said Lucan, buckling it on. He had gone a little red. "Noon has been and gone. Master Lowell is waiting, and he is not a patient man when he is waiting and Master Ferrow is sitting in his chair. If you are going to stand about in sheds, I should stand about faster."
 
@@ -140,7 +140,7 @@ Fitch picked up his own cuff and weighed it in his palm, frowning at it as if it
 
 "Em's belt is not tidy."
 
-I looked down at it. Five stones, and no two of them the same weight. For once I did not mind being the untidy one.
+I looked down at it. Five stones, and no two of them the same weight. For once I didn't mind being the untidy one.
 
 Lowell's study lay on the far side of the yard, beyond the wheel house, so following the lines cost us nothing but the lecture we had already earned. We went in a row, Fitch first with his cuff in his fist, Linnea last with her pole going tock on the cobbles. Past the bean rows the mud gave out and the cobbles took over, and for twenty paces I thought the track had gone. Then Linnea said, "There," and pointed, and I saw it. On the cobbles, in the cracks between the stones, ran a faint grey thread of dust, shed dust, carried a hundred paces on two iron wheels.
 
@@ -154,4 +154,4 @@ Fitch put his ear to the door. Then he took it away, very carefully, as one take
 
 "Em," he said.
 
-I did not answer. I was looking at the tin pan on the truck. Somebody had scratched its rim, fresh and bright, with the tip of a knife. Five lines in a row, side by side, like the stones on my belt. And across the fourth, one long mark that did not belong to the other four.
+I didn't answer. I was looking at the tin pan on the truck. Somebody had scratched its rim, fresh and bright, with the tip of a knife. Five lines in a row, side by side, like the stones on my belt. And across the fourth, one long mark that didn't belong to the other four.

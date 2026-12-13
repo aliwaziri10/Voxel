@@ -14,23 +14,23 @@ Fitch had come up with me. A friend is a person who stands near a shut door, and
 
 "I am being a good thought."
 
-The door opened. Lowell stood in it, out of breath as always, with the House Book under one arm and ink on his cuff and the look of a man in the middle of a very serious search. He went through his pockets, and then through the air in front of him, as if the pen might be hanging there.
+The door opened. Lowell stood in it, out of breath as always, with the House Book under one arm and ink on his cuff and the look of a man in the middle of a serious search. He went through his pockets, and then through the air in front of him, as if the pen might be hanging there.
 
 "Has anyone seen my pen?"
 
-"It is behind your ear, sir," said Fitch.
+"It's behind your ear, sir," said Fitch.
 
 Lowell touched it. "So it is. Thank you, Mr. Pennywhistle. That is the most useful thing anyone has said to me this week." He looked at me then, and the searching look turned into a tired and exact one. "Thale. The clerk says you have been on my stair every morning. Come in. Mr. Pennywhistle, you may remain where you are and continue to be a comfort."
 
 "Yes, sir," said Fitch, and hummed louder.
 
-The room was as I remembered it, with the desk the size of a cart and the window that looked straight into the wheel, so that the floor shook very gently under my boots. Lowell sat. He did not ask me to. I stood, and then my hip made the decision for me, and I sat in the chair across from him and gave him the whole of the cuff.
+The room was as I remembered it, with the desk the size of a cart and the window that looked straight into the wheel, so that the floor shook gently under my boots. Lowell sat. He didn't ask me to. I stood, and then my hip made the decision for me, and I sat in the chair across from him and gave him the whole of the cuff.
 
-I laid it out in order, the way Linnea would have written it, and I put my own faults in where they came, so that he would not have to dig for them. There was the wheel pin, and the unlit stretch past the third lamp after dark. Two men with cloth over their faces lowered a long crate over the rail, and a corner broke off it, with a cage hitch on the rope and grey grit in the wood. I had kept a curl of that board. I had lied to my aunt about the corner, and she had made me swear an oath on top of the lie. In a Loam town alley the twin of that crate lay on a rack, and a rope merchant had asked who sent me. Then came the market, and the porter, and the cuff splitting on the rail with raw Band rock showing grey inside it.
+I laid it out in order, the way Linnea would have written it, and I put my own faults in where they came, so that he wouldn't have to dig for them. There was the wheel pin, and the unlit stretch past the third lamp after dark. Two men with cloth over their faces lowered a long crate over the rail, and a corner broke off it, with a cage hitch on the rope and grey grit in the wood. I had kept a curl of that board. I had lied to my aunt about the corner, and she had made me swear an oath on top of the lie. In a Loam town alley the twin of that crate lay on a rack, and a rope merchant had asked who sent me. Then came the market, and the porter, and the cuff splitting on the rail with raw Band rock showing grey inside it.
 
 I did not say how I had reached the porter ahead of the watch. I said I had run round the end of the row, which was Linnea's sentence, and I said it in her voice so that it would sound true. And I did not say one word about the stores. I decided the stores belonged to Linnea and to Fitch's bucket, and that they were no part of the cuff. It was a good argument. It had a hole in it the exact shape of the half Anselm had warned me about.
 
-Lowell listened with his hands flat on the Book. He did not interrupt. When I stopped, the wheel went on turning in the window for a while, and he let it.
+Lowell listened with his hands flat on the Book. He didn't interrupt. When I stopped, the wheel went on turning in the window for a while, and he let it.
 
 "You ran round the end of the row," he said at last, "and arrived before two men of the watch who were already in the street."
 
@@ -62,11 +62,11 @@ Lowell listened with his hands flat on the Book. He did not interrupt. When I st
 
 Nobody had to lean. A single knock came at the door, and it opened before anyone had said to come in, and Ferrow was in the room, neat from his collar to his heels, with the small grey book in one hand and a flat packet of papers in the other. The Flint on his wrist was as pale and glassy as a chip of window.
 
-"Headmaster." He did not look at me, which was how I knew he had been told I was there. "The lamp watch's report was on its way to the Speaker's office, and I met it on your stair. It seemed a pity to let it travel unread."
+"Headmaster." He didn't look at me, which was how I knew he had been told I was there. "The lamp watch's report was on its way to the Speaker's office, and I met it on your stair. It seemed a pity to let it travel unread."
 
 "Master Ferrow, the boy is making a report to me. I have not finished hearing it."
 
-"I have heard the end of it already. Mr. Pennywhistle's humming does not cover a conversation as well as he supposes." He did not sit. Ferrow never sat in a room that was not his own. "I have the porter's account. A stranger at dusk, a cloth across his face. Strangers with cloths across their faces are very tedious, Headmaster. There are a great many of them, and none can ever be found. The pieces of the cuff are in the Speaker's strongroom, where they will be properly kept. A forged Band is a matter for the Speaker's office and not for a school. I shall take charge of the inquiry, with your leave."
+"I have heard the end of it already. Mr. Pennywhistle's humming does not cover a conversation as well as he supposes." He didn't sit. Ferrow never sat in a room that wasn't his own. "I have the porter's account. A stranger at dusk, a cloth across his face. Strangers with cloths across their faces are very tedious, Headmaster. There are a great many of them, and none can ever be found. The pieces of the cuff are in the Speaker's strongroom, where they will be properly kept. A forged Band is a matter for the Speaker's office and not for a school. I shall take charge of the inquiry, with your leave."
 
 "I have not given it."
 
@@ -78,7 +78,7 @@ I kept my face still. Linnea had spent years training it without ever telling me
 
 Lowell said, "Master Ferrow," in a voice that meant a great deal. Ferrow waited with his palm up, and he waited pleasantly, which is the worst way to wait.
 
-I took it out of my coat. It was a thumbnail of pale board with a burned edge and the grit still stuck in it, the only thing I owned that said the wheel had been on that crate. I did not want to give it to him. I gave it to him, because Lowell was watching, and because there is no sentence that says no to Ferrow in front of the headmaster without costing the headmaster.
+I took it out of my coat. It was a thumbnail of pale board with a burned edge and the grit still stuck in it, the only thing I owned that said the wheel had been on that crate. I didn't want to give it to him. I gave it to him, because Lowell was watching, and because there's no sentence that says no to Ferrow in front of the headmaster without costing the headmaster.
 
 He looked at it for as long as it takes to read a short line. Then he slid it inside the grey cover and shut it.
 
@@ -90,7 +90,7 @@ Ferrow paused at the latch. "So it is," he said. "The Stone is fair. I have alwa
 
 For a while neither of us moved. Then Lowell took up the pen and wrote one line in the House Book, and the nib stuttered and blotted, and he blew on it and wrote it again underneath.
 
-"There. It is entered." He did not look up. "A special sitting of the Rite of Descent, on the forty-third day of spring. I will enter the lip road after the sitting and not before, and until then I intend to be extremely busy, which is a thing I am good at."
+"There. It is entered." He didn't look up. "A special sitting of the Rite of Descent, on the forty-third day of spring. I will enter the lip road after the sitting and not before, and until then I intend to be extremely busy, which is a thing I am good at."
 
 "And if I fail?"
 
@@ -98,7 +98,7 @@ For a while neither of us moved. Then Lowell took up the pen and wrote one line 
 
 "I gave him the curl."
 
-"You did. You had no choice, and I should have found you one, and I did not." He rubbed his eyes with an inky hand and left a streak across his brow, which he did not know about. "Go and tell Brannoch the day. He will not thank you. He will say 'Again.'"
+"You did. You had no choice, and I should have found you one, and I did not." He rubbed his eyes with an inky hand and left a streak across his brow, which he didn't know about. "Go and tell Brannoch the day. He will not thank you. He will say 'Again.'"
 
 Fitch was where I had left him, with a smudge of grey on his nose and the bucket between his boots. He stood up so fast that the bucket rang.
 
@@ -106,7 +106,7 @@ Fitch was where I had left him, with a smudge of grey on his nose and the bucket
 
 "You hummed loudly enough to be heard from the landing."
 
-"Oh," said Fitch, pleased. "That is a comfort to the landing."
+"Oh," said Fitch, pleased. "That's a comfort to the landing."
 
 He fell into step beside me on the stairs, swinging the bucket. "I ought to say the storekeeper has been very kind to me. He says I have a gift for ceilings. Nobody has ever said so before."
 
@@ -114,7 +114,7 @@ I let two flights go by before I answered. "Be kind back," I said. "And tell him
 
 "I never tell anyone anything," said Fitch, hurt, and then, because he was honest, "I told the baker about your boots once. It was a mistake."
 
-I found Anselm at the pump with the grease pot, which meant he knew where I had been. I gave him the day. He did not say "Again." He worked the handle twice and watched the water run.
+I found Anselm at the pump with the grease pot, which meant he knew where I had been. I gave him the day. He didn't say "Again." He worked the handle twice and watched the water run.
 
 "Did you tell him all of it?"
 

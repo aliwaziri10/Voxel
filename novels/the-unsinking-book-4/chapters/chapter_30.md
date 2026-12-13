@@ -48,7 +48,7 @@ It would have been funny. It was funny, and I heard myself make the noise of lau
 
 The little door in the wall showed as a square of yellow. Small shapes stood in a line before it. Some larger shapes came across the yard and got between, and the line broke, and made itself again farther along, and then I saw the gate.
 
-The House gate is very old. It had held a Slate wall against its face for more than a week, and the bar had bowed, and we had all heard it complain. Now people were lifting the bar off from the inside. They wanted to get out. There was bread on the other side of the wall, and the little door was only for children, and the big door wasn't yet open, and they meant to be standing by it when it was.
+The House gate is old. It had held a Slate wall against its face for more than a week, and the bar had bowed, and we had all heard it complain. Now people were lifting the bar off from the inside. They wanted to get out. There was bread on the other side of the wall, and the little door was only for children, and the big door wasn't yet open, and they meant to be standing by it when it was.
 
 "The wall has moved back," said Lucan.
 
@@ -82,7 +82,7 @@ We waited. The wind came and went.
 
 "There are six who have not come out," said Linnea, doing the sum. "Seven. Eight, with that one." She pointed at the child beside her without looking. "The rest are in the carts."
 
-The carts didn't turn down the hill toward home. I watched the lamps on them. They turned up the Upper Street, through door after door in wall after wall, every door open, one behind another all the way to the Hall of the Terraces. The Office was very able.
+The carts didn't turn down the hill toward home. I watched the lamps on them. They turned up the Upper Street, through door after door in wall after wall, every door open, one behind another all the way to the Hall of the Terraces. The Office was able.
 
 Then the House lamp went out. Somebody had always tended the one over the gate. I had never once seen it dark.
 

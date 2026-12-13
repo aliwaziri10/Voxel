@@ -2,9 +2,9 @@
 
 I had the sentence ready, every word of it, and then I came round the end of the bean rows and found Lucan Valcourt pulling up weeds.
 
-He was not doing it well. He had a fistful of green in one hand and a long white root dangling from it, and I am no gardener, but I have eaten in Anselm's shed often enough to know a bean when I see one hanging upside down. Lucan looked at it. He looked about him. Then he made a hole with two fingers, pushed the bean back into the ground, and patted the earth round it with great tenderness. It leaned over at once and lay down.
+He wasn't doing it well. He had a fistful of green in one hand and a long white root dangling from it, and I'm no gardener, but I have eaten in Anselm's shed often enough to know a bean when I see one hanging upside down. Lucan looked at it. He looked about him. Then he made a hole with two fingers, pushed the bean back into the ground, and patted the earth round it with great tenderness. It leaned over at once and lay down.
 
-"It is dead," I said.
+"It's dead," I said.
 
 He was on his feet before I had finished. There was mud on both knees of his trousers, and he saw me see it. "It is resting."
 
@@ -16,13 +16,13 @@ He was on his feet before I had finished. There was mud on both knees of his tro
 
 "I am not weeding anything. I came this way to be by myself, and there was a thing growing where it should not, and it annoyed me." He brushed his palms together. "What do you want, Thale?"
 
-It was the fifteenth day of autumn. I had stood a hundred and forty at the lip of the shaft that dawn, eaten nothing, and come looking for him before my nerve could wake up properly. Until then I had gone looking only in places where I knew he would not be. I had searched the stable with great thoroughness. Linnea had watched me do it for three days, and on the last evening she had remarked that a pin is not mended by being carried about in a coat.
+It was the fifteenth day of autumn. I had stood a hundred and forty at the lip of the shaft that dawn, eaten nothing, and come looking for him before my nerve could wake up properly. Until then I had gone looking only in places where I knew he wouldn't be. I had searched the stable with great thoroughness. Linnea had watched me do it for three days, and on the last evening she had remarked that a pin isn't mended by being carried about in a coat.
 
 The pin was in my coat now, in its three turns of ledger paper. Anselm had stopped asking for it back on the thirteenth day, which in Anselm is permission. The scale hung in the shed under its rag, with a bent nail where the pin belonged, and the number on Linnea's wrist that morning had said fifty-six.
 
-I had gone through the list on the way across the yard, as Linnea had taught me to go through a list. Loam bears. Basalt makes stone run, and iron is not stone. Shale parts a thing along a line. Of all the Gifts in Highmarch, only Clay puts a thing back where it was, and of all the Clay hands, Lucan's was the one that had already mended House iron for me, a rotten bracket, before a hundred witnesses. It was not much to build on. It was what I had.
+I had gone through the list on the way across the yard, as Linnea had taught me to go through a list. Loam bears. Basalt makes stone run, and iron isn't stone. Shale parts a thing along a line. Of all the Gifts in Highmarch, only Clay puts a thing back where it was, and of all the Clay hands, Lucan's was the one that had already mended House iron for me, a rotten bracket, before a hundred witnesses. It wasn't much to build on. It was what I had.
 
-"I need a thing done," I said, "and I think you are the only person in the House who can do it. I am going to ask plainly, because I have no other way to ask."
+"I need a thing done," I said, "and I think you are the only person in the House who can do it. I'm going to ask plainly, because I have no other way to ask."
 
 "Then ask quickly. Someone may come."
 
@@ -38,7 +38,7 @@ He considered me. "You have been looking for me."
 
 The corner of his mouth moved, and he put it back.
 
-"A piece of iron has been spoiled," I said. "A flat place no longer than a barley grain has been taken off it, and it has to be put back. A file cannot do it. A smith would make a new one, and anyone could see the new one was new. Linnea says it wants Clay. One touch. One draw."
+"A piece of iron has been spoiled," I said. "A flat place no longer than a barley grain has been taken off it, and it has to be put back. A file can't do it. A smith would make a new one, and anyone could see the new one was new. Linnea says it wants Clay. One touch. One draw."
 
 "One draw." He said it slowly, as a man repeats a price he thinks too low. A bent nail lay in the path, one of Anselm's, from a pole that had come loose. Lucan picked it up, closed his fist on it, and opened his hand. The nail lay in his palm as straight as a ruled line. He looked at it with annoyance, as if it had made him show off, and the back of his neck went pink. "There. I could do that with my eyes shut, standing here, and so could any boy on the Clay list. That is what you are asking for. Whose iron?"
 
@@ -58,7 +58,7 @@ The corner of his mouth moved, and he put it back.
 
 "Who took it?"
 
-That was the door, and I stood in front of it. Lowell had spoken the name of a Gift in his study with the latch down, and had not let Linnea reach the man. Here I had a row of beans at my back and a boy with mud on his knees and no wall at all. "I cannot say."
+That was the door, and I stood in front of it. Lowell had spoken the name of a Gift in his study with the latch down, and hadn't let Linnea reach the man. Here I had a row of beans at my back and a boy with mud on his knees and no wall at all. "I cannot say."
 
 "Cannot, or will not?"
 
@@ -86,13 +86,13 @@ That was the door, and I stood in front of it. Lowell had spoken the name of a G
 
 "Yes. I have thought of that." He said it flatly. "It is why I cannot be the one."
 
-He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it did not favor him.
+He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it didn't favor him.
 
 I looked at him. The coat was pressed again, and the mud on his knees looked like an accident that had happened to somebody else. I thought of the shed, and the needle standing a hair past its notch, and fifty-six on a girl's wrist, and a round room with no window.
 
-"You can do it in a breath," I said. "You will not, so that a yard full of people cannot say you did. And if I go down on the thirty-sixth day, you will be the only person who could have stopped it and kept his hands in his pockets."
+"You can do it in a breath," I said. "You won't, so that a yard full of people can't say you did. And if I go down on the thirty-sixth day, you will be the only person who could have stopped it and kept his hands in his pockets."
 
-I had meant it to cut. It did, and I watched it go in, and I was not as glad as I had hoped to be.
+I had meant it to cut. It did, and I watched it go in, and I wasn't as glad as I had hoped to be.
 
 "You saw me at the shaft," said Lucan.
 
@@ -108,7 +108,7 @@ It was so far from what I had expected that I answered with the truth. "At the c
 
 "No." He ran his thumb along the edge of his Band, as if it were stiff. "They say in the yard that you are the boy who does nothing. I took it for a joke. I have begun to think that it is harder than it looks."
 
-"It is," I said. "I am not good at it yet."
+"It is," I said. "I'm not good at it yet."
 
 "Nobody is."
 
@@ -116,9 +116,9 @@ He was quiet long enough for a wren to land on the bean rail and think better of
 
 "My father comes at the end of term," he said. He said it to the beans. "He comes to read the list. He does not come to see me, you understand. He comes to read it, and I am printed there somewhere. If I am at the head, I am a Valcourt for another year. If I am anywhere else..." He shrugged one shoulder, with a stiffness that had been practiced. "There are cousins. There are always cousins. A House does not keep a son who comes second. It keeps the name and finds another boy to wear it."
 
-I did not know what to do with my face, so I did nothing with it. The shaft had taught me that much.
+I didn't know what to do with my face, so I did nothing with it. The shaft had taught me that much.
 
-He had taken his Band off. I do not know when. It was in his hands, turning, and he laid it along the top rail of the bean poles, as a man puts down a thing to stop himself from throwing it.
+He had taken his Band off. I don't know when. It was in his hands, turning, and he laid it along the top rail of the bean poles, as a man puts down a thing to stop himself from throwing it.
 
 "I will not say this twice," said Lucan, "and you will not repeat it to the girl, or the loud one, or the old man, who will pretend not to have heard and will have heard every word."
 
@@ -130,11 +130,11 @@ He had taken his Band off. I do not know when. It was in his hands, turning, and
 
 "I am sure she will. In ink."
 
-He went off up the path between the rows, very straight, with the mud still on both knees, and he did not look back at the rail, or at me.
+He went off up the path between the rows, very straight, with the mud still on both knees, and he didn't look back at the rail, or at me.
 
 I stood in the beans for a while.
 
-I had hated him since the spring. It had been a plain, useful hate with a great deal of room in it, and I had kept it as I kept my belt, close under my coat, and taken it out at night to count. It had a pressed coat in it, and a chin that went up, and a way of saying my name as if it were mud on his boot. It had had no room for a boy on a beam with a sack on his chest, going out to the middle eleven times, and none at all for a boy who must come first on a list read out by a man who did not come to see him.
+I had hated him since the spring. It had been a plain, useful hate with a great deal of room in it, and I had kept it as I kept my belt, close under my coat, and taken it out at night to count. It had a pressed coat in it, and a chin that went up, and a way of saying my name as if it were mud on his boot. It had had no room for a boy on a beam with a sack on his chest, going out to the middle eleven times, and none at all for a boy who must come first on a list read out by a man who didn't come to see him.
 
 I had thought I was the one with the Hall and the grey book and the needle. I was afraid of them, and I had every right. But a needle only weighs you. A list is read by your father.
 
@@ -142,10 +142,10 @@ The dead bean lay where he had left it, flat in the mud. I stood it up and tied 
 
 Then I turned to go and saw the Band.
 
-It lay along the top rail, grey, a hand's width, a ring of Clay rock cut to the House weight. A Delver does not leave his Band about. It says what he has earned and what he owes, and a boy found without one has questions to answer. I looked at the study window and the arch. Nobody was there, or nobody I could see.
+It lay along the top rail, grey, a hand's width, a ring of Clay rock cut to the House weight. A Delver doesn't leave his Band about. It says what he has earned and what he owes, and a boy found without one has questions to answer. I looked at the study window and the arch. Nobody was there, or nobody I could see.
 
 I picked it up. It was heavier than a cuff its size had any business to be, and I understood at last why Fitch had always thought that was how a Gift felt. It weighed what the brass loaf weighs. It weighed what Linnea's twelve strokes had weighed, and what the plank had weighed, and what every wrist in Highmarch carried and nobody could account for. And it belonged to the boy who had just refused me.
 
-He had said that he would not be seen with me. He had not said what he would do if his Band were in the shed. Either he had forgotten it, which Lucan never did, or he had not.
+He had said that he wouldn't be seen with me. He hadn't said what he would do if his Band were in the shed. Either he had forgotten it, which Lucan never did, or he hadn't.
 
-I did not believe in forgetting. I carried it across the yard in my fist, with the cut on my thumb pulling, and laid it on the shelf beside the scale, next to the pin in its paper, where the lantern would find them both. Then I left the door off the latch.
+I didn't believe in forgetting. I carried it across the yard in my fist, with the cut on my thumb pulling, and laid it on the shelf beside the scale, next to the pin in its paper, where the lantern would find them both. Then I left the door off the latch.

@@ -2,7 +2,7 @@
 
 Perrin Vey had a lamp in one hand and a sheet of paper in the other, and he was holding the paper much too close to the lamp.
 
-"Mr. Vey," I said, from the door of the study. "Do not."
+"Mr. Vey," I said, from the door of the study. "Don't."
 
 He started so badly that the flame leaped. The corner of the paper had already turned brown. I was across the floor before I had thought about it, and Fitch, who was behind me with a plate, said, "Oi," in a voice that rattled the windows, and Vey dropped the lamp. I caught the paper. Fitch caught the lamp. The plate took its chances.
 
@@ -10,13 +10,13 @@ He started so badly that the flame leaped. The corner of the paper had already t
 
 "Not on my carpet," said Idris Lowell. He came in from the inner room with the House Book under his arm and the brass goose in his other hand. He looked at the plate on the floor, and at the brown corner between my fingers, and last and longest at Vey. "Sit down, Perrin. You asked to be early. I see why."
 
-It was the sixth day since the Trial. We had had one night on the Rim before Lowell shut himself up with Linnea's ledger, and he had not slept much over it, to judge by his chin. Cindra came in with her sewing roll. Sorrel came in under her elbow and went straight to the window and opened it, so that she should not be deaf. Linnea came last. She took the chair farthest from mine and laid her pole across her knees.
+It was the sixth day since the Trial. We had had one night on the Rim before Lowell shut himself up with Linnea's ledger, and he hadn't slept much over it, to judge by his chin. Cindra came in with her sewing roll. Sorrel came in under her elbow and went straight to the window and opened it, so that she shouldn't be deaf. Linnea came last. She took the chair farthest from mine and laid her pole across her knees.
 
 Lowell set the goose on the paper to hold it flat.
 
 "Read it," he said to Vey. "You know it, I expect."
 
-Vey did not need to look. "Stamp what comes up from the Third," he said. "Stamp it TRUE. Do not weigh it." He swallowed. "That is all. There is no name."
+Vey didn't need to look. "Stamp what comes up from the Third," he said. "Stamp it TRUE. Do not weigh it." He swallowed. "That is all. There is no name."
 
 "And you did not ask?"
 
@@ -30,11 +30,11 @@ Vey looked at his hands. "I enter them," he said. "I can tell you to the bar."
 
 It was quiet long enough for me to hear the winding wheel going round outside. When Vey spoke again it was hardly more than a breath. "Every one," he said. "I pressed every one. And the tag on your hoist rope, I think. I did not look at the splice."
 
-My hand had shut on the back of the chair. My father had gone down in a cage. That was years before any of this, and Vey had not done it, and I knew both of those things perfectly well. It did not stop me wanting to pick him up and shake him. I saw Cindra's needle stop. She did not look at Vey. She looked at the needle for a long time, and then she threaded it.
+My hand had shut on the back of the chair. My father had gone down in a cage. That was years before any of this, and Vey hadn't done it, and I knew both of those things perfectly well. It didn't stop me wanting to pick him up and shake him. I saw Cindra's needle stop. She didn't look at Vey. She looked at the needle for a long time, and then she threaded it.
 
-The cold came into my fingers. There was not a Gift being used in the room, so no harm would have come of it. I shut it down all the same, small and tight, and held it, and Linnea, who had not looked at me once, dipped her pen and made a mark.
+The cold came into my fingers. There wasn't a Gift being used in the room, so no harm would have come of it. I shut it down all the same, small and tight, and held it, and Linnea, who hadn't looked at me once, dipped her pen and made a mark.
 
-"You told me," I said. My voice was not steady. "On the thirteenth day of spring. You said that you did not make the stamp. You only pressed it."
+"You told me," I said. My voice wasn't steady. "On the thirteenth day of spring. You said that you did not make the stamp. You only pressed it."
 
 "I did say that."
 
@@ -48,7 +48,7 @@ Someone knocked.
 
 It was three knocks, evenly spaced, and after the third a voice said, "That is three." Sorrel had the door open before Lowell could tell her not to.
 
-Dross stood on the step. His right arm was strapped across his chest, and he had a new hat which did not fit him. In his left hand was a folded paper with a grey seal. He looked at none of us. He fixed his eyes on the wall above the desk and recited.
+Dross stood on the step. His right arm was strapped across his chest, and he had a new hat which didn't fit him. In his left hand was a folded paper with a grey seal. He looked at none of us. He fixed his eyes on the wall above the desk and recited.
 
 "I am to take the Master of Stores to the Speaker's Office by the morning cage, which goes at the turn of the next glass," said Dross. "I am to take any written order in his possession. I am to take them unless the audit of the House is closed, under the hand of the Headmaster, with the Auditor's column read into it."
 
@@ -62,11 +62,11 @@ Vey made a small noise and held his hat against his stomach.
 
 He left a very long space after it.
 
-Fitch moved first. He planted himself in the doorway, filling it from post to post. "You can count in the passage," he said. "There is half a plate out there."
+Fitch moved first. He planted himself in the doorway, filling it from post to post. "You can count in the passage," he said. "There's half a plate out there."
 
 "Two," said Dross from the passage, gratefully.
 
-Lowell was already at the desk. His pen would not take. He shook it, swore under his breath by the Book, and trimmed the nib with hands that were not as quick as they had been. Vey watched the glass on the shelf, where the sand was running. If he went up in that cage with the paper in his pocket, no line in any book of ours would say that he had been ordered. There would be a clerk with inky hands who had stamped thirty-one carts of iron, and nothing else.
+Lowell was already at the desk. His pen wouldn't take. He shook it, swore under his breath by the Book, and trimmed the nib with hands that weren't as quick as they had been. Vey watched the glass on the shelf, where the sand was running. If he went up in that cage with the paper in his pocket, no line in any book of ours would say that he had been ordered. There would be a clerk with inky hands who had stamped thirty-one carts of iron, and nothing else.
 
 "They will say I thought of it," said Vey. "Sir, they will say it was me."
 
@@ -84,9 +84,9 @@ Lowell opened the House Book. He turned the pages without hurry, found the place
 
 "Sir, Warden Brindle wrote it. Ferrow has the book. There are drawings."
 
-"I am aware that there are drawings. I am told the hands are too large." He did not smile. "A Warden who was very tired drew a ring. That is a paper in another man's pocket. A line in my Book, under my hand, with the Auditor's name at the foot, is the House swearing to it. Do you see the difference? He may wave his. I will not give him ours."
+"I am aware that there are drawings. I am told the hands are too large." He didn't smile. "A Warden who was very tired drew a ring. That is a paper in another man's pocket. A line in my Book, under my hand, with the Auditor's name at the foot, is the House swearing to it. Do you see the difference? He may wave his. I will not give him ours."
 
-"It is leaving out," I said.
+"It's leaving out," I said.
 
 "Yes."
 
@@ -102,7 +102,7 @@ Linnea stood. She propped herself on the pole and held the ledger open in her go
 
 She stopped there. No one moved. I looked at the carpet and the pieces of plate.
 
-"There is one more line," said Linnea. She did not look down to read it. She looked at me, full in the face, for the first time since the shaft gate. "I do not forgive. I record."
+"There is one more line," said Linnea. She didn't look down to read it. She looked at me, full in the face, for the first time since the shaft gate. "I do not forgive. I record."
 
 She shut the ledger. It made a small flat thump, very like a stamp.
 
@@ -110,7 +110,7 @@ She shut the ledger. It made a small flat thump, very like a stamp.
 
 Lowell was writing as she spoke the last words, fast, his sleeve dragging in the wet ink. He reached the foot of the page and turned the Book round on the desk. "The Auditor signs," he said.
 
-The pen was in front of me. The line above my name said what the House swore to, and I was nowhere in it, not the hatch, not the ring. If I signed, it would be true as far as it went. If I did not, Vey went up the Rim alone with his paper. I looked at Linnea. She had her own column shut under her arm.
+The pen was in front of me. The line above my name said what the House swore to, and I was nowhere in it, not the hatch, not the ring. If I signed, it would be true as far as it went. If I didn't, Vey went up the Rim alone with his paper. I looked at Linnea. She had her own column shut under her arm.
 
 "I have it," she said. "All of it. Sign."
 
@@ -120,7 +120,7 @@ I signed. The nib spat. Lowell blew on the page, slid the written order between 
 
 "Closed," he said.
 
-Fitch stood aside. Dross looked in at the Book, and at the man leaning on it, and let out a long breath. "That is five hundred," he said, though it was not. He put the grey seal back in his coat. At the step he paused, without turning round. "The Examiner will ask why I counted so slowly," he said. "I shall tell him that my arm hurt." He thought about it. "It does hurt. That is one true thing."
+Fitch stood aside. Dross looked in at the Book, and at the man leaning on it, and let out a long breath. "That is five hundred," he said, though it wasn't. He put the grey seal back in his coat. At the step he paused, without turning round. "The Examiner will ask why I counted so slowly," he said. "I shall tell him that my arm hurt." He thought about it. "It does hurt. That is one true thing."
 
 He went. Vey sat with his face in his hat and shook.
 
@@ -128,7 +128,7 @@ I had still not answered her question. I had lain awake with it. Now she stood l
 
 "Good," said Lowell quietly. "Sit down, child, before that knee does it for you."
 
-Cindra had my belt across her lap. I had not noticed her take it from the chair. It had five river stones in it and the pale one, and she had stitched a new flap of leather at the end, open, the right size for a thumbnail.
+Cindra had my belt across her lap. I hadn't noticed her take it from the chair. It had five river stones in it and the pale one, and she had stitched a new flap of leather at the end, open, the right size for a thumbnail.
 
 "Sorrel," said Cindra. "He is ready for it, if you are."
 
@@ -142,11 +142,11 @@ Sorrel came from the window. She dug in her coat, past the mud bird, and brought
 
 "I am sure."
 
-I took my knife and set the point to the stone. A first mark is for the first thing one learns to do. A second is for the second. I did not know what this one was for. It was for opening my hands, and I did not want a mark for that. I sat with the knife not moving.
+I took my knife and set the point to the stone. A first mark is for the first thing one learns to do. A second is for the second. I didn't know what this one was for. It was for opening my hands, and I didn't want a mark for that. I sat with the knife not moving.
 
 "Cut it," said Linnea, from the far chair. "If you leave it off, the column is wrong."
 
-I cut it. One short line, white in the grey. And as the point lifted I felt that the pebble was warm. It had been in Sorrel's pocket, so it ought to have been. But I held it a full minute in my cold hand, and then longer, and it did not cool. It was as warm as the Clay Stone at night.
+I cut it. One short line, white in the grey. And as the point lifted I felt that the pebble was warm. It had been in Sorrel's pocket, so it ought to have been. But I held it a full minute in my cold hand, and then longer, and it didn't cool. It was as warm as the Clay Stone at night.
 
 "It does that," said Sorrel.
 
@@ -154,7 +154,7 @@ I cut it. One short line, white in the grey. And as the point lifted I felt that
 
 She thought. "Since the Stair."
 
-I did not like it. I put it quickly into the seventh pocket, and Cindra drew the flap down over it and began to sew, small hard stitches, pulling each one tight. She bit off the thread. "There," she said. "That one does not come open." She looked at me. "Whatever you let go of."
+I didn't like it. I put it quickly into the seventh pocket, and Cindra drew the flap down over it and began to sew, small hard stitches, pulling each one tight. She bit off the thread. "There," she said. "That one doesn't come open." She looked at me. "Whatever you let go of."
 
 Vey had been waiting. He had his hat on his knees. When Lowell pushed back his chair he said, "There is another thing, sir," and reached into the hat.
 

@@ -30,7 +30,7 @@ Lucan spoke his name. He said it low, without any haste, and it wasn't a name I 
 
 "You know what I am called, sir," said the boy.
 
-"I asked the cook, the night we had the bird." Lucan held himself very upright in his stockings. "I haven't come to take anything. I'm going into my father's study. You may wake the house, if you think you should. I won't blame you."
+"I asked the cook, the night we had the bird." Lucan held himself upright in his stockings. "I haven't come to take anything. I'm going into my father's study. You may wake the house, if you think you should. I won't blame you."
 
 The boy looked at the candle. He looked at the pen, which Lucan held in his hand. "The floor by the desk creaks, sir," he said. "On the window side." And he turned round and went up the stair with his light, and didn't look back.
 
@@ -68,7 +68,7 @@ At the foot of the sheet, ruled off by itself, was a last entry. DEPTH OF THE WE
 
 A line had been drawn through it.
 
-It was one stroke, long and black and perfectly level, made with a very good pen and a ruler. It went through every word of her answer and stopped exactly at the end of the last one. Beside it, in another writing, small and clear and beautifully even, was written DEPTH NOT KNOWN.
+It was one stroke, long and black and perfectly level, made with a good pen and a ruler. It went through every word of her answer and stopped exactly at the end of the last one. Beside it, in another writing, small and clear and beautifully even, was written DEPTH NOT KNOWN.
 
 "The Well has no known depth," said Lucan slowly. He said it in the voice of a boy saying a lesson. "That is the first thing on the first page of the first book. I have written it out for punishment." He swallowed. "No living person has seen the Floor."
 

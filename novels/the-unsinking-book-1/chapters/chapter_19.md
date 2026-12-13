@@ -22,7 +22,7 @@ I stood at the iron pump post before light with my right palm laid on the cold m
 
 "Good. Hand." The water ran under my boots and found the cracks. Then his voice came from nowhere I could point to, flat and low. "A child, on the ledge path."
 
-I do not know why that one worked. My fingers lifted a hair's width off the iron before I knew it, and Anselm was at my left shoulder, not unkind.
+I don't know why that one worked. My fingers lifted a hair's width off the iron before I knew it, and Anselm was at my left shoulder, not unkind.
 
 "That is the one. That is the one you will lose to."
 
@@ -32,13 +32,13 @@ I do not know why that one worked. My fingers lifted a hair's width off the iron
 
 "And if none of them can?"
 
-He did not answer that. He picked up the bucket and said, "Again," and I put my hand back on the post.
+He didn't answer that. He picked up the bucket and said, "Again," and I put my hand back on the post.
 
-By the afternoon Cindra had a row of pins in her mouth and my best shirt across her knee, which is the worst moment to confess anything to a hauler. She cannot shout, and she cannot get up.
+By the afternoon Cindra had a row of pins in her mouth and my best shirt across her knee, which is the worst moment to confess anything to a hauler. She can't shout, and she can't get up.
 
 I told her anyway. The yard wall had gone orange with the end of the light, and the Stone was one night away. Lowell had said she should hear it from me, and I had put it off for four days.
 
-I took it in order: the wheel pin, the third lamp, the two men and the crate, the corner. I did not leave out the lie. Cindra did not take the pins from her mouth. I thought that was a good sign until I understood it meant she intended to hear the whole of it before she answered.
+I took it in order: the wheel pin, the third lamp, the two men and the crate, the corner. I didn't leave out the lie. Cindra didn't take the pins from her mouth. I thought that was a good sign until I understood it meant she intended to hear the whole of it before she answered.
 
 When I stopped, she drew the pins out one at a time and pushed each into the cushion on the table, like a woman laying down a hand of cards.
 
@@ -70,11 +70,11 @@ I held it out. She measured it against the sleeve with the flat of her hand, and
 
 "No."
 
-"Isaura's cord." It was not a question. "Then I will make it a place." She turned back the cuff, cut a strip from the hem, and began to stitch a narrow loop above the elbow, so that the cord could not slide. "Your mother tied that to a post in this yard once, to measure how far a cart swings on a turn. She was wrong by a hand. She said so loudly for a week."
+"Isaura's cord." It wasn't a question. "Then I will make it a place." She turned back the cuff, cut a strip from the hem, and began to stitch a narrow loop above the elbow, so that the cord couldn't slide. "Your mother tied that to a post in this yard once, to measure how far a cart swings on a turn. She was wrong by a hand. She said so loudly for a week."
 
 The shirt was the lightest linen she owned, washed thin. "A boy in a thinner shirt has less to hold up," she said. "They say the Stone presses on cloth. I have heard it both ways." The belt was the thing she was proud of. She dragged it out from under the table, my belt of river stones, and I saw that she had opened the lining and stitched a row of flat axle washers behind the stones.
 
-"It clinks," said Cindra. "I could hear you coming up the lane from the pump. Now it does not, and it weighs half as much again."
+"It clinks," said Cindra. "I could hear you coming up the lane from the pump. Now it doesn't, and it weighs half as much again."
 
 "You never asked what it is for."
 
@@ -84,9 +84,9 @@ I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's 
 
 "Stand straight," said Cindra. "The Stone will want to see a boy who means to be there."
 
-Twice, the Stone had never noticed me. Fitch said it came down on him like a warm hand and made him hungry. I had stood at it with a sack and my own two arms, and felt only the sack, until my arm gave out. I told myself that the third time would be different, and I did not believe it, and I told myself again.
+Twice, the Stone had never noticed me. Fitch said it came down on him like a warm hand and made him hungry. I had stood at it with a sack and my own two arms, and felt only the sack, until my arm gave out. I told myself that the third time would be different, and I didn't believe it, and I told myself again.
 
-The latch of the yard gate clicked at dusk. Fitch stood outside with his bucket in one hand and a paper packet in the other, and he was not whistling.
+The latch of the yard gate clicked at dusk. Fitch stood outside with his bucket in one hand and a paper packet in the other, and he wasn't whistling.
 
 "Four wheel pins," he said, and held the packet out at arm's length, as you hold out a bone to a strange dog. "You did not buy them at the market. Cindra told the baker, and the baker told me. They are the right size. I measured against the cart."
 
@@ -94,7 +94,7 @@ The latch of the yard gate clicked at dusk. Fitch stood outside with his bucket 
 
 "I did not want to bring them. I brought them. That is how it goes."
 
-I took the packet. The pins were iron, bright, and exactly right. "I am sorry," I said. "I looked at you for a breath too long."
+I took the packet. The pins were iron, bright, and exactly right. "I'm sorry," I said. "I looked at you for a breath too long."
 
 "It was two," said Fitch. "I counted."
 
@@ -114,9 +114,9 @@ Linnea came up the lane behind him with a book the size of a chopping board unde
 
 "I do not doubt it."
 
-"You should check it. I may have changed a date out of spite." She did not look at Fitch. Then she did. "Fitch. I am sorry I asked it in front of everyone, while you were emptying your pockets. I still needed it asked. I would like both of those to be true, and I expect you to tell me they cannot be."
+"You should check it. I may have changed a date out of spite." She didn't look at Fitch. Then she did. "Fitch. I'm sorry I asked it in front of everyone, while you were emptying your pockets. I still needed it asked. I would like both of those to be true, and I expect you to tell me they can't be."
 
-"They can," said Fitch, after thought. "A bun can be good and also a mistake. I am a living example."
+"They can," said Fitch, after thought. "A bun can be good and also a mistake. I'm a living example."
 
 Linnea's mouth did the thing it does about twice a year. Cindra put her head out of the kitchen door and said, "Inside, the lot of you, before the soup sets," and nobody argued.
 

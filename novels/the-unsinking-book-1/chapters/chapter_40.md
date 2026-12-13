@@ -10,17 +10,17 @@ I told Lowell, because I had promised myself that I was done with going places a
 
 So at the end of the lamps we went out through the grounds by the shed gate, four of us, with one lantern.
 
-Fitch carried the lantern under his coat, with its shutter closed to a slit, so that it laid a single yellow hand's breadth on the path ahead of us and no more. Linnea rode on his back. She had said she would walk it, and had got to the first bend of the ridge road before her leg gave a small decided shudder, and Fitch had stopped without being asked and crouched. She did not argue. She climbed on with her pole across his shoulders like a rider with a lance, and her chained book in her coat, and her mirror in her fist.
+Fitch carried the lantern under his coat, with its shutter closed to a slit, so that it laid a single yellow hand's breadth on the path ahead of us and no more. Linnea rode on his back. She had said she would walk it, and had got to the first bend of the ridge road before her leg gave a small decided shudder, and Fitch had stopped without being asked and crouched. She didn't argue. She climbed on with her pole across his shoulders like a rider with a lance, and her chained book in her coat, and her mirror in her fist.
 
 "I am not carried," she said. "I am transported by a friend."
 
-"You are very light," said Fitch, politely. "It is like a cat that has read a great deal."
+"You are very light," said Fitch, politely. "It's like a cat that has read a great deal."
 
-Anselm went in front. He had put on the old brown coat that he kept at the back of the shed, and he walked without his broom, which I had never seen. His hands hung empty at his sides. He did not speak, and nobody spoke to him, because every time anyone looked at his back it seemed to ask us not to.
+Anselm went in front. He had put on the old brown coat that he kept at the back of the shed, and he walked without his broom, which I had never seen. His hands hung empty at his sides. He didn't speak, and nobody spoke to him, because every time anyone looked at his back it seemed to ask us not to.
 
 We met the watch at the second bend.
 
-A lantern came down the ridge road toward us, swinging, with a slow uneven step under it. Fitch shut the slit of ours so fast that he burned his thumb on the shutter and said a word into his coat. Anselm did not stop. He walked on at the same pace and held up one hand, as a man holds a hand to a neighbor across a street.
+A lantern came down the ridge road toward us, swinging, with a slow uneven step under it. Fitch shut the slit of ours so fast that he burned his thumb on the shutter and said a word into his coat. Anselm didn't stop. He walked on at the same pace and held up one hand, as a man holds a hand to a neighbor across a street.
 
 "Evening, Master," said the old man of the lamp watch, the one who owed Cindra for a winter. He lifted his lantern and looked at us one by one: Anselm, the large coat that was Fitch with a pole sticking out of it, the boy beside them with his hands in his sleeves. He looked at the pole for a good while. "Cold for the season."
 
@@ -62,9 +62,9 @@ They were the first words he had spoken since the shed. He had stopped three pac
 
 "Then go. I will stand here."
 
-He stood. He was very straight, in the brown coat, with the Well breathing at his back, and I understood that he was not going to move, and that it did not mean what I had thought it meant. He had been standing guard. He had been standing between the pillar and everything that was above it, and he would stand there until we were finished, and then he would walk us home.
+He stood. He was straight, in the brown coat, with the Well breathing at his back, and I understood that he wasn't going to move, and that it didn't mean what I had thought it meant. He had been standing guard. He had been standing between the pillar and everything that was above it, and he would stand there until we were finished, and then he would walk us home.
 
-I went up to the stone and put my hand on it. It was cold and a little damp, and it hummed, very faintly, under my palm, like a bowl that had been tapped in another room.
+I went up to the stone and put my hand on it. It was cold and a little damp, and it hummed, faintly, under my palm, like a bowl that had been tapped in another room.
 
 "Fitch," I said. "The lantern."
 
@@ -72,7 +72,7 @@ He opened the shutter by a hair. The yellow hand went up the pillar, a long slow
 
 "Perhaps it is not here," said Linnea, quietly, from Fitch's back. "Pillars have four faces."
 
-I stood back and looked up at it as far as the lantern would go. It leaned, as I had seen by lightning, away from the Well and toward the rock, and the lean was not small. A man who hung a plumb line beside it would have lost the line in the stone.
+I stood back and looked up at it as far as the lantern would go. It leaned, as I had seen by lightning, away from the Well and toward the rock, and the lean wasn't small. A man who hung a plumb line beside it would have lost the line in the stone.
 
 "Why does it lean that way?" said Fitch.
 
@@ -84,11 +84,11 @@ I stood back and looked up at it as far as the lantern would go. It leaned, as I
 
 I went round to the other side.
 
-I do not know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard grey earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
+I don't know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard grey earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
 
 It had been swept.
 
-It was a half circle, clean as a table, as wide as a man could reach with a broom, and in the whole of it there was not one grain of grit. The rest of the ledge lay in its old crust of dust and loose chips, grey and flat and weathered. I could see where the clean place began. It had a line, as clear as the edge of a rug. And beyond the line, on the dusty side, lay a drift of pale small flakes, thrown there in a heap, no bigger than the nail of my thumb, each as bright as new bread.
+It was a half circle, clean as a table, as wide as a man could reach with a broom, and in the whole of it there wasn't one grain of grit. The rest of the ledge lay in its old crust of dust and loose chips, grey and flat and weathered. I could see where the clean place began. It had a line, as clear as the edge of a rug. And beyond the line, on the dusty side, lay a drift of pale small flakes, thrown there in a heap, no bigger than the nail of my thumb, each as bright as new bread.
 
 "Fitch," I said. "Bring the light."
 
@@ -96,17 +96,17 @@ He brought it, and Linnea behind it on his back, with her mirror out. She held t
 
 The stone was pale there, in a patch the width of my two hands. The grey skin of the pillar had been cut through to the bright body of it. It had been cut clean and sharp, with a good tool and a patient hand, and the dust of the cutting lay in the swept half circle like frost, where whoever had made the marks had knelt on clean ground to make them. There was no weather on it. There was no moss. The edges were so crisp that I could have cut my thumb on them.
 
-"That is new," said Fitch, softly. "That is very new. That is not a year, Em. That is not even a month."
+"That's new," said Fitch, softly. "That's very new. That isn't a year, Em. That isn't even a month."
 
-I had come up the ridge to find a name worn nearly flat, a mark gone soft with years, and to lay my thumb in it as you lay your foot in a footprint. I had been ready for that. I had carried it in my coat all the way from the shed. I had not been ready for a name that was newer than the last time I had slept in my own bed, and I stood on the swept ground with my hands hanging, and my head went quite empty and clear.
+I had come up the ridge to find a name worn nearly flat, a mark gone soft with years, and to lay my thumb in it as you lay your foot in a footprint. I had been ready for that. I had carried it in my coat all the way from the shed. I hadn't been ready for a name that was newer than the last time I had slept in my own bed, and I stood on the swept ground with my hands hanging, and my head went quite empty and clear.
 
 "It is days," said Linnea. She had gone quite still. "Two nights, or three. The chips have not blown. Look at the dust on the flakes."
 
 "Who would cut a name on the wrong side?" I said.
 
-Nobody answered. Behind us, on the other side of the stone, Anselm had not moved, and I did not hear him breathe.
+Nobody answered. Behind us, on the other side of the stone, Anselm hadn't moved, and I didn't hear him breathe.
 
-"I did not do it," he said, at last, without turning. His voice was very flat and very careful. "I will say that now, so that you need not ask me. I did not."
+"I did not do it," he said, at last, without turning. His voice was flat and very careful. "I will say that now, so that you need not ask me. I did not."
 
 "Who did?"
 
@@ -114,7 +114,7 @@ Nobody answered. Behind us, on the other side of the stone, Anselm had not moved
 
 "Then who swept the ground?"
 
-He did not answer that. Linnea's pencil had stopped. Fitch had put one great hand on the pillar, and took it away again, as though the stone had spoken to him. The air coming up out of the Well moved over the ledge and stirred the dust at the edge of the clean place, and the pale chips lay quite still.
+He didn't answer that. Linnea's pencil had stopped. Fitch had put one great hand on the pillar, and took it away again, as though the stone had spoken to him. The air coming up out of the Well moved over the ledge and stirred the dust at the edge of the clean place, and the pale chips lay quite still.
 
 I knelt down. My knees met the swept earth and I felt the cold of it come up through my coat. I put my hand out to the cut, and my fingers were shaking so that I laid them on the stone beside it first, and waited.
 
@@ -122,7 +122,7 @@ I knelt down. My knees met the swept earth and I felt the cold of it come up thr
 
 Fitch bent. The slit of yellow widened by a finger, and the mirror threw its small hard moon up the pillar, and the cut stood out clean from the dark.
 
-Under my sleeve the cord lay against my arm, and every brass tag on it was blank. I had carried it for weeks, a knot to a hand's breadth, and the tags had never once held a word. I thought of that, kneeling there. A whole cord of silence, and now a single name in stone, as sharp as the day it was cut, that either was hers or wore her face. I could not tell which. I had never wanted so much to be told.
+Under my sleeve the cord lay against my arm, and every brass tag on it was blank. I had carried it for weeks, a knot to a hand's breadth, and the tags had never once held a word. I thought of that, kneeling there. A whole cord of silence, and now a single name in stone, as sharp as the day it was cut, that either was hers or wore her face. I couldn't tell which. I had never wanted so much to be told.
 
 Six letters, deep and even, in small square capitals, each stroke bright as a drawn knife. There was only the one word, cut low on the wrong side of the stone where nobody was ever meant to read it, and the dust of it was still sharp on my thumb when I touched it.
 

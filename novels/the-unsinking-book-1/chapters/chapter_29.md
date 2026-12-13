@@ -1,8 +1,8 @@
 # Chapter 29: What I Did
 
-Fitch would not eat the bun.
+Fitch wouldn't eat the bun.
 
-I want to begin there, because it was the first thing I understood on the sixtieth day of spring. He sat on a stool in the corridor of the Rim infirmary, outside the door of the long room where they had put Linnea, with a plain bun in his bandaged hand and a look on his face like a man holding a live coal. He did not eat it. He did not offer it. He did not make a joke about it. In fifteen years I had never known Fitch Pennywhistle to be given food and decline it, and it frightened me more than the wind had.
+I want to begin there, because it was the first thing I understood on the sixtieth day of spring. He sat on a stool in the corridor of the Rim infirmary, outside the door of the long room where they had put Linnea, with a plain bun in his bandaged hand and a look on his face like a man holding a live coal. He didn't eat it. He didn't offer it. He didn't make a joke about it. In fifteen years I had never known Fitch Pennywhistle to be given food and decline it, and it frightened me more than the wind had.
 
 "Fitch."
 
@@ -10,9 +10,9 @@ I want to begin there, because it was the first thing I understood on the sixtie
 
 "I only wanted to say."
 
-"Do not tell me it was not my fault." He did not look up. "I held nothing. That was the rule. Hold nothing, shout if a lantern comes. I held nothing for so long my hands went to sleep, and then I heard the roof, and I was down the steps before I knew I had legs, and she was." He stopped. "I am the one who talks, Em. I talked all week. I said nothing all night. It is horrible. It is the worst feeling I have ever had."
+"Do not tell me it was not my fault." He didn't look up. "I held nothing. That was the rule. Hold nothing, shout if a lantern comes. I held nothing for so long my hands went to sleep, and then I heard the roof, and I was down the steps before I knew I had legs, and she was." He stopped. "I am the one who talks, Em. I talked all week. I said nothing all night. It is horrible. It is the worst feeling I have ever had."
 
-The infirmary stood beside the lamp-oil street, a long whitewashed room that smelled of vinegar and tallow and wet wool. It was kept by two physicians who had no Gifts and said so. A bone is not stone or metal, and no Gift acts on flesh, so in Highmarch a broken leg is mended the old way, with a splint, a stout rope, a very strong person and a great deal of waiting. They had set Linnea's at first light. I had heard it through the wall, a short high sound, and then nothing, and Fitch had put his face in his bandaged hands and rocked.
+The infirmary stood beside the lamp-oil street, a long whitewashed room that smelled of vinegar and tallow and wet wool. It was kept by two physicians who had no Gifts and said so. A bone isn't stone or metal, and no Gift acts on flesh, so in Highmarch a broken leg is mended the old way, with a splint, a stout rope, a very strong person and a great deal of waiting. They had set Linnea's at first light. I had heard it through the wall, a short high sound, and then nothing, and Fitch had put his face in his bandaged hands and rocked.
 
 I had carried her to the dye shop in the dark. Her mother had opened the door in her nightgown, looked at the three of us, said one word that I will not write, and then done the sensible thing and sent a lamp boy running for the physicians. Fitch had said she fell on the stair by the third lamp, in the wind. His ears had turned the color of beetroot. Her mother had looked from him to me the way a woman looks at jars she suspects of leaking, and had said nothing, and had put the kettle on.
 
@@ -26,15 +26,15 @@ The tall physician in the leather apron had come out at the end of the morning. 
 
 "A Crush."
 
-"Three days of ache and no Bearing for a moon." She looked at his bandages and made a small noise in her throat. "She was carrying dye jars, her mother says. Down a stair, in a gale." It was not a question, and nobody answered it. "That is a great many jars. Go in, if you like. Do not let her sit up."
+"Three days of ache and no Bearing for a moon." She looked at his bandages and made a small noise in her throat. "She was carrying dye jars, her mother says. Down a stair, in a gale." It wasn't a question, and nobody answered it. "That is a great many jars. Go in, if you like. Do not let her sit up."
 
-Fitch did not go in. He held the bun and looked at the wall.
+Fitch didn't go in. He held the bun and looked at the wall.
 
 I went in alone.
 
 The long room had a dozen cots and two of them were full. Linnea had the one by the window. They had propped her left leg on a roll of coats and bound it from knee to ankle in wooden splints, and the sheet over it made a small hard hill. Her face was grey. Her hair, which she kept in a plait like a rope, had been brushed out of its dust and lay across the pillow. On her chest, with the cart chain looped twice around the cot post so that nobody could take it, lay her book.
 
-Her eyes were open. She was looking at the ceiling with the frown she wears when a column does not add.
+Her eyes were open. She was looking at the ceiling with the frown she wears when a column doesn't add.
 
 "Is it dry?" she said.
 
@@ -54,9 +54,9 @@ I had been rehearsing. I had it in order, as I always have things in order, and 
 
 "I did not tell Lowell. On the fifty-fifth day, or since. I did not tell him about the offer or the crates or the man with the thumb. I told myself it was because Lowell must write it in the House Book and the book goes to the hall and Ferrow reads the hall. That was true. It was also a very good reason to do what I wanted." I stopped. "I wanted to be the one who found it, Linnea. I did not want a Slate Delver with a lantern. I wanted to walk into that hall and know the place, and stand on the sixty-seventh day with the whole ground in my head. I wanted to win it. By myself. Before anyone could say I was a boy who could not."
 
-She did not say anything. The kettle in the corridor ticked as it cooled.
+She didn't say anything. The kettle in the corridor ticked as it cooled.
 
-"I went down the stair because I had promised not to go through the door. I did not go through the door. I told myself that was keeping it. It was not. It was a clever sentence." My voice was not steady. "I knew what you meant. You said it twice, and I knew."
+"I went down the stair because I had promised not to go through the door. I did not go through the door. I told myself that was keeping it. It was not. It was a clever sentence." My voice wasn't steady. "I knew what you meant. You said it twice, and I knew."
 
 "Yes," said Linnea.
 
@@ -84,7 +84,7 @@ I opened my mouth, and there was nothing in it.
 
 "It is the thing in the ledger you have never filled in," said Linnea. "There is a column for who was told. Yours is empty. It has been empty since the day you were three."
 
-I do not know how long I sat there. I know the light moved across the floor, and that one of the other patients, an old man with a bandaged eye, turned his good one toward the ceiling and was courteous enough to snore. I knew she was right. I had known it on the stair, and in the lamp light, and in the long walk to the dye shop, and had put it down each time, the way you put down a pan that is too hot to hold. It had been too hot for fifteen years.
+I don't know how long I sat there. I know the light moved across the floor, and that one of the other patients, an old man with a bandaged eye, turned his good one toward the ceiling and was courteous enough to snore. I knew she was right. I had known it on the stair, and in the lamp light, and in the long walk to the dye shop, and had put it down each time, the way you put down a pan that's too hot to hold. It had been too hot for fifteen years.
 
 "I thought," I said. It came out in pieces. "If I carried it myself, nobody would have to be hurt. If I told you, you would have to carry some of it. If I told Lowell, he would. I thought that was kind."
 
@@ -98,7 +98,7 @@ I do not know how long I sat there. I know the light moved across the floor, and
 
 "Good," said Linnea, quite gently. "That is the one."
 
-She let her hand drop on the sheet. For a moment neither of us said anything at all. A cart went by in the lamp-oil street with a squeaking axle, and the old man with the bandaged eye murmured a name that was not ours.
+She let her hand drop on the sheet. For a moment neither of us said anything at all. A cart went by in the lamp-oil street with a squeaking axle, and the old man with the bandaged eye murmured a name that wasn't ours.
 
 "I will say mine," she said, "since we are being exact."
 
@@ -124,19 +124,19 @@ I laughed, and then I stopped, because it came out wrong, and she opened one eye
 
 I went out. He was still on the stool, and the bun was still in his hand, and I opened my mouth, and he looked up, and I saw that he had understood already.
 
-"She wants you," I said. "She says if you do not eat the bun she will tell your mother."
+"She wants you," I said. "She says if you don't eat the bun she will tell your mother."
 
 "Tell her what?"
 
 "I do not know. She said the stair is false."
 
-His face did a thing I had not seen it do all day. It went, very slightly, ridiculous. He stood. The stool scraped. He looked at the bun, and then at the door, and he put the entire bun in his mouth in one piece, chewed it with the determination of a man pushing a cart uphill, and swallowed.
+His face did a thing I hadn't seen it do all day. It went, very slightly, ridiculous. He stood. The stool scraped. He looked at the bun, and then at the door, and he put the entire bun in his mouth in one piece, chewed it with the determination of a man pushing a cart uphill, and swallowed.
 
-"It is cold," said Fitch.
+"It's cold," said Fitch.
 
 I think it was the bravest thing I had seen him do that week.
 
-He went in, and I stood in the door. He crossed the floor with his hands held out in front of him as if he were afraid of knocking over the furniture, and he sat on the cot at Linnea's right hand, which creaked, and he did not say a word. Linnea did not open her eyes. She put out her hand along the sheet, with the cart chain still looped through her fingers, and laid it over his wrist, over the strips and the red that was coming through them, and left it there.
+He went in, and I stood in the door. He crossed the floor with his hands held out in front of him as if he were afraid of knocking over the furniture, and he sat on the cot at Linnea's right hand, which creaked, and he didn't say a word. Linnea didn't open her eyes. She put out her hand along the sheet, with the cart chain still looped through her fingers, and laid it over his wrist, over the strips and the red that was coming through them, and left it there.
 
 "I am not hurt, Fitch," she said. "Do you hear? I am a person with a leg."
 
@@ -146,7 +146,7 @@ He went in, and I stood in the door. He crossed the floor with his hands held ou
 
 "Em made you light."
 
-"You carried me." She said it in the ledger voice, the one that is not to be argued with. "Put it in the book. It is a fact."
+"You carried me." She said it in the ledger voice, the one that isn't to be argued with. "Put it in the book. It is a fact."
 
 He put his face in his bandaged hands, and I looked out the window.
 
@@ -158,7 +158,7 @@ After a while I heard her speak again, low, in the voice that goes with a clean 
 
 "The lantern."
 
-I had been trying not to think about the lantern. I turned. She had opened her eyes and was looking at the ceiling, and her face in the thin light was the face she wears when she has taken a column apart and found the error and does not like it.
+I had been trying not to think about the lantern. I turned. She had opened her eyes and was looking at the ceiling, and her face in the thin light was the face she wears when she has taken a column apart and found the error and doesn't like it.
 
 "A person who comes through that arch and finds a roof down does one of two things," she said. "He runs to help, or he runs away. He does not stand with a lantern and look. He did not call. He waited while the slab fell and the girl came out, and then he lowered the light and barred the door." She breathed. "He stood there and counted us."
 

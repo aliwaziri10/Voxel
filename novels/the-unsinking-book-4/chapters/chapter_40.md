@@ -12,7 +12,7 @@ I hadn't thought about that until we reached the gate. It stood where it had alw
 
 "No, Warden. You have not."
 
-"I find," said Brindle, slowly, as a man says a very long speech that he has been saving, "that I am not sorry." And he went on eating.
+"I find," said Brindle, slowly, as a man says a long speech that he has been saving, "that I am not sorry." And he went on eating.
 
 There were forty of us on the hill. I hadn't meant it to be so many. But when the news ran down the Upper Street, as news does, that the Speaker was going up to the Crown with the boy who had no Band, the whole of the House had put on its boots, and so had half the third rank, and the cook, and two clerks of the Office who stood at the back looking as though they hoped nobody would ask them why. Cindra came on her door, carried by four Granite Wardens who had asked to do it, with the poker across her lap. The goose came too, walking, and nobody had the heart to send it home.
 
@@ -56,7 +56,7 @@ She took it. She put her small inked hand on his sleeve, and the two of them wen
 
 "It is still a wall," said Anselm.
 
-"I do not feel anything," said the Speaker, in a very strange voice. She was looking at her own hands. "I did not expect that. I thought that I should feel it."
+"I do not feel anything," said the Speaker, in a strange voice. She was looking at her own hands. "I did not expect that. I thought that I should feel it."
 
 "You have no Gift, madam. You never had. It has nothing to take."
 
@@ -66,7 +66,7 @@ She took it. She put her small inked hand on his sleeve, and the two of them wen
 
 Ferrow crossed last. He stood on the near side of the stile for a long moment, with her stick in his hands, and I understood that he was afraid. He had an edge. He was a Flint man, the best in Highmarch, and he hadn't once in his life been without it. Then he put one boot over the wall. And another. The dust leapt, and ran, and sank, and a look came into his plain white face that I had seen before, on Fitch, over a dented lid.
 
-"Oh," said Ferrow, very quietly. "I see. It is a butter knife."
+"Oh," said Ferrow, quietly. "I see. It is a butter knife."
 
 "You said that you didn't care for it," said Sorrel.
 
@@ -138,7 +138,7 @@ The ring moved.
 
 It didn't open. It only lifted, a little, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, grey with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
 
-I held it. I didn't have to ask whose it was. I had been reading her cord for fifty days. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It's I.*
+I held it. I didn't have to ask whose it was. I had been reading her cord for fifty days. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It is I.*
 
 Past it there were more. I ran my thumb along them in the dark, and there were a great many, small and tight and close together, in a pattern that I had never felt. They weren't fathoms. They weren't a measure of anything. They were a page, and it was written in her hand, and I couldn't read a word of it.
 
@@ -182,6 +182,6 @@ Sorrel had gone out to the lip of the ridge, where the ground fell away and the 
 
 "I think that it is waiting." She put her head against my arm. "It has been told that somebody is coming."
 
-I said nothing. I sat there with my back against a pillar that leaned away from the Well, and the cord in my hand, and my friends round me in the lantern light, and I was seventeen years old. In the spring there would be a Rite, and a shaft, and a very long way down, and I would go. I didn't know yet how. I didn't know what I would find, or what it would cost, or whether she would know my face. I knew only that she was there, and that she had waited for me to knock, and that I had.
+I said nothing. I sat there with my back against a pillar that leaned away from the Well, and the cord in my hand, and my friends round me in the lantern light, and I was seventeen years old. In the spring there would be a Rite, and a shaft, and a long way down, and I would go. I didn't know yet how. I didn't know what I would find, or what it would cost, or whether she would know my face. I knew only that she was there, and that she had waited for me to knock, and that I had.
 
 Far below us, under all the stone, a very long way down, someone was counting. She was counting in threes, quite patiently, as she had always done everything. And for the first time in my life, I counted with her.

@@ -2,7 +2,7 @@
 
 "She bit me," said Henrik Ferrow.
 
-He did not sound angry. He held up his left hand, without its glove, so that all of us in Lowell's study could admire a neat half ring of small teeth at the root of the thumb. Then he drew the glove back on, finger by finger.
+He didn't sound angry. He held up his left hand, without its glove, so that all of us in Lowell's study could admire a neat half ring of small teeth at the root of the thumb. Then he drew the glove back on, finger by finger.
 
 "I do not hold it against her. She was asleep, or nearly, and a stranger lifted the sack. I should have bitten him myself. It was my man Dross, and I am told he counted the marks."
 
@@ -20,7 +20,7 @@ Idris Lowell sat behind his desk with the inkpot at one hand and the brass goose
 
 "Miss Drummond," he said. "You are very welcome to come in. You have been outside that window since the word 'orphan.'"
 
-Linnea came in with her pole and her ledger and a great deal of dignity. Fitch followed her. He had not been outside the window. He had been outside the door, which he now filled, and he had flour on his chin.
+Linnea came in with her pole and her ledger and a great deal of dignity. Fitch followed her. He hadn't been outside the window. He had been outside the door, which he now filled, and he had flour on his chin.
 
 "I was passing," said Linnea.
 
@@ -38,31 +38,31 @@ Ferrow's smile stayed exactly where it was.
 
 Linnea set the ledger down, put her finger an inch above the paper and read. "For any descent made by the House under the Book, the Auditor may name a clerk and a Weather Hand. Each so named is of the House for as long as he serves."
 
-"He," said Fitch. "There you are. She is not a he."
+"He," said Fitch. "There you are. She isn't a he."
 
 "Page two," said Linnea, without lifting her finger. "Wherever the Book says he, it is to be read as whoever." She raised her eyes. "The Examiner's Office registers children who have no house. A Weather Hand has one."
 
 "It has not been used in a very long while," said Ferrow gently. "I believe the post is a relic. In the old days they took a shepherd, did they not, to look at the clouds? There are no clouds below the lip, Idris."
 
-"There is weather. Master Thale stepped off a beam into it last autumn, as you may recall, and it held opinions." Lowell did not smile. "The article says a Weather Hand. It does not say what the Weather Hand must be good for. I have a candidate who called a hailstorm yesterday to the breath, before fifty families, and before you."
+"There is weather. Master Thale stepped off a beam into it last autumn, as you may recall, and it held opinions." Lowell didn't smile. "The article says a Weather Hand. It does not say what the Weather Hand must be good for. I have a candidate who called a hailstorm yesterday to the breath, before fifty families, and before you."
 
 "Under a roof she is deaf," said Ferrow.
 
-The room went quiet. I had not told him that. Anselm had not. She had said it once, to me, in a shed, with the door shut.
+The room went quiet. I hadn't told him that. Anselm hadn't. She had said it once, to me, in a shed, with the door shut.
 
 Dross counted slates, and it seemed that he had counted a great deal else besides. Or he had stood under the window in the dark with his long head on one side. I felt sick. I had sat on that pail so pleased with myself for guarding the door.
 
 "Then she will be of the utmost use out of doors," said Lowell. "The Third Terrace has a long stair."
 
-He said it in the mildest voice, and Ferrow looked at him, and for the space of a few breaths neither man moved. I did not understand what had passed between them. I only saw that Ferrow's gloved thumb, which had been rubbing the spine of the small grey book, had stopped.
+He said it in the mildest voice, and Ferrow looked at him, and for the space of a few breaths neither man moved. I didn't understand what had passed between them. I only saw that Ferrow's gloved thumb, which had been rubbing the spine of the small grey book, had stopped.
 
 "An auditor names," said Lowell. "A headmaster only writes. Master Thale? You have a clerk to name and a Hand. I should be obliged if you would do it before the ink thickens."
 
 They all looked at me, even the goose.
 
-It should have been easy. I opened my mouth and found that it was not, because I had understood where the Weather Hand was going. A person who was named would go down. She would go down past Loam town and Clay town to the Third Terrace, where the Pressure of the Well would sit on a child who had no Gift to meet it with. She was twelve. In a house with a number on the door she would be miserable, and alive.
+It should have been easy. I opened my mouth and found that it wasn't, because I had understood where the Weather Hand was going. A person who was named would go down. She would go down past Loam town and Clay town to the Third Terrace, where the Pressure of the Well would sit on a child who had no Gift to meet it with. She was twelve. In a house with a number on the door she would be miserable, and alive.
 
-"What happens to her if I do not?" I said, low.
+"What happens to her if I don't?" I said, low.
 
 "I register her at noon," said Ferrow. "I should take very good care of her."
 
@@ -72,7 +72,7 @@ Nobody answered that one. Lowell dipped the pen.
 
 I got down on one knee, which put me a little below her. Her face was dirty and perfectly stiff.
 
-"It is a long way down," I said. "It might be dangerous. I cannot swear I will be able to look after you."
+"It's a long way down," I said. "It might be dangerous. I can't swear I will be able to look after you."
 
 "You swore this morning."
 
@@ -86,7 +86,7 @@ She worked it out. "Down is you going too," she said. "The number house is not."
 
 "Three times a day," said Fitch, with feeling. "Four if you know the cook."
 
-"Sorrel," I said to Lowell. "For Weather Hand." Then I turned round. I did not have to look far for the clerk. She already had the chained ledger open on her knee, as she had kept it open through every bad day I could remember, and she was very busy not looking up. "Linnea. If you will."
+"Sorrel," I said to Lowell. "For Weather Hand." Then I turned round. I didn't have to look far for the clerk. She already had the chained ledger open on her knee, as she had kept it open through every bad day I could remember, and she was busy not looking up. "Linnea. If you will."
 
 "If I will," said Linnea. "I have carried your figures for two years without pay. I have written down your weight, your bruises and the night you were sick in your own hat. I took it that I was appointed."
 
@@ -108,13 +108,13 @@ She came out from behind me to watch her own name arrive. She followed the pen a
 
 "May I?" said Ferrow.
 
-He did not wait to be told. He leaned across the desk with his own pen, the grey ink one, and drew the notice toward him by a corner. "The Examiner is also permitted his attendants. Page twelve, the third article, if Miss Drummond cares to check me. I should be sorry to go all that way with nobody to carry my chair." The pen scratched. He blew on the page and turned it round.
+He didn't wait to be told. He leaned across the desk with his own pen, the grey ink one, and drew the notice toward him by a corner. "The Examiner is also permitted his attendants. Page twelve, the third article, if Miss Drummond cares to check me. I should be sorry to go all that way with nobody to carry my chair." The pen scratched. He blew on the page and turned it round.
 
 DROSS. BRINDLE. ATTENDANTS OF THE EXAMINER.
 
 So there were two of his to stand beside my two. Linnea checked the third article, with her finger. By the way she shut the Book I knew that he was right.
 
-Sorrel did not seem to care about the article. She was reading down the column again, from the top, touching each line with a wet fingertip. She reached her own name and went on past it, one, two, and her shoulders came down.
+Sorrel didn't seem to care about the article. She was reading down the column again, from the top, touching each line with a wet fingertip. She reached her own name and went on past it, one, two, and her shoulders came down.
 
 "I am not the last," she said. "The apple one is the last."
 
@@ -122,15 +122,15 @@ Ferrow watched her do it. For a moment he had no smile at all, only a tired face
 
 "Sign, then," he said. "A Weather Hand signs for herself. Or makes her mark."
 
-Lowell turned the notice and put the pen in her fist. She held it the way one holds a spoon. She bent very close and made a big cross beside her name, bearing down so hard that the nib squealed, and started to give the pen back.
+Lowell turned the notice and put the pen in her fist. She held it the way one holds a spoon. She bent close and made a big cross beside her name, bearing down so hard that the nib squealed, and started to give the pen back.
 
 "There is no hurry," said Linnea. "Is that all of it you have?"
 
-She was not unkind. She only asked, in her ledger voice, as she might ask whether a column was finished. Sorrel looked at the cross. She looked at Ferrow, who was waiting politely to receive it, and the red came up her neck and over her face to the roots of her hair.
+She wasn't unkind. She only asked, in her ledger voice, as she might ask whether a column was finished. Sorrel looked at the cross. She looked at Ferrow, who was waiting politely to receive it, and the red came up her neck and over her face to the roots of her hair.
 
 "I have got the whole one," she said.
 
-She put her tongue between her teeth. It took her a very long time. The letters came out one by one, upright and crooked and far too large, like fence posts put in by a man who has had no breakfast, and the S faced the wrong way. They ran off her own line and across the black ruled one and nearly into BRINDLE. Nobody in the study said a word until the last post was in. Fitch had both hands clasped under his chin.
+She put her tongue between her teeth. It took her a long time. The letters came out one by one, upright and crooked and far too large, like fence posts put in by a man who has had no breakfast, and the S faced the wrong way. They ran off her own line and across the black ruled one and nearly into BRINDLE. Nobody in the study said a word until the last post was in. Fitch had both hands clasped under his chin.
 
 "There," said Sorrel, and blew on it, as she had seen Ferrow do.
 
@@ -138,11 +138,11 @@ She put her tongue between her teeth. It took her a very long time. The letters 
 
 Ferrow rose and buttoned his coat. "My congratulations to the House on its new members. I shall look forward to hearing what the sky is doing." At the door he had to wait for Fitch to get out of it. "You are very good at finding people places, Idris," he said over his shoulder. "I wonder if you will be as good at getting them back." He bowed and went.
 
-The others trooped out after him. Linnea was already explaining to Sorrel that a Weather Hand must have clean ears, and Sorrel was replying that the weather did not come in at the ears. Their voices went away down the passage. I was the last to the door.
+The others trooped out after him. Linnea was already explaining to Sorrel that a Weather Hand must have clean ears, and Sorrel was replying that the weather didn't come in at the ears. Their voices went away down the passage. I was the last to the door.
 
 "Master Thale. Shut that a moment."
 
-I shut it. Lowell had not got up. He sat looking at the notice, at the fence posts, and he rubbed his eyes with his finger and thumb.
+I shut it. Lowell hadn't got up. He sat looking at the notice, at the fence posts, and he rubbed his eyes with his finger and thumb.
 
 "You think I have put her in danger," he said.
 
@@ -150,6 +150,6 @@ I shut it. Lowell had not got up. He sat looking at the notice, at the fence pos
 
 "I have. I have put her on a stair at the Third Terrace to keep her out of a place I like even less, and I have used you to do it, and Miss Drummond to read it out. If it goes badly I shall not be able to say that anyone made me." He closed the Book on its ribbon. "He had two attendants ready. You heard him cite the article without turning to it. A man does not carry that about with him by chance. He came to this study meaning to send people down beside you, and the child was a pleasant accident."
 
-I stood with my hand on the latch. All winter I had thought that Lowell was the one who saw round the corners. It had not occurred to me that he might see round them, and go on anyway, and be frightened.
+I stood with my hand on the latch. All winter I had thought that Lowell was the one who saw round the corners. It hadn't occurred to me that he might see round them, and go on anyway, and be frightened.
 
 "A Weather Hand is House, Master Thale," said Lowell. "A Warden is House. Both of them will be standing very near you. Decide which you trust."

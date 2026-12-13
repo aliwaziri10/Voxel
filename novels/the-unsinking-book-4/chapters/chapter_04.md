@@ -8,7 +8,7 @@ At the front door, Dross's head came up like a dog's at a whistle. "Eleven," he 
 
 "Twelve, perhaps. It is very dark in there. I would not like to say."
 
-"Twelve," said Dross, in a voice of terrible hope. He looked at the gate, where the Slate boy stood with his back to us, and at the passage, and at the gate again, and I saw him weigh his orders against a loaf. The loaf won. It generally does, with a numbers man. He went down the passage at a walk that was very nearly a run, and Linnea, who was waiting by the larder door with her pole, gave me one flat look over his shoulder that said she would hold the loaves as long as there were loaves to hold.
+"Twelve," said Dross, in a voice of terrible hope. He looked at the gate, where the Slate boy stood with his back to us, and at the passage, and at the gate again, and I saw him weigh his orders against a loaf. The loaf won. It generally does, with a numbers man. He went down the passage at a walk that was nearly a run, and Linnea, who was waiting by the larder door with her pole, gave me one flat look over his shoulder that said she would hold the loaves as long as there were loaves to hold.
 
 "Do not die," said Linnea, to the air, as I went.
 
@@ -44,7 +44,7 @@ She didn't look at me. She walked forward, quite steadily, with her chin up and 
 
 "At the carry fair in Loam town, oats were four coppers the sack last spring. Barley was three. A sack of barley goes further, because the oats are mostly husk. A hauler who buys oats is a fool, and I have said so to many haulers. Walk, Emrys. Barley was three coppers the sack."
 
-I walked. I don't remember deciding to. I put one foot in front of the other with Sorrel's voice going on at my elbow, calm and dull as a cart wheel, telling me about the price of barley and the quality of hay and the tricks of the sack-sellers in Clay town, and the cold sat in my hands and didn't move. We came up to the arch. We came up level with the man in it. He turned his head, very slowly, and looked straight at me.
+I walked. I don't remember deciding to. I put one foot in front of the other with Sorrel's voice going on at my elbow, calm and dull as a cart wheel, telling me about the price of barley and the quality of hay and the tricks of the sack-sellers in Clay town, and the cold sat in my hands and didn't move. We came up to the arch. We came up level with the man in it. He turned his head, slowly, and looked straight at me.
 
 He took one bite of the apple.
 

@@ -28,7 +28,7 @@ I felt it first in the soles of my feet, through the sack and the boards. It cam
 
 "Three," I whispered into the barley. "Two close. One far. The far one is tired."
 
-"That isn't a sentence for a sack," said Fitch, and shifted his weight, and I was very grateful for the extra stone.
+"That isn't a sentence for a sack," said Fitch, and shifted his weight, and I was grateful for the extra stone.
 
 The cage platform is a shelf of grey rock that sticks out over the Well like a tongue. On an ordinary day it's the loudest place in Highmarch, all chains and carters and cages banging down onto their blocks and a hundred people shouting numbers at one another. Now it was as quiet as a church. Six great cages hung in their frames over the drop with their doors shut and their chains dead straight. Nothing moved but dust. Forty haulers sat in a long row against the cage house wall in their leather aprons, doing nothing in a way that cost them a great deal, and in front of the first cage, where the anchor blocks held the chains, stood two Granite Wardens with their palms turned to the stone and their jaws set, like men holding a door shut against a crowd.
 
@@ -48,7 +48,7 @@ I had never been brought here. Cindra had never asked me to come.
 
 "A hauler who isn't on the board has never been on the platform," said Cindra. She said it to the wood. "That's older than the Office. Forty people will swear to it on their mothers. If the Office comes with a paper, they will ask the board who hauls here, and the board can't be made to lie unless somebody takes it down." She wiped her hands on her apron. "Linnea's plan. It's a good plan. It's the sort of plan she makes."
 
-"Then take it down," I said, very gently.
+"Then take it down," I said, gently.
 
 "I can carry a cage," said Cindra. Her voice was perfectly steady, and her hands hung at her sides, red and still. "I cannot do that. It hangs next to his."
 
@@ -84,7 +84,7 @@ It's a thing Wardens do for each other. I hadn't known.
 
 The breath went out of the pit as slowly as it had come in. The cages hung and swayed and settled. The nearer Warden had gone down on one knee on the cracked flag with his palms still turned to the stone and his lips blue, still Standing, and the other was swaying on his feet like a tree in a quiet wind. Nobody came to relieve them. I counted without meaning to, as Dross does, and I reached ninety.
 
-"There's a gap," said Sorrel, very quietly, into my coat.
+"There's a gap," said Sorrel, quietly, into my coat.
 
 I knew what she meant. I put it away in the part of my head where Linnea's ledger lives.
 

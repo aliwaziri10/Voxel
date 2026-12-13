@@ -6,7 +6,7 @@ It didn't help as much as one would hope. The bolt had gone back downstairs, the
 
 "The frame," I breathed.
 
-Lucan was already there. I couldn't see him. I heard the little screw creak, and the wood settle, and him swear very softly in the manner of a person who has had no practice. "It won't go back," he whispered. "It's bent. It will always be bent."
+Lucan was already there. I couldn't see him. I heard the little screw creak, and the wood settle, and him swear softly in the manner of a person who has had no practice. "It won't go back," he whispered. "It's bent. It will always be bent."
 
 "Leave it."
 
@@ -22,7 +22,7 @@ I have never seen anything so bad. He was the widest coat stand in the world. He
 
 I left the door open the width of a hair. I couldn't help it.
 
-The boots came along the passage. They stopped beside Fitch. For a very long moment nothing happened at all, except that one of the socks dripped.
+The boots came along the passage. They stopped beside Fitch. For a long moment nothing happened at all, except that one of the socks dripped.
 
 The boots went on.
 
@@ -44,7 +44,7 @@ There it was. There was nothing more to be done with being quiet, and I think Lu
 
 "Yes," said Lucan. "I left it crooked."
 
-I couldn't see his father. The study door stood half closed, and all I had was Lucan's back, very thin, and the yellow light on one side of his face, and the chair creaking once.
+I couldn't see his father. The study door stood half closed, and all I had was Lucan's back, thin, and the yellow light on one side of his face, and the chair creaking once.
 
 "Did you read the wall?"
 
@@ -88,7 +88,7 @@ Fitch stuck in the shutter. It wasn't a surprise to anybody. Lucan was behind hi
 
 "Lamps," said Sorrel. "Two. Left."
 
-There was no going left. There was no going right, for there a third lamp had come round the corner of the house. I looked over the wall. The roofs below were a long way down and very steep, and I had carried one person across a gap, once, after a rest.
+There was no going left. There was no going right, for there a third lamp had come round the corner of the house. I looked over the wall. The roofs below were a long way down and steep, and I had carried one person across a gap, once, after a rest.
 
 "Hold on to me," I said. "All of you. Anywhere."
 

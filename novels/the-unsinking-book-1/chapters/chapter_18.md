@@ -2,7 +2,7 @@
 
 "Wrist," said Anselm, from the pump bench. "Not fingers."
 
-I hung from the shed's gutter iron by one wrist, with my boots well above the straw and my left hip describing the market to me again in detail. The shed roof is not high. It is exactly high enough that the ground begins to look like a decision.
+I hung from the shed's gutter iron by one wrist, with my boots well above the straw and my left hip describing the market to me again in detail. The shed roof isn't high. It's exactly high enough that the ground begins to look like a decision.
 
 "You said that yesterday."
 
@@ -44,11 +44,11 @@ The notebook fell open where it always fell open. She looked at it. She turned i
 
 "When did you last see it?"
 
-"Last night, by the lamp. It was there. I read it as a stranger would, to find out what it gave away." She did not look up. "I slept in it."
+"Last night, by the lamp. It was there. I read it as a stranger would, to find out what it gave away." She didn't look up. "I slept in it."
 
 "In your coat?"
 
-"It is a very good coat." She meant it as a joke, and she did not smile. "It came off my back at the pegs this morning and nowhere else."
+"It is a very good coat." She meant it as a joke, and she didn't smile. "It came off my back at the pegs this morning and nowhere else."
 
 We both glanced at the door. It hung open. The middle peg was empty, and the boards beneath it were pale with straw dust.
 
@@ -74,7 +74,7 @@ Fitch looked at the peg. It took him a while, and I watched the understanding ar
 
 The yard fell quiet. At the pump Anselm found a job for his hands.
 
-"Told him?" said Fitch. "Nothing. Em said not to. He asked why you button your coat in the vault, and I said because you are careful." He heard it as he said it. "That is not telling. That is a fact about a coat."
+"Told him?" said Fitch. "Nothing. Em said not to. He asked why you button your coat in the vault, and I said because you are careful." He heard it as he said it. "That isn't telling. That's a fact about a coat."
 
 "He asked about my coat."
 
@@ -96,7 +96,7 @@ It should have been funny. Nobody laughed. Fitch's hands dived into his pockets,
 
 "You want to see. You are looking at me as if I were a sum that has come out wrong." He turned to me. His round face had gone white around the mouth. "Em. You do not think so."
 
-I looked at him. It cannot have been longer than a breath. I thought of the baker and the bun and the ceilings, and the storekeeper being so kind to a boy with a bucket, and I could not make the thought go anywhere, because Fitch was in front of me holding a wooden spoon.
+I looked at him. It can't have been longer than a breath. I thought of the baker and the bun and the ceilings, and the storekeeper being so kind to a boy with a bucket, and I couldn't make the thought go anywhere, because Fitch was in front of me holding a wooden spoon.
 
 But it was a breath. I knew it for one as I let it out, and so did he.
 
@@ -104,9 +104,9 @@ But it was a breath. I knew it for one as I let it out, and so did he.
 
 "Fitch, wait."
 
-"No, it is all right. I understand. I am the one who talks." He swept the breakfast up in a single armful, and the egg rolled down his front, and he did not stop for it. He picked up the scrubbing bucket from beside the door. "I am due in the vault. They will be wondering where I am. It is a great honor, being wondered about."
+"No, it is all right. I understand. I am the one who talks." He swept the breakfast up in a single armful, and the egg rolled down his front, and he didn't stop for it. He picked up the scrubbing bucket from beside the door. "I am due in the vault. They will be wondering where I am. It is a great honor, being wondered about."
 
-He crossed the yard to the stores steps with the bucket swinging, and for the first time since I had known him he did not hum. I thought about who would be waiting at the bottom of the nine steps to be kind to him, and my stomach turned over.
+He crossed the yard to the stores steps with the bucket swinging, and for the first time since I had known him he didn't hum. I thought about who would be waiting at the bottom of the nine steps to be kind to him, and my stomach turned over.
 
 Linnea had gone pale in her own way, which meant her mouth had gone thin.
 
@@ -130,11 +130,11 @@ Linnea had gone pale in her own way, which meant her mouth had gone thin.
 
 "Linnea."
 
-"And since it is out, I will say the other thing." She did not raise her voice. "I said it was good, leaving the stores out of the report. I was wrong. Tomorrow the stores' book will say whatever Master Ferrow wants it to say, and the only proof it ever said different was on that page. Eleven crates. Nothing countersigned. Every line smeared by a thumb with no print. If you had told Lowell, there would be a man in that room who had heard it from your mouth. Now there is nobody."
+"And since it is out, I will say the other thing." She didn't raise her voice. "I said it was good, leaving the stores out of the report. I was wrong. Tomorrow the stores' book will say whatever Master Ferrow wants it to say, and the only proof it ever said different was on that page. Eleven crates. Nothing countersigned. Every line smeared by a thumb with no print. If you had told Lowell, there would be a man in that room who had heard it from your mouth. Now there is nobody."
 
 I had no answer to that, and I had been looking for one since the shed. I had been so sure, in the headmaster's room, that I had done the honest thing that I had never gone back to look at the hole in it. The hole was exactly the size of the half I had kept.
 
-There was a second fear under the first, and I did not say it, because I could see she had reached it already. A list of my leaks laid beside a list of crates could be read two ways. Linnea had made it to show that the columns never lined up. A man who did not know that would see a boy with no Band who had kept careful count of a thing he said he knew nothing about.
+There was a second fear under the first, and I didn't say it, because I could see she had reached it already. A list of my leaks laid beside a list of crates could be read two ways. Linnea had made it to show that the columns never lined up. A man who didn't know that would see a boy with no Band who had kept careful count of a thing he said he knew nothing about.
 
 "Who stood where?" said Anselm.
 
@@ -150,19 +150,19 @@ I told him. I had been on the roof, from which I could see the door and the mat 
 
 "He did not go in," said Linnea. "He is far too well brought up to put a hand in a girl's coat."
 
-"No," I said. "He would not."
+"No," I said. "He wouldn't."
 
 Anselm said nothing at all, which counts as a speech with him. Then he went back to the pump.
 
-We walked the yard on our knees until the sun was fully up, from the shed to the gate, and found a dead beetle, a button that was none of ours, and nothing else. Linnea went home buttoned to the throat, with the notebook in her fist. She did not say goodbye, and neither did I.
+We walked the yard on our knees until the sun was fully up, from the shed to the gate, and found a dead beetle, a button that was none of ours, and nothing else. Linnea went home buttoned to the throat, with the notebook in her fist. She didn't say goodbye, and neither did I.
 
-At noon I stood at the top of the stores steps. I could hear the pole going on the floor of the vault below, a long even scrape, and no humming at all. I said, "Fitch, I am sorry," down the stairwell, to the nine steps and the lamp at the bottom and whoever else might be listening. The scraping did not change. After a while I went away.
+At noon I stood at the top of the stores steps. I could hear the pole going on the floor of the vault below, a long even scrape, and no humming at all. I said, "Fitch, I'm sorry," down the stairwell, to the nine steps and the lamp at the bottom and whoever else might be listening. The scraping didn't change. After a while I went away.
 
-The light was going by the time I crossed the yard again. The notice board had its usual crowd, and the paste-pot clerk was on his box, smoothing down a corner that did not need it. I stopped to read the sitting notice for the fifth time, as if it might have changed.
+The light was going by the time I crossed the yard again. The notice board had its usual crowd, and the paste-pot clerk was on his box, smoothing down a corner that didn't need it. I stopped to read the sitting notice for the fifth time, as if it might have changed.
 
 "Thale."
 
-Lucan stood beside me with his two grey coats waiting at the gate. He did not look at me. He looked at the notice, in the manner of a man reading a bill.
+Lucan stood beside me with his two grey coats waiting at the gate. He didn't look at me. He looked at the notice, in the manner of a man reading a bill.
 
 "You said you would learn what I hide."
 

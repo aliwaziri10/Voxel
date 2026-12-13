@@ -8,7 +8,7 @@ She made it standing over the pack with her scarred hands on her hips, at the op
 
 "It is written," said Linnea, from the rail. She had checked the weigher's tally twice and the weigher's thumb once.
 
-The court was fuller than it had been for the sitting, which I would have said could not be done. People sat along the top of the wall with their boots hanging over, and a boy had climbed the gatepost. Beside the gate stood the thin man with his barrow, who had moved his clay jars up from the pump and added a second row and a new board. It read STILL FOR A BOY. A woman was buying one. I decided not to ask what she meant to put in it.
+The court was fuller than it had been for the sitting, which I would have said couldn't be done. People sat along the top of the wall with their boots hanging over, and a boy had climbed the gatepost. Beside the gate stood the thin man with his barrow, who had moved his clay jars up from the pump and added a second row and a new board. It read STILL FOR A BOY. A woman was buying one. I decided not to ask what she meant to put in it.
 
 The elders sat on a bench set out before the first row: the Slate elder, upright in his long robe, with the voice like a dropped plate; the Shale woman, who had finished her speech and sat down hard on it; the Granite elder, with his hands folded on his stomach and his eyes already shut. They had named their tests the evening before, by letter, and Lowell had read them to me in a voice he kept perfectly flat. There were two. I liked neither.
 
@@ -30,7 +30,7 @@ Fitch came across the paving with the rope over his shoulder. The bandages were 
 
 "It is a very good rope."
 
-There was no wind. That was the first thing I noticed when he stepped back. The vines hung down the wall as straight as plumb lines, and the pennant over the gate drooped on its pole like a wet sock. In all my life I had not seen the Well so still. At the end of the rail Lucan stood with his two grey coats behind him, looking at the sky again, which was the white of a bedsheet and had nothing in it to look at.
+There was no wind. That was the first thing I noticed when he stepped back. The vines hung down the wall as straight as plumb lines, and the pennant over the gate drooped on its pole like a wet sock. In all my life I hadn't seen the Well so still. At the end of the rail Lucan stood with his two grey coats behind him, looking at the sky again, which was the white of a bedsheet and had nothing in it to look at.
 
 Linnea wrote one word in the chained book, underlined it, and held the page up for me to read across the court. CALM. Then she wrote a second word, and held that up too, with both eyebrows. BAD?
 
@@ -46,7 +46,7 @@ I tried again. I called up the girl in the red cap, her wrist and her braids and
 
 The jar man said, quite quietly, "Two for a copper."
 
-I turned my head to find Anselm. He stood by the gatepost with his broom. He did not nod, or shake his head, or move his mouth. He looked at the sky, as Lucan did, and then at me, and then very slowly down at my right hand.
+I turned my head to find Anselm. He stood by the gatepost with his broom. He didn't nod, or shake his head, or move his mouth. He looked at the sky, as Lucan did, and then at me, and then very slowly down at my right hand.
 
 I looked at it too. It was gripping the strap exactly as it had gripped the Stone, with my whole arm behind it, the knuckles white, a hand that was trying to hold the world still. It was the only thing I had ever learned to do. I had spent my life holding on.
 
@@ -64,19 +64,19 @@ The court, which had been coughing and rustling and unwrapping buns, stopped all
 
 "Three. Four."
 
-I did not breathe. The cold had reached my elbow. My boots had begun to lose their opinion of the stone.
+I didn't breathe. The cold had reached my elbow. My boots had begun to lose their opinion of the stone.
 
 "Five. Six."
 
-Fitch's rope drew in at my belt, gently, the way you take up slack on a line you do not trust.
+Fitch's rope drew in at my belt, gently, the way you take up slack on a line you don't trust.
 
 "Seven."
 
-The wind came while the clerk was saying it. I did not feel it start. The vines moved all together, and the pennant over the gate lifted toward the Well and stood out straight, and at the rail Linnea's pen began to run without her looking down. Beyond her, Lucan's head went up.
+The wind came while the clerk was saying it. I didn't feel it start. The vines moved all together, and the pennant over the gate lifted toward the Well and stood out straight, and at the rail Linnea's pen began to run without her looking down. Beyond her, Lucan's head went up.
 
 "Eight. Nine. Ten."
 
-I set the pack down on the paving the way you set down a sleeping child, because I did not trust it. My fingers came open. I could not feel the strap or my own knees, and I stood there swaying with the rope humming at my belt, cold from the shoulder to the toes.
+I set the pack down on the paving the way you set down a sleeping child, because I didn't trust it. My fingers came open. I couldn't feel the strap or my own knees, and I stood there swaying with the rope humming at my belt, cold from the shoulder to the toes.
 
 "No Gift answered," said the Witness, getting up and dusting her knee. "I felt nothing under the stone but stone."
 
@@ -98,11 +98,11 @@ The noise died by degrees.
 
 I said yes before Lowell could open his mouth. I would like to say I weighed it. I had never been so pleased with myself in my life, and a boy who is pleased with himself says yes to anything that has a roof.
 
-I noticed one more thing, and I did not know what to do with it. Ferrow's pen had started to move before the old man finished speaking. He did not look up. He did not look surprised. He wrote as if he were filling in a line he had ruled himself.
+I noticed one more thing, and I didn't know what to do with it. Ferrow's pen had started to move before the old man finished speaking. He didn't look up. He didn't look surprised. He wrote as if he were filling in a line he had ruled himself.
 
 The weigh-house stood against the back wall of the court, a low building of cut grey rock with walls as thick as my forearm is long, one door, and a slit window high up that let in a stripe of white light and the smell of cold iron. In the middle sat the great scale, a balance with a dial as wide as a cartwheel, a pointer like a spear and a pan the size of a bath. Fifty people could get in if they liked each other. Rather more than fifty got in. The rest stood on the steps and peered through the door.
 
-Fitch could not come inside. The rope went through the door, and he held it from the step, so that I went in tethered to a boy I could not see.
+Fitch couldn't come inside. The rope went through the door, and he held it from the step, so that I went in tethered to a boy I couldn't see.
 
 They set the pack on the pan. The pointer swung to a number and settled, and the weigher read it aloud in a small voice, as if it might be taken amiss. I took the strap. It was colder in there than the court had been, and the walls leaned in, and the air had the thick quiet of a cupboard. The lamp the clerk had lit made all our shadows large.
 
@@ -122,13 +122,13 @@ I tried again, and louder, which has never in the history of the world been the 
 
 "That," said the weigher, in a high small voice, "is my own scale."
 
-The laugh got out then. It started at the back, and it went through the weigh-house and out through the door and across the steps, where I suppose it was passed on to the court. A hundred people laughed at me the way they laugh at a hat that has blown into the soup. They were not unkind about it. That was the worst part.
+The laugh got out then. It started at the back, and it went through the weigh-house and out through the door and across the steps, where I suppose it was passed on to the court. A hundred people laughed at me the way they laugh at a hat that has blown into the soup. They weren't unkind about it. That was the worst part.
 
 My face went hot. With it came the old feeling, the one I knew best of all, the glass running out and the Witness's pen. I opened my mouth to say I was sorry.
 
 Linnea's boot came down hard on my ankle.
 
-She was not looking at me. She was writing. "Do not apologize," she said, to the page, in the voice of a girl reading a price. "They will put it in the Book."
+She wasn't looking at me. She was writing. "Do not apologize," she said, to the page, in the voice of a girl reading a price. "They will put it in the Book."
 
 I shut my mouth.
 
@@ -136,7 +136,7 @@ I shut my mouth.
 
 "And the scale says it cannot be trusted any longer," said the Slate elder, with a faint cough that might have been satisfaction.
 
-"A boy who is light for a girl in the wind," said the Granite elder, "and heavy for a bag under a roof." He did not say it unkindly. He said it plainly, and he said it to the roof. "I have no more questions."
+"A boy who is light for a girl in the wind," said the Granite elder, "and heavy for a bag under a roof." He didn't say it unkindly. He said it plainly, and he said it to the roof. "I have no more questions."
 
 Lowell stood up. He closed the House Book on his thumb, and when he spoke his voice was steady. "The proof is given," he said. "It says what it says. The hall will have the record, in full, with the figures."
 
@@ -158,7 +158,7 @@ Anselm stopped on the step below. He stood with the broom against his shoulder a
 
 "Em," said Linnea.
 
-She had come out behind us with the chained book shut on her thumb. She was not looking at me. She was looking at the weigh-house door, where Ferrow stood in the shadow buttoning his grey coat, and her face was the face she wears when two columns will not add.
+She had come out behind us with the chained book shut on her thumb. She wasn't looking at me. She was looking at the weigh-house door, where Ferrow stood in the shadow buttoning his grey coat, and her face was the face she wears when two columns won't add.
 
 "He is happy," she said.
 

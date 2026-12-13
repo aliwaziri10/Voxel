@@ -1,6 +1,6 @@
 # Chapter 2: The Loam Stone
 
-Fitch would not let go of the cage.
+Fitch wouldn't let go of the cage.
 
 The cage had stopped. The gate had rattled open. Ten candidates had already shuffled out onto the Terrace One landing in their good clothes, and a cage hand in a leather apron was shouting for the next lot to come down, and Fitch Pennywhistle stood in the doorway with both fists wrapped around the bars like a man on a sinking ship.
 
@@ -18,13 +18,13 @@ The cage had stopped. The gate had rattled open. Ten candidates had already shuf
 
 Linnea reached past me, took his wrist in both hands and spoke in her ledger voice. "If you hold on to that cage, they charge your mother for a second ride. She'll hear about it. In writing."
 
-Fitch let go. He stepped out onto the stones as if they might bite, and the three of us stood on the Loam landing and did what everybody does on the first step into Terrace One, which is sag. It isn't much. The air thickens and your shoulders drop an inch, as though someone has hung a wet coat on you. The Delvers who live here never notice. For everyone else it is like walking into a room where the talking has just stopped.
+Fitch let go. He stepped out onto the stones as if they might bite, and the three of us stood on the Loam landing and did what everybody does on the first step into Terrace One, which is sag. It isn't much. The air thickens and your shoulders drop an inch, as though someone has hung a wet coat on you. The Delvers who live here never notice. For everyone else it's like walking into a room where the talking has just stopped.
 
-I had done it twice before. It had not improved.
+I had done it twice before. It hadn't improved.
 
 Terrace One is a ledge cut into the wall of the Well, as long as a town and about as wide as a street, and the people who live on it have made the most of every hand's breadth. Houses lean against the rock. Bean vines hang down over the edge in long green curtains. Ropes run from roof to roof with washing on them, and the washing was flapping in the warm air that comes up out of the dark, so that the whole place looked as if it were waving at us. At the far end of the ledge was a square of pale paving with a low gallery of steps around it. The Proving Court. In the middle of the court sat the Stone.
 
-It is not a large stone. I had always thought it would be. It was grey, about the height of a kitchen table, and a single crack ran across the top of it like a river on a map. Nothing about it looked as if it could hurt anyone.
+It isn't a large stone. I had always thought it would be. It was grey, about the height of a kitchen table, and a single crack ran across the top of it like a river on a map. Nothing about it looked as if it could hurt anyone.
 
 "That's it?" said Fitch.
 
@@ -36,7 +36,7 @@ It is not a large stone. I had always thought it would be. It was grey, about th
 
 The gallery was already filling with families. Fitch's mother was in the third row in the hat she wore to weddings and funerals, which told you what she thought of the occasion. She raised one hand, and Fitch waved back with the hand that was shaking less.
 
-The candidates sat on a bench along one side of the court, twelve of us, in the order of the list. Fitch was first, and then me. The rest were thirteen- and fourteen-year-olds, scrubbed pink, with the look of people waiting to have a tooth out. I did not look at the list, which Lowell had pinned to a board beside the Stone. I did not have to. My line was still there, in red, gone brown now as it dried. Nobody had scrubbed it off. It had stopped being a mark and become an opinion.
+The candidates sat on a bench along one side of the court, twelve of us, in the order of the list. Fitch was first, and then me. The rest were thirteen- and fourteen-year-olds, scrubbed pink, with the look of people waiting to have a tooth out. I didn't look at the list, which Lowell had pinned to a board beside the Stone. I didn't have to. My line was still there, in red, gone brown now as it dried. Nobody had scrubbed it off. It had stopped being a mark and become an opinion.
 
 Idris Lowell stood by the Stone with the list in one hand and a glass of sand in the other. He was fifty and thin as a closed umbrella, and his voice had never once been raised because it had never needed to be. He was headmaster of the Winding House. Every spring he came down to run the Rite of Descent himself, and every spring he read out the rules in the tone of a man reading a will.
 
@@ -60,7 +60,7 @@ Linnea, who was sitting behind me with her ledger shut for once, put her foot on
 
 "Pennywhistle, Fitch," Lowell read. "First attempt."
 
-Fitch did not move. I watched the color go out of his face and then, to my surprise, come back in a different shade. He stood up very slowly, the way a house might if it had decided to leave.
+Fitch didn't move. I watched the color go out of his face and then, to my surprise, come back in a different shade. He stood up very slowly, the way a house might if it had decided to leave.
 
 "Em," he said, low. "Stand where I can see you."
 
@@ -88,7 +88,7 @@ Lowell turned the glass.
 
 Then the Pressure came.
 
-You can't see it. That is what makes it so strange to watch. Fitch's shoulders dropped, both of them, all at once, as if a beam had been laid across his back. His knees bent. His mouth came open, and a noise came out of it that was not quite a word. The sack, which had been level, sagged a full hand's width toward the paving, and in the gallery his mother made a small sound and pressed the brim of her hat down over her eyes.
+You can't see it. That's what makes it so strange to watch. Fitch's shoulders dropped, both of them, all at once, as if a beam had been laid across his back. His knees bent. His mouth came open, and a noise came out of it that wasn't quite a word. The sack, which had been level, sagged a full hand's width toward the paving, and in the gallery his mother made a small sound and pressed the brim of her hat down over her eyes.
 
 "Legs," I whispered. I didn't mean him to hear it. He heard it.
 
@@ -102,7 +102,7 @@ His knees straightened, a little. The sack came up, a little. The sand ran down 
 
 "Nowhere near done. Look at the crack."
 
-I could not have told him the truth in any case, because I did not know it. I had never got far enough to find out how long the glass ran for a person who was actually holding. I only knew how long it ran for a person who was not.
+I couldn't have told him the truth in any case, because I didn't know it. I had never got far enough to find out how long the glass ran for a person who was actually holding. I only knew how long it ran for a person who wasn't.
 
 The sack dipped. Fitch's whole body dipped with it. I saw his left hand slide a finger's breadth along the Stone and I thought, that's it, he's lifted it, but the palm stayed down, and the sack came up again. The Witness leaned forward on her stool with her pen above the page. Lucan, behind her, had stopped looking bored.
 
@@ -112,7 +112,7 @@ The last of the sand went down in a hush.
 
 That was the whole ceremony. No bell rang. The gallery gave a long ragged breath, and then Fitch's mother was on her feet, shouting something I won't repeat, and Fitch himself stood at the Stone with the sack still out in front of him and a look on his face I had never seen on it in fifteen years.
 
-I don't know how to describe the change. He did not glow. He did not rise off the ground, which I think half the gallery was waiting for. What happened was smaller and much more final. The arm that had been shaking went still, as a stone goes still when someone sets it in mortar, and the sack, which had been dragging at him like an anchor a moment before, hung from his fist as though it had stopped meaning anything. He turned it over. He lifted it with two fingers. He held it up to his face and looked at it as if it had said something rude about his mother.
+I don't know how to describe the change. He didn't glow. He didn't rise off the ground, which I think half the gallery was waiting for. What happened was smaller and much more final. The arm that had been shaking went still, as a stone goes still when someone sets it in mortar, and the sack, which had been dragging at him like an anchor a moment before, hung from his fist as though it had stopped meaning anything. He turned it over. He lifted it with two fingers. He held it up to his face and looked at it as if it had said something rude about his mother.
 
 "Oh," said Fitch. "Oh, that's nothing. That's a bag."
 
@@ -120,7 +120,7 @@ Lowell took the sack from him gently. Then he drew a small stone cuff from his c
 
 "Mr. Pennywhistle. By the rule, you put it on yourself."
 
-That is the rule. Nobody puts your Band on you. It is cut open so that it will spring over your wrist, and the hand it goes over has to be your own. I had watched forty people do it, over two springs. Fitch took it between his thumb and finger and pushed it over his knuckles, and it clicked shut round his wrist with a small flat sound, like a latch.
+That's the rule. Nobody puts your Band on you. It's cut open so that it will spring over your wrist, and the hand it goes over has to be your own. I had watched forty people do it, over two springs. Fitch took it between his thumb and finger and pushed it over his knuckles, and it clicked shut round his wrist with a small flat sound, like a latch.
 
 He was a Delver.
 
@@ -132,7 +132,7 @@ And underneath it, quite separate, a cold stone sat down in my stomach and staye
 
 Linnea had come up beside me at the rail. She didn't say anything. She slid her hand into the crook of my elbow, the way you take someone's arm on a bad stair, and left it there. I let her.
 
-Fitch came across the paving in a daze, holding up his wrist, and his mother reached him halfway and took him off the ground. Loam does not act on bodies. It does not need to. She is a large woman.
+Fitch came across the paving in a daze, holding up his wrist, and his mother reached him halfway and took him off the ground. Loam doesn't act on bodies. It doesn't need to. She is a large woman.
 
 "Did you see?" he said, over her shoulder, to me. "Em, did you see it?"
 
@@ -146,7 +146,7 @@ He looked at me then, over his mother's hat, and his face changed, because he ha
 
 Lowell had turned a page. The gallery had begun to settle, and the sand in the glass had been poured back to the top. The Witness blotted her book. I saw Lucan lean down and say something to her, and I saw the Witness not answer.
 
-"Thale, Emrys," Lowell read. He did not let his voice change, and I was grateful and sorry at once. "Third attempt."
+"Thale, Emrys," Lowell read. He didn't let his voice change, and I was grateful and sorry at once. "Third attempt."
 
 Two words. They went around the gallery the way a cold draft goes around a room. I felt every head turn.
 

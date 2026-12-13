@@ -14,7 +14,7 @@ I saw it from the end of the lane, a pale square against the dark wood, and I kn
 
 "Nineteen years," said Cindra, without turning. "Not once. Not when the Speaker's own steward tried to say I'd shorted him on lamp oil. Not when Fitch's mother swore I'd stolen her cabbage." She tore the paper down in one pull, and then, because she was Cindra, smoothed it out against her leg and folded it into her apron. "Hello, Linnea. Hello, Fitch. Go home."
 
-"Mistress Thale," said Fitch, "I only wanted to say that I think it is a very unfair inspection."
+"Mistress Thale," said Fitch, "I only wanted to say that I think it's a very unfair inspection."
 
 "Home."
 
@@ -28,7 +28,7 @@ Linnea lingered for the length of one step. She caught my sleeve and said, in a 
 
 "Em."
 
-"I went to see Ferrow," I said, and it all came out in a rush. The stair, the room, the book, the cat. The sixty-one carts. The license. I did not tell her about the curl of wood in my pocket, and I did not need to. She had held the knot to the lamp three nights ago, and her face had gone to stone.
+"I went to see Ferrow," I said, and it all came out in a rush. The stair, the room, the book, the cat. The sixty-one carts. The license. I didn't tell her about the curl of wood in my pocket, and I didn't need to. She had held the knot to the lamp three nights ago, and her face had gone to stone.
 
 When I finished, she stood there for a long time.
 
@@ -36,7 +36,7 @@ When I finished, she stood there for a long time.
 
 "I don't know what she was looking for."
 
-"No." Cindra picked up the cart handles, which she did when she did not know what to do with her hands, and set them down again. "Come in. Wash. Eat. Then we will talk, and you will not like it."
+"No." Cindra picked up the cart handles, which she did when she didn't know what to do with her hands, and set them down again. "Come in. Wash. Eat. Then we will talk, and you won't like it."
 
 We ate in the kitchen under the swinging lamp. Cindra put a plate of beans and onion in front of me and sat down across from it with nothing in front of her, and that was how I knew it was serious. Cindra Thale never skipped a meal. She had once eaten an entire pie during an earthquake.
 
@@ -60,19 +60,19 @@ We ate in the kitchen under the swinging lamp. Cindra put a plate of beans and o
 
 "A system," said Cindra, "is only a pile that has made up its mind."
 
-She did not say it with her usual heat, which was the first bad sign. She picked up the barrel drawing and turned it upside down, as if it might look better that way, and then she put it down again gently, the way you put down a thing you may need as evidence.
+She didn't say it with her usual heat, which was the first bad sign. She picked up the barrel drawing and turned it upside down, as if it might look better that way, and then she put it down again gently, the way you put down a thing you may need as evidence.
 
 "They will fine me for this," she said. "And then they will look at the tag, and the tag is what they want."
 
-The tag was a brass disc on a short chain, hung from the cart rail and stamped with the wheel of the Winding House. It was renewed every spring at the shaft gate by a clerk with a stamp pad. "It is the House's promise that I am who I say," said Cindra. "Take the tag, and I am a woman pushing a barrow. Fail the inspection, and they can take it before supper." I thought of three haulers in the lower town, carrying mud by hand, and I did not say so.
+The tag was a brass disc on a short chain, hung from the cart rail and stamped with the wheel of the Winding House. It was renewed every spring at the shaft gate by a clerk with a stamp pad. "It is the House's promise that I am who I say," said Cindra. "Take the tag, and I am a woman pushing a barrow. Fail the inspection, and they can take it before supper." I thought of three haulers in the lower town, carrying mud by hand, and I didn't say so.
 
 She flattened the pickled-egg recipe with the heel of her hand. "Nineteen years I have hauled on a good memory and a name for not cheating anyone, and nobody ever asked to see either. Now someone wants to read them."
 
 "Someone," I said. "You mean Ferrow."
 
-"I mean a man who sends a clerk with a hammer on the very afternoon he has you in his chair." She did not raise her voice. Cindra never did when she was truly angry. She lowered it, until the lamp seemed to lean in to hear. "He did not nail that paper to my cart because of me. He nailed it there so that you would walk home and see it."
+"I mean a man who sends a clerk with a hammer on the very afternoon he has you in his chair." She didn't raise her voice. Cindra never did when she was truly angry. She lowered it, until the lamp seemed to lean in to hear. "He did not nail that paper to my cart because of me. He nailed it there so that you would walk home and see it."
 
-I had worked that out on the lane. It is a different matter to hear it said aloud in your own kitchen.
+I had worked that out on the lane. It's a different matter to hear it said aloud in your own kitchen.
 
 "I'm sorry," I said.
 
@@ -86,7 +86,7 @@ Then we sorted. I made three heaps on the table: lamp oil, wool, and everything 
 
 "We will. I'll do it. I'm good at columns."
 
-I was not, especially. Linnea was. Cindra gave me a pencil and a bill turned over to its blank side, and I wrote OIL at the top in capital letters, because capitals look like confidence. She read over my shoulder.
+I wasn't, especially. Linnea was. Cindra gave me a pencil and a bill turned over to its blank side, and I wrote OIL at the top in capital letters, because capitals look like confidence. She read over my shoulder.
 
 "That is a four," she said. "That is a seven. And that is a small fish."
 
@@ -106,7 +106,7 @@ It was the first time she had ever told me that she knew I had lied to her, and 
 
 I took my hand out of my coat. I thought about how many people now held a piece of this, Linnea and Fitch, Anselm, Cindra with her eyes shut, Ferrow with his book open, and how not one of us held the same piece. It was like a dropped plate. Everyone had a corner, and nobody could say what the plate had looked like.
 
-She did not look at me again for a while. We sorted. In the second sack I found a chit in my father's slanting hand, twelve years old, the ink gone brown: six jars of lamp oil, paid. Cindra took it from me and read it twice, and folded it small, and put it into her apron with the paper from the cart. Neither of us said anything about that either. When she did look up, her face had come back, weather and all.
+She didn't look at me again for a while. We sorted. In the second sack I found a chit in my father's slanting hand, twelve years old, the ink gone brown: six jars of lamp oil, paid. Cindra took it from me and read it twice, and folded it small, and put it into her apron with the paper from the cart. Neither of us said anything about that either. When she did look up, her face had come back, weather and all.
 
 "Ferrow asked what your mother was looking for," she said. "I never told you what she did."
 
@@ -120,7 +120,7 @@ The lamp creaked on its hook. I heard it clearly, and my own heart under it.
 
 "Where she went. She measured the pillars. Every season, twelve years, with a cord and a notebook and a hat I would not have fed to a goat. She kept her work shut. A locked box, and a locked mouth. I never asked, because she never asked me about the carts, and that is how two women stay sisters." Her mouth twisted. "Once I asked, as a joke, whether the stones were getting any taller. She did not laugh. I did not ask again."
 
-I thought of the ridge in the storm, and the pillars leaning in the lightning like old men listening at a door. I did not say it. I had learned that day what a person can keep behind their teeth.
+I thought of the ridge in the storm, and the pillars leaning in the lightning like old men listening at a door. I didn't say it. I had learned that day what a person can keep behind their teeth.
 
 "Ferrow knows," I said.
 
@@ -128,7 +128,7 @@ I thought of the ridge in the storm, and the pillars leaning in the lightning li
 
 "Is it a secret? Did she leave one?"
 
-Cindra did not answer. She stood up, and went into the back room again, and I heard the lid of the chest under her bed lift and fall, the chest where my father's brown coat lived. She was gone a good while. When she came back, she had a cord coiled in both hands, carefully, the way you carry a sleeping animal.
+Cindra didn't answer. She stood up, and went into the back room again, and I heard the lid of the chest under her bed lift and fall, the chest where my father's brown coat lived. She was gone a good while. When she came back, she had a cord coiled in both hands, carefully, the way you carry a sleeping animal.
 
 It was a surveyor's cord, waxed and dark, as long as a rope for six men, coiled in a loop no bigger than a loaf. Every hand's breadth along it was a knot, and from every knot hung a small brass tag on a thread, of the sort that you stamp with a number to say what a length measured.
 
@@ -138,8 +138,8 @@ I took it. It was warm from the chest, and lighter than it looked. I ran it thro
 
 They were blank. Every one of them. Not scratched out, not worn smooth: never written on. A cord made for measuring, and not one measurement on it from end to end.
 
-"That is what has bothered me," said Cindra. "A surveyor who leaves her cord with nothing to tell."
+"That's what has bothered me," said Cindra. "A surveyor who leaves her cord with nothing to tell."
 
 "Under your sleeve," she added, when I began to wind it round my wrist. "Where it cannot be seen, and cannot be asked about. A man like Ferrow would read a blank cord twice, looking for what was written."
 
-So I pushed it up my arm, under the cuff, where it lay against my skin and fitted as if it had been measured for me. It was the first thing of my mother's I had held in ten years, and I did not yet know whether it was a gift or a question.
+So I pushed it up my arm, under the cuff, where it lay against my skin and fitted as if it had been measured for me. It was the first thing of my mother's I had held in ten years, and I didn't yet know whether it was a gift or a question.

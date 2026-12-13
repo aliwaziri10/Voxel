@@ -38,7 +38,7 @@ Nobody said anything. I felt the cold in my stomach turn over, once, as it does 
 
 A muscle moved at the corner of Ferrow's mouth. It might have been amusement. "The Speaker will receive you," he said to me. "In the Office, in private, on any day of your choosing within the next three. She will answer any question you care to put to her, about the Well, about the closure, about your mother, so far as she is able. She has known you a good while, Master Thale. She has known your mother longer. She has said that she would rather you heard it from her than from the walls."
 
-The room was very still. I heard the water running in the pump outside, a thick steady sound, and I heard a goat.
+The room was still. I heard the water running in the pump outside, a thick steady sound, and I heard a goat.
 
 "In return," said Ferrow, "you will be her guest. You will stay at the Office, in comfort, for the length of the closure, which will not be long. The order against your friends will be withdrawn. The walls will be lowered, in the order in which they were raised. The third rank will go home to their mothers and their beds. The House will have its gates back, and its cage, and its barley, and you will have my word that nobody in it will be asked to go anywhere at all."
 
@@ -48,13 +48,13 @@ The room was very still. I heard the water running in the pump outside, a thick 
 
 "I am sure that he is."
 
-"He has found a door in the Under Street. It was open." He said it as another man might remark on the weather. "It has been shut again. I should add that it would not open a second time for any key, and that the ravine beyond it has been walked, and that nobody has been found in it." He let that lie for a moment. Then he drew off one glove, finger by finger, and laid it on the table, and I saw his bare hand for the first time. It was very white, and quite steady. "There is a goatherd's hut at the foot of the Crown. Nobody has lived in it in thirty years. I am told that there has been smoke from its chimney for two days."
+"He has found a door in the Under Street. It was open." He said it as another man might remark on the weather. "It has been shut again. I should add that it would not open a second time for any key, and that the ravine beyond it has been walked, and that nobody has been found in it." He let that lie for a moment. Then he drew off one glove, finger by finger, and laid it on the table, and I saw his bare hand for the first time. It was white, and quite steady. "There is a goatherd's hut at the foot of the Crown. Nobody has lived in it in thirty years. I am told that there has been smoke from its chimney for two days."
 
-I don't remember standing up. I remember that my chair went over behind me. I remember Linnea's pole coming down across my wrists, hard, flat, as it would across a dog's, and her voice very low in my ear. "Sit. Down."
+I don't remember standing up. I remember that my chair went over behind me. I remember Linnea's pole coming down across my wrists, hard, flat, as it would across a dog's, and her voice low in my ear. "Sit. Down."
 
 "It is only smoke," said Ferrow, kindly. "A man may light a fire for any reason."
 
-I sat. It took everything I had. I could feel the lightness in my knees and in my ears, and I put my weight on the bench as one puts a stone on a paper in the wind, and Sorrel, who was standing behind me at the wall, said very quietly, in her flat voice, "Barley was three coppers." I breathed out. I breathed out longer than that.
+I sat. It took everything I had. I could feel the lightness in my knees and in my ears, and I put my weight on the bench as one puts a stone on a paper in the wind, and Sorrel, who was standing behind me at the wall, said quietly, in her flat voice, "Barley was three coppers." I breathed out. I breathed out longer than that.
 
 "I think the House will need to consider it," said Linnea.
 
@@ -96,7 +96,7 @@ I won't forget that. I have tried to find a way to say what it was, a hundred an
 
 "You are detained," said Dross. "You are counted in. You may." He cleared his throat. Then, with enormous reluctance, as one removes a boot in company, he put up his own hand. "That is a hundred and five," he said. "I shall have to write that I was overruled by my own count."
 
-"A vote is not a plan," said Linnea, very quietly, at my elbow.
+"A vote is not a plan," said Linnea, quietly, at my elbow.
 
 "No," I said. "But I'm glad of it."
 
@@ -116,4 +116,4 @@ I couldn't speak. The wind moved the washing, and the long grey light lay on the
 
 "I will tell you the rest," said Anselm. "I will, lad. I give you my word. But not tonight, and not here, and not till I have found the way to say it." He took up the broom. "Go and eat. She would say so."
 
-I went. Behind me, very faint, I heard the dry whisper of straw on stone begin again, and in the yard beyond the wash house a small voice began to sing, and I knew it was one of the children, and that she didn't know what she was singing, and that she was singing it to the wall.
+I went. Behind me, faint, I heard the dry whisper of straw on stone begin again, and in the yard beyond the wash house a small voice began to sing, and I knew it was one of the children, and that she didn't know what she was singing, and that she was singing it to the wall.

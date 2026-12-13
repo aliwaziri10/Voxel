@@ -2,7 +2,7 @@
 
 The lantern reached the stile as Anselm sat down.
 
-We all saw it. It came up the goat path very slowly, swinging a little, in the hand of a man who was in no hurry whatever, and it stopped on the far side of the wall at exactly the place where Ferrow had stopped, a hand's width short of the bottom stone. The light came up under a broad, tired, shut face, and an apple.
+We all saw it. It came up the goat path slowly, swinging a little, in the hand of a man who was in no hurry whatever, and it stopped on the far side of the wall at exactly the place where Ferrow had stopped, a hand's width short of the bottom stone. The light came up under a broad, tired, shut face, and an apple.
 
 "I am to ask whether anyone is hurt," said Brindle.
 
@@ -48,7 +48,7 @@ Anselm said nothing.
 
 "Thirty years ago," said Linnea. "If she was twenty-eight, she would be fifty-eight." She wrote it down. Nobody moved. "That is only a sum."
 
-"It is a sum," said Anselm, in a voice that had gone very quiet. "I will not say that it is wrong."
+"It is a sum," said Anselm, in a voice that had gone quiet. "I will not say that it is wrong."
 
 I looked at the fire. I thought of the voice behind the door, dry and patient, and the word she had said, count me. I had a cold feeling at the back of my neck, as though a hand had set a cup of water on it. Cindra turned on her door.
 
@@ -66,7 +66,7 @@ He went on. He didn't look at her, and I saw his shoulders drop by the width of 
 
 "I went." He drew a breath. "I felt it at the third step. You have felt it. The Gift goes out of you like water out of a bath, and you stand there, a man, an ordinary man, with no more in you than a baker. I laughed. I thought it was a wonderful joke. I had been a Delver for twenty years, and I did not know what I was without the stone."
 
-"What could you do?" said Fitch. He asked it very softly, as a boy asks about a dead brother. "Before."
+"What could you do?" said Fitch. He asked it softly, as a boy asks about a dead brother. "Before."
 
 "Flowing," said Anselm. "A Basalt hand makes stone move like water. I could pour a wall across a gate in the time it takes to boil an egg. I once turned a cliff face into porridge for a bet. I won, and I never told the Office, and it was the best afternoon of my life." He looked at his palms. "I do not miss the power. I miss the afternoon."
 

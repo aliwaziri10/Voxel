@@ -52,7 +52,7 @@ I had thought I would be afraid. I was, a little, in the way that one is afraid 
 
 "Can you see?" Linnea called. Her voice was thin and clear. "Thale. What is there?"
 
-I turned over in the air, very slowly, like a leaf on a pond. And I looked at Highmarch.
+I turned over in the air, slowly, like a leaf on a pond. And I looked at Highmarch.
 
 I had never seen it. I had lived in it for sixteen years, and I had never once seen it whole. It lay under me like a bowl set on a table, the Terraces rising one above another in rings of grey roofs, the Winding House squat and black at the shaft gate, the Hall at the top with the cistern shining on its roof like a flat grey coin. And at the middle of it, round and black and wider than any lake, with the sun lying along its rim, was the Well.
 
@@ -120,7 +120,7 @@ It went.
 
 The weight came back all at once, like a hand pressing down a lid. I felt it in my knees and then in my whole body, a great cold clap of it, and the stones in my belt were suddenly stones. The air let go of me. I fell.
 
-I fell forty paces with the rope paying out behind me, and the city came up at me like a table, and I heard Dross, a very long way above, say in a high squeak, "That is forty!" and then the rope came taut.
+I fell forty paces with the rope paying out behind me, and the city came up at me like a table, and I heard Dross, a long way above, say in a high squeak, "That is forty!" and then the rope came taut.
 
 It took me by the waist and flung me round. I swung in a great flat arc across the front of the gatehouse and struck the wall of it with both heels, and the breath went out of me with a bark, and I hung there against the stone, turning, with my teeth clacking and the whole sky going round.
 
@@ -138,7 +138,7 @@ Down in the lane I could hear the hum begin again, rising out of the stone like 
 
 "Linnea," I said. "The wall is soft in the Breath."
 
-"I heard you." She had picked up her pen in the heel of her hand and was writing, with her teeth set, on the clean page. She had written the word ROAD at the top and underlined it, and below it a little map, and she was drawing it very fast. "A soft wall pushed in an hour goes farther than a hard wall in a month. And then, when the Breath is over, it sets." She stopped. "He does not need the bar to fail. He does not need the bar at all. He needs a Breath, and a push, and a road."
+"I heard you." She had picked up her pen in the heel of her hand and was writing, with her teeth set, on the clean page. She had written the word ROAD at the top and underlined it, and below it a little map, and she was drawing it fast. "A soft wall pushed in an hour goes farther than a hard wall in a month. And then, when the Breath is over, it sets." She stopped. "He does not need the bar to fail. He does not need the bar at all. He needs a Breath, and a push, and a road."
 
 "Plaster," said Fitch, in a hollow voice. "He is going to plaster us in."
 

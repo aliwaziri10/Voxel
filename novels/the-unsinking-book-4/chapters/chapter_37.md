@@ -14,11 +14,11 @@ Dross reached the landing first. He had lost his coat and his hat, and he stood 
 
 "I shall see what can be done."
 
-Then they were all in the room, and I wasn't able to speak. Lowell came through the crowd in another man's coat, a good deal too wide, with the brass goose held against his chest like a baby. Vey was behind him with ten ink-black fingers spread to protect the Book, which he had carried out of the House on his back, and he gave me one look and said nothing, and sat down on the floor and put his head on his knees. The girl with the plait came in under somebody's arm and made straight for the drum, and began to climb it. The Slate boy came in last, with the goose's feather still in his hair, and stood by the door and looked at the Speaker in plain terror, and then at me. I nodded to him. I don't know why. He nodded back, very small, as a person does who has been told a secret.
+Then they were all in the room, and I wasn't able to speak. Lowell came through the crowd in another man's coat, a good deal too wide, with the brass goose held against his chest like a baby. Vey was behind him with ten ink-black fingers spread to protect the Book, which he had carried out of the House on his back, and he gave me one look and said nothing, and sat down on the floor and put his head on his knees. The girl with the plait came in under somebody's arm and made straight for the drum, and began to climb it. The Slate boy came in last, with the goose's feather still in his hair, and stood by the door and looked at the Speaker in plain terror, and then at me. I nodded to him. I don't know why. He nodded back, small, as a person does who has been told a secret.
 
 Fitch came up the stair last of all, carrying a Warden's hat.
 
-He had a black eye. He had a split lip. He had a bruise coming up along one whole side of his jaw in the shape of a very large boot, and he was holding the hat in front of him in both hands, and when he saw my aunt in the poor chair, he made a sound that I had never heard him make, and I don't think that he had ever heard it either.
+He had a black eye. He had a split lip. He had a bruise coming up along one whole side of his jaw in the shape of a large boot, and he was holding the hat in front of him in both hands, and when he saw my aunt in the poor chair, he made a sound that I had never heard him make, and I don't think that he had ever heard it either.
 
 "Cindra," said Fitch.
 
@@ -36,7 +36,7 @@ He crossed the floor and knelt down by her chair, and put his head into her lap 
 
 "No," said Anselm. "I have not."
 
-A surgeon came. It was a different one, a young man with a leather bag, who took one look at Anselm's hands and sent for goose fat. The eight Wardens were carried out on doors, one after another, still alive and quite unable to speak, and the last of them, as he went by, lifted his head a little and looked at me. I don't know what I had expected. It wasn't a thing that I could read. It might have been gratitude. It might have been the look of a man who has been very frightened for a long time and isn't yet sure that it's over.
+A surgeon came. It was a different one, a young man with a leather bag, who took one look at Anselm's hands and sent for goose fat. The eight Wardens were carried out on doors, one after another, still alive and quite unable to speak, and the last of them, as he went by, lifted his head a little and looked at me. I don't know what I had expected. It wasn't a thing that I could read. It might have been gratitude. It might have been the look of a man who has been frightened for a long time and isn't yet sure that it's over.
 
 By then Linnea had come down from the roof.
 
@@ -66,7 +66,7 @@ Linnea put down her pencil.
 
 "Miss Drummond?"
 
-"I should like to hear the next four words again," said Linnea. "I should like to hear them said by you."
+"I should like to hear the next five words again," said Linnea. "I should like to hear them said by you."
 
 "I beg your pardon," said the Speaker, and a faint color came up under the grey of her skin. "I mean that it shall be supplied. Whether or not the Office is able. Whether the door sticks, or a Slate hand loses his grip, or the Hall's own cellars run out. If the Office has not got it, I shall buy it myself, from my own pocket, in the market." She was looking at Ferrow, though she was speaking to Linnea. "I am sorry for that paper. It was clever, and I should not have allowed it."
 
@@ -88,7 +88,7 @@ There were four more terms. Anselm Brannoch was to hold his post at the Winding 
 
 "I do not doubt it," said the Speaker.
 
-I thought about it. I think that I thought about it for a long time, though it can't have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that very hour, and put its two hands on the iron ring.
+I thought about it. I think that I thought about it for a long time, though it can't have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that hour, and put its two hands on the iron ring.
 
 Then I looked at the cord on my arm. I had let go of a stone eleven years heavy that morning, and I found that without it I was able to think, and what I thought was that my mother had knocked, and waited eleven years for somebody to knock back, and that one more month wouldn't make her any lonelier than I had made her already.
 
@@ -100,7 +100,7 @@ We went out through the Hall at noon with the whole of the House behind us. I ha
 
 Cindra went down the steps on her door, carried by four Wardens, with Fitch walking at the head of it with his hand on the edge as though he were bringing home a prize cheese. She told the Wardens to mind the step. She told them it was very much lower than it looked. They minded it.
 
-At the foot of the Upper Street, by the shaft gate, stood a very large man in a grey coat with an apple in his hand.
+At the foot of the Upper Street, by the shaft gate, stood a large man in a grey coat with an apple in his hand.
 
 "Very interesting boy," said Brindle.
 
@@ -124,7 +124,7 @@ Linnea was at my elbow. She had been there the whole time, I think. She held her
 
 I waited.
 
-"Column three. What he did." Her voice was very level. "One. He let go of my hand so that we lived, and I wrote that I did not forgive it. Two. He went down after an old man with no Gift and his coat done up wrong, and did not ask anyone's leave. Three. He shut the cold on a floor, because the woman who had locked him up asked him to, and because it was right."
+"Column three. What he did." Her voice was level. "One. He let go of my hand so that we lived, and I wrote that I did not forgive it. Two. He went down after an old man with no Gift and his coat done up wrong, and did not ask anyone's leave. Three. He shut the cold on a floor, because the woman who had locked him up asked him to, and because it was right."
 
 "Linnea."
 

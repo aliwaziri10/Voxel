@@ -1,6 +1,6 @@
 # Chapter 10: The Second Book
 
-The clerk who came for me in the yard did not speak first. He took hold of my collar, the way you take hold of a rope that might slip, and said that Master Ferrow wished to see me, now, and that I was not to bring my friends.
+The clerk who came for me in the yard didn't speak first. He took hold of my collar, the way you take hold of a rope that might slip, and said that Master Ferrow wished to see me, now, and that I wasn't to bring my friends.
 
 "I wasn't going to," I said.
 
@@ -8,7 +8,7 @@ The clerk who came for me in the yard did not speak first. He took hold of my co
 
 "Fitch might."
 
-Behind me Fitch had stopped chewing. He stood with a bun halfway to his mouth and the face of a large dog who has just been told the walk is cancelled. Linnea put a hand flat on his arm. She did not look at the clerk. She looked at me, and said, so quietly that only I could hear it, "Count your answers before you give them."
+Behind me Fitch had stopped chewing. He stood with a bun halfway to his mouth and the face of a large dog who has just been told the walk is cancelled. Linnea put a hand flat on his arm. She didn't look at the clerk. She looked at me, and said, so quietly that only I could hear it, "Count your answers before you give them."
 
 It was the fifteenth day of spring. I had been auditing for twelve days. In that time I had dropped a sack, been laughed at, sewn a belt, been weighed like a prize sheep and watched two crimes go over the edge, and as I followed the clerk's grey back toward the tower door I had the feeling that the bill had come.
 
@@ -26,11 +26,11 @@ He had two Clay students with him, a boy and a girl in matching grey coats, and 
 
 "Master Valcourt, the stair," said the clerk, in the voice of a man who has been rude to better people, and Lucan stood aside. His two friends looked at me with the interest people show in a cart that has just lost a wheel. Then they were gone, and I heard Lucan's boots going on down, and then I heard them stop.
 
-I did not turn round. I climbed. At the top the clerk knocked twice, pushed me through the door, and shut it behind me.
+I didn't turn round. I climbed. At the top the clerk knocked twice, pushed me through the door, and shut it behind me.
 
 It was a narrow room, and tidy in the way a trap is tidy. A desk with nothing on it but a lamp and a small grey book. A single chair for visitors, set too far from the desk. A window looking down on the yard, where the afternoon drill was going on without me, tiny and bright, with Fitch standing among the Loam candidates like a barn among cottages. Anselm was down there too. He was sweeping the paving outside the grounds shed in long, slow strokes. As I watched he stopped, and leaned on the broom, and looked up at the tower window for as long as it takes to draw one breath. Then he went on sweeping.
 
-Idris Lowell sat on a stool by the window with his hands on his knees. He did not look at me. He looked, hard, at the floor.
+Idris Lowell sat on a stool by the window with his hands on his knees. He didn't look at me. He looked, hard, at the floor.
 
 Ferrow sat behind the desk, sharpening a penknife.
 
@@ -56,9 +56,9 @@ He read in a pleasant, level voice, the way a man reads out a laundry list.
 
 I kept my hands where they were.
 
-"The fifth. Before light. The grounds shed. Eight river stones, a needle, and an old man with opinions about both. The belt is under your coat now, and it clinks when you climb." He did not look at my waist. He did not need to. "The ninth. The weigh-house. The keeper was paid in blue dye, which I admire. It is the first honest bribe I have heard of this year. An hour on the cart scale. A girl with a ledger and a large boy with another. I should like to know why a boy is weighed so many times in one day."
+"The fifth. Before light. The grounds shed. Eight river stones, a needle, and an old man with opinions about both. The belt is under your coat now, and it clinks when you climb." He didn't look at my waist. He didn't need to. "The ninth. The weigh-house. The keeper was paid in blue dye, which I admire. It is the first honest bribe I have heard of this year. An hour on the cart scale. A girl with a ledger and a large boy with another. I should like to know why a boy is weighed so many times in one day."
 
-A cold finger slid down my back. If he knew about the leak, I was finished, and so was everything else. But he had said weighed, and not why. He had said it the way a man pushes on a door when he is not sure it is the right one.
+A cold finger slid down my back. If he knew about the leak, I was finished, and so was everything else. But he had said weighed, and not why. He had said it the way a man pushes on a door when he isn't sure it's the right one.
 
 "Linnea likes numbers," I said. It was true. It was also all I meant to say. "You could ask her. Bring a chair."
 
@@ -68,11 +68,11 @@ The room got smaller.
 
 "The lip road, beyond the third lamp, in the dark. Into the watchman's hut and out of it again. One copper, left on a stool beside a very fat cat." He tilted his head. "I do not often meet honesty in a boy who is breaking a rule. It makes me curious."
 
-I looked at that for a long moment. The hut had been empty. The watchman had never looked at me. Somebody had told him all the same, or told Ferrow, and I put that away to count later, with the lamps, the posts and a thousand other things I could not afford to think about in a chair.
+I looked at that for a long moment. The hut had been empty. The watchman had never looked at me. Somebody had told him all the same, or told Ferrow, and I put that away to count later, with the lamps, the posts and a thousand other things I couldn't afford to think about in a chair.
 
 "The rule stands on the ninth page of the House Book," said Ferrow, "which Master Lowell keeps, and which Master Lowell, I notice, is not reading at present." By the window the headmaster's knees seemed to grow more interesting. "No auditor shall be abroad on the lip road after lamp-lighting, beyond the lamps. One broken rule ends an audit, and the retake with it. Your headmaster said so himself, in front of me, on the third day of spring. I have it here in my own hand."
 
-"I fetched a wheel pin for my aunt," I said. "She was holding a loaded cart over the edge. That is the whole of what I will say about the third lamp."
+"I fetched a wheel pin for my aunt," I said. "She was holding a loaded cart over the edge. That's the whole of what I will say about the third lamp."
 
 It was true, in the way a bucket is true when it has a hole in it. I felt the hole, and so, I think, did he.
 
@@ -82,7 +82,7 @@ It was true, in the way a bucket is true when it has a hole in it. I felt the ho
 
 "So I see."
 
-A board creaked on the landing outside. It was a small sound, and a guilty one, the sound of a boy trying to be a piece of furniture. Ferrow did not turn his head.
+A board creaked on the landing outside. It was a small sound, and a guilty one, the sound of a boy trying to be a piece of furniture. Ferrow didn't turn his head.
 
 "Master Valcourt," he said, in exactly the voice he had used before, and not one note louder. "The fortieth stair has the best acoustics in the tower. This one is merely drafty. Do go down."
 
@@ -98,11 +98,11 @@ Today. He let the word lie on the desk between us like another knife.
 
 "Idris, you will have your turn." He said it pleasantly. "Brannoch is an old man and I am fond of him. I should like to hear what he says to you before light. What he shows you. Whom he looks at in the yard. And what he does not say, which in his case is most of it. Master Lowell need never know, and Brannoch certainly would not." The blade went along the stone. "A word, now and then. Nothing a boy could be ashamed of."
 
-I understood then why he had put me in the chair that was too far from the desk. It was not to frighten me. It was to make me choose, in the middle of the floor, with nothing to hold.
+I understood then why he had put me in the chair that was too far from the desk. It wasn't to frighten me. It was to make me choose, in the middle of the floor, with nothing to hold.
 
 I was frightened anyway. My mouth had gone dry and my knees had stopped answering to me. But under the fear, the oldest thing I own turned up, which is stubbornness. I have never had much else in quantity.
 
-I counted. There were three answers in the room. The first was yes, which was a lie, and a lie told to a man who keeps a book is a lie with a date on it. The second was a flat no, which was the truth and a short road to the gate. The third was harder to find, and I had to look for it the way I looked for posts: the nearest thing that would not move.
+I counted. There were three answers in the room. The first was yes, which was a lie, and a lie told to a man who keeps a book is a lie with a date on it. The second was a flat no, which was the truth and a short road to the gate. The third was harder to find, and I had to look for it the way I looked for posts: the nearest thing that wouldn't move.
 
 "I can tell you what he teaches me," I said. "Now, in front of the headmaster, if you like."
 
@@ -124,30 +124,30 @@ And Ferrow laughed. It was a small dry sound, like paper tearing along a ruler, 
 
 "Drummond," he said. "Of course." The laugh went out of his face as if it had been wiped. "There are sixty-one licensed carts on the lip road, Master Thale. I have always thought that an untidy number. Sixty is a number a man can hold in his head."
 
-I did not move. I did not trust anything that moved.
+I didn't move. I didn't trust anything that moved.
 
 "Your aunt's license," said Ferrow, "has not been inspected in nineteen years. I am told it is a model of order."
 
 "She keeps it all in her head," I said, and heard it leave my mouth, and would have given a year of my life to catch it.
 
-Ferrow wrote one short line in the small grey book. It did not take him long.
+Ferrow wrote one short line in the small grey book. It didn't take him long.
 
 "Master Thale may go," said Lowell.
 
-He had stood up. I had not heard him do it. He was a tall, stooped, tired man of fifty with ink on his cuff, and he stood between the desk and my chair, not close enough to be a wall, and not far enough to be a bystander.
+He had stood up. I hadn't heard him do it. He was a tall, stooped, tired man of fifty with ink on his cuff, and he stood between the desk and my chair, not close enough to be a wall, and not far enough to be a bystander.
 
 "The boy's name stands in my book, Henrik, under a rule I wrote with my own hand. He remains enrolled. I will see him to the stair."
 
 "Of course," said Ferrow. "You always do."
 
-I think it was the nearest Lowell had ever come to a fight, and it cost him. His hand shook on the door. But he opened it, and I got up. My legs did what they were told, which I took as a kindness from them. At the threshold I looked back, because I could not help it. Ferrow had picked up the knife again. The stone sang under it, one clear note, and the light from the window ran down the blade like water.
+I think it was the nearest Lowell had ever come to a fight, and it cost him. His hand shook on the door. But he opened it, and I got up. My legs did what they were told, which I took as a kindness from them. At the threshold I looked back, because I couldn't help it. Ferrow had picked up the knife again. The stone sang under it, one clear note, and the light from the window ran down the blade like water.
 
 "Master Thale," he said.
 
 I stopped.
 
-"One thing more. I ask it only out of interest." He did not look up. "What was your mother looking for on the ridge?"
+"One thing more. I ask it only out of interest." He didn't look up. "What was your mother looking for on the ridge?"
 
-I opened my mouth to say that I did not know.
+I opened my mouth to say that I didn't know.
 
 It was the truest thing I had said all afternoon, and it was the first time I understood how much it frightened me. Because he had asked it gently, the way a man asks the time when he is quite sure you are wearing a watch.

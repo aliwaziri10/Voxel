@@ -2,7 +2,7 @@
 
 "Jump," said Anselm. "Or do not, and we will go in to breakfast, and you can explain to the Third Terrace that you were not in the mood."
 
-I stood on the very edge of the lip road with my toes over. It was the seventh day of spring, and it was hardly light. Below my boots there was a long slope of nothing, then the green curtain of the vines hanging from the rim, then more nothing for as far as anyone had ever measured, which was not very far. The air came up out of it into my face, steady and warm. Anselm sat behind me on an upturned barrow with his broom across his knees. He had chosen the hour with care. He wanted witnesses, he said, of nobody.
+I stood on the very edge of the lip road with my toes over. It was the seventh day of spring, and it was hardly light. Below my boots there was a long slope of nothing, then the green curtain of the vines hanging from the rim, then more nothing for as far as anyone had ever measured, which wasn't very far. The air came up out of it into my face, steady and warm. Anselm sat behind me on an upturned barrow with his broom across his knees. He had chosen the hour with care. He wanted witnesses, he said, of nobody.
 
 "The air is good," he said. "Feel it. Then go."
 
@@ -14,9 +14,9 @@ For the length of a long breath it was the best thing in the world. The air fill
 
 Then the gust hit me from the side.
 
-It was not under me, where I was ready for it. It came flat along the wall and caught the open coat like a hand catching a plate, and I went over. Sky, vines, wall, sky. I could not find up. I tried to make an updraft and made it sideways. The wall came at me very large, and I had time to think that Cindra would be extremely angry, and I dropped fifteen feet into the vine curtain and it caught me.
+It wasn't under me, where I was ready for it. It came flat along the wall and caught the open coat like a hand catching a plate, and I went over. Sky, vines, wall, sky. I couldn't find up. I tried to make an updraft and made it sideways. The wall came at me very large, and I had time to think that Cindra would be extremely angry, and I dropped fifteen feet into the vine curtain and it caught me.
 
-I got my arms through it. The old stems creaked. Leaves went on falling past me into the grey for a long time afterwards. When I dared to look, I found that I was not hanging at all. I was lying an inch above the leaves with the vine knotted in my fists, and my legs were drifting up behind me like washing.
+I got my arms through it. The old stems creaked. Leaves went on falling past me into the grey for a long time afterwards. When I dared to look, I found that I wasn't hanging at all. I was lying an inch above the leaves with the vine knotted in my fists, and my legs were drifting up behind me like washing.
 
 "Did that hurt?" said a voice by my ear.
 
@@ -30,7 +30,7 @@ Sorrel came down the vine hand over hand, as easy as a rat on a rope. She hooked
 
 "You go up. You are nearly doing it."
 
-This was true, and it was the difficulty. If I let go with both hands I would rise, and I did not know how far. I had a Float behind me, from the autumn, and I did not wish to repeat it without a cart to be tied to.
+This was true, and it was the difficulty. If I let go with both hands I would rise, and I didn't know how far. I had a Float behind me, from the autumn, and I didn't wish to repeat it without a cart to be tied to.
 
 "Is he dead?" called Anselm, from above, in no great agitation.
 
@@ -54,7 +54,7 @@ I worked it out while the vine swayed. A bad night's Thinning that would have be
 
 "And the aching?"
 
-"Three days there, and your body will give out as a Crush gives out. You will not be able to lift a spoon. It does not matter how clever you have been. It does not matter who needs you." He was not smiling now. His face had gone red from hanging, but he did not draw back. "Do not be there on the fourth day."
+"Three days there, and your body will give out as a Crush gives out. You will not be able to lift a spoon. It does not matter how clever you have been. It does not matter who needs you." He wasn't smiling now. His face had gone red from hanging, but he didn't draw back. "Do not be there on the fourth day."
 
 "What if we are not finished?"
 
@@ -70,7 +70,7 @@ The line was quiet for a time. A long way off a cart wheel squealed on the lip r
 
 "I will not go below the Fourth," said Anselm. "I have not for a long while, and I will not begin. I shall be at the shaft gate on the day you come up. If I am not there, then I am nowhere, and you may have the broom."
 
-I did not ask what lay below the Fourth that a man who could make stone run like gravy would not go back to. There is a way he has of shutting a subject. He does not slam it. He simply is not there on the other side of it, and you find that you are talking to a broom.
+I didn't ask what lay below the Fourth that a man who could make stone run like gravy wouldn't go back to. There's a way he has of shutting a subject. He doesn't slam it. He simply isn't there on the other side of it, and you find that you are talking to a broom.
 
 So I hung, and waited for the cold to ebb, and Sorrel hung with me. She was in no hurry. She had a piece of crust in her coat and she worked at it with her side teeth. The light came down the wall to us a yard at a time. Below, the grey lay flat, and no bird crossed it, as no bird ever did.
 
@@ -96,7 +96,7 @@ I laughed, and the laugh shook the vine, and a stem gave way above us with a dry
 
 The climb was long. The stems tore at my palms, and twice the line took all of me while my feet hunted for a hold. Sorrel went ahead and told me where they were, in the fewest possible words. At the top she lay on her stomach and gave me her hand, which was no use whatever, and I took it. I rolled onto the road and lay there with my cheek on the cold stone. My two river stones sat in their row where I had left them. I fed them back onto the belt.
 
-Anselm had not stirred from the barrow. He looked me over, from my torn palms to my bootlaces, and then he looked at the drop.
+Anselm hadn't stirred from the barrow. He looked me over, from my torn palms to my bootlaces, and then he looked at the drop.
 
 "Again," he said.
 
@@ -104,9 +104,9 @@ Anselm had not stirred from the barrow. He looked me over, from my torn palms to
 
 "So you have. If you walk home now, the next time you stand there you will be standing on a fall. Stand there now and it is only a lip." He tied the free end of the line to my belt behind and gave the barrow shaft two turns. "Again. Take the same two stones off."
 
-My legs did not care for the idea. I made them walk to the edge, and there they stopped. It had not troubled me the first time. Now I could not look at the grey without feeling how long it was. My father went into it. I was three, and I do not remember him, only that Cindra will not stand at a cage gate when the wheel is turning. I had supposed that the more I could do in the air, the less that depth would matter to me. It was not working out so. The better I flew, the more of it I saw.
+My legs didn't care for the idea. I made them walk to the edge, and there they stopped. It hadn't troubled me the first time. Now I couldn't look at the grey without feeling how long it was. My father went into it. I was three, and I don't remember him, only that Cindra won't stand at a cage gate when the wheel is turning. I had supposed that the more I could do in the air, the less that depth would matter to me. It wasn't working out so. The better I flew, the more of it I saw.
 
-Sorrel came to stand beside me. She did not ask what was wrong. She opened her mouth to the wind and shut her eyes.
+Sorrel came to stand beside me. She didn't ask what was wrong. She opened her mouth to the wind and shut her eyes.
 
 "Not yet," she said.
 
@@ -118,19 +118,19 @@ I waited. A moment later it arrived, slapping the vines over one after another, 
 
 "Now," said Sorrel.
 
-I went. The air took me cleanly and I did not ask too much of it. I slid out, banked once, slowly, and came round. She stood on the edge with her coat flapping, and I heard her voice, thin and enormous. "Little one coming! Left!" I leaned. It nudged my ribs and passed under. "Another! Stay low!" I stayed low. It was like walking in the dark with a hand at my elbow. I had spent all winter guessing at the wall, and here was a person who did not need to guess.
+I went. The air took me cleanly and I didn't ask too much of it. I slid out, banked once, slowly, and came round. She stood on the edge with her coat flapping, and I heard her voice, thin and enormous. "Little one coming! Left!" I leaned. It nudged my ribs and passed under. "Another! Stay low!" I stayed low. It was like walking in the dark with a hand at my elbow. I had spent all winter guessing at the wall, and here was a person who didn't need to guess.
 
-I flew the length of the bean rows and back. The cold had got as far as my elbows when I swung in over the lip, tucked up my feet and landed on the road. I ran three steps and did not fall down. It was the best landing I had ever made. Anselm, who had watched every foot of it, examined his broom.
+I flew the length of the bean rows and back. The cold had got as far as my elbows when I swung in over the lip, tucked up my feet and landed on the road. I ran three steps and didn't fall down. It was the best landing I had ever made. Anselm, who had watched every foot of it, examined his broom.
 
 "Adequate," he said.
 
 Sorrel waited until he was looking elsewhere, and held up two fingers to me, and then, after thought, a third. I gathered that I had risen in her opinion by one finger.
 
-I sat to fit the stones back, and he leaned over to take the knot off my belt. "You were better the second time because you were not showing me anything," he said, low. "At the Third there will be no open wall under you for much of the day. There will be rock on three sides, and Lift will be a poor thin thing, and you will want to try harder. Do not. Ask what else you have." He glanced across at Sorrel, who was eating a bean flower. "You have more than you did."
+I sat to fit the stones back, and he leaned over to take the knot off my belt. "You were better the second time because you weren't showing me anything," he said, low. "At the Third there will be no open wall under you for much of the day. There will be rock on three sides, and Lift will be a poor thin thing, and you will want to try harder. Don't. Ask what else you have." He glanced across at Sorrel, who was eating a bean flower. "You have more than you did."
 
 Then he was wheeling the barrow round.
 
-"That first one was a gust off the wall," he said. "They come at this hour. You were watching under you, and it came from beside. That is all that was." He nodded to Sorrel. "And you did not call it, miss."
+"That first one was a gust off the wall," he said. "They come at this hour. You were watching under you, and it came from beside. That's all that was." He nodded to Sorrel. "And you didn't call it, miss."
 
 She was sitting on the road, picking vine out of her hair. Her hands stopped.
 
@@ -138,13 +138,13 @@ She was sitting on the road, picking vine out of her hair. Her hands stopped.
 
 "There. Even the Says may be late."
 
-He trundled off toward the stores with the broom riding in the barrow. I got to my knees. My arms were shaking, and I thought only of porridge, and I had reached for Sorrel to pull her up before I saw that she had not laughed, or argued, or done any of the things she does when she is told she is wrong. She was looking at me with her lips drawn back a little from her front teeth.
+He trundled off toward the stores with the broom riding in the barrow. I got to my knees. My arms were shaking, and I thought only of porridge, and I had reached for Sorrel to pull her up before I saw that she hadn't laughed, or argued, or done any of the things she does when she is told she is wrong. She was looking at me with her lips drawn back a little from her front teeth.
 
 "That was not a gust," she said. "I did not feel that one."
 
 "You were busy climbing."
 
-"I am not too busy. I am never. If it is air, I get it." She did not take my hand. "I got the one before. I got the one after, on the vine. I got every one just now, you heard me. That one I did not get."
+"I am not too busy. I am never. If it is air, I get it." She didn't take my hand. "I got the one before. I got the one after, on the vine. I got every one just now, you heard me. That one I did not get."
 
 "Then what was it?"
 

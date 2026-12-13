@@ -2,7 +2,7 @@
 
 The slab at the second landing had a crack in it, and the crack was talking.
 
-I had not looked at the slabs on the way up. I had been counting heads, and heads are easy to count when the wall beside them is quiet. But when Sorrel and I came off the last step onto the second landing, with the Stair still humming faintly in the soles of my boots, there it stood against the rock: a tall flat leaf of new slate, proud of the wall, like a book left shut on a shelf. There had been another at the first landing. Dross had raised both as he passed and said not a word about it, which for Dross is a form of modesty.
+I hadn't looked at the slabs on the way up. I had been counting heads, and heads are easy to count when the wall beside them is quiet. But when Sorrel and I came off the last step onto the second landing, with the Stair still humming faintly in the soles of my boots, there it stood against the rock: a tall flat leaf of new slate, proud of the wall, like a book left shut on a shelf. There had been another at the first landing. Dross had raised both as he passed and said not a word about it, which for Dross is a form of modesty.
 
 The crack was at the height of my eyes. It was a hand long and no wider than a knife, and its edges shone the color of a new coin. I stopped with one heel on the last step, and Sorrel walked into my back.
 
@@ -16,7 +16,7 @@ It was a warm voice, a little hoarse, the voice of a man who has been up all nig
 
 "I am in the gallery, miss, which is behind the wall, which is behind the slab. Master Dross put it up most cleanly. It is a pleasure to meet a clean piece of slate. I took the liberty of a slit, so that I might hear my guests."
 
-I said nothing. My boots had come a finger's breadth off the landing, and Sorrel's hand was already knotted in my belt. Inside my coat my thumb had found the second cut on Haskell's stick without being asked. It was one of the long ones. I stood there with my thumb in it while a man spoke to me out of a wall, and for a moment I could not have said which of the two I liked less.
+I said nothing. My boots had come a finger's breadth off the landing, and Sorrel's hand was already knotted in my belt. Inside my coat my thumb had found the second cut on Haskell's stick without being asked. It was one of the long ones. I stood there with my thumb in it while a man spoke to me out of a wall, and for a moment I couldn't have said which of the two I liked less.
 
 "How long?" I said, without moving my mouth much. I meant the Well.
 
@@ -32,27 +32,27 @@ There was a small sound at the crack. It was thin and clean, a tearing, like a p
 
 "Everything on this Stair that is not stone is held up by a Gift," said Vask. "The Warden and his apple. The tall one and his slabs. The big boy and his iron, and the young lady with her brace. It is a handsome arrangement, and it stands only as long as nobody on it is afraid. You have been afraid on every stair since the Rim, Master Thale. I felt it in the gallery. It went through my hands like a hand gone to sleep, all the way to the wrist." The tearing went on, hair by hair. "You will be frightened again before noon. I need not lift a finger for that. I need only wait until you are afraid in the wrong place, and a Warden will let go of a landing with four people on it, and nobody will have cut anything at all. It will have been the weather."
 
-It went into me like a dropped plate, because it was true. Linnea had said it herself, in the dust, in front of Dross: the most dangerous thing on the Stair, and on our side. She had said it kindly. He said it kindly too. I could not tell the two kindnesses apart.
+It went into me like a dropped plate, because it was true. Linnea had said it herself, in the dust, in front of Dross: the most dangerous thing on the Stair, and on our side. She had said it kindly. He said it kindly too. I couldn't tell the two kindnesses apart.
 
-"So put me somewhere I cannot hurt them," I said. I heard myself say it. It was not a question.
+"So put me somewhere I can't hurt them," I said. I heard myself say it. It wasn't a question.
 
 "A room in the wall," said Vask, "with a door that locks from your side, if you would prefer. A bed. A lamp. I have kept a kettle in this wall for eleven winters, and it is not a bad one."
 
-"You cannot keep a kettle in a wall," said Sorrel.
+"You can't keep a kettle in a wall," said Sorrel.
 
 "I assure you, miss, it is quite a good wall for it."
 
 "It is a hole." She had both fists in my belt now, and I felt her pull. "I am not cold. I am angry. It is a different thing, and it does not take tea."
 
-I wanted it. That is the part I have to put down, since I have put down the rest. I wanted the room with the lamp and the locked door and nobody in it that I could hurt. Everything I had been so careful of, the breathing, the counting, the three flights, could be put down in one stroke, and I stood on a Stair that was a wager and felt the offer like a cup of water. My hand came up. I do not remember deciding it. It came up and lay flat on Dross's slab, which was cold and smooth as a roof slate in winter.
+I wanted it. That's the part I have to put down, since I have put down the rest. I wanted the room with the lamp and the locked door and nobody in it that I could hurt. Everything I had been so careful of, the breathing, the counting, the three flights, could be put down in one stroke, and I stood on a Stair that was a wager and felt the offer like a cup of water. My hand came up. I don't remember deciding it. It came up and lay flat on Dross's slab, which was cold and smooth as a roof slate in winter.
 
 "Seven," said Sorrel.
 
-I did not turn my head. "What?"
+I didn't turn my head. "What?"
 
 "You said seven. Four above, two here, and the lantern. You said it out loud, at the foot, and I heard it." Her voice was quite flat, but her hand in my belt had gone white at the knuckles. "You cannot go into a wall and leave a number wrong."
 
-The cold began in my wrists. I had not asked it to. It came up from the knuckles the way frost comes up a window, and I breathed it down, low and slow, and for once I was not breathing for anyone's sake. I was only breathing. It would not go down.
+The cold began in my wrists. I hadn't asked it to. It came up from the knuckles the way frost comes up a window, and I breathed it down, low and slow, and for once I wasn't breathing for anyone's sake. I was only breathing. It wouldn't go down.
 
 "It stopped," said Sorrel.
 
@@ -60,15 +60,15 @@ The cold began in my wrists. I had not asked it to. It came up from the knuckles
 
 "The noise. The tearing. He was going along with it, and then you went cold, and it stopped. Like a man who has put his hand on a hot pan." She tilted her head at the crack as one listens to a pot. "He is breathing through his mouth."
 
-I took my hand off the slab. It cost more than the first flight had. The slit was a hand long and a hair wider than it had been, and it had stopped growing in the middle of a stroke, and the cold was in my hands to the elbow, and the voice behind it had not said anything for the length of three breaths.
+I took my hand off the slab. It cost more than the first flight had. The slit was a hand long and a hair wider than it had been, and it had stopped growing in the middle of a stroke, and the cold was in my hands to the elbow, and the voice behind it hadn't said anything for the length of three breaths.
 
-"You cannot cut," I said. "While I am here."
+"You can't cut," I said. "While I'm here."
 
 There was a long pause. Then the crack gave a small, tired laugh.
 
 "You are very quick, Master Thale. Yes. While you stand where you are, I could not cut a hair on a loaf. Ten paces, I believe, when you are afraid, and you are a good deal afraid. It is the most remarkable thing." He drew a breath. "That is why I should like you in the wall. You see, a door can be shut. A frightened boy on a stair is a lamp I cannot put out. A frightened boy in a room with a lock is only a boy in a room, and I should have the rest of the morning to myself."
 
-"Then you will not hold the Stair," said Sorrel.
+"Then you won't hold the Stair," said Sorrel.
 
 "I said that I would, miss."
 
@@ -76,9 +76,9 @@ There was a long pause. Then the crack gave a small, tired laugh.
 
 "I do beg your pardon for that part," said Vask, and I think he meant it, which was the worst of him. "I find I say such things from habit."
 
-Nobody said anything. It is hard to answer a man who has apologized for lying to you in the same breath as the lie.
+Nobody said anything. It's hard to answer a man who has apologized for lying to you in the same breath as the lie.
 
-Then I understood, all at once and in the wrong order, and it took the feet out from under me more than the offer had. Linnea's plan had put me three flights behind everyone, for their sake. It had put me where my fear could not reach their Gifts. It had also put me where my fear could not reach the cores. The one thing on the whole Stair that could stop Garrick Vask from cutting was standing at the bottom of it, being careful.
+Then I understood, all at once and in the wrong order, and it took the feet out from under me more than the offer had. Linnea's plan had put me three flights behind everyone, for their sake. It had put me where my fear couldn't reach their Gifts. It had also put me where my fear couldn't reach the cores. The one thing on the whole Stair that could stop Garrick Vask from cutting was standing at the bottom of it, being careful.
 
 "You wanted me at the back," I said.
 
@@ -88,9 +88,9 @@ Then I understood, all at once and in the wrong order, and it took the feet out 
 
 "No," said Vask. "I rather thought not. I apologized for the habit. I did not say I should be surprised." The tearing began again, a little, a hair of a hair. The cold in my hands slackened as the fear in me did, and I understood that I could keep his hands asleep only by staying afraid, which is a poor thing to be asked to do on purpose. "You are a stubborn boy. Everyone says so. Is it quite settled?"
 
-I thought of a number. I do it when I am frightened. Four heads, and a lantern, and two here. Seven. Sorrel had my belt in both hands and was not pretending that she was not holding on.
+I thought of a number. I do it when I'm frightened. Four heads, and a lantern, and two here. Seven. Sorrel had my belt in both hands and wasn't pretending that she wasn't holding on.
 
-"I am going to climb," I said. "I am going to be frightened all the way, and I am told that is very bad for the cores."
+"I'm going to climb," I said. "I'm going to be frightened all the way, and I'm told that's very bad for the cores."
 
 "That is a pity," said the slab. "It would have been so quiet."
 
@@ -108,17 +108,17 @@ I put my mouth beside Sorrel's ear. "We have to tell them."
 
 "I can shout."
 
-"Ferrow is at the top of the pipe." I had been thinking of it since the slit began to talk. Garrick Vask had said Ferrow's own sentence to us in a lamplit room, the one about such a long way up, and I did not know who had carried it down to him. I only knew that whatever went up the wall went up past a grey lantern. "Not down a pipe. The first time she stops within a flight of me, with my mouth by her ear."
+"Ferrow is at the top of the pipe." I had been thinking of it since the slit began to talk. Garrick Vask had said Ferrow's own sentence to us in a lamplit room, the one about such a long way up, and I didn't know who had carried it down to him. I only knew that whatever went up the wall went up past a grey lantern. "Not down a pipe. The first time she stops within a flight of me, with my mouth by her ear."
 
 "That is not in the plan."
 
 "No."
 
-"A whole morning of being afraid on purpose." Sorrel considered it with her head on one side. "That is stupid."
+"A whole morning of being afraid on purpose." Sorrel considered it with her head on one side. "That's stupid."
 
 "Yes."
 
-"Good. Somebody has to." She did not let go of my belt. "I am not going to say that I am glad. I am going to say that I will sit on you if it comes to it."
+"Good. Somebody has to." She didn't let go of my belt. "I am not going to say that I am glad. I am going to say that I will sit on you if it comes to it."
 
 "Master Thale." It came down the slit as thin as a thread, from a long way up. "You have been civil, so I shall be plain. I cannot cut where you are."
 

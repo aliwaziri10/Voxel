@@ -22,7 +22,7 @@ On the shelf stood the oat scale under its rag, with the bent nail in the seat w
 
 "Then he did it on purpose."
 
-"Then he will come for it," I said, "after dark, when nobody can see him do it. That is what the open door is for."
+"Then he will come for it," I said, "after dark, when nobody can see him do it. That's what the open door is for."
 
 Linnea turned from the board. "You left the door off the latch for a Valcourt, and you did not tell us."
 
@@ -32,15 +32,15 @@ Linnea turned from the board. "You left the door off the latch for a Valcourt, a
 
 Anselm would not come in. He had said so at supper in five words, It is not my shed, which was a lie of the most careful kind. It was his shed, and had been since before any of us was born, and he meant to be able to say, if anyone asked, that he had not been inside it that evening. He sat on the step in the dark with the broom across his knees and swept nothing, steadily, so that anyone passing would hear the broom and think no more.
 
-We waited. I am no good at it. I had spent eleven mornings learning to stand still over a drop, and it turned out that standing still in a warm shed with a pin was harder, because there was nothing to fall into. Fitch counted his buns and found one more than he had left in the morning, and he looked at it with great suspicion. Linnea checked her twelve strokes. The lamp ticked. Somewhere across the yard a door banged, and all three of us looked at the latch, and Fitch said "Cook," and we looked away again.
+We waited. I'm no good at it. I had spent eleven mornings learning to stand still over a drop, and it turned out that standing still in a warm shed with a pin was harder, because there was nothing to fall into. Fitch counted his buns and found one more than he had left in the morning, and he looked at it with great suspicion. Linnea checked her twelve strokes. The lamp ticked. Somewhere across the yard a door banged, and all three of us looked at the latch, and Fitch said "Cook," and we looked away again.
 
 "What did he say, exactly?" said Fitch. "Before the no."
 
-I had promised to leave a good deal out. I left out his father and the cousins and the Band turning in his hands, and told them the rest: the nail, the two tales, the scale he would not win by. "He said that if he is first, he will be first over iron, with a beam under him and a hundred men watching."
+I had promised to leave a good deal out. I left out his father and the cousins and the Band turning in his hands, and told them the rest: the nail, the two tales, the scale he wouldn't win by. "He said that if he is first, he will be first over iron, with a beam under him and a hundred men watching."
 
-"That is a very Lucan sentence," said Fitch. "It has a coat on."
+"That's a very Lucan sentence," said Fitch. "It has a coat on."
 
-"It also has a point," said Linnea, and wrote that down too, which I had not expected.
+"It also has a point," said Linnea, and wrote that down too, which I hadn't expected.
 
 Then the broom stopped.
 
@@ -56,7 +56,7 @@ Then the broom stopped.
 
 "I have not seen it." The broom began again. "I am sweeping. You had better look."
 
-Lucan came in sideways, the way a man enters a room he has promised his mother he will not enter. He had put on a plain dark coat, not the pressed one, and left his hair as the wind had it. He shut the door behind him with two fingers and stood against it, and the three of us stared back at him in a row, Fitch half off the bin with the bun halfway to his mouth.
+Lucan came in sideways, the way a man enters a room he has promised his mother he won't enter. He had put on a plain dark coat, not the pressed one, and left his hair as the wind had it. He shut the door behind him with two fingers and stood against it, and the three of us stared back at him in a row, Fitch half off the bin with the bun halfway to his mouth.
 
 "I came for my Band," said Lucan.
 
@@ -64,7 +64,7 @@ Lucan came in sideways, the way a man enters a room he has promised his mother h
 
 He had already put out his hand. It stopped in the air.
 
-I do not think he meant to look. He looked as you look at a thing that has been placed where your eye will land, and Linnea had placed it with great care. The flat place shone up out of the dark iron, no longer than a barley grain, bright as a drop of water. He bent over it. He did not touch it. He put his face a hand's breadth from the shelf and stayed there, and for a long time the only sound was the lamp. His eyes went from the pin to the cut across my thumb, where the scab still pulled, and I watched him put the two together as quickly as Linnea ever did.
+I don't think he meant to look. He looked as you look at a thing that has been placed where your eye will land, and Linnea had placed it with great care. The flat place shone up out of the dark iron, no longer than a barley grain, bright as a drop of water. He bent over it. He didn't touch it. He put his face a hand's breadth from the shelf and stayed there, and for a long time the only sound was the lamp. His eyes went from the pin to the cut across my thumb, where the scab still pulled, and I watched him put the two together as quickly as Linnea ever did.
 
 "That was not filed," he said.
 
@@ -80,7 +80,7 @@ I do not think he meant to look. He looked as you look at a thing that has been 
 
 "By whom?"
 
-Nobody answered. I had promised Lowell nothing, because he had asked me for nothing, and I had learned from him exactly how much that cost. Lucan looked from face to face, and I watched him do the arithmetic that Linnea had done in the study. There are eight Gifts. Seven of them cannot make that edge. He was a Valcourt. He had grown up in rooms where people said a great deal by saying nothing, and he did not say the name either. His face went the color of the ash in the stove, and then he turned his back on all of us and faced the shelf.
+Nobody answered. I had promised Lowell nothing, because he had asked me for nothing, and I had learned from him exactly how much that cost. Lucan looked from face to face, and I watched him do the arithmetic that Linnea had done in the study. There are eight Gifts. Seven of them can't make that edge. He was a Valcourt. He had grown up in rooms where people said a great deal by saying nothing, and he didn't say the name either. His face went the color of the ash in the stove, and then he turned his back on all of us and faced the shelf.
 
 "The day he is weighed," he said, to the iron. "They stand it beside the true one."
 
@@ -92,13 +92,13 @@ Nobody answered. I had promised Lowell nothing, because he had asked me for noth
 
 We looked at the table. I have never in my life read a column so closely.
 
-I heard nothing. That is what I remember: no hum, no crack, nothing like the groan of Anselm's rock. Only Lucan's breath, which was slow, and the lamp. Then Fitch made a small noise, and I looked, and the pin was going soft under the hand. The bright flat clouded as breath clouds glass. The iron sagged, a hair, as a candle sags in a warm room, and drew itself together like a drop on a leaf, and he lifted his palm.
+I heard nothing. That's what I remember: no hum, no crack, nothing like the groan of Anselm's rock. Only Lucan's breath, which was slow, and the lamp. Then Fitch made a small noise, and I looked, and the pin was going soft under the hand. The bright flat clouded as breath clouds glass. The iron sagged, a hair, as a candle sags in a warm room, and drew itself together like a drop on a leaf, and he lifted his palm.
 
 The cold in my wrist, which stirs at every weight that shifts in a room, lay quite still. Nothing was being lifted or lowered. The iron was only being asked to be a different shape.
 
 It was a pin. It was whole. It lay on the ledger paper as round and plain as the day it was made, and the flat place was gone as if it had never been, and Lucan stood looking at it with his hand still held out, and his neck was going red from the collar.
 
-"One draw," he said. "Less." He sounded annoyed about that, too. He did not even sway. A Clay hand has more draws than that in a day, and he had not troubled his Reserve.
+"One draw," he said. "Less." He sounded annoyed about that, too. He didn't even sway. A Clay hand has more draws than that in a day, and he hadn't troubled his Reserve.
 
 "It is too bright," said Linnea. "I said it must be the same pin, old skin and all."
 
@@ -108,7 +108,7 @@ It was. The new skin on the pin was pale as a coin where the old was dark. "Anyo
 
 We all jumped. Fitch dropped the bun. Anselm's voice came through the crack as flat as a plank. "The lamp glass. I have not said anything. I am sweeping."
 
-Linnea lifted the lamp's chimney and drew the pin across the black on its inside, once, twice, and brought it out the color of the hook. She held it up beside the scale's arm. You could not have told them apart.
+Linnea lifted the lamp's chimney and drew the pin across the black on its inside, once, twice, and brought it out the color of the hook. She held it up beside the scale's arm. You couldn't have told them apart.
 
 "I did not do this," said Lucan.
 
@@ -122,7 +122,7 @@ He said it to the lamp, not to any of us, in a voice with no weight in it at all
 
 Linnea had her ledger open on her knee. She looked at it, and then she shut it, quite gently, with the pencil inside. I had never seen her do it before. I thought for a moment that she might cry. "There is nobody in it," she said. "I have not written a name."
 
-I wanted to thank him. I had it ready, as I had had the other sentence ready at the bean rows, and I held on to it with both hands and it stayed ready. A boy who has just said he did not do a thing does not want to be told he did it. Lucan had told me not to say anything, twice, in a yard and a study, and I understood at last what he had meant by it. So I nodded, once, as he had nodded at me on the first morning of autumn, and when I did it I felt my neck go hot.
+I wanted to thank him. I had it ready, as I had had the other sentence ready at the bean rows, and I held on to it with both hands and it stayed ready. A boy who has just said he didn't do a thing doesn't want to be told he did it. Lucan had told me not to say anything, twice, in a yard and a study, and I understood at last what he had meant by it. So I nodded, once, as he had nodded at me on the first morning of autumn, and when I did it I felt my neck go hot.
 
 He saw. He looked at the floor. Then he buckled the Band back on over his sleeve, with a small wince, as if it had been a tight boot, and turned to the door.
 
@@ -134,7 +134,7 @@ He saw. He looked at the floor. Then he buckled the Band back on over his sleeve
 
 "I saw no one," said Anselm.
 
-Lucan went. I listened to his boots all the way to the arch, and he did not hurry them. I thought of the middle of the beam, and of eleven starts, and of a boy who had walked out of the dark to put iron right and leave before anyone could thank him. It is a cramped courage, and I think nobody had ever left him room for another.
+Lucan went. I listened to his boots all the way to the arch, and he didn't hurry them. I thought of the middle of the beam, and of eleven starts, and of a boy who had walked out of the dark to put iron right and leave before anyone could thank him. It's a cramped courage, and I think nobody had ever left him room for another.
 
 "He is the only one of us who can be hurt by this," said Linnea at last, to the door. "Em can be weighed. I can be told off. Fitch can be fed. If Ferrow finds a Clay hand on that pin, there is only one Clay hand he need look for. So we do not talk about it. Not in the yard, not at supper, not to the sins boy."
 
@@ -156,10 +156,10 @@ It stopped on the notch.
 
 Not a hair past. On it, as it had stood on the first morning of autumn, with my belt hung from its hook.
 
-"It is true," said Fitch, in a whisper, as if it might hear him. "He fixed it."
+"It's true," said Fitch, in a whisper, as if it might hear him. "He fixed it."
 
 "He mended it," said Linnea.
 
-She had not looked up from the needle. She wrote nothing. I watched her press her lips together, and I saw her be frightened and delighted at once, which for Linnea is a sort of weather.
+She hadn't looked up from the needle. She wrote nothing. I watched her press her lips together, and I saw her be frightened and delighted at once, which for Linnea is a sort of weather.
 
 "There is a difference," she said, "and I mean to find out what it is."

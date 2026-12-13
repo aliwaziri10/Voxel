@@ -1,6 +1,6 @@
 # Chapter 15: What Lucan Saw
 
-Lucan did not wait to be answered.
+Lucan didn't wait to be answered.
 
 He picked up his sack with both skinned hands, which must have hurt, and walked off across the yard with his back as straight as a measuring rod. The three second-years had crept back to the foot of the wheel house stair. They opened to let him through, like a curtain, and closed again behind him, and I watched their heads go together, and my stomach went down the shaft without me.
 
@@ -26,9 +26,9 @@ Anselm came through the yard gate as the last lamp caught. He had a can of oil i
 
 "Shed."
 
-We told it with the door shut and the lamp turned so low that Linnea's pencil sounded like mice. Anselm did not sit. He stood against the seed bin with a can of oil in each hand and did not put either down, and I think he had forgotten them. I told it in four sentences. Linnea corrected three of them. Fitch added the buns.
+We told it with the door shut and the lamp turned so low that Linnea's pencil sounded like mice. Anselm didn't sit. He stood against the seed bin with a can of oil in each hand and didn't put either down, and I think he had forgotten them. I told it in four sentences. Linnea corrected three of them. Fitch added the buns.
 
-When we had done, nobody spoke. The lamp ticked. I waited for him to be angry, because I knew how to stand in front of that, and he was not.
+When we had done, nobody spoke. The lamp ticked. I waited for him to be angry, because I knew how to stand in front of that, and he wasn't.
 
 "Did anyone say what it was?" he said. "On the lip. Aloud."
 
@@ -44,11 +44,11 @@ When we had done, nobody spoke. The lamp ticked. I waited for him to be angry, b
 
 "It is true," said Anselm.
 
-He set the cans down at last, very carefully, as a man sets down eggs. Then he went out and sat on the step in the dark, with the door ajar behind him, and put his head in his hands.
+He set the cans down at last, carefully, as a man sets down eggs. Then he went out and sat on the step in the dark, with the door ajar behind him, and put his head in his hands.
 
-I had seen Anselm do many things. I had seen him sweep a path that did not need it, and feed a bird on a wall with a crust, and look at Ferrow's smile for as long as it took to count nine. I had not seen him sit down. He sat the way very old rock sits, all at once, and then not at all.
+I had seen Anselm do many things. I had seen him sweep a path that didn't need it, and feed a bird on a wall with a crust, and look at Ferrow's smile for as long as it took to count nine. I hadn't seen him sit down. He sat the way very old rock sits, all at once, and then not at all.
 
-"I told you what I should be sorry about," he said, to the yard. "A scale. I thought I knew the shape of the sorrow." The flat voice did not change, and that was worse. "I find I was wrong about it. I am sorry about everything but the boy."
+"I told you what I should be sorry about," he said, to the yard. "A scale. I thought I knew the shape of the sorrow." The flat voice didn't change, and that was worse. "I find I was wrong about it. I am sorry about everything but the boy."
 
 "Anselm," I said.
 
@@ -96,7 +96,7 @@ Linnea waited until the broom had gone round the corner. Then she pushed the doo
 
 "I am writing that he floated. The comparison I leave to you, and your buns." She drew a third line and sat looking at the empty space. "Why. I do not know. I am leaving a column for it."
 
-I looked at the column. It was very white. It seemed to me that the whole shed had stopped to look at it.
+I looked at the column. It was white. It seemed to me that the whole shed had stopped to look at it.
 
 "Cost," she said. "Em."
 
@@ -108,7 +108,7 @@ I looked at the column. It was very white. It seemed to me that the whole shed h
 
 "It did by the spring," said Linnea, writing. "Stand against the wall."
 
-She had made a pencil mark on the shed wall in the first week of autumn, level with the crown of my head, because Linnea marks everything that will not hold still. I stood against it. She laid the flat of her ledger across my head, and Fitch leaned to look, and both of them went quiet.
+She had made a pencil mark on the shed wall in the first week of autumn, level with the crown of my head, because Linnea marks everything that won't hold still. I stood against it. She laid the flat of her ledger across my head, and Fitch leaned to look, and both of them went quiet.
 
 "A thumb," said Fitch.
 
@@ -128,7 +128,7 @@ I tried to find the answer honestly, as you look for a coin in a coat. The boy h
 
 "Good. Then I need not write that down either."
 
-Fitch had not said anything for some time, which in Fitch is a sound of its own. He sat on the bin with the bun in both hands and looked at it. "On the rope," he said. "I could not feel the boy. I felt you, and there was a good deal less of you than there ought to be. Like lifting a coat with nobody in it." He turned the bun over. "Do not do that to me again without warning me. I should like to be ready to be that frightened."
+Fitch hadn't said anything for some time, which in Fitch is a sound of its own. He sat on the bin with the bun in both hands and looked at it. "On the rope," he said. "I couldn't feel the boy. I felt you, and there was a good deal less of you than there ought to be. Like lifting a coat with nobody in it." He turned the bun over. "Don't do that to me again without warning me. I should like to be ready to be that frightened."
 
 "I shall give notice," I said.
 
@@ -136,11 +136,11 @@ Fitch had not said anything for some time, which in Fitch is a sound of its own.
 
 It was past the middle of the night. She took the pen from behind her ear, licked it, and wrote forty-six on the inside of her wrist, under the forty-seven, and drew a line through the old number. She did the same with the twelve, and made it eleven. "I should be wrong for a whole day otherwise," she said, and shut the book.
 
-I woke in the grey with my head on the pillow and the pillow under it, which I have never been so glad of. Linnea was at the door as promised, her ledger open, with her face turned a little from me like a woman who has not slept and will deny it. She stood me against the mark. My crown met the pencil with no thumb between.
+I woke in the grey with my head on the pillow and the pillow under it, which I have never been so glad of. Linnea was at the door as promised, her ledger open, with her face turned a little from me like a woman who hasn't slept and will deny it. She stood me against the mark. My crown met the pencil with no thumb between.
 
 "Faded," she wrote, and underlined it twice, and I saw her breathe out as she did. "Overnight. Eight hours, or a little over. A light Thinning." Then, quite quietly: "I have decided that I like you better with your boots on the ground, but that is not for the ledger."
 
-The trough by the kitchen yard was crowded the way it is before the first lesson, with boys leaning on it who had no need of water. I washed my face and waited to be told what the House knew. It did not take long. The tallest of the three second-years had a way of standing as if somebody were sketching him, and he stood so now.
+The trough by the kitchen yard was crowded the way it's before the first lesson, with boys leaning on it who had no need of water. I washed my face and waited to be told what the House knew. It didn't take long. The tallest of the three second-years had a way of standing as if somebody were sketching him, and he stood so now.
 
 "Auditor," he said. "Did you really run that beam?"
 
@@ -148,13 +148,13 @@ The trough by the kitchen yard was crowded the way it is before the first lesson
 
 "We saw." He said it with relish. "You went out like a goose. And the little one, hanging off the end like a coat on a peg. We did not stay for the rest. We were not made for that sort of thing."
 
-"No," I said. "I do not think you were."
+"No," I said. "I don't think you were."
 
 It was then that Lucan came across the yard. He had both hands bound in clean linen from wrist to knuckle, and a sack in the crook of each elbow, and he walked as he always walked, as though the cobbles had been laid for him that morning. The second-years turned. The tall one's face lit.
 
 "Valcourt. They are saying the auditor ran the beam last night, and you were there. What happened?"
 
-"A first-year slipped." Lucan did not stop. "The auditor went out after him like an idiot, and the rope held. I was fetching sacks."
+"A first-year slipped." Lucan didn't stop. "The auditor went out after him like an idiot, and the rope held. I was fetching sacks."
 
 "And your hands?"
 
@@ -164,7 +164,7 @@ It was then that Lucan came across the yard. He had both hands bound in clean li
 
 "It was very dull."
 
-He said it so flatly that the tall one laughed, and the others laughed after him, and they drifted off to find a more exciting morning. Lucan had not looked at me once. I stood with water running off my chin and understood that I had just watched a Valcourt lie for me in a voice that cost him nothing, and that his neck was going red above the collar, slowly, from the top down, because it was the first lie I had ever heard him tell.
+He said it so flatly that the tall one laughed, and the others laughed after him, and they drifted off to find a more exciting morning. Lucan hadn't looked at me once. I stood with water running off my chin and understood that I had just watched a Valcourt lie for me in a voice that cost him nothing, and that his neck was going red above the collar, slowly, from the top down, because it was the first lie I had ever heard him tell.
 
 He set his sacks on the end of the trough. He took a long time about it, with the linen hands, so that his back was to the yard.
 
@@ -174,7 +174,7 @@ He set his sacks on the end of the trough. He took a long time about it, with th
 
 "It stays where it is."
 
-I had been braced for a price all morning. I had worked out what I would pay, and in what order, and I had found it was nearly everything. I had not worked out what to do if he asked for nothing, and I discovered that it is far worse. A man with a price in his hand can be argued with. "Why?" I said.
+I had been braced for a price all morning. I had worked out what I would pay, and in what order, and I had found it was nearly everything. I hadn't worked out what to do if he asked for nothing, and I discovered that it's far worse. A man with a price in his hand can be argued with. "Why?" I said.
 
 "I have not decided. When I have, you will like it less." He lifted the sacks. "I owe you a roof, a scale, and a fall. I do not like owing."
 
@@ -182,6 +182,6 @@ I had been braced for a price all morning. I had worked out what I would pay, an
 
 "That is all."
 
-He went. I watched him to the wheel house stair, and the second-years parted for him there, and I tried to count the three as Linnea would, and the sums would not agree. He had made me a step on the roof. He had put a pin right in the shed. He had stood at the foot of a beam and failed to reach a boy. By any ledger I knew, I was the debtor. Either Lucan kept a different book, or he knew a thing about the debt that I did not, and everyone in that place kept a book.
+He went. I watched him to the wheel house stair, and the second-years parted for him there, and I tried to count the three as Linnea would, and the sums wouldn't agree. He had made me a step on the roof. He had put a pin right in the shed. He had stood at the foot of a beam and failed to reach a boy. By any ledger I knew, I was the debtor. Either Lucan kept a different book, or he knew a thing about the debt that I didn't, and everyone in that place kept a book.
 
-I stood at the trough with the cold water going numb on my hands and could not tell whether I had been thanked or priced, or which of the two he meant to collect.
+I stood at the trough with the cold water going numb on my hands and couldn't tell whether I had been thanked or priced, or which of the two he meant to collect.

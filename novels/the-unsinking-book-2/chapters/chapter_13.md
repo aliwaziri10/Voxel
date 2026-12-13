@@ -4,19 +4,19 @@ The line at the lip-road gate had been growing since before light, and by the ti
 
 "He raises it by the rung," said Cindra, without turning her head.
 
-STILL FOR A BOY, said the board on his barrow, as it had said all autumn. Under it ran TERM PRICES. Under that, in fresh chalk, he had added ANGRY PRICES, with a copper marked after each word to show where the climb had reached. The haulers paid it anyway, and swore, and drank what they had paid for. I could not decide whether he was a thief or a prophet.
+STILL FOR A BOY, said the board on his barrow, as it had said all autumn. Under it ran TERM PRICES. Under that, in fresh chalk, he had added ANGRY PRICES, with a copper marked after each word to show where the climb had reached. The haulers paid it anyway, and swore, and drank what they had paid for. I couldn't decide whether he was a thief or a prophet.
 
 It was the twenty-first day of autumn. Anselm had sent me. "Your aunt asked for a pair of hands and a pair of boots," he had said at dawn, leaning on his broom. "I have no use for either until the beans come in. Grounds hours may be spent on the grounds' neighbors." It was the longest sentence I had heard from him in a week, and the only permission that had ever come with a joke in it.
 
-A board had been nailed to the gatepost in the night. By order of the House, it said, in consequence of the audit of the stores, every load bound for the cage was to be weighed at the gate upon the House scale and entered in the book before the cage might take it. The seal at the bottom was the size of a plum. Beside the post stood a stool with a grey cushion on it and nobody sitting there. Ferrow does not need to be somewhere to be there.
+A board had been nailed to the gatepost in the night. By order of the House, it said, in consequence of the audit of the stores, every load bound for the cage was to be weighed at the gate upon the House scale and entered in the book before the cage might take it. The seal at the bottom was the size of a plum. Beside the post stood a stool with a grey cushion on it and nobody sitting there. Ferrow doesn't need to be somewhere to be there.
 
 The scale had been carried up from the stores. It stood on a stone plinth in the middle of the road, black iron, with a plank platform wide enough for a crate, and behind it at a small table sat the new storekeeper with ink to his wrists. I counted his fingers out of habit. Ten. There were forty carts ahead of us.
 
-Beside his book stood a tin tray, and in the tray lay six brass haulers' tags, each stamped with a cart number, each with a name scratched under it by a clerk in a hurry. I did not ask what the tray was for. Cindra looked at it once, and polished faster.
+Beside his book stood a tin tray, and in the tray lay six brass haulers' tags, each stamped with a cart number, each with a name scratched under it by a clerk in a hurry. I didn't ask what the tray was for. Cindra looked at it once, and polished faster.
 
 "What happens if a load comes up wrong?" I said.
 
-Cindra was polishing the brass tag on the rail with her sleeve. She did not stop. "Then the load is wrong, and the hauler with it. A House scale has never been wrong." The sleeve went round again. "A short load is a thief. A long queue is a late hauler. The House takes the tag for either. It gave mine back once. It does not do that twice."
+Cindra was polishing the brass tag on the rail with her sleeve. She didn't stop. "Then the load is wrong, and the hauler with it. A House scale has never been wrong." The sleeve went round again. "A short load is a thief. A long queue is a late hauler. The House takes the tag for either. It gave mine back once. It doesn't do that twice."
 
 She said it flat, like a plate put down on a table, and went on polishing, and I understood that this was how she was frightened.
 
@@ -44,7 +44,7 @@ Linnea came down the line on her pole with the ledger open along her forearm and
 
 We crept up a cart at a time. The haulers behind us had been there since the lamps went out, and they had the manners that come with it. A woman three carts back had a theory about Ferrow's mother. A man with a barrow of rope said the House might weigh its own head and he would be delighted to see the figure. Each time the storekeeper said "True," a cheer went up, ironic and ugly, and each time he wrote and said "Next" in a smaller voice.
 
-The trouble came at the cart in front of ours. It carried a single crate, a big one, roped in a way I noticed and did not think about, and a hauler built like a door heaved it onto the plank as if he hated it. The beam fell. It rose. It settled a little low on the crate's side.
+The trouble came at the cart in front of ours. It carried a single crate, a big one, roped in a way I noticed and didn't think about, and a hauler built like a door heaved it onto the plank as if he hated it. The beam fell. It rose. It settled a little low on the crate's side.
 
 "Forty-nine," said the storekeeper. He looked at the lid, where a tally was chalked in a square hand. "The lid says sixty."
 
@@ -58,13 +58,13 @@ The trouble came at the cart in front of ours. It carried a single crate, a big 
 
 "True!" The word went along the queue like a spark along a dry rope. "It is always true! A short load is a thief, and that is me, is it? Eleven pounds, and the tag, and my children at supper..."
 
-A sack hit the plinth. I do not know whose. Somebody shouted that the scale had been bought, and somebody else that the storekeeper had, and a third voice, higher, wanted to know what the House weighed itself on. The storekeeper stood up behind his table with his hands held out in front of him, empty, as I had seen him hold them on the day the oat scale came home, and I saw that they were shaking. Ten fingers. All ten of them.
+A sack hit the plinth. I don't know whose. Somebody shouted that the scale had been bought, and somebody else that the storekeeper had, and a third voice, higher, wanted to know what the House weighed itself on. The storekeeper stood up behind his table with his hands held out in front of him, empty, as I had seen him hold them on the day the oat scale came home, and I saw that they were shaking. Ten fingers. All ten of them.
 
 Cindra put down her crates.
 
 She did it slowly, one on top of another, on the cobbles. Then she took the sock off its hook on the rail and walked to the front of the line with it in her fist, like a woman going to a funeral where she meant to be on time. The haulers made way. They always did.
 
-"Master Storekeeper," she said. She did not raise her voice. Cindra's voice never goes up. It goes level, and the noise around it falls in like water into a well. "A favor. Weigh this."
+"Master Storekeeper," she said. She didn't raise her voice. Cindra's voice never goes up. It goes level, and the noise around it falls in like water into a well. "A favor. Weigh this."
 
 She held up the sock.
 
@@ -74,7 +74,7 @@ She held up the sock.
 
 Somebody laughed. It was a startled laugh, choked at once, but it was a laugh. The storekeeper looked at Ferrow's empty stool, and at the sock, and at Cindra, and I watched him decide that no order in the world covered it. He took the sock by the heel between two fingers and laid it on the plank.
 
-The beam did not move.
+The beam didn't move.
 
 "Nothing," said the storekeeper, in a whisper. "It weighs nothing. True."
 
@@ -94,7 +94,7 @@ He lifted the crate down, still sullen. She had the lid off in a breath, with he
 
 "Then ask whose scale chalks sixty over forty-nine." She put the lid back and tapped the pegs home with the heel of her hand. "The crate was light before it came to you, and it was light before it came to this plinth. The House scale has told you so, which is more than the cage head did. A man who wished you a thief would have written sixty and taken your tag at the gate. Enter it forty-nine, friend. That is what is in the box."
 
-The hauler looked at the storekeeper. The storekeeper, very carefully, wrote forty-nine. The hauler went away with his crate on his shoulder and a look I did not envy the cage hands.
+The hauler looked at the storekeeper. The storekeeper, very carefully, wrote forty-nine. The hauler went away with his crate on his shoulder and a look I didn't envy the cage hands.
 
 Fitch arrived then, up the line from the baker's with a warm loaf under each arm and the face of a man who has been told in the street that he missed something.
 
@@ -106,11 +106,11 @@ Fitch arrived then, up the line from the baker's with a warm loaf under each arm
 
 I was looking at the rope.
 
-It lay on the plank where he had dropped it, a plain hemp line that nobody had thought to hand back, and the knot that held its end was not the half hitch of any hauler. It had a turn too many, a twist in it like a wrung cloth, with the tail tucked back under itself so that only a hand that had tied ten thousand could ever undo it. A cage hitch. I had seen that knot once before, in the spring, on a bit of string round a note at the third lamp, and the note had offered me a silver a crate.
+It lay on the plank where he had dropped it, a plain hemp line that nobody had thought to hand back, and the knot that held its end wasn't the half hitch of any hauler. It had a turn too many, a twist in it like a wrung cloth, with the tail tucked back under itself so that only a hand that had tied ten thousand could ever undo it. A cage hitch. I had seen that knot once before, in the spring, on a bit of string round a note at the third lamp, and the note had offered me a silver a crate.
 
-Cindra's hand came down on the rope and turned it over once. Her eyes came up and met mine. They went down again at once, and I could not tell how much she knew, and I understood that I was not going to be told on a road with a hundred haulers in it.
+Cindra's hand came down on the rope and turned it over once. Her eyes came up and met mine. They went down again at once, and I couldn't tell how much she knew, and I understood that I wasn't going to be told on a road with a hundred haulers in it.
 
-A note with a cage hitch in its string had offered me a silver a crate. A crate with a cage hitch in its rope had come up eleven pounds light. I had not enough pieces to make a sentence of them, and Linnea, who would have, was bent over her ledger beside the plinth with her back to me.
+A note with a cage hitch in its string had offered me a silver a crate. A crate with a cage hitch in its rope had come up eleven pounds light. I hadn't enough pieces to make a sentence of them, and Linnea, who would have, was bent over her ledger beside the plinth with her back to me.
 
 "Next," said the storekeeper.
 
@@ -124,4 +124,4 @@ He did it with one neat line, as a clerk strikes an error, and wrote a second fi
 
 A load entered lighter than its tally is a short load, and a short load is a thief.
 
-Cindra was coiling her rope with her back to the table. She had not seen. The storekeeper kept his eyes on his book, and he held his ten fingers perfectly still, and the second figure dried.
+Cindra was coiling her rope with her back to the table. She hadn't seen. The storekeeper kept his eyes on his book, and he held his ten fingers perfectly still, and the second figure dried.

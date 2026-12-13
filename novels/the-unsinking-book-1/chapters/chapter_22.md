@@ -2,13 +2,13 @@
 
 I woke up tied to a bed, and my first thought was that I had been very well looked after.
 
-There was a sack of river stones on each wrist and one on each ankle, tied off to the bedposts with hauler's rope, and a fifth lying across my chest like a cat that had decided to stay. I could not sit up. I could move my fingers, and I tested them one at a time, the way you test a stair in the dark. The ceiling was Cindra's loft ceiling, with the stain on it the shape of a pear. The window was grey with the start of a day.
+There was a sack of river stones on each wrist and one on each ankle, tied off to the bedposts with hauler's rope, and a fifth lying across my chest like a cat that had decided to stay. I couldn't sit up. I could move my fingers, and I tested them one at a time, the way you test a stair in the dark. The ceiling was Cindra's loft ceiling, with the stain on it the shape of a pear. The window was grey with the start of a day.
 
 My belt was still on. Somebody had loosened the buckle, which I took as a kindness, and left the stones where they sat.
 
 "Do not try to sit," said Anselm. "You will take the bed with you."
 
-He was on the stool by the wall with his broom across his knees, as if he had been put there to guard a gate. I do not think he had slept. His eyes were red at the rims, and the stubble on his scalp was a day longer than I had ever seen it. Beside him on the boards, with his head on a folded sack and his mouth open, Fitch lay snoring. His hands were wrapped to the wrist in strips of Cindra's good linen. I could see the dark stripe through the cloth where the rope had been.
+He was on the stool by the wall with his broom across his knees, as if he had been put there to guard a gate. I don't think he had slept. His eyes were red at the rims, and the stubble on his scalp was a day longer than I had ever seen it. Beside him on the boards, with his head on a folded sack and his mouth open, Fitch lay snoring. His hands were wrapped to the wrist in strips of Cindra's good linen. I could see the dark stripe through the cloth where the rope had been.
 
 "How long?" I said. My voice came out thin, like paper dragged over a table.
 
@@ -20,7 +20,7 @@ He was on the stool by the wall with his broom across his knees, as if he had be
 
 "I came down?"
 
-"From the toes, just before dawn, with a noise like a dropped sack of nails." He did not smile. "Your aunt was holding the rope at the time. She says it is the only time in her life she has been glad to be heavy."
+"From the toes, just before dawn, with a noise like a dropped sack of nails." He didn't smile. "Your aunt was holding the rope at the time. She says it is the only time in her life she has been glad to be heavy."
 
 I lay and listened to my own body. Everything was in the wrong place and nothing was missing. My arms were empty the way an arm is empty after a long carry, and under that was a hollow ache, as if a spoon had been taken to the middle of me. I remembered the court. I remembered Ferrow's pleasant voice saying a Gift acts on ground and stone. I remembered the rope singing, and Fitch's face, and a long slow rise in the wind with the whole Well opening out below.
 
@@ -40,7 +40,7 @@ I lay and listened to my own body. Everything was in the wrong place and nothing
 
 "Heavy as a sack of beans. She has told every person on her street that she can fly. Her mother is trying to teach her not to."
 
-A knot I had not known was there came undone in my chest. The bed creaked under me, and the sack on my left wrist clinked against the post.
+A knot I hadn't known was there came undone in my chest. The bed creaked under me, and the sack on my left wrist clinked against the post.
 
 "Anselm."
 
@@ -48,7 +48,7 @@ A knot I had not known was there came undone in my chest. The bed creaked under 
 
 "What was it?"
 
-He did not answer at once. He sat quite still on the stool, with his big knotted hands closed on the broom, and the light from the window found the lines of his face and left them there. I thought he would say Again. I thought he would say there was nothing to say and tell me to eat.
+He didn't answer at once. He sat quite still on the stool, with his big knotted hands closed on the broom, and the light from the window found the lines of his face and left them there. I thought he would say Again. I thought he would say there was nothing to say and tell me to eat.
 
 "Lift," he said.
 
@@ -82,9 +82,9 @@ I waited. Fitch stirred, mumbled the word bun, and went still.
 
 "It was a good belt," said Anselm. "That is all I will say about it."
 
-I thought of Isaura asking where to find river stones the week before she went. I filed it with the other things I did not know, and the file was getting heavy.
+I thought of Isaura asking where to find river stones the week before she went. I filed it with the other things I didn't know, and the file was getting heavy.
 
-"The stones are Ballast," I said slowly. "That is what you called them, the first morning."
+"The stones are Ballast," I said slowly. "That's what you called them, the first morning."
 
 "It is the right word. Keep it." He stood up. His knees cracked like a box lid. "I will take the sacks off you, and then you will do a thing for me."
 
@@ -108,7 +108,7 @@ I took the stone. It was warm from his hand. Cindra's needle lay on the stool be
 
 I made the mark. It was one scratch, no longer than a fingernail, and it took more strength than the rope had. The needle dragged. The line came up pale and clean on the dark river stone, as thin as a hair, and when I took the needle away it went on being there.
 
-I do not know what I had expected. A sound, perhaps. A small light. There was none of that. It was only a mark on a stone, in an old man's hand, on a morning when the whole of Highmarch was waiting to see what I was.
+I don't know what I had expected. A sound, perhaps. A small light. There was none of that. It was only a mark on a stone, in an old man's hand, on a morning when the whole of Highmarch was waiting to see what I was.
 
 "That is one," said Anselm.
 
@@ -124,7 +124,7 @@ I do not know what I had expected. A sound, perhaps. A small light. There was no
 
 He stopped in the doorway.
 
-"The Crown." I had not planned it. It came up out of the hollow place the way the laugh had come up in the air. "My mother's cord, and the stones, and the pillars leaning the wrong way. You have known all of it since the ridge. You said she was not the subject. She is. Tell me what is at the Crown."
+"The Crown." I hadn't planned it. It came up out of the hollow place the way the laugh had come up in the air. "My mother's cord, and the stones, and the pillars leaning the wrong way. You have known all of it since the ridge. You said she was not the subject. She is. Tell me what is at the Crown."
 
 He stood very still. His back was to me and the light fell past him down the stairs. For a moment I thought he would turn.
 
@@ -134,7 +134,7 @@ He stood very still. His back was to me and the light fell past him down the sta
 
 "Because I will not go back to it at the word of a boy who has been awake for as long as it takes to boil an egg." His voice was gentle, which was worse. "You will want it badly one day. I know. It will go better for you if you come to it with your feet under you and the stones counted. Not yet, Emrys."
 
-I had not heard him use my name in a room. He had said it once in the court and not known it. He knew it now, and he did not take it back.
+I hadn't heard him use my name in a room. He had said it once in the court and not known it. He knew it now, and he didn't take it back.
 
 "Count to fifty before you stand," he said, and went down the stairs.
 
@@ -150,7 +150,7 @@ He sat up on the boards in a heap of linen and straw, saw me, and gave a great s
 
 "It is written down," said Linnea, from the top of the stairs.
 
-She came in carrying a tray, which she set on the bed, and under her arm the chained book. She looked as though she had not slept either, and for the first time since I had known her she had inked her sleeve to the elbow. She opened the book on the sill and read it aloud without looking at me.
+She came in carrying a tray, which she set on the bed, and under her arm the chained book. She looked as though she hadn't slept either, and for the first time since I had known her she had inked her sleeve to the elbow. She opened the book on the sill and read it aloud without looking at me.
 
 "Entry seven. The forty-third day of spring. The midday wind, a strong one. Subject floated a stool and a half and rose for the better part of a night before the weight returned, just before dawn. Cause: Lift, per Anselm, who will not say more. Witness." Her voice caught, steadied. "All of Highmarch."
 
@@ -158,7 +158,7 @@ She came in carrying a tray, which she set on the bed, and under her arm the cha
 
 "I wrote it in the lane. I had to." She shut the book. "I was not going to put none."
 
-I laughed, and it hurt, and Fitch laughed with his face still wet. Linnea did not. She stood at the sill with her ink-black sleeve and her chained book and looked out of the window at the yard, where the light was coming up on the carts.
+I laughed, and it hurt, and Fitch laughed with his face still wet. Linnea didn't. She stood at the sill with her ink-black sleeve and her chained book and looked out of the window at the yard, where the light was coming up on the carts.
 
 "Em," she said.
 
@@ -166,7 +166,7 @@ I laughed, and it hurt, and Fitch laughed with his face still wet. Linnea did no
 
 "There is a man at the gate."
 
-I got to the window in two steps. Below, at the foot of the yard in the new light, a clerk in the Speaker's grey stood with a sealed paper in one hand and the other on the latch, as if he had been told not to knock and did not intend to wait. Behind him, up the lane, I could see four more, and behind them a cart with a small closed box on it, and on the box the broad white seal of the Speaker's hall.
+I got to the window in two steps. Below, at the foot of the yard in the new light, a clerk in the Speaker's grey stood with a sealed paper in one hand and the other on the latch, as if he had been told not to knock and didn't intend to wait. Behind him, up the lane, I could see four more, and behind them a cart with a small closed box on it, and on the box the broad white seal of the Speaker's hall.
 
 Cindra was crossing the yard to meet him with her sleeves rolled and a face like a closed door.
 

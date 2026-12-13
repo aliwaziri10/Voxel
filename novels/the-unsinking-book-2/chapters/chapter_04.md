@@ -6,11 +6,11 @@
 
 "Then perhaps a very careful person is counting buns."
 
-I knocked. I do not know why. A better boy would have gone to Lowell's study, been scolded for being late, and been grateful for the roof over the scolding. But the scratches were on the tin pan in front of me, five and a long one, and my hand lifted itself and rapped twice on the iron before I could argue it out of the idea.
+I knocked. I don't know why. A better boy would have gone to Lowell's study, been scolded for being late, and been grateful for the roof over the scolding. But the scratches were on the tin pan in front of me, five and a long one, and my hand lifted itself and rapped twice on the iron before I could argue it out of the idea.
 
 The counting stopped.
 
-For a long moment nothing at all came from the Hall, which is the way a room sounds when someone inside it is deciding not to breathe. Then a bolt slid, the door opened a hand's width, and a face came into the gap. It was young and pink and shiny, with ink on the cheek and more ink to both wrists, and it belonged to the new storekeeper, who looked at the four of us on his step as a man looks at the sea when he has only just been told it is cold.
+For a long moment nothing at all came from the Hall, which is the way a room sounds when someone inside it's deciding not to breathe. Then a bolt slid, the door opened a hand's width, and a face came into the gap. It was young and pink and shiny, with ink on the cheek and more ink to both wrists, and it belonged to the new storekeeper, who looked at the four of us on his step as a man looks at the sea when he has only just been told it's cold.
 
 "True," he said.
 
@@ -30,7 +30,7 @@ Nobody had asked him anything.
 
 "The grounds belong to Anselm," said Linnea, "and the scale belongs to the man who has kept it on that hook since before you were born, and he was not asked."
 
-"He was in the yard. I thought he must have known." The storekeeper looked, for a moment, very young. "I pushed it myself. The wheel is terrible. I said to Master Ferrow that the wheel was terrible, and he said that it would do."
+"He was in the yard. I thought he must have known." The storekeeper looked, for a moment, young. "I pushed it myself. The wheel is terrible. I said to Master Ferrow that the wheel was terrible, and he said that it would do."
 
 "Did he," said Linnea. She wrote that down.
 
@@ -58,7 +58,7 @@ I put my boot over the sill.
 
 It went out like a candle.
 
-I do not mean it hurt. It was worse than that. It was the same as when a clock stops in a quiet house, and the whole room goes on listening for it. The cold in my wrist did not fade. It stopped, between one breath and the next, and what was left was a small clean hollow, the size of a coin, where it had been.
+I don't mean it hurt. It was worse than that. It was the same as when a clock stops in a quiet house, and the whole room goes on listening for it. The cold in my wrist didn't fade. It stopped, between one breath and the next, and what was left was a small clean hollow, the size of a coin, where it had been.
 
 "Em," said Linnea, from somewhere ahead. "You have gone a very odd color."
 
@@ -74,31 +74,31 @@ The oat scale sat on a small table at the edge of the lamplight. Next to it lay 
 
 "I do them in the evening, when it is quiet," said the storekeeper.
 
-Linnea had not finished with the table. She copied the second row of marks into her ledger, line by line, and then she turned to the dais and looked at the brass weight for a good while with her head on one side. "Who cast it?"
+Linnea hadn't finished with the table. She copied the second row of marks into her ledger, line by line, and then she turned to the dais and looked at the brass weight for a good while with her head on one side. "Who cast it?"
 
 "I have not asked."
 
 "Who has the right to ask?"
 
-"Nobody has told me," he said, with great honesty. "It was here before the Hall had a door, I think. Or the door was cut to fit it. I put the cloth over it at night so that it does not get dusty." He looked at it fondly, as a man looks at a very old dog. "Everyone's Band is weighed against it. I should be sorry to let it down."
+"Nobody has told me," he said, with great honesty. "It was here before the Hall had a door, I think. Or the door was cut to fit it. I put the cloth over it at night so that it does not get dusty." He looked at it fondly, as a man looks at a old dog. "Everyone's Band is weighed against it. I should be sorry to let it down."
 
-"Nobody is going to let it down," said Fitch. "It is a loaf."
+"Nobody is going to let it down," said Fitch. "It's a loaf."
 
 "It is a great deal more than a loaf," said the storekeeper, and then, as if he had said too much, "True."
 
-"You do not have to do any more," I said. It came out hoarser than I meant. "The scale is not wrong."
+"You don't have to do any more," I said. It came out hoarser than I meant. "The scale isn't wrong."
 
 "No. I know. But if I stop, I shall have to think about it." He gave a small, unhappy smile, and I understood for the first time that he was as frightened as the boy on the roof. "I do not like this room. It does not echo. Have you noticed? You would think a round room would echo."
 
-I had not noticed. I noticed now. I said a word, to hear it, and my own voice went into the rock and did not come back.
+I hadn't noticed. I noticed now. I said a word, to hear it, and my own voice went into the rock and didn't come back.
 
 "Is it the Hall that does that?" said Fitch, in a whisper that rattled the pans. "Or the sinners?"
 
 "It is the rock," said a quiet voice behind us. "It is a good deal older than the House. It was here before anyone thought of stairs."
 
-I did not turn at once. I did not need to. The air in the doorway had changed, the way it changes when a door opens in a room where a window is open, and a small pleasant draft of the grey coat came in with it.
+I didn't turn at once. I didn't need to. The air in the doorway had changed, the way it changes when a door opens in a room where a window is open, and a small pleasant draft of the grey coat came in with it.
 
-"Master Ferrow," said the storekeeper, and then, because he could not help it, "True."
+"Master Ferrow," said the storekeeper, and then, because he couldn't help it, "True."
 
 "Thank you, I am glad to hear it." Ferrow came down the last of the steps and stood in the doorway with the lamplight on one side of his face. He had the small grey book under his arm. His hands were quite empty. "I came to see how the trials went. And I find the whole of the auditor's household has come to see too. How good of you all. How very prompt."
 
@@ -108,9 +108,9 @@ I did not turn at once. I did not need to. The air in the doorway had changed, t
 
 "The wheel was bent," I said.
 
-"Was it? These old trucks." He did not look at the truck. He looked at me. "You are pale, Master Thale. The Hall does that to many. It is the weight of the rock, they tell me. I have never felt it. I find it a most restful place."
+"Was it? These old trucks." He didn't look at the truck. He looked at me. "You are pale, Master Thale. The Hall does that to many. It is the weight of the rock, they tell me. I have never felt it. I find it a most restful place."
 
-I did not say anything. I did not think I could have said anything that did not shake. The hollow in my wrist was very still, and I stood in it as one stands in a house where somebody has just died. Ferrow smiled at me, and a moment later he looked down at his book, and his hand moved. It did not move as it had in the yard. It moved as a man's does when he has seen a thing he was waiting for, and does not wish to hurry.
+I didn't say anything. I didn't think I could have said anything that didn't shake. The hollow in my wrist was still, and I stood in it as one stands in a house where somebody has just died. Ferrow smiled at me, and a moment later he looked down at his book, and his hand moved. It didn't move as it had in the yard. It moved as a man's does when he has seen a thing he was waiting for, and doesn't wish to hurry.
 
 I had crossed one sill. I had said nothing. I had stood there.
 
@@ -122,7 +122,7 @@ He wrote it down anyway.
 
 "And will go back to Master Brannoch, Miss Drummond, as soon as it has been properly looked at." He said it so gently that it took me a moment to hear it. "Our storekeeper is most careful. He will see to it."
 
-The storekeeper looked at the paper in his hand, then at the dais, then at his own ten fingers. "True," he said, very faintly.
+The storekeeper looked at the paper in his hand, then at the dais, then at his own ten fingers. "True," he said, faintly.
 
 Ferrow stood back from the door to let us pass. We went up the steps in a line, Fitch first, Linnea last with the pole going tock on every stair, and I came between them with my hand against the cold wall to keep my feet. The last step was in daylight. The moment my boot crossed it, the cold came back into my wrist all at once, in a rush, and with such a leap that I nearly sat down on the ramp.
 
@@ -130,11 +130,11 @@ Ferrow stood back from the door to let us pass. We went up the steps in a line, 
 
 "It was the floor," I said.
 
-"It is always the floor," said Fitch, with great sympathy.
+"It's always the floor," said Fitch, with great sympathy.
 
 We walked the whole way across the ramp without saying anything. At the arch Linnea fell into step beside me and kept her eyes on the cobbles.
 
-"He wrote when you crossed the sill," she said, very low. "I was watching his hand."
+"He wrote when you crossed the sill," she said, low. "I was watching his hand."
 
 "I said nothing."
 
@@ -142,10 +142,10 @@ We walked the whole way across the ramp without saying anything. At the arch Lin
 
 "What does it say?"
 
-"It says he is counting the wrong things on purpose, and that he is very good at it." She did not look at me. "Em. You have to be better at nothing."
+"It says he is counting the wrong things on purpose, and that he is very good at it." She didn't look at me. "Em. You have to be better at nothing."
 
 "I do not know how to be better at nothing."
 
 "Nor do I," said Linnea. "That is why I wrote it down."
 
-Behind us, in the doorway at the foot of the steps, Ferrow stood alone, quite still. He had not turned to watch us go. He was looking down into the Hall, at the plate, at the beam, at the brass loaf on its dais, and he was smiling at them in just the way he smiled at me.
+Behind us, in the doorway at the foot of the steps, Ferrow stood alone, quite still. He hadn't turned to watch us go. He was looking down into the Hall, at the plate, at the beam, at the brass loaf on its dais, and he was smiling at them in just the way he smiled at me.

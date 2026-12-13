@@ -10,7 +10,7 @@ It was the dead middle of the night, and the wash house smelled of soap and cold
 
 It was the young Warden. He had followed us from the kitchen with a knife in one hand and a half-peeled onion in the other, and he stood in the doorway red to the ears, looking at the floor.
 
-"I am to take you to the Office at dawn," he said. "For protection. I asked what comes after protection. I was told that it is not my concern." He swallowed. "It is my concern. I have peeled a great many onions at your elbow." Then he turned his back on all of us, and faced the yard, and began, in a very loud voice, to peel the onion. "I shall be here. Counting. I have not yet reached the end."
+"I am to take you to the Office at dawn," he said. "For protection. I asked what comes after protection. I was told that it is not my concern." He swallowed. "It is my concern. I have peeled a great many onions at your elbow." Then he turned his back on all of us, and faced the yard, and began, in a loud voice, to peel the onion. "I shall be here. Counting. I have not yet reached the end."
 
 Cindra looked at his back for a long time.
 
@@ -46,7 +46,7 @@ It was a street.
 
 That was the thing I hadn't expected. I had thought of a tunnel, a drain, a crawl. It was a street. It had a kerb and a gutter and the stumps of iron lamp-posts every twenty paces, and on either side of it, in walls of black stone, stood the doorways of houses, bricked up, each with its step and its iron scraper, as though the whole lane had been lowered into the ground one night with the people still inside. The vault curved overhead, low and sweating. Lucan's lantern threw our shadows far ahead of us, long and thin and wavering, and the only sound was the drip of water and the slap of Cindra's boots.
 
-"The Under Street," said Lucan. His voice was very small. "It was the lower town. They built the Terraces over it, four hundred years ago, and nobody remembers why." He stopped. "There. Look up."
+"The Under Street," said Lucan. His voice was small. "It was the lower town. They built the Terraces over it, four hundred years ago, and nobody remembers why." He stopped. "There. Look up."
 
 I looked.
 

@@ -120,7 +120,7 @@ Vey climbed the ladder before we had finished. He came up one rung at a time wit
 
 "The barley cart did not come," he said, when he had taken the book out. "It was due by the paper of shelter. There is a notice on the far side of the new wall. A Warden threw it over, wrapped round a stone." He flattened it. "The Office regrets that rations cannot be delivered to a house with which it has no road."
 
-We all looked down at the great grey bar across the Upper Street, with the print of two hundred hands in it. We had been very proud of it.
+We all looked down at the great grey bar across the Upper Street, with the print of two hundred hands in it. We had been proud of it.
 
 "How long?" said Linnea.
 
@@ -154,7 +154,7 @@ His jaw worked. I watched him try. I watched the words come up to his teeth, aft
 
 The pipe made a noise.
 
-It wasn't a knock. It was long, and thin, and it went on, a harsh dry drawing of metal on metal from very far away, as though the end of a poker were being hauled along the iron by an arm that hadn't much strength in it. It stopped. It began again, shorter.
+It wasn't a knock. It was long, and thin, and it went on, a harsh dry drawing of metal on metal from far away, as though the end of a poker were being hauled along the iron by an arm that hadn't much strength in it. It stopped. It began again, shorter.
 
 A long scrape is danger.
 

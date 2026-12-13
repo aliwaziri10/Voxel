@@ -76,9 +76,9 @@ There were three knots very close together. A gap. And then one.
 
 I held it.
 
-Three, and one. It was the knock at our door. It was what I rapped on the pipe, and what Cindra rapped back. All is well, it's I, you may open. I had thought for eleven years that it was a thing Cindra had made up, a poor woman's code for the cellar. It had never been Cindra's. It was tied in a cord that a Surveyor had kept at her belt, in the dark, where she could read it with her fingers. It was the answer. She had tied the answer.
+Three, and one. It was the knock at our door. It was what I rapped on the pipe, and what Cindra rapped back. All is well, it is I, you may open. I had thought for eleven years that it was a thing Cindra had made up, a poor woman's code for the cellar. It had never been Cindra's. It was tied in a cord that a Surveyor had kept at her belt, in the dark, where she could read it with her fingers. It was the answer. She had tied the answer.
 
-Someone had knocked three and three to her from the bottom of the Well. And she, who was the calmest person that Anselm had ever met, had knocked back with the only knock that she had, the one that meant *it's I.* Then she had gone to the plate to see who it was that had answered.
+Someone had knocked three and three to her from the bottom of the Well. And she, who was the calmest person that Anselm had ever met, had knocked back with the only knock that she had, the one that meant *it is I.* Then she had gone to the plate to see who it was that had answered.
 
 "Anselm."
 

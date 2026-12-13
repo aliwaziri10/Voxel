@@ -2,13 +2,13 @@
 
 The first thing Sorrel did on the ramp was laugh.
 
-It was the twenty-first day of spring, a clean cold morning with the wind coming up off the Well, and we had been walking for an hour down the great switchbacking road that links Terrace One to Terrace Two. It is the widest road I have ever stood on. Two carts can pass on it with a hand's breadth to spare, and every bend has a low stone parapet on the outer side that comes to a hauler's knee. Beyond the parapet there is nothing at all. The wall of the Well falls away in grey ribs, and the cold comes up from it, and a long way down, where the haze begins, a few gold lamps hang in the dark like the first stars of an evening that does not end.
+It was the twenty-first day of spring, a clean cold morning with the wind coming up off the Well, and we had been walking for an hour down the great switchbacking road that links Terrace One to Terrace Two. It's the widest road I have ever stood on. Two carts can pass on it with a hand's breadth to spare, and every bend has a low stone parapet on the outer side that comes to a hauler's knee. Beyond the parapet there's nothing at all. The wall of the Well falls away in grey ribs, and the cold comes up from it, and a long way down, where the haze begins, a few gold lamps hang in the dark like the first stars of an evening that doesn't end.
 
-Sorrel had run ahead to the first bend and stood on the parapet with her arms out and her sack coat flapping. Dross had said "That is a very low wall" in a pained voice. Fitch had said she was in no danger, she was a girl and not a goat. She had said, "Goats are cleverer," and laughed, and the laugh went out over the drop and did not come back.
+Sorrel had run ahead to the first bend and stood on the parapet with her arms out and her sack coat flapping. Dross had said "That is a very low wall" in a pained voice. Fitch had said she was in no danger, she was a girl and not a goat. She had said, "Goats are cleverer," and laughed, and the laugh went out over the drop and didn't come back.
 
 Then she stopped.
 
-She did not wobble. She did not call out. She simply went still all at once, the way a bird goes still on a branch when a shadow crosses the ground, and her arms came down slowly to her sides.
+She didn't wobble. She didn't call out. She simply went still all at once, the way a bird goes still on a branch when a shadow crosses the ground, and her arms came down slowly to her sides.
 
 "Em," she said.
 
@@ -22,13 +22,13 @@ I was already climbing up beside her. "What is it?"
 
 Behind us, Linnea had opened her ledger without being told. She had her pencil in her fist and her eyes on the carter, and I heard her say, in her clearest voice, to nobody, "Count."
 
-I looked down the ramp. The cart was a long loaded hauler, two wheels, canvas sides, a brown mule, a carter walking at its head with his hand on the bridle. Sacks were stacked to the rail. On the tailboard sat a small girl of about six with her legs hanging over and a bundle in her lap, kicking her boots against the wheel. She was singing. I could not hear the tune. I could only see her mouth.
+I looked down the ramp. The cart was a long loaded hauler, two wheels, canvas sides, a brown mule, a carter walking at its head with his hand on the bridle. Sacks were stacked to the rail. On the tailboard sat a small girl of about six with her legs hanging over and a bundle in her lap, kicking her boots against the wheel. She was singing. I couldn't hear the tune. I could only see her mouth.
 
 "Is the carter a hauler?" said Sorrel.
 
 "He wears the cart badge."
 
-"Then he knows what I am." She took one breath and filled her chest with it, all of it, and I understood what it cost her, a twelve-year-old in a coat cut from a sack, to stand on a wall with the Rim's finest hanging on her words and shout at a stranger. She cupped her hands. She did not shout like a child. She shouted like a hauler's girl, flat and hard, from the belly.
+"Then he knows what I am." She took one breath and filled her chest with it, all of it, and I understood what it cost her, a twelve-year-old in a coat cut from a sack, to stand on a wall with the Rim's finest hanging on her words and shout at a stranger. She cupped her hands. She didn't shout like a child. She shouted like a hauler's girl, flat and hard, from the belly.
 
 "CARTER! The Says is telling you! Get the mule off the shafts! Three breaths!"
 
@@ -42,7 +42,7 @@ Nobody watched the cart. I noticed it then, as I have noticed it since, with the
 
 "One!" shouted Linnea. She had her pencil up like a conductor's baton. "Two!"
 
-The mule felt it first. I will always remember that. It flung up its head and the whites of its eyes showed, and its ears went flat to its skull, and it began to back, a hoof at a time, into the shafts. The carter had been a hauler for thirty years. He did not wait for a third word. He grabbed for the traces with both hands, and he did the thing that every hauler knows and none of them wants to do, which is to cut the mule loose from the cart and let the cart look after itself.
+The mule felt it first. I will always remember that. It flung up its head and the whites of its eyes showed, and its ears went flat to its skull, and it began to back, a hoof at a time, into the shafts. The carter had been a hauler for thirty years. He didn't wait for a third word. He grabbed for the traces with both hands, and he did the thing that every hauler knows and none of them wants to do, which is to cut the mule loose from the cart and let the cart look after itself.
 
 The knife flashed. The mule bolted forward and up the ramp, away from the parapet, and the carter went after it by the bridle.
 
@@ -56,33 +56,33 @@ It came up the road.
 
 I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a hand along a table, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
 
-It did not tip. It slid. The mule was gone from the shafts, and the long cart rolled backward under the push of the wind with its wheels screaming on the stone, and the child on the tailboard went with it, still sitting, still holding her bundle, with her mouth wide open and no sound coming out.
+It didn't tip. It slid. The mule was gone from the shafts, and the long cart rolled backward under the push of the wind with its wheels screaming on the stone, and the child on the tailboard went with it, still sitting, still holding her bundle, with her mouth wide open and no sound coming out.
 
 It was heading for the parapet.
 
-I started to run. I had my hand at my belt before I knew it, and I felt the cold begin to come up in my palm, and the whole bright mass of the day narrowed down to a girl on a tailboard and a low stone wall and a long way down. I knew what I could do. I could put Lightness on a wheel, or on the girl, or on the whole back end of the cart, if I could touch it, and I could not touch it, because it was forty paces away and moving.
+I started to run. I had my hand at my belt before I knew it, and I felt the cold begin to come up in my palm, and the whole bright mass of the day narrowed down to a girl on a tailboard and a low stone wall and a long way down. I knew what I could do. I could put Lightness on a wheel, or on the girl, or on the whole back end of the cart, if I could touch it, and I couldn't touch it, because it was forty paces away and moving.
 
 Then I saw Brindle's eyes on my hand.
 
-He had not moved. He stood with his apple at his mouth and his broad face blank, and his eyes were on my belt and not on the cart. And behind him Ferrow's smile had not changed by a hair.
+He hadn't moved. He stood with his apple at his mouth and his broad face blank, and his eyes were on my belt and not on the cart. And behind him Ferrow's smile hadn't changed by a hair.
 
 I took my hand off my belt.
 
-I have thought about that second more than I have thought about almost anything. It was not a choice. It was only a sort of stop, as when a man puts his foot out for a stair that is not there. Then I ran on, with nothing in my hands, and I heard Linnea shout "Fitch!" behind me in a voice I had never heard from her.
+I have thought about that second more than I have thought about almost anything. It wasn't a choice. It was only a sort of stop, as when a man puts his foot out for a stair that isn't there. Then I ran on, with nothing in my hands, and I heard Linnea shout "Fitch!" behind me in a voice I had never heard from her.
 
 Fitch went by me like a landslide.
 
-I had never seen him run. He is a big boy and he is slow to anything but a bun, and he came down that road in great pounding bounds with his Clay Band bright on his wrist and a roar coming out of him that was not words. The wind hit him from the side. He leaned into it. He reached the cart a pace ahead of the parapet, and he did not stop it, because no one could have stopped it. He dropped to his knees on the stone beside the near wheel, laid both palms flat on the iron tire, and shut his eyes.
+I had never seen him run. He is a big boy and he is slow to anything but a bun, and he came down that road in great pounding bounds with his Clay Band bright on his wrist and a roar coming out of him that wasn't words. The wind hit him from the side. He leaned into it. He reached the cart a pace ahead of the parapet, and he didn't stop it, because no one could have stopped it. He dropped to his knees on the stone beside the near wheel, laid both palms flat on the iron tire, and shut his eyes.
 
 I saw the metal move.
 
-I have seen Linnea shape the iron cap of her pole into a brace, and it was a gentle, slow thing, like warm wax. This was not gentle. It was a boy telling iron what to do and iron doing it in a hurry. The tire flared out along its whole length into a ragged flange, as wide as my hand, and bit into the crack between two paving stones, and held. The wheel stopped turning. The cart screamed, and shuddered, and slewed around on that one fixed point until its tail swung out over the parapet and hung there, and the child with it, rocking over the drop with her legs kicking at the dark.
+I have seen Linnea shape the iron cap of her pole into a brace, and it was a gentle, slow thing, like warm wax. This wasn't gentle. It was a boy telling iron what to do and iron doing it in a hurry. The tire flared out along its whole length into a ragged flange, as wide as my hand, and bit into the crack between two paving stones, and held. The wheel stopped turning. The cart screamed, and shuddered, and slewed around on that one fixed point until its tail swung out over the parapet and hung there, and the child with it, rocking over the drop with her legs kicking at the dark.
 
-"Em!" yelled Fitch, with his face against the wheel. "I cannot do the other one! It is too far!"
+"Em!" yelled Fitch, with his face against the wheel. "I can't do the other one! It's too far!"
 
-I got there. I did not think. I put one hand on the tailboard and one on the child, and I picked her up as one picks a cat, by the middle, with her bundle crushed between us, and hauled her in over the wood and onto the road. We went down together in a heap. She did not scream. She stared at me with her mouth open and said, in a very clear small voice, "That was not the way it goes."
+I got there. I didn't think. I put one hand on the tailboard and one on the child, and I picked her up as one picks a cat, by the middle, with her bundle crushed between us, and hauled her in over the wood and onto the road. We went down together in a heap. She didn't scream. She stared at me with her mouth open and said, in a clear small voice, "That was not the way it goes."
 
-"No," I said, into her hair. "It was not."
+"No," I said, into her hair. "It wasn't."
 
 The wind went over us.
 
@@ -108,7 +108,7 @@ The child looked at Fitch. Then she looked at the wheel, and at the iron, and at
 
 "I shall be one," said the girl, with enormous dignity. "I shall carry a pole. Papa says I may not, but I shall."
 
-The carter arrived, very out of breath, with the mule behind him and his face the color of tallow. He dropped to one knee beside his daughter and did not say anything for a long moment. Then he looked up, past me, to the girl on the parapet with her hair blowing across her face.
+The carter arrived, very out of breath, with the mule behind him and his face the color of tallow. He dropped to one knee beside his daughter and didn't say anything for a long moment. Then he looked up, past me, to the girl on the parapet with her hair blowing across her face.
 
 "The Says," he said. "The Says told me."
 
@@ -122,13 +122,13 @@ Sorrel had come down off the wall. She stood a little way off with her fists in 
 
 He laughed, a wet shaky laugh. A group of haulers had gathered on the bend above and below, three or four carts drawn up in a line, and a man in a leather apron was already calling that the Says had saved a child on the ramp, and I heard the word go along the road like a spark.
 
-Nobody saw the Wardens. That was the thing I noticed. Nobody was looking at them at all. Dross stood at the edge of the road with his hands hanging, staring at Sorrel, and his lips were moving, and I think he was counting something that was not numbers. Brindle's apple had been halfway eaten, white and brown, and he looked down at it as if he had forgotten what it was for. He had not used his Gift. He had not moved a step. He had stood there while a child hung over a drop, and he had been looking at Sorrel.
+Nobody saw the Wardens. That was the thing I noticed. Nobody was looking at them at all. Dross stood at the edge of the road with his hands hanging, staring at Sorrel, and his lips were moving, and I think he was counting something that wasn't numbers. Brindle's apple had been halfway eaten, white and brown, and he looked down at it as if he had forgotten what it was for. He hadn't used his Gift. He hadn't moved a step. He had stood there while a child hung over a drop, and he had been looking at Sorrel.
 
 Not at the cart. At the girl who told us about the cart.
 
 "Linnea," I said. I had hold of her sleeve, and I spoke very low. "Write down who looked at what."
 
-She did not ask. She turned a page, and I saw her pencil begin to move, and I saw her mouth go thin.
+She didn't ask. She turned a page, and I saw her pencil begin to move, and I saw her mouth go thin.
 
 "They watched her," said Linnea. "Not the road. I counted them. Dross and Brindle both. They had their backs to the bend and they never turned round." She tapped the page. "Em. They were not here for the cart. They were here to see whether she was right."
 
@@ -140,7 +140,7 @@ I looked at the road. It was strewn with sacks and torn canvas, and haulers were
 
 "That is six," said Dross.
 
-He had stopped counting to himself. His voice cut across the road clear and high, in the pedantic tone he uses when a thing has refused to add up. He had been looking along our line, pointing one long finger at each of us in turn. "Master Thale. Miss Drummond. Master Pennywhistle. The Weather Hand. Brindle." He did not point at himself. "That is six. I counted seven at the top of the ramp."
+He had stopped counting to himself. His voice cut across the road clear and high, in the pedantic tone he uses when a thing has refused to add up. He had been looking along our line, pointing one long finger at each of us in turn. "Master Thale. Miss Drummond. Master Pennywhistle. The Weather Hand. Brindle." He didn't point at himself. "That is six. I counted seven at the top of the ramp."
 
 Nobody spoke.
 
@@ -150,7 +150,7 @@ Nobody spoke.
 
 We turned.
 
-Henrik Ferrow was leaning on the parapet at the last bend, as comfortable as a man on a garden wall, with his gloves in one hand and the grey book shut under his arm. He had been there, I think, from the beginning. The dust had not touched him. There was not a speck on his coat. He wore his smile like a coat of its own, and in the other glove, held in two fingers with a delicacy I could never have matched, he had a warm brown bun.
+Henrik Ferrow was leaning on the parapet at the last bend, as comfortable as a man on a garden wall, with his gloves in one hand and the grey book shut under his arm. He had been there, I think, from the beginning. The dust hadn't touched him. There wasn't a speck on his coat. He wore his smile like a coat of its own, and in the other glove, held in two fingers with a delicacy I could never have matched, he had a warm brown bun.
 
 Fitch stared at it.
 

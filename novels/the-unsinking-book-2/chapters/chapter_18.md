@@ -10,17 +10,17 @@ Fitch pushed me into the oat sacks three times before the sun cleared the wheel 
 
 "Again," said Anselm.
 
-He sat on an upturned bucket by the door with his broom across his knees, watching as if it were a very slow play. It was the thirty-fourth day of autumn, the morning after Ferrow's sack, and nobody in the shed had said a word about it. Instead there was a chalk ring on the floor as wide as a cart wheel, which was the plate in the Hall as I had described it, and a sack of oats in the pan of the oat scale, weighed twice by Anselm himself and left alone since. I was to stand in the ring with my right hand on the hook and do nothing. Anselm had said so at first light, in the voice of a notice, and then he had sent for Fitch.
+He sat on an upturned bucket by the door with his broom across his knees, watching as if it were a slow play. It was the thirty-fourth day of autumn, the morning after Ferrow's sack, and nobody in the shed had said a word about it. Instead there was a chalk ring on the floor as wide as a cart wheel, which was the plate in the Hall as I had described it, and a sack of oats in the pan of the oat scale, weighed twice by Anselm himself and left alone since. I was to stand in the ring with my right hand on the hook and do nothing. Anselm had said so at first light, in the voice of a notice, and then he had sent for Fitch.
 
-I got up, brushed off the oats, put my feet in the chalk and took hold of the hook. The needle sat on the notch. Linnea waited at the dial with her pencil, and on the inside of her wrist, where the ink had not yet been washed off, it said thirty-seven, and under it, two.
+I got up, brushed off the oats, put my feet in the chalk and took hold of the hook. The needle sat on the notch. Linnea waited at the dial with her pencil, and on the inside of her wrist, where the ink hadn't yet been washed off, it said thirty-seven, and under it, two.
 
 "True," said Linnea.
 
-Fitch leaned. I did not go anywhere this time. The hook swung, and the cold in my wrist put its head up at the jolt, and I said the gate, and the needle rocked and came back.
+Fitch leaned. I didn't go anywhere this time. The hook swung, and the cold in my wrist put its head up at the jolt, and I said the gate, and the needle rocked and came back.
 
-"True. Dates." She did not look up. "The thirty-sixth day. The Hall at first light. The seventy-first day. The shaft. Thirty-seven days to the shaft and two to the plate. Two. Two. Two."
+"True. Dates." She didn't look up. "The thirty-sixth day. The Hall at first light. The seventy-first day. The shaft. Thirty-seven days to the shaft and two to the plate. Two. Two. Two."
 
-"That is a very dull voice for a threat," said Fitch.
+"That's a very dull voice for a threat," said Fitch.
 
 "It is the voice I read dates in. I did not choose it." The needle shivered. "True."
 
@@ -34,7 +34,7 @@ The door opened a crack, and a round face looked in. "Master Ferrow ate one of m
 
 "That is what I was afraid of." The face withdrew. The door closed.
 
-Anselm had not moved. He sat with his chin on the end of the broom handle and watched the needle and not me, and when it was still he got up, which he did in two parts, and leaned the broom against the wall.
+Anselm hadn't moved. He sat with his chin on the end of the broom handle and watched the needle and not me, and when it was still he got up, which he did in two parts, and leaned the broom against the wall.
 
 "That is a drill for a man who means to push," he said. "He will not push. He did not push yesterday." He walked up and planted himself in front of the ring with his hands folded, which he never does, and I saw that he was going to do a dreadful thing. "Good morning, Master Thale."
 
@@ -42,7 +42,7 @@ It was Ferrow's voice. It was the shape of it, with the music taken out, the way
 
 "You are pale," said Anselm. "Have you slept? I do worry. A boy so young, and so much asked of him. I find the Hall very restful, and I should so like you to find it so."
 
-Linnea's pencil slipped. I held the hook. I held it with the whole front of my head, and I knew I was grinning, and then I was not. It was the last line that did it. He had said it so gently. A boy who has spent a season waiting to be struck does not know where to put kindness, and the cold came up behind my eyes like heat from a stove, and the needle ran a hair short of the notch and stood there.
+Linnea's pencil slipped. I held the hook. I held it with the whole front of my head, and I knew I was grinning, and then I wasn't. It was the last line that did it. He had said it so gently. A boy who has spent a season waiting to be struck doesn't know where to put kindness, and the cold came up behind my eyes like heat from a stove, and the needle ran a hair short of the notch and stood there.
 
 "Short," said Linnea quietly. "By a hair. That is a leak."
 
@@ -56,7 +56,7 @@ Fitch cleared his throat. He took a long breath and a large step toward the ring
 
 Nobody said anything.
 
-"I am so sorry," said Fitch, from the sacks.
+"I'm so sorry," said Fitch, from the sacks.
 
 "Do not move." Linnea had put the pencil behind her ear and gone down on her knees with the pole under her arm, and she was gathering the sheets with great speed and no expression. "Not one inch. You are lying on the twelve strokes."
 
@@ -64,7 +64,7 @@ Nobody said anything.
 
 "You are lying on my sums." She drew one out, shook off the oats, and smoothed it on her knee. "It was true at the first shove, true at the second, a hair heavy at the shout, a hair short at the kindness. I have it. I have all of it. I should like it very much if nobody fell on anything else."
 
-She had a gift for saying the one thing a room did not need to be told. I laughed, and Anselm did not, and then I saw the corner of his mouth do what Lowell's had done in the study, a small reluctant movement, and the broom handle shook.
+She had a gift for saying the one thing a room didn't need to be told. I laughed, and Anselm didn't, and then I saw the corner of his mouth do what Lowell's had done in the study, a small reluctant movement, and the broom handle shook.
 
 "Dusk," he said. "The arch. You and I."
 
@@ -72,11 +72,11 @@ She had a gift for saying the one thing a room did not need to be told. I laughe
 
 "I know," said Anselm, and that was all the answer anybody got.
 
-At dusk he walked me to the wheel house arch and did not say where we were going, because it was not far. The table had gone from under it and the cobbles were bare, and the great black bulk of the wheel house leaned over us with the last of the light on its roof. Ten paces off the rail ran round the open shaft, and past the gap in the rail at the beam's foot the air had begun to breathe. It does that at dusk. Cold damp air comes up out of the Well and sighs over the stone lip like a sleeper turning over, and every boy in Highmarch learns to lean away from it.
+At dusk he walked me to the wheel house arch and didn't say where we were going, because it wasn't far. The table had gone from under it and the cobbles were bare, and the great black bulk of the wheel house leaned over us with the last of the light on its roof. Ten paces off the rail ran round the open shaft, and past the gap in the rail at the beam's foot the air had begun to breathe. It does that at dusk. Cold damp air comes up out of the Well and sighs over the stone lip like a sleeper turning over, and every boy in Highmarch learns to lean away from it.
 
 "Stand there," said Anselm. "Under the roof. Count."
 
-I stood under the arch. It was roofed, and the cold in my wrist, which had been a coin all day, lay down like a seed. I counted. I do not know what number I reached. It was a small, easy, comfortable nothing, and I was as glad of it as a man is of a tooth that has stopped hurting.
+I stood under the arch. It was roofed, and the cold in my wrist, which had been a coin all day, lay down like a seed. I counted. I don't know what number I reached. It was a small, easy, comfortable nothing, and I was as glad of it as a man is of a tooth that has stopped hurting.
 
 "Do not be glad," said Anselm, behind me.
 
@@ -86,19 +86,19 @@ I stood under the arch. It was roofed, and the cold in my wrist, which had been 
 
 I walked out.
 
-It returned at the third step. I had been told it would, and I had even been told how, and it did not help in the least. It returned the way a door returns when the wind takes it, the whole cold at once, a slam under my wrist and a roar behind it, and it did not go into the iron or the stone or the air. It went into me. My heels left the cobbles. I felt it happen, the way you feel a stair that is not there, and the dusk wind from the shaft slid under my coat like a palm and found a boy who weighed no more than a hat.
+It returned at the third step. I had been told it would, and I had even been told how, and it didn't help in the least. It returned the way a door returns when the wind takes it, the whole cold at once, a slam under my wrist and a roar behind it, and it didn't go into the iron or the stone or the air. It went into me. My heels left the cobbles. I felt it happen, the way you feel a stair that isn't there, and the dusk wind from the shaft slid under my coat like a palm and found a boy who weighed no more than a hat.
 
-I went up a thumb. Then a hand. The lip slid under my boots, and I was over the gap with nothing beneath me but ten paces of black stone going green and then grey, and the wind took me by the coat and leaned, a cork on a pond, turning with whatever the air felt like doing. I could not steer. I had never been able to steer. I hung over the Well with my arms out, trying to be a weathercock, and a grip took me by the belt.
+I went up a thumb. Then a hand. The lip slid under my boots, and I was over the gap with nothing beneath me but ten paces of black stone going green and then grey, and the wind took me by the coat and leaned, a cork on a pond, turning with whatever the air felt like doing. I couldn't steer. I had never been able to steer. I hung over the Well with my arms out, trying to be a weathercock, and a grip took me by the belt.
 
 It was a hand. It had been there since the arch, and I had taken it for an old man steadying himself. It closed on the buckle end of the leather, and the five stones that I had cursed all summer dragged on my hips, and I swung round on the end of them, and the whole length of Anselm's arm went tight.
 
 "The gate," he said, behind me. He sounded as though he were talking to a goat on a roof. "Say it."
 
-I could not. My mouth would not shape it. The wind turned me a little further out, and the belt creaked, and I heard Anselm's boots scrape on the lip, a long hard drag of leather on stone, and the cold in my wrist stood up and sang.
+I couldn't. My mouth wouldn't shape it. The wind turned me a little further out, and the belt creaked, and I heard Anselm's boots scrape on the lip, a long hard drag of leather on stone, and the cold in my wrist stood up and sang.
 
 "Em," said Anselm, low. "Say it."
 
-"Gate," I said. It came out as a croak. I said it again, and found the iron post of the rail in my head, a plain cold heavy thing that had stood in the same place for longer than I had been alive, and I put my whole weight on it. Not my weight. The weight I did not have. The weight came back from the toes up, the way water comes back into a boot, and the cobbles hit my heels, and I sat down hard on the stone lip with my legs over the shaft and Anselm's hand still locked in my belt.
+"Gate," I said. It came out as a croak. I said it again, and found the iron post of the rail in my head, a plain cold heavy thing that had stood in the same place for longer than I had been alive, and I put my whole weight on it. Not my weight. The weight I didn't have. The weight came back from the toes up, the way water comes back into a boot, and the cobbles hit my heels, and I sat down hard on the stone lip with my legs over the shaft and Anselm's hand still locked in my belt.
 
 Neither of us said anything for a good while. He let go of the buckle by degrees, one finger at a time, as if the belt might go off. Then he sat down beside me, which took a long time, and put the heels of his hands against his knees.
 
@@ -110,7 +110,7 @@ Neither of us said anything for a good while. He let go of the buckle by degrees
 
 "You could have told me."
 
-"I told you. You were glad." He did not look at me. He looked at the Well, which dropped away into the dusk, and the wind that had nearly taken me rose on out of it and past us and did not seem to care. "If I had said it was coming, you would have waited for it. You would have stood in that arch stiff as a post, counting breaths, and walked out with every muscle you own set against it, and it would have taken you all the same. The Hall does not give warning. It does not do anything. It takes the cold from you, and it is only when you leave that the cold comes back, and by then you have stopped looking."
+"I told you. You were glad." He didn't look at me. He looked at the Well, which dropped away into the dusk, and the wind that had nearly taken me rose on out of it and past us and didn't seem to care. "If I had said it was coming, you would have waited for it. You would have stood in that arch stiff as a post, counting breaths, and walked out with every muscle you own set against it, and it would have taken you all the same. The Hall does not give warning. It does not do anything. It takes the cold from you, and it is only when you leave that the cold comes back, and by then you have stopped looking."
 
 I looked at my hands. They were shaking, and they were light. I could feel the cold sitting in my wrist like a hot stone in a pocket, thin and spent, and I knew I would find myself a thumb above the pencil mark at the shed wall before the night was done.
 
@@ -130,13 +130,13 @@ They were all in the shed, as I had known they would be. Fitch had gone to sleep
 
 "Against the wall," she said.
 
-I stood against the wall. She did not ask. She drew a short bar across the plank at the top of my head, and she looked at it, and she looked at me.
+I stood against the wall. She didn't ask. She drew a short bar across the plank at the top of my head, and she looked at it, and she looked at me.
 
 "You are a thumb high."
 
 "It was Anselm's lesson."
 
-"It was a very dull lesson to be a thumb high from." But she wrote it, in her small, tight hand, light, a thumb, fades by dawn, and she did not ask any more. After a while she tapped the pencil on her board. She had gone back to the third column of the BAND ROCK TERRACE sheet, and I saw that her eyes were on the line she had ruled under twice the night Lucan mended the pin.
+"It was a very dull lesson to be a thumb high from." But she wrote it, in her small, tight hand, light, a thumb, fades by dawn, and she didn't ask any more. After a while she tapped the pencil on her board. She had gone back to the third column of the BAND ROCK TERRACE sheet, and I saw that her eyes were on the line she had ruled under twice the night Lucan mended the pin.
 
 "Ferrow's sack," she said.
 

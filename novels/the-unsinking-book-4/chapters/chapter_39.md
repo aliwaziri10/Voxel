@@ -2,11 +2,11 @@
 
 On the morning of my seventeenth birthday, Fitch sat on my feet.
 
-He did it very gently. He sat on the end of the bed with a plate on his knee and an expression of intense, secret joy, and when I opened my eyes he held the plate out in front of him with both hands, as a man presents a sword.
+He did it gently. He sat on the end of the bed with a plate on his knee and an expression of intense, secret joy, and when I opened my eyes he held the plate out in front of him with both hands, as a man presents a sword.
 
 "Happy birthday," said Fitch.
 
-On the plate was a bun. It was a small hard brown bun, and it had a currant in the middle of it, and it was the color and very nearly the weight of a river stone.
+On the plate was a bun. It was a small hard brown bun, and it had a currant in the middle of it, and it was the color and nearly the weight of a river stone.
 
 "It's thirty days old," said Fitch. "I saved it. I want it understood that it isn't stale. It's cured."
 
@@ -16,7 +16,7 @@ On the plate was a bun. It was a small hard brown bun, and it had a currant in t
 
 I took the first bite. I nearly lost a tooth. It was, without exception, the best bun that I have ever eaten, and I told him so, and he went red to the roots of his hair, and ate the other half in two swallows with his eyes shut.
 
-They had all come. I should have known that they would. They came in one after another, as I lay there with my face full of currant, as if there had been a signal. Sorrel had written out the price of barley in nine towns, in her best hand, with a border, and she gave it to me folded in four and said that it was the most useful thing that she knew. Lucan gave me a note. It was from his father. It said, *Many happy returns of the day. The enclosed has been checked,* and the enclosed was a very good pen. Lucan stood in the doorway with his scarf pulled up while I read it and said that if I made one remark he would leave.
+They had all come. I should have known that they would. They came in one after another, as I lay there with my face full of currant, as if there had been a signal. Sorrel had written out the price of barley in nine towns, in her best hand, with a border, and she gave it to me folded in four and said that it was the most useful thing that she knew. Lucan gave me a note. It was from his father. It said, *Many happy returns of the day. The enclosed has been checked,* and the enclosed was a good pen. Lucan stood in the doorway with his scarf pulled up while I read it and said that if I made one remark he would leave.
 
 I didn't make a remark. I put the pen in my pocket.
 
@@ -38,11 +38,11 @@ I hadn't heard her come in. She had the ledger under one arm. She bent over the 
 
 "It is yours."
 
-"It is not mine. I should only like to read it." She took it as one takes a very hot dish, with both hands and a cloth.
+"It is not mine. I should only like to read it." She took it as one takes a hot dish, with both hands and a cloth.
 
 Anselm came last. He stood in the door with his bandaged hands held in front of him, as if they were two loaves that he was afraid of dropping, and his hat under his arm. He didn't say happy birthday. He said, "Hold out your hand."
 
-It was a stone. It lay in the white cloth that bound his palm, flat and grey and river-polished, about the size of a hen's egg cut in half. I knew where it was from before he spoke. It had that cold, bright, scoured look that comes of lying for a very long time at the foot of a great drop.
+It was a stone. It lay in the white cloth that bound his palm, flat and grey and river-polished, about the size of a hen's egg cut in half. I knew where it was from before he spoke. It had that cold, bright, scoured look that comes of lying for a long time at the foot of a great drop.
 
 "I went to the north lip," said Anselm. "Where the line went down. There is a little shelf under it where the water runs. I thought that you would be wanting one."
 
@@ -54,7 +54,7 @@ I scratched it that night, by the lamp, on the one I wore nearest the clasp, bel
 
 But that was later. It was the day.
 
-The thirty days had gone by the way that they do after a great storm, very quickly and without much happening. The walls went down. The shaft gate opened. The cages ran, and the winding wheel on the roof of the House went round and round with a long contented groan, and for the first week I couldn't hear it without stopping what I was doing and standing still. The House was put back together. The goose had been found. It had walked home by itself, in the dark, down the whole length of the Upper Street, and was waiting on the step.
+The thirty days had gone by the way that they do after a great storm, quickly and without much happening. The walls went down. The shaft gate opened. The cages ran, and the winding wheel on the roof of the House went round and round with a long contented groan, and for the first week I couldn't hear it without stopping what I was doing and standing still. The House was put back together. The goose had been found. It had walked home by itself, in the dark, down the whole length of the Upper Street, and was waiting on the step.
 
 On the twentieth day the Speaker came up the lane to the Winding House on foot. She was alone. She carried a leather purse in one hand and walked with a stick, and I saw the House stop breathing as she came through the gate. She went straight into the kitchen. She sat down at the table opposite my aunt, and without saying a word she began to count out coin onto the boards, in little piles of ten, in perfect order, eleven years of it, while Cindra watched her with her arms folded and her mouth set like a trap.
 
@@ -80,7 +80,7 @@ I don't know what I had thought was in there. I had thought of it so often, sinc
 
 The fourth wall was a window.
 
-It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with a very old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
+It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with a old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
 
 "I had the desk moved," said the Speaker, "the week after your mother went. I have not looked at the city since."
 
@@ -94,7 +94,7 @@ It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that
 
 *First night of autumn. The Crown. Delver B., Basalt, aged forty, walked fourteen paces to the circle at the third hour. Hand on the ring. Eleven minutes. Carried down by four.*
 
-*Note. It wants a walker. I don't know what it does with one.*
+*Note. It wants a walker. I do not know what it does with one.*
 
 I looked up.
 
@@ -128,7 +128,7 @@ Nobody in the room moved. Linnea's pencil stopped.
 
 "I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It is a thing that I have found I can do."
 
-I stood up. I put the little grey book on the desk, very carefully, in the exact place that I had taken it from.
+I stood up. I put the little grey book on the desk, carefully, in the exact place that I had taken it from.
 
 "I will go tonight," I said.
 

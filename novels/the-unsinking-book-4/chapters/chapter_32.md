@@ -12,7 +12,7 @@ Ferrow hadn't reached the first bend before I had one leg over the stile.
 
 "Yes. So would anybody." She shut the book. "Run, by all means. Only run knowing that he has thought of it."
 
-I stood astride the wall. My two halves were very different. The leg on the hill side was an ordinary leg, heavy and tired, with a bare heel where a boot ought to be. The leg on the other side was already trying to leave me. The cold came up it from the toes, into the knee and the hip, and I hadn't felt it for days, and it was so sweet that for a moment I could think of nothing else.
+I stood astride the wall. My two halves were different. The leg on the hill side was an ordinary leg, heavy and tired, with a bare heel where a boot ought to be. The leg on the other side was already trying to leave me. The cold came up it from the toes, into the knee and the hip, and I hadn't felt it for days, and it was so sweet that for a moment I could think of nothing else.
 
 Dross hadn't gone down with his master. He stood on the path below the stile with the look of a person who has burned his own house and is wondering where he will sleep.
 
@@ -58,7 +58,7 @@ We couldn't take the path to the bottom, for the lanterns were on it. Lucan led 
 
 We jumped. It wasn't like the night at his father's house. I had been a week without the cold, and it came back to me as water comes back into a pipe, all at once and knocking. I didn't have to coax it. I let out what I thought was enough and we hung over the roofs like four leaves and a small thistle, scarcely sinking at all. I had to take some of it back. That was new. I had never before had so much that I needed to take any of it back.
 
-Linnea noticed. Her face was very close to mine. "You have rested," she said.
+Linnea noticed. Her face was close to mine. "You have rested," she said.
 
 "On a dead rock."
 
@@ -72,13 +72,13 @@ It was the first good thing that had occurred to any of us since the carts. We w
 
 We came down on the gatehouse roof of the House a little after noon.
 
-I had never heard it quiet. It isn't a quiet house. There's always a pot, or a quarrel, or somebody on the stair who has lost a sock. The gate stood open with the bar on the flags. Ladles lay in the yard. A child's shoe stood in the trough, full of water, very upright, like a little boat. The great soup copper was on its side, and somebody had trodden in what was in it and walked away across the stones, and I followed the prints with my eye to the gate, where they stopped.
+I had never heard it quiet. It isn't a quiet house. There's always a pot, or a quarrel, or somebody on the stair who has lost a sock. The gate stood open with the bar on the flags. Ladles lay in the yard. A child's shoe stood in the trough, full of water, upright, like a little boat. The great soup copper was on its side, and somebody had trodden in what was in it and walked away across the stones, and I followed the prints with my eye to the gate, where they stopped.
 
 "Do not look at the small ones," said Linnea. She meant the prints. She was looking at them.
 
 "Six," said the girl with the plait. "Or seven. You said."
 
-She put two fingers in her mouth and gave a whistle in three falling notes. It wasn't a thing that I had ever heard. I think that it was what the third rank did at the wall when the grey Warden was coming, or when he had gone. For a long moment there was nothing. Then, from under my feet, very small, came the same three notes backward.
+She put two fingers in her mouth and gave a whistle in three falling notes. It wasn't a thing that I had ever heard. I think that it was what the third rank did at the wall when the grey Warden was coming, or when he had gone. For a long moment there was nothing. Then, from under my feet, small, came the same three notes backward.
 
 They were in the coal cellar. There were five children, the smallest with a ring of black round each eye where she had rubbed them, and with them, sitting on Anselm's bucket with a goose's feather in his hair, was the young Warden who had peeled the onions.
 
@@ -110,11 +110,11 @@ Somebody at the far end of a mile and a half of rock struck the pipe one great b
 
 "It may be Fitch," said Linnea. "It may be anybody who has found a poker."
 
-I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and very clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the grey lid of the hut, and above it the stile, which was too small to see and which I saw.
+I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the grey lid of the hut, and above it the stile, which was too small to see and which I saw.
 
 On the goat path there was a chair. It was going up.
 
-Two men carried it, and four more walked behind, and in front of them all, taking his time, went a small upright figure in a new grey coat. We had watched him go in at the door of the first wall. He had gone in at the door, and waited while we bounded over his head toward the city, very pleased with ourselves, and come out again.
+Two men carried it, and four more walked behind, and in front of them all, taking his time, went a small upright figure in a new grey coat. We had watched him go in at the door of the first wall. He had gone in at the door, and waited while we bounded over his head toward the city, pleased with ourselves, and come out again.
 
 "He didn't want the old man," said Lucan, beside me. "He has the old man. You don't fetch a thing that's in your cupboard."
 

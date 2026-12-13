@@ -4,7 +4,7 @@ On the first day of spring I tried to lift a crate of salt pork that weighed mor
 
 "Training for what?" my aunt asked. "Hernias?"
 
-Cindra Thale did not look up from the cart. She was roping down a stack of lamp oil, three barrels high, and her Band knocked against the rail every time she pulled a knot tight. It was Loam, a plain brown cuff of Terrace One rock, scratched pale from twenty years of knocking against that rail. When she wanted to, she could set those three barrels on one shoulder and walk them up a stair while complaining about the price of onions. I had seen it. I had been seeing it my whole life, from underneath.
+Cindra Thale didn't look up from the cart. She was roping down a stack of lamp oil, three barrels high, and her Band knocked against the rail every time she pulled a knot tight. It was Loam, a plain brown cuff of Terrace One rock, scratched pale from twenty years of knocking against that rail. When she wanted to, she could set those three barrels on one shoulder and walk them up a stair while complaining about the price of onions. I had seen it. I had been seeing it my whole life, from underneath.
 
 "Training for tomorrow," I said.
 
@@ -16,15 +16,15 @@ That got half a smile out of her, which was what I was after. If Cindra was smil
 
 Put your hand on the Stone. Wait for the weight. When the weight comes, hold.
 
-Twice I had put my hand on the Stone. Twice I had waited. The first time I was thirteen, and I told myself I was young. The second time I was fourteen, and I told myself I had a cold. I did not have a cold. I had checked.
+Twice I had put my hand on the Stone. Twice I had waited. The first time I was thirteen, and I told myself I was young. The second time I was fourteen, and I told myself I had a cold. I didn't have a cold. I had checked.
 
 The shaft gate was as loud as it ever got. Spring meant the long cages ran from dawn to dark, and the whole east side of Highmarch came down to the gate to send things into the Well or take things out of it. Rope merchants shouted over fish merchants. A line of Clay Delvers sat on a bench with their sleeves pushed up, waiting to be hired to patch a wall on Terrace One. Above all of it stood the Winding House, built of dark stone, with its great wheel turning slowly behind the tall windows. The wheel was as wide as our street. When it turned, you felt it in your back teeth.
 
 And past the gate there was nothing at all.
 
-I should explain that, in case you grew up somewhere sensible. The Well is a hole. It is a hole so wide that on a clear day you can just make out the lamps of the cities on the far side, and there has never really been a clear day. The sky over it stays the color of a wet slate. Under the sky the walls go down in steps, and on the steps people have built towns, with gardens that hang off the edges and bridges that sway when the wind gets up. Eight steps. We call them Terraces. The deeper you go, the heavier the air gets in a way that has nothing to do with air. That is Pressure. If your body can learn to take it, you come back up with a Gift.
+I should explain that, in case you grew up somewhere sensible. The Well is a hole. It's a hole so wide that on a clear day you can just make out the lamps of the cities on the far side, and there has never really been a clear day. The sky over it stays the color of a wet slate. Under the sky the walls go down in steps, and on the steps people have built towns, with gardens that hang off the edges and bridges that sway when the wind gets up. Eight steps. We call them Terraces. The deeper you go, the heavier the air gets in a way that has nothing to do with air. That's Pressure. If your body can learn to take it, you come back up with a Gift.
 
-Below the eighth Terrace there is the Floor. Nobody has seen it. When I was small I thought this was because it was shy.
+Below the eighth Terrace there's the Floor. Nobody has seen it. When I was small I thought this was because it was shy.
 
 "Em. Pork."
 
@@ -42,13 +42,13 @@ I was moving before she finished.
 
 "Then we'd better not stand here admiring it."
 
-Nobody had offered to carry the hopping man, either. A Gift will take the weight off a barrel, a bale or a bear, but never off a person. It is the first rule you learn about them, and the last one a man with a sprained ankle wants to hear.
+Nobody had offered to carry the hopping man, either. A Gift will take the weight off a barrel, a bale or a bear, but never off a person. It's the first rule you learn about them, and the last one a man with a sprained ankle wants to hear.
 
-Here is the thing about hauling without a Gift. A Loam Delver can just lift. The weight goes into them and sits there quietly, like a well-behaved dog. The rest of us have to argue with it. I had been arguing with weight since I was old enough to hold a rope, and I had learned its opinions. It does not like to be pulled with the arms. It will let you take it on the legs, if you get underneath it first. It will roll before it will lift, and it will swing before it will roll, and if you can get it swinging the right way at the right moment, it will do half your work out of sheer enthusiasm.
+Here is the thing about hauling without a Gift. A Loam Delver can just lift. The weight goes into them and sits there quietly, like a well-behaved dog. The rest of us have to argue with it. I had been arguing with weight since I was old enough to hold a rope, and I had learned its opinions. It doesn't like to be pulled with the arms. It will let you take it on the legs, if you get underneath it first. It will roll before it will lift, and it will swing before it will roll, and if you can get it swinging the right way at the right moment, it will do half your work out of sheer enthusiasm.
 
 I got my shoulder under the middle of my end. I told the partner to walk when I said and not before. We swung the bale once, short, then long, and on the long swing I straightened my knees, and the thing came up off the stones and rode between us, and we ran.
 
-It was not a graceful run. My eyes were mostly shut. Somebody's goose got involved. But the cage gate was dropping as we reached it, and the bale went under it with about a finger to spare, and I let go and sat down on the ground very suddenly, which I would like to say I chose.
+It wasn't a graceful run. My eyes were mostly shut. Somebody's goose got involved. But the cage gate was dropping as we reached it, and the bale went under it with about a finger to spare, and I let go and sat down on the ground very suddenly, which I would like to say I chose.
 
 The cage fell away. The wheel groaned behind the windows. My back sent me a long and detailed complaint.
 
@@ -84,7 +84,7 @@ Fitch was trying the Rite tomorrow for the first time. His family had held him b
 
 Cindra finished her last knot and waved us off without turning around. "Take him away," she told them. "He's no use to me, he's thinking."
 
-So we went where we always went. There is a place a little north of the gate where the city wall stops and the rail begins, and if you duck under the rail, which you are not allowed to do, there is a flat shelf of rock that juts out over the Well like a tongue. It is wide enough for three people if one of them is not Fitch. We managed.
+So we went where we always went. There's a place a little north of the gate where the city wall stops and the rail begins, and if you duck under the rail, which you aren't allowed to do, there's a flat shelf of rock that juts out over the Well like a tongue. It's wide enough for three people if one of them isn't Fitch. We managed.
 
 I sat with my feet hanging over. Below us the wall dropped away in browns and grays. I could see the roofs of Terrace One, small and bright, and the washing strung between them, and the green fringe of the hanging beans. Farther down, a bridge I couldn't have covered with my thumb crossed a gap that would have swallowed our whole district. Farther down than that, the shapes lost their edges and turned blue, and then they turned into nothing you could name, and the nothing went on.
 
@@ -130,7 +130,7 @@ She let it go. She was good at that. She opened her ledger across her knee inste
 
 "And me?"
 
-She looked at the page for longer than a blank page needs. Linnea did not lie. It was her single worst quality.
+She looked at the page for longer than a blank page needs. Linnea didn't lie. It was her single worst quality.
 
 "Third tries pass sometimes," she said.
 

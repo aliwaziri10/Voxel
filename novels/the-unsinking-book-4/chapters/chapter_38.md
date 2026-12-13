@@ -1,6 +1,6 @@
 # Chapter 38: Not as the Examiner
 
-"We aren't listening," said Fitch, very loudly, from the kitchen door.
+"We aren't listening," said Fitch, loudly, from the kitchen door.
 
 "Nobody has asked you," I said.
 
@@ -8,7 +8,7 @@
 
 "I can hear everything," said Sorrel, from the roof.
 
-Ferrow looked up at her, and then at the kitchen door, where five faces were arranged in a row at differing heights like the pipes of a very badly made organ. His mouth moved at one corner. It wasn't a smile. It was what a smile looks like when it has been out in the rain.
+Ferrow looked up at her, and then at the kitchen door, where five faces were arranged in a row at differing heights like the pipes of a badly made organ. His mouth moved at one corner. It wasn't a smile. It was what a smile looks like when it has been out in the rain.
 
 "They may stay," he said. "I should rather that they did. I find that I do not want to say this twice."
 
@@ -30,7 +30,7 @@ I didn't say anything. I remembered it. I had stood there so long that my feet h
 
 "The other thing," said Ferrow, "is the stile."
 
-He put his hand inside his coat. I tensed, and saw him see it, and he stopped. He took the hand out again, very slowly, and showed it to me empty, and then he put it back, and brought out the grey book.
+He put his hand inside his coat. I tensed, and saw him see it, and he stopped. He took the hand out again, slowly, and showed it to me empty, and then he put it back, and brought out the grey book.
 
 It was the small one. I knew it. I had seen it in his glove for a year and a half, clipped open to a clean page. This wasn't clean. It was worn soft at the corners and thick with writing, and he opened it near the end, to a leaf that had been torn and mended with a strip of paper, and held it out to me on his flat palm, as one holds out a lump of sugar to a horse.
 
@@ -38,15 +38,15 @@ It was the small one. I knew it. I had seen it in his glove for a year and a hal
 
 I took it. The writing was his, small and clear and even. It was eleven years old. The ink had gone the color of tea.
 
-*Third hour after midnight. Storm. Surveyor Thale came to the stile of her own accord. She didn't go over. She addressed the clerk-in-charge.*
+*Third hour after midnight. Storm. Surveyor Thale came to the stile of her own accord. She did not go over. She addressed the clerk-in-charge.*
 
-*Said: You are Henrik Ferrow. Tell my son, one day, that it's I. Three and one.*
+*Said: You are Henrik Ferrow. Tell my son, one day, that it is I. Three and one.*
 
 *Clerk-in-charge said that he would.*
 
 And at the bottom, in a different ink, black and new and a little crooked, as if it had been written in a hurry, there were two words more.
 
-*Didn't.*
+*Did not.*
 
 I don't know how long I sat there. The page shook, and I couldn't make it stop. I had my thumb over the second line, over the word *son,* and I held it down as hard as I could, as one holds a cut shut, and the whole yard grew a great distance away. A woman was still singing. The copper rang on the flags.
 
@@ -128,7 +128,7 @@ She held it to the lamp. She read it twice. I watched her go over it with her pe
 
 "What does that mean?"
 
-"I do not know," said Linnea. She gave me back the page, very carefully, by its edges. "I do not know whether to trust him. I do not think that I shall. But I shall record that he handed it over, and I shall record when."
+"I do not know," said Linnea. She gave me back the page, carefully, by its edges. "I do not know whether to trust him. I do not think that I shall. But I shall record that he handed it over, and I shall record when."
 
 Across the yard Dross had come in at the gate with a stack of bowls, counting them, and put them down on the trough, and began again from the top. The lamp burned. Somewhere under the House, in the cellar, in the dark, an old iron pipe began very softly to knock.
 

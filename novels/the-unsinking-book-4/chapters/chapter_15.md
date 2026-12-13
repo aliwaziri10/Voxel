@@ -96,7 +96,7 @@ Behind me, Fitch made a sound.
 
 I didn't turn. I heard the ladle slide out of his fingers and strike the straw. "I did that," he said, in a voice like a boy of five. "I stood in the kitchen in a shawl and coughed it at the clerk. It was for the hauler. It was a joke."
 
-"It is not a joke now," said Linnea, very low. "He took it and used it. It is not your fault, Pennywhistle. It is a very good lie. That is why he picked it."
+"It is not a joke now," said Linnea, low. "He took it and used it. It is not your fault, Pennywhistle. It is a very good lie. That is why he picked it."
 
 "There's no fever," I said into the stone. "There's only soup."
 
@@ -106,7 +106,7 @@ I didn't turn. I heard the ladle slide out of his fingers and strike the straw. 
 
 A small sound came through the wall, a breath that might have been a laugh, and then went out of her. "They say the wall falls on your House if we stop. They say we are holding it up."
 
-"Walls do not fall," said Lucan. He had gone very white, and his voice shook, and he kept it level by an effort that I could see in his jaw. "Slate is lowered. A wall stands until a Slate hand puts it down, and not before. My father has explained it at dinner on a great many occasions. It is the first thing they teach you."
+"Walls do not fall," said Lucan. He had gone white, and his voice shook, and he kept it level by an effort that I could see in his jaw. "Slate is lowered. A wall stands until a Slate hand puts it down, and not before. My father has explained it at dinner on a great many occasions. It is the first thing they teach you."
 
 "Then why would they say it?"
 

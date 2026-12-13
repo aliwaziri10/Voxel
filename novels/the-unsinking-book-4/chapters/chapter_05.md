@@ -10,7 +10,7 @@ I didn't feel it start. I was sitting on a dry wall with Lucan Valcourt's voice 
 
 "That is worse. It is much easier to see."
 
-Sorrel got me. She came off the wall like a cat off a roof, caught my belt in both fists and sat down hard, and I stopped rising with my boots level with her nose. She hung on with her eyes shut and her teeth showing, a small girl moored to a very large kite. Anselm stood up without any hurry. He laid one scarred hand flat on top of my head, the way a carter steadies a load, and pressed.
+Sorrel got me. She came off the wall like a cat off a roof, caught my belt in both fists and sat down hard, and I stopped rising with my boots level with her nose. She hung on with her eyes shut and her teeth showing, a small girl moored to a large kite. Anselm stood up without any hurry. He laid one scarred hand flat on top of my head, the way a carter steadies a load, and pressed.
 
 "Breathe out," he said. "Longer. Longer than that. Think of something heavy."
 
@@ -34,7 +34,7 @@ Inside it was a stub of candle in a tin with a hinged lid. He crouched in the ro
 
 "A Watch Order. It is very polite." Lucan didn't look at the paper. He had it by heart, and the paper was only there so that I would believe him. "The word protected occurs twice. The persons named are to be kept safe within the walls of Highmarch, by road, shaft, wall or Gift, against the dangers of the Well's breathing. Any attempt of theirs to leave is to be reported to the Office at once. It goes out to the gates with the next change of the guard. In two days. Perhaps three." He turned the sheet to the flame and read the way a clerk reads a bill. "Cindra Thale, hauler, the cage platform. Perrin Vey, Master of Stores, the Winding House. Idris Lowell, headmaster, the Winding House."
 
-He stopped. His eyes went to the old man on the wall, and then very quickly away.
+He stopped. His eyes went to the old man on the wall, and then quickly away.
 
 "Anselm Brannoch, groundskeeper, the Winding House."
 
@@ -100,7 +100,7 @@ Lucan sat on the very edge of the bench with his back straight, like a boy about
 
 "Show me."
 
-He gave her the bill. She turned it over, read the front, and a very small line appeared between her eyebrows. "Four buttons. Unpaid." She wrote it on the right. "A liar would have used a clean sheet. Write your name under your list, Valcourt, in the same hand."
+He gave her the bill. She turned it over, read the front, and a small line appeared between her eyebrows. "Four buttons. Unpaid." She wrote it on the right. "A liar would have used a clean sheet. Write your name under your list, Valcourt, in the same hand."
 
 He wrote it. She laid the two together beside the lamp and went over them with a fingernail. "The tail on the y is the same. The l is the same. It is your hand, which proves that you can copy. It does not prove what you copied." She wrote that down as well. "What do you gain?"
 
@@ -128,7 +128,7 @@ Fitch had come round the table with a bun in each hand. He put the larger into L
 
 Fitch looked at him with real grief. "That's the saddest sentence I have ever heard."
 
-After a long moment Lucan ate it. He ate it very slowly, with his eyes shut, and I don't think anyone in that room was fooled about what it was to him.
+After a long moment Lucan ate it. He ate it slowly, with his eyes shut, and I don't think anyone in that room was fooled about what it was to him.
 
 Linnea took up the paper again and read the four names twice. Then, down the left side of a fresh page, she wrote not the names but the things beside them, one under another. FAMILY. STAMPS. THE BOOK. THE CROWN.
 

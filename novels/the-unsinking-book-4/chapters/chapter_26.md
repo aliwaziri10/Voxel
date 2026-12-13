@@ -2,7 +2,7 @@
 
 The first cart to reach the stile was pushed by Fitch, which is why it arrived at speed.
 
-It came up the goat path with all the loose stone on the hill rattling out from under its wheels. Lucan hauled on the shafts in front with his green scarf wound three times round his neck and his teeth set. Linnea rode on top of the load with her pole across her knees like a lance. She had a sack of barley for a seat and her hands were bandaged to the wrist, and she looked like a very small, very angry general who had been put on a cart by mutiny.
+It came up the goat path with all the loose stone on the hill rattling out from under its wheels. Lucan hauled on the shafts in front with his green scarf wound three times round his neck and his teeth set. Linnea rode on top of the load with her pole across her knees like a lance. She had a sack of barley for a seat and her hands were bandaged to the wrist, and she looked like a small, very angry general who had been put on a cart by mutiny.
 
 "That is one cart," said Dross, coming up behind. He had been counting it all the way from the wall. "That is three sacks, one bundle of wood, six blankets, one kettle. I did not enter the kettle. I want it known that I did not decide against it."
 
@@ -32,7 +32,7 @@ I put it on. It's a strange thing to say, but I hadn't known I would miss it. On
 
 "Is it?" I said, and put my hand over the seventh pocket, and said no more about it.
 
-Linnea wouldn't be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterwards as extremely gentle, and put her down on the grass on the far side like a person setting down a very full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
+Linnea wouldn't be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterwards as extremely gentle, and put her down on the grass on the far side like a person setting down a full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
 
 "Of course," said Fitch.
 
@@ -108,7 +108,7 @@ The wind went round to the east after dark and brought a little rain, and then t
 
 When I did, I was counting.
 
-I didn't know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with a very large, very patient hand that was doing it too. The dream was the opposite of frightening. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
+I didn't know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with a very large, patient hand that was doing it too. The dream was the opposite of frightening. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
 
 I opened my eyes.
 

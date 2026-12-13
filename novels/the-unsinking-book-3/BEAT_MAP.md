@@ -1,7 +1,7 @@
 # Beat Map: The Thin Place (The Unsinking, Book 3), chapters 1 to 10
 
 Written 2026-12-11. Read `novels/the-unsinking-series/CANON_GUARD.md` first, then this folder's CANON_LOCK.md. Chapters 11 to 20 are in BEAT_MAP_11_20.md, 21 to 30 in BEAT_MAP_21_30.md, 31 to 40 in BEAT_MAP_31_40.md. Dates follow CALENDAR.md and are written by season on the page. Until Zia confirms or changes it in chat, this is the working plan (he told Claude to decide on his behalf, 2026-12-08).
-Style: first person past, Emrys. No em dashes, no contractions, no digits on the page, no month or weekday names, no bells as hours, American spelling, 2,300 to 2,700 words, ceiling 3,000, never pad, never cut for length.
+Style: first person past, Emrys. No em dashes, contractions in narration and casual speech (formal speakers do not contract), no digits on the page, no month or weekday names, no bells as hours, American spelling, 2,300 to 2,700 words, ceiling 3,000, never pad, never cut for length.
 
 ## Book 3 frame (from BOOK_ARCS.md and CLUE_LEDGER.md)
 - Spring, Emrys 16. The House audits Terrace 3 (Shale). Linnea passes the Clay Rite at Terrace 2 on the way down. Sorrel joins as Weather Hand.

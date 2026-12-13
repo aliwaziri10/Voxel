@@ -14,7 +14,7 @@ The hand's width of dark closed. A latch dropped on the far side of it. The cler
 
 We ran.
 
-I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a grey gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that is five," and people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said a word about his dignity. The brass goose said nothing, but it rode very high.
+I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a grey gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that is five," and people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said a word about his dignity. The brass goose said nothing, but it rode high.
 
 The Upper Street runs down from the Hall to the shaft gate in one long hill, and I knew it as well as I know my own hand, and I didn't recognize it. Carts had stopped where they stood. A woman was shaking a wet sheet out of a window and had forgotten to shake it. At every corner a Granite Warden stood like a post with his palms turned down and his face gone slack and strange, and the cobbles around his boots had a still, heavy look, as if the street had been nailed to the hill.
 
@@ -94,7 +94,7 @@ On the three we pulled. There was a sound like a cork leaving a bottle and a lon
 
 Behind the slab a faint voice began to wail. It was the boy. He had got up on his knees and put his face against the stone, and was calling through the gap, though not to us. "I did it wrong. It stopped. I was not wrung out, and it stopped. I did it wrong. What do I do now?"
 
-Dross was still lying across Fitch's legs, where the pulling had left him. He sat up very slowly. He looked at the slab, which had stopped at a height that no Slate Delver would have stopped it, and at me, and at the faint grey dust on my palm. For a moment I saw him add it up. He was a clever man, Dross. He didn't like to be stupid when he could be right.
+Dross was still lying across Fitch's legs, where the pulling had left him. He sat up slowly. He looked at the slab, which had stopped at a height that no Slate Delver would have stopped it, and at me, and at the faint grey dust on my palm. For a moment I saw him add it up. He was a clever man, Dross. He didn't like to be stupid when he could be right.
 
 He got to his feet, dusted down his coat, and went to the gap.
 

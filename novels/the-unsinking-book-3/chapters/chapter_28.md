@@ -2,11 +2,11 @@
 
 Ferrow held out his gloved hand toward the first step, and nobody took the invitation.
 
-It is hard to refuse a man a staircase. I stood at the foot of the Shale Stair with my boots a finger's breadth off the stone and Sorrel's fist knotted in my belt, and I opened my mouth to say that we should be glad to, and nothing in it would move. The ache sat in every joint I owned. The cold in my wrists came and went like a tide that could not make up its mind. Beside me Fitch held the hot loaf in both arms and wore the face of a boy who has been handed a baby and told that it might go off.
+It's hard to refuse a man a staircase. I stood at the foot of the Shale Stair with my boots a finger's breadth off the stone and Sorrel's fist knotted in my belt, and I opened my mouth to say that we should be glad to, and nothing in it would move. The ache sat in every joint I owned. The cold in my wrists came and went like a tide that couldn't make up its mind. Beside me Fitch held the hot loaf in both arms and wore the face of a boy who has been handed a baby and told that it might go off.
 
 "Not yet, sir," said Linnea.
 
-She had come up on my other side with her pole in one hand and her ledger under her arm. There was still ink on her chin. She looked at Ferrow as a girl looks at a stair she has measured and a man she has not.
+She had come up on my other side with her pole in one hand and her ledger under her arm. There was still ink on her chin. She looked at Ferrow as a girl looks at a stair she has measured and a man she hasn't.
 
 "The Auditor's clerk would like a quarter of an hour," she said. "I should like to write down who stands where."
 
@@ -34,9 +34,9 @@ Linnea had already sat down on a block of cut stone at the foot of the Stair wit
 
 "I thought it was me," said Fitch.
 
-"It is the loaf," said Sorrel.
+"It's the loaf," said Sorrel.
 
-Linnea did not smile. She had said it as she says the price of oats, and it went into me flat and cold. Dross nodded once, with great accuracy, as a clerk nods at a correct sum.
+Linnea didn't smile. She had said it as she says the price of oats, and it went into me flat and cold. Dross nodded once, with great accuracy, as a clerk nods at a correct sum.
 
 "That is correct," he said.
 
@@ -44,9 +44,9 @@ Linnea did not smile. She had said it as she says the price of oats, and it went
 
 "I will walk behind," I said. It came out smaller than I had meant it to.
 
-"You will walk three flights behind. You will not set foot on the Stair until Fitch stands on the third landing. A flight is about thirty steps; I counted them on the way down, because I count. Ten paces is a third of a flight. Three flights is a margin I can defend in writing." She did not look at me while she said it. I was grateful, and I hated it. "Sorrel goes with you."
+"You will walk three flights behind. You will not set foot on the Stair until Fitch stands on the third landing. A flight is about thirty steps; I counted them on the way down, because I count. Ten paces is a third of a flight. Three flights is a margin I can defend in writing." She didn't look at me while she said it. I was grateful, and I hated it. "Sorrel goes with you."
 
-"I am the only one it cannot hurt," said Sorrel, with her chin up. "I have no Gift for it to take."
+"I'm the only one it can't hurt," said Sorrel, with her chin up. "I have no Gift for it to take."
 
 "And you stand in open air, which is where you feel the Well, and nothing in the world is more open than this Stair. When the Well breathes, you call it. You call it loudly, up the flights, so that the front of the party hears every word. And Em floats when he is tired, and he is tired. You will keep a hand in his belt, and he will keep the rope I tied on him in the night, in a hitch I trust."
 
@@ -88,11 +88,11 @@ He chewed.
 
 "So is dying," said Linnea.
 
-Nobody said anything. A little way off along the Shelf, a mule coughed. Dross opened his mouth and looked up the Stair and shut it again. Then he made a small mark in the air with one long finger, as a man ticks a line he does not agree with, and said, "Seven. Very well."
+Nobody said anything. A little way off along the Shelf, a mule coughed. Dross opened his mouth and looked up the Stair and shut it again. Then he made a small mark in the air with one long finger, as a man ticks a line he doesn't agree with, and said, "Seven. Very well."
 
 "I have eight draws of my own," said Linnea. "One to lock a pin. Three for a strap across a crack. I shall spend them like a miser, and when they are gone I shall use the pole."
 
-I stood with my hands pushed into my armpits and listened to her put us in order, one by one, like a girl laying out cutlery, and every place she gave out was a place I had not been given. It was a sound plan. Sound is the word she uses when it is not, but this time she had not used it. I looked at the little marks in the dust, the seven landings, the four Stands, and I understood that every one of them was set where it was because of me. Not for me. Because of me. I had spent a year learning how to lift people. Nobody had ever told me that I was the thing they needed to be lifted away from.
+I stood with my hands pushed into my armpits and listened to her put us in order, one by one, like a girl laying out cutlery, and every place she gave out was a place I hadn't been given. It was a sound plan. Sound is the word she uses when it isn't, but this time she hadn't used it. I looked at the little marks in the dust, the seven landings, the four Stands, and I understood that every one of them was set where it was because of me. Not for me. Because of me. I had spent a year learning how to lift people. Nobody had ever told me that I was the thing they needed to be lifted away from.
 
 "And if it fails?" I said.
 
@@ -102,11 +102,11 @@ Fitch broke the loaf in four and gave the first quarter to Sorrel with the grave
 
 Sorrel took it, and bit it, and with her mouth full tore the heel off her own bread, the heel she had been keeping since the night, and pushed it into his hand. "For yours."
 
-"It is only bread," said Fitch, looking at it.
+"It's only bread," said Fitch, looking at it.
 
 "It is the same thing."
 
-Then she did what she had said she would do, the evening before, in a yard beside a tally office. She broke her own quarter of the loaf in half and walked across the dust to Brindle with one piece held out in both hands, as one offers a thing to a dog one is not sure of. Brindle looked at it for a long time. I do not think anyone had ever offered him food. He took it. He put it in his coat beside the apple he was not eating, and he did not say a word. Then he tapped the foot of the parapet once with his toe. *Tok.*
+Then she did what she had said she would do, the evening before, in a yard beside a tally office. She broke her own quarter of the loaf in half and walked across the dust to Brindle with one piece held out in both hands, as one offers a thing to a dog one isn't sure of. Brindle looked at it for a long time. I don't think anyone had ever offered him food. He took it. He put it in his coat beside the apple he wasn't eating, and he didn't say a word. Then he tapped the foot of the parapet once with his toe. *Tok.*
 
 "That is irregular," said Dross, faintly, and then, because he is a fair man, "It is a very good loaf."
 
@@ -130,7 +130,7 @@ I said nothing at all.
 
 "And if I cannot?"
 
-"Then count the steps again." She put out her hand and with two fingers straightened the collar of my coat, a thing she had not done since the Winding House. "You are not the thing on this Stair that will hurt me, Em. Hold on to that. What will hurt me is a man with a cleaver's hands and a tidy mind. You are only what he is afraid of. I find that is a very good thing to be, in the circumstances."
+"Then count the steps again." She put out her hand and with two fingers straightened the collar of my coat, a thing she hadn't done since the Winding House. "You are not the thing on this Stair that will hurt me, Em. Hold on to that. What will hurt me is a man with a cleaver's hands and a tidy mind. You are only what he is afraid of. I find that is a very good thing to be, in the circumstances."
 
 She went back round the stack, and her brace clicked on the stone, and I stayed one moment longer with my back to the dust. The plan was sound. It depended on my being afraid of the right thing at the right distance, and I had never in my life been afraid of anything on purpose.
 

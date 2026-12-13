@@ -6,7 +6,7 @@ I took hold of the foot. It was large, and it was in a wool sock with the heel g
 
 She took the strips out of her mouth. "On three. Pull straight and do not stop because he swears at you. One."
 
-She did it on one. It is her way. The man roared a word that I will not set down, there was a small thick click that I felt in my own teeth, and then she was winding, quick and tight, and telling him what a fine loud voice he had.
+She did it on one. It's her way. The man roared a word that I won't set down, there was a small thick click that I felt in my own teeth, and then she was winding, quick and tight, and telling him what a fine loud voice he had.
 
 I had come to the platform on the tenth day of spring to count ropes with Linnea. Instead she stood at the cart's tail with the ledger open, and Sorrel sat underneath with her chin on the axle.
 
@@ -18,7 +18,7 @@ I had come to the platform on the tenth day of spring to count ropes with Linnea
 
 "No," he said. "No, there was not." The eye shut. "It was a fine day. That is what I cannot get past."
 
-Cindra tied off the last strip and put her water flask to his mouth. When he had drunk she dried her hands on her skirt, looked at the leg, and then looked at me over the top of it with her eyebrows raised. She had hauled for twenty years and she knew a fall from a cart when she saw one. This was not it.
+Cindra tied off the last strip and put her water flask to his mouth. When he had drunk she dried her hands on her skirt, looked at the leg, and then looked at me over the top of it with her eyebrows raised. She had hauled for twenty years and she knew a fall from a cart when she saw one. This wasn't it.
 
 "What happened to you?" I said.
 
@@ -30,11 +30,11 @@ Cindra tied off the last strip and put her water flask to his mouth. When he had
 
 "Stone does not do that," said Linnea.
 
-"Tell my leg." He turned his head toward her with an effort. "I was not the first. An old fellow I carried with went through on the sixth flight, the same week. Went through and over." He did not say over what. He did not need to. "They have not found him. They will not."
+"Tell my leg." He turned his head toward her with an effort. "I was not the first. An old fellow I carried with went through on the sixth flight, the same week. Went through and over." He didn't say over what. He didn't need to. "They have not found him. They will not."
 
-For a while there was only the noise of the hoist wheel, going round with an empty cage. Cindra stood with the flask in her hand and her mouth shut tight. My father had been a hauler, and he had gone over from a cage. She did not look at me, and I did not look at her, and we were both extremely careful about it.
+For a while there was only the noise of the hoist wheel, going round with an empty cage. Cindra stood with the flask in her hand and her mouth shut tight. My father had been a hauler, and he had gone over from a cage. She didn't look at me, and I didn't look at her, and we were both extremely careful about it.
 
-"I am the Auditor of the Winding House," I said. It still sounded like a boy in his uncle's coat. "Did you see the step afterwards? Could it be looked at?"
+"I'm the Auditor of the Winding House," I said. It still sounded like a boy in his uncle's coat. "Did you see the step afterwards? Could it be looked at?"
 
 The hauler studied me. I watched him take in my age, my belt and the lack of anything on my wrist.
 
@@ -48,9 +48,9 @@ It was a piece of stone about the length of my forearm. I had expected a lump. I
 
 I put my thumbnail to it. It was as smooth as the inside of a spoon.
 
-"May I?" said Linnea. She did not take it. She laid her finger an inch above the bright face and drew it down from end to end. "One stroke. Look, there is no step in it anywhere. A saw leaves teeth. A chisel leaves bites. This is a cleave."
+"May I?" said Linnea. She didn't take it. She laid her finger an inch above the bright face and drew it down from end to end. "One stroke. Look, there is no step in it anywhere. A saw leaves teeth. A chisel leaves bites. This is a cleave."
 
-"That is a Shale hand," said Cindra.
+"That's a Shale hand," said Cindra.
 
 "A Shale hand, or a better one." Linnea turned a page. "Em, what goes in the middle of a Rib?"
 
@@ -62,7 +62,7 @@ I knew that only because the primer had a drawing of it. Under every landing of 
 
 We all looked down the hollow. You could see clean through it to the boards of the cart.
 
-"The step was bearing on the head of the Rib," said Linnea. She was talking faster now, as she does when a column begins to add. "That piece is the Rib's own shell. Somebody parted the shell, drew out the core and very likely set the face back, so that from the stair it looked like a pillar. How long would it stand empty? A week? A winter?" She did not wait for me. She had the chained ledger propped on the cartwheel and was leafing back through close pages. "I copied the House tally of the Third Terrace at midwinter, because we are to audit it and I like to know a thing before I look at it. Here. Ribs of the Shale Stair. Every one sound, every core in place."
+"The step was bearing on the head of the Rib," said Linnea. She was talking faster now, as she does when a column begins to add. "That piece is the Rib's own shell. Somebody parted the shell, drew out the core and very likely set the face back, so that from the stair it looked like a pillar. How long would it stand empty? A week? A winter?" She didn't wait for me. She had the chained ledger propped on the cartwheel and was leafing back through close pages. "I copied the House tally of the Third Terrace at midwinter, because we are to audit it and I like to know a thing before I look at it. Here. Ribs of the Shale Stair. Every one sound, every core in place."
 
 "Dated when?"
 
@@ -70,7 +70,7 @@ She ran back one page, and another, and another, and her finger slowed.
 
 "Every spring," she said. "The same line. The same number. For six years." She looked up. "It has not even changed its spelling mistake."
 
-I held the thing in my two hands. Until then the audit had been a word on a notice. It meant that I would sit at a green table in a place I had never seen and sign under figures, and be gazed at, and if I was lucky not be sick. I had thought of Ferrow, and of the depth, and of my fourth day. I had not thought of a man putting his boot where he had always put it.
+I held the thing in my two hands. Until then the audit had been a word on a notice. It meant that I would sit at a green table in a place I had never seen and sign under figures, and be gazed at, and if I was lucky not be sick. I had thought of Ferrow, and of the depth, and of my fourth day. I hadn't thought of a man putting his boot where he had always put it.
 
 Somebody had written sound, six times. Somebody had read it and signed underneath. He had probably had a clean pen and a bad breakfast, and he had matched one line to the line before it, and put his name.
 
@@ -82,7 +82,7 @@ Somebody had written sound, six times. Somebody had read it and signed underneat
 
 "I never said a name." His eyes had gone past me, to the other carts and the cage hands in their aprons. "I did not say nothing about a name."
 
-Cindra put her palm on his forehead. "That is enough. He is for the infirmary, and then he is for home, if I have to haul him there."
+Cindra put her palm on his forehead. "That's enough. He is for the infirmary, and then he is for home, if I have to haul him there."
 
 "One question," said Sorrel. She had crawled out from under the axle with grease on her nose. "Who gets your bread round now? While you are lying."
 
@@ -98,7 +98,7 @@ She knew what I meant. Her eyes went to the cage hands, and to the windows. "In 
 
 "They saw a beam. They can see a step."
 
-I told the hauler what I was going to do, because I would have wished to be told. He did not understand it and said yes. I slid my arms under his back and his knees, as Cindra showed me, and let the cold come up into my wrists. Lightness is the oldest thing I have and the plainest. I cannot take away more than my own weight. He was a big man, and with that much gone from him he was still no feather, but he was a load a person could carry up a stair if the person did not talk. Cindra held the bad leg level and went up backward.
+I told the hauler what I was going to do, because I would have wished to be told. He didn't understand it and said yes. I slid my arms under his back and his knees, as Cindra showed me, and let the cold come up into my wrists. Lightness is the oldest thing I have and the plainest. I can't take away more than my own weight. He was a big man, and with that much gone from him he was still no feather, but he was a load a person could carry up a stair if the person didn't talk. Cindra held the bad leg level and went up backward.
 
 On the third step he felt it. His whole body went rigid, and he threw an arm round my neck. "What is that? What have you done? I am falling up."
 
@@ -106,7 +106,7 @@ On the third step he felt it. His whole body went rigid, and he threw an arm rou
 
 "I had a floor go from under me," he said into my ear, and his voice broke. "I cannot bear it. Put it back."
 
-I could have. I stood on the third step with my arms trembling and understood that if I did, I would drop him. So I gave him a part of it back, very slowly, as one lowers a bucket, until he sagged against me and my knees nearly buckled, and we did the last two steps as two heavy people. At the top he did not let go of my neck at once. A physician came and took him, and he looked back over her shoulder at my wrists, which had no Band on either of them, and said nothing about it at all.
+I could have. I stood on the third step with my arms trembling and understood that if I did, I would drop him. So I gave him a part of it back, very slowly, as one lowers a bucket, until he sagged against me and my knees nearly buckled, and we did the last two steps as two heavy people. At the top he didn't let go of my neck at once. A physician came and took him, and he looked back over her shoulder at my wrists, which had no Band on either of them, and said nothing about it at all.
 
 Linnea had come the long way, by the ramp, with her pole. She looked at the five steps and sat down on the lowest. I sat beside her with my hands between my knees to warm them.
 
@@ -116,7 +116,7 @@ Linnea had come the long way, by the ramp, with her pole. She looked at the five
 
 "I copied it very beautifully. I ruled a line under it." She rubbed her left knee. "If we had gone down in autumn instead of spring, I should have walked on it, reading my own figures, with this."
 
-I had not got that far. I got there now, and did not care for the place.
+I hadn't got that far. I got there now, and didn't care for the place.
 
 "You can wait at Clay town."
 
@@ -132,6 +132,6 @@ I thought of the green table, and how I had been afraid of failing a boy with a 
 
 I wrote my name small at the foot of the leaf, under both columns and nearer to hers. She looked at it for a moment, blew on it and shut the book. By then Cindra was bringing the cart round empty, and the physician put her head out to say that the man was asking for the boy with the cold hands. I went up the steps again.
 
-He lay on a narrow cot by the door with the splint propped on a bolster. The lard color had begun to leave his face, and his eyes were not quite steady from whatever the physician had given him. I put the shell down where he could see that I still had it. I was bending to ask him what he wanted when I was pulled up short. He had caught my sleeve. For a man with a broken leg he had a tremendous grip. He hauled me down until my ear was by his mouth, and I smelled the sweat on him and the oil from the jars.
+He lay on a narrow cot by the door with the splint propped on a bolster. The lard color had begun to leave his face, and his eyes weren't quite steady from whatever the physician had given him. I put the shell down where he could see that I still had it. I was bending to ask him what he wanted when I was pulled up short. He had caught my sleeve. For a man with a broken leg he had a tremendous grip. He hauled me down until my ear was by his mouth, and I smelled the sweat on him and the oil from the jars.
 
 "Do not take the Stair, lad," he said. "If you must, take it down. Never up."

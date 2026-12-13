@@ -2,7 +2,7 @@
 
 "Do not let go," the girl said again, and I told her I was working on it.
 
-My left hand was going numb on the vine. The old bean root had held my weight and the belt's, and the roots creaked at every sway, a long green sound like a loaded cart on a bad axle. Below my boots the Well went down and down. It breathes out at noon, as I have said, and what came up the wall just then smelled of cold iron and wet stone and very far away. The girl hung off the end of my right arm like a flag. When the wind dropped, she sank to the length of her sleeve. When it rose, she lifted her boots and giggled.
+My left hand was going numb on the vine. The old bean root had held my weight and the belt's, and the roots creaked at every sway, a long green sound like a loaded cart on a bad axle. Below my boots the Well went down and down. It breathes out at noon, as I have said, and what came up the wall just then smelled of cold iron and wet stone and far away. The girl hung off the end of my right arm like a flag. When the wind dropped, she sank to the length of her sleeve. When it rose, she lifted her boots and giggled.
 
 She had stopped being frightened. I envied her.
 
@@ -10,15 +10,15 @@ She had stopped being frightened. I envied her.
 
 "No." She tipped her head back and looked straight up the cliff. "That is my mother shouting."
 
-It was. I could hear her over the whole gallery, a single voice with no words in it, rising and breaking, and through it the beat of boots on stone. Other voices were coming too, shouting orders that did not agree. Somebody had found a hauler's pole. A coil of rope came spilling over the wall above me and fell in a long uncurling line, and stopped a full arm's length short of my hand.
+It was. I could hear her over the whole gallery, a single voice with no words in it, rising and breaking, and through it the beat of boots on stone. Other voices were coming too, shouting orders that didn't agree. Somebody had found a hauler's pole. A coil of rope came spilling over the wall above me and fell in a long uncurling line, and stopped a full arm's length short of my hand.
 
 "Short!" bawled a voice that I knew better than my own. "Cindra, it is short! Tie another on!"
 
-"I am tying," said Cindra, and the rope jerked upward as though she had hauled it back by the scruff.
+"I'm tying," said Cindra, and the rope jerked upward as though she had hauled it back by the scruff.
 
-I pulled my knees up and set my boots against the wall, and found that I did not need to push. My boots lay against the stone as lightly as feathers. The coldness I had felt leaving me was a good deal further gone than I liked. Cindra's added washers had been dragging me down a moment ago, and I felt every one of them now, all eight stones and the iron behind them, hanging from my hips like a bucket on a thread.
+I pulled my knees up and set my boots against the wall, and found that I didn't need to push. My boots lay against the stone as lightly as feathers. The coldness I had felt leaving me was a good deal further gone than I liked. Cindra's added washers had been dragging me down a moment ago, and I felt every one of them now, all eight stones and the iron behind them, hanging from my hips like a bucket on a thread.
 
-That was wrong, and I knew it. The belt had not grown heavier. I had grown less to hold it up.
+That was wrong, and I knew it. The belt hadn't grown heavier. I had grown less to hold it up.
 
 "Fitch!" I shouted. It was meant to be a general shout, and it came out a squeak. "Tell Cindra to hurry!"
 
@@ -26,9 +26,9 @@ That was wrong, and I knew it. The belt had not grown heavier. I had grown less 
 
 A second length of rope dropped past the first and knotted to it, and the whole line swung down and found my face. I got my left elbow through the loop with the last good strength in that arm. The vine groaned and let me go. For a breath I dangled from the bight of the rope with a small girl rising from my fist like a kite, and then the line went tight, and I began to climb the wall in jerks.
 
-Somebody was hauling, and hauling well. It did not feel like four haulers. It came steady and long, like a cage on a good winch, without a single jolt. I knew whose back was in it before I saw his face.
+Somebody was hauling, and hauling well. It didn't feel like four haulers. It came steady and long, like a cage on a good winch, without a single jolt. I knew whose back was in it before I saw his face.
 
-I came up over the lip of the low wall at last on my belly, with the girl's wrist still locked in my fist, and the rope round my chest, and every face in the gallery turned down to me at once. Fitch stood at the end of the line with his boots set apart and his Band showing and the rope looped round his hands. He was not even sweating.
+I came up over the lip of the low wall at last on my belly, with the girl's wrist still locked in my fist, and the rope round my chest, and every face in the gallery turned down to me at once. Fitch stood at the end of the line with his boots set apart and his Band showing and the rope looped round his hands. He wasn't even sweating.
 
 "I did not touch you," he said at once. "I want that heard. I touched the rope. I never touched you. It is the rule."
 
@@ -42,17 +42,17 @@ A big hauler in a leather apron had come forward with his arms out. He had the l
 
 She came down all at once.
 
-It was like watching a feather turn to lead. Her weight returned from the boots upward, as mine always had, and the hauler, who had braced for a feather, took the full load of a hearty six-year-old on his forearms without warning and sat down very suddenly on the paving. The girl sat on his lap, looking astonished. Then her mother arrived and took her out of the man's arms entirely, and the rest was noise.
+It was like watching a feather turn to lead. Her weight returned from the boots upward, as mine always had, and the hauler, who had braced for a feather, took the full load of a hearty six-year-old on his forearms without warning and sat down suddenly on the paving. The girl sat on his lap, looking astonished. Then her mother arrived and took her out of the man's arms entirely, and the rest was noise.
 
-I will not tell what the woman did. She did not say a word to me. She put both hands on my face, the hard, cracked hands of a rope seller, and held it for as long as it takes to breathe, and then she turned and carried her daughter out of the court. The red cap came back later that day in the hands of a lamp-watch boy, who had found it in the rope market, caught on a hook.
+I won't tell what the woman did. She didn't say a word to me. She put both hands on my face, the hard, cracked hands of a rope seller, and held it for as long as it takes to breathe, and then she turned and carried her daughter out of the court. The red cap came back later that day in the hands of a lamp-watch boy, who had found it in the rope market, caught on a hook.
 
 That was the good part. I want it set down that there was a good part.
 
 The bad part began when I tried to stand.
 
-I put my hands flat on the paving and pushed, as one does, and the paving did not push back. My boots slid off the stone as if it had been oiled. I tried again, and my knees came up, and the rest of me came up after them, and I was standing, I think, for the length of a long breath, with the rope tight across my chest and the wind in my coat. Then the wind caught me and I rose.
+I put my hands flat on the paving and pushed, as one does, and the paving didn't push back. My boots slid off the stone as if it had been oiled. I tried again, and my knees came up, and the rest of me came up after them, and I was standing, I think, for the length of a long breath, with the rope tight across my chest and the wind in my coat. Then the wind caught me and I rose.
 
-It was the slowest leak of my life. It was not a leak at all. The weight did not drop out of me in a moment and come back. It went out in a long thin stream, and the stream did not stop. I felt my own heels leave the court, then my shins, and the tug of the belt at my waist was the only thing pulling me back, and it was a small tug.
+It was the slowest leak of my life. It wasn't a leak at all. The weight didn't drop out of me in a moment and come back. It went out in a long thin stream, and the stream didn't stop. I felt my own heels leave the court, then my shins, and the tug of the belt at my waist was the only thing pulling me back, and it was a small tug.
 
 "Fitch," I said, quite calmly.
 
@@ -72,7 +72,7 @@ The rope sang. I was off the ground now by the height of a stool, and still goin
 
 I hung on the end of the line over the court like a kite on a string, with my boots dangling a man's height above the paving and the belt swinging gently under me. I could see the whole of the Proving Court laid out below like a map. The gallery benches, rows of upturned faces. The Stone with its pale seam, the burst sack and the brown fan of spilled sand. And Lowell standing by the Stone with the glass tipped on its side, looking up.
 
-Nobody had ever seen a candidate rise in the Proving Court, and I do not think anyone had ever wanted to.
+Nobody had ever seen a candidate rise in the Proving Court, and I don't think anyone had ever wanted to.
 
 "Is it far?" said Fitch, from a long way below. "The bottom? Of the floating?"
 
@@ -86,13 +86,13 @@ Nobody had ever seen a candidate rise in the Proving Court, and I do not think a
 
 It was then that I understood I was happy.
 
-I had not meant to be. It came up through me like the draught from the Well, warm and sudden and without any manners. I was fifteen, a boy with no Band and a lost sitting and a belt full of stones, and I was floating above the Proving Court like a leaf on a string, and the air under me was open and wide and had no weight in it at all. The whole Well lay out beyond the wall. The vines stirred in the wind. All my life I had looked at the Well as a drop, a thing to be kept away from and counted against. From up here it looked like a road, and a very wide one, and I thought that nobody had ever told me the road went in this direction too.
+I hadn't meant to be. It came up through me like the draught from the Well, warm and sudden and without any manners. I was fifteen, a boy with no Band and a lost sitting and a belt full of stones, and I was floating above the Proving Court like a leaf on a string, and the air under me was open and wide and had no weight in it at all. The whole Well lay out beyond the wall. The vines stirred in the wind. All my life I had looked at the Well as a drop, a thing to be kept away from and counted against. From up here it looked like a road, and a wide one, and I thought that nobody had ever told me the road went in this direction too.
 
 I laughed. It came out of me as a short, startled bark, and then it went on.
 
 Then I looked down at the Stone, and I stopped.
 
-The Witness had closed her book. I could see it from there, the plain brown cover under her hand. She was speaking to Lowell, who had not taken his eyes off me, and he shook his head slowly. She spoke again. He drew a long breath that I could see in his shoulders, and set the glass down on the Stone, upright, very carefully, the way a man sets down a child's toy.
+The Witness had closed her book. I could see it from there, the plain brown cover under her hand. She was speaking to Lowell, who hadn't taken his eyes off me, and he shook his head slowly. She spoke again. He drew a long breath that I could see in his shoulders, and set the glass down on the Stone, upright, carefully, the way a man sets down a child's toy.
 
 "Master Pennywhistle," he said. His voice was quiet, and it carried to the gate. "Hold him there, if you can. Mr. Thale." He lifted his head. "Can you hear me?"
 
@@ -110,11 +110,11 @@ Nobody said a word. A woman near the front had begun to cry, quietly, into a sca
 
 It was the kindest thing he had ever said to me, and it was a verdict, and I hung there on the end of the line and felt both of them land.
 
-That is the second thing about being happy in the air. It comes down to meet the other thing. I had stood at that Stone three times and lost it three times, and every year I had told myself the next would be different. This one had been. The sand had run to a pale thread in the glass. I had held a sack for longer than I had ever believed I could. And I had opened my hand, and the Band had gone, and I had been in the air before I knew it was mine to give. I had meant to do it. I would do it again. And I knew, floating there, laughing and with wet running down the side of my nose and into my ear, that I would never stop grieving it.
+That's the second thing about being happy in the air. It comes down to meet the other thing. I had stood at that Stone three times and lost it three times, and every year I had told myself the next would be different. This one had been. The sand had run to a pale thread in the glass. I had held a sack for longer than I had ever believed I could. And I had opened my hand, and the Band had gone, and I had been in the air before I knew it was mine to give. I had meant to do it. I would do it again. And I knew, floating there, laughing and with wet running down the side of my nose and into my ear, that I would never stop grieving it.
 
-A great cold quiet came up through my chest. Joy and grief do not take turns. They come together, and neither lets the other pass.
+A great cold quiet came up through my chest. Joy and grief don't take turns. They come together, and neither lets the other pass.
 
-"Em," said Linnea, from the paving. She had come to stand beneath me with her face turned up and the chained book against her ribs. Linnea does not cry. Her voice was very small. "Em, your weight. How much have you got?"
+"Em," said Linnea, from the paving. She had come to stand beneath me with her face turned up and the chained book against her ribs. Linnea doesn't cry. Her voice was very small. "Em, your weight. How much have you got?"
 
 "Very little."
 
@@ -134,9 +134,9 @@ The wind rose and the line swung. I saw Cindra push her way through the carters 
 
 "A little. Slowly."
 
-"Mm." He turned to Fitch. "You will stand there until I say. You will not sit and you will not eat. Linnea, a second rope on his belt. Lucan." He did not raise his voice. "A pole from the gate, if you please. Not for pulling. For tying."
+"Mm." He turned to Fitch. "You will stand there until I say. You will not sit and you will not eat. Linnea, a second rope on his belt. Lucan." He didn't raise his voice. "A pole from the gate, if you please. Not for pulling. For tying."
 
-I had not seen Lucan move from the end of the wall. He came now, with a long hauler's pole in both hands, in the stiff upright way he did everything, and he did not look at me. He held out the pole to Anselm as a man hands over a sword in a trial. His eyes went up past my boots to the sky, as they had all morning, and stayed there.
+I hadn't seen Lucan move from the end of the wall. He came now, with a long hauler's pole in both hands, in the stiff upright way he did everything, and he didn't look at me. He held out the pole to Anselm as a man hands over a sword in a trial. His eyes went up past my boots to the sky, as they had all morning, and stayed there.
 
 Then a quiet voice came from the front of the gallery, pleasant as a dish of cream.
 

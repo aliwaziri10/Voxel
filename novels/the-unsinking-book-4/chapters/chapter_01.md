@@ -68,7 +68,7 @@ I didn't move. I looked down.
 
 The brown ink of my name had a shine on it. It wasn't the shine of a thing that has been polished. It was the shine of a thing that's wet, as if somebody had just finished writing it and lifted the pen.
 
-"That ink," said the clerk, very quietly, "was dry before I was born."
+"That ink," said the clerk, quietly, "was dry before I was born."
 
 He snatched the cord away. It came out from under my wrist with a small sticky sound, and he held it up between two clean fingers and looked at it the way a man looks at a bird that has bitten him. A little of the ink had come off on me. The word EMRYS lay across the inside of my wrist, backward and shining.
 
@@ -102,7 +102,7 @@ She had her face to the Well and her eyes shut tight. "There is no weather," she
 
 "The Hall doors are shutting," said Lowell. He had got to his feet. I had never seen him stand so fast. "Listen."
 
-We listened. Somewhere beneath us a very big door swung across a very big floor, and a bar the size of a mast dropped into its bracket with a note I felt in my back teeth.
+We listened. Somewhere beneath us a big door swung across a very big floor, and a bar the size of a mast dropped into its bracket with a note I felt in my back teeth.
 
 "By order of the Speaker," said Dross. His voice shook. It wasn't a voice made for this. "By order of the Speaker of the Terraces, Highmarch is closed. No person goes out. No person comes in. It is for the safety of all." He swallowed, and added in the small cramped voice of a man who has learned a sentence by heart and doesn't believe it, "Until further notice."
 

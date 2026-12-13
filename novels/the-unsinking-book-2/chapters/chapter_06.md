@@ -2,7 +2,7 @@
 
 My hand lay flat on a slab of slate at the front of the long room, and a girl from the Shale row was about to split the slab in two.
 
-Nobody had asked me. When the long room filled on the second morning of autumn, Lowell had said the auditor sat at the front so that the House might see him, and when the first lesson came round to the law of the Gifts he had looked along his benches, past a great many hopeful faces, and settled on the one boy in the room who could not be accused of helping. "The auditor will do," he said. "He has no Band, and therefore no Gift to get in the way."
+Nobody had asked me. When the long room filled on the second morning of autumn, Lowell had said the auditor sat at the front so that the House might see him, and when the first lesson came round to the law of the Gifts he had looked along his benches, past a great many hopeful faces, and settled on the one boy in the room who couldn't be accused of helping. "The auditor will do," he said. "He has no Band, and therefore no Gift to get in the way."
 
 The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a chalk line down the middle of it, and the line ran a finger's width from my thumb. The Shale girl stood at the far end with her palm on the stone and her tongue between her teeth. She was an upper year with ink on her sleeve and a plait as thick as a bell rope, and she had gone the color of the chalk.
 
@@ -14,15 +14,15 @@ The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a c
 
 Somebody at the back made a noise into a sleeve.
 
-Beyond the last bench, in a chair that had not been there yesterday, sat Ferrow. It was a good chair, high-backed, with arms, and nobody could remember a chair with arms in the long room. He had said he would bring one. He had the grey book open on his knee and the look of a man watching a pot he expects to boil over.
+Beyond the last bench, in a chair that hadn't been there yesterday, sat Ferrow. It was a good chair, high-backed, with arms, and nobody could remember a chair with arms in the long room. He had said he would bring one. He had the grey book open on his knee and the look of a man watching a pot he expects to boil over.
 
 "Begin," said Lowell.
 
 The girl shut her eyes. The slab gave one dry knock, like a knuckle on a door, and a hairline came out of the chalk and ran toward me. It was quicker than a person would believe. It ran with a sound like a bean pod splitting, and in the same instant the cold in my wrist stood up.
 
-I had not asked it to. It came up the bones of my forearm in a rush, eager and unasked. Under Lowell's roof it was a quarter of itself, and even that was more than enough to whip my hand and half the slab clear of the crack. I knew to the finger how far it would throw my hand. At the back of the room a pen was waiting to be told what I did with it.
+I hadn't asked it to. It came up the bones of my forearm in a rush, eager and unasked. Under Lowell's roof it was a quarter of itself, and even that was more than enough to whip my hand and half the slab clear of the crack. I knew to the finger how far it would throw my hand. At the back of the room a pen was waiting to be told what I did with it.
 
-I said the gate. I did not move.
+I said the gate. I didn't move.
 
 The crack reached my hand. It stopped a finger short of my thumb, turned like a stream that has met a post, and went round. It ran down one side of my hand, closed itself across my fingertips, came back up the other side and rejoined the chalk beyond my little finger without having touched me anywhere. The slab fell open in two halves with a sound like a lid. Between them lay an island of slate in the exact shape of my hand, with a hair of dark all round it, and my palm lay on it, warm and entirely whole.
 
@@ -32,15 +32,15 @@ On the Clay bench across the aisle, Lucan had turned right round to watch. He lo
 
 "That," said Lowell, "is the law."
 
-He did not raise his voice, and the room leaned toward it. "A Gift acts on ground, stone, metal and tools. It does not act on flesh. A Shale hand can split a girder and cannot cut a thumb. A Slate hand can raise a wall, a Basalt hand can set a hillside running like water, and neither can lay a finger on the person standing in the way. The stone goes round. It always goes round." He looked at me over the halves of the slab. "You may take your hand back, Master Thale. I am told it is yours."
+He didn't raise his voice, and the room leaned toward it. "A Gift acts on ground, stone, metal and tools. It does not act on flesh. A Shale hand can split a girder and cannot cut a thumb. A Slate hand can raise a wall, a Basalt hand can set a hillside running like water, and neither can lay a finger on the person standing in the way. The stone goes round. It always goes round." He looked at me over the halves of the slab. "You may take your hand back, Master Thale. I am told it is yours."
 
-I took it back. It shook, and I put it under the desk where nobody would see. The afternoon before, Lowell had told me not to use it, and I had not, and the not using had cost me more than any use would have. At the back, Ferrow wrote one line, unhurried, and shut the book on his thumb.
+I took it back. It shook, and I put it under the desk where nobody would see. The afternoon before, Lowell had told me not to use it, and I hadn't, and the not using had cost me more than any use would have. At the back, Ferrow wrote one line, unhurried, and shut the book on his thumb.
 
 "Why does it go round?" said a voice at my elbow.
 
 "Because it does, Master Wyn. Sit."
 
-He was already sitting. I do not know when he had come. The bench on my left was the first-years' bench, and Wyn had left it and brought his satchel with him, and now he sat at the end of my seat with his feet not touching the floor and the face of a boy who has found a very large animal that does not bite.
+He was already sitting. I don't know when he had come. The bench on my left was the first-years' bench, and Wyn had left it and brought his satchel with him, and now he sat at the end of my seat with his feet not touching the floor and the face of a boy who has found a large animal that doesn't bite.
 
 "You did not move," he whispered. "I watched. He said if you moved he would waste a slab, and you did not, and he did not."
 
@@ -54,9 +54,9 @@ He was already sitting. I do not know when he had come. The bench on my left was
 
 Behind me a pen moved, and moved again.
 
-"I am not a person of weight," I said, as low as I could.
+"I'm not a person of weight," I said, as low as I could.
 
-"You are four buns of weight," said Wyn, and put one into my hand. It was warm from his satchel and had a bite out of it. "That is how I know."
+"You are four buns of weight," said Wyn, and put one into my hand. It was warm from his satchel and had a bite out of it. "That's how I know."
 
 "Master Wyn," said Lowell, without turning round, "you sit with the first-years."
 
@@ -84,7 +84,7 @@ She had sat by the window with her pole against the wall and her ledger open fla
 
 "Miss Drummond." He said it kindly, the way a man closes a door on a draft, and for the first time that morning I saw his thumb go to the corner of the House Book and press it flat. "Not now."
 
-She lowered her hand and wrote in the ledger. I could read it from where I sat, because her writing was large when she was angry. NOT NOW, it said, and she underlined it twice, and under that, smaller: Not now means there is a later. Find it.
+She lowered her hand and wrote in the ledger. I could read it from where I sat, because her writing was large when she was angry. NOT NOW, it said, and she underlined it twice, and under that, smaller: Not now means there's a later. Find it.
 
 "She has been not-nowed before," said Wyn, to me, with sympathy.
 
@@ -92,7 +92,7 @@ She lowered her hand and wrote in the ledger. I could read it from where I sat, 
 
 "Fitch teaches me everything. He is under the desk."
 
-He was not under the desk. He was at the back with his chin on his fists and his eyes shut, and his primer had lost a corner. A white fleck of paper sat on his lower lip. He had not slept since the first lamp, and he had been told not to eat the primer, and he had done his best.
+He wasn't under the desk. He was at the back with his chin on his fists and his eyes shut, and his primer had lost a corner. A white fleck of paper sat on his lower lip. He hadn't slept since the first lamp, and he had been told not to eat the primer, and he had done his best.
 
 Lowell taught us Terraces until the sun crossed the third window. He taught them dry, the way a man reads out a will, and the room wrote. Once, to catch it napping, he said, "Master Pennywhistle. The second Gift." Fitch came up out of sleep like a whale, with the white fleck of primer still on his lip, and stood. "Clay shapes soft ground and metal by touch, headmaster," he said. "And forgives."
 
@@ -106,9 +106,9 @@ Lowell looked at the primer in Fitch's fist. "The primer, I note, has lost a cor
 
 The room let go, and even Lowell's mouth moved before he sat on it. "Sit down, Master Pennywhistle. Loam bears."
 
-After that he went on, dry again. Clay shapes. Shale cleaves, Slate seals, Granite stands, Basalt flows, Flint edges, Adamant holds. There was nothing in it I did not know. I knew it as I knew the stairs, from the bottom, with my hand on the rail, and I wrote it down all the same, because Ferrow's pen was a thing you could hear if you stopped writing.
+After that he went on, dry again. Clay shapes. Shale cleaves, Slate seals, Granite stands, Basalt flows, Flint edges, Adamant holds. There was nothing in it I didn't know. I knew it as I knew the stairs, from the bottom, with my hand on the rail, and I wrote it down all the same, because Ferrow's pen was a thing you could hear if you stopped writing.
 
-At the end, Lowell shut the House Book and said that the ranking list would be posted at the door and that nobody was to read it aloud. The benches emptied in a clatter. I let them go first. A boy who has no Band does not push at a door.
+At the end, Lowell shut the House Book and said that the ranking list would be posted at the door and that nobody was to read it aloud. The benches emptied in a clatter. I let them go first. A boy who has no Band doesn't push at a door.
 
 The list was already on the wall by the time I reached it, pasted up by a tired little clerk on a box, with a pot and a brush as big as a broom. He was dabbing the corners flat. "Mind the paste," he told me, without looking. "It is wet, and so is the news."
 
@@ -126,7 +126,7 @@ It was in a fair, sloping script, and the word CHALLENGED had been written twice
 
 "It is true, which is why it is clever." She leaned closer. "Em. Look at the head."
 
-I looked. Valcourt, L. stood at the head in the same fair script. Beside it, outside the column, in the margin where nothing belonged, someone had written a number. It was not Lowell's cramped hand, and it was not the sloping script of the list. It was small and square and very neat, and it spelled the number out in words, as a man does on a document that matters. Sixty-nine.
+I looked. Valcourt, L. stood at the head in the same fair script. Beside it, outside the column, in the margin where nothing belonged, someone had written a number. It wasn't Lowell's cramped hand, and it wasn't the sloping script of the list. It was small and square and very neat, and it spelled the number out in words, as a man does on a document that matters. Sixty-nine.
 
 "Days," said Linnea. She said it softly. "Somebody is counting down to the shaft."
 
@@ -140,6 +140,6 @@ He had come up behind us without a sound. He was looking at the margin, not at u
 
 "Then who?" said Linnea.
 
-He did not answer. He went away down the passage fast, and did not look round.
+He didn't answer. He went away down the passage fast, and didn't look round.
 
-When he had gone, the paste clerk got down from his box and stood back to admire his work. He did not look at the margin. I noticed that. He looked at the foot of the list, and at me, and then very carefully at his own brush.
+When he had gone, the paste clerk got down from his box and stood back to admire his work. He didn't look at the margin. I noticed that. He looked at the foot of the list, and at me, and then very carefully at his own brush.

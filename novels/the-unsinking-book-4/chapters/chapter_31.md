@@ -166,7 +166,7 @@ Nobody knew what to do with the widow. I have thought about her since. I think t
 
 At length he took out the grey book, found the stub of the torn leaf, and looked at it. He drew off his gloves, both of them, which I had never seen him do. His hands were small and pink and ordinary. He wrote a line, tore it out, and set it on the stile beside mine.
 
-*I didn't keep it. H. Ferrow.*
+*I did not keep it. H. Ferrow.*
 
 "You are released," he said. "You may sleep where you please. You owe the Office nothing for your birthday or any other day." His voice was as soft as ever. "I should like it to be understood that I do not forgive you for this, Master Thale."
 

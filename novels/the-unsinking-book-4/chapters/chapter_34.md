@@ -2,7 +2,7 @@
 
 "You are not going under it," said Linnea. "I want to hear you say that you are not."
 
-We lay on the roof of the Terrace counting house with the Hall in front of us and the dark just beginning to thin. The Hall stands on the very lip. Its front is all pillars and steps and lamps. Its back has no steps, because there's nothing to put them on. The wall goes down into the rock, and the rock goes down into the Well, and that's the last of it.
+We lay on the roof of the Terrace counting house with the Hall in front of us and the dark just beginning to thin. The Hall stands on the lip. Its front is all pillars and steps and lamps. Its back has no steps, because there's nothing to put them on. The wall goes down into the rock, and the rock goes down into the Well, and that's the last of it.
 
 "How else?" I said.
 
@@ -80,7 +80,7 @@ There was a long silence.
 
 The chocks came out. The drum turned over once, groaning, and the lead came off the sill above my head, a lump of dull metal as big as a loaf, and dropped past my shoulder, so near that the wind of it moved my hair. The line followed it, hissing.
 
-It ran for a very long while. I hung beside it and watched the knots go by, one to every ten fathoms, too fast to count and then, as the weight of the line itself began to drag against it, not so fast. Somebody above was calling them. My arms grew dead. The sky behind the Terraces went from grey to the color of a shell. I moved my feet by inches, one and then the other, and wound my elbow through the bracket, and waited.
+It ran for a long while. I hung beside it and watched the knots go by, one to every ten fathoms, too fast to count and then, as the weight of the line itself began to drag against it, not so fast. Somebody above was calling them. My arms grew dead. The sky behind the Terraces went from grey to the color of a shell. I moved my feet by inches, one and then the other, and wound my elbow through the bracket, and waited.
 
 "Three hundred," said the caller, an age later, and his voice was hoarse.
 
@@ -100,7 +100,7 @@ It twitched.
 
 Three. I felt each one come up through the hemp into the bracket and into the bones of my arm. A long rest. Three.
 
-"Oh," said the woman at the window, very softly. It wasn't the voice of the Speaker of anything. It was the voice of a person who has lain awake a great many nights. "Oh. It is true."
+"Oh," said the woman at the window, softly. It wasn't the voice of the Speaker of anything. It was the voice of a person who has lain awake a great many nights. "Oh. It is true."
 
 "Now you have had it," said Anselm. "Bring it up."
 

@@ -2,21 +2,21 @@
 
 The sack hit the paving and burst.
 
-I had not known it could. It was good canvas with the Winding House seal on it, and it split along one seam like a dropped melon, and a good deal of river sand went out across the Proving Court in a long brown fan. Some of it landed on Lowell's shoe. He looked down at it, and then up at me, and neither of us said anything, because there was nothing to say that the sand had not already said.
+I hadn't known it could. It was good canvas with the Winding House seal on it, and it split along one seam like a dropped melon, and a good deal of river sand went out across the Proving Court in a long brown fan. Some of it landed on Lowell's shoe. He looked down at it, and then up at me, and neither of us said anything, because there was nothing to say that the sand hadn't already said.
 
 My right arm hung at my side. It was shaking. It had held the sack out straight for perhaps a third of the glass, and then it had stopped working, the way a rope stops working when you cut it.
 
 That was all. That was the whole of my third attempt.
 
-I should be exact about it, because I had gone over the other two so many times and I wanted to get this one right. I laid my hand on the Stone. I stood with my legs under me. I waited for the weight, and while I waited I held up a sack of sand, which is heavy by itself, whatever anyone tells you about Pressure. And the weight did not come. I want to be clear that I tried everything. I leaned into the place where it should have been. I braced against nothing, as hard as I had ever braced against anything, until my teeth ached and my eyes watered and the crack in the Stone swam like a thread of water. I strained until I was shaking from heels to scalp. The Stone stayed cold under my palm. The air stayed the same air.
+I should be exact about it, because I had gone over the other two so many times and I wanted to get this one right. I laid my hand on the Stone. I stood with my legs under me. I waited for the weight, and while I waited I held up a sack of sand, which is heavy by itself, whatever anyone tells you about Pressure. And the weight didn't come. I want to be clear that I tried everything. I leaned into the place where it should have been. I braced against nothing, as hard as I had ever braced against anything, until my teeth ached and my eyes watered and the crack in the Stone swam like a thread of water. I strained until I was shaking from heels to scalp. The Stone stayed cold under my palm. The air stayed the same air.
 
 Nothing pressed on me at all. I only held a sack, and then I didn't.
 
 "Failed," said the Witness. She said it without cruelty, which was worse than if she had said it with. Her pen scratched once in the book.
 
-The gallery did not make a sound. I would have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
+The gallery didn't make a sound. I would have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
 
-Lucan Valcourt did not say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I would swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
+Lucan Valcourt didn't say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I would swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
 
 "Mr. Thale," said Lowell. "A word."
 
@@ -28,39 +28,39 @@ He took me to the far end of the court, by the low wall where the bean vines hun
 
 "I know you know it. Three attempts. After the third, the Winding House takes your name off its rolls, and the Delver houses will not take you, and the cage masters will not carry you below the gate. I did not make that rule, and I have argued against it more than once, and I have lost." He folded his hands. "You are finished, Mr. Thale. As a candidate. I am sorry."
 
-*Finished.* It is a strange word. It sounds like a door being closed by someone who is being careful with the latch.
+*Finished.* It's a strange word. It sounds like a door being closed by someone who is being careful with the latch.
 
 "You were the most stubborn candidate I have seen in thirty years," Lowell said. "I want you to know that I noticed. It is not a Gift, but it is not nothing. If you want a letter to the hauling guild, I will write it tonight."
 
-I wanted to make it easier for him. I always do. It is my worst habit, worse than the stubbornness, and I have never been cured of it.
+I wanted to make it easier for him. I always do. It's my worst habit, worse than the stubbornness, and I have never been cured of it.
 
 "At least my eyebrows are still on," I said.
 
 Lowell's mouth moved a little. "They are very good eyebrows."
 
-Then he turned and went back to the Stone, because there were ten more names on the list, and I stood by the wall and looked at the drop for as long as I could stand it, which was not long.
+Then he turned and went back to the Stone, because there were ten more names on the list, and I stood by the wall and looked at the drop for as long as I could stand it, which wasn't long.
 
-There is a cage that runs up from Terrace One for those who have finished. It is the plain one, with benches. I rode it alone. Behind me the bell rang for the next candidate, a girl whose name I did not catch, and I didn't turn around to see.
+There's a cage that runs up from Terrace One for those who have finished. It's the plain one, with benches. I rode it alone. Behind me the bell rang for the next candidate, a girl whose name I didn't catch, and I didn't turn around to see.
 
-The cage climbed. The wall slid down past the open side in browns and greys. The air thinned out until my shoulders came up again, an inch, and I realized I had been carrying them low the whole time. I breathed in. It tasted like rain that had not arrived.
+The cage climbed. The wall slid down past the open side in browns and greys. The air thinned out until my shoulders came up again, an inch, and I realized I had been carrying them low the whole time. I breathed in. It tasted like rain that hadn't arrived.
 
 Somewhere around the halfway point I started thinking about my mother.
 
-I did not decide to. It came up the way a bad smell comes up a stair. Isaura Thale. She had been gone since I was five. She had gone out on a night when the wind was rising, toward the Crown, with a pack and a measuring cord and no word to anyone, and she had not come back. People said all kinds of things. People always do. I had a green scarf in my head, and a voice that said my name, and a tune I could not name, and that was all of her I had.
+I didn't decide to. It came up the way a bad smell comes up a stair. Isaura Thale. She had been gone since I was five. She had gone out on a night when the wind was rising, toward the Crown, with a pack and a measuring cord and no word to anyone, and she hadn't come back. People said all kinds of things. People always do. I had a green scarf in my head, and a voice that said my name, and a tune I couldn't name, and that was all of her I had.
 
 She would have said the right thing now. She would have known what it was. She would have said:
 
-I stopped. I took the thought by the scruff and set it down, the way you set down a cat that is about to get at the fish, and I did not let myself finish it. It had been getting at the fish for ten years.
+I stopped. I took the thought by the scruff and set it down, the way you set down a cat that's about to get at the fish, and I didn't let myself finish it. It had been getting at the fish for ten years.
 
-The cage lurched, and the cage hand, who had not looked at me once, said "Rim," and opened the gate.
+The cage lurched, and the cage hand, who hadn't looked at me once, said "Rim," and opened the gate.
 
-The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I would have gone straight past the notice board if I had not seen the clerk.
+The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I would have gone straight past the notice board if I hadn't seen the clerk.
 
 It was the same clerk, the one with the paste pot. He was standing on a box in front of the board with a brush in his hand, slapping paste over yesterday's list so that he could stick up a fresh sheet. I could see my own name going under the paste, THALE, EMRYS, and the two words after it, and the red line beneath them, one stroke, torn through the paper.
 
 "Wait," I said.
 
-He looked down. He had a tired, honest, ink-stained face, and he plainly did not want to be spoken to by me.
+He looked down. He had a tired, honest, ink-stained face, and he plainly didn't want to be spoken to by me.
 
 "The red line," I said. "Under my name. Did you draw it?"
 
@@ -74,13 +74,13 @@ I stood there looking at the blank wet paper longer than I should have. It was a
 
 Cindra was waiting.
 
-She was standing at the end of the yard beside her cart, where she had stood a thousand times, with her arms folded and her Band catching the late light. The lamp oil was roped down. The wheels were chocked. She had not asked anyone what had happened. She did not need to. A person who has been tired every night for twenty years can read a face from across a yard.
+She was standing at the end of the yard beside her cart, where she had stood a thousand times, with her arms folded and her Band catching the late light. The lamp oil was roped down. The wheels were chocked. She hadn't asked anyone what had happened. She didn't need to. A person who has been tired every night for twenty years can read a face from across a yard.
 
-I walked over. I did not know what to do with my hands, so I put them in my pockets, and then I took them out again.
+I walked over. I didn't know what to do with my hands, so I put them in my pockets, and then I took them out again.
 
-She didn't say "I'm sorry." She didn't say "It's all right," which it was not, or "There will be other chances," which there would not. She did not make a speech, and I will love her for it until the day I die. She unfolded her arms and stepped to one side of the cart, as you move over on a bench for someone, and she nodded at the second handle.
+She didn't say "I'm sorry." She didn't say "It's all right," which it wasn't, or "There will be other chances," which there wouldn't. She didn't make a speech, and I will love her for it until the day I die. She unfolded her arms and stepped to one side of the cart, as you move over on a bench for someone, and she nodded at the second handle.
 
-It is a two-handled cart. It needs two people for a full load, and for as long as I could remember, there had been only one. I had pushed from the back sometimes. I had never had a handle of my own.
+It's a two-handled cart. It needs two people for a full load, and for as long as I could remember, there had been only one. I had pushed from the back sometimes. I had never had a handle of my own.
 
 I took it.
 
@@ -124,7 +124,7 @@ He stared at me with his big wet honest face, and I understood that this was goi
 
 "Fitch," said Linnea. She said it quietly, and he went silent. Then she turned to me and looked at the sky.
 
-I looked too. I had not noticed it, in the cage and the yard and the cart. The slate-grey of the cloud over the Well had gone darker along its far edge, and the flags on the Winding House wheel had begun to snap on their poles. Over the roofs, up on the high ridge where the land climbs out of Highmarch toward the broken pillars of the Crown, a long dark lid of cloud was coming down.
+I looked too. I hadn't noticed it, in the cage and the yard and the cart. The slate-grey of the cloud over the Well had gone darker along its far edge, and the flags on the Winding House wheel had begun to snap on their poles. Over the roofs, up on the high ridge where the land climbs out of Highmarch toward the broken pillars of the Crown, a long dark lid of cloud was coming down.
 
 "The wind is rising," said Linnea. "They'll close the Crown path by dark. They always do, in this. Em."
 

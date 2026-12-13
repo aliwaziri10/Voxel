@@ -4,7 +4,7 @@ At first light the young Warden counted Cindra at the kitchen door, as he had be
 
 "Present," he said, to the clerk with the cold, in a voice that cracked on the second syllable. "One hauler. In the kitchen. Stirring."
 
-She was stirring. She stood at the great kettle with her back to the door, in Cindra's apron, with Cindra's grey shawl pulled over her head and her sleeves rolled to the elbow. She was a hand wider than Cindra, and she stirred with a long slow rhythm that was very nearly right. The young Warden stood in the doorway with his hands clasped behind him and the face of a man who has put his whole life on a single card.
+She was stirring. She stood at the great kettle with her back to the door, in Cindra's apron, with Cindra's grey shawl pulled over her head and her sleeves rolled to the elbow. She was a hand wider than Cindra, and she stirred with a long slow rhythm that was nearly right. The young Warden stood in the doorway with his hands clasped behind him and the face of a man who has put his whole life on a single card.
 
 "I should like to see her face," said the clerk. He sneezed into a handkerchief. "It is in the order."
 
@@ -78,7 +78,7 @@ Anselm said nothing.
 
 "Do you understand the order?"
 
-Anselm said nothing. He looked at the clerk's boots. They had come across the yard through a patch of wet leaves, and they were, I must admit, very untidy boots. He leaned the broom against his shoulder, and stepped forward, and with great gentleness, with the long steady stroke he had used for thirty years, he began to sweep them.
+Anselm said nothing. He looked at the clerk's boots. They had come across the yard through a patch of wet leaves, and they were, I must admit, untidy boots. He leaned the broom against his shoulder, and stepped forward, and with great gentleness, with the long steady stroke he had used for thirty years, he began to sweep them.
 
 Whisk. Whisk. Whisk.
 
@@ -98,7 +98,7 @@ The grey Warden rolled up the paper. He did it slowly and with care, as one fold
 
 "The Speaker will be informed," he said. "The order will be served again, under her seal. I would advise you all to consider your position." He turned to the gate. "I would advise you, above all, to be inside when it is done."
 
-He went. The Wardens went after him. The clerk, dripping, went last, with a handkerchief to his nose and a very long look at the kitchen door. The little door in the Slate wall opened to let them out, and closed behind, and I heard its latch drop.
+He went. The Wardens went after him. The clerk, dripping, went last, with a handkerchief to his nose and a long look at the kitchen door. The little door in the Slate wall opened to let them out, and closed behind, and I heard its latch drop.
 
 When it had dropped Vey sat down on the edge of the pump trough, rather suddenly, with the ledger on his knees. His fingers were shaking so that the pen wouldn't stay in them.
 
@@ -106,7 +106,7 @@ When it had dropped Vey sat down on the edge of the pump trough, rather suddenly
 
 "You have not," said Linnea. She knelt on her good knee beside him and turned the ledger to the day's page. "Nobody departed. That is true. Nobody has departed through any door the Office knows of."
 
-Vey looked at her for a long moment. Then, very slowly, in his best hand, he wrote: *Cindra Thale, hauler. Present in the kitchen at dawn on the tenth, witnessed by the Warden.* He blotted it. "It's a different thing," he said, "to record a lie and to record a witness. I have only done the second. I find that I can bear it."
+Vey looked at her for a long moment. Then, slowly, in his best hand, he wrote: *Cindra Thale, hauler. Present in the kitchen at dawn on the tenth, witnessed by the Warden.* He blotted it. "It's a different thing," he said, "to record a lie and to record a witness. I have only done the second. I find that I can bear it."
 
 The young Warden had sat down on the other end of the trough, beside the puddle where the clerk had been, with his half-peeled onion in his lap. He was staring at nothing. "I lied to the Office," he said, to nobody. "It was quite easy. I did not know it would be so easy."
 
@@ -116,7 +116,7 @@ The young Warden had sat down on the other end of the trough, beside the puddle 
 
 "You were a wide woman with a cold," said Linnea. She was writing. "I have put it under WHAT THE HOUSE SAYS. I have put the soup fever under WHAT IS THERE, with a question mark."
 
-I would like to say that it was a triumph. It was a morning, and then it was noon, and the House ate its soup and the children drew Anselm on the flags with chalk, a very large man with a very small broom. And at the third breath after noon, at the dark count, which we had come to listen for as one listens for a footstep on the stair, Sorrel came down from the roof with her boots in her hand and her face as white as milk.
+I would like to say that it was a triumph. It was a morning, and then it was noon, and the House ate its soup and the children drew Anselm on the flags with chalk, a large man with a very small broom. And at the third breath after noon, at the dark count, which we had come to listen for as one listens for a footstep on the stair, Sorrel came down from the roof with her boots in her hand and her face as white as milk.
 
 "Come and see," she said. "It is the wall."
 

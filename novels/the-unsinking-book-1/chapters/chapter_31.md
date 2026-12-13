@@ -2,13 +2,13 @@
 
 "No," said Linnea. "That drawing is a lie. Rub it out."
 
-Fitch looked wounded. He had chalked the shelf under the third lamp on the floor of the long room, between her cot and the old man's, and he had been proud of it. There was a stair, and a rail, and a very fine grille of three bars, and a stick person at the top of the steps holding a bun.
+Fitch looked wounded. He had chalked the shelf under the third lamp on the floor of the long room, between her cot and the old man's, and he had been proud of it. There was a stair, and a rail, and a fine grille of three bars, and a stick person at the top of the steps holding a bun.
 
 "Which part?"
 
-"The rail. You have drawn it all the way along. It stops a stride short of the stair. There is a gap at that end with nothing in it but air." She was flat on her back, as ordered, and could see the floor only by means of Cindra's hand mirror, which she held out over the side of the cot. "If you plan on a rail that is not there, you will lean on it."
+"The rail. You have drawn it all the way along. It stops a stride short of the stair. There's a gap at that end with nothing in it but air." She was flat on her back, as ordered, and could see the floor only by means of Cindra's hand mirror, which she held out over the side of the cot. "If you plan on a rail that isn't there, you will lean on it."
 
-Fitch rubbed out the end of the rail with his heel. It was the sixty-fourth day of spring. The window stood open on the lamp-oil street, and the tall physician had already told us twice that the floor of her infirmary was not a slate. The third time she only looked at it, stepped over the grille, and went to see to the old man's eye.
+Fitch rubbed out the end of the rail with his heel. It was the sixty-fourth day of spring. The window stood open on the lamp-oil street, and the tall physician had already told us twice that the floor of her infirmary wasn't a slate. The third time she only looked at it, stepped over the grille, and went to see to the old man's eye.
 
 "Better," said Linnea. "Em. From the top."
 
@@ -18,7 +18,7 @@ I stood in the middle of the shelf, which was to say in the middle of the floor.
 
 "You went down."
 
-"I told Cindra where I was going and when I would be back." He did not raise his eyes from the rope. "It is a thing people do."
+"I told Cindra where I was going and when I would be back." He didn't raise his eyes from the rope. "It is a thing people do."
 
 I had that one coming, and I stood there and let it arrive.
 
@@ -34,15 +34,15 @@ Linnea turned the mirror. "Lowell cannot come for a crate going quietly down a r
 
 "How far is the rail above?" I asked.
 
-"Forty steps," said Linnea, without any expression at all, and I did not ask again.
+"Forty steps," said Linnea, without any expression at all, and I didn't ask again.
 
-Cindra had been standing by the window with her blue arms folded. She had come straight from the dye works and had not sat down. I had told her all of it the evening Anselm took me to Lowell, more slowly than the first time and with a great deal more in it. She had listened to the end, washed a pot that was already clean, and then hit the table once with the flat of her hand.
+Cindra had been standing by the window with her blue arms folded. She had come straight from the dye works and hadn't sat down. I had told her all of it the evening Anselm took me to Lowell, more slowly than the first time and with a great deal more in it. She had listened to the end, washed a pot that was already clean, and then hit the table once with the flat of her hand.
 
 "Light I can do," she said. "There is not a hauler in Highmarch who does not own a lamp."
 
 "Your tag is suspended," said Fitch.
 
-"My tag is for a cart. I do not need a chit to stand at a rail with my neighbors." She counted them off on her fingers, which was a habit I had not known she had. "The two Hobbs women from the vats. The rope-seller and his boys. The lamp watch's old one, who owes me for a winter. The cage crews I must be careful with." She did not look at me when she said it. Her brother had been a cage man, and the note in my shirt had a cage man's knot in it. "I will ask the ones whose wives I know."
+"My tag is for a cart. I do not need a chit to stand at a rail with my neighbors." She counted them off on her fingers, which was a habit I hadn't known she had. "The two Hobbs women from the vats. The rope-seller and his boys. The lamp watch's old one, who owes me for a winter. The cage crews I must be careful with." She didn't look at me when she said it. Her brother had been a cage man, and the note in my shirt had a cage man's knot in it. "I will ask the ones whose wives I know."
 
 "They must not light up until the crate is out," said Linnea. "One lamp early and the storekeeper walks back into his own stores and bars the door."
 
@@ -76,15 +76,15 @@ Anselm thought about it with the spike in the air. "A man cannot get at the nail
 
 All of us looked at the floor. In the chalk drawing there were two crates and a grille and no person to tie anything.
 
-"They know me," I said. "The tall man does. The storekeeper asked for me to make crates light, so I will be there, and I will be the boy who stands by and touches them. He will not let a boy near the knots."
+"They know me," I said. "The tall man does. The storekeeper asked for me to make crates light, so I will be there, and I will be the boy who stands by and touches them. He won't let a boy near the knots."
 
 "No," said Anselm. "He will let a porter."
 
 There was a short silence, and it was exactly the shape of Fitch.
 
-I knew it before anyone said it, and I had known it, if I am to be honest, since Fitch chalked his stick person at the top of the stair. The storekeeper thought Fitch was a large kind boy who carried oil cans in the crook of each arm and told him about people who hum in their sleep. He had fed him plain buns for a month. If Fitch came down those steps behind me and said he had followed because he was lonely, that man would not send him home. He would look at those shoulders and see two porters he did not have to pay. He would put the rope in Fitch's hands.
+I knew it before anyone said it, and I had known it, if I'm to be honest, since Fitch chalked his stick person at the top of the stair. The storekeeper thought Fitch was a large kind boy who carried oil cans in the crook of each arm and told him about people who hum in their sleep. He had fed him plain buns for a month. If Fitch came down those steps behind me and said he had followed because he was lonely, that man wouldn't send him home. He would look at those shoulders and see two porters he didn't have to pay. He would put the rope in Fitch's hands.
 
-It was a very good plan. I could see the whole of it, from the sling to the bang to the lamps coming out along the rail. I could see that with Fitch on the tail it would work, and that without him it very likely would not.
+It was a good plan. I could see the whole of it, from the sling to the bang to the lamps coming out along the rail. I could see that with Fitch on the tail it would work, and that without him it likely wouldn't.
 
 "No," I said.
 
@@ -100,13 +100,13 @@ Linnea's eyes came round to me.
 
 "I will be cold to the throat and no use to anyone."
 
-"That is true," said Linnea. She waited. She is very good at waiting; she can do it with a broken leg and a face the color of lard.
+"That is true," said Linnea. She waited. She is good at waiting; she can do it with a broken leg and a face the color of lard.
 
 I opened my mouth to say that we would find another way, and that Anselm could hide behind the grille, and that I would manage the sling myself with one hand while I lifted with the other. I had the whole speech ready. It was a speech in which nobody was hurt but me. I shut my mouth on it, because I had heard it before, and the last time it had ended with a slab.
 
-"I will not put him there," I said. "I am not going to say he will not be there. I do not get to say either one." I turned round. "Fitch. You have heard it. The worst of it is that he may take a knife to you, or the rope may, and your hands are not mended, and you are not obliged. Not to me and not to Linnea. If you say no we will make a worse plan and I will not look at you sideways for it."
+"I won't put him there," I said. "I'm not going to say he won't be there. I don't get to say either one." I turned round. "Fitch. You have heard it. The worst of it is that he may take a knife to you, or the rope may, and your hands aren't mended, and you aren't obliged. Not to me and not to Linnea. If you say no we will make a worse plan and I won't look at you sideways for it."
 
-Fitch did not answer at once. He sat down on the floor, in the middle of the hall he had drawn, and got chalk all over the seat of his trousers. He turned his hands over in his lap. The strips were off for the day, to let the air at them, and his palms were pink and shiny in long stripes.
+Fitch didn't answer at once. He sat down on the floor, in the middle of the hall he had drawn, and got chalk all over the seat of his trousers. He turned his hands over in his lap. The strips were off for the day, to let the air at them, and his palms were pink and shiny in long stripes.
 
 "You are asking," he said.
 
@@ -116,7 +116,7 @@ Fitch did not answer at once. He sat down on the floor, in the middle of the hal
 
 "I know."
 
-"I liked being asked how many steps," said Fitch. "I thought it was a riddle." He picked up the chalk. "He gave me a plain bun every time. He asked about you and he asked about Linnea and he never once asked about me. I thought that was because I was easy. I thought, he does not need to ask, he can see all of me." He drew a small careful circle on the floor beside the grille. "He thinks I am a mule."
+"I liked being asked how many steps," said Fitch. "I thought it was a riddle." He picked up the chalk. "He gave me a plain bun every time. He asked about you and he asked about Linnea and he never once asked about me. I thought that was because I was easy. I thought, he doesn't need to ask, he can see all of me." He drew a small careful circle on the floor beside the grille. "He thinks I'm a mule."
 
 "You are not a mule."
 
@@ -136,7 +136,7 @@ Linnea made a small noise and turned her face to the wall for a moment. When she
 
 "May I carry my dinner?"
 
-"You may carry your dinner." She did not smile. "I did not write my Reserve into my plan. I will write yours in twice."
+"You may carry your dinner." She didn't smile. "I did not write my Reserve into my plan. I will write yours in twice."
 
 Anselm showed us the rest with a length of washing line and the leg of a cot. The tail of the rope was to go round the foot of the rail, one full turn, so that the iron took the grudge and Fitch took only what was left. If the line went wrong Fitch was to open his hands, and he made Fitch say so, and then say it again.
 
@@ -156,7 +156,7 @@ Fitch looked at me. "Even if the crate is the proof?"
 
 "I could not feel my boots."
 
-"Three crates is three times that." She did not say the rest. The washers lay against my hips, and the eight stones, and I thought about a boy tied to a bed with rocks.
+"Three crates is three times that." She didn't say the rest. The washers lay against my hips, and the eight stones, and I thought about a boy tied to a bed with rocks.
 
 "He will be roped to the rail," said Anselm. "Short. I will tie it."
 
@@ -170,7 +170,7 @@ Lucan came out from behind it. He wore his best coat, the dark one, and the Clay
 
 "You have the wrong pump," I said.
 
-"I have the pump you are at." He did not come nearer. He looked tired, which on Lucan was like seeing a stain on a tablecloth that is never used. "Brannoch's shed door does not meet at the bottom."
+"I have the pump you are at." He didn't come nearer. He looked tired, which on Lucan was like seeing a stain on a tablecloth that's never used. "Brannoch's shed door does not meet at the bottom."
 
 The water ran over the lip of the jug and across my fingers. "What did you hear?"
 
@@ -180,7 +180,7 @@ The water ran over the lip of the jug and across my fingers. "What did you hear?
 
 "Ferrow was at my father's table last night. He does not eat much. He cuts it very small." Lucan's mouth tightened. "He asked after you, as a man asks after the weather. My father said you were a nuisance. Ferrow said you were a punctual one, and that he would be sorry to see a punctual boy kept waiting on the sixty-seventh day."
 
-I set the jug down very carefully on the stones.
+I set the jug down carefully on the stones.
 
 "He used the day," I said.
 

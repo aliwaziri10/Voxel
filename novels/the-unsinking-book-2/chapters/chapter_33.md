@@ -10,15 +10,15 @@ He knelt on the shed floor with Cindra's cord in both fists and looked at the lo
 
 "It is the sack," said Linnea, without turning round. "A round thing in a loop is a thing arguing with the loop."
 
-She sat at the board with her back to us and her pole across her knees, and she had not looked up since supper. Round her head, pinned in four places, hung the sheets she had been feeding for two months: BAND, ROCK, TERRACE; the one headed Lift against the Gifts; the old columns and the twelve strokes. They had gone brown at the edges. On the inside of her wrist, where she thought nobody was reading it, the ink said one, and under it, eleven.
+She sat at the board with her back to us and her pole across her knees, and she hadn't looked up since supper. Round her head, pinned in four places, hung the sheets she had been feeding for two months: BAND, ROCK, TERRACE; the one headed Lift against the Gifts; the old columns and the twelve strokes. They had gone brown at the edges. On the inside of her wrist, where she thought nobody was reading it, the ink said one, and under it, eleven.
 
-It was the seventieth day of autumn, and the last night. The lamp was turned down to a bean. Out beyond the door a broom was going tock, tock, tock on cobbles that had been swept clean an hour ago, which was how Anselm said everything he could not say, and in the oats by the stove Wyn lay asleep with his satchel for a pillow, in a shed he had been told to leave four nights running. Nobody had told him again.
+It was the seventieth day of autumn, and the last night. The lamp was turned down to a bean. Out beyond the door a broom was going tock, tock, tock on cobbles that had been swept clean an hour ago, which was how Anselm said everything he couldn't say, and in the oats by the stove Wyn lay asleep with his satchel for a pillow, in a shed he had been told to leave four nights running. Nobody had told him again.
 
 That was the shape of it. Fitch had the knot. Linnea had the sheets. I had the third job, which was the hardest, and which I had held for seventy days without thanks: I stood in the middle of the floor with a sack of wet sand at my feet and did nothing, and it had never been so loud.
 
 "Again," I said.
 
-Fitch picked the sack up, begged its pardon, and settled it against my belt, with the five stones on one side and the empty sixth pocket on the other. I dropped my elbows. He ran the cord through the neck of the sack, up over my right shoulder and down across my back, and breathed in, and tied the hitch. Then he stepped away from me with both hands held out, as you step away from a pie you do not trust.
+Fitch picked the sack up, begged its pardon, and settled it against my belt, with the five stones on one side and the empty sixth pocket on the other. I dropped my elbows. He ran the cord through the neck of the sack, up over my right shoulder and down across my back, and breathed in, and tied the hitch. Then he stepped away from me with both hands held out, as you step away from a pie you don't trust.
 
 The sack hung. It sat in my hips as Anselm had taught me, a sleeping child, and the cord took the weight on the bone of my shoulder, and for the first time in a week my arms belonged to me.
 
@@ -26,7 +26,7 @@ The sack hung. It sat in my hips as Anselm had taught me, a sleeping child, and 
 
 "Walk," said Linnea.
 
-I walked the length of the shed along the chalk line she had ruled across the boards, nine paces to the stove, and the sack rode me like a coat on a peg. I turned. I walked back. I put my arms out, as a boy does on a beam, and the sack did not swing.
+I walked the length of the shed along the chalk line she had ruled across the boards, nine paces to the stove, and the sack rode me like a coat on a peg. I turned. I walked back. I put my arms out, as a boy does on a beam, and the sack didn't swing.
 
 "Now hear me." Linnea turned at last. She had her copy of the notice in her hand, in her own square-cornered writing, and she read it as she reads dates, flat and slow. "Carry one House weight, sealed and certified, across the open beam. Without setting it down. A sack hanging from a shoulder has not been set down. Unassisted." She laid the pole across the page like a bar across a door. "I went to Lowell's long dictionary after supper, because I did not trust my own temper. Assisted: helped by another. A person, or a Gift. A knot is neither."
 
@@ -42,7 +42,7 @@ I walked the length of the shed along the chalk line she had ruled across the bo
 
 "It is a great deal of bun."
 
-He washed at the bucket, loudly, and came back wiping his face on his sleeve, and sat down against the oats with his knees up and the grey Band shining on his wrist like a coin he had not yet decided to spend. He looked at nothing. I knew the look. He had worn it in the cage on the way down to Terrace Two.
+He washed at the bucket, loudly, and came back wiping his face on his sleeve, and sat down against the oats with his knees up and the grey Band shining on his wrist like a coin he hadn't yet decided to spend. He looked at nothing. I knew the look. He had worn it in the cage on the way down to Terrace Two.
 
 "The draw," said Linnea. "Then the three. Then bed, by order."
 
@@ -50,7 +50,7 @@ She took a paper from inside her coat, folded in four, and flattened it on the b
 
 "Six heats. Forty names, and ten of them first-years who do not know what they have agreed to. They cross one at a time, as in the trial, near stanchion to far, and the clerk puts his thumb on every sack and keeps the time and the steadiness. Fitch is in the first."
 
-"I did not draw first," said Fitch, to the oats. "First drew me."
+"I didn't draw first," said Fitch, to the oats. "First drew me."
 
 "There is one new thing, and it is a kindness. The House will sling a net under the whole length of the beam for the day, which it never did for a single practice night. Master Vey says it is so that nobody may call the contest careless." Her mouth went flat. "I say it is so that nobody may call it a funeral."
 
@@ -72,7 +72,7 @@ I should have let it lie. What I said instead, to the floor, was: "He told me th
 
 "We know," said Fitch.
 
-"I have been counting it." I had not meant to say it aloud. "Not the beam. The offer. It runs out at the end of tomorrow, and every time I think of the bed I do the sum, and the sum comes out the same, and I do it again. I thought you should know I am a person who does the sum."
+"I have been counting it." I hadn't meant to say it aloud. "Not the beam. The offer. It runs out at the end of tomorrow, and every time I think of the bed I do the sum, and the sum comes out the same, and I do it again. I thought you should know I am a person who does the sum."
 
 Linnea put down the pole.
 
@@ -134,28 +134,28 @@ Her finger moved to the second sheet. "Two. The Rite Stones are warm at night. E
 
 The third. "Three. A Gift stops short of a person. Lucan's ledge went out under Wyn and stopped two hand-spans from his coat. It is the first rule in the primer. And Em's hand did not stop. It went to the coat, and the coat weighed nothing."
 
-She stood back from the bench. I saw that her shoulders were shaking, very slightly, as a plank shakes that has had a great weight set on it and has not yet been told whether it may go.
+She stood back from the bench. I saw that her shoulders were shaking, very slightly, as a plank shakes that has had a great weight set on it and hasn't yet been told whether it may go.
 
-Then she took a clean sheet and wrote the three lines on it, one under the other in her small hard hand, with a thumb's width of white between each. She did not underline anything. That frightened me more than the draw had. Linnea underlines when she is angry, and when she is sure, and when she is neither, and the page lay there as bare as a swept floor.
+Then she took a clean sheet and wrote the three lines on it, one under the other in her small hard hand, with a thumb's width of white between each. She didn't underline anything. That frightened me more than the draw had. Linnea underlines when she is angry, and when she is sure, and when she is neither, and the page lay there as bare as a swept floor.
 
 "I do not know what they are three of," she said.
 
-"Do not tell me," I said.
+"Don't tell me," I said.
 
-I had not planned to say it. It was out before I had it by the collar, and it hung in the lamplight, and Fitch's head came up off his knees.
+I hadn't planned to say it. It was out before I had it by the collar, and it hung in the lamplight, and Fitch's head came up off his knees.
 
-"I was not going to," said Linnea. "I do not have it. I have three socks in a drawer, and I know they belong to one foot, the way I know a column is wrong before I have found the figure. I do not know whose foot." She looked straight at me, which she does not often do. "You do not want it."
+"I was not going to," said Linnea. "I do not have it. I have three socks in a drawer, and I know they belong to one foot, the way I know a column is wrong before I have found the figure. I do not know whose foot." She looked straight at me, which she doesn't often do. "You do not want it."
 
 "No."
 
 "I thought not. I have not asked you for it. I shall not."
 
-I could not speak. I had put a warm Stone in one drawer and a cuff that weighed a loaf in another and a boy floating off a wall in the third, and I had shut all three and sat on the lid for two months, and Linnea had opened them and laid them in a row under a lamp, and she had done it carrying her half and mine. They lay on the bench like the light under a door. I did not want to know what was in the room. I wanted it to go on being a room.
+I couldn't speak. I had put a warm Stone in one drawer and a cuff that weighed a loaf in another and a boy floating off a wall in the third, and I had shut all three and sat on the lid for two months, and Linnea had opened them and laid them in a row under a lamp, and she had done it carrying her half and mine. They lay on the bench like the light under a door. I didn't want to know what was in the room. I wanted it to go on being a room.
 
 Fitch had come to the bench on his knees. He looked at the three lines for a long while, with his lips moving, as he reads, and then he sat back on his heels and said, with enormous care, as one sets down a full cup:
 
 "Whatever it is, it is tidy."
 
-Linnea did not move.
+Linnea didn't move.
 
 "That," she said, "is the worst thing about it."

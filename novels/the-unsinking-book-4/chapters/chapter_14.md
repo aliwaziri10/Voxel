@@ -122,7 +122,7 @@ She wasn't writing. I saw that her pen was lifted off the page and that she was 
 
 "That is enough," said a rough voice from the stair.
 
-Anselm stood at the top with the broom on his shoulder and the yard dark behind him. He came down very slowly, one hand on the wall. He hadn't looked at the pipe, and then he did, as a man looks at a dog he has known for years that has done a new and surprising thing.
+Anselm stood at the top with the broom on his shoulder and the yard dark behind him. He came down slowly, one hand on the wall. He hadn't looked at the pipe, and then he did, as a man looks at a dog he has known for years that has done a new and surprising thing.
 
 "I told nobody that line was still sound," he said.
 

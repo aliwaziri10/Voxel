@@ -100,7 +100,7 @@ I heard it come out of me, very quiet. It was the one thing in the whole room th
 
 Ferrow said, from beside her chair, "I cut it."
 
-He didn't look at me. He looked at the floor, a little in front of my feet. I have never heard a man say two words more carefully.
+He didn't look at me. He looked at the floor, a little in front of my feet. I have never heard a man say three words more carefully.
 
 "On the Speaker's order. Two nights before. To see who climbed to the Crown." His gloved hands moved against one another. "You climbed, Master Thale. You went up in the dark by yourself with your weight leaking off you like a lamp in a window, and you stood in front of that name for a quarter of an hour. I watched you from the thorn. I wrote down the time."
 

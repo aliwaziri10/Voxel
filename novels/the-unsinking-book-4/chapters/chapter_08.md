@@ -2,7 +2,7 @@
 
 The relief for the shaft was late again, and Linnea wrote it down with open joy.
 
-We were on the roof of the Winding House at first light, the four of us and a tablecloth. She had refused to be carried up the stair and then accepted it, halfway, with great dignity, and Fitch had set her down beside the stopped wheel like a very valuable clock. The tablecloth was Cindra's best. Linnea had ruled it into squares with a stick of charcoal and drawn the whole of Highmarch across it, the shaft and the gates and the long ridge road, and on every gate she had put a small black cross and a number of tiny, furious notes.
+We were on the roof of the Winding House at first light, the four of us and a tablecloth. She had refused to be carried up the stair and then accepted it, halfway, with great dignity, and Fitch had set her down beside the stopped wheel like a valuable clock. The tablecloth was Cindra's best. Linnea had ruled it into squares with a stick of charcoal and drawn the whole of Highmarch across it, the shaft and the gates and the long ridge road, and on every gate she had put a small black cross and a number of tiny, furious notes.
 
 "Sorrel," she said. "Breath."
 
@@ -32,7 +32,7 @@ Linnea wrote it down. She underlined it twice, and she smiled, a thin small smil
 
 Linnea wrote DARK COUNT in her small cold hand. After a moment she wrote underneath it, in smaller letters, and with visible distaste, (the Droop). "I will not be responsible for the consequences," she said.
 
-The postern was on the tablecloth too, a cross near the bottom edge, in the lane behind the wash yard. It's nothing, an old iron-bound door in the back wall of the House where the tanners used to carry their hides, and a Granite Warden had Stood it shut on the first day. He sat on a stool outside it, on the goat path, and he ate bread. I had watched him eat a good deal of bread. Sorrel said he had a very regular jaw.
+The postern was on the tablecloth too, a cross near the bottom edge, in the lane behind the wash yard. It's nothing, an old iron-bound door in the back wall of the House where the tanners used to carry their hides, and a Granite Warden had Stood it shut on the first day. He sat on a stool outside it, on the goat path, and he ate bread. I had watched him eat a good deal of bread. Sorrel said he had a regular jaw.
 
 "Twenty counts yesterday," said Linnea, laying her pen on the cross. "Thirty this morning. At the dark count of the postern, for thirty counts, there is one tired man holding one door."
 
@@ -60,7 +60,7 @@ The wash yard at that hour was full of sheets, hung out by a hundred and three p
 
 I put my palm flat on the wood.
 
-I had been right about one thing. It was a single hold. I felt it at once through my hand, as I had felt the three on the shaft lane through my boots, and it was nothing like the walls. It was one man. He was very tired. He was sitting on his stool on the other side of a hand's breadth of oak, and his Standing came through the door in a slow dull push like a pulse, and I could feel it growing thinner.
+I had been right about one thing. It was a single hold. I felt it at once through my hand, as I had felt the three on the shaft lane through my boots, and it was nothing like the walls. It was one man. He was tired. He was sitting on his stool on the other side of a hand's breadth of oak, and his Standing came through the door in a slow dull push like a pulse, and I could feel it growing thinner.
 
 "Breath," said Sorrel, from the gutter above my head. Her voice came down the wall flat and clear. "Now. It is out. Twenty. Twenty-one."
 
@@ -84,7 +84,7 @@ I took my hand off the wood.
 
 That was when I fell upward.
 
-There's no other way to say it. It didn't feel like rising. It felt like the floor of the world had been quietly removed and nobody had thought to tell me. Fitch shouted, a great glad bellow of alarm. The rope snapped taut at my waist and he came up on his toes with both fists on it, and for one moment he held me, a very large boy dangling a very small kite, and then his boots left the cobbles too.
+There's no other way to say it. It didn't feel like rising. It felt like the floor of the world had been quietly removed and nobody had thought to tell me. Fitch shouted, a great glad bellow of alarm. The rope snapped taut at my waist and he came up on his toes with both fists on it, and for one moment he held me, a very large boy dangling a small kite, and then his boots left the cobbles too.
 
 "Let go!" I shouted.
 
@@ -94,7 +94,7 @@ There's no other way to say it. It didn't feel like rising. It felt like the flo
 
 "I'm a counterweight!" cried Fitch, rising gently past the second line of sheets with his arms stretched above his head and an expression of the purest happiness I had ever seen on a human face. "Linnea! I'm a counterweight!"
 
-The sheets slid past us like white walls. The yard fell away. I saw the roofs of the House go by, and the dark circle of the kettle chimney, and, very small and square, the head of Dross, who had come out of the kitchen door to see what the noise was and was standing in the middle of the yard with his mouth open and a ledger in his hand.
+The sheets slid past us like white walls. The yard fell away. I saw the roofs of the House go by, and the dark circle of the kettle chimney, and, small and square, the head of Dross, who had come out of the kitchen door to see what the noise was and was standing in the middle of the yard with his mouth open and a ledger in his hand.
 
 "That is," said Dross, looking up. "That is a boy. That is two boys." He lowered the ledger. He closed it with great deliberation. "I will not count what I cannot reach."
 
@@ -122,8 +122,8 @@ The paper was thick and cold and smelled faintly of lavender. I broke the seal w
 
 *Master Thale,*
 
-*I trust you slept. The Standing at the House postern faltered this morning for the length of one count, at the close of the third breath. It isn't a thing that happens by chance, and I'm not a man who believes in chance. I find that I'm curious how it was done.*
+*I trust you slept. The Standing at the House postern faltered this morning for the length of one count, at the close of the third breath. It is not a thing that happens by chance, and I am not a man who believes in chance. I find that I am curious how it was done.*
 
-*I shall call at noon. Please don't trouble yourself to be out.*
+*I shall call at noon. Please do not trouble yourself to be out.*
 
 *H. F.*

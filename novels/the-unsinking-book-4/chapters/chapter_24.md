@@ -8,7 +8,7 @@
 
 I didn't give her the poker. I put my eye to the crack. Ferrow was a long way down the goat path, a small upright figure in a new grey coat, coming up without any hurry, and stopping now and then to look at the view. Behind him came two Wardens with a chair slung between poles. It was an empty chair. I looked at it for a long while before I understood whom it was for.
 
-I counted what we had. A woman with a broken leg who weighed as much as two of me. A girl of thirteen in wet clothes. A boy with one boot. We couldn't carry her down, for there was only the one path and he was on it. We couldn't take her through the pipe. If we stayed, she would be put in the chair and borne away to the Office, very comfortably, and in a day or two a polite card would go to the groundskeeper of the Winding House to say that she was asking for him.
+I counted what we had. A woman with a broken leg who weighed as much as two of me. A girl of thirteen in wet clothes. A boy with one boot. We couldn't carry her down, for there was only the one path and he was on it. We couldn't take her through the pipe. If we stayed, she would be put in the chair and borne away to the Office, comfortably, and in a day or two a polite card would go to the groundskeeper of the Winding House to say that she was asking for him.
 
 "The stile," said Sorrel.
 
@@ -38,7 +38,7 @@ It hurt. That was new. It wasn't the drunken airy feeling, or not only that. It 
 
 So we went up the hill, the door floating at the height of Sorrel's chest with my aunt on it, and me floating behind it holding on by my fingers with my legs trailing out, and Sorrel in front with her chin down, towing the both of us into the wind like a very small horse.
 
-It's a strange thing to be pulled up a ridge feet first. I saw the whole city go by the wrong way round, laid out below us in the early light. I had never seen it from so high with the walls up. They ran across every street in Highmarch in great grey bars, one behind another, down the whole length of the hill to the shaft, and between them the roofs lay folded like a hand of cards that somebody had been told not to play. It looked as though a child had drawn a very large sum, and ruled it, and was waiting for the answer.
+It's a strange thing to be pulled up a ridge feet first. I saw the whole city go by the wrong way round, laid out below us in the early light. I had never seen it from so high with the walls up. They ran across every street in Highmarch in great grey bars, one behind another, down the whole length of the hill to the shaft, and between them the roofs lay folded like a hand of cards that somebody had been told not to play. It looked as though a child had drawn a large sum, and ruled it, and was waiting for the answer.
 
 "I have been carried," said Cindra to the sky, "once. I was three."
 
@@ -94,7 +94,7 @@ I got up on my knees. I looked at Cindra. She had gone quite still on the door, 
 
 "No. But you will not tell me that."
 
-Ferrow came up to the stile. He put one gloved hand on the top stone. He looked past us, up at the pillars, for a long time, and he didn't lift his foot. The other Warden had come up behind him with the chair, and set it down, and he stood very straight with his hands at his sides, and I saw that he wasn't looking at us either. He was looking at the boy inside the ring, who was still kneeling with his palms flat on the ground and his eyes very wide.
+Ferrow came up to the stile. He put one gloved hand on the top stone. He looked past us, up at the pillars, for a long time, and he didn't lift his foot. The other Warden had come up behind him with the chair, and set it down, and he stood straight with his hands at his sides, and I saw that he wasn't looking at us either. He was looking at the boy inside the ring, who was still kneeling with his palms flat on the ground and his eyes very wide.
 
 "Get up," said Ferrow, quite gently. "You are not hurt."
 

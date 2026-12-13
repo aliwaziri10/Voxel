@@ -1,6 +1,6 @@
 # Chapter 29: What Anselm Will Say
 
-I was standing on the first pace of the beam with a sack of wet sand across both arms, and Anselm was telling me, for the fourth time, that he did not know.
+I was standing on the first pace of the beam with a sack of wet sand across both arms, and Anselm was telling me, for the fourth time, that he didn't know.
 
 "You said it as if you did."
 
@@ -10,7 +10,7 @@ I held it higher. It was the fifty-eighth day of autumn, near the end of the lig
 
 The sack weighed what a first-year weighs. I knew because Wyn had stood on the oat scale that noon for a bun and a lecture, and Linnea had made the sand to match him, handful by handful, with the ledger open on her knee. Wyn had asked whether he would be allowed to watch me fall. Linnea had said that nobody was going to fall, and Fitch had said the same, a beat late.
 
-The first trial had been two days ago. I will set it down plainly, because I did not set it down well at the time. They had called us by name from a drawn list, one after another, and a clerk with grey wax had weighed each sack on a hand scale at the near stanchion and certified it with his thumb. Lucan had gone third and crossed like a man walking a corridor. Fitch had gone ninth and had hummed, and it had helped him. I had gone last, because the list is drawn and the drawing had put me there, and I had carried my sack the full forty paces with the cold standing at my wrist like a dog at a door, and I had not let it in. The crossing took longer than any in the term. Ferrow wrote down the time, which Anselm said afterwards was only a number, and a number does not argue. Then I had sat on the far stanchion and been sick, quietly, over the side, into eight terraces of nothing, and nobody had said a word.
+The first trial had been two days ago. I will set it down plainly, because I didn't set it down well at the time. They had called us by name from a drawn list, one after another, and a clerk with grey wax had weighed each sack on a hand scale at the near stanchion and certified it with his thumb. Lucan had gone third and crossed like a man walking a corridor. Fitch had gone ninth and had hummed, and it had helped him. I had gone last, because the list is drawn and the drawing had put me there, and I had carried my sack the full forty paces with the cold standing at my wrist like a dog at a door, and I hadn't let it in. The crossing took longer than any in the term. Ferrow wrote down the time, which Anselm said afterwards was only a number, and a number doesn't argue. Then I had sat on the far stanchion and been sick, quietly, over the side, into eight terraces of nothing, and nobody had said a word.
 
 My forearms still had the sack's shape in them.
 
@@ -20,13 +20,13 @@ My forearms still had the sack's shape in them.
 
 "I know that. Tell me anyway."
 
-"Altitudes open after a Letting Go." I said it to the far stanchion. "It happened once. On the ledge, in the spring. I did not choose it and I did not know I was doing it. The next one will come the same way, and I cannot make it, and I cannot ask for it, and I have thirteen days." I did not need to look at Linnea's wrist to know the number. She had worn it up her sleeve every day since the notice: thirteen, and under it twenty-three. "I am not asking you to teach me. You say it cannot be taught. I am asking what you know."
+"Altitudes open after a Letting Go." I said it to the far stanchion. "It happened once. On the ledge, in the spring. I did not choose it and I did not know I was doing it. The next one will come the same way, and I cannot make it, and I cannot ask for it, and I have thirteen days." I didn't need to look at Linnea's wrist to know the number. She had worn it up her sleeve every day since the notice: thirteen, and under it twenty-three. "I am not asking you to teach me. You say it cannot be taught. I am asking what you know."
 
 "I know a great deal. Most of it is about beans."
 
 "Anselm."
 
-"Boy." He did not raise his voice. He shifted the broom across his knees, a small movement, the kind he makes when he is deciding how much of a thing he is willing to be seen carrying. "You have been to the Hall. You have felt your wrist go silent and you have said the gate until it wore a groove. You have crossed that beam with a sack, which is a thing I did not teach you, because I did not know it was coming. You are asking me for the rest of the road, and I tell you I have not walked it, and you do not believe me."
+"Boy." He didn't raise his voice. He shifted the broom across his knees, a small movement, the kind he makes when he is deciding how much of a thing he is willing to be seen carrying. "You have been to the Hall. You have felt your wrist go silent and you have said the gate until it wore a groove. You have crossed that beam with a sack, which is a thing I did not teach you, because I did not know it was coming. You are asking me for the rest of the road, and I tell you I have not walked it, and you do not believe me."
 
 "I believe you."
 
@@ -46,11 +46,11 @@ The sack shifted against my chest, and I got it back.
 
 "It is the only one in the shed." He looked at me then, sidelong, with the pale old eye that had never once pretended to be kind. "Ask the other question. You came out here to ask it. You have been getting it ready for three days, with your mouth gone small, like a boy with a stone in his cheek."
 
-The wind came up the shaft. It brought with it the smell of wet iron and, from somewhere very far down, the long note of the Well, which is not a sound so much as a lessening of all the others. My arms had begun to shake in the way that is not weakness yet but is the letter before it.
+The wind came up the shaft. It brought with it the smell of wet iron and, from somewhere very far down, the long note of the Well, which isn't a sound so much as a lessening of all the others. My arms had begun to shake in the way that isn't weakness yet but is the letter before it.
 
 "Is the Crown why you came to this House?"
 
-Anselm did not answer. He sat on the bucket with his back to the arch and his face turned to the dusk, and I watched him not answer, as one watches a man not look at a door. The silence went on until it had a shape. A cart rattled somewhere beyond the wheel house. The lamp watch's old man came up the rail with his slate under his arm and stopped at the gap, as he always did, to look over whatever stood still.
+Anselm didn't answer. He sat on the bucket with his back to the arch and his face turned to the dusk, and I watched him not answer, as one watches a man not look at a door. The silence went on until it had a shape. A cart rattled somewhere beyond the wheel house. The lamp watch's old man came up the rail with his slate under his arm and stopped at the gap, as he always did, to look over whatever stood still.
 
 "One boy," he said, to nobody. "One sack. One wind." He made a mark on the slate with his thumbnail and went on, staff tapping, into the dark.
 
@@ -82,25 +82,25 @@ I stood with that. It was a sentence that arrives in one piece and then takes a 
 
 "Then keep on." He tilted his head at the sack. "And carry it in the hips. You have it in the arms, as a boy carries a pail he is afraid of spilling. Carry it as you would a sleeping child. You do not grip a sleeping child. You make a seat of yourself, and you let the weight sit there, and you walk as if you did not wish it to wake."
 
-I tried it. I let the sack settle against the belt, with the stones either side of it, and dropped my elbows, and the whole weight went down through my hips and into my legs. It did not grow lighter. It grew more honest. It was the difference between a man who is shouting and a man who is merely loud.
+I tried it. I let the sack settle against the belt, with the stones either side of it, and dropped my elbows, and the whole weight went down through my hips and into my legs. It didn't grow lighter. It grew more honest. It was the difference between a man who is shouting and a man who is merely loud.
 
 "Better," said Anselm. "If it comes to the worst, and the Book is silent on it, set it down on the iron between your feet, and straighten before you lift again. Do not drop it. A man who flinches drops. And the notice does not say what happens if you do." He said it quite gently. "I intend that you shall find out in a yard and not on a beam."
 
-My arms were failing in earnest now. The sand had begun to run in the sack, as sand does, down into the corners, and all the weight of a first-year had slid to the bottom of the bag, and the bag itself had begun to feel like a small, patient animal that wanted to be set down. I had not been told I could set it down. The notice did not say. Fitch had said that a rule which does not name its penalty is keeping one for later.
+My arms were failing in earnest now. The sand had begun to run in the sack, as sand does, down into the corners, and all the weight of a first-year had slid to the bottom of the bag, and the bag itself had begun to feel like a small, patient animal that wanted to be set down. I hadn't been told I could set it down. The notice didn't say. Fitch had said that a rule which doesn't name its penalty is keeping one for later.
 
 I looked along the beam to the far stanchion, which was only a post, and I thought of the beam as it would be on the seventy-first day. I thought of the yard behind me, and the long coat at a window, and Ferrow's glove over a small grey book. And at the far end of the beam, in my head, standing quite still with his hands at his sides and his coat unmarked by any wind, I saw Lucan Valcourt, waiting to see how I would cross.
 
-It was not a hard picture to hold. I had been holding it a good while.
+It wasn't a hard picture to hold. I had been holding it a good while.
 
-My right hand, under the sack, was shut. I had not known it was. It was shut round nothing, with the knuckles hard and the fingers dug into the heel of the palm, and when I opened it, a finger at a time, it had left a groove there, a small deep one, like the mark of a coin that has been carried in a fist for a very long time. I knew what it was the moment I saw it. I had been calling it caution, for a month. I had been calling it good sense, and the careful distance between a boy who has been humiliated and a boy who did the humiliating, and the sensible habit of not trusting a Clay Gift that had put footholds in a bracket and then said nothing.
+My right hand, under the sack, was shut. I hadn't known it was. It was shut round nothing, with the knuckles hard and the fingers dug into the heel of the palm, and when I opened it, a finger at a time, it had left a groove there, a small deep one, like the mark of a coin that has been carried in a fist for a very long time. I knew what it was the moment I saw it. I had been calling it caution, for a month. I had been calling it good sense, and the careful distance between a boy who has been humiliated and a boy who did the humiliating, and the sensible habit of not trusting a Clay Gift that had put footholds in a bracket and then said nothing.
 
 I had a name in my fist, and it had my hand's whole strength behind it.
 
 "Oh," I said.
 
-Anselm did not ask. He had the grace never to ask. He sat very still on his bucket, with his face to the grey and his two hands on the broom, and for a long moment neither of us said a word.
+Anselm didn't ask. He had the grace never to ask. He sat very still on his bucket, with his face to the grey and his two hands on the broom, and for a long moment neither of us said a word.
 
-My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I have ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam did not shake. No grey wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I did not mind who knew.
+My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I have ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam didn't shake. No grey wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I didn't mind who knew.
 
 "There," said Anselm. "Now you know what the rule costs."
 
@@ -116,6 +116,6 @@ I picked it up. He lit the lantern at the rail, the old tin one with the bent do
 
 "Thank you."
 
-"Hm." He turned to go, and stopped, and said it with his back to me, in the flat tone that I had learned to be afraid of because it is the tone in which he says what he means.
+"Hm." He turned to go, and stopped, and said it with his back to me, in the flat tone that I had learned to be afraid of because it's the tone in which he says what he means.
 
 "And do not try to find out in a fall."

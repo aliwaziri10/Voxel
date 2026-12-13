@@ -2,7 +2,7 @@
 
 My hand was flat on the Shale slab again, which is a sentence nobody should have to write twice.
 
-I was not demonstrating anything. I was standing in the long room at the end of the day with my back to Lowell's desk and my coat spread behind me like a curtain, and under the bench at my feet a first-year was crawling on his stomach with a satchel, collecting what the Shale girl had left on the floor.
+I wasn't demonstrating anything. I was standing in the long room at the end of the day with my back to Lowell's desk and my coat spread behind me like a curtain, and under the bench at my feet a first-year was crawling on his stomach with a satchel, collecting what the Shale girl had left on the floor.
 
 "Master Pennywhistle," said Lowell, from behind me, "is that a question, or a way of leaving the room?"
 
@@ -12,29 +12,29 @@ I was not demonstrating anything. I was standing in the long room at the end of 
 
 "Then it has a gap."
 
-A small sharp tap came at my ankle. That was the signal, and I would not have chosen it. Down by my boot a hand came out from under the bench, grey with dust, and made a fist, and went back in, and I knew from the way the satchel slid after it that four sins had just been joined by a good deal of rock.
+A small sharp tap came at my ankle. That was the signal, and I wouldn't have chosen it. Down by my boot a hand came out from under the bench, grey with dust, and made a fist, and went back in, and I knew from the way the satchel slid after it that four sins had just been joined by a good deal of rock.
 
 "Master Thale."
 
-I had not heard Lowell stand. He was at my elbow, tall and tired, with a sheaf of slates under his arm and his pen behind his ear, and he was looking down, as I had been told never to look, at the floor.
+I hadn't heard Lowell stand. He was at my elbow, tall and tired, with a sheaf of slates under his arm and his pen behind his ear, and he was looking down, as I had been told never to look, at the floor.
 
 "Your hand is on my slab."
 
 "Yes, Master Lowell."
 
-"Take it off, please. The Shale does not like to be leaned on." His eyes went to the floor under the bench, where there was now a clean pale patch the size of a loaf and nothing else. He looked for a long time, with his jaw shut and his eyes very steady, the way a man looks at a letter he has not decided to open. "That slab has been in this room since before I had a beard," he said at last. "A corner of it is forever coming off. I never notice. I should be glad if nobody carried the dust out on his coat."
+"Take it off, please. The Shale does not like to be leaned on." His eyes went to the floor under the bench, where there was now a clean pale patch the size of a loaf and nothing else. He looked for a long time, with his jaw shut and his eyes steady, the way a man looks at a letter he hasn't decided to open. "That slab has been in this room since before I had a beard," he said at last. "A corner of it is forever coming off. I never notice. I should be glad if nobody carried the dust out on his coat."
 
 "No, Master Lowell."
 
 "It gets in the Book." He went back to his desk. Fitch, with great presence of mind, asked him about the weight of a thought, and Lowell said, "Out," in a voice that had been waiting all day to say it.
 
-We went. Wyn came out last, under the lee of Fitch's elbow, walking very straight with the satchel held against his chest like a baby that might wake. He did not speak until we were across the yard and round the corner of the wheel house, and then he said, with the awful calm of a boy who has just survived a great deal, "I did not even need any sins for that one."
+We went. Wyn came out last, under the lee of Fitch's elbow, walking very straight with the satchel held against his chest like a baby that might wake. He didn't speak until we were across the yard and round the corner of the wheel house, and then he said, with the awful calm of a boy who has just survived a great deal, "I didn't even need any sins for that one."
 
 "You were splendid," said Fitch.
 
 "I was under a bench for the length of a lesson. I thought I was going to be the heaviest thing in the room." He opened the satchel. Four buns sat in the bottom, a little flattened. Over them, grey and sharp and glittering where the lamp caught it, lay a heap of broken Shale the size of a hand. "She said the corner. She did not say it would look like that."
 
-"It looks like the right rock," said Linnea, who had come limping up the back path as we crossed it with her pole going like a clock. She did not ask how. She took a chip out with two fingers, held it to the light, and a look went across her face that I had learned to be afraid of. It was the look of a girl who had just been handed the next page. "Shed. Now. Fitch, bring the girl."
+"It looks like the right rock," said Linnea, who had come limping up the back path as we crossed it with her pole going like a clock. She didn't ask how. She took a chip out with two fingers, held it to the light, and a look went across her face that I had learned to be afraid of. It was the look of a girl who had just been handed the next page. "Shed. Now. Fitch, bring the girl."
 
 "What girl?"
 
@@ -68,7 +68,7 @@ Fitch settled beside me on an upturned bucket, which complained, and said in a l
 
 "Five days to a room where I cannot do anything at all." I tried to say it as a joke, and it came out as a plain fact, which is worse. "Everyone keeps telling me that is the safe thing about it."
 
-"Then they are not very clever," said Fitch, and gave my shoulder a push with the side of his fist that would have put a smaller boy into the oats. It was the nearest he came to a speech, and I was grateful for it. "I count on my hands. Linnea counts on a wrist. You can count on us."
+"Then they aren't very clever," said Fitch, and gave my shoulder a push with the side of his fist that would have put a smaller boy into the oats. It was the nearest he came to a speech, and I was grateful for it. "I count on my hands. Linnea counts on a wrist. You can count on us."
 
 "I will remember that when I have to count to five," I said.
 
@@ -80,11 +80,11 @@ On the notch. Not a hair past it, not a hair short. On the first notch, which a 
 
 Outside, in the yard, iron began to roll on stone.
 
-It was not loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the color of the chip, and Fitch, who is always the first to say that a thing is only a hand truck, did not say it.
+It wasn't loud. It was thin and even and well mannered, a hand truck with a wheel that had been put straight, and every one of us knew it in the same breath, because we had watched that truck bring the scale home. Linnea's hand closed over the cuff. Wyn dropped to the floor as if the word sins had been spoken over his head. The girl went the color of the chip, and Fitch, who is always the first to say that a thing is only a hand truck, didn't say it.
 
 The truck came down the back path. It passed the beans. It slowed, beside the shed wall, near enough that I could hear a man breathing over the handles and a small dry cough that I had last heard say "True." The lamp swung in my fist, and I made it be still.
 
-It did not stop. The truck went on toward the wheel house, smooth and quiet, and the sound thinned and was gone.
+It didn't stop. The truck went on toward the wheel house, smooth and quiet, and the sound thinned and was gone.
 
 "He is bringing a load down," whispered Wyn, from the floor. "I saw the sack."
 
@@ -104,7 +104,7 @@ Nobody said anything. The lamp hissed.
 
 "Lucan said that someone else said it. Lucan has never lifted a chisel in his life." She looked at the board, at the neat rows and the empty column at the end of the third word, and filled it in with three short strokes, and I watched her do it and knew, in the way you know a fall is coming a breath before your foot slips, that it was the answer to nothing. "First Terrace, second, third, fourth. Four Terraces, four rocks, four weights of rock, and one weight of Band. I have never seen anything so tidy, and so wrong."
 
-I held the lamp. I had a thought I did not like, and I said it to the flame. "If a Band weighs the same whatever rock it is cut from, then the rock is not what decides the weight."
+I held the lamp. I had a thought I didn't like, and I said it to the flame. "If a Band weighs the same whatever rock it's cut from, then the rock isn't what decides the weight."
 
 "No," said Linnea.
 
@@ -112,7 +112,7 @@ I held the lamp. I had a thought I did not like, and I said it to the flame. "If
 
 "Wait," said Linnea. "I have a column for that. It is not this column. Do not say it where the girl can hear."
 
-But the girl had heard. She stood by the door with her inked fingers wrapped round her wrist, her face gone the color of the chip, and she did not say a word until Linnea had thanked her and given her the cuff back and counted out the bun. Then she took them both, and stood there, and did not go.
+But the girl had heard. She stood by the door with her inked fingers wrapped round her wrist, her face gone the color of the chip, and she didn't say a word until Linnea had thanked her and given her the cuff back and counted out the bun. Then she took them both, and stood there, and didn't go.
 
 "May I say a thing?" she said.
 
@@ -120,7 +120,7 @@ But the girl had heard. She stood by the door with her inked fingers wrapped rou
 
 "They weighed this on the first day of term, under the arch, in front of everybody, and it was true. Then the next day Perrin Vey took me down to the stores' vault, on Master Ferrow's order, and weighed it twice more on a hand scale, with nobody there. He wrote both figures. He did not tell me what they were." She looked at the Band. "He asked me not to say it weighed like that. I thought he meant I had cheated, and I have been sick over it for a month. I did not know there was a way for it to weigh like anything else."
 
-Fitch said, very gently, "You have not cheated."
+Fitch said, very gently, "You haven't cheated."
 
 "No." She tried to smile and failed. "I think somebody else has. I think they have been doing it for longer than we have been counting." She went to the door, and stopped, and looked at me, and I saw that she had understood a good deal more of what I had said to the flame than I had meant her to. "I am only a Shale girl," she said. "I shall not tell. But I should hurry."
 

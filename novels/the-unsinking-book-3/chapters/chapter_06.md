@@ -6,7 +6,7 @@ She did it with both hands, the way one shuts a door on a sleeping baby, and the
 
 "You have read it twice," I said.
 
-"Aloud, with my finger on the line. The first time I thought I had made a mistake." She did not open the Book again. She had the article by heart, as she has everything that can be used against us. "For the Auditor's ears. The Witness at any Rite shall stand one Terrace above the Stone. Where the Rite is taken in the course of a descent under the Book, the Witness shall be the Examiner of that descent."
+"Aloud, with my finger on the line. The first time I thought I had made a mistake." She didn't open the Book again. She had the article by heart, as she has everything that can be used against us. "For the Auditor's ears. The Witness at any Rite shall stand one Terrace above the Stone. Where the Rite is taken in the course of a descent under the Book, the Witness shall be the Examiner of that descent."
 
 "The Stone at Clay town is the Second."
 
@@ -30,7 +30,7 @@ I knew that sum, because she had recited it to me most nights since the notice w
 
 "With him at my shoulder and his hands behind his back." She turned the goose a quarter turn on the Book, so that it faced the wall. "Em, he does not need to cheat. That is where my figures keep arriving. A Witness says one word at the end. If he is slow with it, who can prove he was slow? If he looks at my knee for a breath too long before he opens his mouth, who is to say how long a breath is? It is a very handsome rule. It has a hole in it the exact shape of a man in grey gloves."
 
-I tried three things, in order. I said that Ferrow needed the audit to go on, and needed his clerk for it, and would not wreck his own count. She said he needed the audit to look as though it had gone on, which was a different appetite. I said Lowell would never allow it, and she said Lowell could not forbid what the Book required, and had told her so himself with the ink still wet. I said there must be another Stone somewhere, and opened my mouth to name it, and remembered a half breath late that there is one Clay Stone, on the Second Terrace, and nowhere else.
+I tried three things, in order. I said that Ferrow needed the audit to go on, and needed his clerk for it, and wouldn't wreck his own count. She said he needed the audit to look as though it had gone on, which was a different appetite. I said Lowell would never allow it, and she said Lowell couldn't forbid what the Book required, and had told her so himself with the ink still wet. I said there must be another Stone somewhere, and opened my mouth to name it, and remembered a half breath late that there's one Clay Stone, on the Second Terrace, and nowhere else.
 
 "I know you are trying to help," said Linnea. "You are making the face. It is the face you make when you carry a crate nobody asked you to carry."
 
@@ -42,9 +42,9 @@ I stopped. The goose, looking at the wall, appeared to have the better of the ar
 
 She picked at the corner of the ledger with her thumbnail. When she spoke again she had left the ledger voice somewhere behind her, and what was left sounded younger and a good deal more tired. "I am afraid of the knee. It is a stupid, ordinary fear and I have it written down with a line ruled under it. But I am more afraid of the other thing. If it goes, I should like it to go where nobody is waiting for it. I do not want to fail with that man looking. I could bear the failing, Em. I cannot bear him writing it down."
 
-I did not have anything to say that was not a lie. The knee I did not know how to help. The other fear I knew exactly how to help, and I was not allowed. I could have stood in front of her, and Ferrow would have written that down too.
+I didn't have anything to say that wasn't a lie. The knee I didn't know how to help. The other fear I knew exactly how to help, and I wasn't allowed. I could have stood in front of her, and Ferrow would have written that down too.
 
-"I cannot fix either one," I said.
+"I can't fix either one," I said.
 
 "No. That is rather what I wanted to hear someone say."
 
@@ -88,7 +88,7 @@ The ropes were the other half of the day.
 
 "Ten," said Perrin Vey, "and I will not say it a second time, because a number said twice becomes two numbers."
 
-He stood at the far end of the Stores, behind a bench scarred with ink rings, counting on his fingers. He used all ten, one at a time, and his lips moved with each as though he were paying for it. He was Master of Stores now, with a ring of keys that he held in front of him like a plate, and ink to both wrists. In the autumn he had been afraid. He was afraid still. It showed in how he did not look up when we came in, and in how he reached ten, folded his hands, and began the second ten from the first finger with great care, as a man steps over a loose board.
+He stood at the far end of the Stores, behind a bench scarred with ink rings, counting on his fingers. He used all ten, one at a time, and his lips moved with each as though he were paying for it. He was Master of Stores now, with a ring of keys that he held in front of him like a plate, and ink to both wrists. In the autumn he had been afraid. He was afraid still. It showed in how he didn't look up when we came in, and in how he reached ten, folded his hands, and began the second ten from the first finger with great care, as a man steps over a loose board.
 
 The Stores is a long barn at the back of the grounds, with a smell of tar you could lean on. Every rope the expedition would carry hung down the middle of it on pegs, in coils as fat as barrels. Fitch had been given the long line to take to the cage head, and he had put it on over both shoulders and once round his middle, because it was quicker, and now stood among the coils like a man dressed as a haystack.
 
@@ -104,7 +104,7 @@ Each coil wore a leather tag at its eye. As Vey counted one off he took a brass 
 
 TRUE.
 
-I had seen that square before. I stood with a coil across my arms trying to say where, and could not, which is a poor feeling in an Auditor. Then it came. The oat sacks in the grounds shed carried it, low in one corner. So did a hem of grey sacking that I had once watched lie out on a shed floor with half a letter showing, while a Warden looked at it for three breaths and then at the ceiling. Sorrel's coat. It was only a Stores mark. Everything the House handed out had one. I could not have said why a word on a hem should trouble me, only that it did, the way a stair troubles you when you have counted fourteen steps all your life and tonight there are thirteen.
+I had seen that square before. I stood with a coil across my arms trying to say where, and couldn't, which is a poor feeling in an Auditor. Then it came. The oat sacks in the grounds shed carried it, low in one corner. So did a hem of grey sacking that I had once watched lie out on a shed floor with half a letter showing, while a Warden looked at it for three breaths and then at the ceiling. Sorrel's coat. It was only a Stores mark. Everything the House handed out had one. I couldn't have said why a word on a hem should trouble me, only that it did, the way a stair troubles you when you have counted fourteen steps all your life and tonight there are thirteen.
 
 "What is the stamp for?" I said.
 
@@ -116,13 +116,13 @@ He looked at me then, for the first time. His eyes were pale and very tired, and
 
 "Nobody checks a stamp, Master Thale," he said. "That is what it is for."
 
-Linnea's pencil stopped. She did not look up. I knew that stillness, the one she gets when a column she has been adding turns out to have a fault in the middle, and I was careful not to look at her either.
+Linnea's pencil stopped. She didn't look up. I knew that stillness, the one she gets when a column she has been adding turns out to have a fault in the middle, and I was careful not to look at her either.
 
 "I have to list what the Stores enter for the Third Terrace," I said. It was true, and I made my voice as dull as a blotter. "Not what goes down. What comes up from it. The loads, the Shelf's stone and whatever else the Shelf sends."
 
 Vey's thumb came to rest on the handle of the stamp and stayed there.
 
-"The Stores enter what goes down," he said. "What comes up is written at the cage head by the cage master, in his own book, and after that it..." The keys rattled once, as if his hand had remembered a thing his mouth had not. "It is not mine."
+"The Stores enter what goes down," he said. "What comes up is written at the cage head by the cage master, in his own book, and after that it..." The keys rattled once, as if his hand had remembered a thing his mouth hadn't. "It is not mine."
 
 "Then whose is it?"
 
@@ -136,7 +136,7 @@ He hung the stamp back on its hook. He did it with exact care, as though it migh
 
 "Of the Shelf. That is all I have to call her, and all I should." He picked up a pen, found nothing to write, and put it down again. "Your ropes are counted. Every one. Please sign."
 
-I signed, THALE, E. AUDITOR, at the foot of the column. Linnea set her name beneath mine, DRUMMOND, L. CLERK, in a hand so small and so steady that it looked ruled. Fitch tried to lean over to see and the long line went with him, and Vey, who had not smiled in the whole of the time I had known him, put his mouth into a very thin straight line and kept it there with effort.
+I signed, THALE, E. AUDITOR, at the foot of the column. Linnea set her name beneath mine, DRUMMOND, L. CLERK, in a hand so small and so steady that it looked ruled. Fitch tried to lean over to see and the long line went with him, and Vey, who hadn't smiled in the whole of the time I had known him, put his mouth into a very thin straight line and kept it there with effort.
 
 We went out between the coils with Fitch shedding rope behind him like a boat shedding wake. I had my hand on the door when Vey spoke.
 

@@ -2,7 +2,7 @@
 
 Anselm weighed my belt at first light on the first day of autumn, and it came to five stones and one mark, which he said was the whole of my education so far.
 
-He did it on the oat scale in the grounds shed, a hook, a swinging arm and a tin pan, with the belt hung over the hook like a snake that had given up. The needle swung and settled. Three stones had gone down the Well on the night of the cut line, and nobody knew where they had landed, because nobody knew what the Well had at the bottom. Cindra said a river stone was a fair gift to whoever wanted one. She sews as if the belt may be needed to hold back a flood, and she had not yet decided whether to sew me three more.
+He did it on the oat scale in the grounds shed, a hook, a swinging arm and a tin pan, with the belt hung over the hook like a snake that had given up. The needle swung and settled. Three stones had gone down the Well on the night of the cut line, and nobody knew where they had landed, because nobody knew what the Well had at the bottom. Cindra said a river stone was a fair gift to whoever wanted one. She sews as if the belt may be needed to hold back a flood, and she hadn't yet decided whether to sew me three more.
 
 "The fourth from the buckle," said Anselm.
 
@@ -16,7 +16,7 @@ He held the belt to the lantern and turned it until the dark stone with the pale
 
 "No. They come when they come, and they do not come for wanting." He looked at me over the lantern. "I only say that you will be counted. A boy with no Band wears his Band on his hip, and anyone who looks can read it."
 
-I buckled it on. It had been a summer of small things. I had learned to let a sack of grain down onto the shed step without a sound, and to lift one and keep the cold in my wrist to myself afterward. I could rise on purpose, a little. What I could not do was go anywhere once I had risen. I went up, and I came down, and in between I was a cork on a pond, turning with whatever the air felt like doing.
+I buckled it on. It had been a summer of small things. I had learned to let a sack of grain down onto the shed step without a sound, and to lift one and keep the cold in my wrist to myself afterward. I could rise on purpose, a little. What I couldn't do was go anywhere once I had risen. I went up, and I came down, and in between I was a cork on a pond, turning with whatever the air felt like doing.
 
 "There is a notice on the gate," said Anselm.
 
@@ -30,9 +30,9 @@ I buckled it on. It had been a summer of small things. I had learned to let a sa
 
 "And if a child falls off something?"
 
-He looked at me for a long moment, with the face of a man doing a sum he did not like. "Then I shall be very sorry about the scale."
+He looked at me for a long moment, with the face of a man doing a sum he didn't like. "Then I shall be very sorry about the scale."
 
-At the door he told me to say the gate to myself if I needed a thing to hold. It had held me before. Then he went back to his broom and did not look round.
+At the door he told me to say the gate to myself if I needed a thing to hold. It had held me before. Then he went back to his broom and didn't look round.
 
 The line began at the table under the wheel house arch, crossed the whole yard, and went out through the gate as far as the jar man's barrow, which had chalked itself a new board in the night: STILL FOR A BOY. TERM PRICES.
 
@@ -84,7 +84,7 @@ I watched three Bands go on the pan. A girl from the upper years slid her Slate 
 
 "True," said the storekeeper, in the voice of a person trying out a new word.
 
-Ferrow wrote. A Clay Band, true. A Shale Band, true. Another Slate, a big flat-faced cuff as wide as Cindra's plain Loam, and the beam did not so much as twitch.
+Ferrow wrote. A Clay Band, true. A Shale Band, true. Another Slate, a big flat-faced cuff as wide as Cindra's plain Loam, and the beam didn't so much as twitch.
 
 "Em," said Linnea, without moving her lips, which was a skill she had picked up in the infirmary.
 
@@ -98,7 +98,7 @@ Ferrow wrote. A Clay Band, true. A Shale Band, true. Another Slate, a big flat-f
 
 She went up to the table when she was called, laid her Loam cuff on the pan, and got her "true" with a face that gave away nothing. Fitch got his, and beamed as though he had been handed a ribbon. Then the storekeeper said "Next," and looked at my wrists, and found nothing on them, and looked at Ferrow.
 
-"The notice says every person," said Ferrow. He did not raise his voice. He never did. "Good morning, Master Thale."
+"The notice says every person," said Ferrow. He didn't raise his voice. He never did. "Good morning, Master Thale."
 
 "Good morning, Master Ferrow. I have no Band."
 
@@ -108,7 +108,7 @@ She went up to the table when she was called, laid her Loam cuff on the pan, and
 
 "The hall found that the matter of the weights you carry is not before the hall." Ferrow said it fondly, like a line of a song. "I have thought about those words all summer. They are very exact. The hall may not weigh your weights. The House," and he inclined his head to Lowell, "is not the hall. Your belt, if you please."
 
-My hand went to the buckle to cover it. For a whole spring I had arranged my coat over those stones without ever deciding to, the way a man covers a sore tooth with his tongue. I put the hand in my pocket instead, on the bun, and took the belt off with the other. The bun had an E on it. It was stamped, not thumbed, ever since the baker had cut himself a stamp in the spring, which meant he had gone into the business of me and did not expect to stop.
+My hand went to the buckle to cover it. For a whole spring I had arranged my coat over those stones without ever deciding to, the way a man covers a sore tooth with his tongue. I put the hand in my pocket instead, on the bun, and took the belt off with the other. The bun had an E on it. It was stamped, not thumbed, ever since the baker had cut himself a stamp in the spring, which meant he had gone into the business of me and didn't expect to stop.
 
 "It is the boy's own belt, Henrik," said Lowell. "It is not House stores."
 
@@ -116,7 +116,7 @@ My hand went to the buckle to cover it. For a whole spring I had arranged my coa
 
 Lowell shut his jaw. "No."
 
-Ferrow took the belt himself. The beam fell hard on its side, as it should, because five river stones outweigh a brass loaf, and the storekeeper looked at him and Ferrow shook his head: not that. He lifted it out of the pan and turned it over in his gloved hands, flap by flap, as a man reads a row of doors. He did not hurry. Behind me the line had stopped breathing.
+Ferrow took the belt himself. The beam fell hard on its side, as it should, because five river stones outweigh a brass loaf, and the storekeeper looked at him and Ferrow shook his head: not that. He lifted it out of the pan and turned it over in his gloved hands, flap by flap, as a man reads a row of doors. He didn't hurry. Behind me the line had stopped breathing.
 
 "There were eight in the spring," he said. "I have it in my book."
 
@@ -128,7 +128,7 @@ Ferrow took the belt himself. The beam fell hard on its side, as it should, beca
 
 "One scratch." He said it to the stone. "I find I am curious what it counts."
 
-"Days I did not fall off the shed," I said.
+"Days I didn't fall off the shed," I said.
 
 A few people near the front laughed. Ferrow smiled at them too, at each in turn, a good smile that asked nothing and never reached the book.
 
@@ -136,6 +136,6 @@ A few people near the front laughed. Ferrow smiled at them too, at each in turn,
 
 "Page eleven," said Lowell, without joy.
 
-I had never been inside the Weighing Hall. Everyone knew it, the way everyone knew the cellar of a house they did not live in: a room cut into the living rock beneath the wheel house, with one door and no window. I had stood in the weigh-house behind the Proving Court in the spring and felt my own strength fall to a quarter under its roof of rock, and Ferrow had sat in the front row watching, quite pleased.
+I had never been inside the Weighing Hall. Everyone knew it, the way everyone knew the cellar of a house they didn't live in: a room cut into the living rock beneath the wheel house, with one door and no window. I had stood in the weigh-house behind the Proving Court in the spring and felt my own strength fall to a quarter under its roof of rock, and Ferrow had sat in the front row watching, quite pleased.
 
 He handed the belt back himself. It was cold from his hands. I looked down to buckle it on, and the page open in front of him showed over the edge of the grey book. It was ruled already, in the clerk's square hand: five lines, one for each stone, and a narrow column down the right headed marks. Beside the fourth line stood a single tally. The other four were blank. Below them, where there were no stones, he had ruled room for more.

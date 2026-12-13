@@ -4,13 +4,13 @@ Linnea had been given leave to walk as far as the pump and back, and by the time
 
 "The physician said no stairs," I said.
 
-"The physician said no stairs for a fortnight." She did not turn round. She had a hauler's pole in her right hand, cut down to her height and rubbed smooth with oil, which Cindra had handed over without a word on the day the splint came off, and she put it on the next step before every foot, like a woman testing ice. "It has been a fortnight. I counted. She has not."
+"The physician said no stairs for a fortnight." She didn't turn round. She had a hauler's pole in her right hand, cut down to her height and rubbed smooth with oil, which Cindra had handed over without a word on the day the splint came off, and she put it on the next step before every foot, like a woman testing ice. "It has been a fortnight. I counted. She hasn't."
 
 "You are shaking."
 
 "My leg is shaking. I am doing other work with the rest of me." She took the step. "Fitch is behind me with sacks. If I fall I shall land on flour, as a Delver of the House ought."
 
-Fitch was three steps below, on his back in the dust, with a flour sack under each shoulder and a third across his stomach, reading a book held up against the sky. He did not look round. He had been lying like that, one stair behind her, for the whole of the morning, and I gathered that he considered it a post.
+Fitch was three steps below, on his back in the dust, with a flour sack under each shoulder and a third across his stomach, reading a book held up against the sky. He didn't look round. He had been lying like that, one stair behind her, for the whole of the morning, and I gathered that he considered it a post.
 
 "What is that?" I said.
 
@@ -46,13 +46,13 @@ It was a grey, mild morning, and nobody did anything for a while.
 
 Lucan came across the yard below us at about the time the sun found the seam.
 
-He was alone. He carried a bundle of papers under one arm and a bucket in his other hand, a full bucket, and for a moment I thought he had mistaken the day. Then I remembered that a month is not a long time, and that he had kept it, every morning, to the shed door, and had gone on carrying the water on the days after it was done. He did not look up at the stair. He crossed to the shed and set the bucket down beside the step, as straight as a rule, and straightened up.
+He was alone. He carried a bundle of papers under one arm and a bucket in his other hand, a full bucket, and for a moment I thought he had mistaken the day. Then I remembered that a month isn't a long time, and that he had kept it, every morning, to the shed door, and had gone on carrying the water on the days after it was done. He didn't look up at the stair. He crossed to the shed and set the bucket down beside the step, as straight as a rule, and straightened up.
 
-He saw me. I was a good deal above him, on the landing, with a belt of five stones on my hips and a sky behind my head. I do not know what he saw. I saw his eyes go to the belt and stay there, then to my face, then to the Well behind me, and I waited for the next thing he would say.
+He saw me. I was a good deal above him, on the landing, with a belt of five stones on my hips and a sky behind my head. I don't know what he saw. I saw his eyes go to the belt and stay there, then to my face, then to the Well behind me, and I waited for the next thing he would say.
 
 He nodded.
 
-It was one nod, very short, with his chin lifting a little and coming down. It was not friendly, and I would not call it warm. It was what one man does to another across a street when he has settled a matter he does not intend to discuss. Then he turned and walked on across the yard with his papers, and he did not look back, and the back of his neck was stiff.
+It was one nod, very short, with his chin lifting a little and coming down. It wasn't friendly, and I wouldn't call it warm. It was what one man does to another across a street when he has settled a matter he doesn't intend to discuss. Then he turned and walked on across the yard with his papers, and he didn't look back, and the back of his neck was stiff.
 
 "He nodded," said Fitch, who had sat up to watch.
 
@@ -70,9 +70,9 @@ It was one nod, very short, with his chin lifting a little and coming down. It w
 
 Anselm came out of the shed, at last, with his broom, and stood beside the bucket and looked at it for a while.
 
-He did not look at us. He had given up looking at us in the last few days, I had noticed, in the way a man gives up looking at a wound that has begun to knit. He leaned the broom on the wall. He walked to the foot of the stair and took hold of the rail, which was a good deal older than his hands, and began to climb as slowly as Linnea had.
+He didn't look at us. He had given up looking at us in the last few days, I had noticed, in the way a man gives up looking at a wound that has begun to knit. He leaned the broom on the wall. He walked to the foot of the stair and took hold of the rail, which was a good deal older than his hands, and began to climb as slowly as Linnea had.
 
-"I did not think you could do stairs, Master," said Fitch, with real concern.
+"I didn't think you could do stairs, Master," said Fitch, with real concern.
 
 "I have been doing them for seventy years," said Anselm. "I do them badly. It is a different matter."
 
@@ -92,7 +92,7 @@ He sat on the top step, a pace from us, and put his hands on his knees. He looke
 
 "Down. Slowly. With the load." He tapped one knuckle on the stone step between us. "There is more than one way to climb, and a good half of them go down."
 
-I did not say anything. It was too large to hold at once. I held it in sections, as I had held the Crown pillars lit by lightning, a piece at a time.
+I didn't say anything. It was too large to hold at once. I held it in sections, as I had held the Crown pillars lit by lightning, a piece at a time.
 
 "Show me," said Linnea. She had her pencil up. "Show him. Here. I have the book."
 
@@ -104,7 +104,7 @@ The sack rose. I had known that it would. I held it at the height of my chest an
 
 "Do not lift it," said Anselm. "Put it down. Slowly, on the step. Do not drop it, do not set it. Let it come."
 
-That was a different thing. It took attention, I found, far more than strength. I had always thought of the Gift as a string held up. Now I let it out, a hand at a time. The sack settled the way a feather does, a finger's breadth, and held, and settled again, and I breathed, and my knees knocked. The cold climbed to my elbow. I put the sack down on the step like a kiss, and it did not make a sound.
+That was a different thing. It took attention, I found, far more than strength. I had always thought of the Gift as a string held up. Now I let it out, a hand at a time. The sack settled the way a feather does, a finger's breadth, and held, and settled again, and I breathed, and my knees knocked. The cold climbed to my elbow. I put the sack down on the step like a kiss, and it didn't make a sound.
 
 "Eleven breaths," said Linnea. "And a bit."
 
@@ -134,7 +134,7 @@ Nobody moved. Fitch's book slid off his stomach and went down three steps on its
 
 He got to his feet. It took him a little while. He stood with his hand on the rail and looked out at the Well, and the yellow seam in the lid widened, and a little light came down and lay on the old stones of the landing.
 
-"The end of the month," he said. "At night, when the lamps are out and the watch is at the other end of the road. You will want to see the pillars. Everybody does, in the end." He did not look round. "I will walk you as far as the first one. It stands below the chain, so nobody can say you have broken a law. I will walk with you. I will not walk past."
+"The end of the month," he said. "At night, when the lamps are out and the watch is at the other end of the road. You will want to see the pillars. Everybody does, in the end." He didn't look round. "I will walk you as far as the first one. It stands below the chain, so nobody can say you have broken a law. I will walk with you. I will not walk past."
 
 "Thank you," I said.
 
@@ -142,7 +142,7 @@ He got to his feet. It took him a little while. He stood with his hand on the ra
 
 "Write it down," said Fitch, in a whisper.
 
-"I am writing it," said Linnea. "I am writing all of it. I have never filled so many lines in a morning." She had the book open on her bad knee and the pole across her lap, and the grey light on her face, and she did not look as though she minded who was watching. "Em."
+"I am writing it," said Linnea. "I am writing all of it. I have never filled so many lines in a morning." She had the book open on her bad knee and the pole across her lap, and the grey light on her face, and she didn't look as though she minded who was watching. "Em."
 
 "Yes."
 
@@ -150,4 +150,4 @@ He got to his feet. It took him a little while. He stood with his hand on the ra
 
 "It seems so."
 
-"I do not think you have ever had a hand at the other end of the rope," she said, "until now." She went on writing, and did not say anything else, and the sun came all the way through the seam and lay across the ledge, grey and gold, with nothing at all in the sky above it.
+"I do not think you have ever had a hand at the other end of the rope," she said, "until now." She went on writing, and didn't say anything else, and the sun came all the way through the seam and lay across the ledge, grey and gold, with nothing at all in the sky above it.

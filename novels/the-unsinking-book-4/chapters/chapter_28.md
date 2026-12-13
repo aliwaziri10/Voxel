@@ -26,7 +26,7 @@ Fitch had edged closer to Lucan without noticing. Lucan didn't seem to mind.
 
 "It stopped," said Anselm. "I felt it go slack in my hands. We had gone down a very long way. She stood at the edge with her eyes shut and her hand on the line, and she said, 'That is the weight on the bottom. That is a floor.' She said it quite softly. And then, a moment after that, the cord moved."
 
-He put out his hand. He closed it. In the dim light of the fire he looked like a man holding a rope that he had held for a very long time.
+He put out his hand. He closed it. In the dim light of the fire he looked like a man holding a rope that he had held for a long time.
 
 "Three tugs," said Anselm. "Then a rest. Then three more."
 
@@ -62,7 +62,7 @@ It was beginning to grow grey in the east. I hadn't noticed. A pale seam had ope
 
 "Aye. In red ink. And beside it, in the margin, in a very good hand, two words. *Depth not known.*" His jaw worked. "They did not say that she was wrong. Do you understand? They never said it was wrong. A Surveyor can bear to be told that she is wrong. They said only that it was not known. And in the same week her commission at the Crown was ended, and the line she had made was sent for, and taken away in a closed cart."
 
-"Where?" said Lucan, very low.
+"Where?" said Lucan, low.
 
 "I do not know. Your father may. He would have signed for it." Anselm didn't wait for an answer. "She came to the shed that night. She was not afraid. I want that understood. She was angry. She said, 'They have not argued with the number, Anselm. They have not said it is wrong. They have only said it is not known. That is not an answer. That is a door being shut.'"
 
@@ -84,7 +84,7 @@ He stopped. For a long time he didn't go on. I could hear my own breath, and Lin
 
 "Isaura, you proud fool," said my aunt, to the sky.
 
-It was very quiet on the hill.
+It was quiet on the hill.
 
 "I kept it," said Anselm. "Eleven years. It was the cruelest thing that I ever did to anybody, and I did it because she asked, and I told myself it was for you. I am an old man, and I think now that I did it because I was afraid. I swept your yard. I taught you to fall. I ate at your table. I watched you believe it a little more every year, and I said nothing."
 
@@ -110,7 +110,7 @@ I didn't answer. A small, cold, ugly feeling had begun to open in my chest, like
 
 "Emrys," said Sorrel.
 
-She had come up on my other side, without a sound. She wasn't looking at me. She was staring down the hill, at the great grey bar of the wall across the Upper Street with its two hundred handprints, and her face had gone very still.
+She had come up on my other side, without a sound. She wasn't looking at me. She was staring down the hill, at the great grey bar of the wall across the Upper Street with its two hundred handprints, and her face had gone still.
 
 "The cart has not come," she said.
 
@@ -142,7 +142,7 @@ I heard Linnea draw her breath.
 
 "I did. I wrote that there should be barley every day as the Office is able." He looked at me kindly. "You did not ask me, Master Thale, what I meant by able. I should have been glad to say."
 
-Behind me Linnea said a word very softly. I didn't catch it. It might have been a number.
+Behind me Linnea said a word softly. I didn't catch it. It might have been a number.
 
 "I shall come back at noon," said Ferrow, "in case you have changed your mind. The offer will stand, naturally. I would not like you to think that I was impatient." He turned, and stopped, and glanced over his shoulder at the plate, and at the dust that lay as flat as flour. "I am glad that you are well. It would have been a pity to lose you before your birthday."
 

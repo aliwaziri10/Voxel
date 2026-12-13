@@ -2,19 +2,19 @@
 
 The storekeeper counted the flour sacks a third time and arrived at a third number.
 
-He said it aloud, wrote it down, eyed the pile again and crossed it out. The pile did not help him. It sagged against the front of the counter in grey heaps, crusted with flour and grass seed, with the air of a thing that has been through a war and would like to be left alone. Fitch stood behind it wearing the face of a boy asked to account for a hill.
+He said it aloud, wrote it down, eyed the pile again and crossed it out. The pile didn't help him. It sagged against the front of the counter in grey heaps, crusted with flour and grass seed, with the air of a thing that has been through a war and would like to be left alone. Fitch stood behind it wearing the face of a boy asked to account for a hill.
 
 "That one is only half a sack," said the storekeeper.
 
-"That is Em's elbow," said Fitch. "He had a great deal of elbow that day."
+"That's Em's elbow," said Fitch. "He had a great deal of elbow that day."
 
 "I was falling," I said.
 
-"He was falling, sir, and they were catching him. It is what they are for." Fitch laid a large hand on the top sack, as you would pat a horse. "They have done enough for the House."
+"He was falling, sir, and they were catching him. It's what they are for." Fitch laid a large hand on the top sack, as you would pat a horse. "They have done enough for the House."
 
 He looked at Fitch for a long time. Then he began to count again.
 
-It was the thirty-second day of spring, and the stores had sent Fitch three notices about those sacks. He had kept the first two under his pillow, out of respect. Linnea read the third over his shoulder and went very quiet, the way she does when a sum comes out in her favor, and that was the whole of her plan for getting us through the door. A person who returns borrowed stock must stand and watch while the return is signed in the tally book, and the signing would be slow, because Fitch was in charge of it. She had told him on the walk over to be slow and to explain everything. It was the first order he had ever been given that he could not get wrong.
+It was the thirty-second day of spring, and the stores had sent Fitch three notices about those sacks. He had kept the first two under his pillow, out of respect. Linnea read the third over his shoulder and went quiet, the way she does when a sum comes out in her favor, and that was the whole of her plan for getting us through the door. A person who returns borrowed stock must stand and watch while the return is signed in the tally book, and the signing would be slow, because Fitch was in charge of it. She had told him on the walk over to be slow and to explain everything. It was the first order he had ever been given that he couldn't get wrong.
 
 At the top of the steps he had stopped, bent double beneath the whole pile, like a snail carrying a house, and asked in a small voice whether he was being slow because he was too stupid for the clever part.
 
@@ -32,9 +32,9 @@ Linnea waited at the far end of the counter with her ledger open and her pencil 
 
 "Is it a good one?"
 
-"It is a negative one, which is the only kind that is never wrong." Then she had pushed her small notebook up her sleeve, where she keeps whatever she does not wish to be asked about.
+"It is a negative one, which is the only kind that is never wrong." Then she had pushed her small notebook up her sleeve, where she keeps whatever she doesn't wish to be asked about.
 
-I picked up a coil of rope that did not need moving and carried it down the aisle, and set it down, and picked up another. Nobody looked at me. A boy with no Band, carrying rope, is the most invisible thing in the Winding House. I have always found that sad. It was the first time it had been any use.
+I picked up a coil of rope that didn't need moving and carried it down the aisle, and set it down, and picked up another. Nobody looked at me. A boy with no Band, carrying rope, is the most invisible thing in the Winding House. I have always found that sad. It was the first time it had been any use.
 
 Behind the bars the racks stood three high, and on the racks lay pale crates, each as long as a man, with a mark burned into every lid: a circle, a hub, eight spokes. I had known they would be there. It was different to see them. My mouth went dry.
 
@@ -46,19 +46,19 @@ Then I put two fingers through the bars and rubbed a pinch of the grit between t
 
 I knew what rock it was, too. Every spring I had watched it carried into the Proving Court in a cloth, cut open down one side, and offered on a headmaster's palm. A Band is a piece of a Terrace. This was a crate of them before anyone had cut the gap. I had wanted that grey with my whole body for as long as I could remember, and it sat in the straw like turnips.
 
-For the length of one breath I thought about the slab. It would not have gone through the bars. I want that on the record, because I would have tried.
+For the length of one breath I thought about the slab. It wouldn't have gone through the bars. I want that on the record, because I would have tried.
 
-I had sworn to Cindra not to ask, and not to go past the third lamp after dark. I was in a cellar in daylight, asking nobody anything, and I knew perfectly well that this is what a person tells himself when he has found the door in a promise. I knelt there with grit under my nails and I was not sorry. That worried me more than being caught.
+I had sworn to Cindra not to ask, and not to go past the third lamp after dark. I was in a cellar in daylight, asking nobody anything, and I knew perfectly well that this is what a person tells himself when he has found the door in a promise. I knelt there with grit under my nails and I wasn't sorry. That worried me more than being caught.
 
 "Auditor."
 
-He was standing behind me with the tally beneath his arm. I had not heard him come. A man who works in a vault learns to walk like dust, and I had made one small mistake, and it had a bell on it.
+He was standing behind me with the tally beneath his arm. I hadn't heard him come. A man who works in a vault learns to walk like dust, and I had made one small mistake, and it had a bell on it.
 
 I stood up with my fingers shut. "House stock is looked at with the eyes," he said pleasantly. "Not the hands."
 
 "I was only looking. I never saw a Band before it was a Band."
 
-That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that was not yours, and the grit showed grey in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
+That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed grey in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
 
 "Floor sweepings," he said. "Flawed pieces. Cracked through, condemned, crated and sent back down to the depth they came from. The House does not pay me to admire them."
 
@@ -78,17 +78,17 @@ The storekeeper let go of my wrist and went up the aisle at a speed that nobody 
 
 Fitch stood in the middle of a white drift, floury to the eyebrows, with his arms out from his sides like a man who has just been told he is a ghost. The top sack had burst, and the sacks beneath it had burst in sympathy. The flour hung in the lamplight and came down slowly, onto the tally and the shoulders of the apron.
 
-"I did not know they were still full," said Fitch.
+"I didn't know they were still full," said Fitch.
 
 "They were lent to you full," said the storekeeper, in a voice that had gone very thin.
 
 "Were they? I thought they were heavy because I am new."
 
-Linnea had not moved. She stood in the white with her sleeve over her mouth and her pencil still going, and I had never seen her look so pleased. She had asked for time and been handed a great deal more of it, and she was spending every grain.
+Linnea hadn't moved. She stood in the white with her sleeve over her mouth and her pencil still going, and I had never seen her look so pleased. She had asked for time and been handed a great deal more of it, and she was spending every grain.
 
-I came up beside her. She did not look at me. She wrote. The storekeeper had gone for a broom, and out in the drift Fitch was apologizing to the counter, which was taking it better than he had.
+I came up beside her. She didn't look at me. She wrote. The storekeeper had gone for a broom, and out in the drift Fitch was apologizing to the counter, which was taking it better than he had.
 
-"The grey in the pen," she said, very low, from behind the sleeve. "That is Band rock."
+"The grey in the pen," she said, low, from behind the sleeve. "That is Band rock."
 
 "You saw me at the bars."
 
@@ -112,7 +112,7 @@ I thought of a brown cuff on my own wrist, and a cage master running his finger 
 
 Then the man came back up the aisle with a broom in each hand, and Linnea was a girl with a ledger and a very kind face, and I was a boy with flour on my boots. He wrote the return in the tally book with the burned thumb cocked out of the way, Fitch's name first and Linnea's beneath it as witness, and tore the chit along its line, and told Fitch that the House would send a bill for the sacks, and the flour, and the ceiling.
 
-"The ceiling is not flour," said Fitch.
+"The ceiling isn't flour," said Fitch.
 
 "It will be," he said, and I glanced up. He was right.
 

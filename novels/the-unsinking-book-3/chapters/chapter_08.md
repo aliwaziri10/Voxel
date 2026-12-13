@@ -10,17 +10,17 @@ Linnea looked up from her list with her pencil still moving. "We have rope. Perr
 
 "The Examiner holds that one cannot have too much." Dross regarded it. "That is eleven." He appeared to feel that this settled it. Then he put his hand into his sleeve and brought out a twist of grey paper, and held it at arm's length toward the pile of blankets, where Sorrel sat with her knees under her chin. "And for the Weather Hand."
 
-Sorrel did not move.
+Sorrel didn't move.
 
 "It is a coin," said Dross. "I should be obliged if she did not bite it. The Examiner's thumb is not yet well."
 
 She took it. She put it in her coat without a word and kept her eyes on him until he had gone, counting the yard stones aloud as he went, all the way to the corner.
 
-For a while nobody touched the coil. It lay in the lamplight pale and clean and smelling of the Stores, a thing we had not asked for. Then Linnea got off her keg, drew the knotted cord from her pocket and laid it along the first turns.
+For a while nobody touched the coil. It lay in the lamplight pale and clean and smelling of the Stores, a thing we hadn't asked for. Then Linnea got off her keg, drew the knotted cord from her pocket and laid it along the first turns.
 
 "Forty fathoms," she said, in the voice of a woman who would have liked it to be thirty-nine. "True lay. No fray. The strands run even from end to end." She turned the eye of it under the lamp. "There is no tag."
 
-I came to look. Every rope in the Stores wore a leather tag at the eye, with a square stamped on it and a word inside the square. The eye of this coil was bare. There was not even a hole where a tag had been.
+I came to look. Every rope in the Stores wore a leather tag at the eye, with a square stamped on it and a word inside the square. The eye of this coil was bare. There wasn't even a hole where a tag had been.
 
 "I like it," said Fitch, arriving with a bun. "I shall test it."
 
@@ -44,11 +44,11 @@ She read the hitch with her finger an inch above it. "A man who stamps everythin
 
 "No. They send it for a reason. I have not worked out the price."
 
-I had not noticed the lamp leaning. That is the trouble with a man who never makes a noise. I looked round, and Henrik Ferrow was standing in the door where Dross had stood, with his gloves in one hand, quite still, like a man who had arrived a moment ago and was too well bred to cough. Behind me the blankets had gone suddenly flat and lumpy, and nobody sat on them.
+I hadn't noticed the lamp leaning. That's the trouble with a man who never makes a noise. I looked round, and Henrik Ferrow was standing in the door where Dross had stood, with his gloves in one hand, quite still, like a man who had arrived a moment ago and was too well bred to cough. Behind me the blankets had gone suddenly flat and lumpy, and nobody sat on them.
 
 "Master Thale. I will not come in. I should only be in the way."
 
-He did not. He stood on the sill, and he looked at the shed. His eyes traveled over it in order, the way a man reads a page: the heaps, the keg, Linnea with her pencil, the pole against the wall, Fitch and his bun, the rope on the floor, the lamp. They went over the pile of blankets without a check, as water goes round a stone. They did not come to my belt. I knew, because I was waiting for them, and with every breath I became surer of that belt. It sat on my hips under my coat, five stones and a sixth sewn shut, and it felt as bright to me as if I had hung a lantern on it.
+He didn't. He stood on the sill, and he looked at the shed. His eyes traveled over it in order, the way a man reads a page: the heaps, the keg, Linnea with her pencil, the pole against the wall, Fitch and his bun, the rope on the floor, the lamp. They went over the pile of blankets without a check, as water goes round a stone. They didn't come to my belt. I knew, because I was waiting for them, and with every breath I became surer of that belt. It sat on my hips under my coat, five stones and a sixth sewn shut, and it felt as bright to me as if I had hung a lantern on it.
 
 "I trust my gift arrived," said Ferrow.
 
@@ -62,9 +62,9 @@ He smiled at her with great kindness. "On a great many things, Miss Drummond. It
 
 He bowed to the shed in general and was gone. Through the door I saw Brindle waiting in the yard, a broad shape against the last grey, with a point of white in his fist that was an apple. They went away together toward the east wing without a word between them.
 
-He had not said the child's name. He had not said a thing that could be written down and read to him later. In the whole of that visit he had done nothing but be sorry, and I stood with the coil in my arms and the back of my neck gone cold.
+He hadn't said the child's name. He hadn't said a thing that could be written down and read to him later. In the whole of that visit he had done nothing but be sorry, and I stood with the coil in my arms and the back of my neck gone cold.
 
-Linnea had not moved. She wrote, in the ledger, in her ruled hand, the word slow, and underlined it. "We did not speak of the Stair to him," she said. "The hauler told it on the cage platform to anyone within a hundred paces, so he may have heard it there. He did not say that he had heard it. He said that the House had been slow." She tapped the page. "Slow is not the word for a House that did not know."
+Linnea hadn't moved. She wrote, in the ledger, in her ruled hand, the word slow, and underlined it. "We did not speak of the Stair to him," she said. "The hauler told it on the cage platform to anyone within a hundred paces, so he may have heard it there. He did not say that he had heard it. He said that the House had been slow." She tapped the page. "Slow is not the word for a House that did not know."
 
 The blankets stirred, and Sorrel came out from under them.
 
@@ -84,13 +84,13 @@ She seemed to find that more use than comfort. She nodded once and sat down agai
 
 Nobody spoke for a time. Fitch put a bun into Sorrel's hand and she looked at it, and, after thought, ate the end first.
 
-The shed door banged against the wall, and Cindra came in with the cold on her and her scarf still wound about her head. "I have not come to say goodbye," she said. "I shall do that at the cage, and I shall do it badly. Where did that come from?"
+The shed door banged against the wall, and Cindra came in with the cold on her and her scarf still wound about her head. "I haven't come to say goodbye," she said. "I shall do that at the cage, and I shall do it badly. Where did that come from?"
 
 She was looking at what I held.
 
 "The Examiner," I said.
 
-My aunt took it from me. She did not take the turns, only the cord about its middle, and she turned the hitch in her fingers and read it, and her mouth went thin. I had not seen her touch a knot for years without saying a thing about it. She said nothing for as long as I could have counted twelve.
+My aunt took it from me. She didn't take the turns, only the cord about its middle, and she turned the hitch in her fingers and read it, and her mouth went thin. I hadn't seen her touch a knot for years without saying a thing about it. She said nothing for as long as I could have counted twelve.
 
 "That is a cage man's knot," she said at last. "Whoever tied it is afraid it will not hold. That makes him the right man to tie it." She set it down with great care. "Keep it dry. Do not let it near that man's hand." She dug in her coat. "A person in a plain slate coat put this into my fist on the platform, with the lamp-oil receipt, and was gone before I got my mouth open. I thought it was a bill."
 
@@ -102,9 +102,9 @@ It was a square of paper folded flat and small, with no seal and no name. I open
 
 *Right foot. V.*
 
-I read it twice, and then I read it aloud, for it was not mine alone.
+I read it twice, and then I read it aloud, for it wasn't mine alone.
 
-Linnea took the paper from me by its edge. She read it with her finger an inch above the page, and her face did a thing it does not often do, which is nothing at all.
+Linnea took the paper from me by its edge. She read it with her finger an inch above the page, and her face did a thing it doesn't often do, which is nothing at all.
 
 "He has written my name," she said. "He has never once in his life called me by it. It was always Drummond, or you."
 
@@ -130,19 +130,19 @@ She thought about it, with her head on one side. "And he writes you."
 
 "Then he is the useful sort of enemy," said Sorrel, and went back to her bun.
 
-I held the paper after Linnea had given it back. It was three lines in the hand of a boy who did not trust anyone, on a scrap I could have lost in a boot. It was nothing. Ferrow had sent me forty fathoms of rope and a quiet apology, and I had felt each of them on my collar like a hand. Lucan had sent me a handful of words, and I felt as if a stone had been set under my foot in the dark, a small one, flat, just where a foot would go. I had not known that was what I had been missing.
+I held the paper after Linnea had given it back. It was three lines in the hand of a boy who didn't trust anyone, on a scrap I could have lost in a boot. It was nothing. Ferrow had sent me forty fathoms of rope and a quiet apology, and I had felt each of them on my collar like a hand. Lucan had sent me a handful of words, and I felt as if a stone had been set under my foot in the dark, a small one, flat, just where a foot would go. I hadn't known that was what I had been missing.
 
 Right foot. I had said it to him in a yard in autumn, with a blanket on him. He had said it back, as one hands over a key.
 
 Cindra watched me fold it. "Keep that dry as well."
 
-I slid it inside my shirt, flat against my ribs, where the belt could not reach it. She looked round the shed at the heaps and the keg and the three of them and the coil of rope with no stamp on it, and for a moment I thought she meant to say the thing she had come not to say.
+I slid it inside my shirt, flat against my ribs, where the belt couldn't reach it. She looked round the shed at the heaps and the keg and the three of them and the coil of rope with no stamp on it, and for a moment I thought she meant to say the thing she had come not to say.
 
-"Sleep," said Cindra. "The cage does not wait for the sleepless."
+"Sleep," said Cindra. "The cage doesn't wait for the sleepless."
 
 She went. We heard her boots in the yard for a long way.
 
-Linnea sat on her keg with the pencil in her fist and did not write.
+Linnea sat on her keg with the pencil in her fist and didn't write.
 
 "I hate that it works," she said. "A great many people have told me to pass this month. Every one of them said it as though I might not. He is the only one who wrote it as if it were a sum that had already come out."
 
@@ -150,14 +150,14 @@ Linnea sat on her keg with the pencil in her fist and did not write.
 
 "He did not write it to me. He wrote pass." She opened the ledger at a clean line and set the date at the head of it. "I shall put it in the column for things I did not expect from that family."
 
-We packed what was left. Fitch counted buns into a fourth sack and Linnea checked him and found him one short, and he found it in his hat. The wick burned low. I coiled it again, tail flat, and tied the hitch as I had been taught, and it was not as well tied as Vey's.
+We packed what was left. Fitch counted buns into a fourth sack and Linnea checked him and found him one short, and he found it in his hat. The wick burned low. I coiled it again, tail flat, and tied the hitch as I had been taught, and it wasn't as well tied as Vey's.
 
-Sorrel had not touched the coin. It had lain in her coat the whole evening, and I had forgotten it. Now she took it out, in its twist of grey paper, and unfolded the paper on her knee. It was a round of dull yellow metal about the size of my thumbnail. She held it to the lamp and turned it, and I saw her mouth stop moving.
+Sorrel hadn't touched the coin. It had lain in her coat the whole evening, and I had forgotten it. Now she took it out, in its twist of grey paper, and unfolded the paper on her knee. It was a round of dull yellow metal about the size of my thumbnail. She held it to the lamp and turned it, and I saw her mouth stop moving.
 
-"It has a stamp on it," she said. "A little square, with a word." She did not need to read it. It was on her coat. "TRUE."
+"It has a stamp on it," she said. "A little square, with a word." She didn't need to read it. It was on her coat. "TRUE."
 
 She looked once toward the door where Dross had stood and asked me not to. Then she put the coin between her side teeth, the way haulers do, and bit.
 
 She took it out and held it up to the lamp. It had a dent in it, and in the dent the metal had gone grey and dull and soft as candle wax.
 
-"It is not," said Sorrel.
+"It isn't," said Sorrel.

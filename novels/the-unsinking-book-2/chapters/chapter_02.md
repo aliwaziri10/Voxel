@@ -8,7 +8,7 @@ A boy sat on the wheel house roof with his legs over the gutter. He was a first-
 
 "Nobody move," said Ferrow, mildly, from his chair. Nobody had been going to.
 
-Cold came up into my wrist. It was the old cold, the one I had spent the summer learning to sit on, and it knew exactly how far up that roof was. A hair of Lift would make the boy weigh as much as a sleeping cat. It would not get me up to him. That part I would have to do with my hands.
+Cold came up into my wrist. It was the old cold, the one I had spent the summer learning to sit on, and it knew exactly how far up that roof was. A hair of Lift would make the boy weigh as much as a sleeping cat. It wouldn't get me up to him. That part I would have to do with my hands.
 
 "You will use nothing today," Anselm had said. "Not a hair of it." And behind me, at the end of the table, sat a man with a grey book who wanted to know how a column began.
 
@@ -32,19 +32,19 @@ Nobody in the yard made a sound. Then one came from the far end of the line, a m
 
 "Four buns."
 
-"Four buns is not a sin," said Fitch. "It is a light breakfast."
+"Four buns isn't a sin," said Fitch. "It's a light breakfast."
 
-A few people laughed. The boy did not. A slate under his left boot gave a small dry crack, and a hand's width of it slid down the roof, over the gutter, and burst on the cobbles two paces from Ferrow's chair. Ferrow looked at the pieces. Then he looked up, and for the first time that morning he was not smiling.
+A few people laughed. The boy didn't. A slate under his left boot gave a small dry crack, and a hand's width of it slid down the roof, over the gutter, and burst on the cobbles two paces from Ferrow's chair. Ferrow looked at the pieces. Then he looked up, and for the first time that morning he wasn't smiling.
 
 The boy went down the roof after it.
 
-He did not fall. He slid, a foot, two feet, heels scraping, and stopped with his boots on the gutter lip and his fists in the slates. The gutter was old iron. It groaned.
+He didn't fall. He slid, a foot, two feet, heels scraping, and stopped with his boots on the gutter lip and his fists in the slates. The gutter was old iron. It groaned.
 
 "Rope," I said.
 
 "Here." Cindra was already beside me, with a coil of hauling line off her cart rail across one shoulder and her sleeves pushed up. "I thought somebody would want it. Somebody always does." She put the end into Fitch's hands, not mine. "You. Round the waist. Dig in."
 
-Fitch wound it twice and braced, and I watched him go heavy the way Loam goes heavy, as if the cobbles had risen to meet his boots. I tied the other end round myself with the hitch Cindra had taught me for crates, the one that does not slip loaded and does not jam empty. My hands knew it before I did.
+Fitch wound it twice and braced, and I watched him go heavy the way Loam goes heavy, as if the cobbles had risen to meet his boots. I tied the other end round myself with the hitch Cindra had taught me for crates, the one that doesn't slip loaded and doesn't jam empty. My hands knew it before I did.
 
 The first hold was the trouble. The wall of the arch rose sheer for the height of two men, and the only thing to grip was a lamp bracket of black iron, rusted to a crust. I put a boot on it. It folded like wet paper.
 
@@ -62,7 +62,7 @@ Lucan Valcourt came out of the line in his pressed coat, and laid his bare palm 
 
 I went up.
 
-I am not good with heights. I have not said so before, to anyone, so I will say it now. I carry a belt of river stones that makes the whole question worse, because every stone is a reason to be on the ground. The first step held. The second held. After that there was only wet slate and a long slope of it and a boy at the bottom, with a rope paying out behind me like a thought I could not stop having.
+I'm not good with heights. I haven't said so before, to anyone, so I will say it now. I carry a belt of river stones that makes the whole question worse, because every stone is a reason to be on the ground. The first step held. The second held. After that there was only wet slate and a long slope of it and a boy at the bottom, with a rope paying out behind me like a thought I couldn't stop having.
 
 The cold in my wrist leaned toward the boy like a dog at a door. I said the gate again, aloud this time, which was a mistake.
 
@@ -86,7 +86,7 @@ We swung. The rope snapped taut. Below me Fitch grunted, one low animal note, an
 
 "He has you," said Linnea, from a long way below.
 
-I did not do anything clever. I want that written down, because it is so seldom written down anywhere. I hung from a rope by one hand with a boy on the other and the whole of the cold in my wrist standing up and begging. A hair of it. One hair, and he would weigh nothing, and my arm would stop screaming. I could feel exactly how it would go. I could feel the table behind me, and the grey book, and the line ruled down its page with room for more.
+I didn't do anything clever. I want that written down, because it's so seldom written down anywhere. I hung from a rope by one hand with a boy on the other and the whole of the cold in my wrist standing up and begging. A hair of it. One hair, and he would weigh nothing, and my arm would stop screaming. I could feel exactly how it would go. I could feel the table behind me, and the grey book, and the line ruled down its page with room for more.
 
 I said the gate. I held on.
 
@@ -94,9 +94,9 @@ I said the gate. I held on.
 
 Fitch hauled. He did it hand over hand, like a man bringing up a bucket he disapproved of, and the wall slid by under my boots, and the step Lucan had made rang once against my heel. Then there were hands on my belt and on the boy's coat, a great many hands, and the cobbles came up and hit the soles of my feet.
 
-The boy sat down in the yard and began to cry, loudly and with great relief. I sat down beside him. My palms had come open on the rope from the heel to the fingers, and when I tried to close them they would not.
+The boy sat down in the yard and began to cry, loudly and with great relief. I sat down beside him. My palms had come open on the rope from the heel to the fingers, and when I tried to close them they wouldn't.
 
-Fitch dropped onto the cobbles on my other side, grey in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I did not even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
+Fitch dropped onto the cobbles on my other side, grey in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I didn't even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
 
 "Hands," said Cindra.
 
@@ -106,7 +106,7 @@ I showed her. She looked at them for as long as it takes to read a notice, and t
 
 Somebody laughed, and then a great many people did, the long loose laugh of a crowd that has been very frightened and is let off. I looked up, and the laugh was a poor thing by the time it reached the table, because Ferrow had risen from his chair.
 
-He did not hurry. He crossed the cobbles with the grey book shut under his arm and stopped in front of me, and the whole yard went quiet to hear what he would say.
+He didn't hurry. He crossed the cobbles with the grey book shut under his arm and stopped in front of me, and the whole yard went quiet to hear what he would say.
 
 "Master Thale," he said. "I was watching your hands."
 
@@ -124,7 +124,7 @@ On his way back to his place in the line he went by me close enough that I heard
 
 Ferrow went back to his chair. Lowell stood behind it, with the House Book under his arm, looking at the broken gutter and then at the upper years in a manner that made several of them find urgent business elsewhere. "In my study at noon," he said, to nobody and everybody. "All of you. Bring your sins."
 
-Linnea caught my sleeve as the line began to shuffle forward again. She had not stopped writing since the slate went.
+Linnea caught my sleeve as the line began to shuffle forward again. She hadn't stopped writing since the slate went.
 
 "Noon," she said, under her breath. "The shed. Bring your belt and Fitch's cuff."
 
@@ -136,9 +136,9 @@ Linnea caught my sleeve as the line began to shuffle forward again. She had not 
 
 "A scale is not a Gift."
 
-Lowell kept the upper years until the sun stood over the wheel house and a little past it, which suited us. Fitch went with a bun in each pocket and his cuff in his fist. We came to the grounds shed by the back path, past the beans, with Linnea limping on her pole and talking all the way about density, a word I did not like the sound of.
+Lowell kept the upper years until the sun stood over the wheel house and a little past it, which suited us. Fitch went with a bun in each pocket and his cuff in his fist. We came to the grounds shed by the back path, past the beans, with Linnea limping on her pole and talking all the way about density, a word I didn't like the sound of.
 
-Anselm was in the yard outside with his broom, sweeping a patch of cobbles that was already clean. He did not look round. The shed door stood open.
+Anselm was in the yard outside with his broom, sweeping a patch of cobbles that was already clean. He didn't look round. The shed door stood open.
 
 Inside, the lantern hung from its nail, unlit. The hook where my belt had hung that morning was there, with the shape of the morning on it. The shelf was there, and the sacks, and the grain scent, thick and sweet. In the middle of the floor lay a clean oblong in the dust, where a swinging arm and a tin pan had stood since before I was born.
 
@@ -146,7 +146,7 @@ The oat scale was gone.
 
 "Anselm," I said.
 
-"I did not take it." He had not turned, and the broom had not stopped. He said it to the cobbles, very flat, the way he had said it on the ridge. "I went to the well for water while the line was forming, and it was on its hook, and I came back, and it was not."
+"I did not take it." He hadn't turned, and the broom hadn't stopped. He said it to the cobbles, very flat, the way he had said it on the ridge. "I went to the well for water while the line was forming, and it was on its hook, and I came back, and it was not."
 
 "Who was in the grounds?"
 

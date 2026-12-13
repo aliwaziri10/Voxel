@@ -16,7 +16,7 @@ The Reckoning House was one room cut square into the rock, with a ceiling I coul
 
 "Master Dross may weep outside," said Haskell. "Sit."
 
-We sat, on three stools that had been made for people a good deal smaller than Fitch. He folded himself onto his like a carpenter's rule. Haskell did not sit. She went along the shelf, touching the spines without looking at them, and drew out one ledger and laid it on the table in front of me. The cover was plain. It had been opened so often that the boards had gone soft.
+We sat, on three stools that had been made for people a good deal smaller than Fitch. He folded himself onto his like a carpenter's rule. Haskell didn't sit. She went along the shelf, touching the spines without looking at them, and drew out one ledger and laid it on the table in front of me. The cover was plain. It had been opened so often that the boards had gone soft.
 
 "The Rib tally," she said. "In my hand, and in my mother's before it. The House keeps its own count of the Ribs, as it keeps the count of the lamps and the carts and the loaves. The Master of the Ribs keeps another. For many years the two agreed, because they were the same count."
 
@@ -28,7 +28,7 @@ She opened it to a page near the back. The columns were small, the figures plain
 
 On the next page, the crosses stopped. In their place, in a different ink, ran a column of figures, and beside the figures a word, written over and over. *Cut. Cut. Cut.*
 
-I counted. I could not help it. It is a habit I have caught from Dross, along with a number of other things.
+I counted. I couldn't help it. It's a habit I have caught from Dross, along with a number of other things.
 
 "Forty-three," said Linnea, who had counted faster.
 
@@ -44,7 +44,7 @@ I counted. I could not help it. It is a habit I have caught from Dross, along wi
 
 I looked at the plug. It was a small ugly thing, and it had held up a piece of the world for two winters by being polite.
 
-I looked at the figures. They were not the figures of a woman who has made a mistake and is writing it down. They were the figures of a woman who has found a mistake and means to show it to somebody.
+I looked at the figures. They weren't the figures of a woman who has made a mistake and is writing it down. They were the figures of a woman who has found a mistake and means to show it to somebody.
 
 "You wrote to the Stair," said Linnea.
 
@@ -60,7 +60,7 @@ TRUE.
 
 "The stamp." Haskell's mouth was thin. "I will not say more than that. I do not say who holds it. I say it was pressed on those pages, and it was pressed on the iron that goes out by the lower spur in the middle of the night, cart after cart, and the iron is called sound, and the Ribs are called whole, and the House is told to be at peace." She put one thin finger on the red word. "It is a very easy thing, to be told a thing is true. I have thought about that a great deal this winter."
 
-I thought of Vey, who had told me to ask the Reckoner, and who had not said why. I looked at the word in front of me and felt a thing I had not expected, which was not anger. It was tiredness, as if I had been carrying a weight a long way and had just been told how far I still had to go.
+I thought of Vey, who had told me to ask the Reckoner, and who hadn't said why. I looked at the word in front of me and felt a thing I hadn't expected, which wasn't anger. It was tiredness, as if I had been carrying a weight a long way and had just been told how far I still had to go.
 
 Fitch put up his hand like a boy in a schoolroom.
 
@@ -70,7 +70,7 @@ Fitch put up his hand like a boy in a schoolroom.
 
 She took a lamp from a hook and led us through a low door at the back of the room, and down a passage so narrow that Fitch went sideways, and out onto a landing.
 
-I had been on the Stair before. I had climbed it, up the great spiral of stone that winds round the inside of the Well from the Shelf to the Crown, a road for the carts and a road for the people, with a rail on the open side and a wall on the other. I had not seen it like this, from the foot, in the grey before the lamps were lit, with the whole of it going up over my head into the dark.
+I had been on the Stair before. I had climbed it, up the great spiral of stone that winds round the inside of the Well from the Shelf to the Crown, a road for the carts and a road for the people, with a rail on the open side and a wall on the other. I hadn't seen it like this, from the foot, in the grey before the lamps were lit, with the whole of it going up over my head into the dark.
 
 "Seven landings," said Haskell. "Each landing is held by two cores of iron, set deep in the rock at the wall side, one at the turn and one at the head. Fourteen. The Ribs hold the Shelf. These hold the Stair."
 
@@ -82,7 +82,7 @@ She held the lamp up. A dull line of metal showed in the wall, thick as a man's 
 
 "Fourteen." She let the lamp fall. "Do your sum, girl. I know you are itching to."
 
-Linnea did not take offence. She took out her pencil, and her book, and went down on one knee on the cold stone with the page against the other, and began to write in the tiny square hand I had watched since the first week. She muttered as she wrote. I caught words, landings, and spans, and weight at the head. Fitch leaned over her shoulder and breathed on the paper, and she said without looking up that if he breathed on it again she would cleave him.
+Linnea didn't take offence. She took out her pencil, and her book, and went down on one knee on the cold stone with the page against the other, and began to write in the tiny square hand I had watched since the first week. She muttered as she wrote. I caught words, landings, and spans, and weight at the head. Fitch leaned over her shoulder and breathed on the paper, and she said without looking up that if he breathed on it again she would cleave him.
 
 "Seven landings," she said at last. "Fourteen cores, one pair to a landing. A landing holds on one core if it is asked to hold little. A full Stair is not little. A landing needs both."
 
@@ -98,7 +98,7 @@ Nobody spoke. Haskell raised the lamp until I could see the whole turn of the St
 
 I understood her then. It went through me slowly, like cold water through a coat.
 
-Vask had not been delaying the audit. He had been waiting for it. I had come all the way down the Well to find the man who was cutting the Ribs, and he had met me at the Stair foot with his good coat on and shown me a staged fortieth Rib and said, with perfect sorrow, that he was sorry I could not see more. He had needed me to look the other way. He had needed me to be satisfied. When I was, I would climb, and he would have the Stair.
+Vask hadn't been delaying the audit. He had been waiting for it. I had come all the way down the Well to find the man who was cutting the Ribs, and he had met me at the Stair foot with his good coat on and shown me a staged fortieth Rib and said, with perfect sorrow, that he was sorry I couldn't see more. He had needed me to look the other way. He had needed me to be satisfied. When I was, I would climb, and he would have the Stair.
 
 I had thought of it as a thing I was finding out. It was a thing I was being used for.
 
@@ -110,6 +110,6 @@ I had thought of it as a thing I was finding out. It was a thing I was being use
 
 "I did not use that word," said the Reckoner, and laid a thing in my hand.
 
-It was one of her sticks, the smallest, a hand's length of pale bone, smooth with handling. The cuts down the side were neat. I turned it to the lamp and read them, and I did not need Dross to tell me what they said, because I had counted them in the Reckoning House without knowing I was doing it, and I had seen the notches on the table too. Fourteen small cuts, and three long ones beside them.
+It was one of her sticks, the smallest, a hand's length of pale bone, smooth with handling. The cuts down the side were neat. I turned it to the lamp and read them, and I didn't need Dross to tell me what they said, because I had counted them in the Reckoning House without knowing I was doing it, and I had seen the notches on the table too. Fourteen small cuts, and three long ones beside them.
 
 "The Shelf is held by Ribs," said Haskell. "The Stair is held by fourteen. He needs three."

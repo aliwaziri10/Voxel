@@ -12,7 +12,7 @@ Linnea kept her notebook buttoned inside her coat and touched the place whenever
 
 "It is a very good coat."
 
-Cindra had sent me to the market with a list and a threat. Linseed oil, a leather strap for the near-side trace, and four wheel pins. "Buy them in daylight," she said, without looking up from the harness, and I understood that I would not hear the end of the lip road if I lived to be as old as Anselm. Linnea came along. She said it was to buy thread, and then she bought no thread. She wanted an hour outside the House where nobody could read over her shoulder. I wanted an hour of anything that was not waiting.
+Cindra had sent me to the market with a list and a threat. Linseed oil, a leather strap for the near-side trace, and four wheel pins. "Buy them in daylight," she said, without looking up from the harness, and I understood that I wouldn't hear the end of the lip road if I lived to be as old as Anselm. Linnea came along. She said it was to buy thread, and then she bought no thread. She wanted an hour outside the House where nobody could read over her shoulder. I wanted an hour of anything that wasn't waiting.
 
 The market ran along the lip road for the length of three lamps, where the paving widened enough for two carts to pass without insult. The shops stood on the town side. On the Well side the stalls leaned their backs against the old stone rail, close enough that a boy buying onions could have touched the drop with his elbow, and everyone did their best to forget it. The cloth sellers held the best pitches. They hung their bolts from lines strung between the stall posts, blue and red and the yellow of old butter, so that the rail side of the market was one long bright tent, with a narrow walk behind it where porters carried goods in and out without troubling the customers.
 
@@ -42,7 +42,7 @@ I knew that stride. I had been rehearsing it in my head since the vault.
 
 "Look at the edge."
 
-A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine grey dust had come off onto the linen of his sleeve. I did not need to rub it between my fingers.
+A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine grey dust had come off onto the linen of his sleeve. I didn't need to rub it between my fingers.
 
 "Filed to fit," said Linnea. She turned the jar in her hand without looking at it. "Eleven crates do not vanish."
 
@@ -52,7 +52,7 @@ A true Band is worn by years. It goes pale where doorframes have rubbed it, and 
 
 By then the carter's boy had the load ready. It was a porter's pack frame of ash poles, and strapped to it, flat, a stack of cast iron stove plates as tall as the man's chest. Two ordinary men would have dragged it between them. He heaved it onto the porter's back with a grunt of his own and shouted, to nobody, "Band rate, and no resting on the way!"
 
-The porter did not take the road. The road belonged to the carts, so Band men with heavy loads went by the narrow walk behind the stalls, between the bolts and the rail. It was shorter, and it ran along the drop. He turned in at the first gap and vanished behind a hanging of red wool.
+The porter didn't take the road. The road belonged to the carts, so Band men with heavy loads went by the narrow walk behind the stalls, between the bolts and the rail. It was shorter, and it ran along the drop. He turned in at the first gap and vanished behind a hanging of red wool.
 
 I watched the top of the frame slide along above the stalls at a steady pace. It slowed. It stopped.
 
@@ -60,15 +60,15 @@ I watched the top of the frame slide along above the stalls at a steady pace. It
 
 "A Band does not rest under a load."
 
-I do not remember deciding to go. I remember the iron post leaving my hand.
+I don't remember deciding to go. I remember the iron post leaving my hand.
 
 Up the row the cloth sellers were arguing over a price, and the Well chose that moment to breathe. The draught came over the lip in one push, and every hanging on the rail side filled, bellied and snapped. For a breath the market was see-through. Between two blue bolts there was a gap the width of my hand, and through it I saw the frame tipped back against the rail and the porter beneath it on both knees, his face turned up and grey as wet ash, his eyes screwed shut, his fingers locked on the stone. The stack leaned out over the drop.
 
 I ran.
 
-There is no way through the stalls. They stand shoulder to shoulder for the length of three lamps. I put one boot on the counter of the nearest, among folded linen, to go over the top, and the stallholder shouted, and my weight went.
+There's no way through the stalls. They stand shoulder to shoulder for the length of three lamps. I put one boot on the counter of the nearest, among folded linen, to go over the top, and the stallholder shouted, and my weight went.
 
-It never hurts. The ground stops pushing up through your boots and you become a held breath. The belt stayed heavy at my waist, so I did not rise. I only stopped being heavy anywhere but there. The draught was still climbing the walls, though, and it got under my coat and took me the way a gust takes a sack off a tailboard. I went off that counter in a long slow bound, over the red wool and the blue and the yellow of old butter, and for as long as a sneeze I saw the whole back walk laid out beneath me, narrow as a plank, with the porter on it and the drop beside him.
+It never hurts. The ground stops pushing up through your boots and you become a held breath. The belt stayed heavy at my waist, so I didn't rise. I only stopped being heavy anywhere but there. The draught was still climbing the walls, though, and it got under my coat and took me the way a gust takes a sack off a tailboard. I went off that counter in a long slow bound, over the red wool and the blue and the yellow of old butter, and for as long as a sneeze I saw the whole back walk laid out beneath me, narrow as a plank, with the porter on it and the drop beside him.
 
 Then my weight came back from the toes up, and I landed badly.
 
@@ -76,11 +76,11 @@ I took the paving on my left hip and the rail stone on my left shoulder and slid
 
 The porter's mouth was open and no sound came out of it. The chest strap had pulled tight across his ribs, and the stack was folding him against the rail an inch at a time. His eyes opened and found mine. "It does not hold," he said, as if I might argue.
 
-"I know," I said. "Do not talk."
+"I know," I said. "Don't talk."
 
 "Em!" Linnea came around the end of the row at a dead run, coat flapping, her notebook slapping against her ribs. She took one look and skidded. "I need the top bar. Get your head down."
 
-I got it down. She slid her hands under the bar, set her feet, and said a word to herself that was not meant for anyone else. The whole frame rose off the porter's back by a hand's breadth, as though a much larger person had picked it up. Bearing is only that, a body able to take what it could not take before, and the load keeps all its weight. Her arms shook anyway.
+I got it down. She slid her hands under the bar, set her feet, and said a word to herself that wasn't meant for anyone else. The whole frame rose off the porter's back by a hand's breadth, as though a much larger person had picked it up. Bearing is only that, a body able to take what it couldn't take before, and the load keeps all its weight. Her arms shook anyway.
 
 "Cut," she said, in a voice gone thin. "I cannot hold it long."
 
@@ -132,7 +132,7 @@ The stallholder arrived last, with his hand out. I gave him back his shears and 
 
 "That will want a conversation," said Linnea, and we left with the oil, and no wheel pins, and a hip.
 
-Anselm was working grease into the hinge of the shed door when I got back, which is what he does when he wishes to look as though he is not waiting. The light lay low and yellow along the roofs. He did not ask where I had been. I limped up to him and told it from the oil seller to the shears, and he worked the same hinge from top to bottom while I did.
+Anselm was working grease into the hinge of the shed door when I got back, which is what he does when he wishes to look as though he isn't waiting. The light lay low and yellow along the roofs. He didn't ask where I had been. I limped up to him and told it from the oil seller to the shears, and he worked the same hinge from top to bottom while I did.
 
 When I came to the stall he stopped.
 

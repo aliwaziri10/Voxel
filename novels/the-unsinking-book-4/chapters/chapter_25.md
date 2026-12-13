@@ -66,7 +66,7 @@ There are words that would have sent me up like a kite anywhere else in the worl
 
 "I had hoped that you would ask," said Ferrow, and took out his grey book and a little silver pencil.
 
-I thought about Linnea, who reads every page from the bottom up. She says that the line with the fewest words in it's the one that costs you. Ferrow wrote in a small clear hand, tore the leaf out along its fold, laid it on the top of the stile, and stepped back from it, as one steps back from a dog that one hasn't yet decided to trust. I went up and read it with my hands behind me.
+I thought about Linnea, who reads every page from the bottom up. She says that the line with the fewest words is the one that costs you. Ferrow wrote in a small clear hand, tore the leaf out along its fold, laid it on the top of the stile, and stepped back from it, as one steps back from a dog that one hasn't yet decided to trust. I went up and read it with my hands behind me.
 
 *The House shall be supplied with barley as the Office is able.*
 

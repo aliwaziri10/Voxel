@@ -12,7 +12,7 @@ Linnea had the rope. She hadn't got it in her hands, which were no use. She had 
 
 "He has Lowell standing in a street in his nightshirt. He has not got you. I should like to keep one of those facts as it is." She settled her weight. "Fitch, sit on me."
 
-"I couldn't possibly," said Fitch, very shocked, and sat on the rope beside her instead.
+"I couldn't possibly," said Fitch, shocked, and sat on the rope beside her instead.
 
 So I talked from there. I hung over the wall on my stomach in the thin early light, with the print of a stranger's hand under my cheek, and looked down into the Upper Street. It was a strange sight. The road that had run all the way to the Hall now ran all the way to a blank grey face and stopped. Lowell stood at the foot of it with the House Book clasped to his chest and his bare ankles showing under his gown. Ferrow stood three paces off, drawing his gloves tighter, one finger at a time. Up the hill behind him the Wardens were waking at their crossings and feeling about for their hats.
 
@@ -26,7 +26,7 @@ So I talked from there. I hung over the wall on my stomach in the thin early lig
 
 "I am sure they did. I have no quarrel with them this morning. They are children, and they have mothers, and the mothers have addresses." He let that sit. I heard Linnea's breath stop, below and behind me. "So I shall not ask for the children. I shall take the Auditor, who will come because he is that sort of boy, or I shall take whoever is on my side of the door."
 
-It was very simple. I saw how simple it was. I had only to say yes. The cold lay quiet in my stomach for once, and my hands were quite steady, and I thought that if I did it quickly, before Linnea could argue, it would be done.
+It was simple. I saw how simple it was. I had only to say yes. The cold lay quiet in my stomach for once, and my hands were quite steady, and I thought that if I did it quickly, before Linnea could argue, it would be done.
 
 "I will come," I said.
 
@@ -116,9 +116,9 @@ Sorrel had sat down beside her without being asked, which I had never seen her d
 
 "Because it cannot be argued with."
 
-The girl tried it. She got it wrong, and said four, and Sorrel told her very severely that four was oats, and she said it again. Across the long room I saw the boy with no front teeth saying it too, under his breath, into his bowl. Anselm had stopped in the doorway with his broom to hear them. He stayed there with his hands folded on the top of the handle for as long as it took them to get it right, and then he looked at me, and at the pen on the floor, and went out again without a word.
+The girl tried it. She got it wrong, and said four, and Sorrel told her severely that four was oats, and she said it again. Across the long room I saw the boy with no front teeth saying it too, under his breath, into his bowl. Anselm had stopped in the doorway with his broom to hear them. He stayed there with his hands folded on the top of the handle for as long as it took them to get it right, and then he looked at me, and at the pen on the floor, and went out again without a word.
 
-Lucan sat under the stair among the empty sacks. He had laid the pen on the floor in front of him, very straight, and then he had knocked it crooked with his finger, and then straight again.
+Lucan sat under the stair among the empty sacks. He had laid the pen on the floor in front of him, straight, and then he had knocked it crooked with his finger, and then straight again.
 
 "He has never let it out of the house," said Lucan. "Not once. He doesn't send it to people."
 

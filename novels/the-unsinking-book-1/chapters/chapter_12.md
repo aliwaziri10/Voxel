@@ -2,7 +2,7 @@
 
 "Jump," said Anselm Brannoch.
 
-I looked down. It was not far, for a fall. The landing below the third stair of the old ledge steps was about the height of two tall men, and Fitch had spent the last half hour stacking flour sacks beneath it into a bed as wide as a cart. Linnea sat on the rail beside him with her ledger on her knee. Anselm stood behind me on the stair with a rope in his hands that ran to an iron ring in the rock and from the ring to a clip on my belt. Beyond the stair's edge there was nothing at all, a warm blue drop going down into the bones of the world.
+I looked down. It wasn't far, for a fall. The landing below the third stair of the old ledge steps was about the height of two tall men, and Fitch had spent the last half hour stacking flour sacks beneath it into a bed as wide as a cart. Linnea sat on the rail beside him with her ledger on her knee. Anselm stood behind me on the stair with a rope in his hands that ran to an iron ring in the rock and from the ring to a clip on my belt. Beyond the stair's edge there was nothing at all, a warm blue drop going down into the bones of the world.
 
 "You said a pretty fall is a fall you planned," I said.
 
@@ -24,7 +24,7 @@ I climbed back up. I jumped. I named a ring, a ledge, a post, a rock. At the six
 
 "You are lying in the landing zone."
 
-"I'm part of the landing zone. I'm a premium sack." He did not move. "Can I use Bearing? To catch you?"
+"I'm part of the landing zone. I'm a premium sack." He didn't move. "Can I use Bearing? To catch you?"
 
 "No," said Linnea, from her rail, without looking up. "Gifts do not act on people. It's the first line of every textbook."
 
@@ -84,9 +84,9 @@ The cuff had ridden up with the tugging. The cord lay on my skin, dark and waxed
 
 "My mother's."
 
-He stood still for the length of one breath, and not a breath longer. "Surveyors wore them," he said. "That is all." He turned away, and bent to the iron ring, and fussed with a knot that did not need fussing. "It will catch on a rung. Roll it above the elbow."
+He stood still for the length of one breath, and not a breath longer. "Surveyors wore them," he said. "That is all." He turned away, and bent to the iron ring, and fussed with a knot that didn't need fussing. "It will catch on a rung. Roll it above the elbow."
 
-I rolled the cord up my arm to the elbow, where it could not catch anything, and I did not ask what he knew. I had the sense that I would get a lie, and I did not want it from him.
+I rolled the cord up my arm to the elbow, where it couldn't catch anything, and I didn't ask what he knew. I had the sense that I would get a lie, and I didn't want it from him.
 
 "Go," he said. "Fifth stair."
 
@@ -114,7 +114,7 @@ On the seventh try I got a hand to a rung. It tore through my palm and out of my
 
 On the eighth I hooked it.
 
-I hung by one wrist from an iron rung with my feet kicking over the whole blue mouth of the Well, and for one wonderful breath I was not falling. I was holding. "Fixed!" I shouted, to nobody, to everybody. "Rung! Rung!"
+I hung by one wrist from an iron rung with my feet kicking over the whole blue mouth of the Well, and for one wonderful breath I wasn't falling. I was holding. "Fixed!" I shouted, to nobody, to everybody. "Rung! Rung!"
 
 "I heard you," said Anselm, dryly, from above. "The whole Rim heard you. Now get your other hand on it."
 
@@ -138,19 +138,19 @@ I heard Linnea shout my name, once, high and thin. I heard Fitch say "Em" in a s
 
 "Rope!" Anselm roared. It was the first time I had ever heard him raise his voice. "Rope, boy! Take the rope!"
 
-It ran from my belt to the iron ring in the rock, and the ring did not know that I weighed nothing. It was the nearest fixed thing in the sky. I took it with both hands, wrist over wrist, and hung there like a fish on a line, and Anselm hauled.
+It ran from my belt to the iron ring in the rock, and the ring didn't know that I weighed nothing. It was the nearest fixed thing in the sky. I took it with both hands, wrist over wrist, and hung there like a fish on a line, and Anselm hauled.
 
-He hauled hand over hand, like a man bringing up a bucket from a deep well. Pulling in a boy who weighs only his belt is not hard. That was what frightened me. He was hauling me in the way you haul in a kite.
+He hauled hand over hand, like a man bringing up a bucket from a deep well. Pulling in a boy who weighs only his belt isn't hard. That was what frightened me. He was hauling me in the way you haul in a kite.
 
 The weight came back all at once. It came back as it had in the weigh-house, from the toes upward, and then the rest, and I dropped the last three strides onto the edge of the stair and landed on my knees with the iron ring ringing and Anselm's fist knotted in the back of my coat.
 
 Nobody spoke. The warm wind went on blowing out of the Well as if nothing had happened. The mender's ladder stood empty. He had gone to his dinner at noon, which was the only luck we had that day.
 
-Anselm let go of my coat. He did not say "Again." He sat down on the stair. I had never seen him sit down. He sat with his hands on his knees and looked at the rope, at the clip, at the eight stones on my belt, with the face of a man doing a sum he did not want to finish. His hands were shaking. It was not the small tremor I had seen in the shed. This was the whole hand.
+Anselm let go of my coat. He didn't say "Again." He sat down on the stair. I had never seen him sit down. He sat with his hands on his knees and looked at the rope, at the clip, at the eight stones on my belt, with the face of a man doing a sum he didn't want to finish. His hands were shaking. It wasn't the small tremor I had seen in the shed. This was the whole hand.
 
 I had seen him dry, and gruff, and amused, and once or twice nearly kind. I had never seen him afraid. It was worse than the leak.
 
-Linnea had come up the stair at a run, her ledger forgotten on the rail. She did not write. She stood with the pencil in her fist, and then the pencil snapped. Fitch came up behind her, white to the lips, and for once in his life he had no joke, not even a bad one.
+Linnea had come up the stair at a run, her ledger forgotten on the rail. She didn't write. She stood with the pencil in her fist, and then the pencil snapped. Fitch came up behind her, white to the lips, and for once in his life he had no joke, not even a bad one.
 
 "The belt held," said Linnea. Her voice shook, and she made it stop. "You weighed the belt. The belt did not rise. The air took you. In the weigh-house the draught moved you six strides. Today it moved you out over the Well."
 

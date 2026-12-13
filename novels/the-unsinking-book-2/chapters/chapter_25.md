@@ -4,7 +4,7 @@ Fitch's hand fitted the hollow, and that was the first thing that frightened me.
 
 I had thought it would be too small, or too large, and that he would have to ask the Stone for room. It took his palm as a shoe takes a foot. He laid it down in the worn dish at the top, with his fingers spread, and his thumb found the bright flat on the far lip without looking, and stayed there. The Witness turned the glass. The grey sand began to run, and the grey square of morning on the floor moved a finger's breadth toward the wall.
 
-I watched his hand in the dish, and I thought of my own palm on the flank of that Stone in the black middle of the night, and of how it had given back my own heat and a good deal more. There was nothing of that in it now. It sat there under his palm as stone sits in a quarry, and the Shale girl, who had sat beside it for a whole night, did not so much as glance at it. She watched Fitch's face. She watched it so hard that I had the feeling she was looking at it so as not to look at anything else.
+I watched his hand in the dish, and I thought of my own palm on the flank of that Stone in the black middle of the night, and of how it had given back my own heat and a good deal more. There was nothing of that in it now. It sat there under his palm as stone sits in a quarry, and the Shale girl, who had sat beside it for a whole night, didn't so much as glance at it. She watched Fitch's face. She watched it so hard that I had the feeling she was looking at it so as not to look at anything else.
 
 "The candidate holds the sack and holds his Gift against the Pressure of the Terrace until the last grain has fallen," said the Shale girl. Her voice shook on the first word and steadied on the rest. "He is allowed to use the Gift he has. He is not allowed to use the one he is asking for." She took the sack from the box under the bench, a grey canvas bag stamped with the House seal and twice the size of the one I remembered from the Loam court, and set it in his right hand. His arm dipped at the wrist and came up again. "Master Pennywhistle, your Gift?"
 
@@ -18,17 +18,17 @@ I stood against the curved wall with my arms folded and my hands under them, so 
 
 Then the Pressure came.
 
-You cannot see it. I have said so before, and it is still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who is only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
+You can't see it. I have said so before, and it's still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who is only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
 
 I felt it too, though only a little. My shoulders, already dragged down a second inch by the rock, went down a third, and I leaned my back against the wall to keep it from showing. It was the faintest edge of what he was holding, and it was enough to make my teeth hurt.
 
-"Cold," said Fitch, through his teeth. He was looking at the hollow under his hand. "It is cold, Em."
+"Cold," said Fitch, through his teeth. He was looking at the hollow under his hand. "It's cold, Em."
 
 I said nothing. It was the one thing I had been told not to do, and it was also the only thing I knew how to do. The Witness's pen paused on the page, and went on.
 
 He took the Loam. I knew the moment he did, because I had seen him take it a thousand times, in a hundred small ways, with a sack of oats or a friend's weight. It was a drawing-in, a settling of the whole big frame, as if he were taking the weight of the world's ordinary things and finding that they came to him very easily. His knees stopped bending. The sack stopped sagging. It hung, shaking, a hand above the floor, and the sand ran, and the thread of it down the glass was as thin as a hair.
 
-It was not enough.
+It wasn't enough.
 
 I saw it go. It was in his left hand, the one in the hollow. The Pressure had found the place where a man's grip gives, which is the end of a long night, and his palm began to slide. It slid a finger's breadth toward the lip, and his thumb went with it, and the Witness half rose from her stool with her pen in the air.
 
@@ -42,7 +42,7 @@ His hand stopped sliding.
 
 I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from grey to the color of milk.
 
-I had been waiting for the sourness to arrive, and it had not arrived. That was the thing I noticed, standing there with my back against the cold rock. In the spring I had stood at the rail of the Loam court and been sick with envy, and the sickness had been there before the Pressure had even come, a sour hot lump high in my chest that I had not been able to swallow. I had put my hand on my stomach more than once that morning, without meaning to, waiting for it. It was not there. I felt the whole of the Pressure on my shoulders, and the cold under the roof, and the long ache of the night in my eyes, and not a trace of the sourness anywhere. There was nothing in me but the wish that the last of the sand would hurry.
+I had been waiting for the sourness to arrive, and it hadn't arrived. That was the thing I noticed, standing there with my back against the cold rock. In the spring I had stood at the rail of the Loam court and been sick with envy, and the sickness had been there before the Pressure had even come, a sour hot lump high in my chest that I hadn't been able to swallow. I had put my hand on my stomach more than once that morning, without meaning to, waiting for it. It wasn't there. I felt the whole of the Pressure on my shoulders, and the cold under the roof, and the long ache of the night in my eyes, and not a trace of the sourness anywhere. There was nothing in me but the wish that the last of the sand would hurry.
 
 "Em," said Fitch. It was barely a breath.
 
@@ -52,7 +52,7 @@ I had been waiting for the sourness to arrive, and it had not arrived. That was 
 
 "I am not."
 
-"Good." His eyes were shut, I saw. He was not looking at the thumb any longer. He had gone somewhere past it. "Keep not saying it."
+"Good." His eyes were shut, I saw. He wasn't looking at the thumb any longer. He had gone somewhere past it. "Keep not saying it."
 
 The last grains went down in a hush so complete that I heard the Witness swallow.
 
@@ -64,7 +64,7 @@ The Pressure went out of him all at once. I saw it go. His shoulders came up, an
 
 Then he sat down on the floor, quite suddenly, with the sack in his lap, and began to laugh.
 
-It was not a good laugh. It was cracked and high and a little wet, and it went on for a long while. I crossed the court in three strides and sat down beside him and did not say a word, and he leaned against my shoulder, all of him, with his big head on my collarbone, and laughed until it turned into a different noise, and then turned back into laughing again.
+It wasn't a good laugh. It was cracked and high and a little wet, and it went on for a long while. I crossed the court in three strides and sat down beside him and didn't say a word, and he leaned against my shoulder, all of him, with his big head on my collarbone, and laughed until it turned into a different noise, and then turned back into laughing again.
 
 "I did not look at the thumb," he said.
 
@@ -78,7 +78,7 @@ It was not a good laugh. It was cracked and high and a little wet, and it went o
 
 "She will anyway."
 
-"Yes," said Fitch, and for a while he did not say anything else. Then he lifted his arm, with the old grey Loam Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I am the same Terrace as Lucan now."
+"Yes," said Fitch, and for a while he didn't say anything else. Then he lifted his arm, with the old grey Loam Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I'm the same Terrace as Lucan now."
 
 "You are."
 
@@ -86,11 +86,11 @@ It was not a good laugh. It was cracked and high and a little wet, and it went o
 
 "He mended the pin," I said.
 
-"He did. He was very good about the pin." Fitch frowned at the Band. "That was in the dark, with nobody looking. It is a different thing in the daylight, in front of the house."
+"He did. He was very good about the pin." Fitch frowned at the Band. "That was in the dark, with nobody looking. It's a different thing in the daylight, in front of the house."
 
-I did not tell him he was wrong. Nobody had ever been wrong about a Valcourt in the long room, and there was no use starting on the morning of the best thing that had ever happened to him.
+I didn't tell him he was wrong. Nobody had ever been wrong about a Valcourt in the long room, and there was no use starting on the morning of the best thing that had ever happened to him.
 
-I want to set down what I felt, because I did not expect it, and because I will not feel it the same way again. I was glad. I was entirely glad. There was no sourness anywhere in it, no price I would pay later in the night. It went through me like the sun through a window, clean and warm and a little foolish. I thought of Lucan's house in its pressed coat, and what it would say about a barrow boy in the second Terrace, and I thought that it could say it to the mountain. I had my friend's head on my shoulder and my arm round the back of him, and I could not remember a morning in my life when I had been so little sorry for myself.
+I want to set down what I felt, because I didn't expect it, and because I won't feel it the same way again. I was glad. I was entirely glad. There was no sourness anywhere in it, no price I would pay later in the night. It went through me like the sun through a window, clean and warm and a little foolish. I thought of Lucan's house in its pressed coat, and what it would say about a barrow boy in the second Terrace, and I thought that it could say it to the mountain. I had my friend's head on my shoulder and my arm round the back of him, and I couldn't remember a morning in my life when I had been so little sorry for myself.
 
 "Master Pennywhistle," said the Witness, quietly.
 
@@ -102,11 +102,11 @@ Fitch got up, and it took two tries. He wiped his palm down his shirt. He took t
 
 "Huh," said Fitch.
 
-I watched his hands. They did not tip. They bobbed, and steadied, and stood level at the end of his arms, the old cuff and the new, as even as a beam.
+I watched his hands. They didn't tip. They bobbed, and steadied, and stood level at the end of his arms, the old cuff and the new, as even as a beam.
 
 "It weighs the same," he said.
 
-I did not say anything. I did not say anything with great care. I thought of a column of Linnea's with four rows and a line ruled under it twice, and of a Slate cuff and a Loam cuff on a tin pan in a shed in the first week of autumn, and I kept my face as still as the Stone. Fitch looked at me for a moment, and then at the Bands, and then back at me, with an expression I could not read, and then he shrugged his big shoulders, the way he does at a riddle he has decided to eat later.
+I didn't say anything. I didn't say anything with great care. I thought of a column of Linnea's with four rows and a line ruled under it twice, and of a Slate cuff and a Loam cuff on a tin pan in a shed in the first week of autumn, and I kept my face as still as the Stone. Fitch looked at me for a moment, and then at the Bands, and then back at me, with an expression I couldn't read, and then he shrugged his big shoulders, the way he does at a riddle he has decided to eat later.
 
 "Well," he said. "It is a very good one."
 
@@ -120,7 +120,7 @@ She frowned.
 
 "House weight," she said.
 
-I did not move. Fitch smiled at her vaguely, with the foolish happy face of a boy who has not slept in two days and has just been given a ring.
+I didn't move. Fitch smiled at her vaguely, with the foolish happy face of a boy who hasn't slept in two days and has just been given a ring.
 
 "House weight again," said the Shale girl.
 
