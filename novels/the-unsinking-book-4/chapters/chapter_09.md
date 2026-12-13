@@ -14,13 +14,13 @@ The whole House had come out to see us off, which is to say Cindra, Fitch, Sorre
 
 "Which wall?"
 
-"Whichever one Brindle is looking at. A man who looks at walls all day should be given something to hold." She tucked the cloth round them as she would have tucked a blanket round a child. "Do not float. Do not say anything clever. Eat what you are given, and take note of the forks."
+"Whichever one Brindle is looking at. A man who looks at walls all day should be given an apple to hold." She tucked the cloth round them as she would have tucked a blanket round a child. "Do not float. Do not say anything clever. Eat what you are given, and take note of the forks."
 
 "I always take note of forks," said Linnea.
 
 "I know. It is why I trust you with him."
 
-Fitch gave Linnea a bun wrapped in a clean cloth, with a look of enormous significance, and said it was for the road. Sorrel said, flatly, "Barley is three coppers the sack," which I took to be the whole of her feelings on the subject. Across the yard, under the lamp by the gatepost, Anselm stood with his broom, and I saw him look at me, and nod once, slowly, the way a man nods who has decided something and does not intend to say what.
+Fitch gave Linnea a bun wrapped in a clean cloth, with a look of enormous significance, and said it was for the road. Sorrel said, flatly, "Barley is three coppers the sack," which I took to be the whole of her feelings on the subject. Across the yard, under the lamp by the gatepost, Anselm stood with his broom, and I saw him look at me, and nod once, slowly, the way a man nods who has made up his mind and does not intend to say what it is.
 
 We rode up through the Terraces in a closed box that smelled of leather and beeswax, with Dross on the facing seat holding his ledger on his knees. At every corner a Slate wall stood with a door lowered into it, and at every door two Wardens looked at the carriage, and at the crest on its panel, and stood aside. Nobody asked what was inside. I have never seen so clearly what a name is worth. It opens every door in a city that is shut.
 
@@ -33,6 +33,18 @@ We rode up through the Terraces in a closed box that smelled of leather and bees
 "That is irregular," said Dross.
 
 "That is a precaution," said Linnea. "Record it as one."
+
+She let the curtain fall. For a time the only sounds were the wheels and Dross turning a page.
+
+"If it is a trap," she said then, very low, so that it passed under the noise of the horses, "it is a good one, and I should like it recorded that I thought of it first."
+
+"Do you think it is a trap?"
+
+"I think a person who is lying does not mind being measured. He minded." She turned the pole in her hands. "He hated the column. He hated it for a whole evening and sat through it anyway. That is not what a liar does. That is what a person does who has made up his mind and is afraid of the price." She looked at me then, plainly, which she seldom did. "I do not say I trust him. I say that I have run out of columns, Thale, and I find it very uncomfortable. And if tonight comes to what I think it comes to, I shall not be able to rule a line for your aunt either. I want you to know that I know."
+
+"Know what?"
+
+"That you would take the whole of the Under Street on your back for her." She turned back to the window. "I am recording that I would help you lift it."
 
 The Valcourt house stood at the top of the highest Terrace, a long grey building with no windows on the side that faced the Well and a great many on the other. A boy took our coats. Another opened a door. A third, in a green coat, bowed to Dross, which no one had ever done, and led us down a hall so long and high that our footsteps came back to us from the far end like a second party following. And at the end of it, framed in the door of the dining room, in a clean white shirt with my green scarf still wound round his neck three times, stood Lucan.
 

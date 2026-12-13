@@ -26,7 +26,7 @@ Cindra looked at the key, and at him, and I saw her whole face give way and put 
 
 "Well." She settled the basket on her arm. "Open your hatch."
 
-The coal cellar had a floor of black stone slabs, and under the third of them, when Lucan had scraped the dust away with the side of his boot, was a keyhole as wide as a thumb. Anselm's key went in with a sound like a breath. The slab lifted on a stair of cold wet stone going down into the dark. A smell came up out of it, of rain on ancient mortar, and old iron, and something that has been shut away from the sun since before the House was built.
+The coal cellar had a floor of black stone slabs, and under the third of them, when Lucan had scraped the dust away with the side of his boot, was a keyhole as wide as a thumb. Anselm's key went in with a sound like a breath. The slab lifted on a stair of cold wet stone going down into the dark. A smell came up out of it, of rain on ancient mortar, and old iron, and a long-shut dark that has not seen the sun since before the House was built.
 
 "The dark count at the lower gate," said Sorrel, flatly, at my elbow. "I counted it from the roof. It begins in forty. It lasts as long as it takes to say the price of barley eighty times." She put on her boots. "I cannot count underground. I can hear nothing down there. You will have to feel it."
 
@@ -102,7 +102,7 @@ I laid my hand on the iron. One hold, as at the postern. One tired man, thin as 
 
 I let go of the cold.
 
-The key turned. The bolt went back with a noise like a knuckle cracking, and the door gave a finger's width, and stuck. The hinge-pin had rusted into its socket. Lucan said something I will not set down, and put both hands to the pin, and the Clay ran down his arms again like water, and the iron softened, and sagged, and slid. The door swung open on a night full of wind.
+The key turned. The bolt went back with a noise like a knuckle cracking, and the door gave a finger's width, and stuck. The hinge-pin had rusted into its socket. Lucan said a word I will not set down, and put both hands to the pin, and the Clay ran down his arms again like water, and the iron softened, and sagged, and slid. The door swung open on a night full of wind.
 
 We were on a ledge of rock above a ravine. Below us, black and steep, went the tanners' goat path, and above us, a little to the left, I could see the squat dark mass of the lower gate with the glow of a lantern in its arch. A man sat on a rock beside the path with his boots planted and his palms turned down on the stone. He was broad and silent. He was eating an apple.
 
@@ -116,7 +116,7 @@ Cindra went out onto the ledge with the basket on her arm. She walked up to him 
 
 Brindle looked at the apple. He looked at the wall, for a long moment, and then at the apple again. He took it. He put it in his pocket, beside the other, and bit into the one he already had.
 
-"Very interesting wall," he said, to the wall. "I shall be looking at it for some while yet. It is a very long wall. I could not say what goes past it."
+"Very interesting wall," he said, to the wall. "I shall be looking at it for a good while yet. It is a very long wall. I could not say what goes past it."
 
 "Thank you," said Cindra.
 
