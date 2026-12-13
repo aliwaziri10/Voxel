@@ -54,7 +54,7 @@ He looked at her. His whole old face worked, and then it went still. He took a l
 
 A ring of dust leapt up round his boots.
 
-It ran out across the plate, quick and small and perfectly round, as a ripple runs from a dropped pebble, and every pillar of the Crown gave one low note together. It was not the long night ringing of the afternoon. It was one note, once, like a man clearing his throat before he says a name.
+It ran out across the plate, quick and small and perfectly round, as a ripple runs from a dropped pebble, and every pillar of the Crown gave one low note together. The note was short, much shorter than the long ringing of the afternoon, and it sounded like a man clearing his throat before he says a name.
 
 Then the dust settled and the note was gone, and the ring was as quiet as a church.
 
@@ -62,7 +62,7 @@ Then the dust settled and the note was gone, and the ring was as quiet as a chur
 
 "It does," said Anselm. He was looking at his boots. He put on his hat, and took it off again, and Lucan, who had never in his life been of use to anybody that he had not been told to be of use to, stepped over without being asked and took the hat out of the old man's hands, and held it.
 
-We made our camp inside the ring, in the lee of the nearest pillar, where Ferrow's Wardens had left a chair. It was lying on its side where the young one had dropped it. Fitch set it upright and sat in it with an air of ruinous satisfaction and announced that it was the best chair he had ever sat in, which I believe to be true, since it was the only chair he had ever sat in that was built for a person of the Examiner's size.
+We made our camp inside the ring, in the lee of the nearest pillar, where Ferrow's Wardens had left a chair. It was lying on its side where the young one had dropped it. Fitch set it upright and sat in it with an air of ruinous satisfaction and announced that it was the best chair he had ever sat in, which I believe to be true, since it was the only chair he had ever sat in that was built to carry the Examiner.
 
 We built a lean-to out of the cart and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he could not bear it.
 
@@ -80,23 +80,23 @@ He frowned. He put out his tongue between his teeth, and pressed, and breathed, 
 
 He did it again. Lucan tried it on the iron tire of the cart wheel, which a Clay hand can soften with a touch, and got nothing. He tried it on a nail and got nothing, and sat down on the ground very suddenly with his mouth a little open, the way a person sits down in a room that has been rearranged.
 
-"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I will not test until I have had something to eat." She looked up. "That is why the Wardens could not Stand. It is not a trick of Ferrow's. The whole ring is dead."
+"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I will not test until I have eaten." She looked up. "That is why the Wardens could not Stand. It is a trick of the ground, and the ground is not Ferrow's. The whole ring is dead."
 
 "And the boy?" said Lucan. He did not look at me. "Thale."
 
 "I have been wondering."
 
-I had been wondering for most of an hour. I was sitting a little apart with my back to the pillar and my knees drawn up, and I had been reaching for the cold in my hands every few minutes, as you press a bruise. It was gone. It was not spent, as it had been after the long nights in the House. It was simply not there. It was like reaching for a stair in the dark and finding the floor.
+I had been wondering for most of an hour. I was sitting a little apart with my back to the pillar and my knees drawn up, and I had been reaching for the cold in my hands every few minutes, as you press a bruise. The cold was gone. After the long nights in the House it had only been spent, and I knew the feeling of spent. This was a stair that was not there, and my foot went down through the dark and found the floor.
 
 And I had been happy. For about as long as it takes to say it, I had been plain Emrys, a boy with a belt, who could not float, and could not thin a wall, and could not hurt a Slate boy by accident on a street. Then I had thought of what I would be at the bottom of the hill, and I had stopped being happy, and I had been afraid.
 
-I never was so ordinary. I had said that to myself once already, in a drain, and I had hated it. I found that I did not hate it on the hill. That was what frightened me most.
+I had never been so ordinary. I had said that to myself once already, in a drain, and I had hated it. On the hill I found that I did not hate it, and that frightened me most.
 
 "Nothing," I said.
 
 "Good," said Linnea, in a voice which meant that it was not.
 
-We ate barley. It was a thin gruel and there was a good deal of it, and Cindra took half a bowl, and complained of the salt, and I have never been so glad to hear a person complain. Anselm sat with his back to a pillar a little way off, in the place where the firelight gave out, with his hat on his knee. When I took him a bowl he took it in both hands, carefully, like something that might spill.
+We ate barley. It was a thin gruel and there was a good deal of it, and Cindra took half a bowl, and complained of the salt, and I have never been so glad to hear a person complain. Anselm sat with his back to a pillar a little way off, in the place where the firelight gave out, with his hat on his knee. When I took him a bowl he took it in both hands, carefully, like a full cup.
 
 "You said that you would tell me when you knew how," I said.
 
@@ -108,7 +108,7 @@ The wind went round to the east after dark and brought a little rain, and then t
 
 When I did, I was counting.
 
-I did not know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with something very large and very patient that was doing it too. It was not frightening. It was the opposite. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
+I did not know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with a very large, very patient hand that was doing it too. The dream was the opposite of frightening. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
 
 I opened my eyes.
 
@@ -130,7 +130,7 @@ I could not answer. I tried. My mouth would not open. I went on.
 
 I was three paces from the edge of the dark.
 
-Then something came across the plate like a thrown wall. I heard a roar, a great, cracked, enormous sound, and I had never in all my life heard Anselm Brannoch run. He hit me round the knees from behind. We went down together in a cloud of dust, and I felt the old man's whole weight across my legs, and his arms locked round my belt like iron, and he said, over and over, in a voice I did not know that he had, "No. No. Not him. Not him. No."
+Then a shape came across the plate like a thrown wall. I heard a roar, a great, cracked, enormous sound, and I had never in all my life heard Anselm Brannoch run. He hit me round the knees from behind. We went down together in a cloud of dust, and I felt the old man's whole weight across my legs, and his arms locked round my belt like iron, and he said, over and over, in a voice I did not know that he had, "No. No. Not him. Not him. No."
 
 The note faltered. It dropped, a step, and another. It went out like a lamp.
 
