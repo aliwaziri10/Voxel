@@ -30,7 +30,7 @@ There was time for the leg. I would not carry her up a hill with it hanging. I t
 
 "Then it will have to do." She breathed through her nose. "Your mother tied a better one. Do not tell her I said."
 
-I did not tell her. I put it away, with the other things that I did not know what to do with, and I took the loaf from the shelf and the two blankets that were dry and Sorrel's coat, and I rolled them into the middle of the bed, and Sorrel put the whole thing inside her shirt like a woman hiding a cat.
+I did not tell her. I put it away, with the other things that I did not know what to do with, and I took the loaf from the shelf and the two blankets that were dry and Sorrel's coat, and I rolled them into a bundle, and Sorrel put the whole thing inside her shirt like a woman hiding a cat.
 
 The bed would not go through the door, so we took the door. I knocked the pins out of the hinges with the heel of my one boot. We laid it on the floor, and Cindra rolled onto it, and said another word that I had not known she possessed. I tied her down with the rope from the well bucket. Then I knelt at the head and laid my hands on the wood, one each side of her hair, and let the weight out of her and the door together.
 
@@ -58,7 +58,17 @@ He had reached the hut. He stood by the empty doorway and looked in at the fire 
 
 It was true that I was about to come down. The door dipped. Sorrel felt it and did not look back, only leaned harder, and began in her flat voice on the price of barley, and on the third word of it the door came up again an inch.
 
-Ten paces. The nearer Warden had come round Ferrow with the poles over his shoulder, and he was young and long in the leg. He would have us at the wall. I could hear him breathing. I saw him drop to one knee and put his palm to the turf to Stand it under Sorrel's feet, and I saw her next step grow heavy and stick. I had nothing to drop on him. My hands were full of my aunt.
+"Em," said Cindra, very low, with her mouth almost against the wood. "If it comes to it, you let go of me and you run."
+
+"No."
+
+"I am not asking."
+
+"Neither am I."
+
+"You are as bad as she was," said my aunt, and shut her eyes, and I do not think that she meant it for a reproach.
+
+Ten paces. The nearer Warden had come round Ferrow with the poles over his shoulder, and he was young and long in the leg. He would have us at the wall. I could hear him breathing. I saw him drop to one knee and put his palm to the turf to Stand it under Sorrel's feet, and I saw her next step grow heavy and stick. She pulled at it with her whole small body, like a goat on a rope, and the thorn tore her sleeve. I had nothing to drop on him. My hands were full of my aunt.
 
 Cindra turned her head. The apple was in her apron pocket, the one that she had been saving. She drew it out, weighed it once in her palm, and threw it, flat and hard, with the arm that had hauled cages for twenty-five years, and it caught him on the knuckles of the hand that was on the turf.
 
@@ -74,6 +84,8 @@ Nothing happened. He laid the other one beside it. He frowned. He shut his eyes 
 
 There was ground. I was lying on it. It was short turf and grey stones, and it was cold, and I could feel it under my cheek. I could feel a thing that I had not felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels were not lifting at all.
 
+It was very quiet. I noticed that as I lay there. On the hill outside the wall the wind had been tugging at the thorn and the grass, and a bird somewhere had been complaining of the hour. Inside the ring there was none of it. The grass did not move. The air lay on my face like a hand. It was the quiet of a room in which somebody has just stopped speaking, and I had the strongest feeling, with my cheek on that cold turf, that somebody had.
+
 I got up on my knees. I looked at Cindra. She had gone quite still on the door, with her eyes shut and her face grey and wet, and when I put the back of my hand to her cheek it was hot as a stove lid.
 
 "It is only the leg," she said, without opening her eyes. "Do not fuss. I have had worse."
@@ -84,7 +96,7 @@ I got up on my knees. I looked at Cindra. She had gone quite still on the door, 
 
 Ferrow came up to the stile. He put one gloved hand on the top stone. He looked past us, up at the pillars, for a long time, and he did not lift his foot. The other Warden had come up behind him with the chair, and set it down, and he stood very straight with his hands at his sides, and I saw that he was not looking at us either. He was looking at the boy inside the ring, who was still kneeling with his palms flat on the ground and his eyes very wide.
 
-"Get up, Hobb," said Ferrow, quite gently. "You are not hurt."
+"Get up," said Ferrow, quite gently. "You are not hurt."
 
 The young Warden got up. He took one step back toward the wall, and then another, and I saw that he would not have crossed it again for a thousand coppers.
 
