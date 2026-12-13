@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `80e874b8` (2026-12-14 03:51 IST).
+Built from commit `444a718a` (2026-12-14 03:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `444a718a` 2026-12-14 03:52 IST: Create proofread-unsinking.yml
 - `80e874b8` 2026-12-14 03:51 IST: Create proofread_unsinking.py
 - `7be4415b` 2026-12-14 03:38 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
 - `1e2da34e` 2026-12-14 03:37 IST: Book 4: second-pass trims script (21 hand-judged edits)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2914421a` 2026-12-14 01:41 IST: Book 4 ch40: Three and One (the plate answered, the cord pushed up, the Speaker will not seal it; Arc One ends)
 - `73fa5723` 2026-12-14 01:40 IST: Book 4 ch39: The Fiftieth Day (birthday gifts, the thirty days, the Speaker's Office with the window on the Well, the grey books, the choice)
 - `cbbb669b` 2026-12-14 01:38 IST: Book 4 ch38: extend (Fitch, Cindra scene), fix hedge and stray line
-- `321855a6` 2026-12-13 17:57 IST: Book 4 ch38: Not as the Examiner (Ferrow's confession, the leaf from the grey book, the plan to seal the plate, Linnea reads the ink)
