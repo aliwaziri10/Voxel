@@ -44,19 +44,29 @@ But we did not stop. The line hummed like a plucked string, and every third beat
 
 I could feel that too. It came up through the hemp, through his arm, through my own palm on his chest, and it made my teeth ache. Three. A long wait, and in the wait the line drew down like a hand closing slowly on a cord. Three. Down. It was not cruel. That was the awful thing. It had no more spite in it than a tide.
 
-"Cut it," I said. "Anselm, there must be something."
+"Cut it," I said. "Anselm, there must be a way."
 
 "With what? It is a hundred nights of my splicing. I made it so that it would not part." He laughed, once, a terrible small sound. "I did that well."
 
+The wall went by. The knock came again, and the jerk, and I felt the price of the lightness I was pouring into him begin to come out of me like blood from a cut. I know what Thinning feels like when it is going wrong. It does not hurt. The world gets a little farther away, and the edges go soft, and you begin to find the idea of rising very reasonable. My hand on his chest looked a long way off, like somebody else's hand holding on to somebody else's friend.
+
+"You are going thin," said Anselm sharply. He had seen it in my face. "Em. Look at me. You are going, lad. Another minute of that and you will be up in the clouds and I shall be at the bottom, and nobody will have been helped."
+
+"I am not letting go."
+
+"I know. That is the trouble with you. You have never in your life let go of a thing that mattered."
+
+I think that he meant it for a scolding. It went into me somewhere under the ribs and stuck there, and I did not understand it yet.
+
 I tried the cold. I want it written that I tried everything. I let it out of my hands in a ring as wide as the span of my arms and laid it on the line, and it went through the hemp like light through a window. It was not a Gift. There was nothing there to thin. The line was only a line, and the thing that drew it was a long way off, farther than any ring that I had ever made.
 
-The wind had begun to feel colder. I looked up and the sill was a seed.
+The wind had begun to feel colder. I looked up and the sill was a seed. Far above it, so small that I felt it more than heard it, somebody was shouting my name, and then somebody else was shouting something that was not my name at all. I think that the second voice was Linnea's, because she was shouting a number. I never learned which.
 
 I was crying. I do not know when it started. Wind will do that, and fear. I thought of Cindra in the poor chair saying *do not.* I thought of the shed, and the chimney that Anselm built, and the long dry-handed man in a brown coat who had stood in my yard for eleven years and let me think what I thought.
 
 My free hand had come up to my arm. It had done it without me, as it does when I am afraid. It closed on the cuff and pushed it back, and my fingers found the cord.
 
-I had been reading it for days. I had got as far as the soft place, two hundred and ten fathoms, where she had stood thinking, and I had stopped there because I could not bear to go past. It was a very small thing to be afraid of. It was a place where hemp was worn.
+I had been reading it for days. I had got as far as the soft place, two hundred and ten fathoms, where she had stood thinking, and I had stopped there because I could not bear to go past. I could feel the print of her thumb in the worn hemp. It was the nearest I had been to her in eleven years, and I had been too afraid to move my hand.
 
 I went past.
 
@@ -66,7 +76,7 @@ There were three knots very close together. A gap. And then one.
 
 I held it.
 
-Three, and one. It was the knock at our door. It was what I rapped on the pipe, and what Cindra rapped back. All is well, it is I, you may open. I had thought for eleven years that it was a thing Cindra had made up, a poor woman's code for the cellar. It was not. It had never been Cindra's. It was tied in a cord that a Surveyor had kept at her belt, in the dark, where she could read it with her fingers. It was the answer. She had tied the answer.
+Three, and one. It was the knock at our door. It was what I rapped on the pipe, and what Cindra rapped back. All is well, it is I, you may open. I had thought for eleven years that it was a thing Cindra had made up, a poor woman's code for the cellar. It had never been Cindra's. It was tied in a cord that a Surveyor had kept at her belt, in the dark, where she could read it with her fingers. It was the answer. She had tied the answer.
 
 Someone had knocked three and three to her from the bottom of the Well. And she, who was the calmest person that Anselm had ever met, had knocked back with the only knock that she had, the one that meant *it is I.* Then she had gone to the plate to see who it was that had answered.
 
@@ -80,7 +90,7 @@ I said it aloud. I had not known that I was going to. It came out of me as a sto
 
 "She did not leave me. She went to see who was knocking."
 
-It is the strangest thing. I had said those words to myself in every other order. *She left me. She left me and did not say. She left me and I was five.* They had sat in my chest for eleven years like a stone in a socket, and I had walked around all that time with the weight of them, and I had thought that the weight was grief. It was not grief. It was only the stone. When I said the true thing, the socket was empty, and I felt it go out of me, and the cold came into the place where it had been.
+It is the strangest thing. I had said those words to myself in every other order. *She left me. She left me and did not say. She left me and I was five.* They had sat in my chest for eleven years like a stone in a socket, and I had walked around all that time with the weight of them, and I had thought that the weight was grief. It was only the stone. When I said the true thing, the socket was empty, and I felt it go out of me, and the cold came into the place where it had been.
 
 It was not the cold that I knew. That had been a held breath, a ring a hand wide, a cup carried carefully across a room. This was as wide as the Well. It went out of me without any effort at all, as a person's whole breath goes out in a sigh, and I knew what it was for. It was not for thinning. I had thought, all that time, that the thing I did was to make a hole in the pressure. But the pressure was a hold, and I had never been making a hole. I had been unseating it.
 
@@ -90,7 +100,7 @@ It went a very long way. It went farther than the light, along the hemp, down pa
 
 I took it out of its seat.
 
-It came free the way a tooth does, with a small, dull, cracking give. And the whole of the Well gave a kind of shiver, from the lip to the floor, so that every vine along the wall swung out at once and the old bird's nest dropped out of its crack and went by my shoulder like a leaf.
+It came free the way a tooth does, with a small, dull, cracking give. And the whole of the Well gave a long shiver, from the lip to the floor, so that every vine along the wall swung out at once and the old bird's nest dropped out of its crack and went by my shoulder like a leaf.
 
 The line went slack.
 
@@ -108,7 +118,7 @@ We rose. It was easy. It was so easy that Anselm made a noise as we went.
 
 "I know." I did not know what to say. I had always thought that I would be pleased. "I shall scratch it on a stone."
 
-The wall went by, backward now, vine and nest and crack. I held onto his collar and we went up past the dark stones as slowly as a bubble goes up a glass, with the line trailing out below us, loose and straight and not moving, down into the dark.
+The wall went by, backward now, vine and nest and crack. We passed a row of dark windows, and in one of them a clerk stood holding a cup of tea, quite motionless, with his mouth open. I lifted my hand to him. I do not know why. He did not wave back. I held onto Anselm's collar and we went up past the dark stones as slowly as a bubble goes up a glass, with the line trailing out below us, loose and straight and not moving, down into the dark.
 
 It moved.
 
