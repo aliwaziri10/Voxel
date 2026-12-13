@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e038d7ee` (2026-12-14 03:33 IST).
+Built from commit `1e2da34e` (2026-12-14 03:37 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 01:44 IST | 2026-12-14 03:30 IST | ok |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 03:35 IST | 2026-12-14 03:30 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `1e2da34e` 2026-12-14 03:37 IST: Book 4: second-pass trims script (21 hand-judged edits)
+- `e593d702` 2026-12-14 03:35 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
 - `e038d7ee` 2026-12-14 03:33 IST: Create proofread-book4.yml
 - `e7342d76` 2026-12-14 03:33 IST: Book 4: one-pass proofread script (contractions approved by Zia 2026-12-14)
 - `abc8cfb8` 2026-12-14 03:30 IST: Book 4: proofread plan and first findings (ch1-2 read); ch24 length accepted by Zia
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `321855a6` 2026-12-13 17:57 IST: Book 4 ch38: Not as the Examiner (Ferrow's confession, the leaf from the grey book, the plan to seal the plate, Linnea reads the ink)
 - `9db945ac` 2026-12-13 17:56 IST: Book 4 ch37: fix timeline line (knocked, waited eleven years) and hedge wording
 - `95410d20` 2026-12-13 17:56 IST: Book 4 ch37: Whether or Not the Office Is Able (the House comes up the stair, the terms in writing, the gate lamp relit, Linnea's third column)
-- `e241b1fe` 2026-12-13 17:54 IST: Book 4 ch36: The Window (the Speaker seen; the knock heard by all; R2: the plate opened, the pillar was bait; the Well breathes out; the doors open)
-- `25aa558d` 2026-12-13 17:53 IST: Book 4 ch35: extend (Thinning cost, the scolding that sticks, the voices above, the clerk with the tea) and drop hedge phrasing
