@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a9abfab0` (2026-12-13 07:33 IST).
+Built from commit `10c55d52` (2026-12-13 07:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 21 | 21 | 2026-12-13 07:33 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 22 | 22 | 2026-12-13 07:33 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `10c55d52` 2026-12-13 07:33 IST: Book 4 ch22: What Is Not Put In, sub-beats: the bandages
+- `cb9040b7` 2026-12-13 07:33 IST: Book 4 ch21: The Coat Stand, sub-beat: the hole in the Salt Hall
+- `7c7d14e7` 2026-12-13 07:33 IST: Book 4 ch22: What Is Not Put In
 - `a9abfab0` 2026-12-13 07:33 IST: Book 4 ch21: The Coat Stand
 - `5bcc1dc0` 2026-12-13 07:31 IST: Book 4 ch20: tense fix; LEDGER and HANDOFF through ch20
 - `95dac8c7` 2026-12-13 07:31 IST: Book 4 ch20: The Angle of the Pen, sub-beat: the kept letter
@@ -46,6 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7c8501a9` 2026-12-13 07:28 IST: Book 4 ch17: Dough
 - `e80772a3` 2026-12-13 07:27 IST: Book 4: LEDGER and HANDOFF updated through ch16, proofread stamps
 - `7e7cfd82` 2026-12-13 07:27 IST: Book 4: continuity and proofread fixes ch1,3,9-12,15,16; canon: underground Lift, long breath
-- `52a7ef85` 2026-12-13 07:23 IST: Add chapter 16, The Long Breath (2,703 words)
-- `0e2cf805` 2026-12-13 07:20 IST: Add chapter 15, The Third Rank (2,493 words)
-- `61691387` 2026-12-13 07:18 IST: Add chapter 14, Three and One (2,341 words)
