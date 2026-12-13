@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f9df04f1` (2026-12-13 09:30 IST).
+Built from commit `aa3ab890` (2026-12-13 09:30 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `aa3ab890` 2026-12-13 09:30 IST: Book 4 ch27: scan fixes, Cindra awake, Fitch asks what Basalt could do, Lucan's father, yard-lamp memory (extended)
 - `f9df04f1` 2026-12-13 09:30 IST: Book 4 ch26: scan fixes (hedge words, negative parallelism, "had never been so ordinary")
 - `1e78711d` 2026-12-13 09:29 IST: Book 4 ch28: The Line (the sounding, the three tugs, Isaura's last request, Ferrow keeps the letter of the paper)
 - `768b1e7e` 2026-12-13 09:27 IST: Book 4 ch27: What the Plate Took (Brindle at the stile; Anselm tells the thirty years; the clerk with the grey book; someone is counting)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cb9040b7` 2026-12-13 07:33 IST: Book 4 ch21: The Coat Stand, sub-beat: the hole in the Salt Hall
 - `7c7d14e7` 2026-12-13 07:33 IST: Book 4 ch22: What Is Not Put In
 - `a9abfab0` 2026-12-13 07:33 IST: Book 4 ch21: The Coat Stand
-- `5bcc1dc0` 2026-12-13 07:31 IST: Book 4 ch20: tense fix; LEDGER and HANDOFF through ch20
