@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `74d9ce16` (2026-12-13 07:29 IST).
+Built from commit `e5e86d7f` (2026-12-13 07:29 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 17 | 17 | 2026-12-13 07:29 IST | 2026-12-13 07:27 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 18 | 18 | 2026-12-13 07:29 IST | 2026-12-13 07:27 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `e5e86d7f` 2026-12-13 07:29 IST: Book 4 ch18: The Gate Swings, sub-beat: the children come in
+- `6d804dc3` 2026-12-13 07:29 IST: Book 4 ch18: The Gate Swings
 - `74d9ce16` 2026-12-13 07:29 IST: Book 4 ch17: Dough, hedge fix
 - `7c8501a9` 2026-12-13 07:28 IST: Book 4 ch17: Dough
 - `e80772a3` 2026-12-13 07:27 IST: Book 4: LEDGER and HANDOFF updated through ch16, proofread stamps
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `df34e435` 2026-12-13 06:46 IST: Book 4 ch11 sub-beat + water setup; ch12: The Cistern (roofs, Lift on Lucan, scarf tether, the child pushing the wall)
 - `fd67a346` 2026-12-13 06:44 IST: Book 4 ch11: The Order at the Gate (paper war, Fitch as Cindra, Anselm sweeps the clerk, the House walled in)
 - `b7b512ae` 2026-12-13 06:38 IST: Book 4: LEDGER and HANDOFF updated through ch10 (Act One complete)
-- `09dbb9a9` 2026-12-13 06:38 IST: Book 4 ch9 sub-beat (carriage, Linnea) and hedge fixes; ch10 hedge fixes
-- `7b393ef3` 2026-12-13 06:37 IST: Book 4 ch9 expanded and hedge-fixed; ch10: The Under Street (Act One set piece)
