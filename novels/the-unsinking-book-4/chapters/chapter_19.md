@@ -20,7 +20,7 @@ So I talked from there. I hung over the wall on my stomach in the thin early lig
 
 "Let him come round."
 
-"Round what? I see no way round. It is beautifully fitted." He laid his glove on the stone. "I told you that I should not come alone, and you will observe that I am very much alone. I told you that I should not come to ask. That part I can still manage." He tipped his face up to me. "You have had forty Wardens of the third rank out of the Speaker's service. I shall have to take something back with me. It would look so careless otherwise."
+"Round what? I see no way round. It is beautifully fitted." He laid his glove on the stone. "I told you that I should not come alone, and you will observe that I am very much alone. I told you that I should not come to ask. That part I can still manage." He tipped his face up to me. "You have had forty Wardens of the third rank out of the Speaker's service. I shall have to take a person back with me. It would look so careless otherwise."
 
 "You did not have them. They walked."
 
@@ -38,7 +38,7 @@ He had not looked up until then. He opened the Book at the ribbon, holding it ou
 
 "And yourself, Headmaster?" said Ferrow gently. "You appear to be in the street."
 
-"I do. I have been considering it." Lowell cleared his throat. "I passed beneath that lintel thirty-six years ago. There is only one hand that may remove me. I had not thought to use it on myself, but I find that I have it available." He held it up, the free one, and looked at it with some surprise. "I was holding a goose, the last time."
+"I do. I have been considering it." Lowell cleared his throat. "I passed beneath that lintel thirty-six years ago. There is only one hand that may remove me. I had not thought to use it on myself, but I find that I have it available." He held it up, the free one, and looked at it with real surprise. "I was holding a goose, the last time."
 
 "Do not," I said. "Please. Headmaster. You did not have to hold the end. I shouted to you."
 
@@ -70,7 +70,7 @@ Ferrow lingered. He came back to the foot of the wall in his shirtsleeves and st
 
 "Is Master Valcourt with you? I should be sorry to have carried this so far."
 
-Lucan came up the ladder onto the chimney leads. He stood where he could be seen, with his chin high and the scarf round it, and said nothing. Ferrow drew something long and black out of his waistcoat and held it up so that the light caught it.
+Lucan came up the ladder onto the chimney leads. He stood where he could be seen, with his chin high and the scarf round it, and said nothing. Ferrow drew a long black thing out of his waistcoat and held it up so that the light caught it.
 
 I knew it before Lucan did. No. I saw his face, and he knew it long before I had finished looking.
 
@@ -85,6 +85,38 @@ We came down. It took a long while to get me down, because I did not help, and w
 "And then," Linnea read, in a perfectly flat voice, "the bear said. That he had been a long way." She stopped. She looked at the page. "There is a note in the margin. It says, growl here."
 
 She growled. It was the worst growl that has ever been heard in Highmarch. The child considered it, and nodded, and turned the page.
+
+It was Vey who spoke first. He had his ledger open on the edge of the table, and the stamp box beside it, and he had been sitting over a clean line for a long while with the pen wet.
+
+"I do not know the form," he said. "I have a form for stores received and a form for stores spent. I have a form for breakage." He looked round at us. "I have known that man for twenty-nine years. He borrowed my good ink and never brought it back."
+
+"Put him under COSTS," I said. I meant it to be bitter.
+
+"No," said Linnea. She did not look up from the bear. "A cost is what you pay and do not get again. He is not under COSTS. Rule a new line, Vey, and write OWED."
+
+Vey ruled it. He stamped it with the older of his two stamps, the one he does not use for anything that he expects to change, and blew on it, and sat looking at it until it was dry.
+
+The girl with the plait woke while he was blowing. She came awake all at once, as I think they had all learned to, with both palms going out in front of her to find the stone, and found only the air over the table. She looked at her hands. Then she looked for me.
+
+"He said the mothers," she said. "The man in the shirt. I heard him through the floor of my sleep. He said they have addresses."
+
+I had hoped very much that she had not. I looked at Lucan, who had been the one to make her step over the line, and Lucan looked at the sacks.
+
+"He did say it," I told her. There had been enough people telling her comfortable things through a wall. "I do not know whether he will do anything. He might."
+
+She thought about it, holding the spoon. "My mother would hit him with the pan," she said at last.
+
+"Is it a large pan?"
+
+"It is very large." She considered. "He should not go to my house."
+
+Sorrel had sat down beside her without being asked, which I had never seen her do with anybody. "When you are frightened," said Sorrel, "you say the price of barley. It was three coppers."
+
+"Why?"
+
+"Because it cannot be argued with."
+
+The girl tried it. She got it wrong, and said four, and Sorrel told her very severely that four was oats, and she said it again. Across the long room I saw the boy with no front teeth saying it too, under his breath, into his bowl. Anselm had stopped in the doorway with his broom to hear them. He stayed there with his hands folded on the top of the handle for as long as it took them to get it right, and then he looked at me, and at the pen on the floor, and went out again without a word.
 
 Lucan sat under the stair among the empty sacks. He had laid the pen on the floor in front of him, very straight, and then he had knocked it crooked with his finger, and then straight again.
 
