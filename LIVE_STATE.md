@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b2e9b90a` (2026-12-13 09:35 IST).
+Built from commit `97c49f94` (2026-12-13 09:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 31 | 31 | 2026-12-13 09:35 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 31 | 31 | 2026-12-13 09:36 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `97c49f94` 2026-12-13 09:36 IST: The Unsinking Book 4: add sub-beats to chapters 30 and 31
 - `b2e9b90a` 2026-12-13 09:35 IST: The Unsinking Book 4: chapters 29 to 31
 - `70047cbe` 2026-12-13 09:31 IST: Book 4 ch28: scan fixes and timeline fixes (autumn you were three, seventeen years, Cindra awake)
 - `aa3ab890` 2026-12-13 09:30 IST: Book 4 ch27: scan fixes, Cindra awake, Fitch asks what Basalt could do, Lucan's father, yard-lamp memory (extended)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `de38f97c` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear
 - `1fb3ce70` 2026-12-13 07:34 IST: Book 4 ch22: What Is Not Put In, the pipe
 - `10c55d52` 2026-12-13 07:33 IST: Book 4 ch22: What Is Not Put In, sub-beats: the bandages
-- `cb9040b7` 2026-12-13 07:33 IST: Book 4 ch21: The Coat Stand, sub-beat: the hole in the Salt Hall
