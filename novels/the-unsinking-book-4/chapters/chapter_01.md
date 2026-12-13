@@ -1,6 +1,6 @@
 # Chapter 1: The Cord Again
 
-The clerk had waited all summer to measure me, and he was not going to be hurried now.
+The clerk had waited all summer to measure me, and he wasn't going to be hurried now.
 
 He stood in the middle of the anteroom with his bone spool in one hand and his long pale face tipped toward the ceiling, his lips moving over a count that had nothing to do with me. I stood in front of him with my arms held out like a scarecrow. Fitch leaned by the door with a bun in each hand, because he had decided that the Speaker's Office was a place where a person ought to be ready for anything. Linnea sat on the only bench with her pole across her knees and her ledger on top of the pole, and every time the clerk sighed she wrote down the time. The page was nearly full.
 
@@ -18,19 +18,19 @@ He was at the door, tall and thin and pedantic, in a Warden's grey coat that fit
 
 The clerk shut his mouth. I had watched him lose to Lowell once already, over a yard trough, and he had learned from it. He had learned to lose faster.
 
-This was my second visit to that room. The first was on the first day of summer, when Lowell put us all in our best coats and walked us up the whole length of the Upper Street, and we stood on the stair outside this very door for four hours, until a boy came out to tell us the Office was not ready. It was not ready the next day either, or on any day after. A new card came to the House every week with a new reason on it. The cord was at the mender's. The clerk had a cold. The Speaker was at the edge of the Well and could not be disturbed. Fitch kept the cards in a biscuit tin and said they would be worth something one day. Linnea said they were evidence. I said they were what you get when somebody important wants you to wait, so that they can watch what you do with the waiting.
+This was my second visit to that room. The first was on the first day of summer, when Lowell put us all in our best coats and walked us up the whole length of the Upper Street, and we stood on the stair outside this very door for four hours, until a boy came out to tell us the Office wasn't ready. It wasn't ready the next day either, or on any day after. A new card came to the House every week with a new reason on it. The cord was at the mender's. The clerk had a cold. The Speaker was at the edge of the Well and couldn't be disturbed. Fitch kept the cards in a biscuit tin and said they would be worth something one day. Linnea said they were evidence. I said they were what you get when somebody important wants you to wait, so that they can watch what you do with the waiting.
 
 What I had done with it was grow a hand's breadth, learn to hold a ring of cold exactly as wide as my own palm without letting it wander, and become so good at being bored that Cindra said I could do it for a living.
 
-The anteroom was grey and square and bare, with a bench, a door in each wall, and one tall window. The window did not look at the city.
+The anteroom was grey and square and bare, with a bench, a door in each wall, and one tall window. The window didn't look at the city.
 
-I noticed that the way you notice a missing tooth. Every window in Highmarch looks at the city. It is what windows are for. You build the wall, you cut the hole, you look at your neighbors. This one looked the other way. It looked at the Well. Sorrel had been standing in it since we arrived, with her chin on the sill and her cut-down hauler's coat hanging off her like a tent, because the window was open and open air was the only place she could hear. Past her elbows the ground simply stopped. Past the stop there was the great grey nothing, with the vines hanging down into it and the clouds lying flat above it, as they had lain every day of my life.
+I noticed that the way you notice a missing tooth. Every window in Highmarch looks at the city. It's what windows are for. You build the wall, you cut the hole, you look at your neighbors. This one looked the other way. It looked at the Well. Sorrel had been standing in it since we arrived, with her chin on the sill and her cut-down hauler's coat hanging off her like a tent, because the window was open and open air was the only place she could hear. Past her elbows the ground simply stopped. Past the stop there was the great grey nothing, with the vines hanging down into it and the clouds lying flat above it, as they had lain every day of my life.
 
 "All the windows on this floor face it," the clerk had told us when we came in, in the tone of a man who had been asked about it too often. "The Speaker likes to keep an eye on it."
 
-"It is not going anywhere," Fitch had said. Nobody laughed, and Fitch felt it keenly.
+"It isn't going anywhere," Fitch had said. Nobody laughed, and Fitch felt it keenly.
 
-"It is breathing harder than in spring," said Sorrel now, without turning round. "Longer. It holds the in-breath at the top. It never did that before the Stair."
+"It's breathing harder than in spring," said Sorrel now, without turning round. "Longer. It holds the in-breath at the top. It never did that before the Stair."
 
 "How long?" said Lowell.
 
@@ -44,19 +44,19 @@ He unbuckled the satchel. I had been dreading the cord for five months, and it w
 
 EMRYS THALE. Small square capitals. The ink had gone brown at the edges and cracked where the cord had been rolled and unrolled, and I had spent half a year hoping that somebody in the Office would lose it.
 
-"It is the old way," said the clerk. He did not like explaining it, and he got through it quickly, like medicine. "A Delver lays his wrist on the notch of his Terrace. The cord says whether his Band is true, and what it weighs against the House. It is how every Band in Highmarch was passed, once. The order says the ninth."
+"It is the old way," said the clerk. He didn't like explaining it, and he got through it quickly, like medicine. "A Delver lays his wrist on the notch of his Terrace. The cord says whether his Band is true, and what it weighs against the House. It is how every Band in Highmarch was passed, once. The order says the ninth."
 
 "There are eight Terraces," said Linnea, not looking up from her page. "I counted the notches in the spring. I counted twice."
 
 "Then it will be very quickly done," said the clerk, which was what he had said in the spring, and he seemed to like it just as well the second time.
 
-I pushed up my left sleeve. Isaura's cord stayed where it was, above the elbow, under the cloth. I held my bare wrist out over the yellow space and did not lay it down.
+I pushed up my left sleeve. Isaura's cord stayed where it was, above the elbow, under the cloth. I held my bare wrist out over the yellow space and didn't lay it down.
 
 "Flat," said Linnea. "Please do not make me write down a Float."
 
-It was the longest sentence she had spoken to me since the shaft gate that was not about business or arithmetic. I did not turn my head. If I had turned it, I might have said something, and then she would have had to write that down too.
+It was the longest sentence she had spoken to me since the shaft gate that wasn't about business or arithmetic. I didn't turn my head. If I had turned it, I might have said something, and then she would have had to write that down too.
 
-I will say what I was afraid of, since I am telling the truth. I was not afraid of the cord. I was afraid of my own hands. I had a hand's width of Thin in me like a held breath, and I had carried it all summer the way you carry a full cup across a crowded room, with my elbows tight and my eyes on the brim. Nothing in that room was a Gift, so nothing could have lapsed, but a ring of cold at the wrong moment is not a thing the Speaker's clerk would be able to forget. All I had to do was not spill it. I breathed out slowly and let the cold sink down my arm to where I could feel it sitting, small and quiet, below the wrist.
+I will say what I was afraid of, since I'm telling the truth. I wasn't afraid of the cord. I was afraid of my own hands. I had a hand's width of Thin in me like a held breath, and I had carried it all summer the way you carry a full cup across a crowded room, with my elbows tight and my eyes on the brim. Nothing in that room was a Gift, so nothing could have lapsed, but a ring of cold at the wrong moment isn't a thing the Speaker's clerk would be able to forget. All I had to do wasn't spill it. I breathed out slowly and let the cold sink down my arm to where I could feel it sitting, small and quiet, below the wrist.
 
 Then I laid my wrist on the cord, on top of my own name.
 
@@ -64,15 +64,15 @@ It was cold. That was all, for as long as it takes to say so. Then it began to w
 
 "Do not move," said the clerk. His voice had changed.
 
-I did not move. I looked down.
+I didn't move. I looked down.
 
-The brown ink of my name had a shine on it. It was not the shine of a thing that has been polished. It was the shine of a thing that is wet, as if somebody had just finished writing it and lifted the pen.
+The brown ink of my name had a shine on it. It wasn't the shine of a thing that has been polished. It was the shine of a thing that's wet, as if somebody had just finished writing it and lifted the pen.
 
 "That ink," said the clerk, very quietly, "was dry before I was born."
 
 He snatched the cord away. It came out from under my wrist with a small sticky sound, and he held it up between two clean fingers and looked at it the way a man looks at a bird that has bitten him. A little of the ink had come off on me. The word EMRYS lay across the inside of my wrist, backward and shining.
 
-"Time," said Linnea, writing. She had gone as white as her page. "Ink wet. Hand did not move. Pebble hot." She did not look up. "Fitch, stop eating."
+"Time," said Linnea, writing. She had gone as white as her page. "Ink wet. Hand did not move. Pebble hot." She didn't look up. "Fitch, stop eating."
 
 "I am not eating," said Fitch, in a small voice. "I am holding it very tightly."
 
@@ -92,7 +92,7 @@ I turned my wrist over. The ink was already drying, a thin brown stain in the cr
 
 Before anybody could ask the clerk anything else, the floor spoke.
 
-It began far below us, a long grinding rumble like a very large man clearing his throat, and then it was in the walls and the bench and the soles of my boots. Fitch's bun rolled off his palm and across the floor and nobody went after it. The stone beneath us went tight. I felt it in my feet before I understood it: the weight of me changing, the ground settling on my soles like a firm hand, as if the whole building had been told to stand still and had obeyed. I had felt that once in a sealed hall in autumn. Granite. Not one Warden. A great many of them, all at once, all over the city, Standing.
+It began far below us, a long grinding rumble like a very large man clearing his throat, and then it was in the walls and the bench and the soles of my boots. Fitch's bun rolled off his palm and across the floor and nobody went after it. The stone beneath us went tight. I felt it in my feet before I understood it: the weight of me changing, the ground settling on my soles like a firm hand, as if the whole building had been told to stand still and had obeyed. I had felt that once in a sealed hall last autumn. Granite. Not one Warden. A great many of them, all at once, all over the city, Standing.
 
 "That is the gates," said Dross. His face had gone the color of paper. "That is every gate in Highmarch. I was told it was an exercise. I was told it was for next week."
 
@@ -104,7 +104,7 @@ She had her face to the Well and her eyes shut tight. "There is no weather," she
 
 We listened. Somewhere beneath us a very big door swung across a very big floor, and a bar the size of a mast dropped into its bracket with a note I felt in my back teeth.
 
-"By order of the Speaker," said Dross. His voice shook. It was not a voice made for this. "By order of the Speaker of the Terraces, Highmarch is closed. No person goes out. No person comes in. It is for the safety of all." He swallowed, and added in the small cramped voice of a man who has learned a sentence by heart and does not believe it, "Until further notice."
+"By order of the Speaker," said Dross. His voice shook. It wasn't a voice made for this. "By order of the Speaker of the Terraces, Highmarch is closed. No person goes out. No person comes in. It is for the safety of all." He swallowed, and added in the small cramped voice of a man who has learned a sentence by heart and doesn't believe it, "Until further notice."
 
 Nobody said anything. Through the open window the Well breathed in, long and slow, and held it.
 

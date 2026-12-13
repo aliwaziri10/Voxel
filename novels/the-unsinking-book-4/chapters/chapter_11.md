@@ -16,13 +16,13 @@ She was stirring. She stood at the great kettle with her back to the door, in Ci
 
 The clerk looked at the back of the shawl. He looked at the young Warden. He looked at his own handkerchief, and I saw the thought go across his face as plainly as a cloud across a field. "It is the same cold," he said, in a voice of dawning horror. "I have had it a week. I thought it was the dust."
 
-"That is how it begins," said Fitch, in a high, muffled, ghastly falsetto, from inside the shawl, and the clerk retreated across the hall at a rate I would not have thought possible for a man in spectacles.
+"That is how it begins," said Fitch, in a high, muffled, ghastly falsetto, from inside the shawl, and the clerk retreated across the hall at a rate I wouldn't have thought possible for a man in spectacles.
 
 I watched all this from the head of the stair with Lucan beside me, and I had to put my fist in my mouth. Lucan was shaking. He had gone the color of a boiled egg, and it took me a moment to understand that he was laughing, silently, with great pain, for the first time in what I think was several years.
 
 "Do not," I whispered. "I will go up."
 
-"I know," gasped Lucan. "That is the worst of it."
+"I know," gasped Lucan. "That's the worst of it."
 
 The order had come at dawn, as he had said. There were eight of them, a grey Warden with a face like a shut shutter, six Wardens of the relief, and the clerk, and they had marched up the lane to the House gate with a paper in front of them like a battering ram. The little door in the Slate wall had opened for them and closed behind. Now they stood in the yard, in the grey light, among the washing lines and the hundred and three people who had stopped whatever they were doing to stare, and the grey Warden unrolled the paper and read it out to the cobbles in a flat carrying voice.
 
@@ -38,7 +38,7 @@ Vey stepped forward. He had come down from Stores in his best coat with his ledg
 
 "I am," said Vey. "I have been recording the House's stores for thirty-one years. May I see the paper?"
 
-The clerk, from a safe distance, held it out at arm's length. Vey did not take it. He leaned forward and read it where it hung, and his lips moved, and at the end of it he nodded slowly, like a man whose worst suspicion has been confirmed.
+The clerk, from a safe distance, held it out at arm's length. Vey didn't take it. He leaned forward and read it where it hung, and his lips moved, and at the end of it he nodded slowly, like a man whose worst suspicion has been confirmed.
 
 "It is very well drawn," he said. "I congratulate whoever drew it. May I now ask a question?"
 
@@ -52,9 +52,9 @@ The grey Warden looked at the clerk. The clerk looked at his handkerchief. "On t
 
 "That is not how a record works," said the clerk.
 
-"It is exactly how a record works," said Vey, and for the first time I saw him smile. It was a very small, very bleak smile, the smile of a man who has found the only battlefield on which he cannot be beaten.
+"It is exactly how a record works," said Vey, and for the first time I saw him smile. It was a very small, very bleak smile, the smile of a man who has found the only battlefield on which he can't be beaten.
 
-The grey Warden's face did not change, but I saw his hand tighten on the paper.
+The grey Warden's face didn't change, but I saw his hand tighten on the paper.
 
 "The headmaster," he said.
 
@@ -90,7 +90,7 @@ Whisk.
 
 Whisk, whisk. The clerk took a long step back. Anselm took one forward. It was a very slow dance, and a very silent one, and it went on across the whole width of the yard, until the clerk's heel struck the base of the pump and he sat down in the trough.
 
-A hundred and three people drew breath. I do not think I have ever heard such a silence. Then, somewhere at the back, a clerk from the Hall who had been asleep on our stair for three days began to clap. It was one pair of hands. Then it was ten. Then it was the whole yard, and the goats, and the children, and I saw Dross standing by the well with his ledger open and his pencil raised, and the look on his face was the look of a man who has been given a number he could not have invented.
+A hundred and three people drew breath. I don't think I have ever heard such a silence. Then, somewhere at the back, a clerk from the Hall who had been asleep on our stair for three days began to clap. It was one pair of hands. Then it was ten. Then it was the whole yard, and the goats, and the children, and I saw Dross standing by the well with his ledger open and his pencil raised, and the look on his face was the look of a man who has been given a number he couldn't have invented.
 
 "That is," said Dross, softly, "a great many."
 
@@ -100,17 +100,17 @@ The grey Warden rolled up the paper. He did it very slowly, and very carefully, 
 
 He went. The Wardens went after him. The clerk, dripping, went last, with a handkerchief to his nose and a very long look at the kitchen door. The little door in the Slate wall opened to let them out, and closed behind, and I heard its latch drop.
 
-When it had dropped Vey sat down on the edge of the pump trough, rather suddenly, with the ledger on his knees. His fingers were shaking so that the pen would not stay in them.
+When it had dropped Vey sat down on the edge of the pump trough, rather suddenly, with the ledger on his knees. His fingers were shaking so that the pen wouldn't stay in them.
 
 "I have never in my life," he said, "written down a thing I could not prove."
 
 "You have not," said Linnea. She knelt on her good knee beside him and turned the ledger to the day's page. "Nobody departed. That is true. Nobody has departed through any door the Office knows of."
 
-Vey looked at her for a long moment. Then, very slowly, in his best hand, he wrote: *Cindra Thale, hauler. Present in the kitchen at dawn on the tenth, witnessed by the Warden.* He blotted it. "It is a different thing," he said, "to record a lie and to record a witness. I have only done the second. I find that I can bear it."
+Vey looked at her for a long moment. Then, very slowly, in his best hand, he wrote: *Cindra Thale, hauler. Present in the kitchen at dawn on the tenth, witnessed by the Warden.* He blotted it. "It's a different thing," he said, "to record a lie and to record a witness. I have only done the second. I find that I can bear it."
 
 The young Warden had sat down on the other end of the trough, beside the puddle where the clerk had been, with his half-peeled onion in his lap. He was staring at nothing. "I lied to the Office," he said, to nobody. "It was quite easy. I did not know it would be so easy."
 
-"Record it as a cost," said Linnea, gently, and I do not think she meant it unkindly.
+"Record it as a cost," said Linnea, gently, and I don't think she meant it unkindly.
 
 "We have won," said Fitch, from the kitchen door, in his own voice, with the shawl in his hand. "I would like that on the record. I was very convincing."
 
@@ -126,11 +126,11 @@ The House was shut. There was no way in and no way out.
 
 "Irregular," said Dross. He had come up behind us with his ledger. He stared at the wall, and at the gate, and at the young Warden beside him, who was staring in the same way and holding a half-peeled onion, and I saw him do the sum. "That is irregular. I am on the wrong side of it." He lowered the ledger. "I have been counted in."
 
-"That is five," said Fitch, kindly. "Four of us, and you."
+"That's five," said Fitch, kindly. "Four of us, and you."
 
 "I shall have to write that I was detained," said Dross. He thought about it. "I shall have to write that I was detained by my own wall."
 
-"There is the water," said Linnea. She had not looked up. She was ruling a line across a clean page, and her voice was perfectly level. "The pump is fed by a lead pipe from the Terraces. It runs under the lane. It runs, therefore, under the wall, and a wall that has feet has weight, and a pipe under a weight is a pipe that will crack." She wrote a figure and underlined it. "We have barley for nine days. We have water for as long as the cistern in the wash house holds, which Vey puts at two."
+"There is the water," said Linnea. She hadn't looked up. She was ruling a line across a clean page, and her voice was perfectly level. "The pump is fed by a lead pipe from the Terraces. It runs under the lane. It runs, therefore, under the wall, and a wall that has feet has weight, and a pipe under a weight is a pipe that will crack." She wrote a figure and underlined it. "We have barley for nine days. We have water for as long as the cistern in the wash house holds, which Vey puts at two."
 
 Nobody said anything. In the yard behind us a goat began to drink noisily from the trough.
 

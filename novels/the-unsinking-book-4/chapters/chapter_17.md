@@ -1,10 +1,10 @@
 # Chapter 17: Dough
 
-"Push," said Linnea, and a hundred and three people did not.
+"Push," said Linnea, and a hundred and three people didn't.
 
 They stood in three rows in the long room with their sleeves rolled, facing the kitchen table, on which lay the largest lump of bread dough that has ever been made in Highmarch under a roof. Fitch had been up since the middle of the night with it. It came to his hip. He stood beside it with flour in his eyebrows and one hand laid on its side, and he looked at the front row with the deepest suspicion.
 
-"She said push," said Fitch. "She did not say attack."
+"She said push," said Fitch. "She didn't say attack."
 
 "I said push. I will say it again when you have all washed." Linnea sat at the end of the table with her hands in her lap, wrapped to the wrists in strips of Cindra's second tablecloth, so that they looked like two parcels waiting for the carrier. "Front row. Flat palms. Together, on my word, and you stop when I tell you to stop. Push."
 
@@ -18,7 +18,7 @@ With the second row behind them it went a hand's width. With the third it went o
 
 "Three rows," said Linnea. "Thale, write it. Three rows, one hand, ten counts."
 
-I wrote it. I had been writing for her since first light, because she could not close her fingers, and it was the worst work I have ever been given. It was not that the words were hard. It was her book. Nobody else had ever put a mark in it that she had not stood over, and she stood over every one of mine, and breathed.
+I wrote it. I had been writing for her since first light, because she couldn't close her fingers, and it was the worst work I have ever been given. It wasn't that the words were hard. It was her book. Nobody else had ever put a mark in it that she hadn't stood over, and she stood over every one of mine, and breathed.
 
 "Your threes look like ears," she said.
 
@@ -36,7 +36,7 @@ The plan was hers, and she had made it in the night, lying on her back with her 
 
 Lowell looked at the dough in Fitch's arms. He could count as well as anybody. "At a hand in ten counts," he said slowly, "that is a long breath indeed."
 
-"At a hand in ten counts it cannot be done at all." Linnea did not soften it. "It is on the right. But dough is not Slate in a breath. Thale saw a thumb deep from a child who was asleep. If a sleeping child can go a thumb, a hundred and three who are awake may go a great deal. I do not know how much. I will not know until it is too late to learn anything from it."
+"At a hand in ten counts it cannot be done at all." Linnea didn't soften it. "It is on the right. But dough is not Slate in a breath. Thale saw a thumb deep from a child who was asleep. If a sleeping child can go a thumb, a hundred and three who are awake may go a great deal. I do not know how much. I will not know until it is too late to learn anything from it."
 
 "And if the children push against us?" said Vey.
 
@@ -54,7 +54,7 @@ Lucan found me in the passage before noon. He had dough in his hair and the gree
 
 "You want to bribe forty children with soup."
 
-"I want them to know that there is somebody on this side of the wall who is real," said Lucan. "They have been told about a fever. It is very hard to be afraid of a fever that has sent you supper."
+"I want them to know that there's somebody on this side of the wall who is real," said Lucan. "They have been told about a fever. It's very hard to be afraid of a fever that has sent you supper."
 
 Cindra would have thought of it before either of us. I looked at the great kettle. It was a third full. I looked at the gate, and at the top of the wall behind it, which stood as high as the second windows of the House.
 
@@ -62,17 +62,17 @@ Cindra would have thought of it before either of us. I looked at the great kettl
 
 "More," said Fitch, from the kitchen door. He was eating a piece of the experiment. "I have been weighed against it. It was a very hurtful afternoon."
 
-We went to the gatehouse when the shift changed. Sorrel had the roof, with her handkerchief. Linnea could not hold her pole, so she had had it lashed along her forearm with bandage, and she stood at the foot of the ladder like a knight in a very poor year. Fitch carried the kettle up the stair on a yoke. It took him a long time, and he said several things about the stair.
+We went to the gatehouse when the shift changed. Sorrel had the roof, with her handkerchief. Linnea couldn't hold her pole, so she had had it lashed along her forearm with bandage, and she stood at the foot of the ladder like a knight in a very poor year. Fitch carried the kettle up the stair on a yoke. It took him a long time, and he said several things about the stair.
 
-I had not lifted anything heavy since the roofs. I laid both hands on the iron belly of the kettle and let the weight go out of it, a little and then a little more, and felt it go out of me at the same rate, so that as the kettle grew light my heels grew light with it. It is the oldest thing I can do. It is also the dearest. By the time the yoke slid off Fitch's shoulder of its own accord my boots were two fingers clear of the boards.
+I hadn't lifted anything heavy since the roofs. I laid both hands on the iron belly of the kettle and let the weight go out of it, a little and then a little more, and felt it go out of me at the same rate, so that as the kettle grew light my heels grew light with it. It's the oldest thing I can do. It's also the dearest. By the time the yoke slid off Fitch's shoulder of its own accord my boots were two fingers clear of the boards.
 
 "Rope," said Fitch, and had it round my ankle before I could ask. He had become very quick.
 
-The plan was to stand at the window, swing the kettle out on the rope's other end, and let it down on the far side among the children while the grey Warden was at the other corner. It was a good plan, and it lasted as long as it took the kettle to leave the window. A thing that weighs next to nothing does not swing. It wanders. It went out over the wall in a slow dreamy way, turning, with its lid chattering, and a little gust came round the gatehouse and took it sideways toward the lane, where the Warden's lamp post stood.
+The plan was to stand at the window, swing the kettle out on the rope's other end, and let it down on the far side among the children while the grey Warden was at the other corner. It was a good plan, and it lasted as long as it took the kettle to leave the window. A thing that weighs next to nothing doesn't swing. It wanders. It went out over the wall in a slow dreamy way, turning, with its lid chattering, and a little gust came round the gatehouse and took it sideways toward the lane, where the Warden's lamp post stood.
 
 "He is turning," said Sorrel from above, in her flat voice. "Barley. He is turning now."
 
-I could not pull it back. There is no pulling a kite that wants to go. I did the only other thing there was to do, which was to give it a little of its weight again, and it dropped at once, like a stone, and I gave too much, and saw it plunging at the cobbles with a hundred bowls of soup in it, and took the weight off again so fast that my ears sang and my own head struck the lintel.
+I couldn't pull it back. There's no pulling a kite that wants to go. I did the only other thing there was to do, which was to give it a little of its weight again, and it dropped at once, like a stone, and I gave too much, and saw it plunging at the cobbles with a hundred bowls of soup in it, and took the weight off again so fast that my ears sang and my own head struck the lintel.
 
 The kettle stopped a hand above the lane. It hung there, steaming gently, and then it settled without a sound behind the backs of the kneeling row, directly between the girl with the loose plait and a small boy with no front teeth.
 
@@ -90,7 +90,7 @@ The Warden stopped. He looked up. "Who is that?"
 
 "I cannot go inside, sir. I am inside. It is the difficulty."
 
-It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She did not drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before, with water, perhaps. Children who are not allowed to eat grow very clever at it.
+It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She didn't drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before, with water, perhaps. Children who aren't allowed to eat grow very clever at it.
 
 The kettle came back empty. I brought it up light and fast, and Fitch took it over the sill, and somebody had scratched a mark in the soot on its side with a fingernail. It was a small round bowl with a line over it.
 
@@ -112,7 +112,7 @@ A long pause. "No."
 
 I wanted very much to say yes. Lucan looked at me, and I saw that he wanted me to say it, too.
 
-"I do not know," I said. "I cannot promise that. They may be angry with you. I can only promise that nothing will fall."
+"I don't know," I said. "I can't promise that. They may be angry with you. I can only promise that nothing will fall."
 
 She was quiet for so long that I thought the wall had woken. "Nobody has said that they did not know," she said at last. "Not once, since we came." She breathed. "I will tell the ones near me. Not the boy by the lamp. He tells."
 
@@ -126,9 +126,9 @@ We did it all on the floor of the long room that night, without the dough. Linne
 
 "It is what was happening."
 
-She did not answer. She put one wrapped hand on the page, clumsily, as one lays a mitten on a table, and left it there. "Your threes are still ears," she said, and her voice was not steady, and I looked very hard at the lamp.
+She didn't answer. She put one wrapped hand on the page, clumsily, as one lays a mitten on a table, and left it there. "Your threes are still ears," she said, and her voice wasn't steady, and I looked very hard at the lamp.
 
-That was when Sorrel came in from the yard. She did not run. She walked, and she walked badly, holding on to the backs of the chairs, and her face was as grey as the Slate.
+That was when Sorrel came in from the yard. She didn't run. She walked, and she walked badly, holding on to the backs of the chairs, and her face was as grey as the Slate.
 
 "I counted it wrong," she said.
 

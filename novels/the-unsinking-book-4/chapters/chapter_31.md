@@ -2,7 +2,7 @@
 
 "Get up," said Linnea, and poked me in the ribs with the iron foot of her pole.
 
-It was barely light. I had not slept and I had not moved, and there was dew on my eyelashes. Anselm's hat lay on my chest.
+It was barely light. I hadn't slept and I hadn't moved, and there was dew on my eyelashes. Anselm's hat lay on my chest.
 
 "Leave me."
 
@@ -32,7 +32,7 @@ I looked at her.
 
 "Who else?"
 
-The girl with the plait had been asleep against Fitch's side like a pup. She sat up with the print of his button on her cheek. When Linnea put it to her she did not understand what was wanted, and then she did, and she went very still.
+The girl with the plait had been asleep against Fitch's side like a pup. She sat up with the print of his button on her cheek. When Linnea put it to her she didn't understand what was wanted, and then she did, and she went very still.
 
 "I was at the wall before the light," she said slowly. "We all go. To push." She picked at a thorn in her plait. "There were carts with covers. The man in grey told Obbe to shut it." She stopped with her hand over her mouth. "I am not to say his name."
 
@@ -40,9 +40,9 @@ The girl with the plait had been asleep against Fitch's side like a pup. She sat
 
 "No. He asked if he could wait till the carts were through." The child frowned at the memory. "The grey man said that the Office was not able to wait."
 
-I wrote it. My writing went downhill off the line, and I did not care, because my heart had begun to beat again in a manner that I had not expected.
+I wrote it. My writing went downhill off the line, and I didn't care, because my heart had begun to beat again in a manner that I hadn't expected.
 
-There was Lucan, who had seen the carts loaded at dusk with a Warden sitting on each. There was Sorrel, who had heard Dross. There was the girl, who had heard the order. Linnea had me set each one down on its own, with what the person saw and what the person did not see, and she would not let me join them up.
+There was Lucan, who had seen the carts loaded at dusk with a Warden sitting on each. There was Sorrel, who had heard Dross. There was the girl, who had heard the order. Linnea had me set each one down on its own, with what the person saw and what the person didn't see, and she wouldn't let me join them up.
 
 "If you join them it is a story," she said. "He is very good at stories. He has a chair for them."
 
@@ -50,13 +50,13 @@ There was Lucan, who had seen the carts loaded at dusk with a Warden sitting on 
 
 "Then it is three pieces of a thing that he cannot make any other shape."
 
-"It is a fine page," said Lucan, reading it upside down. "What is it for? There is no court. The Speaker is the court. My father sits under her, and he would read this and finish a letter about it."
+"It's a fine page," said Lucan, reading it upside down. "What is it for? There's no court. The Speaker is the court. My father sits under her, and he would read this and finish a letter about it."
 
 "It is not for a court." Linnea looked at the lantern by the stile, pale now in the daylight. "Thale. What did he say that he was proud of?"
 
-*I have never in my life broken a signed word.* He had said it when he signed. He had said it again with his hands spread, while he told me there was no door. It had not been a lie either time. That was the whole pleasure of it to him. He had cheated me and kept his word in one stroke, and he had wanted me to admire the stroke.
+*I have never in my life broken a signed word.* He had said it when he signed. He had said it again with his hands spread, while he told me there was no door. It hadn't been a lie either time. That was the whole pleasure of it to him. He had cheated me and kept his word in one stroke, and he had wanted me to admire the stroke.
 
-"He will not care what the Office thinks," I said. I was working it out as I went. "He will care whether he did it."
+"He won't care what the Office thinks," I said. I was working it out as I went. "He will care whether he did it."
 
 "Yes."
 
@@ -66,7 +66,7 @@ There was Lucan, who had seen the carts loaded at dusk with a Warden sitting on 
 
 It was some time before she spoke again. "I have a column for him as well. The old man. It says that he went of his own will and was not taken. It says that he did not want to. I wrote both." Her chin trembled and she held it still. "I have never before written a thing that somebody asked me to put in his head."
 
-Cindra's fever had broken in the night. She lay on her door looking thin and cross, and when I brought the page to show her she would not look at it.
+Cindra's fever had broken in the night. She lay on her door looking thin and cross, and when I brought the page to show her she wouldn't look at it.
 
 "Paper," she said. "You have had one paper off that man."
 
@@ -74,7 +74,7 @@ Cindra's fever had broken in the night. She lay on her door looking thin and cro
 
 "Hm." She studied my face instead, for much longer than a page takes. "You lay out there all night wanting it to have you."
 
-I could not answer.
+I couldn't answer.
 
 "I have seen it. I had one in my house who sat up with that look before a storm." Her hand found my belt and took a hard hold of it. "You do not go looking for a thing to lie down under, Emrys Thale. You may be beaten. I have been beaten by a chair. You do not volunteer."
 
@@ -86,11 +86,11 @@ I could not answer.
 
 "Good. Now take your filthy paper and go and frighten that man with it."
 
-Linnea said that I should not frighten anybody until I had practiced. She wanted someone to be Ferrow. Fitch offered and was refused, on the ground that he could not be unpleasant. In the end Sorrel did it. She had no gloves, so she drew a pair of Cindra's thick stockings up to her elbows, sat on a stone with her knees together, and smiled.
+Linnea said that I shouldn't frighten anybody until I had practiced. She wanted someone to be Ferrow. Fitch offered and was refused, on the ground that he couldn't be unpleasant. In the end Sorrel did it. She had no gloves, so she drew a pair of Cindra's thick stockings up to her elbows, sat on a stone with her knees together, and smiled.
 
 It was a dreadful smile. She had studied it.
 
-"Master Thale," said Sorrel, without any rise or fall. "How well you look. I have brought you a chair, and there is no chair."
+"Master Thale," said Sorrel, without any rise or fall. "How well you look. I have brought you a chair, and there's no chair."
 
 "I have a question about the paper."
 
@@ -106,7 +106,7 @@ It was a dreadful smile. She had studied it.
 
 We did it five times. By the fifth I could ask a question and stand with my teeth together while a girl in stockings looked at me and said nothing whatever, and it was much harder than jumping off a roof.
 
-Ferrow came at noon. He had shaved. He had no chair this time, for he did not expect to need one before my birthday, but he had Dross, and Dross looked as though he had been up all night on a barrel.
+Ferrow came at noon. He had shaved. He had no chair this time, for he didn't expect to need one before my birthday, but he had Dross, and Dross looked as though he had been up all night on a barrel.
 
 "You have had a sad evening," said Ferrow. "I will not intrude on it. Brannoch arrived safely. He is in a dry room. He asked for a broom."
 
@@ -126,7 +126,7 @@ It nearly undid me. I think that it was meant to. I held the ledger against my c
 
 I laid the page on the top of the stile, weighed the corners with two apple cores, and stepped back from it, as one steps back from a dog. He noticed. He very nearly smiled.
 
-Then he read. He read from the top, as most people do, pleasantly, with his hands behind him. I watched him come to the girl. His eyes did not stop. He came to Lucan. He came to the words about the Slate hand asking to wait, and there he stayed, and did not go on for a long time.
+Then he read. He read from the top, as most people do, pleasantly, with his hands behind him. I watched him come to the girl. His eyes didn't stop. He came to Lucan. He came to the words about the Slate hand asking to wait, and there he stayed, and didn't go on for a long time.
 
 "A child," said Ferrow. "A child who ran away from her post, and the son of a house that is under question." He looked up kindly. "You see how it will be received."
 
@@ -144,13 +144,13 @@ I shut my mouth. The wind went by. A lantern chimney ticked as it cooled. I had 
 
 "Did they forbid it before you signed, or after?"
 
-He did not answer.
+He didn't answer.
 
 "Because if it was before, you wrote it knowing. And if it was after, you might have told me that you could not keep it. You said the door had stuck."
 
 "Warden," said Ferrow, without turning his head. "Was there a door at first light?"
 
-I do not know why he asked. Perhaps he was certain of the answer. Dross had served him for years, and counted what he was told to count, and lost his place whenever it was convenient. Dross stood with the ledger under his bad arm. His lips moved. I saw him try for one, and get it, and stick.
+I don't know why he asked. Perhaps he was certain of the answer. Dross had served him for years, and counted what he was told to count, and lost his place whenever it was convenient. Dross stood with the ledger under his bad arm. His lips moved. I saw him try for one, and get it, and stick.
 
 "There was," said Dross.
 
@@ -166,7 +166,7 @@ Nobody knew what to do with the widow. I have thought about her since. I think t
 
 At length he took out the grey book, found the stub of the torn leaf, and looked at it. He drew off his gloves, both of them, which I had never seen him do. His hands were small and pink and ordinary. He wrote a line, tore it out, and set it on the stile beside mine.
 
-*I did not keep it. H. Ferrow.*
+*I didn't keep it. H. Ferrow.*
 
 "You are released," he said. "You may sleep where you please. You owe the Office nothing for your birthday or any other day." His voice was as soft as ever. "I should like it to be understood that I do not forgive you for this, Master Thale."
 

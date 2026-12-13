@@ -6,11 +6,11 @@ We all saw it. It came up the goat path very slowly, swinging a little, in the h
 
 "I am to ask whether anyone is hurt," said Brindle.
 
-Nobody answered. Fitch had picked up the poker. Lucan was holding the lid of the kettle in front of him, and I do not know what he thought it would do.
+Nobody answered. Fitch had picked up the poker. Lucan was holding the lid of the kettle in front of him, and I don't know what he thought it would do.
 
 "Nobody is hurt," I said.
 
-"I am to say that I asked." He bit the apple. He chewed it for a while, looking at the plate, at the dust that lay as flat now as flour on a table, and at the six of us standing in a ring round the old man with our faces white. I do not think he missed a single one of us. "I am also to say that the Examiner will come up at first light. He heard it begin. He was awake." He chewed again. "He is always awake."
+"I am to say that I asked." He bit the apple. He chewed it for a while, looking at the plate, at the dust that lay as flat now as flour on a table, and at the six of us standing in a ring round the old man with our faces white. I don't think he missed a single one of us. "I am also to say that the Examiner will come up at first light. He heard it begin. He was awake." He chewed again. "He is always awake."
 
 "Thank you, Warden," said Linnea.
 
@@ -18,7 +18,7 @@ Nobody answered. Fitch had picked up the poker. Lucan was holding the lid of the
 
 Then he went down. We watched the little yellow light go away along the hill until it was a bead among the other beads, and we sat down round the fire again, close, closer than we had been, and nobody mentioned how fast Fitch had put the poker down.
 
-Anselm waited until the last of us was settled. He had put his hat on the ground beside him, and he sat looking at the flames, and the only sign that anything was the matter was that his hands would not lie still on his knees. When he spoke it was in his flat, dry, yard voice, the one that tells you which end of the broom to hold.
+Anselm waited until the last of us was settled. He had put his hat on the ground beside him, and he sat looking at the flames, and the only sign that anything was the matter was that his hands wouldn't lie still on his knees. When he spoke it was in his flat, dry, yard voice, the one that tells you which end of the broom to hold.
 
 "Thirty years ago," said Anselm, "the Office kept a watch at the Crown."
 
@@ -30,7 +30,7 @@ Anselm waited until the last of us was settled. He had put his hat on the ground
 
 "I was forty. I did not ask." His mouth moved. "I thought it was an honor. It was a long cold night and a free supper afterwards."
 
-I watched Linnea's pencil. She was writing small and fast. Her bandaged fingers did not look as if they could hold it, and she held it.
+I watched Linnea's pencil. She was writing small and fast. Her bandaged fingers didn't look as if they could hold it, and she held it.
 
 "There was a captain of the watch," said Anselm. "A Granite man, a good one, dead now. There was a stile, as there is today, and at the stile there was a clerk of the Office. They always sent a clerk. She had a grey book. She stood at the wall the whole night, and she wrote down the time of everything that happened, and when I came off that plate at dawn on a blanket, she wrote down the time of that as well."
 
@@ -58,7 +58,7 @@ I looked at the fire. I thought of the voice behind the door, dry and patient, a
 
 "Thirty years," said my aunt. "I could have told you the plate was a bad lot, if you had asked me. Go on."
 
-He went on. He did not look at her, and I saw his shoulders drop by the width of a finger, the way a man's do when somebody takes the other end of a heavy beam.
+He went on. He didn't look at her, and I saw his shoulders drop by the width of a finger, the way a man's do when somebody takes the other end of a heavy beam.
 
 "At midnight the plate began to sing," said Anselm. "The same as tonight. It was nothing new. The watch had heard it every year. The captain said that the first Delver to reach it was to go to the ring in the middle and lay a hand upon it, and read it. That was the custom. Nobody could tell me what reading meant. I think that nobody ever had, and it had been done for so long that the doing was all that was left." He rubbed his face. "I was Basalt. I was the strongest on the ridge. I said I would go."
 
@@ -78,7 +78,7 @@ Fitch nodded slowly, as though that were the most reasonable thing that anybody 
 
 "You did, child." He nodded without looking at her. "And then I heard it counting."
 
-Nobody asked what it counted. I do not think we could have. It had counted for me.
+Nobody asked what it counted. I don't think we could have. It had counted for me.
 
 "Threes," said Anselm. "Three, and a long rest. Three, and a long rest. Very low, and a very long way down. It was not a sound. I felt it in my knees on the stone. Like people tapping with the heel of a hand on a very large drum, and each of them was waiting for the next to answer." He shut his eyes. "I counted with it. I did not mean to. I only meant to listen. After a while I found that I could not stop counting, and after that I found that I did not want to, and after that there was nothing in the world but the count, and I was lying on the ring with my cheek on the iron."
 
@@ -96,7 +96,7 @@ I understood then why a man who had once been a Basalt Delver, and a good one, h
 
 "Ended. The next year. By order of the Office, which sent a notice round to the Terraces to say that the custom had no further use. A chain was hung across the ridge road, and a board was nailed up that nobody read." He looked at the fire. "It was her order. I know that because I saw it signed. I was told never to speak of the plate to anyone, and I was told it kindly, by a person who did not raise her voice."
 
-"My father must have known," said Lucan. He had not spoken for a long time. "He told me to say that the line had been asked about. He knew what that meant. He has known for eleven years, and he sent his son to say it in the last hour."
+"My father must have known," said Lucan. He hadn't spoken for a long time. "He told me to say that the line had been asked about. He knew what that meant. He has known for eleven years, and he sent his son to say it in the last hour."
 
 "Your father," said Anselm, "is a man who finishes every letter and posts none."
 
@@ -126,21 +126,21 @@ It was a long while before any of us spoke. Fitch blew his nose on the corner of
 
 "Once," said Anselm. "To me."
 
-"Then it is not the Gift it wants," said Linnea. She did not say it to anybody. She said it to her page, in a small, hard voice, with her pencil held over the paper. "It did not want yours. You said that you had it, and it took it. It did not want his, because he had none. That means the Gift is a thing that it takes in passing, as a man takes his hat off in a doorway." She looked up. "It wants whoever walks. It wants a person who will walk to the middle."
+"Then it is not the Gift it wants," said Linnea. She didn't say it to anybody. She said it to her page, in a small, hard voice, with her pencil held over the paper. "It did not want yours. You said that you had it, and it took it. It did not want his, because he had none. That means the Gift is a thing that it takes in passing, as a man takes his hat off in a doorway." She looked up. "It wants whoever walks. It wants a person who will walk to the middle."
 
 "Yes," said Anselm.
 
 "You said it did that to you. You said it does it to Emrys. Why?"
 
-He did not answer at once. He looked at his hands. Behind him Cindra said nothing at all, which was the loudest thing that she had done that night.
+He didn't answer at once. He looked at his hands. Behind him Cindra said nothing at all, which was the loudest thing that she had done that night.
 
-"You told me you held the cord," I said. "You told me the person you told it to went. You have told us what the plate did to you, and I am grateful. But that is not what I asked you for, is it? You have not told us what you said to her."
+"You told me you held the cord," I said. "You told me the person you told it to went. You have told us what the plate did to you, and I'm grateful. But that isn't what I asked you for, is it? You haven't told us what you said to her."
 
 "No."
 
 "What did you tell her, Anselm?"
 
-He sat for so long that I thought he would not speak. A coal fell. A log shifted. Out beyond the stile, at the foot of the hill, a lantern went out, and another.
+He sat for so long that I thought he wouldn't speak. A coal fell. A log shifted. Out beyond the stile, at the foot of the hill, a lantern went out, and another.
 
 "I told her that it counts in threes," said Anselm.
 

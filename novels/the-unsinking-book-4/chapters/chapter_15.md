@@ -12,11 +12,11 @@ Vey measured the trough at first light with a ruler, wrote the answer in his led
 
 It was the thirteenth morning, and the yard looked like a village after a flood. The washing lines hung bare. The pump stood silent, and a hundred and three people were gathered round a stone trough as if it might speak. The two goats had been entered in Dross's ledger as dependents. He had asked Lowell whether the Founders' Book said anything about goats, and Lowell had turned the pages for a long time and said that the Book was silent on goats, and Dross had said that silence was no excuse, and had written them down under persons of uncertain standing. One of them was now eating the back cover of the House Book. Nobody had the heart to say so.
 
-I stood by the gate with Linnea. She had a bread knife in one hand and her ledger under her arm, and she was not looking at the trough at all. She was looking at the great oak doors of the gate, and the iron bar that lay across them in its brackets, and the grey stone that had come through the split planks at the foot of the left-hand door, a hand above the flags, like the nose of a patient animal pushed through a fence.
+I stood by the gate with Linnea. She had a bread knife in one hand and her ledger under her arm, and she wasn't looking at the trough at all. She was looking at the great oak doors of the gate, and the iron bar that lay across them in its brackets, and the grey stone that had come through the split planks at the foot of the left-hand door, a hand above the flags, like the nose of a patient animal pushed through a fence.
 
 "Look at the bar," she said.
 
-I looked. It was a bar of black iron as thick as my wrist, and it should have been straight. It bowed inward in the middle, like a man bending under a load that he did not mean to carry.
+I looked. It was a bar of black iron as thick as my wrist, and it should have been straight. It bowed inward in the middle, like a man bending under a load that he didn't mean to carry.
 
 She set the flat of the knife against the end of it, where it sat in the bracket. In the wood beside the bracket she had scratched three marks with a nail, a hand apart. "It had six hands of give when the wall touched the gate," she said. "It has three. The wall moves a hand a night. It is not a quick wall. It is a patient one." She shut the knife with a click. "The bar fails in the dark before the sixteenth dawn."
 
@@ -38,7 +38,7 @@ Linnea was quiet for a moment. "I know. I have a column for them."
 
 "I will go," I said. "If it stops them. If I go to the Office, they go home to their mothers."
 
-She did not argue. She lifted her pole and set the iron foot of it down on the toe of my boot, quite gently, and leaned.
+She didn't argue. She lifted her pole and set the iron foot of it down on the toe of my boot, quite gently, and leaned.
 
 "No," she said. "And I want that recorded as an instruction, not a feeling. You are not a column, Thale. You are not a cost. I will not have you entered as either."
 
@@ -62,7 +62,7 @@ I put my palm on the stone.
 
 It was warm. It hummed under my hand like a hive, a deep slow murmur that went up my arm and into my teeth, and I knew that on the far side of it forty pairs of hands were pressed to the same stone and that every one of them felt what I felt. I let the cold go out of me, a hand's width of it, thin as a film of ice. The humming dropped, and dropped, and went out like a lamp.
 
-"It is blind," I said. My boots had begun to lift in the straw. Lucan caught my belt without being asked. "Now. Quickly."
+"It's blind," I said. My boots had begun to lift in the straw. Lucan caught my belt without being asked. "Now. Quickly."
 
 Lucan put his lips almost against the stone. When he spoke it was in a voice I had never heard from him, the voice of a boy of ten in a cold dormitory who wants very much to be answered.
 
@@ -86,7 +86,7 @@ I leaned in. "Yes."
 
 "I saw you," said the voice, smaller, as if it were ashamed of it. "I saw you the whole time. I thought that if I said so, they would take you." She stopped. I heard her breathe, a long ragged breath that came through the stone like wind through a crack. "I am sorry. I do not know why I said that."
 
-"It is the best thing anyone has said to me this week," I said, and found that it was true, and could not say more.
+"It's the best thing anyone has said to me this week," I said, and found that it was true, and couldn't say more.
 
 "What have they told you?" said Lucan. "About the wall. About us."
 
@@ -94,11 +94,11 @@ There was a long quiet. Then she said it, all in one breath, like a lesson. "Tha
 
 Behind me, Fitch made a sound.
 
-I did not turn. I heard the ladle slide out of his fingers and strike the straw. "I did that," he said, in a voice like a boy of five. "I stood in the kitchen in a shawl and coughed it at the clerk. It was for the hauler. It was a joke."
+I didn't turn. I heard the ladle slide out of his fingers and strike the straw. "I did that," he said, in a voice like a boy of five. "I stood in the kitchen in a shawl and coughed it at the clerk. It was for the hauler. It was a joke."
 
 "It is not a joke now," said Linnea, very low. "He took it and used it. It is not your fault, Pennywhistle. It is a very good lie. That is why he picked it."
 
-"There is no fever," I said into the stone. "There is only soup."
+"There's no fever," I said into the stone. "There's only soup."
 
 "Is that true?"
 
@@ -130,9 +130,9 @@ My cold went. It went out of me all at once, the way water goes out of a basin, 
 
 "Nobody," said the girl, in a perfectly calm voice, and then nothing else.
 
-I was in the air. I do not remember rising. I remember the straw dropping away under my cheek and Lucan's hand clamped on my belt and the rafters of the gatehouse coming at my face, and I remember Linnea's pole swinging across and the iron foot of it hooking my coat. And I remember, above all, Dross.
+I was in the air. I don't remember rising. I remember the straw dropping away under my cheek and Lucan's hand clamped on my belt and the rafters of the gatehouse coming at my face, and I remember Linnea's pole swinging across and the iron foot of it hooking my coat. And I remember, above all, Dross.
 
-He had not been there. He was there now, between the split planks and the yard, with his ledger held up in front of him like a shield and his face as stern as a stone. He walked up to the gate. He looked at the oak. And in the loudest voice I have ever heard him use, he began to count the planks.
+He hadn't been there. He was there now, between the split planks and the yard, with his ledger held up in front of him like a shield and his face as stern as a stone. He walked up to the gate. He looked at the oak. And in the loudest voice I have ever heard him use, he began to count the planks.
 
 "That is one," said Dross. "That is two. That is a split plank, which is an irregularity. That is three."
 
@@ -146,7 +146,7 @@ There was a very long silence.
 
 "That is five," said Dross, with a tremor. "That is six."
 
-The boots went away. They went along the lane with the unhurried tread of a man who has decided that a thing is not worth the trouble, and I let go of my breath, and came down in the straw with a bump, and lay there looking at the beams. Lucan was shaking. Fitch had retrieved the ladle and was holding it in both hands as if it were a baby bird. Linnea took her pole out of my coat and stood with the iron foot on the flags and looked at Dross for a long time.
+The boots went away. They went along the lane with the unhurried tread of a man who has decided that a thing isn't worth the trouble, and I let go of my breath, and came down in the straw with a bump, and lay there looking at the beams. Lucan was shaking. Fitch had retrieved the ladle and was holding it in both hands as if it were a baby bird. Linnea took her pole out of my coat and stood with the iron foot on the flags and looked at Dross for a long time.
 
 "I do not know what to write," she said.
 
@@ -158,7 +158,7 @@ The boots went away. They went along the lane with the unhurried tread of a man 
 
 We went in. I sat on the edge of the trough with my head in my hands, and Linnea sat by me, and for a long time neither of us said anything. The yard went on about its business behind us, and one of the goats had begun on the second page of the House Book.
 
-"He said it," said Linnea at last. She was not looking at me. She had the ledger open on her knee at the page with the three marks, and she was drawing a line under them, a long cold line. When she spoke again it was in Ferrow's voice, quite perfectly, pleasant and patient and dry, so that the hair rose on my arms. "On the dawn of the fourth day I shall come back. I shall not come alone, and I shall not come to ask."
+"He said it," said Linnea at last. She wasn't looking at me. She had the ledger open on her knee at the page with the three marks, and she was drawing a line under them, a long cold line. When she spoke again it was in Ferrow's voice, quite perfectly, pleasant and patient and dry, so that the hair rose on my arms. "On the dawn of the fourth day I shall come back. I shall not come alone, and I shall not come to ask."
 
 Nobody spoke.
 

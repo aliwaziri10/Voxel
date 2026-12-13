@@ -14,7 +14,7 @@ It came up the goat path with all the loose stone on the hill rattling out from 
 
 "Then take it off the cart before he drops it."
 
-Dross stopped at the stile. He had not been told to, but he stopped, as people do before a wall they have been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He did not look at it for long. He looked at it the way you look at a dog that has not yet decided whether you are a guest.
+Dross stopped at the stile. He hadn't been told to, but he stopped, as people do before a wall they have been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He didn't look at it for long. He looked at it the way you look at a dog that hasn't yet decided whether you are a guest.
 
 "I am to go no farther," he said. "The Examiner was most clear. The Wardens will keep the foot of the path, and you are not to be alarmed by their lanterns." He unslung a heavy bundle from his shoulder and held it out at arm's length, over the wall. "Your belt, Master Thale. I counted the stones on the way up. There are five. I counted them a second time, and a third, in case the second had been wrong."
 
@@ -22,17 +22,17 @@ Dross stopped at the stile. He had not been told to, but he stopped, as people d
 
 "There were five," said Dross, with deep relief, and for a moment we both stood there, he on one side of a dry wall and I on the other, holding the two ends of a belt.
 
-I put it on. It is a strange thing to say, but I had not known I would miss it. On the plate nothing in me wanted to rise, for the rock had drunk that out of me the moment I came over the stile. But I had spent most of a year learning to wear that weight, and with the belt buckled round my hips I felt for the first time since the Valcourt garden that all of me was in the same place.
+I put it on. It's a strange thing to say, but I hadn't known I would miss it. On the plate nothing in me wanted to rise, for the rock had drunk that out of me the moment I came over the stile. But I had spent most of a year learning to wear that weight, and with the belt buckled round my hips I felt for the first time since the Valcourt garden that all of me was in the same place.
 
-"It is still warm," said Fitch, watching me. "The pebble. I can see it through the leather."
+"It's still warm," said Fitch, watching me. "The pebble. I can see it through the leather."
 
 "It has been warm since the Stair."
 
-"It is warmer," said Sorrel.
+"It's warmer," said Sorrel.
 
 "Is it?" I said, and put my hand over the seventh pocket, and said no more about it.
 
-Linnea would not be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterwards as extremely gentle, and put her down on the grass on the far side like a person setting down a very full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
+Linnea wouldn't be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterwards as extremely gentle, and put her down on the grass on the far side like a person setting down a very full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
 
 "Of course," said Fitch.
 
@@ -42,7 +42,7 @@ Linnea would not be lifted over the stile. She said so twice. Fitch lifted her o
 
 The last person to come up the path was Anselm.
 
-He had no broom. For the second time in my life I saw him with his hands empty, and for the second time I did not like it. He wore the brown coat. He walked slowly up the goat path with his hat held against his chest, as men walk behind a coffin, and at the stile he stopped, and stood there, and did not lift his foot.
+He had no broom. For the second time in my life I saw him with his hands empty, and for the second time I didn't like it. He wore the brown coat. He walked slowly up the goat path with his hat held against his chest, as men walk behind a coffin, and at the stile he stopped, and stood there, and didn't lift his foot.
 
 Nobody said a word. Lucan had put down the shafts. Fitch stood with a sack of barley on each shoulder and an expression of pain. A little wind came over the ridge and moved the grey grass at the foot of the wall, and the pillars stood and leaned and waited.
 
@@ -60,15 +60,15 @@ Then the dust settled and the note was gone, and the ring was as quiet as a chur
 
 "It knows him," said Sorrel.
 
-"It does," said Anselm. He was looking at his boots. He put on his hat, and took it off again, and Lucan, who had never in his life been of use to anybody that he had not been told to be of use to, stepped over without being asked and took the hat out of the old man's hands, and held it.
+"It does," said Anselm. He was looking at his boots. He put on his hat, and took it off again, and Lucan, who had never in his life been of use to anybody that he hadn't been told to be of use to, stepped over without being asked and took the hat out of the old man's hands, and held it.
 
 We made our camp inside the ring, in the lee of the nearest pillar, where Ferrow's Wardens had left a chair. It was lying on its side where the young one had dropped it. Fitch set it upright and sat in it with an air of ruinous satisfaction and announced that it was the best chair he had ever sat in, which I believe to be true, since it was the only chair he had ever sat in that was built to carry the Examiner.
 
-We built a lean-to out of the cart and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he could not bear it.
+We built a lean-to out of the cart and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he couldn't bear it.
 
 "One moment," said Fitch. "I have been meaning to do this for a week."
 
-He laid his palm flat on the lid. It is the easiest thing in the world for a Clay hand. A dent in a tin lid is not a matter of strength. It is a matter of asking.
+He laid his palm flat on the lid. It's the easiest thing in the world for a Clay hand. A dent in a tin lid isn't a matter of strength. It's a matter of asking.
 
 The lid stayed dented.
 
@@ -82,33 +82,33 @@ He did it again. Lucan tried it on the iron tire of the cart wheel, which a Clay
 
 "Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I will not test until I have eaten." She looked up. "That is why the Wardens could not Stand. It is a trick of the ground, and the ground is not Ferrow's. The whole ring is dead."
 
-"And the boy?" said Lucan. He did not look at me. "Thale."
+"And the boy?" said Lucan. He didn't look at me. "Thale."
 
 "I have been wondering."
 
-I had been wondering for most of an hour. I was sitting a little apart with my back to the pillar and my knees drawn up, and I had been reaching for the cold in my hands every few minutes, as you press a bruise. The cold was gone. After the long nights in the House it had only been spent, and I knew the feeling of spent. This was a stair that was not there, and my foot went down through the dark and found the floor.
+I had been wondering for most of an hour. I was sitting a little apart with my back to the pillar and my knees drawn up, and I had been reaching for the cold in my hands every few minutes, as you press a bruise. The cold was gone. After the long nights in the House it had only been spent, and I knew the feeling of spent. This was a stair that wasn't there, and my foot went down through the dark and found the floor.
 
-And I had been happy. For about as long as it takes to say it, I had been plain Emrys, a boy with a belt, who could not float, and could not thin a wall, and could not hurt a Slate boy by accident on a street. Then I had thought of what I would be at the bottom of the hill, and I had stopped being happy, and I had been afraid.
+And I had been happy. For about as long as it takes to say it, I had been plain Emrys, a boy with a belt, who couldn't float, and couldn't thin a wall, and couldn't hurt a Slate boy by accident on a street. Then I had thought of what I would be at the bottom of the hill, and I had stopped being happy, and I had been afraid.
 
-I had never been so ordinary. I had said that to myself once already, in a drain, and I had hated it. On the hill I found that I did not hate it, and that frightened me most.
+I had never been so ordinary. I had said that to myself once already, in a drain, and I had hated it. On the hill I found that I didn't hate it, and that frightened me most.
 
 "Nothing," I said.
 
-"Good," said Linnea, in a voice which meant that it was not.
+"Good," said Linnea, in a voice which meant that it wasn't.
 
 We ate barley. It was a thin gruel and there was a good deal of it, and Cindra took half a bowl, and complained of the salt, and I have never been so glad to hear a person complain. Anselm sat with his back to a pillar a little way off, in the place where the firelight gave out, with his hat on his knee. When I took him a bowl he took it in both hands, carefully, like a full cup.
 
 "You said that you would tell me when you knew how," I said.
 
-"I know that I shall never know how." He did not look at me. "Tomorrow, lad. I will try to do it tomorrow."
+"I know that I shall never know how." He didn't look at me. "Tomorrow, lad. I will try to do it tomorrow."
 
-I let him go. I do not think that I could have borne it that night either.
+I let him go. I don't think that I could have borne it that night either.
 
-The wind went round to the east after dark and brought a little rain, and then took it away. Ferrow's Wardens lit their lanterns at the foot of the path, a little ring of yellow beads far down in the black. Sorrel curled up inside the lean-to with her coat over her ears. Fitch snored in the chair. Lucan lay in his scarf with his eyes open. I lay down beside Cindra's door, with my hand on its edge, and listened to her breathe, and fell asleep with the belt digging into my hip, and for a long time did not dream at all.
+The wind went round to the east after dark and brought a little rain, and then took it away. Ferrow's Wardens lit their lanterns at the foot of the path, a little ring of yellow beads far down in the black. Sorrel curled up inside the lean-to with her coat over her ears. Fitch snored in the chair. Lucan lay in his scarf with his eyes open. I lay down beside Cindra's door, with my hand on its edge, and listened to her breathe, and fell asleep with the belt digging into my hip, and for a long time didn't dream at all.
 
 When I did, I was counting.
 
-I did not know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with a very large, very patient hand that was doing it too. The dream was the opposite of frightening. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
+I didn't know what I was counting. I only knew that it was slow and steady, in threes, with a long rest at the end of each three, and that I was doing it in time with a very large, very patient hand that was doing it too. The dream was the opposite of frightening. It was like the end of a long day with Cindra, with the cart wheels going round, and one, and two, and three.
 
 I opened my eyes.
 
@@ -116,21 +116,21 @@ I was standing up.
 
 I was standing in the middle of the plate with my boots on and the cold stone under them, and the whole ring was singing. The note was in my teeth, in my ribs, in the long bone of my arm where Isaura's cord lay under the cloth and burned. The dust ran in rings about my ankles. The pebble in the seventh pocket was as hot as a coal, and I could feel it through the leather like a hand laid flat on my hip. And I was walking.
 
-I want to be clear about this. I was not dreaming. I felt every stone under my soles. I could have told you what each one was. I simply could not find the part of me that decided to take the next step, and that part of me, whoever he was, was taking it, and then another, and I was going along behind like a man following his own hat.
+I want to be clear about this. I wasn't dreaming. I felt every stone under my soles. I could have told you what each one was. I simply couldn't find the part of me that decided to take the next step, and that part of me, whoever he was, was taking it, and then another, and I was going along behind like a man following his own hat.
 
 Ahead of me the plate went dark.
 
-There was a circle in the middle of it, ten paces across, a little darker than the rest, like the bottom of a very shallow bowl. In the center of the circle I could see an iron ring lying flat in the stone, and the dust did not dance there. It lay still. It lay waiting.
+There was a circle in the middle of it, ten paces across, a little darker than the rest, like the bottom of a very shallow bowl. In the center of the circle I could see an iron ring lying flat in the stone, and the dust didn't dance there. It lay still. It lay waiting.
 
 "Emrys," said a voice behind me, high and clear and frightened. "Emrys. Stop."
 
-I could not answer. I tried. My mouth would not open. I went on.
+I couldn't answer. I tried. My mouth wouldn't open. I went on.
 
-"Thale!" That was Linnea. I heard her pole strike the stone. I heard her breathe in, and I heard a sound I should not have thought that I would hear on that hill, which was a girl with her hands in bandages throwing a stick. The iron foot caught my belt. It dragged me a half step, and she came after it on her stomach across the stone, shouting, with her knees skinned and her teeth set, and the pole slipped from her hands, and I took the next step.
+"Thale!" That was Linnea. I heard her pole strike the stone. I heard her breathe in, and I heard a sound I shouldn't have thought that I would hear on that hill, which was a girl with her hands in bandages throwing a stick. The iron foot caught my belt. It dragged me a half step, and she came after it on her stomach across the stone, shouting, with her knees skinned and her teeth set, and the pole slipped from her hands, and I took the next step.
 
 I was three paces from the edge of the dark.
 
-Then a shape came across the plate like a thrown wall. I heard a roar, a great, cracked, enormous sound, and I had never in all my life heard Anselm Brannoch run. He hit me round the knees from behind. We went down together in a cloud of dust, and I felt the old man's whole weight across my legs, and his arms locked round my belt like iron, and he said, over and over, in a voice I did not know that he had, "No. No. Not him. Not him. No."
+Then a shape came across the plate like a thrown wall. I heard a roar, a great, cracked, enormous sound, and I had never in all my life heard Anselm Brannoch run. He hit me round the knees from behind. We went down together in a cloud of dust, and I felt the old man's whole weight across my legs, and his arms locked round my belt like iron, and he said, over and over, in a voice I didn't know that he had, "No. No. Not him. Not him. No."
 
 The note faltered. It dropped, a step, and another. It went out like a lamp.
 
@@ -144,7 +144,7 @@ The silence came down on the ring so suddenly that I heard my own heart in it. I
 
 Fitch had woken in his chair and was standing in the middle of the ring with a blanket held out in front of him like a shield. Lucan had the poker. Linnea lay where she had fallen, flat on her back with her skinned palms turned up to the sky, saying a number over and over under her breath, and I think it was the number of times she had written my name that month.
 
-Anselm rolled off me. He sat up. He did not let go of my belt.
+Anselm rolled off me. He sat up. He didn't let go of my belt.
 
 "Thirty years ago," he said, "it did that to me."
 
@@ -156,6 +156,6 @@ He looked at me. I had never seen so much fear in a face that I trusted.
 
 "You have none," said Anselm.
 
-Nobody spoke. Linnea sat up slowly, with her bandaged hands in her lap, and I saw her face change as she heard it. She did not ask the question. She did not need to. Every one of us was thinking it, and it hung in the cold air between the pillars like a held breath.
+Nobody spoke. Linnea sat up slowly, with her bandaged hands in her lap, and I saw her face change as she heard it. She didn't ask the question. She didn't need to. Every one of us was thinking it, and it hung in the cold air between the pillars like a held breath.
 
 "Come to the fire, lad," said Anselm. He got to his feet, and held out his hand. "I have run out of ways to wait."

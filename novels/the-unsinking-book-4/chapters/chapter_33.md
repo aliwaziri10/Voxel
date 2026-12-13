@@ -2,15 +2,15 @@
 
 I was in the air before anybody could take hold of me.
 
-I did not decide it. I saw his foot go over the wall and the next thing that I saw was the gatehouse chimney passing downward. I had come off the leads like a cork. There was nothing under me but the yard and nothing over me but all the sky there is, and I was going up it toward the ridge, or toward where the ridge would be if a person could steer.
+I didn't decide it. I saw his foot go over the wall and the next thing that I saw was the gatehouse chimney passing downward. I had come off the leads like a cork. There was nothing under me but the yard and nothing over me but all the sky there is, and I was going up it toward the ridge, or toward where the ridge would be if a person could steer.
 
-A person cannot. The wind had me. It was carrying me very nicely in the wrong direction when the scarf hit me in the face.
+A person can't. The wind had me. It was carrying me very nicely in the wrong direction when the scarf hit me in the face.
 
 "Catch it!" said Sorrel.
 
-I did not want to catch it. I want to be honest about that. I knocked it away with my arm. It came again, and Lucan was leaning out over the edge of the roof with the other end wound round his fist, and Linnea had him by the back of the belt with her bandaged hands, and her pole jammed under the coping, and her face was white with what it was doing to her.
+I didn't want to catch it. I want to be honest about that. I knocked it away with my arm. It came again, and Lucan was leaning out over the edge of the roof with the other end wound round his fist, and Linnea had him by the back of the belt with her bandaged hands, and her pole jammed under the coping, and her face was white with what it was doing to her.
 
-"Thale," she said. She did not shout. "I cannot hold him long."
+"Thale," she said. She didn't shout. "I cannot hold him long."
 
 I caught it.
 
@@ -24,7 +24,7 @@ They hauled me down and I came fighting, and when I was on the leads I took Luca
 
 "And a mile of open hill between you and him, with the wind against you, and he will have her in the chair before you are halfway." His voice was as dry as his father's. "He wishes you to come up that path crying. He has brought enough men for it."
 
-I hit the chimney with my fist. It hurt a great deal and did not help, and I stood holding my hand against my chest while the little figures on the hill moved about inside the ring, too small to tell which was which. I saw the chair set down. I saw a very large pale shape, which had no coat, get up in front of it.
+I hit the chimney with my fist. It hurt a great deal and didn't help, and I stood holding my hand against my chest while the little figures on the hill moved about inside the ring, too small to tell which was which. I saw the chair set down. I saw a very large pale shape, which had no coat, get up in front of it.
 
 Then the pipe rang.
 
@@ -32,13 +32,13 @@ The sound came up the old lead spout from the cellar, faint and hollow, and ever
 
 It came again. Three and one. The third time the last knock was so hard that the spout buzzed.
 
-I knew what she had said. If it is not three and one you do not come. She had never said that if it was three and one I should. All is well. Stay where you are.
+I knew what she had said. If it isn't three and one you don't come. She had never said that if it was three and one I should. All is well. Stay where you are.
 
 "That may be Fitch," said Linnea.
 
-"It is Fitch's arm," said Sorrel. She had her eyes shut. "It is not Fitch's count. Fitch hurries the last one, because he is always afraid that he has lost his place. Somebody is holding his wrist and telling him when."
+"It's Fitch's arm," said Sorrel. She had her eyes shut. "It isn't Fitch's count. Fitch hurries the last one, because he is always afraid that he has lost his place. Somebody is holding his wrist and telling him when."
 
-I sat down on the leads. I cannot say that I believed it. A woman who would tell the House she had soup fever when she had not would certainly knock that all was well with six men round her and the poker gone. But she had told me to get along, and she had bent her forehead to mine to do it, and if I went back up that hill she would never forgive me for wasting it.
+I sat down on the leads. I can't say that I believed it. A woman who would tell the House she had soup fever when she hadn't would certainly knock that all was well with six men round her and the poker gone. But she had told me to get along, and she had bent her forehead to mine to do it, and if I went back up that hill she would never forgive me for wasting it.
 
 "Put it in your column," I said to Linnea. My voice was very bad. "Put that I did not go."
 
@@ -58,21 +58,21 @@ None of us had liked to say it.
 
 "He wrote the list of the mothers. He writes all the lists. If there is an old man in a dry room, then somebody has signed for his blanket." He unwound one turn of the scarf and wound it up again. "I will go alone."
 
-"You will not," I said.
+"You won't," I said.
 
-The Valcourt house was dark but for one window on the ground floor. We came in over the garden wall by the gravel. The boot room shutter was shut. Lucan put out his hand toward it and stopped with his fingers a little way from the wood, and I saw that he did not know whether he could bear to find it fastened.
+The Valcourt house was dark but for one window on the ground floor. We came in over the garden wall by the gravel. The boot room shutter was shut. Lucan put out his hand toward it and stopped with his fingers a little way from the wood, and I saw that he didn't know whether he could bear to find it fastened.
 
 It swung open at a touch. The latch was still broken. Inside, the stove was lit.
 
 Beside the stove stood a chair, and on the chair lay a plate with bread and cold meat under a cloth, and on the cloth a sheet of paper folded once. Over the back of the chair, washed and dried and most carefully paired, hung two large stockings of House grey.
 
-Lucan looked at the stockings for a long while. He did not say anything about them. He took up the paper.
+Lucan looked at the stockings for a long while. He didn't say anything about them. He took up the paper.
 
 "You may read it to me," said a voice, "or you may ask."
 
 It came through the iron grating in the wall beside the stove, where the warm air goes up to the rest of the house. It was dry and quiet, with every letter finished. I could see nothing behind the bars. There was only the dark, and a smell of ink.
 
-Sorrel had Linnea's pole raised like a spear. Lucan did not turn round.
+Sorrel had Linnea's pole raised like a spear. Lucan didn't turn round.
 
 "You wrote out the mothers," said Lucan.
 
@@ -104,9 +104,9 @@ I watched Lucan want to kick the wall. I watched him want it with his whole thin
 
 I felt the back of my neck go cold.
 
-"He will not," I said.
+"He won't," I said.
 
-"Master Thale." I had not known that he knew I was there, which was foolish of me. "A woman was brought down from the Crown this evening in a chair."
+"Master Thale." I hadn't known that he knew I was there, which was foolish of me. "A woman was brought down from the Crown this evening in a chair."
 
 There was no air in the room.
 
@@ -116,7 +116,7 @@ The knocking. Somebody holding Fitch's wrist. She had made him knock all is well
 
 I had to hold on to the stove rail. My feet were lifting and the rail was hot and I held it regardless, and it was Sorrel who took my other hand and began, under her breath, on the barley.
 
-"Why tell us?" said Linnea. Her own voice was not quite steady. "You signed for her. You will sign for us. Why?"
+"Why tell us?" said Linnea. Her own voice wasn't quite steady. "You signed for her. You will sign for us. Why?"
 
 "Because three times she asked me about my paper, and never about my son."
 
