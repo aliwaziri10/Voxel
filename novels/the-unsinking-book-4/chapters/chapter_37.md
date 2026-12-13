@@ -52,7 +52,7 @@ I looked down. I was. I put my boots on the floor.
 
 "I should like," said Linnea, to the Speaker, without looking round, "to see the terms in writing."
 
-I do not think that anybody in that room had ever heard that sentence said so. The Speaker took off her spectacles and looked at her with an expression that I could not at first identify, and it was not until some time afterward that I understood it was respect.
+I do not think that anybody in that room had ever heard that sentence said so. The Speaker took off her spectacles and looked at her with an expression that I could not at first identify, and it was not until a good while afterward that I understood it was respect.
 
 "Miss Drummond," said the Speaker. "I had hoped that you would ask."
 
@@ -90,7 +90,7 @@ There were four more terms. Anselm Brannoch was to hold his post at the Winding 
 
 I thought about it. I think that I thought about it for a long time, though it cannot have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that very hour, and put its two hands on the iron ring.
 
-Then I looked at the cord on my arm. I had let go of a stone eleven years heavy that morning, and I found that without it I was able to think, and what I thought was that my mother had waited three years for a knock.
+Then I looked at the cord on my arm. I had let go of a stone eleven years heavy that morning, and I found that without it I was able to think, and what I thought was that my mother had knocked, and waited eleven years for somebody to knock back, and that one more month would not make her any lonelier than I had made her already.
 
 "Until the fiftieth day," I said. "In writing."
 
@@ -144,6 +144,6 @@ It was Sorrel, from the roof of the gatehouse, where she had gone as soon as we 
 
 I turned round.
 
-He stood in the road a little way off, in a plain brown coat, with his hands hanging at his sides, bare and rather white, like the hands of a man who has just put something down. There was no chair. There was no book. There was nobody behind him at all.
+He stood in the road a little way off, in a plain brown coat, with his hands hanging at his sides, bare and rather white, like the hands of a man who has just put a heavy thing down. There was no chair. There was no book. There was nobody behind him at all.
 
 "Master Thale," said Henrik Ferrow. "I should like a word, if you will give me one." He swallowed. "Not as the Examiner."
