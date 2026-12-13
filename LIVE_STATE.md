@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1e1a334f` (2026-12-14 03:54 IST).
+Built from commit `34315b84` (2026-12-14 04:00 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `34315b84` 2026-12-14 04:00 IST: ZIA-APPROVED: Unsinking Books 1 to 4, natural contractions for ages 10-18
 - `1e1a334f` 2026-12-14 03:54 IST: Book 4 HANDOFF: all-books proofread verified live
 - `9d169df6` 2026-12-14 03:53 IST: ZIA-APPROVED: Unsinking Books 1 to 4, contractions and one-pass proofread
 - `444a718a` 2026-12-14 03:52 IST: Create proofread-unsinking.yml
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cb93ef53` 2026-12-14 01:44 IST: Book 4 ch24: remove unaudited Warden name, add Cindra's "let go and run" exchange and the hush inside the ring
 - `3674d8d8` 2026-12-14 01:43 IST: Book 4 ch24: extend (the splint, the view of the walled city, Cindra's fever, Ferrow at the stile) and set up ch25's poker-and-slats splint
 - `e186a4be` 2026-12-14 01:42 IST: Book 4 ch39: remove em dash, hedge, and correct "taken three people" claim
-- `2914421a` 2026-12-14 01:41 IST: Book 4 ch40: Three and One (the plate answered, the cord pushed up, the Speaker will not seal it; Arc One ends)
