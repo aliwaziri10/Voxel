@@ -35,9 +35,25 @@ The Speaker will receive Emrys at the Office, answer questions about the Well, t
 - Ch.12, The Cistern: 2,270. First push 1,937; added Dross facing the wall, Lucan's letter, Vey at the pump. Not yet second-read.
 - Ch.13, Ferrow Sits Down: 2,368. First push 1,709; added the House vote and Anselm on the hut; "something" hedges fixed. Not yet second-read.
 
+## After chapter 16 (noon of day 14)
+- Emrys: Altitude 3. Longest Float so far: about forty paces on Cindra's rope (ch.16). Lift lets him carry a person across a street (ch.12). Under sealed stone he has about a quarter (ch.10).
+- The knock code with Cindra: three and one (up, all is well). The old pipe to the spring-house was heard by the Office's pipe-man and the water was shut off (ch.14). Six days of trough water from day 13.
+- Third rank: about forty children; the girl with the loose plait (unnamed) has seen Emrys three times and lies for him; they were told the House has the soup fever and that all shifts push at dawn of day 16 (ch.15). In the long breath she took her hands off and the line followed; nothing fell (ch.16).
+- The gate bar bows; it fails before dawn of day 16 (ch.15).
+- ch.16: every street is walled but the Upper Street, which has doors in every wall from the Hall to the House gate. Linnea's palms are skinned by the rope. Cindra's smoke still rising. Dross now openly counting for the House.
+- Clues: 4c again (ch.16). 4a still to place (ch.20).
+
+## Chapter stamps, 2026-12-13 (line-by-line read and mechanical scan; live wc)
+- Ch.1 2323: proofread 2026-12-13.
+- Ch.3 2318: proofread 2026-12-13.
+- Ch.9 2252: proofread 2026-12-13.
+- Ch.10 2458: proofread 2026-12-13.
+- Ch.11 2365: proofread 2026-12-13.
+- Ch.12 2287: proofread 2026-12-13.
+- Ch.13 2368: proofread 2026-12-13.
+- Ch.14 2341: proofread 2026-12-13.
+- Ch.15 2496: proofread 2026-12-13.
+- Ch.16 2701: proofread 2026-12-13.
+
 ## Open for a sweep
-- Chapter 3 hedge flag "something still".
-- Chapter 9: "the three in the House who are named" should be four.
-- Geography: ch.4 puts Brindle at the ridge gate; ch.10 has him at the lower gate. The goat path from the ravine to the hut is stated, not shown.
-- Ch.11 says Cindra was counted "present" for six days by the young Warden; ch.7 posts him on day 4. Fine. Check "I have been in this doorway six days".
-- Ch.12 vs ch.13: Ferrow says the Under Street door was found open and shut again; Lucan's key was left in the door in ch.10? (It was in his pocket.) Fine.
+- Nothing open through chapter 16.
