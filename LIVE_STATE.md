@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e4977fa8` (2026-12-14 04:02 IST).
+Built from commit `2f9b9dae` (2026-12-14 04:03 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,16 +24,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-14 03:53 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 03:53 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 03:53 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 03:53 IST | 2026-12-14 04:02 IST | ok |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-14 04:03 IST | 2026-12-14 04:03 IST | ok |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:03 IST | 2026-12-14 04:03 IST | ok |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:03 IST | 2026-12-14 04:03 IST | ok |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 04:03 IST | 2026-12-14 04:03 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `2f9b9dae` 2026-12-14 04:03 IST: Unsinking: handoffs for Books 1 to 4 after verified contraction pass
+- `c6461a59` 2026-12-14 04:03 IST: ZIA-APPROVED: Unsinking Books 1 to 4, contractions and one-pass proofread
 - `e4977fa8` 2026-12-14 04:02 IST: ZIA-APPROVED: Unsinking contraction pass, fixes after reading every change
 - `34315b84` 2026-12-14 04:00 IST: ZIA-APPROVED: Unsinking Books 1 to 4, natural contractions for ages 10-18
 - `1e1a334f` 2026-12-14 03:54 IST: Book 4 HANDOFF: all-books proofread verified live
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e7342d76` 2026-12-14 03:33 IST: Book 4: one-pass proofread script (contractions approved by Zia 2026-12-14)
 - `abc8cfb8` 2026-12-14 03:30 IST: Book 4: proofread plan and first findings (ch1-2 read); ch24 length accepted by Zia
 - `6d35420d` 2026-12-14 01:45 IST: Book 4 complete: LEDGER_PART2 (chapters 21 to 40), HANDOFF rewrite, series STATUS refresh
-- `cb93ef53` 2026-12-14 01:44 IST: Book 4 ch24: remove unaudited Warden name, add Cindra's "let go and run" exchange and the hush inside the ring
-- `3674d8d8` 2026-12-14 01:43 IST: Book 4 ch24: extend (the splint, the view of the walled city, Cindra's fever, Ferrow at the stile) and set up ch25's poker-and-slats splint
