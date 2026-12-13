@@ -8,13 +8,13 @@
 
 "I can hear everything," said Sorrel, from the roof.
 
-Ferrow looked up at her, and then at the kitchen door, where five faces were arranged in a row at differing heights like the pipes of a very badly made organ. Something happened at the corner of his mouth. It was not a smile. It was what a smile looks like when it has been out in the rain.
+Ferrow looked up at her, and then at the kitchen door, where five faces were arranged in a row at differing heights like the pipes of a very badly made organ. His mouth moved at one corner. It was not a smile. It was what a smile looks like when it has been out in the rain.
 
 "They may stay," he said. "I should rather that they did. I find that I do not want to say this twice."
 
 We went to the bench by the trough, because there was nowhere else. It was a plain bench, with a split in the seat, where Anselm had been used to sit and mend harness on the evenings when he was not sweeping, and I sat on one end of it and Ferrow on the other, with the whole width of the plank between us. The sun was going down behind the roof of the House. All round the yard there was the noise of a place being put back together, the clatter of a copper being righted, a woman singing very flat, a child complaining that a ladle was his. Above us, on the gatehouse, the little lamp burned.
 
-He had nothing in his hands. I have said that already, and I will say it again, because I had never before seen those hands without a glove or a pencil or a book. They lay on his knees and did not know what to do. Without his gloves they were rather small.
+He had nothing in his hands. I had never before seen those hands without a glove or a pencil or a book. They lay on his knees and did not know what to do. Without his gloves they were rather small.
 
 "I am not going to apologize," said Ferrow. "I had thought of it, and it seems to me that it would be a thing that I was doing for my own sake. I should like to tell you what I know, and then I should like to tell you what I mean to do. In that order."
 
@@ -104,15 +104,23 @@ He went away across the yard without a backward look. He walked as he always did
 
 I sat on the bench with the leaf in my lap.
 
-They came out of the kitchen very slowly. Fitch came first, with a crust in each hand, and sat down on the ground at my feet without saying a word. Lucan stood against the wall with his scarf pulled up to his nose. Sorrel dropped down off the gatehouse roof and landed beside me like a cat. Linnea came last, with her ledger. She did not sit. She stood in front of me and held out her hand, palm up, and I gave her the leaf.
+They came out of the kitchen very slowly. Fitch came first, with a crust in each hand, and sat down on the ground at my feet.
+
+"I would like it noted," said Fitch, "that I was not listening, and that I was right about all of it."
+
+"You did not know any of it."
+
+"I was right in a general way."
+
+Lucan stood against the wall with his scarf pulled up to his nose. Sorrel dropped down off the gatehouse roof and landed beside me like a cat. Linnea came last, with her ledger. She did not sit. She stood in front of me and held out her hand, palm up, and I gave her the leaf.
 
 She held it to the lamp. She read it twice. I watched her go over it with her pencil held an inch above the paper, and her whole face narrowed to a point, as it does when she has found the place in the sum where somebody has been careless.
 
-"It is two inks," said Linnea.
+"It is three inks," said Linnea.
 
-"I saw."
+"I saw two."
 
-"Not two. Three." She held it closer. "The first is old. That is the storm, and the rain. The second is the same hand, a good deal later, and brown, and that is where he mended the leaf. But the last two words are black. They are new. It is lampblack and gum, and it has not yet sunk into the paper." She turned it and breathed on it, and the black shone. "He wrote that this morning, Thale. After the Well breathed out. In the Hall, I should say, with a Speaker's pencil, in a great hurry."
+"Three. The first is old. That is the storm, and the rain. The second is the same hand, a good deal later, and brown, and that is where he mended the leaf. But the last two words are black. They are new. It is lampblack and gum, and it has not yet sunk into the paper." She turned it and breathed on it, and the black shone. "He wrote that this morning, Thale. After the Well breathed out. In the Hall, I should say, with a Speaker's pencil, in a great hurry."
 
 "So he lied."
 
@@ -130,4 +138,22 @@ One.
 
 It was my aunt. I knew it was my aunt. She had been carried down to her own bed and had her splint fixed and had asked for the poker, and she was lying in the dark with her knuckles against the wall, as she had done a thousand nights, to ask me if I was there.
 
-I stood up. I had the leaf in my hand. And I went in to tell her that I was.
+I went in. I knocked it back on the pipe by her door, three and one, and she said, "Come here," and I went.
+
+She was propped on three pillows with the poker beside her like a sleeping dog. The room smelled of lye soap and fever. She had been crying, and she had washed her face after, and did not mean to be asked.
+
+"Was that him?" said Cindra. "Out in the yard. I heard the voice. I would know it in my grave."
+
+I told her. I told her all of it, and I gave her the leaf, and she held it up to the candle at arm's length, since her eyes were not what they had been, and read it through with her lips moving.
+
+"Henrik Ferrow," said my aunt, at last. "She stood in front of that boy in the rain and gave him her own knock to carry, and he put it in a book." She laid the leaf on the quilt, and smoothed it with the flat of her hand. "I shall have to forgive him, I suppose. I do not care for the work."
+
+"You do not have to."
+
+"I know that I do not have to. That is what makes it work." She looked at the pipe. "I thought it was mine. The knock. Eleven years, I thought that I had made it up on the first night after, to have something to do with my hand. I was sure that I had made it. I never told you whose it was, because I never knew." Her voice shook and mended. "I had only borrowed it, Em. It was the only thing of hers that I had the sense to keep."
+
+"Knock it again," I said.
+
+She did. The old iron rang under her knuckles, three, and a rest, and one, and the sound ran away down the pipe into the dark, a long way down, to wherever it went.
+
+We both listened. Nothing came back. I had not thought that anything would. But we sat there for a long while in the candlelight, my aunt and I, with her poker between us and the page on the quilt, and neither of us said that we were listening.
