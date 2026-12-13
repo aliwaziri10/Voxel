@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `55366c99` (2026-12-13 09:26 IST).
+Built from commit `768b1e7e` (2026-12-13 09:27 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 26 | 26 | 2026-12-13 09:26 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 27 | 27 | 2026-12-13 09:27 IST | 2026-12-13 07:31 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `768b1e7e` 2026-12-13 09:27 IST: Book 4 ch27: What the Plate Took (Brindle at the stile; Anselm tells the thirty years; the clerk with the grey book; someone is counting)
 - `55366c99` 2026-12-13 09:26 IST: Book 4 ch26: Brannoch Crosses (the first cart, Anselm over the stile, Gifts dead on the plate, the night walk)
 - `1138b8b9` 2026-12-13 09:25 IST: Book 4 ch25: Terms (supplied by Zia; pushed verbatim, not in repo before)
 - `cf8f8da9` 2026-12-13 07:34 IST: Book 4 ch24: The Stile
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5bcc1dc0` 2026-12-13 07:31 IST: Book 4 ch20: tense fix; LEDGER and HANDOFF through ch20
 - `95dac8c7` 2026-12-13 07:31 IST: Book 4 ch20: The Angle of the Pen, sub-beat: the kept letter
 - `56a5cdd1` 2026-12-13 07:31 IST: Book 4 ch20: The Angle of the Pen (midpoint: the survey)
-- `af7d8e87` 2026-12-13 07:30 IST: Book 4 ch19: Article the Ninth, sub-beat: the girl and the barley
