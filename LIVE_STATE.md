@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `15ab26bd` (2026-12-13 06:48 IST).
+Built from commit `01ca0926` (2026-12-13 06:48 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 13 | 13 | 2026-12-13 06:48 IST | 2026-12-13 06:38 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 13 | 13 | 2026-12-13 06:48 IST | 2026-12-13 06:48 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `01ca0926` 2026-12-13 06:48 IST: Book 4: LEDGER and HANDOFF updated through ch13
 - `15ab26bd` 2026-12-13 06:48 IST: Book 4 ch13 expansion: the House vote and Anselm on the hut; hedge fixes
 - `3c95b8e6` 2026-12-13 06:47 IST: Book 4 ch12 sub-beats (Dross detained, Lucan's letter, Vey and the water); ch13: Ferrow Sits Down (the offer, three days, the goatherd's hut)
 - `df34e435` 2026-12-13 06:46 IST: Book 4 ch11 sub-beat + water setup; ch12: The Cistern (roofs, Lift on Lucan, scarf tether, the child pushing the wall)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0c2af874` 2026-12-13 01:03 IST: Book 4 handoff: through ch7, with ch7 proofread fixes queued
 - `f5c5238b` 2026-12-13 01:03 IST: Book 4 ch7: Fourteen Hours of Soup (a hundred and three in the House, Vey records every cup, Sorrel counts the Well slowing, third ledger column COSTS
 - `b9195487` 2026-12-12 13:35 IST: Book 4 ch2 hedge fixes: some reason, something about, some brave man, something that, some time
-- `95cc4dc7` 2026-12-12 12:46 IST: Book 4 ch6 floor fix: add Cindra/black-tag beat and Dross losing count, remove hedge opener; LEDGER and HANDOFF updated through ch6
