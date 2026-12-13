@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0456572d` (2026-12-13 05:29 IST).
+Built from commit `3ae6769d` (2026-12-13 06:25 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 7 | 7 | 2026-12-13 05:29 IST | 2026-12-13 01:03 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 8 | 8 | 2026-12-13 06:25 IST | 2026-12-13 01:03 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `3ae6769d` 2026-12-13 06:25 IST: Book 4 ch8: The Rotation (the dark count charted, the postern test, a Float, Ferrow's note)
 - `0456572d` 2026-12-13 05:29 IST: Book 4 ch7 proofread: fix Linnea's lip line, wall distance (street's width, now half), add Fitch feeds the Slate boy beat
 - `0c2af874` 2026-12-13 01:03 IST: Book 4 handoff: through ch7, with ch7 proofread fixes queued
 - `f5c5238b` 2026-12-13 01:03 IST: Book 4 ch7: Fourteen Hours of Soup (a hundred and three in the House, Vey records every cup, Sorrel counts the Well slowing, third ledger column COSTS
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7d023db5` 2026-12-12 12:06 IST: Book 4 ch1: The Cord Again (second measuring; window faces the Well; wet ink; the gates close; the voice behind the door)
 - `47f73169` 2026-12-12 12:05 IST: Book 4 (The Speaker's Silence): add working BEAT_MAP.md and CANON_LOCK.md (delegated decisions listed)
 - `f5cf209c` 2026-12-12 11:58 IST: Book 3 ch40: Terrace 8 is Adamant, not Obsidian (matches CANON_LOCK)
-- `8a46196a` 2026-12-12 11:57 IST: START_HERE: add Rule 0f (verify before answering, no invented scores) and link PACE_AND_VOICE_METHOD.md
