@@ -16,7 +16,7 @@ Vey brought it himself. He set it down in front of Ferrow with a spoon, and stoo
 
 "I record every spoonful," said Vey.
 
-"I think that is admirable." Ferrow tasted the soup. He tasted it again, and put the spoon down, and for the first time since I had known him I saw something go across his face that was not a smile and not a mask. It was a flicker of plain surprise. "This is very good," he said. "Who made it?"
+"I think that is admirable." Ferrow tasted the soup. He tasted it again, and put the spoon down, and for the first time since I had known him I saw a look go across his face that was not a smile and not a mask. It was a flicker of plain surprise. "This is very good," he said. "Who made it?"
 
 "A hauler," said Linnea.
 
@@ -28,7 +28,7 @@ Ferrow did not look at him. "I have heard of it," he said. "I am told it is very
 
 Nobody said anything. I felt the cold in my stomach turn over, once, as it does when I am afraid, and I put my hand flat on the table and thought of the kettle, and of barley at three coppers the sack, and I did not float.
 
-"You have learned something since the postern, Master Thale," said Ferrow. He was looking at my hand. "You are very still. I confess I had thought you would be on the ceiling by now." He closed the soup bowl away from him with one finger, as a man puts aside a pleasant book. "I have not come to ask you how it was done. I have come because the Speaker wishes to make you an offer, and she has asked me to make it in person, in your own house, at your own table, so that you may see she does not ask it lightly."
+"You have learned something since the postern, Master Thale," said Ferrow. He was looking at my hand. "You are very still. I confess I had thought you would be on the ceiling by now." He pushed the soup bowl away from him with one finger, as a man puts aside a pleasant book. "I have not come to ask you how it was done. I have come because the Speaker wishes to make you an offer, and she has asked me to make it in person, in your own house, at your own table, so that you may see she does not ask it lightly."
 
 "Go on," said Linnea.
 
@@ -66,14 +66,54 @@ He walked to the door. He stopped there, and turned, and looked round the long r
 
 The wall opened for him at the gate, and closed.
 
-For a long time nobody moved. Then Vey wrote something in his ledger, in a small hard hand, and blotted it, and I saw that it was the time.
+For a long time nobody moved. Then Vey wrote a line in his ledger, in a small hard hand, and blotted it, and I saw that it was the time.
 
 "It was a bribe," said Lowell, at last, in a hollow voice. "A very handsome one."
 
-"It was two things," said Linnea. She had taken her pole off my wrists, and she was looking at the page, not at me. Her pen had not stopped. "It was an offer, and it was a map. He told us where Cindra is, and that he knows, and that he has not touched her. He told us the Under Street is shut and watched. He told us three days. And he told us what he wants, which is not you, Thale. He wants you in a room, with the door shut, where nobody can see what you do to a wall." She underlined something. "A man does not make an offer like that to a person whose power he is only curious about. He makes it to a person whose power he is afraid of."
+"It was two things," said Linnea. She had taken her pole off my wrists, and she was looking at the page, not at me. Her pen had not stopped. "It was an offer, and it was a map. He told us where Cindra is, and that he knows, and that he has not touched her. He told us the Under Street is shut and watched. He told us three days. And he told us what he wants, which is not you, Thale. He wants you in a room, with the door shut, where nobody can see what you do to a wall." She underlined a word. "A man does not make an offer like that to a person whose power he is only curious about. He makes it to a person whose power he is afraid of."
 
 "Then we should refuse," said Fitch.
 
 "We should not do anything yet," said Linnea. "We have three days, and we have a great deal of paper." She looked up, and I saw that her face was grey with a tiredness I had never seen on it, and that her hand on the ledger was shaking. "And I should like, if nobody objects, to be allowed to be afraid for a moment first. I have put it under COSTS."
 
-Nobody objected. We sat there, the six of us, round the long table with the soup going cold, and in the yard outside, very faint, I heard a small voice begin to sing, and I knew it was one of the children, and that she did not know what she was singing, and that she was singing it to the wall.
+Nobody objected. Then Lowell, who had been standing all this while with the goose, set it down on the table with a decisive clunk.
+
+"In the Founders' day," he said, "a matter that touched the whole House was put to the House. I propose that we do so."
+
+"That is a vote," said Dross, from the pump, with an unmistakable gleam. "I can count a vote."
+
+They came out into the yard, all of them, a hundred and three people and two goats, and stood among the washing lines in the grey light while Lowell climbed on the edge of the trough with the House Book in one hand and explained the matter, which took a long time, and was not simple. When he had finished he held up his hand.
+
+"The question," he said, "is whether Master Thale should go to the Office on the Speaker's terms. All those in favor."
+
+Nobody moved. A child on the stair scratched her ear.
+
+"That is none," said Dross. "All those against."
+
+I will not forget that. I have tried to find a way to say what it was, a hundred and three people in a yard with their hands in the air, clerks with ink on their cuffs, and a carter, and a woman with a baby on her hip, and eleven children with both hands up, one of them with a leg as well. Nobody had told them to. Nobody had told them anything. Dross went down the rows with his pencil moving and his lips pressed together, and at the end of the last row he stopped.
+
+"That is a hundred and three," he said. "And a child who has voted twice. I shall record one." He looked at his ledger. He looked at the wall, and at the young Warden beside him, who was standing at attention with one hand half raised and an expression of agony. "I do not know if I may," said the young Warden.
+
+"You are detained," said Dross. "You are counted in. You may." He cleared his throat. Then, with enormous reluctance, as one removes a boot in company, he put up his own hand. "That is a hundred and five," he said. "I shall have to write that I was overruled by my own count."
+
+"A vote is not a plan," said Linnea, very quietly, at my elbow.
+
+"No," I said. "But I am glad of it."
+
+"I know. I have recorded it."
+
+Anselm was at the far end of the yard when I found him, that evening, leaning on the broom by the coal hatch with the last of the light on his face. He had not voted. He had stood at the edge of the crowd and watched the hands go up, and I did not think he had heard a word of it.
+
+"The hut," I said.
+
+He did not answer for a time. Then he said, "It is on this side of the stile."
+
+I waited.
+
+"I have not crossed that stile in thirty years," said Anselm. "I have been in that hut. I built the chimney. It was never a goatherd's." He turned his head, slowly, and looked at me with his dry, tired, patient eyes. "It was the surveyors'. They put their instruments in it, and their boots, and their bed. Your mother slept in it, the summer she measured the Crown. I carried her water up from the spring." He looked at his hands. "Your aunt is sleeping in it now. I did not tell her. I think she knew."
+
+I could not speak. The wind moved the washing, and the long grey light lay on the yard.
+
+"I will tell you the rest," said Anselm. "I will, lad. I give you my word. But not tonight, and not here, and not till I have found the way to say it." He took up the broom. "Go and eat. She would say so."
+
+I went. Behind me, very faint, I heard the dry whisper of straw on stone begin again, and in the yard beyond the wash house a small voice began to sing, and I knew it was one of the children, and that she did not know what she was singing, and that she was singing it to the wall.
