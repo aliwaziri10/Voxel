@@ -3,6 +3,7 @@
 Repo: aliwaziri10/Voxel. This file replaces all earlier handoff text. Updated 2026-12-08 (third update).
 
 ## Where we are
+- 2026-12-14 (verified live, commit c6461a5): natural-contraction pass run on Books 1 to 4, all speakers. All changes were read with nearby context; chapters match the tested copy. Italics, quoted Book wording, hall notices, the knock phrase and counted-word lines stay formal. Older notes saying formal speakers or Book 3 do not contract are superseded. Not a full line-by-line read of the books.
 - Book 1 is complete: all 40 chapters are written and pushed (2,278 to 2,873 words each, counted live across all 40 chapters on 2026-12-08).
 - LEDGER.md covers chapters 1 to 40. Chapters 36 to 40 were read in full and scanned on 2026-12-08 (no em dashes, digits only in headings, no months, weekdays, bells, hedges or not-X-but-Y).
 - Chapter 40, one line changed 2026-12-08 (commit 9b033ce2): the cord line now says "under my sleeve", matching the cord above the elbow in earlier chapters. Nothing else in the chapter changed.

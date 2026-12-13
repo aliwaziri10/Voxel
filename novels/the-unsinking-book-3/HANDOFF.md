@@ -3,6 +3,7 @@
 Read first: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and WRITER_RULES.md, then this folder's CANON_LOCK.md and beat maps. Then LIVE_STATE.md at the repo root: it, the folder listing and the chapter files are the truth about what exists. This file explains why and what comes next; check anything it says against the live repo before repeating it to Zia.
 
 ## Status (2026-12-12, checked against the live repo at commit 18ab7322 on main)
+- 2026-12-14 (verified live, commit c6461a5): natural-contraction pass run on Books 1 to 4, all speakers. All changes were read with nearby context; chapters match the tested copy. Italics, quoted Book wording, hall notices, the knock phrase and counted-word lines stay formal. Older notes saying formal speakers or Book 3 do not contract are superseded. Not a full line-by-line read of the books.
 Chapters 1 to 24 are written and pushed (live listing: chapter_01.md to chapter_24.md). Chapters 18 to 24 were pushed in one run on 2026-12-12 between 06:05 and 06:44 IST by another session (commit messages name a Claude Code session). The Rite is done (14 and 15), the Stair is down (16), the supper at the Shelf (17), the count of the Ribs (18), the gallery and the bolted door (19), the collapse and the first Thin leak (20, the midpoint), the field measured (21), the Reckoner (22), the Old Wall (23) and Ferrow's walk (24).
 
 Zia ruled on 2026-12-12: chapters 10 and 15 stay as they are (over 3,000 is fine when the story needs it), a chapter 100 to 200 words under 2,300 is fine, and nothing is to be padded.

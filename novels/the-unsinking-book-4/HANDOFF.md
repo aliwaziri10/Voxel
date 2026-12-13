@@ -3,14 +3,13 @@
 Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and LEDGER_PART2.md in this folder. Verify every claim here against the live files before trusting it (LIVE_STATE.md first). Re-verify against live data; do not trust this doc at face value.
 
 ## State (2026-12-14, verified live from a fresh clone after the all-books run)
+- 2026-12-14 (verified live, commit c6461a5): natural-contraction pass run on Books 1 to 4, all speakers. All changes were read with nearby context; chapters match the tested copy. Italics, quoted Book wording, hall notices, the knock phrase and counted-word lines stay formal. Older notes saying formal speakers or Book 3 do not contract are superseded. Not a full line-by-line read of the books.
 - All 40 chapters drafted and pushed. Book total about 94,000 words. Arc One complete (chapter 40 leaves one door open, Below).
-- Contractions approved by Zia 2026-12-14 for Books 2 to 4; Book 1 also run for series consistency (Zia may reverse). Narration and casual speakers contract; formal speakers (Linnea, Ferrow, Lowell, Speaker, Dross, Anselm, Vey, clerks) and all italic notes, letters and logs do not.
 - All-books run (commit 9d169df6, script `scripts/proofread_unsinking.py`, workflow `.github/workflows/proofread-unsinking.yml`, report `novels/the-unsinking-series/PROOFREAD_ALL_REPORT.md`): contractions now 87 to 100 per 10,000 words in all four books (before: B1 15, B2 0.1, B3 0, B4 95); narration "very" capped near five per chapter (now 15 to 20 per 10,000, before 19 to 30).
 - Book 4 repairs confirmed live: ch.38 "*Did not.*" restored (the text says "two words more"); ch.35, 38, 40 knock phrase back to "it is I"; ch.8, 31, 38, 39 Ferrow notes and log formal again; ch.25 "words in it's" fixed; ch.36 "three words more carefully" (was "two"); ch.37 "the next five words" (was "four").
 - Checked: no clash for any name in the four books against the rest of the repo (Obbe clear; Barley is the grain). Dialogue by formal speakers in Book 4 has no contractions. No em dashes, digits, month or weekday names, or "particular" in any of the four books. Book 1 bells-as-hours are already gone.
 - This was a mechanical and targeted check, NOT a full line-by-line read of all four books.
 
-- 2026-12-14: all 5,744 changes of the natural-contraction pass (Books 1 to 4, all speakers) read; errors fixed in scripts/proofread_unsinking.py. Workflow run by Zia still PENDING; chapters unchanged until then.
 
 ## To do, in order
 1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker is not named on the page; BOOK_ARCS.md calls her Lady Harrowgate.
