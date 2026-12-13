@@ -86,6 +86,36 @@ Linnea was looking at the sky and counting days on her bandages. "She knows that
 
 Nobody contradicted her. She did not look as if she wished to be right.
 
+We stayed on the leads after the others had gone down, because somebody had to watch the ridge, and because I could not be got down until the float wore off. Linnea sat with her back to the chimney. The cloth on her hands had gone brown and stiff, and she was holding them away from her lap.
+
+"Those want changing," I said.
+
+"They want a great many things."
+
+"Fitch can do it."
+
+"Fitch cries." She looked at the ridge. "He is very gentle, and he cries the whole time, and I have to look after him." There was a long pause. "There is a clean strip in my pocket."
+
+I did it hanging at the end of the rope, a little above her, which is not the way that any physician would choose. I unwound the right hand first. The palm was not pretty. The rope had taken the skin from the heel to the roots of the fingers, and in one place it had gone deeper. I had not looked at it properly since the gatehouse. I had found reasons.
+
+"You may say that it is nothing," said Linnea. "People do."
+
+"It is not nothing. You held me with it."
+
+"I did."
+
+"I let go of yours, on the Stair."
+
+It was out before I knew that it was coming. I kept my eyes on the cloth and went round her wrist once, and twice. She did not move. Down in the yard the third rank were being taught to peel by the young Warden, and one of them shrieked with laughing, and stopped, as though she had broken a rule.
+
+"You did," said Linnea. "I have it written. I have read it over several times." She watched me tie the knot. "I wrote what happened. I did not write what I would have told you to do, if there had been time to ask me." She gave me the other hand. "There was not time to ask me."
+
+"What would you have told me?"
+
+"Tie it tighter," said Linnea. "It will slip."
+
+She did not say any more, and I did not make her. I tied it tighter. She shut her eyes against the sun, and left her hand lying in both of mine a good deal longer than the knot needed, and remarked that the barley was late.
+
 Vey climbed the ladder before we had finished. He came up one rung at a time with his ledger in his teeth, which I had never seen and do not expect to see again.
 
 "The barley cart did not come," he said, when he had taken the book out. "It was due by the paper of shelter. There is a notice on the far side of the new wall. A Warden threw it over, wrapped round a stone." He flattened it. "The Office regrets that rations cannot be delivered to a house with which it has no road."

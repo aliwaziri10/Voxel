@@ -34,7 +34,7 @@ We heard the lamp set down on the desk. We heard the chair. There was a long qui
 
 "You have left it at an angle," said Delver Valcourt.
 
-It was a quiet voice, dry and careful, with every letter in it finished off. He did not raise it. He did not turn it toward the door. He spoke as if the person he meant were standing at his elbow.
+It was a quiet voice, dry and careful, with every letter in it finished off. He did not raise it. He did not turn it toward the passage. He spoke as if the person he meant were standing at his elbow.
 
 Lucan's hand found my sleeve and gripped it until it hurt.
 
@@ -108,6 +108,30 @@ I could not stop rising after that. They had to tie me to Fitch. We came down th
 
 "For six years." He wiped his nose on the scarf. "He might have said."
 
+We might have walked straight in, if it had not been for the hole. We came over the Salt Hall on the way, and there was the hole that Fitch had made going up, black and ragged, and beside it, sitting on a kitchen chair that he must have carried up three ladders, was the Warden with the lamp. He had not believed in the cat after all.
+
+His chin was on his chest. He was not quite asleep. Every little while his head jerked and he said "Cat" in a firm voice, and looked about him, and settled again. There was no other way over. The ridge of the Salt Hall was a yard from his knee.
+
+Sorrel looked at him for a long time, and then she put her mouth to my ear, which was conveniently overhead. "He has been up since yesterday," she said. "Listen to him breathe. He wants to be told that it is all right."
+
+Before anybody could stop her she walked along the ridge in her soft boots, straight up to the chair, and began, very low and without any rise or fall, to give him the price of barley. She gave him oats. She gave him hay by the bale in three towns. His head went down. She got as far as straw, and he smiled, and she beckoned.
+
+We crossed behind the chair one at a time. Lucan stopped beside it. The man's coat had slipped from his shoulder, and Lucan, who had never in his life, I should think, put a coat on anybody but himself, drew it up again and tucked it under the sleeping chin. He did it badly. He did not seem to know that he had done it.
+
+Dross was waiting at our gate. He had a lamp and the ledger, and he held the ledger open at the page where he had written us down going out.
+
+"That is three who were to go," he said, "and one who was to go instead of another, which I have entered as four. That is four back." He raised the lamp. "That is a cloak. There was no cloak. That is a hat. Where are Pennywhistle's stockings?"
+
+Fitch looked down. He was quiet for a long moment.
+
+"On the arm," he said, "of the coat stand."
+
+Nobody had brought them. They were lying, or hanging, in the upper passage of the Valcourt house, two large wet stockings of House grey with his name stitched inside the tops by his mother.
+
+"He will find them," said Fitch, in a hollow voice.
+
+"He walked past them once," said Lucan. He thought about it. "I expect that he will have them washed."
+
 Anselm was in the yard. He was sweeping in the grey light, among the third rank, who lay asleep on sacks, and he went round them with great care, not to wake a single one. I came down on the end of Fitch's rope in front of him. I did not wait to be untied.
 
 "Delver Valcourt sends a message," I said. "He says that the line has been asked about."
@@ -120,6 +144,6 @@ I had seen Anselm tired, and sour, and once, very nearly, amused. I had never se
 
 "You know by whom."
 
-He leaned the broom against the pump. He did it with his whole attention, setting the head of it square on the stones, and when it was standing he let go of it, and it was some time before he let go of it entirely.
+He leaned the broom against the pump. He did it with his whole attention, setting the head of it square on the stones, and when it was standing he let go of it, and it was a long while before he let go of it entirely.
 
 "Then it will not wait till I am ready," he said.
