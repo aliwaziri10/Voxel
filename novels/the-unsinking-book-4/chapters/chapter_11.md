@@ -96,9 +96,21 @@ A hundred and three people drew breath. I do not think I have ever heard such a 
 
 The grey Warden rolled up the paper. He did it very slowly, and very carefully, as one folds a flag, and he looked at none of us.
 
-"The Speaker will be informed," he said. "The order will be served again, under her seal. I would advise you all to consider your position." He turned to the gate. "I would advise you, in particular, to be inside when it is done."
+"The Speaker will be informed," he said. "The order will be served again, under her seal. I would advise you all to consider your position." He turned to the gate. "I would advise you, above all, to be inside when it is done."
 
 He went. The Wardens went after him. The clerk, dripping, went last, with a handkerchief to his nose and a very long look at the kitchen door. The little door in the Slate wall opened to let them out, and closed behind, and I heard its latch drop.
+
+When it had dropped Vey sat down on the edge of the pump trough, rather suddenly, with the ledger on his knees. His fingers were shaking so that the pen would not stay in them.
+
+"I have never in my life," he said, "written down a thing I could not prove."
+
+"You have not," said Linnea. She knelt on her good knee beside him and turned the ledger to the day's page. "Nobody departed. That is true. Nobody has departed through any door the Office knows of."
+
+Vey looked at her for a long moment. Then, very slowly, in his best hand, he wrote: *Cindra Thale, hauler. Present in the kitchen at dawn on the tenth, witnessed by the Warden.* He blotted it. "It is a different thing," he said, "to record a lie and to record a witness. I have only done the second. I find that I can bear it."
+
+The young Warden had sat down on the other end of the trough, beside the puddle where the clerk had been, with his half-peeled onion in his lap. He was staring at nothing. "I lied to the Office," he said, to nobody. "It was quite easy. I did not know it would be so easy."
+
+"Record it as a cost," said Linnea, gently, and I do not think she meant it unkindly.
 
 "We have won," said Fitch, from the kitchen door, in his own voice, with the shawl in his hand. "I would like that on the record. I was very convincing."
 
@@ -117,3 +129,11 @@ The House was shut. There was no way in and no way out.
 "That is five," said Fitch, kindly. "Four of us, and you."
 
 "I shall have to write that I was detained," said Dross. He thought about it. "I shall have to write that I was detained by my own wall."
+
+"There is the water," said Linnea. She had not looked up. She was ruling a line across a clean page, and her voice was perfectly level. "The pump is fed by a lead pipe from the Terraces. It runs under the lane. It runs, therefore, under the wall, and a wall that has feet has weight, and a pipe under a weight is a pipe that will crack." She wrote a figure and underlined it. "We have barley for nine days. We have water for as long as the cistern in the wash house holds, which Vey puts at two."
+
+Nobody said anything. In the yard behind us a goat began to drink noisily from the trough.
+
+"Then we shall need a second pipe," said Lucan.
+
+"We shall need a roof," said Linnea, and looked at me.
