@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d786320c` (2026-12-13 17:52 IST).
+Built from commit `25aa558d` (2026-12-13 17:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 35 | 35 | 2026-12-13 17:52 IST | 2026-12-13 09:36 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 35 | 35 | 2026-12-13 17:53 IST | 2026-12-13 09:36 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `25aa558d` 2026-12-13 17:53 IST: Book 4 ch35: extend (Thinning cost, the scolding that sticks, the voices above, the clerk with the tea) and drop hedge phrasing
 - `d786320c` 2026-12-13 17:52 IST: Book 4 ch35: Let Go (the dive after Anselm, the knots at the end of Isaura's cord, Letting Go, Altitude 4 Unseat, the answering knock)
 - `3d264554` 2026-12-13 10:48 IST: The Unsinking Book 4: chapters 32 to 34
 - `6b5a287f` 2026-12-13 09:36 IST: Book 4 handoff: chapters 1 to 31 state
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1138b8b9` 2026-12-13 09:25 IST: Book 4 ch25: Terms (supplied by Zia; pushed verbatim, not in repo before)
 - `cf8f8da9` 2026-12-13 07:34 IST: Book 4 ch24: The Stile
 - `cd466d3a` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear, style fixes
-- `164b3616` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear, sub-beats: the slipped pipe and the fire
