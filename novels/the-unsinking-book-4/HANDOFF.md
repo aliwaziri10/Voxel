@@ -11,7 +11,7 @@ Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinki
 
 ## To do, in order
 1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker's name is not on the page in this book; BOOK_ARCS.md calls her Lady Harrowgate. Decide whether the name appears in Book 5.
-2. Lift the chapters under the 2,300 floor without padding: ch.24 (about 2,100), 29 (2,194), 31 (2,112), 32 (1,899), 33 (1,910), 34 (1,819), 8, 9, 20, 22, 23. Chapters 32 to 34 are short but are the climb; add only sensory or character beats.
+2. Full proofread: follow PROOFREAD_PLAN.md. Chapter 24 (2,108 words) is accepted by Zia on 2026-12-14; do not lengthen it. Chapters within about 200 words of the floor are fine. Chapters 32 to 34 are shorter than that but are the climb; add only sensory or character beats, never padding.
 3. Second read of chapters 17 to 23 and 29 to 34 (fresh eyes) for small slips. Known: ch.9 Lucan says "the three in the House who are named"; ch.3 has "something still" flagged earlier.
 4. Check the name "Obbe" (ch.31) against the whole repo before any reuse.
 5. Check that chapters 29 and 31 quote the paper the same way as chapter 25.
