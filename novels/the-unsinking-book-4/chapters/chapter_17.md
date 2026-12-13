@@ -90,7 +90,7 @@ The Warden stopped. He looked up. "Who is that?"
 
 "I cannot go inside, sir. I am inside. It is the difficulty."
 
-It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She did not drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before with something. Water, perhaps. Children who are not allowed to eat grow very clever at it.
+It went on for as long as it takes to feed a line of children. I saw it from under Dross's armpit. The girl took the ladle first. She did not drink. She passed it to the small boy, and he drank and passed it on, and it went along the line from hand to hand, one hand leaving the stone at a time, so that there were always thirty-nine pushing and the wall never knew. They had done this before, with water, perhaps. Children who are not allowed to eat grow very clever at it.
 
 The kettle came back empty. I brought it up light and fast, and Fitch took it over the sill, and somebody had scratched a mark in the soot on its side with a fingernail. It was a small round bowl with a line over it.
 
@@ -116,7 +116,7 @@ I wanted very much to say yes. Lucan looked at me, and I saw that he wanted me t
 
 She was quiet for so long that I thought the wall had woken. "Nobody has said that they did not know," she said at last. "Not once, since we came." She breathed. "I will tell the ones near me. Not the boy by the lamp. He tells."
 
-We did it all on the floor of the long room that night, without the dough. Linnea stood them in their rows in the dark and had them walk to their places, again and again, until the children from the lower lanes could do it with their eyes shut. Vey wrote down each name and its row. Lowell went last among them with the goose and patted people on the shoulder in a general way. I wrote what she told me to write. Near midnight she had me turn back to the first page of the day, and she looked at it for some time.
+We did it all on the floor of the long room that night, without the dough. Linnea stood them in their rows in the dark and had them walk to their places, again and again, until the children from the lower lanes could do it with their eyes shut. Vey wrote down each name and its row. Lowell went last among them with the goose and patted people on the shoulder in a general way. I wrote what she told me to write. Near midnight she had me turn back to the first page of the day, and she looked at it for a long while.
 
 "You have put my name," she said.
 
