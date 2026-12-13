@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `abc8cfb8` (2026-12-14 03:30 IST).
+Built from commit `e7342d76` (2026-12-14 03:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `e7342d76` 2026-12-14 03:33 IST: Book 4: one-pass proofread script (contractions approved by Zia 2026-12-14)
 - `abc8cfb8` 2026-12-14 03:30 IST: Book 4: proofread plan and first findings (ch1-2 read); ch24 length accepted by Zia
 - `6d35420d` 2026-12-14 01:45 IST: Book 4 complete: LEDGER_PART2 (chapters 21 to 40), HANDOFF rewrite, series STATUS refresh
 - `cb93ef53` 2026-12-14 01:44 IST: Book 4 ch24: remove unaudited Warden name, add Cindra's "let go and run" exchange and the hush inside the ring
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e241b1fe` 2026-12-13 17:54 IST: Book 4 ch36: The Window (the Speaker seen; the knock heard by all; R2: the plate opened, the pillar was bait; the Well breathes out; the doors open)
 - `25aa558d` 2026-12-13 17:53 IST: Book 4 ch35: extend (Thinning cost, the scolding that sticks, the voices above, the clerk with the tea) and drop hedge phrasing
 - `d786320c` 2026-12-13 17:52 IST: Book 4 ch35: Let Go (the dive after Anselm, the knots at the end of Isaura's cord, Letting Go, Altitude 4 Unseat, the answering knock)
-- `3d264554` 2026-12-13 10:48 IST: The Unsinking Book 4: chapters 32 to 34
