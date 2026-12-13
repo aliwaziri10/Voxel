@@ -1,64 +1,32 @@
 #!/usr/bin/env python3
-"""One-pass mechanical proofread of The Unsinking, Book 4. Safe to run twice.
-Contracts narration, and dialogue only where the paragraph shows a casual speaker.
-Writes PROOFREAD_REPORT.md listing the lines that still need a human-style read."""
-import re, glob, pathlib
+"""Second pass: hand-judged trims of repeated words in Book 4. Safe to run twice."""
+import pathlib
 
-BOOK = pathlib.Path("novels/the-unsinking-book-4")
-FORMAL = r"Linnea|Ferrow|Lowell|headmaster|Speaker|Dross|clerk|voice|surgeon|Anselm"
-CASUAL = r"Fitch|Sorrel|Cindra|my aunt|Brannoch|Lucan|said I\b|I said"
-PAIRS = {"did not": "didn't", "do not": "don't", "does not": "doesn't", "was not": "wasn't",
-         "were not": "weren't", "could not": "couldn't", "would not": "wouldn't",
-         "should not": "shouldn't", "is not": "isn't", "are not": "aren't", "had not": "hadn't",
-         "has not": "hasn't", "have not": "haven't", "will not": "won't", "cannot": "can't"}
-# these only contract when another word follows ("there it is." must stay)
-FOLLOWED = {"I am": "I'm", "it is": "it's", "that is": "that's", "there is": "there's"}
-
-def keep_case(old, new):
-    return new[0].upper() + new[1:] if old[0].isupper() else new
-
-def contract(text):
-    for a, b in PAIRS.items():
-        text = re.sub(r"\b%s\b" % a, lambda m: keep_case(m[0], b), text, flags=re.I)
-    for a, b in FOLLOWED.items():
-        text = re.sub(r"\b%s\b(?= [A-Za-z])" % a, lambda m: keep_case(m[0], b), text, flags=re.I)
-    return text
-
-def paragraph(p):
-    if p.startswith("#") or p.startswith("<!--"):
-        return p
-    parts = re.split(r'("[^"]*")', p)
-    outside = " ".join(parts[0::2])
-    casual = bool(re.search(CASUAL, outside)) and not re.search(FORMAL, outside)
-    return "".join(contract(x) if (i % 2 == 0 or casual) else x for i, x in enumerate(parts))
-
-FIXES = {
-    1: [("in a sealed hall in autumn.", "in a sealed hall last autumn.")],
-    2: [("It sat in my stomach like a stone.", "That sniff sat in my stomach like a stone."),
-        ("the help of a very tall person's arms", "the help of Dross's long arms")],
+BOOK = pathlib.Path("novels/the-unsinking-book-4/chapters")
+EDITS = {
+ 3: [("sat down, quite suddenly, on the floor", "sat down all at once on the floor"), ("It was also very useful", "It was also useful")],
+ 7: [("The night was very still.", "The night was still."), ("It was a long time coming, a long count of ninety", "It was slow in coming, a count of ninety")],
+ 8: [("She was silent for a long time.", "For a while she didn't speak."), ("had hoped very much", "had hoped hard")],
+ 11: [("a very small, very bleak smile", "a small, bleak smile"), ("It was a very slow dance, and a very silent one", "It was a slow dance, and a silent one"), ("He did it very slowly, and very carefully", "He did it slowly and with care")],
+ 12: [("made a very small, very distant sound", "made a small, distant sound"), ("began to sag, a very little", "began to sag, a little")],
+ 20: [("was very likely the worst thing", "was likely the worst thing")],
+ 29: [("The afternoon was very long.", "The afternoon dragged."), ("very small and very steady", "small and steady")],
+ 35: [("A very long way below me", "Far below me")],
+ 36: [("a very heavy thing at the end of a very long road", "a heavy thing at the end of a long road")],
+ 37: [("He nodded at me, very slowly", "He nodded at me, slowly")],
+ 39: [("It was very light. The cover", "It weighed almost nothing. The cover"), ("round and quick and very small", "round and quick and small")],
+ 40: [("It was very low and very far down", "It was low and far down"), ("It only lifted, very slightly,", "It only lifted, a little,")],
 }
-FLAGS = r"\bvery\b|\ba long (?:while|time)\b|\bsome(?:thing|how|where)?\b|\bI did(?: not|n't) know\b"
-
-report = ["# Book 4 proofread report", "", "Lines still to judge by reading. Format: chapter, line, text.", ""]
-for n in range(1, 41):
-    f = BOOK / "chapters" / ("chapter_%02d.md" % n)
+done = missing = 0
+for n, pairs in EDITS.items():
+    f = BOOK / ("chapter_%02d.md" % n)
     text = f.read_text(encoding="utf-8")
-    for old, new in FIXES.get(n, []):
+    for old, new in pairs:
         if old in text:
-            text = text.replace(old, new)
-        elif new not in text and contract(new) not in text:
-            report.append("- ch.%d: FIX NOT APPLIED: %s" % (n, old))
-    text = "\n".join(paragraph(p) for p in text.split("\n"))
+            text = text.replace(old, new, 1)
+            done += 1
+        elif new not in text:
+            missing += 1
+            print("NOT FOUND ch.%d: %s" % (n, old))
     f.write_text(text, encoding="utf-8")
-    report.append("## Chapter %d (%d words)" % (n, len(text.split())))
-    for i, line in enumerate(text.split("\n"), 1):
-        hits = re.findall(FLAGS, line, re.I)
-        if len(hits) >= 2:
-            report.append("- line %d: %s" % (i, line))
-(BOOK / "PROOFREAD_REPORT.md").write_text("\n".join(report) + "\n", encoding="utf-8")
-
-lock = BOOK / "CANON_LOCK.md"
-lock.write_text(lock.read_text(encoding="utf-8").replace(
-    "No contractions in narration or dialogue.",
-    "Contractions are used in narration and in casual speech; formal speakers do not contract (approved by Zia, 2026-12-14)."),
-    encoding="utf-8")
+print("applied", done, "not found", missing)
