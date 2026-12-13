@@ -98,7 +98,7 @@ I saw one thing through it before I could stop myself. It was a wall, hung with 
 
 He pulled me on, past the door and round the corner to a small cold washroom with a marble basin, and shut the door behind us, and set the candle on the shelf. His hands were shaking so badly that the flame jumped.
 
-"Listen," said Lucan. "I have very little time, and a Warden is counting the length of this errand. Your Drummond sent me a copy of her chart. Do not look like that, she sent it by Fitch, wrapped round a bun. I have read it." He took a breath. "The order reaches your gate at dawn tomorrow. They will come for the three in the House who are named, and for the one who is not, and they will call it protection. There is no more time for choosing. The door under the Under Street has two keys. Mine is at the far end. The near end is in the floor of your own coal cellar, under the wash house, and the only person in Highmarch who still holds that key is your groundskeeper."
+"Listen," said Lucan. "I have very little time, and a Warden is counting the length of this errand. Your Drummond sent me a copy of her chart. Do not look like that, she sent it by Fitch, wrapped round a bun. I have read it." He took a breath. "The order reaches your gate at dawn tomorrow. They will come for the four in the House who are named, and for the one who is not, and they will call it protection. There is no more time for choosing. The door under the Under Street has two keys. Mine is at the far end. The near end is in the floor of your own coal cellar, under the wash house, and the only person in Highmarch who still holds that key is your groundskeeper."
 
 "Anselm."
 

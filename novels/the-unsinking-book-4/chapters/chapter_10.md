@@ -60,6 +60,8 @@ They came down out of the vault like teeth. Three of them, three great slabs of 
 
 I put my palm on the first slab.
 
+Under that much stone I had perhaps a quarter of what I had in the open air. I could feel the other three quarters missing, as a man feels for a stair that is not there. Whatever I did down here I would have to do small, and close, and pay full price for it.
+
 It was warm. It was humming under my hand, and I let the cold go into it, a hand's width of it, as I had let it go into the postern. The hum dropped. The seal went blind. I felt it go, like a dog that has stopped hearing a whistle.
 
 "Down," I said. "All of you. Stay inside the ring. Touch me and stay touching me. A hand's width. No farther."
@@ -110,7 +112,7 @@ We were on a ledge of rock above a ravine. Below us, black and steep, went the t
 
 He did not look round.
 
-Cindra went out onto the ledge with the basket on her arm. She walked up to him quite steadily, in the voice she used for carts that were in the wrong place, and held out one of her apples, red and polished, on the flat of her hand.
+Cindra went out onto the ledge with the basket on her arm. She walked up to him quite steadily, spoke in the voice she used for carts that were in the wrong place, and held out one of her apples, red and polished, on the flat of her hand.
 
 "For the wall," she said.
 
@@ -130,7 +132,7 @@ She turned. I could not see her face, but I saw her put her hand to her pocket, 
 
 "I know, you great fool." She let me go. "It is why I am walking up a goat path in the dark with a basket of apples."
 
-She went. She did not look back. Haulers do not. I watched her figure grow small on the path, and thin, and vanish into the wind and the black, toward the old goatherd's hut at the foot of the Crown where nobody had slept for thirty years, and I stood there until Sorrel took my sleeve.
+She went. She did not look back. Haulers do not. I watched her figure grow small on the path, and thin, and vanish into the wind and the black, toward the old goatherd's hut at the foot of the Crown where I supposed that nobody had slept for thirty years, and I stood there until Sorrel took my sleeve.
 
 Lucan was still on his knees by the door. He had put the little silver key back in his pocket, and I saw him look at the sagging hinge, and the bent prop, and the long dark street behind us, and understand that none of it could be put back.
 

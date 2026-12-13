@@ -2,7 +2,7 @@
 
 The clerk had waited all summer to measure me, and he was not going to be hurried now.
 
-He stood in the middle of the anteroom with his bone spool in one hand and his long pale face tipped toward the ceiling, counting something under his breath that was not me. I stood in front of him with my arms held out like a scarecrow. Fitch leaned by the door with a bun in each hand, because he had decided that the Speaker's Office was a place where a person ought to be ready for anything. Linnea sat on the only bench with her pole across her knees and her ledger on top of the pole, and every time the clerk sighed she wrote down the time. The page was nearly full.
+He stood in the middle of the anteroom with his bone spool in one hand and his long pale face tipped toward the ceiling, his lips moving over a count that had nothing to do with me. I stood in front of him with my arms held out like a scarecrow. Fitch leaned by the door with a bun in each hand, because he had decided that the Speaker's Office was a place where a person ought to be ready for anything. Linnea sat on the only bench with her pole across her knees and her ledger on top of the pole, and every time the clerk sighed she wrote down the time. The page was nearly full.
 
 "That is five," said Dross.
 

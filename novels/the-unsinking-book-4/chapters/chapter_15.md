@@ -94,7 +94,7 @@ There was a long quiet. Then she said it, all in one breath, like a lesson. "Tha
 
 Behind me, Fitch made a sound.
 
-I did not turn. I heard the ladle slide out of his fingers and strike the straw. "I made that up," he said, in a voice like a boy of five. "I made it up in the kitchen with an onion. It was for the hauler. It was a joke."
+I did not turn. I heard the ladle slide out of his fingers and strike the straw. "I did that," he said, in a voice like a boy of five. "I stood in the kitchen in a shawl and coughed it at the clerk. It was for the hauler. It was a joke."
 
 "It is not a joke now," said Linnea, very low. "He took it and used it. It is not your fault, Pennywhistle. It is a very good lie. That is why he picked it."
 

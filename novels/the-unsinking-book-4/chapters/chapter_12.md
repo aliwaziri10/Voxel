@@ -10,7 +10,7 @@ Lucan weighed what a coat weighs, and I was holding him over a drop of four stor
 
 "I know that too. Do not kick."
 
-We were crossing the gap between the Winding House roof and the roof of the tanners' loft, which was the width of a street and four stories above it, in the dark of the eleventh night. The Slate wall rose out of the lane below like a grey cliff. Beyond it the street ran on empty and lamp-lit, with a Warden at every crossing, and I could see the top of the nearest one's head, perfectly round, turned upward in the lamplight like a coin. I had Lucan by the wrist. I had the cold spread out of my hand into his sleeve, a single thin film of it, and it was the first time in all my life that I had lifted a person on purpose.
+We were crossing the gap between the Winding House roof and the roof of the tanners' loft, which was the width of a street and four stories above it, in the dark of the eleventh night. The Slate wall rose out of the lane below like a grey cliff. Beyond it the street ran on empty and lamp-lit, with a Warden at every crossing, and I could see the top of the nearest one's head, perfectly round, turned upward in the lamplight like a coin. I had Lucan by the wrist. I had the cold spread out of my hand into his sleeve, a single thin film of it, and I had never held one so for so long. I had taken the weight off people before, in a hurry, for the length of a breath. I had never carried one across a street.
 
 It was not the ring. It was the other thing, the oldest thing I could do, the first Altitude, the one Cindra's rope had been tied against since I was nine. A touched thing, lightened. He weighed no more than his scarf, and he hung from my hand like a leaf from a twig, and when I jumped he came with me, and we went over the street together in a long slow arc with the whole city turning underneath.
 
@@ -76,7 +76,7 @@ Lucan put his palm on the north valve.
 
 The water went down with a roar.
 
-I had not been ready for the noise. It went down the old pipe in the north wall like a train in a tunnel, a deep thunder that shook the slates under our boots, and it went on and on and on, and somewhere below us in the dark I heard a window bang, and a voice, and a second.
+I had not been ready for the noise. It went down the old pipe in the north wall like a rockfall in a shaft, a deep thunder that shook the slates under our boots, and it went on and on and on, and somewhere below us in the dark I heard a window bang, and a voice, and a second.
 
 "That is a great deal of water," said Sorrel, calmly. "Run."
 

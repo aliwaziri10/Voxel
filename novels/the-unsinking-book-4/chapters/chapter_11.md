@@ -28,7 +28,7 @@ The order had come at dawn, as he had said. There were eight of them, a grey War
 
 "By order of the Speaker, for their protection against the dangers of the Well's breathing, the persons named below are to be conveyed to the Office and kept there at the Speaker's charge until the closure is lifted. Cindra Thale, hauler. Perrin Vey, Master of Stores. Idris Lowell, headmaster. Anselm Brannoch, groundskeeper."
 
-Nobody moved. A goat in the corner of the yard said something to itself.
+Nobody moved. A goat in the corner of the yard made a private remark.
 
 "The persons named will step forward," said the grey Warden.
 
@@ -120,7 +120,7 @@ I would like to say that it was a triumph. It was a morning, and then it was noo
 
 "Come and see," she said. "It is the wall."
 
-We went to the gate. The Slate wall stood across the lane, as it had stood for a week, with its little door in the middle, and I saw at once what was wrong with it, and I think everyone else saw it in the same moment. There was no longer a lane between the wall and the gate. There was no longer a step. The stone stood hard against the iron bars, and a hairline of dust still sifted down between them, and the little door, where it had been, was a smooth grey patch with no seam.
+We went to the gate. The Slate wall stood across the lane, as it had stood for a week, with its little door in the middle, and I saw at once what was wrong with it, and I think everyone else saw it in the same moment. There was no longer a lane between the wall and the gate. There was no longer a step. The stone stood hard against the planks of the gate, and a hairline of dust still sifted down between them, and the little door, where it had been, was a smooth grey patch with no seam.
 
 The House was shut. There was no way in and no way out.
 

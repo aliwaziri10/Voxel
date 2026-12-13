@@ -74,7 +74,7 @@ The ink had faded to a brown smear, but the shape of the letters was still there
 
 I said it plainly. I told her all of it, the warm cord, the wet name, the pebble gone hot. She heard it out with her face shut, and then took a lump of lye soap from the shelf and scrubbed my wrist until it smarted, hard, the way she would have scrubbed a pot.
 
-The ink came away. The soap did not. It was warm all the way down to the bar, like a bun just broken open, and she stood a long moment looking at her own hand.
+The ink came away. The soap was another matter. It was warm all the way through the bar, like a bun just broken open, and she stood a long moment looking at her own hand.
 
 "Do not tell Anselm," said Cindra, "that I did that."
 

@@ -17,6 +17,10 @@ Written 2026-12-12. The series files in the-unsinking-series (CANON_LOCK.md, BOO
 - The ridge road climbs from the House's quarter to the Crown, a broken ring of tall pillars that lean away from the Well. A stone stile marks the lowest edge of the Crown. Anselm has not gone past it for thirty years (4b). DELEGATED.
 - The lockdown (DELEGATED): every gate and the cage shaft held by Granite (Standing) Wardens in rotation; Slate (Sealing) Wardens raise walls across the streets in order from the top of the Upper Street down. Walls, once raised, stay raised unless a Slate Warden lowers them. Standing and Sealing cost Reserve; a Warden is wrung out after a few large uses; so every held gate has a rotation.
 
+## Rules fixed in the chapters (DELEGATED, 2026-12-13)
+- Sealed rock and tunnels cut Emrys's Lift and his Thin ring to about a quarter (series rule; shown in ch.10).
+- The long breath: the Well's rare great out-breath takes weight out of the world for a short count. Lamps and walls stay; flags and smoke hang still; Wardens sleep; Slate goes soft and takes the print of a hand, and sets hard again when the weight returns. Emrys rises first and highest. It only happens to the world; no one can make it or steer it. Sorrel feels it coming in open air. It came on days 1, 6, 11 and 14; the next is dawn of day 16 (ch.16).
+
 ## Calendar (CALENDAR.md is the source)
 Book 4 is Year 2 autumn. Emrys counts by season, for example "the first day of autumn"; month names, weekday names and digits are never printed. September 1 is day one of autumn. His birthday, October 20, is day fifty. Term ends November 20 (day eighty-one).
 

@@ -6,7 +6,7 @@ She had posted Sorrel on the ridge of the gatehouse roof at first light on the f
 
 "I should like to understand it," I said, "before I am dead."
 
-"You will not be dead. I have it under WHAT IS THERE." She did not look up. "On the seventh day, in the kitchen, you rose a hand's width off the stool and said it was the soup. On the eleventh night you rose on the roof and said it was fear. It was neither. Sorrel felt the Well turn at the very moment you rose, both times. Each time the Well breathes out, the weight goes out of the world a little, and you have so little weight left that you go first." She pulled the knot tight. "Tomorrow, or today, it will breathe out harder. And when it does, I want you up in the air with a rope on you and a pencil in your head, because there is no other place in Highmarch from which a person can see every wall at once."
+"You will not be dead. I have it under WHAT IS THERE." She did not look up. "On the sixth day, at the postern, you went up past the washing and said it was the ring. On the eleventh night you rose on the roof and said it was fear. It was neither. Sorrel felt the Well turn at the very moment you rose, both times. Each time the Well breathes out, the weight goes out of the world a little, and you have so little weight left that you go first." She pulled the knot tight. "Tomorrow, or today, it will breathe out harder. And when it does, I want you up in the air with a rope on you and a pencil in your head, because there is no other place in Highmarch from which a person can see every wall at once."
 
 "That is a dreadful plan."
 
@@ -146,7 +146,7 @@ Down in the lane I could hear the hum begin again, rising out of the stone like 
 
 Sorrel had come down off the ridge and was sitting in the gutter with her knees drawn up and her arms round them. She did not answer for a long time.
 
-"It has come on the first day, and the seventh, and the eleventh, and today," she said, at last, flatly. "Six nights, and four, and three. It is shortening. The next gap is two." She put her chin on her knees. "That is the dawn of the sixteenth day."
+"It has come on the first day, and the sixth, and the eleventh, and today," she said, at last, flatly. "Five nights, and five, and three. It is shortening. The next gap is two." She put her chin on her knees. "That is the dawn of the sixteenth day."
 
 "That is the day he said," said Lucan.
 
