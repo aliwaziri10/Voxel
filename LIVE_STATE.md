@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `321855a6` (2026-12-13 17:57 IST).
+Built from commit `cbbb669b` (2026-12-14 01:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-12 01:46 IST | 2026-12-08 16:57 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-12 01:48 IST | 2026-12-11 18:15 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-12 11:58 IST | 2026-12-12 09:24 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 38 | 38 | 2026-12-13 17:57 IST | 2026-12-13 09:36 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 38 | 38 | 2026-12-14 01:38 IST | 2026-12-13 09:36 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-08 16:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `cbbb669b` 2026-12-14 01:38 IST: Book 4 ch38: extend (Fitch, Cindra scene), fix hedge and stray line
 - `321855a6` 2026-12-13 17:57 IST: Book 4 ch38: Not as the Examiner (Ferrow's confession, the leaf from the grey book, the plan to seal the plate, Linnea reads the ink)
 - `9db945ac` 2026-12-13 17:56 IST: Book 4 ch37: fix timeline line (knocked, waited eleven years) and hedge wording
 - `95410d20` 2026-12-13 17:56 IST: Book 4 ch37: Whether or Not the Office Is Able (the House comes up the stair, the terms in writing, the gate lamp relit, Linnea's third column)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `aa3ab890` 2026-12-13 09:30 IST: Book 4 ch27: scan fixes, Cindra awake, Fitch asks what Basalt could do, Lucan's father, yard-lamp memory (extended)
 - `f9df04f1` 2026-12-13 09:30 IST: Book 4 ch26: scan fixes (hedge words, negative parallelism, "had never been so ordinary")
 - `1e78711d` 2026-12-13 09:29 IST: Book 4 ch28: The Line (the sounding, the three tugs, Isaura's last request, Ferrow keeps the letter of the paper)
-- `768b1e7e` 2026-12-13 09:27 IST: Book 4 ch27: What the Plate Took (Brindle at the stile; Anselm tells the thirty years; the clerk with the grey book; someone is counting)
