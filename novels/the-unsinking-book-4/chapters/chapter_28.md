@@ -1,10 +1,10 @@
 # Chapter 28: The Line
 
-"It was the autumn you were four," said Anselm. "She came to the shed for oil, as she did every year, with that cord at her belt and a pencil behind her ear. And I told her."
+"It was the autumn you were three," said Anselm. "She came to the shed for oil, as she did every year, with that cord at her belt and a pencil behind her ear. And I told her."
 
 He did not say why. I think that he did not know. He sat with his big hands hanging between his knees and told it flatly, as a man counts out change, and the fire burned low and the pillars stood round us in the dark like people waiting for their turn to speak.
 
-"I was proud of it, Emrys. That is the shameful part. I had carried that secret for twenty years, and nobody on the whole Rim had ever been clever enough to ask me a question that came near it. And she was. She asked me what was wrong with the Crown, and I said nothing, and she said, 'Then why do you look at it as though it had spoken to you?' I had no answer. So I told her about the watch, and the plate, and the counting."
+"I was proud of it, Emrys. That is the shameful part. I had carried that secret for seventeen years, and nobody on the whole Rim had ever been clever enough to ask me a question that came near it. And she was. She asked me what was wrong with the Crown, and I said nothing, and she said, 'Then why do you look at it as though it had spoken to you?' I had no answer. So I told her about the watch, and the plate, and the counting."
 
 "In threes," said Linnea.
 
@@ -20,13 +20,13 @@ Fitch had edged closer to Lucan without noticing. Lucan did not seem to mind.
 
 "How long?" said Sorrel.
 
-"As long as I could make it. Longer than I thought a line could be." He almost smiled. "We took it to the north lip of the ridge, where the rock drops sheer into the Well. She paid it out and I held the drum. We did it at dawn, in spring, when there was nobody to see. I held the cord, and she called the marks as they went over, one knot to each ten fathoms, and when we had run it out to the end, the line was still going."
+"As long as I could make it. Longer than I thought a line could be." He almost smiled. "We took it to the north lip of the ridge, where the rock drops sheer into the Well. She paid it out and I held the drum. We did it at dawn, in spring, when there was nobody to see. I held the cord, and she called the marks as they went over, one knot to each ten fathoms, and I stopped counting them after the first thousand."
 
-"It did not stop," I said.
+"And it never stopped," I said.
 
 "It stopped," said Anselm. "I felt it go slack in my hands. We had gone down a very long way. She stood at the edge with her eyes shut and her hand on the line, and she said, 'That is the weight on the bottom. That is a floor.' She said it quite softly. And then, a moment after that, the cord moved."
 
-He put out his hand. He closed it. In the dim light of the fire he looked like a man holding something he had held a very long time.
+He put out his hand. He closed it. In the dim light of the fire he looked like a man holding a rope that he had held for a very long time.
 
 "Three tugs," said Anselm. "Then a rest. Then three more."
 
@@ -66,7 +66,7 @@ It was beginning to grow grey in the east. I had not noticed. A pale seam had op
 
 "I do not know. Your father may. He would have signed for it." Anselm did not wait for an answer. "She came to the shed that night. She was not afraid. I want that understood. She was angry. She said, 'They have not argued with the number, Anselm. They have not said it is wrong. They have only said it is not known. That is not an answer. That is a door being shut.'"
 
-I found that I was gripping my own knees. Cindra's hand was still lying open on the blanket in the grey light, and I looked at it, and I could not look at anything else.
+I found that I was gripping my own knees. Cindra lay on her door with her eyes open, looking up at the pale sky, and she did not look at me, and I could not look at anything else.
 
 "The storm came three days later," said Anselm. "You remember it, Emrys. You were in bed. It was the worst we had in ten years. She came to me at dusk with a lantern, and she was wearing her old coat, and she stood in the door of the shed and said, 'I am going to the plate.'"
 
@@ -81,6 +81,8 @@ He stopped. For a long time he did not go on. I could hear my own breath, and Li
 "Nothing?" I said.
 
 "Nothing. Not that she loved you. Not that she would be back. Not that she had gone to the plate. I said, 'Isaura, you cannot ask me that,' and she said, 'Anselm, if he knows what I know, they will come for him. Let him grow up in the dark. Let him think the worst of me, if he must. A boy who thinks his mother left him will not go looking.'"
+
+"Isaura, you proud fool," said my aunt, to the sky.
 
 It was very quiet on the hill.
 
@@ -104,7 +106,7 @@ We stood there. Below us the lamps of the Upper Street went out one by one as th
 
 "Anselm said that she did not say it." Linnea kept her eyes on the town. "He did not say that she did not mean it. I have been reading his columns for a year. He is a man who has never once told a lie that he did not have to carry. I would take it that he did not tell you what he did not know."
 
-I did not answer. A small, cold, ugly feeling had begun to open in my chest, like a door in a cellar that I had thought was a wall. It was not hope. I had not the strength for hope. It was only the knowledge that I had had the wrong sum for eleven years.
+I did not answer. A small, cold, ugly feeling had begun to open in my chest, like a door in a cellar that I had thought was a wall. I had not the strength for hope. This was only the knowledge that I had had the wrong sum for eleven years.
 
 "Emrys," said Sorrel.
 
@@ -134,13 +136,13 @@ He had come up the goat path so quietly that none of us had heard. He stood at t
 
 I heard Linnea draw her breath.
 
-"The door has stuck," said Ferrow, gently. "A Slate hand lost his hold in the night, and the whole wall has had to be set again. These things happen. I have the greatest sympathy. I am told it will take some days." He spread his hands. "I wrote it, you will remember. As the Office is able. I did say that I have never broken a signed word. It is the one habit I am proud of."
+"The door has stuck," said Ferrow, gently. "A Slate hand lost his hold in the night, and the whole wall has had to be set again. These things happen. I have the greatest sympathy. I am told it will take several days." He spread his hands. "I wrote it, you will remember. As the Office is able. I did say that I have never broken a signed word. It is the one habit I am proud of."
 
 "You wrote *every day,*" I said.
 
 "I did. I wrote that there should be barley every day as the Office is able." He looked at me kindly. "You did not ask me, Master Thale, what I meant by able. I should have been glad to say."
 
-Behind me Linnea said something very softly. I did not catch it. It might have been a number.
+Behind me Linnea said a word very softly. I did not catch it. It might have been a number.
 
 "I shall come back at noon," said Ferrow, "in case you have changed your mind. The offer will stand, naturally. I would not like you to think that I was impatient." He turned, and stopped, and glanced over his shoulder at the plate, and at the dust that lay as flat as flour. "I am glad that you are well. It would have been a pity to lose you before your birthday."
 
