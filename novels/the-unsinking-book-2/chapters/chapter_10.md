@@ -2,11 +2,11 @@
 
 I was carrying the pin in my fist, wrapped in a leaf from Linnea's ledger, and by the time we were half across the yard it had cut its way through the paper and into my thumb.
 
-"You are bleeding on my column," said Linnea.
+"You're bleeding on my column," said Linnea.
 
 "Your column is bleeding me."
 
-"Give it here." She stopped by the arch, tore another leaf, and wrapped the thing three times, tight, while I sucked my thumb. It was a small cut. I hadn't felt it happen, which was the part I didn't care for. "Do not squeeze it. It is a pin. It has no business being able to do that. It cuts because it was made to." She tied the end of the paper with a thread from her sleeve, and pulled the knot harder than a knot needs. "I weighed with that scale on the ninth. I knew it was wrong, and I stood there asking about hooks and pans, and the last thing I looked at properly was the smallest."
+"Give it here." She stopped by the arch, tore another leaf, and wrapped the thing three times, tight, while I sucked my thumb. It was a small cut. I hadn't felt it happen, which was the part I didn't care for. "Don't squeeze it. It's a pin. It has no business being able to do that. It cuts because it was made to." She tied the end of the paper with a thread from her sleeve, and pulled the knot harder than a knot needs. "I weighed with that scale on the ninth. I knew it was wrong, and I stood there asking about hooks and pans, and the last thing I looked at properly was the smallest."
 
 "You looked at it before anyone else did."
 
@@ -14,7 +14,7 @@ I was carrying the pin in my fist, wrapped in a leaf from Linnea's ledger, and b
 
 "It was filed on the bottom. Were you going to see through iron?"
 
-She considered this with real attention, as if it might be a thing she ought to have tried. "No," she said. "That was almost sensible, Em. Do not let it go to your head."
+She considered this with real attention, as if it might be a thing she ought to have tried. "No," she said. "That was almost sensible, Em. Don't let it go to your head."
 
 It was the eleventh day of autumn. We had waited a day, because Linnea said that a person who runs to a headmaster with a thing in her hand hasn't yet thought about it, and she had spent the day thinking. The scale hung in the shed with a bent nail where its pin should be and a rag over the whole of it. Anselm had said we might borrow the pin until noon. He hadn't said what would happen after noon, and neither of us had asked.
 
@@ -22,21 +22,21 @@ I signed the House Book first, since it was owed. Lowell held out the pen withou
 
 "No," said Lowell.
 
-"We have not said anything, headmaster."
+"We've not said anything, headmaster."
 
-"Miss Drummond, you have come before breakfast with ink already on you, and the auditor is holding his thumb. I have been a headmaster a long while. No."
+"Miss Drummond, you've come before breakfast with ink already on you, and the auditor is holding his thumb. I've been a headmaster a long while. No."
 
 He hadn't slept well, or perhaps at all. A blanket lay over the arm of the chair by the hearth, and a plate with a heel of bread on it sat on top of the papers. The saucer was still at the corner of the desk. The bun in it had gone as hard as a river stone.
 
 "Is that still in evidence?" I said, before I could help it.
 
-"It cannot now be removed without a mason." He rubbed his eyes. "What have you done to your thumb?"
+"It can't now be removed without a mason." He rubbed his eyes. "What have you done to your thumb?"
 
 Linnea took that for an invitation. She came in, laid the folded leaf on the open page of nothing more important than the stores' accounts, and unwrapped it one turn at a time. The little peg rolled out and fetched up against his inkwell.
 
-Lowell looked at it. "That is a pin."
+Lowell looked at it. "That's a pin."
 
-"It is the pin of the oat scale."
+"It's the pin of the oat scale."
 
 His hand, which had been reaching for it, stopped in the air for a moment before it went on. He picked the thing up. Linnea didn't explain, to begin with. She opened her ledger beside it and turned it so that the readings faced him: the entry from the last day of summer, and under it three names of rock, Loam, Loam and Slate, and twelve strokes in a row, each with the same small words after it. A hair heavy. A hair heavy. She let him read to the bottom.
 
@@ -44,7 +44,7 @@ His hand, which had been reaching for it, stopped in the air for a moment before
 
 "On a board, both ways about, with the ends traded."
 
-"Naturally they were." He didn't smile. "And the scale came back to the shed on the ninth, and was not used between?"
+"Naturally they were." He didn't smile. "And the scale came back to the shed on the ninth, and wasn't used between?"
 
 "Master Brannoch hung it. Nobody else touched it until I did."
 
@@ -52,17 +52,17 @@ Lowell took a glass from the drawer, the round one he used for old writing. He c
 
 He drew the ball of his thumb toward the edge, thought better of it, and looked at mine.
 
-"I have been mending pens since I was smaller than your friend with the buns," he said at last, to the window. "I have watched smiths and masons and one very bad barber. I have never seen a file make that cut."
+"I've been mending pens since I was smaller than your friend with the buns," he said at last, to the window. "I've watched smiths and masons and one very bad barber. I've never seen a file make that cut."
 
 "No, headmaster," said Linnea. "A file leaves tracks."
 
 "It does."
 
-"And Clay would have left it smooth and rounded, like a thumbed thing. I watched Clay remake a bracket on the first day. It does not make corners that cut."
+"And Clay would have left it smooth and rounded, like a thumbed thing. I watched Clay remake a bracket on the first day. It doesn't make corners that cut."
 
-"It does not."
+"It doesn't."
 
-"Shale parts a thing along a line. This is not parted. A little has been taken off it, flat." She had been saving the next part. I could tell by the way she squared herself on the pole. "A Gift will not touch a thumb. It will touch iron, and iron will do the rest. There is a Gift that gives any blade a perfect edge. You taught it to us yourself. Clay shapes, Shale cleaves, and so down to Flint, which edges. And there is only one Flint hand under this..."
+"Shale parts a thing along a line. This isn't parted. A little has been taken off it, flat." She had been saving the next part. I could tell by the way she squared herself on the pole. "A Gift won't touch a thumb. It'll touch iron, and iron will do the rest. There's a Gift that gives any blade a perfect edge. You taught it to us yourself. Clay shapes, Shale cleaves, and so down to Flint, which edges. And there's only one Flint hand under this..."
 
 "Stop there."
 
@@ -72,29 +72,29 @@ When he turned round he was holding his hand out with the pin on it, well away f
 
 I had seen Lowell tired. I had seen him dry, and cross, and once, over a slab of slate, very nearly amused. I hadn't seen him afraid. He was a headmaster. The doors, the Book, the long room and the lists were all his, and he stood in the middle of his own study and lowered his voice because of a guest.
 
-"You will finish that sentence in no room of mine," he said. "Nor in a yard, nor a shed, nor on a stair. Is that understood, Miss Drummond?"
+"You'll finish that sentence in no room of mine," he said. "Nor in a yard, nor a shed, nor on a stair. Is that understood, Miss Drummond?"
 
-"It is true."
+"It's true."
 
-"I did not ask whether it was true."
+"I didn't ask whether it was true."
 
 "The headmaster of a House may surely say who has damaged its stores."
 
-"The headmaster of a House," said Lowell, "may say a great many things, once." He sat down. He set the pin in the middle of the blotter and folded his hands on either side of it, so that it lay between them like the evidence it was. "What have I got? A clean edge. I have a clean edge, and the word of an auditor who is to be weighed on that scale, and the figures of his dearest friend. I cannot show who held the pin. I cannot show when. The scale was out of this House's sight from the first day to the ninth, on an order with a seal on it, and I did not stop it." He looked at the cold hearth, and the armchair beside it, where the cushion had long since lost its dent. "I will not accuse a man in my own house with no more than that. If I am wrong, I lose the House. If I am right and cannot prove it, I lose it sooner."
+"The headmaster of a House," said Lowell, "may say a great many things, once." He sat down. He set the pin in the middle of the blotter and folded his hands on either side of it, so that it lay between them like the evidence it was. "What have I got? A clean edge. I have a clean edge, and the word of an auditor who is to be weighed on that scale, and the figures of his dearest friend. I can't show who held the pin. I can't show when. The scale was out of this House's sight from the first day to the ninth, on an order with a seal on it, and I didn't stop it." He looked at the cold hearth, and the armchair beside it, where the cushion had long since lost its dent. "I'll not accuse a man in my own house with no more than that. If I'm wrong, I lose the House. If I'm right and can't prove it, I lose it sooner."
 
-Linnea didn't answer at once. She turned back a page in her ledger, and then another, and I saw that she was looking for a rule that would make him do it. She is a great believer in rules. She thinks that if a true thing is written down neatly enough, a grown person is obliged to get up and act on it. I watched her find that this one wasn't.
+Linnea didn't answer at once. She turned back a page in her ledger, and then another, and I saw that she was looking for a rule that would make him do it. She's a great believer in rules. She thinks that if a true thing is written down neatly enough, a grown person is obliged to get up and act on it. I watched her find that this one wasn't.
 
 "The sins boy saw us weigh," she said. "He could say the figures."
 
-"Master Wyn would say the figures, and then he would say that the scale had eaten them." Lowell shook his head. "And you will not put a first-year between yourself and that chair. I forbid it."
+"Master Wyn would say the figures, and then he would say that the scale had eaten them." Lowell shook his head. "And you'll not put a first-year between yourself and that chair. I forbid it."
 
-"I was not going to." She shut the ledger. A little color had come into her face. "I had not thought it through."
+"I wasn't going to." She shut the ledger. A little color had come into her face. "I hadn't thought it through."
 
-"No. You are frightened. So am I." He said it simply, and neither of us knew where to look.
+"No. You're frightened. So am I." He said it simply, and neither of us knew where to look.
 
 "Then Em goes onto the dais beside a liar," said Linnea.
 
-"A scale is not a liar. It is a scale."
+"A scale isn't a liar. It's a scale."
 
 "This one has been taught."
 
@@ -106,7 +106,7 @@ I hadn't said a word since the door shut. I had been looking at the Book. It lay
 
 "You said that you had regretted most of it."
 
-"I said that in front of a hundred people, to be amusing." He let out a long breath. "It was not very amusing. I wrote it in a hurry, to keep a door open for a boy, and I did not stop to ask who else could walk through a door that was open." He drew the Book toward him and rested his hand on the cover. "It says that he may weigh you. It says that the entry is good if two scales agree. If one is struck out because I make a noise about it, he has a Hall, a true scale, a pen, and a headmaster who has just insulted him. I do not think you would be better off."
+"I said that in front of a hundred people, to be amusing." He let out a long breath. "It wasn't very amusing. I wrote it in a hurry, to keep a door open for a boy, and I didn't stop to ask who else could walk through a door that was open." He drew the Book toward him and rested his hand on the cover. "It says that he may weigh you. It says that the entry is good if two scales agree. If one is struck out because I make a noise about it, he has a Hall, a true scale, a pen, and a headmaster who has just insulted him. I don't think you'd be better off."
 
 The worst of it was that I couldn't tell him he was wrong. I tried. I stood there with my thumb throbbing and hunted for the answer a bolder boy would have given, and what I found was that I wanted him to be brave so that I wouldn't have to be careful. He had been careful for me since spring. It had left him sleeping in a chair.
 
@@ -116,23 +116,23 @@ He didn't answer straight away. He broke a corner off the heel of bread on the p
 
 "Ninety on the tenth. More since."
 
-"Good. You will need all of it." Then he came to my question. "Put it right," said Lowell. "Quietly. Or not at all."
+"Good. You'll need all of it." Then he came to my question. "Put it right," said Lowell. "Quietly. Or not at all."
 
 "Quietly," said Linnea.
 
-"If the scale reads true on the day, there is nothing for anyone to say. A man cannot complain that his mischief has been undone without owning that he knows of it." He nudged the pin a little with the end of his pen. "If it cannot be done quietly, leave it as it is, and hang it up, and tell nobody. I would sooner see the boy weighed beside a false scale than see all of you named for meddling with House stores before a weighing. The one he might live through. The other ends him that afternoon."
+"If the scale reads true on the day, there's nothing for anyone to say. A man can't complain that his mischief has been undone without owning that he knows of it." He nudged the pin a little with the end of his pen. "If it can't be done quietly, leave it as it is, and hang it up, and tell nobody. I'd sooner see the boy weighed beside a false scale than see all of you named for meddling with House stores before a weighing. The one he might live through. The other ends him that afternoon."
 
-"A file will not put it right," said Linnea. "I have thought about it. To mend a flat place you must put iron back. If we grind the rest to match, the pin will sit loose, and it will read wrong another way. A smith could make a new one, which would be bright, and anybody who looked would know. It must be the same pin, old skin and all, with the flat filled."
+"A file won't put it right," said Linnea. "I've thought about it. To mend a flat place you must put iron back. If we grind the rest to match, the pin will sit loose, and it'll read wrong another way. A smith could make a new one, which would be bright, and anybody who looked would know. It must be the same pin, old skin and all, with the flat filled."
 
 "Yes," said Lowell.
 
-"And Anselm's rock will not do it. He is Basalt. He makes stone run, and this is iron."
+"And Anselm's rock won't do it. He's Basalt. He makes stone run, and this is iron."
 
 "Yes."
 
 "Loam bears. I could carry that pin up and down the Rim until my arm dropped off, and it would still be short a barley grain." She stopped. I watched her arrive at the end of her list and dislike very much what she found there. "That leaves..."
 
-"I have given you no instruction," said Lowell. "I wish that to be entirely clear. You came to sign the Book, and Master Thale signed it, and you showed me a pin, which I admired." He wrapped it in the leaf himself, three turns, with his unsteady hand, and held it out. I took it by the thick end.
+"I've given you no instruction," said Lowell. "I wish that to be entirely clear. You came to sign the Book, and Master Thale signed it, and you showed me a pin, which I admired." He wrapped it in the leaf himself, three turns, with his unsteady hand, and held it out. I took it by the thick end.
 
 The sun had got round to the desk. Out in the yard I could hear the benches being dragged in the long room, and soon he would have to go down and teach thirty people the law of the Gifts, with a chair at the back of the room that he hadn't asked for. He didn't get up. He sat looking at the folded paper in my hand.
 

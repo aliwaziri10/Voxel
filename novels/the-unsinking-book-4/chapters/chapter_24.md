@@ -2,9 +2,9 @@
 
 "Shut the shutter," said Cindra, "and hand me the poker."
 
-"You cannot fight him."
+"You can't fight him."
 
-"I do not mean to fight him. I mean to hit him."
+"I don't mean to fight him. I mean to hit him."
 
 I didn't give her the poker. I put my eye to the crack. Ferrow was a long way down the goat path, a small upright figure in a new grey coat, coming up without any hurry, and stopping now and then to look at the view. Behind him came two Wardens with a chair slung between poles. It was an empty chair. I looked at it for a long while before I understood whom it was for.
 
@@ -16,19 +16,19 @@ It was thirty paces up the hill. Two flat stones in a dry wall, and beyond them 
 
 "It's only a wall," said Cindra. "He will step over it."
 
-"Anselm will not."
+"Anselm won't."
 
-"Anselm is a fool about that hill. That is not the same as a wall being a wall." Her eyes narrowed. She was thinking, through the pain, and I watched her do it. "Your mother used to say that the Wardens would not work up there. The office people. She said they came over the stile with their palms out and could not find the bottom of anything."
+"Anselm is a fool about that hill. That's not the same as a wall being a wall." Her eyes narrowed. She was thinking, through the pain, and I watched her do it. "Your mother used to say that the Wardens wouldn't work up there. The office people. She said they came over the stile with their palms out and couldn't find the bottom of anything."
 
 That was all we had. It was one sentence that a dead woman had said over a market sum. I stopped. I had never, in my own head, called her that before. I didn't know why I had done it now, and I didn't like it, and there was no time.
 
 There was time for the leg. I wouldn't carry her up a hill with it hanging. I tore the blanket into strips with my teeth, and Sorrel held the poker along the outside of the break while I laid two slats from the broken bed against the other side, and I wound the strips round all three and knotted them as tight as I could. Cindra didn't make a sound. She looked at the ceiling with her lips pressed white and her whole body as stiff as a plank, and when I pulled the last knot she said, in a voice that I had never heard from her, a long quiet word that I won't set down.
 
-"That is a bad knot," she said afterward, to the rafters.
+"That's a bad knot," she said afterward, to the rafters.
 
-"It is the only one I have."
+"It's the only one I have."
 
-"Then it will have to do." She breathed through her nose. "Your mother tied a better one. Do not tell her I said."
+"Then it'll have to do." She breathed through her nose. "Your mother tied a better one. Don't tell her I said."
 
 I didn't tell her. I put it away, with the other things that I didn't know what to do with, and I took the loaf from the shelf and the two blankets that were dry and Sorrel's coat, and I rolled them into a bundle, and Sorrel put the whole thing inside her shirt like a woman hiding a cat.
 
@@ -40,21 +40,21 @@ So we went up the hill, the door floating at the height of Sorrel's chest with m
 
 It's a strange thing to be pulled up a ridge feet first. I saw the whole city go by the wrong way round, laid out below us in the early light. I had never seen it from so high with the walls up. They ran across every street in Highmarch in great grey bars, one behind another, down the whole length of the hill to the shaft, and between them the roofs lay folded like a hand of cards that somebody had been told not to play. It looked as though a child had drawn a large sum, and ruled it, and was waiting for the answer.
 
-"I have been carried," said Cindra to the sky, "once. I was three."
+"I've been carried," said Cindra to the sky, "once. I was three."
 
-"Do not move."
+"Don't move."
 
-"I am remarking on it."
+"I'm remarking on it."
 
 "Good morning," said Ferrow, below us.
 
 He had reached the hut. He stood by the empty doorway and looked in at the fire and then up at us, and he didn't run. He had no need. We were going about as fast as a tired cow. He drew on his second glove and followed.
 
-"Miss Thale," he called, in the kindest way. "You are hurt. I have brought a chair."
+"Miss Thale," he called, in the kindest way. "You're hurt. I've brought a chair."
 
 "Sit in it," said Cindra.
 
-"I had hoped that we might have this conversation without raised voices. The Headmaster asked after you. He is quite well. He has been explaining the Founders to the Speaker since yesterday, and I believe that she is beginning to feel it." He stepped round a thorn. "Master Thale, you have one boot, and you have the look of a boy who is about to come down. Set her in the chair. Nobody will touch you. You may walk beside it."
+"I had hoped that we might have this conversation without raised voices. The Headmaster asked after you. He's quite well. He has been explaining the Founders to the Speaker since yesterday, and I believe that she's beginning to feel it." He stepped round a thorn. "Master Thale, you have one boot, and you have the look of a boy who is about to come down. Set her in the chair. Nobody will touch you. You may walk beside it."
 
 It was true that I was about to come down. The door dipped. Sorrel felt it and didn't look back, only leaned harder, and began in her flat voice on the price of barley, and on the third word of it the door came up again an inch.
 
@@ -62,11 +62,11 @@ It was true that I was about to come down. The door dipped. Sorrel felt it and d
 
 "No."
 
-"I am not asking."
+"I'm not asking."
 
 "Neither am I."
 
-"You are as bad as she was," said my aunt, and shut her eyes, and I don't think that she meant it for a reproach.
+"You're as bad as she was," said my aunt, and shut her eyes, and I don't think that she meant it for a reproach.
 
 Ten paces. The nearer Warden had come round Ferrow with the poles over his shoulder, and he was young and long in the leg. He would have us at the wall. I could hear him breathing. I saw him drop to one knee and put his palm to the turf to Stand it under Sorrel's feet, and I saw her next step grow heavy and stick. She pulled at it with her whole small body, like a goat on a rope, and the thorn tore her sleeve. I had nothing to drop on him. My hands were full of my aunt.
 
@@ -80,7 +80,7 @@ The Warden vaulted the wall. He came down on both feet inside the ring, turned, 
 
 Nothing happened. He laid the other one beside it. He frowned. He shut his eyes and pressed until the veins stood in his neck, and then he opened them and looked up at Ferrow with the face of a child who has found nothing under the last cup.
 
-"Sir," he said, "there is no ground."
+"Sir," he said, "there's no ground."
 
 There was ground. I was lying on it. It was short turf and grey stones, and it was cold, and I could feel it under my cheek. I could feel a thing that I hadn't felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels weren't lifting at all.
 
@@ -88,22 +88,22 @@ It was very quiet. I noticed that as I lay there. On the hill outside the wall t
 
 I got up on my knees. I looked at Cindra. She had gone quite still on the door, with her eyes shut and her face grey and wet, and when I put the back of my hand to her cheek it was hot as a stove lid.
 
-"It is only the leg," she said, without opening her eyes. "Do not fuss. I have had worse."
+"It's only the leg," she said, without opening her eyes. "Don't fuss. I've had worse."
 
-"You have not."
+"You've not."
 
-"No. But you will not tell me that."
+"No. But you'll not tell me that."
 
 Ferrow came up to the stile. He put one gloved hand on the top stone. He looked past us, up at the pillars, for a long time, and he didn't lift his foot. The other Warden had come up behind him with the chair, and set it down, and he stood straight with his hands at his sides, and I saw that he wasn't looking at us either. He was looking at the boy inside the ring, who was still kneeling with his palms flat on the ground and his eyes very wide.
 
-"Get up," said Ferrow, quite gently. "You are not hurt."
+"Get up," said Ferrow, quite gently. "You're not hurt."
 
 The young Warden got up. He took one step back toward the wall, and then another, and I saw that he wouldn't have crossed it again for a thousand coppers.
 
-"I see," said Ferrow pleasantly. "I shall wait on this side. It is a fine morning." He lowered himself into the empty chair. "You have no wood, no food, and no roof, and Miss Thale has a fever coming. I can see it from here. I should only point out that a stile is not a door, and a hill is not a House, and that there is nothing in the world so patient as a man with a chair. When you have finished, you need only call."
+"I see," said Ferrow pleasantly. "I shall wait on this side. It's a fine morning." He lowered himself into the empty chair. "You have no wood, no food, and no roof, and Miss Thale has a fever coming. I can see it from here. I should only point out that a stile isn't a door, and a hill isn't a House, and that there's nothing in the world so patient as a man with a chair. When you've finished, you need only call."
 
-"He isn't coming over," said Sorrel. She hadn't let go of the latch. "Why is he not coming over?"
+"He isn't coming over," said Sorrel. She hadn't let go of the latch. "Why isn't he coming over?"
 
 I didn't answer. I was looking at the ring. The pillars stood all round us, leaning out, taller than any house, and in the middle of them there was no grass at all, only a wide flat plate of bare grey rock. Sorrel got up. She walked a few steps toward it, stopped, and turned her face to the sky with the look that she wears when there's weather.
 
-"It is not coming from the Well," she said. She sounded very young. "Emrys. It is coming from under us."
+"It's not coming from the Well," she said. She sounded very young. "Emrys. It's coming from under us."

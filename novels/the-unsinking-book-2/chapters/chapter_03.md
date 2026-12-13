@@ -1,10 +1,10 @@
 # Chapter 3: Two Thin Lines
 
-"Nobody step in it," said Linnea, and went down on one knee at the edge of the clean oblong with her pole laid across her lap like a rake. "Fitch, you are standing in it."
+"Nobody step in it," said Linnea, and went down on one knee at the edge of the clean oblong with her pole laid across her lap like a rake. "Fitch, you're standing in it."
 
-"I am standing next to it."
+"I'm standing next to it."
 
-"You are standing next to it with your whole self. Back."
+"You're standing next to it with your whole self. Back."
 
 Fitch backed. He did it the way he did most things, all at once and a little too far, and a sack of oats on the shelf behind him sighed and sat down. Linnea didn't look round. She had her face a hand's breadth from the floor and her ledger open on the boards, and the light from the door lay across the dust at a long low slant, which is the only light a person can read dust by.
 
@@ -14,11 +14,11 @@ I crouched beside her. At first it was only dust, grey and soft and old, the kin
 
 "A barrow," said Fitch.
 
-"A barrow has one wheel. This has two, and they are narrow, and they are iron." Linnea laid a finger beside the left line without touching it. "That one wanders. See, it goes out and comes back, out and comes back. A bad axle, or a wheel somebody has put on crooked in a hurry. It is a hand truck, the kind the cage hands use for crates." She wrote it down. "A hand truck carried the oat scale out of here, and somebody who does not know how to oil a wheel pushed it."
+"A barrow has one wheel. This has two, and they're narrow, and they're iron." Linnea laid a finger beside the left line without touching it. "That one wanders. See, it goes out and comes back, out and comes back. A bad axle, or a wheel somebody has put on crooked in a hurry. It's a hand truck, the kind the cage hands use for crates." She wrote it down. "A hand truck carried the oat scale out of here, and somebody who doesn't know how to oil a wheel pushed it."
 
 "Anselm said everyone was in the grounds."
 
-"Everyone was. That is why nobody looked at a man pushing a thing across a yard. A man pushing a thing is a man with a job." She stood, with a small grunt, and took her weight on the pole. "The cobbles will have forgotten it by now. Cobbles keep no secrets, which is their great fault. Where is the dirt?"
+"Everyone was. That's why nobody looked at a man pushing a thing across a yard. A man pushing a thing is a man with a job." She stood, with a small grunt, and took her weight on the pole. "The cobbles will have forgotten it by now. Cobbles keep no secrets, which is their great fault. Where is the dirt?"
 
 "Behind the beans," said Anselm.
 
@@ -26,13 +26,13 @@ He had come to the shed door with his broom upright in his fist, and he said it 
 
 "Thank you," I said.
 
-"I said nothing. I am sweeping." He went away again, and a moment later the broom began to work on a patch of yard that had been clean since breakfast.
+"I said nothing. I'm sweeping." He went away again, and a moment later the broom began to work on a patch of yard that had been clean since breakfast.
 
 The corner of the back path was a smear of black mud where the bean rows ran out. The wandering line was there, and its straight sister beside it, pressed in clean and deep. A bean pole lay snapped across both of them with its leaves still green.
 
 "Whoever it was killed a bean," said Fitch, and took his cap off.
 
-"He killed a bean with a hand truck." Linnea knelt again, and this time she put the pole flat beside the lines to measure them. "Look how deep. An empty truck would barely mark this. A truck with a full crate would sink to the axle. This is between the two. A load that is heavy for its size, and not so heavy that one man could not push it." She wrote. "A scale. An oat scale, with the arm and the pan and the hook, about as much as a big dog."
+"He killed a bean with a hand truck." Linnea knelt again, and this time she put the pole flat beside the lines to measure them. "Look how deep. An empty truck would barely mark this. A truck with a full crate would sink to the axle. This is between the two. A load that's heavy for its size, and not so heavy that one man couldn't push it." She wrote. "A scale. An oat scale, with the arm and the pan and the hook, about as much as a big dog."
 
 "And a man," I said. I pointed. Beside the left line, at the very edge of the mud, was half a boot print, a hard square heel and the front of the sole cut straight across. The leather had left a clean pattern of stitching in the mud, crisp as a stamp.
 
@@ -42,19 +42,19 @@ The corner of the back path was a smear of black mud where the bean rows ran out
 
 "You have a hole in the left one."
 
-"That is my own business."
+"That's my own business."
 
 The lines went on across the grass, toward the wheel house, with the wander in the left one as faithful as a dog's tail. I stood and looked along them. Past the arch, past the long board where the table had stood that morning, the wheel house itself rose up grey and heavy over the hole in the rock where the Weighing Hall lay under it. One door. No window.
 
-"It's going the wrong way," I said. "If you wanted to hide a scale, you would put it in the beans."
+"It's going the wrong way," I said. "If you wanted to hide a scale, you'd put it in the beans."
 
 "Or the ditch," said Fitch. "Or the Well. Nobody checks the Well."
 
-"Somebody does not want it hidden, then," said Linnea slowly. "Or somebody does not mind."
+"Somebody doesn't want it hidden, then," said Linnea slowly. "Or somebody doesn't mind."
 
-"That is the same thing."
+"That's the same thing."
 
-"It is not the same thing at all. Hush." But she didn't say what the difference was. She stood chewing the end of her pencil, which she does when a thing has two edges and she has found only one.
+"It's not the same thing at all. Hush." But she didn't say what the difference was. She stood chewing the end of her pencil, which she does when a thing has two edges and she has found only one.
 
 "There you are."
 
@@ -64,7 +64,7 @@ Lucan Valcourt stood at the end of the bean rows with his arms folded and his pr
 
 Lucan looked at the snapped pole. He looked at the lines. His eyes went along them to the wheel house and came back, and his face did a very small thing around the mouth that I hadn't seen it do before. I don't know what it was. It might have been the start of a thought.
 
-"That is a hand truck," he said. "Cage hands use them. My father's cage hands, I mean. They are always breaking an axle."
+"That's a hand truck," he said. "Cage hands use them. My father's cage hands, I mean. They're always breaking an axle."
 
 "The wheel on the left is crooked," said Linnea.
 
@@ -72,17 +72,17 @@ Lucan looked at the snapped pole. He looked at the lines. His eyes went along th
 
 "Finding a scale," said Linnea. "And a way to weigh your wrist."
 
-I have seen Lucan angry, and I have seen him proud, and I have seen him still when a roof fell down, but I had never seen him look at Linnea the way he did then. It was the look of a man who has been asked for a loan by a bailiff.
+I've seen Lucan angry, and I've seen him proud, and I've seen him still when a roof fell down, but I had never seen him look at Linnea the way he did then. It was the look of a man who has been asked for a loan by a bailiff.
 
 "I beg your pardon?"
 
-"Your Band. For the length of a sentence." She pointed her pole at it. "I do not mean to keep it. I mean to put it on a plank beside Fitch's and see which of them is lighter."
+"Your Band. For the length of a sentence." She pointed her pole at it. "I don't mean to keep it. I mean to put it on a plank beside Fitch's and see which of them is lighter."
 
 "No."
 
 "She will only weigh it," said Fitch.
 
-"That is what I am afraid of."
+"That's what I am afraid of."
 
 "Please," I said.
 
@@ -98,11 +98,11 @@ The board didn't move.
 
 "Huh," said Fitch.
 
-"They are the same weight." Linnea sat back on her heels. "Loam rock and Clay rock, in two cuffs the same size. Give me the slate."
+"They're the same weight." Linnea sat back on her heels. "Loam rock and Clay rock, in two cuffs the same size. Give me the slate."
 
 "What slate?"
 
-"The slate. Off the roof. It is by the arch, it burst by Ferrow's chair, and nobody will have swept it up before Anselm gets there." Nobody moved. "Em."
+"The slate. Off the roof. It's by the arch, it burst by Ferrow's chair, and nobody will have swept it up before Anselm gets there." Nobody moved. "Em."
 
 I went. The pieces were where they had fallen, a pile of black chips the size of my palm. I came back with the biggest, which was about as wide as a Band and half as thick. Linnea took Lucan's cuff off the board. She put the slate chip in its place.
 
@@ -110,11 +110,11 @@ The board went down on that side so hard that it slapped the floor, and Fitch's 
 
 "A plain bit of rock," said Linnea, "weighs half again as much as a Band of rock the same size. And a Loam Band weighs as much as a Clay Band, and a Clay Band, if you had one to spare, would weigh as much as a Slate." She had said the last part to herself. She wrote it down. "Why?"
 
-"They are made to the House weight," said Lucan. He said it shortly, from the doorway, like a child saying a lesson. "Everyone knows that. Every Band is cut to the same weight so that nobody can say a higher Terrace carries a heavier chain. It is in the Book."
+"They're made to the House weight," said Lucan. He said it shortly, from the doorway, like a child saying a lesson. "Everyone knows that. Every Band is cut to the same weight so that nobody can say a higher Terrace carries a heavier chain. It's in the Book."
 
 "Page eleven?" said Linnea.
 
-"I do not know the page."
+"I don't know the page."
 
 "Did you know it before this minute?"
 
@@ -122,11 +122,11 @@ His mouth opened and closed. He looked at the board and the hoe and the chip of 
 
 Linnea gave it back. She didn't say anything clever. I think that was the kindest thing I ever saw her do.
 
-"One thing more," said Lucan, buckling it on. He had gone a little red. "Noon has been and gone. Master Lowell is waiting, and he is not a patient man when he is waiting and Master Ferrow is sitting in his chair. If you are going to stand about in sheds, I should stand about faster."
+"One thing more," said Lucan, buckling it on. He had gone a little red. "Noon has been and gone. Master Lowell is waiting, and he's not a patient man when he's waiting and Master Ferrow is sitting in his chair. If you're going to stand about in sheds, I should stand about faster."
 
 "You said that very nearly like a friend," said Fitch.
 
-"I said it like a boy who does not want to be kept in." He went out, and the door swung behind him. A moment later it opened again a hand's width, and his voice came through, sharp and low. "And Thale. The wheel on that truck is crooked on the left. House stores does not buy a crooked wheel. It buys a cheap one. Somebody made this one crooked."
+"I said it like a boy who doesn't want to be kept in." He went out, and the door swung behind him. A moment later it opened again a hand's width, and his voice came through, sharp and low. "And Thale. The wheel on that truck is crooked on the left. House stores doesn't buy a crooked wheel. It buys a cheap one. Somebody made this one crooked."
 
 "How can you tell?" I said.
 
@@ -134,11 +134,11 @@ Linnea gave it back. She didn't say anything clever. I think that was the kindes
 
 Fitch picked up his own cuff and weighed it in his palm, frowning at it as if it had told him a lie. "Mine feels heavy," he said. "It has always felt heavy. I thought that was how a Gift felt."
 
-"It feels heavy because you are carrying it," said Linnea. "It weighs what the brass loaf weighs, to a hair, and so does his, and so does every Band in the yard." She shut the ledger on her pencil. "Somebody went to a great deal of trouble to make every Delver in Highmarch the same weight on one wrist. I should like to know what they hoped we would not notice."
+"It feels heavy because you're carrying it," said Linnea. "It weighs what the brass loaf weighs, to a hair, and so does his, and so does every Band in the yard." She shut the ledger on her pencil. "Somebody went to a great deal of trouble to make every Delver in Highmarch the same weight on one wrist. I should like to know what they hoped we wouldn't notice."
 
 "Perhaps they like things tidy," said Fitch.
 
-"Em's belt is not tidy."
+"Em's belt isn't tidy."
 
 I looked down at it. Five stones, and no two of them the same weight. For once I didn't mind being the untidy one.
 

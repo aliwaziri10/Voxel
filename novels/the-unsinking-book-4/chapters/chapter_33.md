@@ -10,7 +10,7 @@ A person can't. The wind had me. It was carrying me very nicely in the wrong dir
 
 I didn't want to catch it. I want to be honest about that. I knocked it away with my arm. It came again, and Lucan was leaning out over the edge of the roof with the other end wound round his fist, and Linnea had him by the back of the belt with her bandaged hands, and her pole jammed under the coping, and her face was white with what it was doing to her.
 
-"Thale," she said. She didn't shout. "I cannot hold him long."
+"Thale," she said. She didn't shout. "I can't hold him long."
 
 I caught it.
 
@@ -18,11 +18,11 @@ They hauled me down and I came fighting, and when I was on the leads I took Luca
 
 "Let go of me," I said.
 
-"I have let go of you. It is you that has hold."
+"I have let go of you. It's you that has hold."
 
 "She has a broken leg. She has a fever. He has six men."
 
-"And a mile of open hill between you and him, with the wind against you, and he will have her in the chair before you are halfway." His voice was as dry as his father's. "He wishes you to come up that path crying. He has brought enough men for it."
+"And a mile of open hill between you and him, with the wind against you, and he will have her in the chair before you're halfway." His voice was as dry as his father's. "He wishes you to come up that path crying. He has brought enough men for it."
 
 I hit the chimney with my fist. It hurt a great deal and didn't help, and I stood holding my hand against my chest while the little figures on the hill moved about inside the ring, too small to tell which was which. I saw the chair set down. I saw a very large pale shape, which had no coat, get up in front of it.
 
@@ -36,13 +36,13 @@ I knew what she had said. If it isn't three and one you don't come. She had neve
 
 "That may be Fitch," said Linnea.
 
-"It's Fitch's arm," said Sorrel. She had her eyes shut. "It isn't Fitch's count. Fitch hurries the last one, because he is always afraid that he has lost his place. Somebody is holding his wrist and telling him when."
+"It's Fitch's arm," said Sorrel. She had her eyes shut. "It isn't Fitch's count. Fitch hurries the last one, because he's always afraid that he has lost his place. Somebody is holding his wrist and telling him when."
 
 I sat down on the leads. I can't say that I believed it. A woman who would tell the House she had soup fever when she hadn't would certainly knock that all was well with six men round her and the poker gone. But she had told me to get along, and she had bent her forehead to mine to do it, and if I went back up that hill she would never forgive me for wasting it.
 
-"Put it in your column," I said to Linnea. My voice was very bad. "Put that I did not go."
+"Put it in your column," I said to Linnea. My voice was very bad. "Put that I didn't go."
 
-"I will put that she asked you not to."
+"I'll put that she asked you not to."
 
 "Put both."
 
@@ -50,13 +50,13 @@ She looked at me for a long moment, and nodded.
 
 We left Slate with the five children and the goose's feather, and the girl with them, who was furious. At dusk Lucan, Linnea, Sorrel and I went up the Terraces.
 
-"We cannot walk into the Hall," said Linnea, when we had lain down behind a parapet two streets short of it. "We do not know what room. We do not know how many stairs. I will not go into a house of a hundred doors to open them in order."
+"We can't walk into the Hall," said Linnea, when we had lain down behind a parapet two streets short of it. "We don't know what room. We don't know how many stairs. I'll not go into a house of a hundred doors to open them in order."
 
 "My father knows," said Lucan.
 
 None of us had liked to say it.
 
-"He wrote the list of the mothers. He writes all the lists. If there is an old man in a dry room, then somebody has signed for his blanket." He unwound one turn of the scarf and wound it up again. "I will go alone."
+"He wrote the list of the mothers. He writes all the lists. If there's an old man in a dry room, then somebody has signed for his blanket." He unwound one turn of the scarf and wound it up again. "I'll go alone."
 
 "You won't," I said.
 
@@ -80,17 +80,17 @@ Sorrel had Linnea's pole raised like a spear. Lucan didn't turn round.
 
 "All night?"
 
-"Until a little after three by my own glass. There were two names that I could not spell from the report, and I sent to have them confirmed."
+"Until a little after three by my own glass. There were two names that I couldn't spell from the report, and I sent to have them confirmed."
 
 "You sent to have them confirmed." Lucan's voice went up and cracked. "So that the right women should be frightened."
 
 The grating was silent for so long that I thought the man had gone.
 
-"If I had not written it," said Delver Valcourt, "it would have been written by a person who takes the whole street when he is unsure of the house."
+"If I hadn't written it," said Delver Valcourt, "it would have been written by a person who takes the whole street when he is unsure of the house."
 
 "Is that what you tell yourself?"
 
-"It is what I tell myself. I did not say that I find it sufficient."
+"It's what I tell myself. I didn't say that I find it sufficient."
 
 I watched Lucan want to kick the wall. I watched him want it with his whole thin body, and then I watched him sit down on the floor with his back to the stove, under the stockings, as I think he must have sat a great many nights when he was small and came in cold.
 
@@ -100,7 +100,7 @@ I watched Lucan want to kick the wall. I watched him want it with his whole thin
 
 "How many stairs?" said Linnea, who had her pencil out.
 
-"Miss Drummond. You will not need the stairs. He will not be there." The voice stopped, and when it went on it was slower. "He is to be taken at first light to the long window on the upper floor. A drum has been set up in it. The Office has had the line brought out of its cupboard. He is to pay it out."
+"Miss Drummond. You'll not need the stairs. He won't be there." The voice stopped, and when it went on it was slower. "He's to be taken at first light to the long window on the upper floor. A drum has been set up in it. The Office has had the line brought out of its cupboard. He's to pay it out."
 
 I felt the back of my neck go cold.
 
@@ -110,27 +110,27 @@ I felt the back of my neck go cold.
 
 There was no air in the room.
 
-"She hit two of my colleague's men with a kettle. The large boy sat upon a third. It took until the light was failing." A sheet of paper turned over in the dark. "I signed for her. Cindra Thale, one, with splint. She will be at the window in the morning. I do not think that he will be asked twice."
+"She hit two of my colleague's men with a kettle. The large boy sat upon a third. It took until the light was failing." A sheet of paper turned over in the dark. "I signed for her. Cindra Thale, one, with splint. She will be at the window in the morning. I don't think that he will be asked twice."
 
 The knocking. Somebody holding Fitch's wrist. She had made him knock all is well with her own hand on his arm while they came over the stile at her, so that I should be where I was now and not where Ferrow wanted me.
 
 I had to hold on to the stove rail. My feet were lifting and the rail was hot and I held it regardless, and it was Sorrel who took my other hand and began, under her breath, on the barley.
 
-"Why tell us?" said Linnea. Her own voice wasn't quite steady. "You signed for her. You will sign for us. Why?"
+"Why tell us?" said Linnea. Her own voice wasn't quite steady. "You signed for her. You'll sign for us. Why?"
 
 "Because three times she asked me about my paper, and never about my son."
 
-"That is a reason to be hurt," said Linnea. "It is not a plan. What does she want with the line?"
+"That's a reason to be hurt," said Linnea. "It's not a plan. What does she want with the line?"
 
 "She wishes to know what is on the end of it."
 
 "She knows. Brannoch told the measurer, and the measurer told her."
 
-"She knows that there was a floor, and that the line was pulled. She had one paper and one man's silence. She has waited eleven years for the man to leave his yard." The voice was very low now. "I believe that she is afraid, Miss Drummond. I have worked under her for twenty years. I have never before believed it."
+"She knows that there was a floor, and that the line was pulled. She had one paper and one man's silence. She has waited eleven years for the man to leave his yard." The voice was very low now. "I believe that she's afraid, Miss Drummond. I've worked under her for twenty years. I've never before believed it."
 
 He would say no more. We heard the small click of a lamp glass, and a step going away, and then the step stopped.
 
-"There is meat under the cloth," said Delver Valcourt, from farther off. "You have not been eating."
+"There's meat under the cloth," said Delver Valcourt, from farther off. "You've not been eating."
 
 Lucan sat very still on the floor. When the step had quite gone he reached up without looking and took the plate, and held it on his knees, and at last he began to eat, with the tears running into the bread.
 
@@ -144,4 +144,4 @@ Linnea wrote it. Then she turned the paper that had lain on the cloth, which non
 
 *Granite, eight, no rotation.*
 
-Linnea read it twice. "No rotation," she said. "She has put eight of them on at once, and she does not mean to change them. They will stand until they drop. There is no dark count. There is no hole." She looked at me across the stove. "The only side of that room that is open is the side with nothing under it."
+Linnea read it twice. "No rotation," she said. "She has put eight of them on at once, and she doesn't mean to change them. They'll stand until they drop. There's no dark count. There's no hole." She looked at me across the stove. "The only side of that room that's open is the side with nothing under it."

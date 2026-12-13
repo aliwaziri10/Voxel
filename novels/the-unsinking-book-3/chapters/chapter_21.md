@@ -8,9 +8,9 @@ Fitch held it in both fists, a plain pewter spoon from the supper table, with hi
 
 "Closer," said Linnea.
 
-"It is as close as it goes."
+"It's as close as it goes."
 
-"It is four paces from Em. Come to three."
+"It's four paces from Em. Come to three."
 
 It was past the middle of the night in the guest hall of the Shelf, a long low room cut into the rock with a row of stone beds down one wall and one small lamp on a hook. Nobody had slept. We had come back from supper to find the door unguarded and the lamp lit and a pot of cold tea waiting on the table with four cups, and Sorrel had looked at the pot and at the roof, and said she didn't like a house where the tea was always ready. Then she had lain down on the floor with her boots on, because it was the only way, she said, to be sure the floor was still there.
 
@@ -20,7 +20,7 @@ I sat on the end of a bench with my hands between my knees. I had been told to s
 
 "Say when."
 
-"It is going out of my hands like water from a basket. It is not that I cannot do it. It is that there is nothing to do it with." He lifted his chin. "Em, I take back what I said about the roof. This is worse."
+"It's going out of my hands like water from a basket. It's not that I can't do it. It's that there's nothing to do it with." He lifted his chin. "Em, I take back what I said about the roof. This is worse."
 
 "Two paces," said Linnea.
 
@@ -38,7 +38,7 @@ There was a short silence in the guest hall.
 
 Then Fitch began to laugh. It wasn't a good laugh. It came up out of him in great helpless honks, and he sat down on the floor with the bent spoon in his lap and wept, and Linnea, who had held her face as flat as a plate for the whole of the evening, put her hand over her mouth and made a small high noise like a kettle. I started laughing too. I couldn't help it. It was the sort of laughing that's mostly fright, and it hurt my ribs, and I wished it would last until morning.
 
-"It is an arm's length," said Linnea, when she could speak. She wiped her eyes with the heel of her hand and took up her pencil. "From Em's belt, to be exact. I have measured it with the pole. Fitch's Clay will not begin inside the line and begins at once outside it. It is like a circle drawn on the floor."
+"It's an arm's length," said Linnea, when she could speak. She wiped her eyes with the heel of her hand and took up her pencil. "From Em's belt, to be exact. I've measured it with the pole. Fitch's Clay won't begin inside the line and begins at once outside it. It's like a circle drawn on the floor."
 
 I didn't want to look at what Dross had said. He had come to the door of the guest hall an hour after supper, tall and bent and grey in the face, with his hat in his hands, and he hadn't come in. He had stood on the sill as a man stands at a door he has been told to knock on and can't.
 
@@ -46,19 +46,19 @@ I didn't want to look at what Dross had said. He had come to the door of the gue
 
 "What did he say?" Linnea had asked.
 
-"He did not ask me why." Dross had looked at the floor. "He asked me how far."
+"He didn't ask me why." Dross had looked at the floor. "He asked me how far."
 
 Then he had put on his hat and gone away, and I had sat on this bench for an hour, listening to that sentence turn over.
 
-"How far," said Linnea now, to her page. She wrote it down. She underlined it. "That is the only question I should have asked, if I wished to build a thing around you. How far, and how much, and for how long." She looked up. "I should like to know it before he does. Em, I need you to be afraid."
+"How far," said Linnea now, to her page. She wrote it down. She underlined it. "That's the only question I should have asked, if I wished to build a thing around you. How far, and how much, and for how long." She looked up. "I should like to know it before he does. Em, I need you to be afraid."
 
-"I am afraid."
+"I'm afraid."
 
-"I need you to be a measured amount of afraid, at a set moment, so that Fitch can stand at a measured place and fail." She pushed her hair behind her ear. "I beg your pardon. That is a dreadful thing to say to a friend."
+"I need you to be a measured amount of afraid, at a set moment, so that Fitch can stand at a measured place and fail." She pushed her hair behind her ear. "I beg your pardon. That's a dreadful thing to say to a friend."
 
-"It is not the worst thing you have said to me."
+"It's not the worst thing you've said to me."
 
-"It is the worst thing I have said on purpose."
+"It's the worst thing I've said on purpose."
 
 She stood and went to the door, and put her ear against it for a moment. Then she hit it three times with the flat of her hand, hard, like a man in a grey coat who wishes to be admitted.
 
@@ -66,11 +66,11 @@ My heart leaped into my throat like a rabbit.
 
 The cold went through my arms. I felt it come, and I felt Fitch, ten paces away at the end of the bench, say "Ah" in a small voice. He had been trying, without a word, to finish bending the spoon in his lap. His fingers closed on it and nothing happened. The hum behind my teeth had come, and the metal knew it.
 
-"Ten paces," said Linnea. She had run to the pole, laid it on the floor with the marks cut in it, and was counting the distance from my bench to Fitch's boots. "Ten. When he is calm it is one arm. When he is frightened it is ten at the most. Em, I am so sorry."
+"Ten paces," said Linnea. She had run to the pole, laid it on the floor with the marks cut in it, and was counting the distance from my bench to Fitch's boots. "Ten. When he's calm it's one arm. When he's frightened it's ten at the most. Em, I'm so sorry."
 
 "It was a very good knock," I said.
 
-"I was proud of it for one breath." She sat down heavily on the floor with the ledger on her knees, and she looked, for the first time that night, quite as old as the pages she was filling. "Right. I have it. It is wider with fear and narrower with calm. It does not take anything away. A cleave stays cleaved. A shaped bar stays shaped. It only stops the beginning of a thing. And the keeping."
+"I was proud of it for one breath." She sat down heavily on the floor with the ledger on her knees, and she looked, for the first time that night, quite as old as the pages she was filling. "Right. I have it. It's wider with fear and narrower with calm. It doesn't take anything away. A cleave stays cleaved. A shaped bar stays shaped. It only stops the beginning of a thing. And the keeping."
 
 "Say it plainly," I said.
 
@@ -84,17 +84,17 @@ Under it, in the same small square hand, after a long pause with the pencil an i
 
 She didn't underline either. She laid her pencil across the page like a bar across a door.
 
-"That is two sentences," said Fitch, from the floor. His voice was very quiet. "I thought a ledger was supposed to be long."
+"That's two sentences," said Fitch, from the floor. His voice was very quiet. "I thought a ledger was supposed to be long."
 
 "Others are very short."
 
 "Is it a thing you know?"
 
-"It is a thing I wrote down," said Linnea. "I do not know what it is. I know what it is next to." She turned the book so that the lamp fell on the three sheets pinned above the bench, the Bands and the Stones and the coat that weighed nothing, and the new line sat under them like a small black stone. "We said in the autumn that somebody made it. I did not say what a made thing is. I find that I should like to. A thing that has been made has been measured. A thing that has been measured can be turned up and turned down."
+"It's a thing I wrote down," said Linnea. "I don't know what it is. I know what it is next to." She turned the book so that the lamp fell on the three sheets pinned above the bench, the Bands and the Stones and the coat that weighed nothing, and the new line sat under them like a small black stone. "We said in the autumn that somebody made it. I didn't say what a made thing is. I find that I should like to. A thing that has been made has been measured. A thing that has been measured can be turned up and turned down."
 
 "Linnea," I said.
 
-"I am not concluding. I am merely arranging the furniture."
+"I'm not concluding. I'm merely arranging the furniture."
 
 She shut the book. We sat in the lamplight, the three of us, and none of us said what lay in the room, and from the floor by the wall, with her face turned away and one arm flung up over her head, Sorrel slept the sleep of a child who has been deaf for a day. Somewhere in the night she had reached out, without waking, and found my boot, and wrapped her whole hand round the ankle of it. I could feel her pulse through the leather. It was a small, brisk, stubborn pulse. I decided I wouldn't move.
 
@@ -104,9 +104,9 @@ The dark in the guest hall was a different dark from the dark of the gallery. It
 
 It was only an inch. It always begins as an inch. I felt the bench go from under me, and my boots lift from Sorrel's fingers, and the straw at the end of the bed brush the backs of my knees. The Thinning had caught me, from the gallery and the lift together, as it does after a fright, the way a cold catches a man who has been standing in the rain. I hung there. Linnea put up her hand without a word and laid it flat against my shoulder, and held me, as one holds a kite that isn't yet strong enough to be let go.
 
-"Do not talk," she said. "Do not do anything. Just be heavy."
+"Don't talk," she said. "Don't do anything. Just be heavy."
 
-"I am trying."
+"I'm trying."
 
 "Try less."
 
@@ -122,7 +122,7 @@ It was a very low note. It wasn't a sound I heard so much as a sound I stood in,
 
 It was a whisper. I could feel her arm shake against mine.
 
-"It is in the floor. It is not in my head." Her breath was quick and light. "Em. Breathe out again. Slowly. All the way."
+"It's in the floor. It's not in my head." Her breath was quick and light. "Em. Breathe out again. Slowly. All the way."
 
 I breathed out.
 
@@ -134,20 +134,20 @@ The note fell. It went down a step, as a voice does that has been asked a questi
 
 "It changed when you did."
 
-Neither of us said anything for a long time. Under the stone, a long way down, a thing that had no business to be awake went on humming. I don't know what I was more afraid of, that Ferrow would find out what I could do, or that I would find out what it was for. I had been so afraid of being caught. I hadn't once thought, until that moment in the dark with the floor singing under me, that it would be worse to be useful.
+Neither of us said anything for a long time. Under the stone, a long way down, a thing that had no business to be awake went on humming. I don't know what I was more afraid of, that Ferrow would find out what I could do, or that I'd find out what it was for. I had been so afraid of being caught. I hadn't once thought, until that moment in the dark with the floor singing under me, that it would be worse to be useful.
 
 "Don't tell Fitch," I said.
 
-"He is asleep."
+"He's asleep."
 
-"Do not tell him anyway."
+"Don't tell him anyway."
 
 "I shall write it in the morning," said Linnea, very softly, "and I shall not underline it."
 
 Someone knocked at the door.
 
-Not three times. Once, with the tip of a bone, a dry sound like a stick on a bucket. Linnea's hand closed on my shoulder. Sorrel's grip on my boot tightened in her sleep. Fitch sat bolt upright in the dark and said "I did not do it," in a voice of perfect sincerity.
+Not three times. Once, with the tip of a bone, a dry sound like a stick on a bucket. Linnea's hand closed on my shoulder. Sorrel's grip on my boot tightened in her sleep. Fitch sat bolt upright in the dark and said "I didn't do it," in a voice of perfect sincerity.
 
 The door opened a hand's breadth. A line of grey light came in with a small black figure in it, a shawl drawn tight, a bone stick held in front of her as a woman holds a candle. She didn't step over the sill. She looked at the dark and the four of us in it, and at the place, a little above the bench, where I wasn't quite sitting.
 
-"Auditor," said Maud Haskell. "I will show you the Old Wall at first light. Bring the girl who cannot feel the roof."
+"Auditor," said Maud Haskell. "I'll show you the Old Wall at first light. Bring the girl who can't feel the roof."

@@ -6,15 +6,15 @@ He wasn't doing it well. He had a fistful of green in one hand and a long white 
 
 "It's dead," I said.
 
-He was on his feet before I had finished. There was mud on both knees of his trousers, and he saw me see it. "It is resting."
+He was on his feet before I had finished. There was mud on both knees of his trousers, and he saw me see it. "It's resting."
 
-"You have pulled its root off."
+"You've pulled its root off."
 
 "Then it was a weak bean."
 
 "Why are you weeding Anselm's beans?"
 
-"I am not weeding anything. I came this way to be by myself, and there was a thing growing where it should not, and it annoyed me." He brushed his palms together. "What do you want, Thale?"
+"I'm not weeding anything. I came this way to be by myself, and there was a thing growing where it shouldn't, and it annoyed me." He brushed his palms together. "What do you want, Thale?"
 
 It was the fifteenth day of autumn. I had stood a hundred and forty at the lip of the shaft that dawn, eaten nothing, and come looking for him before my nerve could wake up properly. Until then I had gone looking only in places where I knew he wouldn't be. I had searched the stable with great thoroughness. Linnea had watched me do it for three days, and on the last evening she had remarked that a pin isn't mended by being carried about in a coat.
 
@@ -22,17 +22,17 @@ The pin was in my coat now, in its three turns of ledger paper. Anselm had stopp
 
 I had gone through the list on the way across the yard, as Linnea had taught me to go through a list. Loam bears. Basalt makes stone run, and iron isn't stone. Shale parts a thing along a line. Of all the Gifts in Highmarch, only Clay puts a thing back where it was, and of all the Clay hands, Lucan's was the one that had already mended House iron for me, a rotten bracket, before a hundred witnesses. It wasn't much to build on. It was what I had.
 
-"I need a thing done," I said, "and I think you are the only person in the House who can do it. I'm going to ask plainly, because I have no other way to ask."
+"I need a thing done," I said, "and I think you're the only person in the House who can do it. I'm going to ask plainly, because I have no other way to ask."
 
 "Then ask quickly. Someone may come."
 
 "Nobody comes this way. It took me three days to find that out."
 
-He considered me. "You have been looking for me."
+He considered me. "You've been looking for me."
 
 "In the stable."
 
-"I do not go in the stable."
+"I don't go in the stable."
 
 "I know that now."
 
@@ -40,11 +40,11 @@ The corner of his mouth moved, and he put it back.
 
 "A piece of iron has been spoiled," I said. "A flat place no longer than a barley grain has been taken off it, and it has to be put back. A file can't do it. A smith would make a new one, and anyone could see the new one was new. Linnea says it wants Clay. One touch. One draw."
 
-"One draw." He said it slowly, as a man repeats a price he thinks too low. A bent nail lay in the path, one of Anselm's, from a pole that had come loose. Lucan picked it up, closed his fist on it, and opened his hand. The nail lay in his palm as straight as a ruled line. He looked at it with annoyance, as if it had made him show off, and the back of his neck went pink. "There. I could do that with my eyes shut, standing here, and so could any boy on the Clay list. That is what you are asking for. Whose iron?"
+"One draw." He said it slowly, as a man repeats a price he thinks too low. A bent nail lay in the path, one of Anselm's, from a pole that had come loose. Lucan picked it up, closed his fist on it, and opened his hand. The nail lay in his palm as straight as a ruled line. He looked at it with annoyance, as if it had made him show off, and the back of his neck went pink. "There. I could do that with my eyes shut, standing here, and so could any boy on the Clay list. That's what you are asking for. Whose iron?"
 
 "House iron."
 
-"Which a Clay hand may not touch without leave." He had Lowell's voice for it, down to the pause before leave. "Without leave it is a Gift used on House property. I was told so before Master Ferrow, not a fortnight ago. Have you got leave?"
+"Which a Clay hand may not touch without leave." He had Lowell's voice for it, down to the pause before leave. "Without leave it's a Gift used on House property. I was told so before Master Ferrow, not a fortnight ago. Have you got leave?"
 
 "No."
 
@@ -52,45 +52,45 @@ The corner of his mouth moved, and he put it back.
 
 "Nobody sent me."
 
-"That is what people say when somebody did." He turned the nail over. "Then you wish me to commit a small crime."
+"That's what people say when somebody did." He turned the nail over. "Then you wish me to commit a small crime."
 
 "I wish you to put a grain of iron back where a grain was taken."
 
 "Who took it?"
 
-That was the door, and I stood in front of it. Lowell had spoken the name of a Gift in his study with the latch down, and hadn't let Linnea reach the man. Here I had a row of beans at my back and a boy with mud on his knees and no wall at all. "I cannot say."
+That was the door, and I stood in front of it. Lowell had spoken the name of a Gift in his study with the latch down, and hadn't let Linnea reach the man. Here I had a row of beans at my back and a boy with mud on his knees and no wall at all. "I can't say."
 
-"Cannot, or will not?"
+"Can't, or won't?"
 
 "In a bean row, both."
 
-"That is the most honest thing you have said to me since the spring." He dropped the nail into his pocket. "No."
+"That's the most honest thing you've said to me since the spring." He dropped the nail into his pocket. "No."
 
-"You have not heard what it is for."
+"You've not heard what it is for."
 
-"I have heard enough. It is a flat place on a piece of House iron that you will not name, in a House that is going to weigh you in twenty-one days." I must have flinched at the number, because he went on, not unkindly. "The oat scale came home on a truck with a straight wheel. Everyone saw it come. Linnea Drummond has been in that shed with her ledger ever since, and she looks like a candle that has been left out in the rain, and she asked me for my Band so that she could weigh it on a plank. I am not stupid, Thale. I looked at the wheel."
+"I've heard enough. It's a flat place on a piece of House iron that you'll not name, in a House that's going to weigh you in twenty-one days." I must have flinched at the number, because he went on, not unkindly. "The oat scale came home on a truck with a straight wheel. Everyone saw it come. Linnea Drummond has been in that shed with her ledger ever since, and she looks like a candle that has been left out in the rain, and she asked me for my Band so that she could weigh it on a plank. I'm not stupid, Thale. I looked at the wheel."
 
-"I did not say it was the oat scale."
+"I didn't say it was the oat scale."
 
-"You did not need to."
+"You didn't need to."
 
 "Then you can see what it needs."
 
-"I can see what it costs." He looked along the rows, left and right, as if the beans had ears, and they had stood in that mud since summer and might have heard a good deal. "Not a fortnight ago I stood in the headmaster's study and challenged you before Master Ferrow, in a voice they could hear in the cages. Every house on the Rim knows it. Every house with a son on that list is waiting to see which of us goes over the rail. Now suppose I am seen with you. Suppose I am seen in that shed with my hand on House stores and the auditor at my elbow. By supper there are two tales. In one, the Valcourt boy is in the auditor's pocket. In the other, the auditor has bought a Valcourt. I cannot decide which is worse. I made you one step, and by evening it was a tale. I will not be the author of a second."
+"I can see what it costs." He looked along the rows, left and right, as if the beans had ears, and they had stood in that mud since summer and might have heard a good deal. "Not a fortnight ago I stood in the headmaster's study and challenged you before Master Ferrow, in a voice they could hear in the cages. Every house on the Rim knows it. Every house with a son on that list is waiting to see which of us goes over the rail. Now suppose I'm seen with you. Suppose I'm seen in that shed with my hand on House stores and the auditor at my elbow. By supper there are two tales. In one, the Valcourt boy is in the auditor's pocket. In the other, the auditor has bought a Valcourt. I can't decide which is worse. I made you one step, and by evening it was a tale. I'll not be the author of a second."
 
 "Nobody will see."
 
-"Ferrow sees. He sees the weather before it has arrived. And there is a plainer reason. If the scale is wrong on the day, you are weighed out. You do not cross. I stand at the head of the list with nobody to cross against, and every person who counts will say I wanted it so. I did not challenge you to win by a scale. If I am to be first, I will be first over iron, with a beam under my feet and a hundred men watching, and no other way."
+"Ferrow sees. He sees the weather before it has arrived. And there's a plainer reason. If the scale is wrong on the day, you're weighed out. You don't cross. I stand at the head of the list with nobody to cross against, and every person who counts will say I wanted it so. I didn't challenge you to win by a scale. If I'm to be first, I'll be first over iron, with a beam under my feet and a hundred men watching, and no other way."
 
 "Then leave it be. It would suit you."
 
-"Yes. I have thought of that." He said it flatly. "It is why I cannot be the one."
+"Yes. I've thought of that." He said it flatly. "It's why I can't be the one."
 
 He had thought of it. I turned that over while he looked at the beans. A boy who only wished me gone would have said no and gone in to supper pleased with himself. Lucan had stood in the mud and added the sum up as Linnea would, with every cost written in, and had told me the total, though it didn't favor him.
 
 I looked at him. The coat was pressed again, and the mud on his knees looked like an accident that had happened to somebody else. I thought of the shed, and the needle standing a hair past its notch, and fifty-six on a girl's wrist, and a round room with no window.
 
-"You can do it in a breath," I said. "You won't, so that a yard full of people can't say you did. And if I go down on the thirty-sixth day, you will be the only person who could have stopped it and kept his hands in his pockets."
+"You can do it in a breath," I said. "You won't, so that a yard full of people can't say you did. And if I go down on the thirty-sixth day, you'll be the only person who could have stopped it and kept his hands in his pockets."
 
 I had meant it to cut. It did, and I watched it go in, and I wasn't as glad as I had hoped to be.
 
@@ -104,9 +104,9 @@ It was so far from what I had expected that I answered with the truth. "At the c
 
 "You said nothing."
 
-"It was not mine to say."
+"It wasn't mine to say."
 
-"No." He ran his thumb along the edge of his Band, as if it were stiff. "They say in the yard that you are the boy who does nothing. I took it for a joke. I have begun to think that it is harder than it looks."
+"No." He ran his thumb along the edge of his Band, as if it were stiff. "They say in the yard that you're the boy who does nothing. I took it for a joke. I have begun to think that it's harder than it looks."
 
 "It is," I said. "I'm not good at it yet."
 
@@ -114,21 +114,21 @@ It was so far from what I had expected that I answered with the truth. "At the c
 
 He was quiet long enough for a wren to land on the bean rail and think better of it.
 
-"My father comes at the end of term," he said. He said it to the beans. "He comes to read the list. He does not come to see me, you understand. He comes to read it, and I am printed there somewhere. If I am at the head, I am a Valcourt for another year. If I am anywhere else..." He shrugged one shoulder, with a stiffness that had been practiced. "There are cousins. There are always cousins. A House does not keep a son who comes second. It keeps the name and finds another boy to wear it."
+"My father comes at the end of term," he said. He said it to the beans. "He comes to read the list. He doesn't come to see me, you understand. He comes to read it, and I'm printed there somewhere. If I'm at the head, I'm a Valcourt for another year. If I'm anywhere else..." He shrugged one shoulder, with a stiffness that had been practiced. "There are cousins. There are always cousins. A House doesn't keep a son who comes second. It keeps the name and finds another boy to wear it."
 
 I didn't know what to do with my face, so I did nothing with it. The shaft had taught me that much.
 
 He had taken his Band off. I don't know when. It was in his hands, turning, and he laid it along the top rail of the bean poles, as a man puts down a thing to stop himself from throwing it.
 
-"I will not say this twice," said Lucan, "and you will not repeat it to the girl, or the loud one, or the old man, who will pretend not to have heard and will have heard every word."
+"I'll not say this twice," said Lucan, "and you'll not repeat it to the girl, or the loud one, or the old man, who will pretend not to have heard and will have heard every word."
 
-"I will not."
+"I'll not."
 
-"Then you have all I can give you. I will not be seen with you, Thale. That is my price, and you may tell your friends that I am a coward, or a Valcourt, which on this side of the Rim is the same."
+"Then you have all I can give you. I'll not be seen with you, Thale. That's my price, and you may tell your friends that I'm a coward, or a Valcourt, which on this side of the Rim is the same."
 
 "Linnea will write it down."
 
-"I am sure she will. In ink."
+"I'm sure she will. In ink."
 
 He went off up the path between the rows, very straight, with the mud still on both knees, and he didn't look back at the rail, or at me.
 

@@ -6,15 +6,15 @@ We were in the vault under the wheel house on the fifty-fifth day of spring, wit
 
 The tally book lay open on the counter. I read it upside down, because Linnea had taught me how. Eleven long crates since the start of winter, flawed rock, returned to depth, in the same tidy columns as before. But the last column, the one that had been empty on every line, was full. A second hand had signed all eleven, upright and black, in one quick stroke that might have been any name at all. Linnea had said the book would be the tidiest in Highmarch. She hadn't said how tidy.
 
-"You will have wondered why I sent for you, Auditor," said the storekeeper. His voice was the one I remembered, a drawer sliding shut. He was spare and grey in his grey apron, and he laid his left hand flat on the counter with the burned thumb turned up, so that I couldn't help looking at the shiny pink knot where the nail should be. I couldn't tell whether he did it to be seen or from habit. "I have read your sums."
+"You'll have wondered why I sent for you, Auditor," said the storekeeper. His voice was the one I remembered, a drawer sliding shut. He was spare and grey in his grey apron, and he laid his left hand flat on the counter with the burned thumb turned up, so that I couldn't help looking at the shiny pink knot where the nail should be. I couldn't tell whether he did it to be seen or from habit. "I've read your sums."
 
 "They were Linnea's sums."
 
-"They sat beside yours. I have a high regard for them." He turned a page with the other hand. "They show a boy whose weight leaves him when the sky moves. I was at the rail with the rest of Highmarch, and I saw the pack come up off the paving, and I saw a girl go up on the end of your arm. I do not ask how a thing is done. A man in my trade asks what it will carry."
+"They sat beside yours. I have a high regard for them." He turned a page with the other hand. "They show a boy whose weight leaves him when the sky moves. I was at the rail with the rest of Highmarch, and I saw the pack come up off the paving, and I saw a girl go up on the end of your arm. I don't ask how a thing is done. A man in my trade asks what it will carry."
 
 I said nothing. My belt was quiet. Cindra's washers had seen to that.
 
-"A load comes up from depth now and then," said the storekeeper. "Flawed stock, as you know, that must go back down. It goes by night, because the cage master is a man of habits, and because a crate that goes through the gate is weighed, and a weighed crate has questions put to it. A crate that is light can go down a rope in the hands of one man. A heavy one wants four. Four men are seen."
+"A load comes up from depth now and then," said the storekeeper. "Flawed stock, as you know, that must go back down. It goes by night, because the cage master is a man of habits, and because a crate that goes through the gate is weighed, and a weighed crate has questions put to it. A crate that's light can go down a rope in the hands of one man. A heavy one wants four. Four men are seen."
 
 "You want me to make them light."
 
@@ -28,21 +28,21 @@ I didn't ask who had told him about the chits. The answer was the thing I was mo
 
 "Of course."
 
-"I will not do it."
+"I'll not do it."
 
-"Then there is nothing more to say." He closed the tally book. "Auditors forget a great deal, Mr. Thale. It is half their charm."
+"Then there's nothing more to say." He closed the tally book. "Auditors forget a great deal, Mr. Thale. It's half their charm."
 
-I should have gone up the stair. I stood with my hand on the half-door and thought about the page that had been torn out of Linnea's notebook, the one this man had read and a hand I couldn't name had taken. If I said no, he would find a boy with a rope and a night, or a cart with a tag, and the load would go down anyway. I would know only that it had happened, and I would know it afterward. If I said yes, I would know it before.
+I should have gone up the stair. I stood with my hand on the half-door and thought about the page that had been torn out of Linnea's notebook, the one this man had read and a hand I couldn't name had taken. If I said no, he would find a boy with a rope and a night, or a cart with a tag, and the load would go down anyway. I'd know only that it had happened, and I'd know it afterward. If I said yes, I'd know it before.
 
 I decided much too quickly. I didn't weigh it, which is a habit of mine.
 
 "My aunt's tag," I said.
 
-"I cannot speak to tags."
+"I can't speak to tags."
 
-"I did not say you could." My voice came out steadier than my knees. "I do not say yes. A boy who says yes to a night he does not know is a fool, and my aunt has had enough of fools this month. I would have to know the night."
+"I didn't say you could." My voice came out steadier than my knees. "I don't say yes. A boy who says yes to a night he doesn't know is a fool, and my aunt has had enough of fools this month. I'd have to know the night."
 
-The storekeeper looked at me for a long time. Behind him the lamp ticked. I have never been looked at so closely, or with so little in the look.
+The storekeeper looked at me for a long time. Behind him the lamp ticked. I've never been looked at so closely, or with so little in the look.
 
 "Before we speak of nights," he said at last, "I should like to see for myself. The court was in the open air. Here the walls are thick."
 
@@ -50,11 +50,11 @@ He opened the half-door and walked me down the racks and pulled the straw off a 
 
 The cold came down my arm, and it was a thin cold, as a quarter of anything is thin. The corner left the rack by the width of a finger and stayed there, trembling, and I felt everything I hadn't lifted come back onto my wrist. A quarter of an Em is about a medium dog. I had taken a medium dog off a crate that weighed as much as Fitch.
 
-"Enough," said the storekeeper. I let go, and the crate settled with a small, offended sound. "Under a roof, a dog. In the open, a boy." He might have been reading it off a slip. "The weigh-house said as much for you in front of fifty people. I should not ask it of you in here."
+"Enough," said the storekeeper. I let go, and the crate settled with a small, offended sound. "Under a roof, a dog. In the open, a boy." He might have been reading it off a slip. "The weigh-house said as much for you in front of fifty people. I shouldn't ask it of you in here."
 
 "Then you understand my sums."
 
-"I understand a boy who does not like to be hurried." He put the straw back over the crate with great care, one wisp at a time. "The sixty-seventh day of spring, at dusk. Not before and not after. A man will find you, and you will be told the place when you are standing in it. If you do not come, there will be no crates, and I shall have been mistaken in a boy, which has happened to better men."
+"I understand a boy who doesn't like to be hurried." He put the straw back over the crate with great care, one wisp at a time. "The sixty-seventh day of spring, at dusk. Not before and not after. A man will find you, and you'll be told the place when you're standing in it. If you don't come, there will be no crates, and I shall have been mistaken in a boy, which has happened to better men."
 
 I nodded, as a boy nods who is considering. It was easy. I was very cold.
 
@@ -80,7 +80,7 @@ I told it in order. Linnea held the pen at first and didn't use it, and then she
 
 "Full. Upright and black. One stroke."
 
-"I know that hand." She said it so quietly I nearly missed it. "I do not know whose it is. I have seen it on a notice, or a chit." She shut her eyes. "It is not proof, Em. It is a column."
+"I know that hand." She said it so quietly I nearly missed it. "I don't know whose it is. I've seen it on a notice, or a chit." She shut her eyes. "It's not proof, Em. It's a column."
 
 "I know."
 
@@ -98,64 +98,64 @@ There's no good way to say it. I said it in order, which is the only bad way I k
 
 "To a post."
 
-"I made a stair, Em. It is on a page." She took the note by its corner, as if it were a dead mouse, and turned it to the candle. "This should have been in the ledger. I did not write it, and that is the worst thing you have done to me this spring." She read the capitals. "One height. Careful. Whoever it is has had practice at being careful." She turned the string over, and her voice changed. "A cage hitch."
+"I made a stair, Em. It's on a page." She took the note by its corner, as if it were a dead mouse, and turned it to the candle. "This should have been in the ledger. I didn't write it, and that's the worst thing you've done to me this spring." She read the capitals. "One height. Careful. Whoever it is has had practice at being careful." She turned the string over, and her voice changed. "A cage hitch."
 
 "Only cage crews tie it. My father was a cage man."
 
-"A hundred men tie it. It is not proof. It is a knot." She laid it down very straight. "It says what he said. Three a night, a silver. I will not say he wrote it. I will say I do not like it when two people in one town have the same idea about you in one week."
+"A hundred men tie it. It's not proof. It's a knot." She laid it down very straight. "It says what he said. Three a night, a silver. I'll not say he wrote it. I'll say I don't like it when two people in one town have the same idea about you in one week."
 
 Fitch had gone quiet, and the boards stopped complaining. He sat with his hands between his knees and looked at the bun, which was only half eaten and had been, I think, until that moment a very good bun.
 
 "He gave me a plain one every time," he said. "He said a bun was a bun. I told him you were lovely at falling."
 
-"That is nothing, Fitch."
+"That's nothing, Fitch."
 
-"I told him you hum in your sleep." He turned the bun over. "He wrote nothing down. I watched his hands. I thought, a man who writes nothing down is a man who trusts you." His mouth worked. "He is kind to me the way you are kind to a mule you mean to load."
+"I told him you hum in your sleep." He turned the bun over. "He wrote nothing down. I watched his hands. I thought, a man who writes nothing down is a man who trusts you." His mouth worked. "He's kind to me the way you're kind to a mule you mean to load."
 
 Nobody laughed, which is how I knew how bad it was, because Fitch is the one who makes a joke when it is bad.
 
-"You will tell Lowell," said Linnea. "Tonight."
+"You'll tell Lowell," said Linnea. "Tonight."
 
 "Ferrow holds the inquiry. The column is full because of Ferrow's examination."
 
-"You do not know that."
+"You don't know that."
 
-"I know it is full."
+"I know it's full."
 
-"That is not the same thing."
+"That's not the same thing."
 
-"If I tell Lowell, he must write it in the House Book, and the House Book goes to the hall. The man with the thumb hears it before the lamps are out, and there is no night, and no crates, and no one to catch." I was talking faster than I had meant to. "He gave me the day. Nobody else has the day."
+"If I tell Lowell, he must write it in the House Book, and the House Book goes to the hall. The man with the thumb hears it before the lamps are out, and there's no night, and no crates, and no one to catch." I was talking faster than I had meant to. "He gave me the day. Nobody else has the day."
 
 "And you said yes."
 
-"I said I would think."
+"I said I'd think."
 
-"That is yes with its hat on," said Linnea.
+"That's yes with its hat on," said Linnea.
 
 She put the pen down. She held up four fingers, as she had in the yard for the cold, and folded them one at a time.
 
-"It is stupid. I want to be exact. It is stupid in four places. One, you do not know the place, and you will be told it standing in it, among men who are paid to see nothing. Two, you will be cold to the throat in the open air with a belt and a rope and no one who has seen the ground before you. Three, it is a plan with you in the middle of it."
+"It's stupid. I want to be exact. It's stupid in four places. One, you don't know the place, and you'll be told it standing in it, among men who are paid to see nothing. Two, you'll be cold to the throat in the open air with a belt and a rope and no one who has seen the ground before you. Three, it's a plan with you in the middle of it."
 
-"That is three."
+"That's three."
 
 "The fourth is Fitch."
 
-"I am very good," said Fitch, in a small voice, "at being in the middle."
+"I'm very good," said Fitch, in a small voice, "at being in the middle."
 
-"You will hold nothing," said Linnea. "Your hands."
+"You'll hold nothing," said Linnea. "Your hands."
 
-"I will hold it with my feet."
+"I'll hold it with my feet."
 
-"And you will not go looking for their door."
+"And you'll not go looking for their door."
 
-"I did not say there was a door."
+"I didn't say there was a door."
 
-"You said it twice, and you looked at the ceiling both times. You have the face." She leaned toward me. "A new lock and fresh mortar. It is the first thing you have said tonight that I believe entirely. You will not go through it. Say it."
+"You said it twice, and you looked at the ceiling both times. You have the face." She leaned toward me. "A new lock and fresh mortar. It's the first thing you've said tonight that I believe entirely. You'll not go through it. Say it."
 
 "I won't go through it," I said.
 
-I want that known. I said it, and I meant it, which is a fact I have had a good deal of time to turn over.
+I want that known. I said it, and I meant it, which is a fact I've had a good deal of time to turn over.
 
 Linnea looked at me a moment longer. Then she turned to a clean page of the chained book, wrote THE SIXTY-SEVENTH DAY at the top of it, and underlined it twice, which is what she does when she has stopped arguing and started on the work.
 
-"It is the stupidest plan I have ever been asked to improve," she said.
+"It's the stupidest plan I have ever been asked to improve," she said.

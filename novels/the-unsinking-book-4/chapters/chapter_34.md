@@ -1,14 +1,14 @@
 # Chapter 34: Payment Out
 
-"You are not going under it," said Linnea. "I want to hear you say that you are not."
+"You're not going under it," said Linnea. "I want to hear you say that you're not."
 
 We lay on the roof of the Terrace counting house with the Hall in front of us and the dark just beginning to thin. The Hall stands on the lip. Its front is all pillars and steps and lamps. Its back has no steps, because there's nothing to put them on. The wall goes down into the rock, and the rock goes down into the Well, and that's the last of it.
 
 "How else?" I said.
 
-"I do not know how else. I know that if you come out from under that wall into the open with nothing below you, and the cold leaves you, you will fall for three thousand and thirty fathoms. If the cold does not leave you, you may rise until there is no air. Either way I shall have nothing to haul on."
+"I don't know how else. I know that if you come out from under that wall into the open with nothing below you, and the cold leaves you, you'll fall for three thousand and thirty fathoms. If the cold doesn't leave you, you may rise until there's no air. Either way I shall have nothing to haul on."
 
-"You will have the scarf."
+"You'll have the scarf."
 
 "The scarf," said Linnea, "is nine paces long."
 
@@ -18,13 +18,13 @@ I had taken off my boots. Dross's boots were no use for climbing. I had Isaura's
 
 "Can you hear anything?" said Lucan to Sorrel.
 
-"I can hear all of it." She didn't look up from her knot. "It has not breathed out since the night we left the House. Not the little breaths. Nothing." She tugged. "It is holding it."
+"I can hear all of it." She didn't look up from her knot. "It hasn't breathed out since the night we left the House. Not the little breaths. Nothing." She tugged. "It's holding it."
 
 I didn't care to think about that, and thought about nothing else.
 
 The window was the third from the corner on the upper floor. It was as tall as two men and it had been taken out of its frame. I saw it fill with lamplight a little before dawn. Then an iron drum was run forward to the sill on small wheels, and it was so large that it took three Wardens to set the chocks, and it was wound with grey line from one flange to the other. A hundred nights of splicing. It looked like the biggest ball of darning wool in the world.
 
-"Go now," said Lucan. "While they are looking at it."
+"Go now," said Lucan. "While they're looking at it."
 
 I went down the back of the counting house and along a gutter and round the corner of the Hall, and after that there was only the wall. I put my fingers in the joints of the stones and let out just so much of the cold that my own weight was about the weight of a cat. Sorrel paid out the line behind me. I didn't look down. I looked down almost at once.
 
@@ -48,25 +48,25 @@ It was a woman's voice. It was dry, and patient, and not at all unkind. I had he
 
 I heard the chair scrape. I heard Ferrow grunt as he took up his end with his own hands.
 
-"Anselm," said the voice. "You are looking tired. Have they fed you?"
+"Anselm," said the voice. "You're looking tired. Have they fed you?"
 
 "They gave me a broom."
 
-"I am glad." A chair creaked. "I do not want to hurt that woman. I have not hurt anybody in this room in all the time that I have had it, and I do not propose to begin in my old age. I want you to do a thing that you have done before, and did very well, and then I want you all to go home."
+"I'm glad." A chair creaked. "I don't want to hurt that woman. I've not hurt anybody in this room in all the time that I've had it, and I don't propose to begin in my old age. I want you to do a thing that you've done before, and did very well, and then I want you all to go home."
 
-"There is no home. You emptied it."
+"There's no home. You emptied it."
 
-"I have a hundred and thirty-eight people downstairs, eating. They have not had such a meal since the walls went up." She paused. "Do you know what is under this city, Anselm?"
+"I have a hundred and thirty-eight people downstairs, eating. They've not had such a meal since the walls went up." She paused. "Do you know what is under this city, Anselm?"
 
 He didn't answer.
 
-"No. Neither do I. That is my whole difficulty. I have been told that it is a floor. I have been told that the floor knocks. I have had thirty years to wonder whether it knocks to be let out." Her voice didn't rise in the least. "Every autumn the breath grows longer. You will have noticed. I closed a city over it and they call me cruel, and perhaps I am, but I have not yet let it have a single child."
+"No. Neither do I. That's my whole difficulty. I've been told that it's a floor. I've been told that the floor knocks. I've had thirty years to wonder whether it knocks to be let out." Her voice didn't rise in the least. "Every autumn the breath grows longer. You'll have noticed. I closed a city over it and they call me cruel, and perhaps I am, but I've not yet let it have a single child."
 
 I hung under the sill with the wind at my back, and the worst thing was that I believed her. I don't mean that I forgave the carts. I mean that she was frightened in an orderly way of a real thing, and had been for longer than I had been alive.
 
-"Then do not put a line down to it," said Anselm.
+"Then don't put a line down to it," said Anselm.
 
-"If I do not ask, it will ask me."
+"If I don't ask, it'll ask me."
 
 There was a long silence.
 
@@ -74,9 +74,9 @@ There was a long silence.
 
 "Hush, woman."
 
-"I will not hush. I have a broken leg. It is the only pleasure left to me."
+"I'll not hush. I have a broken leg. It's the only pleasure left to me."
 
-"Cindra." His voice was very tired. "I let one go from me because she asked. I will not sit and watch the other one because you are too proud to ask."
+"Cindra." His voice was very tired. "I let one go from me because she asked. I'll not sit and watch the other one because you're too proud to ask."
 
 The chocks came out. The drum turned over once, groaning, and the lead came off the sill above my head, a lump of dull metal as big as a loaf, and dropped past my shoulder, so near that the wind of it moved my hair. The line followed it, hissing.
 
@@ -92,7 +92,7 @@ I saw them come out over the sill above me, the big cracked hands, and take the 
 
 His eyes didn't change at all. Nothing in his face moved. He looked at me for about as long as one looks at a crack in a step, and then he moved his head very slightly from one side to the other, and went on lowering.
 
-"There," said Anselm, after a little. "That is the weight on the bottom."
+"There," said Anselm, after a little. "That's the weight on the bottom."
 
 Nobody in the room breathed. I could tell. I didn't breathe myself. The line hung beside my ear, perfectly straight and grey and still, going down farther than any light had ever gone, and the wind couldn't stir it.
 
@@ -100,9 +100,9 @@ It twitched.
 
 Three. I felt each one come up through the hemp into the bracket and into the bones of my arm. A long rest. Three.
 
-"Oh," said the woman at the window, softly. It wasn't the voice of the Speaker of anything. It was the voice of a person who has lain awake a great many nights. "Oh. It is true."
+"Oh," said the woman at the window, softly. It wasn't the voice of the Speaker of anything. It was the voice of a person who has lain awake a great many nights. "Oh. It's true."
 
-"Now you have had it," said Anselm. "Bring it up."
+"Now you've had it," said Anselm. "Bring it up."
 
 "Answer it."
 

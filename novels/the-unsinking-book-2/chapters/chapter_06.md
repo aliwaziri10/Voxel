@@ -6,7 +6,7 @@ Nobody had asked me. When the long room filled on the second morning of autumn, 
 
 The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a chalk line down the middle of it, and the line ran a finger's width from my thumb. The Shale girl stood at the far end with her palm on the stone and her tongue between her teeth. She was an upper year with ink on her sleeve and a plait as thick as a bell rope, and she had gone the color of the chalk.
 
-"Cleaving," said Lowell. "The third Terrace. A Shale hand lays a line in stone, and the stone parts along it, as far as the hand intends and no farther. Master Thale, you will keep your hand where it is."
+"Cleaving," said Lowell. "The third Terrace. A Shale hand lays a line in stone, and the stone parts along it, as far as the hand intends and no farther. Master Thale, you'll keep your hand where it is."
 
 "Yes, headmaster."
 
@@ -32,7 +32,7 @@ On the Clay bench across the aisle, Lucan had turned right round to watch. He lo
 
 "That," said Lowell, "is the law."
 
-He didn't raise his voice, and the room leaned toward it. "A Gift acts on ground, stone, metal and tools. It does not act on flesh. A Shale hand can split a girder and cannot cut a thumb. A Slate hand can raise a wall, a Basalt hand can set a hillside running like water, and neither can lay a finger on the person standing in the way. The stone goes round. It always goes round." He looked at me over the halves of the slab. "You may take your hand back, Master Thale. I am told it is yours."
+He didn't raise his voice, and the room leaned toward it. "A Gift acts on ground, stone, metal and tools. It doesn't act on flesh. A Shale hand can split a girder and can't cut a thumb. A Slate hand can raise a wall, a Basalt hand can set a hillside running like water, and neither can lay a finger on the person standing in the way. The stone goes round. It always goes round." He looked at me over the halves of the slab. "You may take your hand back, Master Thale. I'm told it's yours."
 
 I took it back. It shook, and I put it under the desk where nobody would see. The afternoon before, Lowell had told me not to use it, and I hadn't, and the not using had cost me more than any use would have. At the back, Ferrow wrote one line, unhurried, and shut the book on his thumb.
 
@@ -42,27 +42,27 @@ I took it back. It shook, and I put it under the desk where nobody would see. Th
 
 He was already sitting. I don't know when he had come. The bench on my left was the first-years' bench, and Wyn had left it and brought his satchel with him, and now he sat at the end of my seat with his feet not touching the floor and the face of a boy who has found a large animal that doesn't bite.
 
-"You did not move," he whispered. "I watched. He said if you moved he would waste a slab, and you did not, and he did not."
+"You didn't move," he whispered. "I watched. He said if you moved he would waste a slab, and you didn't, and he didn't."
 
 "Go back to your bench."
 
-"I cannot. I am your sinner now."
+"I can't. I'm your sinner now."
 
 "My what?"
 
-"Your sinner. Fitch says every person of weight needs one." He said it with great reverence, and not quietly. "You are a person of weight. Master Ferrow said he will weigh you himself on the true scale, in the Hall, and Fitch says only the heaviest get the true scale."
+"Your sinner. Fitch says every person of weight needs one." He said it with great reverence, and not quietly. "You're a person of weight. Master Ferrow said he will weigh you himself on the true scale, in the Hall, and Fitch says only the heaviest get the true scale."
 
 Behind me a pen moved, and moved again.
 
 "I'm not a person of weight," I said, as low as I could.
 
-"You are four buns of weight," said Wyn, and put one into my hand. It was warm from his satchel and had a bite out of it. "That's how I know."
+"You're four buns of weight," said Wyn, and put one into my hand. It was warm from his satchel and had a bite out of it. "That's how I know."
 
 "Master Wyn," said Lowell, without turning round, "you sit with the first-years."
 
-"I am sitting with a person of weight, headmaster."
+"I'm sitting with a person of weight, headmaster."
 
-Lowell closed his eyes. The long room held its breath, and from the back bench came a snort that was Fitch trying to behave and failing in stages. "Let him stay," said Lowell. "I have accepted worse into evidence." He pinched the bridge of his nose. "Master Thale, you will sit, and he will sit, and you will both take down what follows."
+Lowell closed his eyes. The long room held its breath, and from the back bench came a snort that was Fitch trying to behave and failing in stages. "Let him stay," said Lowell. "I've accepted worse into evidence." He pinched the bridge of his nose. "Master Thale, you'll sit, and he will sit, and you'll both take down what follows."
 
 There was a card tacked to the desk in front of my place. It said AUDITOR in Lowell's cramped hand, as if I might otherwise wander. I looked at it for a while. In the spring I had been a boy who might yet be a Delver, and the long room had been a place I looked into from the stairs. Now I was the boy who had lost, with a seat where the whole room could see the loss and a card to say whose it was. Nobody looked at my wrist. That meant they had all looked already.
 
@@ -90,7 +90,7 @@ She lowered her hand and wrote in the ledger. I could read it from where I sat, 
 
 "Fitch taught you that."
 
-"Fitch teaches me everything. He is under the desk."
+"Fitch teaches me everything. He's under the desk."
 
 He wasn't under the desk. He was at the back with his chin on his fists and his eyes shut, and his primer had lost a corner. A white fleck of paper sat on his lower lip. He hadn't slept since the first lamp, and he had been told not to eat the primer, and he had done his best.
 
@@ -110,7 +110,7 @@ After that he went on, dry again. Clay shapes. Shale cleaves, Slate seals, Grani
 
 At the end, Lowell shut the House Book and said that the ranking list would be posted at the door and that nobody was to read it aloud. The benches emptied in a clatter. I let them go first. A boy who has no Band doesn't push at a door.
 
-The list was already on the wall by the time I reached it, pasted up by a tired little clerk on a box, with a pot and a brush as big as a broom. He was dabbing the corners flat. "Mind the paste," he told me, without looking. "It is wet, and so is the news."
+The list was already on the wall by the time I reached it, pasted up by a tired little clerk on a box, with a pot and a brush as big as a broom. He was dabbing the corners flat. "Mind the paste," he told me, without looking. "It's wet, and so is the news."
 
 Linnea read it first, because she read everything first. She leaned on her pole with her pencil over her ear and ran her finger down the names, Terrace by Terrace, as a person runs a finger down a bill.
 
@@ -120,11 +120,11 @@ THALE, E. AUDITOR. CHALLENGED BY VALCOURT, L.
 
 It was in a fair, sloping script, and the word CHALLENGED had been written twice as large as the rest.
 
-"That is on purpose," said Linnea. "A list does not need to say who challenged whom. That line is for the yard to read."
+"That's on purpose," said Linnea. "A list doesn't need to say who challenged whom. That line is for the yard to read."
 
-"It is true, though."
+"It's true, though."
 
-"It is true, which is why it is clever." She leaned closer. "Em. Look at the head."
+"It's true, which is why it's clever." She leaned closer. "Em. Look at the head."
 
 I looked. Valcourt, L. stood at the head in the same fair script. Beside it, outside the column, in the margin where nothing belonged, someone had written a number. It wasn't Lowell's cramped hand, and it wasn't the sloping script of the list. It was small and square and very neat, and it spelled the number out in words, as a man does on a document that matters. Sixty-nine.
 
@@ -132,11 +132,11 @@ I looked. Valcourt, L. stood at the head in the same fair script. Beside it, out
 
 "Lucan?"
 
-"Lucan writes a round hand, and he would sooner eat the list." She looked at the margin for a long moment. "It is the other one. The small square hand from the gate notice, the one that wrote Master Ferrow to attend. I have read that notice more often than I have read the Book."
+"Lucan writes a round hand, and he would sooner eat the list." She looked at the margin for a long moment. "It's the other one. The small square hand from the gate notice, the one that wrote Master Ferrow to attend. I've read that notice more often than I have read the Book."
 
 "Not mine," said Lucan.
 
-He had come up behind us without a sound. He was looking at the margin, not at us, and his voice was very flat. "I did not write that, and I did not ask for it." His thumb found the edge of his Band again. "Somebody wants me to hear it ticking."
+He had come up behind us without a sound. He was looking at the margin, not at us, and his voice was very flat. "I didn't write that, and I didn't ask for it." His thumb found the edge of his Band again. "Somebody wants me to hear it ticking."
 
 "Then who?" said Linnea.
 

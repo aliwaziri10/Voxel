@@ -8,7 +8,7 @@ There were eight Granite Wardens in the room. They stood in a ring round the wal
 
 My aunt sat in the poor chair by the wall with her splinted leg out in front of her on a footstool, and a rug over her knees, and her poker across her lap. Somebody had given her tea. She had drunk it. When she saw me she didn't say a word. She put the back of her hand to her mouth, and held it there.
 
-"Em," said Anselm weakly, from the floor. "Do not float."
+"Em," said Anselm weakly, from the floor. "Don't float."
 
 I hadn't noticed. I took hold of the edge of the drum and put my boots down hard.
 
@@ -20,23 +20,23 @@ I don't know what I had expected. A larger person. Somebody tall, I think, with 
 
 It was the voice from behind the door. It was dry, and patient, and tired. It was even a little shy.
 
-"I should like to say that it is a pleasure. It is not, and I do not think that either of us would believe me. Will you tell me what you did?"
+"I should like to say that it's a pleasure. It's not, and I don't think that either of us would believe me. Will you tell me what you did?"
 
 Ferrow stood at her shoulder. He had his knife in his hand, the small one with the bone handle, held low against his leg. I don't think he knew it was there. He hadn't looked at me. He was looking past me, at the window, at the grey line running out over the sill, and I saw his throat move.
 
-"Every Standing in this Hall slipped," said the Speaker. "Not one. All of them. For the space of three breaths. I have eight Granite hands in this room, and they have not been relieved since midnight, and for three breaths they were eight men holding up nothing. The door of the Hall came open of itself. A Slate wall in the east court sat down in the road." She said it very quietly, as a person reads out a list. "Was that you?"
+"Every Standing in this Hall slipped," said the Speaker. "Not one. All of them. For the space of three breaths. I have eight Granite hands in this room, and they've not been relieved since midnight, and for three breaths they were eight men holding up nothing. The door of the Hall came open of itself. A Slate wall in the east court sat down in the road." She said it very quietly, as a person reads out a list. "Was that you?"
 
 "I think so."
 
 "At what distance?"
 
-"I do not know. I was falling."
+"I don't know. I was falling."
 
-"Yes. I saw that." She looked at Anselm, a long look, and he looked back at her from the floor with his burned hands in his lap and no expression at all. "I am glad that you are alive, Brannoch. I was not sure you would be."
+"Yes. I saw that." She looked at Anselm, a long look, and he looked back at her from the floor with his burned hands in his lap and no expression at all. "I'm glad that you're alive, Brannoch. I wasn't sure you'd be."
 
-"You answered it," said Anselm hoarsely. "You said, *count me.* I did not say that you might."
+"You answered it," said Anselm hoarsely. "You said, *count me.* I didn't say that you might."
 
-"No. You did not."
+"No. You didn't."
 
 Behind her, down in the dark, something rang.
 
@@ -52,9 +52,9 @@ He stopped.
 
 "Henrik, no."
 
-"Madam, it is not safe."
+"Madam, it's not safe."
 
-"It has not been safe for thirty years." She didn't look at him. She was looking at me. "Put it away, please."
+"It hasn't been safe for thirty years." She didn't look at him. She was looking at me. "Put it away, please."
 
 It was a long moment. His hand opened, and the knife went into his sleeve, and he stood quite still beside her chair with his gloved fingers laced together and a face like candle wax. I had never in my life seen him do as he was told, and I understood in that moment, without wishing to, that it wasn't the first time.
 
@@ -64,11 +64,11 @@ It was a long moment. His hand opened, and the knife went into his sleeve, and h
 
 "You know it is."
 
-"I have known it eleven years," said the Speaker.
+"I've known it eleven years," said the Speaker.
 
 I don't remember what I did. I believe that I stood there. The room seemed to go a great distance away, and then come back, very bright and flat, like a picture of itself. Someone had put a hand on my sleeve, and it was my aunt's, and I don't know how she had crossed the floor on one leg.
 
-"I was twenty-eight when Brannoch walked to the middle of that plate," said the Speaker. "You have been told. I wrote down how long he lasted. I did not know what it meant, and I did not stop thinking about it for nineteen years. I watched it every autumn from the stile. I saw what it did to a Gift, and what it wanted in its place, and I have never, in all that time, seen it take anything that it did not ask for." She drew a breath. "Eleven years ago the Surveyor of the Crown came to my Office with a figure that no one could use, and I struck it out. I had no choice. If it were known that the Well had a floor, the Rim would have gone down to look, and the Rim would not have come back. I thought that I was keeping them alive."
+"I was twenty-eight when Brannoch walked to the middle of that plate," said the Speaker. "You've been told. I wrote down how long he lasted. I didn't know what it meant, and I didn't stop thinking about it for nineteen years. I watched it every autumn from the stile. I saw what it did to a Gift, and what it wanted in its place, and I've never, in all that time, seen it take anything that it didn't ask for." She drew a breath. "Eleven years ago the Surveyor of the Crown came to my Office with a figure that no one could use, and I struck it out. I had no choice. If it were known that the Well had a floor, the Rim would have gone down to look, and the Rim wouldn't have come back. I thought that I was keeping them alive."
 
 "And my mother?"
 
@@ -78,11 +78,11 @@ There's a thing that happens to a room when everyone in it has stopped breathing
 
 "It opened," I said.
 
-"I have no better word. It opened as a door does. She went through it on her feet. She did not fall, and she did not look back." Her fingers had tightened on the pencil. "I have thought a great many times that I ought to have sent for you. You were five. I did not. I told the Office that she had slipped on the ridge in the dark, and the Office wrote it down, and Cindra Thale was given a pension and told to say nothing, and I put the line away in a cupboard and locked the door."
+"I have no better word. It opened as a door does. She went through it on her feet. She didn't fall, and she didn't look back." Her fingers had tightened on the pencil. "I've thought a great many times that I ought to have sent for you. You were five. I didn't. I told the Office that she had slipped on the ridge in the dark, and the Office wrote it down, and Cindra Thale was given a pension and told to say nothing, and I put the line away in a cupboard and locked the door."
 
 "A pension," said my aunt, in a terrible voice. "I never had a penny."
 
-"No. It was not paid. I have found that out since." The Speaker closed her eyes, and opened them again. "Three weeks afterward, at the fourth hour of the night, the line knocked in its cupboard. Three, and a rest, and one. I wrote down the time. It has never done it since. I did not know what it meant. Until Brannoch's face, this morning, I did not know."
+"No. It wasn't paid. I've found that out since." The Speaker closed her eyes, and opened them again. "Three weeks afterward, at the fourth hour of the night, the line knocked in its cupboard. Three, and a rest, and one. I wrote down the time. It has never done it since. I didn't know what it meant. Until Brannoch's face, this morning, I didn't know."
 
 "You didn't tell me," I said.
 
@@ -110,7 +110,7 @@ He didn't look at me. He looked at the floor, a little in front of my feet. I ha
 
 "You *used* it."
 
-"I did," said Ferrow, and for the first time since I had known him, he raised his eyes to mine, and I saw that he wasn't smiling. I don't think that I would have said, before that moment, that it was possible for him not to.
+"I did," said Ferrow, and for the first time since I had known him, he raised his eyes to mine, and I saw that he wasn't smiling. I don't think that I'd have said, before that moment, that it was possible for him not to.
 
 The cold came up in me.
 
@@ -120,7 +120,7 @@ I didn't call it. It had been lying open in me like a pool since the Well, and i
 
 I looked at her. She was as white as paper.
 
-"You are quite right to be angry," she said. "You may do as you like to me. But I should be glad if you would not do it to the floor."
+"You're quite right to be angry," she said. "You may do as you like to me. But I should be glad if you'd not do it to the floor."
 
 I shut it.
 
@@ -128,25 +128,25 @@ It was the hardest thing I have ever done. It was like closing a door against a 
 
 "Thank you," said the Speaker.
 
-"I did not do it for you."
+"I didn't do it for you."
 
 "I know."
 
 It was then that Sorrel's voice came down.
 
-She was on the roof. I knew it was she, because I would have known her voice in a gale, and it was a gale she was shouting into. It came in at the open window out of the grey morning, thin and high and perfectly clear.
+She was on the roof. I knew it was she, because I'd have known her voice in a gale, and it was a gale she was shouting into. It came in at the open window out of the grey morning, thin and high and perfectly clear.
 
-"It is breathing OUT!"
+"It's breathing OUT!"
 
 I turned my head. Nobody in that room moved. I think that nobody understood.
 
-"It is breathing out! Everyone down! It is breathing OUT!"
+"It's breathing out! Everyone down! It's breathing OUT!"
 
 The first thing that came was the silence. The wind, which had been blowing steadily across the lip all that morning, dropped to nothing. The vines in the window stopped moving. The grey line lay perfectly still. For the length of a long breath the whole Well held itself, and I knew what it was holding, and I hadn't the time to say.
 
 Then it let go.
 
-I have never heard a sound like it, and I don't hope to. It came up the Well wall like a hand. It wasn't wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of grey line behind it.
+I've never heard a sound like it, and I don't hope to. It came up the Well wall like a hand. It wasn't wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of grey line behind it.
 
 "Stand!" shouted Ferrow. It was the first time I ever heard him use his voice. "Stand, you dogs, *stand!*"
 
@@ -158,7 +158,7 @@ I thought, *the cold.*
 
 I could do nothing with it. If I let it out, it would take the floor from under them. If I held it, the floor would hold, and the wind would take us anyway. I had a thing in my hands that could break every hold in the city, and I stood there with it, in the roaring dark, and had to use it the other way. I took the cold and wrapped it round me tight, as thin as a skin. I put it between the wind and my aunt. It wasn't a Gift. It was a shield of nothing, held at my own skin, so narrow that I could feel every wrinkle of it. I felt the full weight of the Well's breath push against that nothing and not come through.
 
-I held it for the count of a hundred. I have never counted so slowly.
+I held it for the count of a hundred. I've never counted so slowly.
 
 When it was over the quiet was so great that I could hear the paper coming down.
 
@@ -166,7 +166,7 @@ It came down slowly, sheet by sheet, all over the room, settling on the boards a
 
 The Speaker had her hand over her mouth. She took it away.
 
-"It let go," she said. She said it in a small, astonished voice, as a person speaks who has put down a heavy thing at the end of a long road. "It has not done that since before I was born."
+"It let go," she said. She said it in a small, astonished voice, as a person speaks who has put down a heavy thing at the end of a long road. "It hasn't done that since before I was born."
 
 Nobody answered her. I stood with my aunt in my arms and the cold shut tight against my skin, and I looked at the woman who had written down the time that my mother walked into the earth, and I didn't know what I felt.
 
@@ -174,8 +174,8 @@ Nobody answered her. I stood with my aunt in my arms and the cold shut tight aga
 
 "Madam?"
 
-"All of them. The gates, and the walls, and the Hall. Let them go home." She smoothed the paper on her lap, quite slowly, with the flat of one inked hand. "There is no more use for them. I find that I have been guarding the wrong door."
+"All of them. The gates, and the walls, and the Hall. Let them go home." She smoothed the paper on her lap, quite slowly, with the flat of one inked hand. "There's no more use for them. I find that I've been guarding the wrong door."
 
 From somewhere down the stair there came a shout, and then a great many feet. I knew the voice at the head of them. It was cracked, and desperate, and very proud.
 
-"That is a hundred and thirty-eight," called Dross, from the landing. "And one over. I have opened everything I could reach."
+"That's a hundred and thirty-eight," called Dross, from the landing. "And one over. I've opened everything I could reach."

@@ -2,33 +2,33 @@
 
 Fitch got stuck at the shoulders, which Linnea had said he would, and which he had said, with great dignity, he wouldn't.
 
-"I am not stuck," he said, from inside the wall. "I am considering."
+"I'm not stuck," he said, from inside the wall. "I'm considering."
 
-"You are considering with your legs in the yard," said Linnea.
+"You're considering with your legs in the yard," said Linnea.
 
-It was full dusk on the Shelf, the third day, and the lamps had been lit along the stone yards and the white dust had gone blue. The tally office stood at the far end of the yards, behind the last stack of cut slabs: a squat stone room no bigger than a cart shed, with a door of iron-bound oak, a padlock the size of a loaf, and one window at the height of a tall man's chin. The window had bars. It had had bars. Linnea had laid both hands round two of them and bent them apart like a woman parting curtains, with a small wet sound, and a look on her face that I will remember as long as I live. I had stood ten paces off the whole time with my hands pushed into my armpits, thinking about nothing, which I'm bad at. A Gift won't begin inside an arm's length of me, and it doesn't like being asked to begin inside ten paces if I'm afraid. I was a great deal afraid.
+It was full dusk on the Shelf, the third day, and the lamps had been lit along the stone yards and the white dust had gone blue. The tally office stood at the far end of the yards, behind the last stack of cut slabs: a squat stone room no bigger than a cart shed, with a door of iron-bound oak, a padlock the size of a loaf, and one window at the height of a tall man's chin. The window had bars. It had had bars. Linnea had laid both hands round two of them and bent them apart like a woman parting curtains, with a small wet sound, and a look on her face that I'll remember as long as I live. I had stood ten paces off the whole time with my hands pushed into my armpits, thinking about nothing, which I'm bad at. A Gift won't begin inside an arm's length of me, and it doesn't like being asked to begin inside ten paces if I'm afraid. I was a great deal afraid.
 
 Linnea had gone in first, because she was the smallest of the three of us who had agreed to be burglars. Fitch had gone in second, and was now halfway through the wall, with his arms inside and his boots outside and a bun still in his fist.
 
-"Em," said Linnea's voice, from the dark. "He is stopped at the ribs. The bars are wide enough. It is only Fitch."
+"Em," said Linnea's voice, from the dark. "He's stopped at the ribs. The bars are wide enough. It's only Fitch."
 
 "It's a very narrow window," said Fitch, with feeling.
 
-"It is a window the width of a window." Her hand came out of the gap and tugged his sleeve. "Breathe out."
+"It's a window the width of a window." Her hand came out of the gap and tugged his sleeve. "Breathe out."
 
-"I am out. I have been out since supper."
+"I'm out. I've been out since supper."
 
-I came across the yard fast, and quietly, as a boy runs who has been told to run quietly by a girl on a wall. Sorrel sat on the slab beside the sill, swinging her boots. She had a heel of bread in each hand, and she had refused, with heat, to go in. "I'm not going in a box," she had said. "I will sit where I can feel the sky. I'm the only one here who is any use at all, and it isn't for this." She looked at Fitch's boots, and then at me, and she didn't look pleased.
+I came across the yard fast, and quietly, as a boy runs who has been told to run quietly by a girl on a wall. Sorrel sat on the slab beside the sill, swinging her boots. She had a heel of bread in each hand, and she had refused, with heat, to go in. "I'm not going in a box," she had said. "I'll sit where I can feel the sky. I'm the only one here who is any use at all, and it isn't for this." She looked at Fitch's boots, and then at me, and she didn't look pleased.
 
-"I am for weather," she said. "I am not for Wardens."
+"I'm for weather," she said. "I'm not for Wardens."
 
 "Nobody is asking you to be."
 
 "Somebody is coming."
 
-I hadn't heard anything. I stopped with my hand on Fitch's belt. Beyond the stack of slabs, a long way off in the blue, a boot scraped, and a voice began to count, low, in the manner of a man who counts to keep from saying anything else. I knew it. I would have known it in a coal cellar.
+I hadn't heard anything. I stopped with my hand on Fitch's belt. Beyond the stack of slabs, a long way off in the blue, a boot scraped, and a voice began to count, low, in the manner of a man who counts to keep from saying anything else. I knew it. I'd have known it in a coal cellar.
 
-"That is eleven," said Dross, to the dusk. "That is twelve."
+"That's eleven," said Dross, to the dusk. "That's twelve."
 
 Sorrel didn't stop to think. She put down one heel of bread, slid off the slab, and sat down on the backs of Fitch's legs with her whole weight, which wasn't a great deal, and which was enough to make Fitch say "Oof" into the wall in a voice of deep injury. Then she took up the bread again and began to eat it with enormous attention to the crust, looking at the sky.
 
@@ -40,7 +40,7 @@ Brindle looked at Sorrel. He looked at the pair of legs under her, one of them m
 
 He turned his head, slowly, and looked at a wall.
 
-It was a plain wall, a long way off, with nothing on it. He gave it his whole attention. He finished the apple, core and all, and he put the stem in his pocket, and went on looking at the wall, and over by the lamps Dross's voice said "That is seventeen," and moved away across the yard and was gone. Brindle stood a little longer, and then he followed, without having looked at anything that anyone could write down.
+It was a plain wall, a long way off, with nothing on it. He gave it his whole attention. He finished the apple, core and all, and he put the stem in his pocket, and went on looking at the wall, and over by the lamps Dross's voice said "That's seventeen," and moved away across the yard and was gone. Brindle stood a little longer, and then he followed, without having looked at anything that anyone could write down.
 
 "He always does that," said Sorrel, with her mouth full. "It's the second time. I'm going to give him a bun."
 
@@ -48,35 +48,35 @@ It was a plain wall, a long way off, with nothing on it. He gave it his whole at
 
 I came out from behind the slab and got my hand into his collar. It wasn't strong, my hand. But I have one thing that Fitch doesn't, and I used it, and I felt it go out of me the way water goes out of a cup. I took the weight off him. It's a trick I had learned in the cage, and I took off as much as a boy my size has to give, and Fitch, who had been wedged like a cork, said "Ah," and slid through the window like a letter through a door. Linnea's voice said a short thing about people who sit on other people. The cold came up my arm to the shoulder. When I looked down, my boots were a hand's breadth off the ground, and Sorrel had me by the belt.
 
-"You are floating," she said.
+"You're floating," she said.
 
 "I know."
 
-"You are very bad at it." She hauled me down hand over hand and held me there, and I put my boots on the dust and felt the ground take them with a reluctance that I had begun to find insulting. "Go in. I will sit. If a man comes I will say it is going to hail."
+"You're very bad at it." She hauled me down hand over hand and held me there, and I put my boots on the dust and felt the ground take them with a reluctance that I had begun to find insulting. "Go in. I'll sit. If a man comes I'll say it's going to hail."
 
-"It is not going to hail."
+"It's not going to hail."
 
-"He will not know that."
+"He won't know that."
 
 I went in through the window head first, and Fitch caught me by the coat on the other side and set me on my feet in the dark.
 
 The tally office smelled of cold tea and iron and ink. Linnea had a candle stub, lit from a flint, and she had put it in a saucer on the desk where the window couldn't see it. A desk, a stool, a long shelf of ledgers in black covers; a low chest under the shelf; a rack of keys on pegs. A kettle stood on a small iron stove in the corner, and the stove was warm. I noticed that. I put it away to think about.
 
-"We have an hour," said Linnea, "if Dross is the only one who is counting. Fitch, you may eat that bun now. Em, hold the candle. Do not look at me. Look at the page."
+"We have an hour," said Linnea, "if Dross is the only one who is counting. Fitch, you may eat that bun now. Em, hold the candle. Don't look at me. Look at the page."
 
 She had the book open already. She had found it without being told, because it was the only one on the shelf that had been thumbed, and she turned the pages as she read, with a pencil in her teeth, running her finger an inch above the paper. I held the candle. I looked at the page, and I didn't understand it for a long moment, because I had been expecting it to be difficult.
 
 It was simple. It was a cargo book, kept in a clear neat hand, a hand that had never in its life been hurried. Each page had a date and a heading, and under the heading a row of lines. *Iron. By the hundredweight. Lower spur. Carts, four.* The next page: *Carts, six.* The next: *Carts, three.* At the foot of each page, in the same square red ink I had seen in the Reckoning House, a stamp in a plain frame. TRUE. The last column on every line, headed in careful capitals, said only this: *The Stores, by order.*
 
-"Thirty-one carts," said Linnea, with her lips moving. "This winter. Four hundred hundredweight, give or take. It goes down the lower spur at night, and up the Rim road at dawn, and it arrives at the Stores. It is paid for." Her finger stopped. "It is paid for at a good price. The Stores buy it, Em. The House buys back its own supports, by the cartload, in iron, from the man who cut them out."
+"Thirty-one carts," said Linnea, with her lips moving. "This winter. Four hundred hundredweight, give or take. It goes down the lower spur at night, and up the Rim road at dawn, and it arrives at the Stores. It's paid for." Her finger stopped. "It's paid for at a good price. The Stores buy it, Em. The House buys back its own supports, by the cartload, in iron, from the man who cut them out."
 
 "By order," said Fitch, who was leaning over the other shoulder with a bun in each hand. "Whose order?"
 
-"There is no name." She turned a page and another, and her pencil went still in her teeth. "There is no name anywhere. It is the passive voice, all the way down. It is a very well kept book."
+"There's no name." She turned a page and another, and her pencil went still in her teeth. "There's no name anywhere. It's the passive voice, all the way down. It's a very well kept book."
 
 "Is it enough?" I said.
 
-"It is a crime written out in a fair hand, with a stamp on every page. In the Book, that is called a record." She spat out the pencil. "But it is not a proof, Em, because there is nobody in it. It says what was done. It does not say who."
+"It's a crime written out in a fair hand, with a stamp on every page. In the Book, that's called a record." She spat out the pencil. "But it's not a proof, Em, because there's nobody in it. It says what was done. It doesn't say who."
 
 She turned to the last written page, and I saw her stop.
 
@@ -92,9 +92,9 @@ And under that, one more, on a line by itself, underlined, with a ruler.
 
 Nobody said anything. I think we all knew what a plug was. We had seen it, an ugly polite thing of iron the length of a hand, that held up a piece of the world for two winters by ringing true. The Ribs of the Shelf had been plugged. They would stand until they were asked to carry. The three cores of the Stair weren't to be plugged. They were to be cut clean, and left, and they wouldn't ring at all, and a landing standing on one leg would stand until somebody put a crowd of people on it.
 
-"He has written it down," said Fitch, in a hushed voice. "He has written down that he is going to drop the Stair on us. He has given it a heading."
+"He has written it down," said Fitch, in a hushed voice. "He has written down that he's going to drop the Stair on us. He has given it a heading."
 
-"He is a tidy man."
+"He's a tidy man."
 
 "He has underlined it."
 
@@ -110,17 +110,17 @@ The strap went twice round the chest and was made fast on the lid with a knot I 
 
 "Em?" said Linnea.
 
-"It is a cage hitch."
+"It's a cage hitch."
 
 "Everyone ties a cage hitch."
 
-"Not like this." I touched it with one finger, and drew back as if it were hot. "It is Perrin Vey's. I saw it on Ferrow's rope, and a year ago on a rail over the open dark. He ties it under and over, with the burned thumb in the turn, and he cannot help it. He told me himself. He said, I did not make the stamp, I only press it." I stood up. "This chest came from the Stores."
+"Not like this." I touched it with one finger, and drew back as if it were hot. "It's Perrin Vey's. I saw it on Ferrow's rope, and a year ago on a rail over the open dark. He ties it under and over, with the burned thumb in the turn, and he can't help it. He told me himself. He said, I didn't make the stamp, I only press it." I stood up. "This chest came from the Stores."
 
-"Or somebody had it tied at the Stores," said Linnea, carefully. "Or Vey ties for a great many people. Or it is a hitch that cage crews teach."
+"Or somebody had it tied at the Stores," said Linnea, carefully. "Or Vey ties for a great many people. Or it's a hitch that cage crews teach."
 
 "Yes."
 
-"I am only saying it is not proof."
+"I'm only saying it's not proof."
 
 "I know what it is," I said.
 
@@ -132,7 +132,7 @@ It wasn't proof, and it didn't need to be. I stood in a stone room by the light 
 
 "You breathe on everything," said Linnea.
 
-He put it back, as a man lays a baby in a crib, and squared it with the edge of the shelf with one thick finger, and stood back and looked at his work, and said "It is a good book," in a small sad voice. I almost laughed. I didn't, because of the stove.
+He put it back, as a man lays a baby in a crib, and squared it with the edge of the shelf with one thick finger, and stood back and looked at his work, and said "It's a good book," in a small sad voice. I almost laughed. I didn't, because of the stove.
 
 I had noticed it when I came in, and I had put it away to think about, and now it came back with all its hair on end. The stove was warm. A kettle stood on it. Nobody leaves a kettle on a stove in an office that's empty at supper, not in a town where fuel has to be carried up from the rock. A kettle on a warm stove is a kettle that someone means to use.
 

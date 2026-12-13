@@ -4,13 +4,13 @@ Fitch got into the cage and wrapped both fists round the rail, and then, with gr
 
 "Better," said the cage hand. I couldn't tell whether he was the man from the spring. They all have the same face, as if it were issued with the apron.
 
-"I'm very well," said Fitch. "I have decided to trust it."
+"I'm very well," said Fitch. "I've decided to trust it."
 
 It was dusk on the forty-third day of autumn, and the gate of the Well stood open behind us with the last sun on its bars. I had a bun in each pocket, which Fitch had put there, and a blanket over my arm, which Cindra had put there, and my belt on, five stones and the empty pocket, which Lowell had looked at on the landing and said nothing about. Linnea hadn't come to see us off. She had sent a sheet of paper by Wyn instead, folded small, with a single line on it in her ledger hand. Fitch read it twice and put it in his shirt like a letter from home.
 
 "What does it say?" I asked, as the cage lurched.
 
-"Bowls: none required." He patted the place. "It is the kindest thing anyone has written to me."
+"Bowls: none required." He patted the place. "It's the kindest thing anyone has written to me."
 
 The cage dropped. Terrace One went by with its bean vines and its early lamps, and a woman at a window who looked up at us and didn't look down again. Then the wall of the Well streamed past, black, then green, then black, and the cold in my wrist, which had been awake since the gate, stirred to see where we were going.
 
@@ -24,25 +24,25 @@ I had expected a cousin of the Loam Stone, grey and the height of a table, with 
 
 Beside it, on a stool, sat the Shale girl. I knew the ink on her sleeves before I knew her face.
 
-She stood up when we came in, with her left wrist held in her right hand, over the dark cuff with the glitter in it that Linnea had once borrowed for a column. "Master Lowell said I was to say the rules," she told us, "even if you know them. I do not know whether you know them. I have never said them." She took a breath. "The candidate keeps awake. The candidate does not touch the Stone until the glass is turned at first light. The Witness keeps awake as well, and watches the candidate, and writes down what she sees." She stopped. "And nothing else. It says that. And nothing else."
+She stood up when we came in, with her left wrist held in her right hand, over the dark cuff with the glitter in it that Linnea had once borrowed for a column. "Master Lowell said I was to say the rules," she told us, "even if you know them. I don't know whether you know them. I've never said them." She took a breath. "The candidate keeps awake. The candidate doesn't touch the Stone until the glass is turned at first light. The Witness keeps awake as well, and watches the candidate, and writes down what she sees." She stopped. "And nothing else. It says that. And nothing else."
 
 "Is an auditor a candidate?" said Fitch, with interest.
 
-"An auditor is House." She looked at me and looked away. "I am only to watch the candidate."
+"An auditor is House." She looked at me and looked away. "I'm only to watch the candidate."
 
 She sat down again, with her pen across her knee and a clean page on a board. It was the plainest sentence I had heard all autumn, and it had two doors in it.
 
 Fitch took the bench by the wall, and I took the end of it, and for the first part of the night we were good at it. He ate the first bun. He told me about a letter from his mother that had arrived in the spring, in writing, with underlinings, and he did her voice so well that the Witness put her hand over her mouth and her pen fell off her knee. I recited the BAND ROCK TERRACE sheet to him from memory, column by column, which Linnea would have called a crime against her handwriting. The court lamp burned low and was trimmed by a boy with a hook who didn't look at the Stone and didn't stay. Outside, the street lamps went out one window at a time until there was only the sound of water somewhere in the rock.
 
-"Em," said Fitch, around the third bun. He had stopped looking at me and was looking at the Stone. "I have been asking it very politely for an hour."
+"Em," said Fitch, around the third bun. He had stopped looking at me and was looking at the Stone. "I've been asking it very politely for an hour."
 
 "From here?"
 
-"It is not against the rules. I looked." He folded his hands between his knees. "It has not answered. Linnea says that is the correct response."
+"It's not against the rules. I looked." He folded his hands between his knees. "It hasn't answered. Linnea says that's the correct response."
 
 "Linnea says a great many things."
 
-"She is very seldom wrong. It is her worst quality."
+"She's very seldom wrong. It's her worst quality."
 
 It got cold, after that, and then it got long. I know the exact point at which the night went wrong, because I was watching the lamp. It had burned down to a bead, and the Witness's chin had gone down onto her collar and come up again, twice, with a jerk, and Fitch had stopped answering me. He sat with his eyes open and his hands on his knees and his head going slowly forward, as a boat goes down at its mooring.
 
@@ -74,25 +74,25 @@ Fitch sat down on the bench with the care of a man who has found out that the fl
 
 How does heat get into a stone that's cold all day? I turned the question over, and it wouldn't turn into anything else. There was no kiln on the street. I had looked. There was no pipe in the floor. I had looked at that too, while Fitch told me about his mother.
 
-"You are very quiet," said Fitch.
+"You're very quiet," said Fitch.
 
-"I am thinking."
+"I'm thinking."
 
-"Do it louder. I am being kept awake by anyone who makes a noise." He rubbed his face with both hands. "Em, I walked across a floor with my eyes open. What if I do that tomorrow?"
+"Do it louder. I'm being kept awake by anyone who makes a noise." He rubbed his face with both hands. "Em, I walked across a floor with my eyes open. What if I do that tomorrow?"
 
-"You will have your eyes shut."
+"You'll have your eyes shut."
 
-"That is a very good point." He laughed, shakily. "I was going to be so brave about it."
+"That's a very good point." He laughed, shakily. "I was going to be so brave about it."
 
 I didn't wait for the lamp to go down again. I let it burn to the width of two fingers, and I watched the Witness's pen, which didn't move, and then I got up and crossed the floor to the Stone once more and laid my whole palm flat on its side, in the open, where anyone could see. I had to know it wasn't the cold in my hand fooling me, or the fear. It was warm. It was warm through the heel of my hand and up the wrist, steady as a held breath, as though the brick itself was still awake and didn't mind that I knew.
 
 The Witness didn't move. She looked at the page on her board with her pen above it, and I saw her turn it face down on her knee, as a person turns over a plate she doesn't want to be asked about.
 
-"I did not see that," she said, to the page. Her voice was small.
+"I didn't see that," she said, to the page. Her voice was small.
 
-"What did you not see?"
+"What didn't you see?"
 
-"The auditor is House," said the Shale girl. "I am only to watch the candidate."
+"The auditor is House," said the Shale girl. "I'm only to watch the candidate."
 
 I went back to the bench and sat down.
 
@@ -100,13 +100,13 @@ The long grey end of the night was the worst of it, and I won't make it better t
 
 "Em. Tell me about the crack."
 
-"There is no crack. It is smooth."
+"There's no crack. It's smooth."
 
 "The Loam one. When you stood at the rail and told me where to look." He was staring at the hollow. "You said, pick a spot on it and stay there."
 
 "That was the Loam Stone. It had a crack."
 
-"Then pick me one on this." His eyes had gone red at the rims and his big hands lay open on his knees. "I do not think I can do it. I think I shall stand there with my hand in a hole and nothing to look at."
+"Then pick me one on this." His eyes had gone red at the rims and his big hands lay open on his knees. "I don't think I can do it. I think I shall stand there with my hand in a hole and nothing to look at."
 
 I looked at the hollow in the top of the Clay Stone, worn by a thousand palms. It was a small dish with a lip on the far side, and on the lip, where the lamp caught it, someone had worn a tiny bright flat the size of a thumbnail.
 
@@ -126,6 +126,6 @@ It was cold.
 
 It was cold the way a step is cold. It was the cold of the Loam Stone in the spring, and of every stone in the world that nobody has been sitting on. There was no warmth in it anywhere. I held my two fingers there for the length of a breath, and I couldn't find a single place in it that had ever been warm.
 
-"They are always cold when the Rite starts," said the Shale girl.
+"They're always cold when the Rite starts," said the Shale girl.
 
 I hadn't asked. I hadn't said a word. I turned my head, and she was looking at the glass, and then at the lamp that had gone out, and then at the grey square of light on the floor, at anything in that court but me.

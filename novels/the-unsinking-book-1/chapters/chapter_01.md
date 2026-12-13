@@ -44,11 +44,11 @@ I was moving before she finished.
 
 Nobody had offered to carry the hopping man, either. A Gift will take the weight off a barrel, a bale or a bear, but never off a person. It's the first rule you learn about them, and the last one a man with a sprained ankle wants to hear.
 
-Here is the thing about hauling without a Gift. A Loam Delver can just lift. The weight goes into them and sits there quietly, like a well-behaved dog. The rest of us have to argue with it. I had been arguing with weight since I was old enough to hold a rope, and I had learned its opinions. It doesn't like to be pulled with the arms. It will let you take it on the legs, if you get underneath it first. It will roll before it will lift, and it will swing before it will roll, and if you can get it swinging the right way at the right moment, it will do half your work out of sheer enthusiasm.
+Here is the thing about hauling without a Gift. A Loam Delver can just lift. The weight goes into them and sits there quietly, like a well-behaved dog. The rest of us have to argue with it. I had been arguing with weight since I was old enough to hold a rope, and I had learned its opinions. It doesn't like to be pulled with the arms. It'll let you take it on the legs, if you get underneath it first. It'll roll before it'll lift, and it'll swing before it'll roll, and if you can get it swinging the right way at the right moment, it'll do half your work out of sheer enthusiasm.
 
 I got my shoulder under the middle of my end. I told the partner to walk when I said and not before. We swung the bale once, short, then long, and on the long swing I straightened my knees, and the thing came up off the stones and rode between us, and we ran.
 
-It wasn't a graceful run. My eyes were mostly shut. Somebody's goose got involved. But the cage gate was dropping as we reached it, and the bale went under it with about a finger to spare, and I let go and sat down on the ground very suddenly, which I would like to say I chose.
+It wasn't a graceful run. My eyes were mostly shut. Somebody's goose got involved. But the cage gate was dropping as we reached it, and the bale went under it with about a finger to spare, and I let go and sat down on the ground very suddenly, which I'd like to say I chose.
 
 The cage fell away. The wheel groaned behind the windows. My back sent me a long and detailed complaint.
 
@@ -102,7 +102,7 @@ The true answer was that I didn't know. Other people described the weight coming
 
 "It's terrible," I said. "Your eyebrows come off."
 
-"They do not."
+"They don't."
 
 "Mine grew back. Not everyone's do."
 
@@ -138,7 +138,7 @@ She looked at the page for longer than a blank page needs. Linnea didn't lie. It
 
 "Sometimes."
 
-A third failure meant this. You could go on trying every spring until your beard was white, in law. In Highmarch, no. In Highmarch three was the number. After three, the Winding House took your name off its rolls, and no Delver house would train you, and no cage master would hire you below the gate. You could haul. You could haul on the Rim all your life, handing loads to people who would carry them down into places you would never stand. It was honest work. My aunt did it with a Band and was tired every night of her life. I would be doing it without one.
+A third failure meant this. You could go on trying every spring until your beard was white, in law. In Highmarch, no. In Highmarch three was the number. After three, the Winding House took your name off its rolls, and no Delver house would train you, and no cage master would hire you below the gate. You could haul. You could haul on the Rim all your life, handing loads to people who would carry them down into places you would never stand. It was honest work. My aunt did it with a Band and was tired every night of her life. I'd be doing it without one.
 
 I looked down at the bright little roofs of Terrace One until they blurred.
 

@@ -2,11 +2,11 @@
 
 The carriage that came for us was so large that Dross counted it twice and was dissatisfied both times.
 
-"That is one carriage," he said, in the House yard, in the grey of the ninth evening. "That is four horses. That is a driver, and a second man standing up behind, who has nothing to do. That is eleven windows. I have never seen a carriage with eleven windows."
+"That's one carriage," he said, in the House yard, in the grey of the ninth evening. "That's four horses. That's a driver, and a second man standing up behind, who has nothing to do. That's eleven windows. I've never seen a carriage with eleven windows."
 
-"It is the Valcourts," said Linnea. "They do not own anything with fewer."
+"It's the Valcourts," said Linnea. "They don't own anything with fewer."
 
-Ferrow had come at noon on the sixth day and gone at ten past, and in that time he had drunk one cup of water, walked round the postern from both sides, listened to the Warden on the stool explain that it had been the bread, and said gravely that he was inclined to believe the bread. "It is the only explanation," he told us, pulling on his gloves, "for which nobody could be punished." Then, from the doorway, as if it had only that moment occurred to him, he had mentioned that Delver Valcourt wished the House to know he bore it no ill will, and that Master Thale and the House's recorder would be most welcome at his table on the ninth. He had mentioned it so kindly that there was no way to refuse. It was the Speaker's courtesy. The Speaker had said I wasn't to leave the House, and now the Speaker was inviting me out of it, and I didn't need Linnea to tell me what that meant. A man who wishes to look at a thing doesn't close the door on it. He opens it a hand's breadth and sits down.
+Ferrow had come at noon on the sixth day and gone at ten past, and in that time he had drunk one cup of water, walked round the postern from both sides, listened to the Warden on the stool explain that it had been the bread, and said gravely that he was inclined to believe the bread. "It's the only explanation," he told us, pulling on his gloves, "for which nobody could be punished." Then, from the doorway, as if it had only that moment occurred to him, he had mentioned that Delver Valcourt wished the House to know he bore it no ill will, and that Master Thale and the House's recorder would be most welcome at his table on the ninth. He had mentioned it so kindly that there was no way to refuse. It was the Speaker's courtesy. The Speaker had said I wasn't to leave the House, and now the Speaker was inviting me out of it, and I didn't need Linnea to tell me what that meant. A man who wishes to look at a thing doesn't close the door on it. He opens it a hand's breadth and sits down.
 
 The whole House had come out to see us off, which is to say Cindra, Fitch, Sorrel, and a hundred and three people who had nothing better to do. Cindra pressed a covered basket into my hands. It was heavy, and it smelled of autumn.
 
@@ -14,41 +14,41 @@ The whole House had come out to see us off, which is to say Cindra, Fitch, Sorre
 
 "Which wall?"
 
-"Whichever one Brindle is looking at. A man who looks at walls all day should be given an apple to hold." She tucked the cloth round them as she would have tucked a blanket round a child. "Do not float. Do not say anything clever. Eat what you are given, and take note of the forks."
+"Whichever one Brindle is looking at. A man who looks at walls all day should be given an apple to hold." She tucked the cloth round them as she would have tucked a blanket round a child. "Don't float. Don't say anything clever. Eat what you are given, and take note of the forks."
 
 "I always take note of forks," said Linnea.
 
-"I know. It is why I trust you with him."
+"I know. It's why I trust you with him."
 
 Fitch gave Linnea a bun wrapped in a clean cloth, with a look of enormous significance, and said it was for the road. Sorrel said, flatly, "Barley is three coppers the sack," which I took to be the whole of her feelings on the subject. Across the yard, under the lamp by the gatepost, Anselm stood with his broom, and I saw him look at me, and nod once, slowly, the way a man nods who has made up his mind and doesn't intend to say what it is.
 
-We rode up through the Terraces in a closed box that smelled of leather and beeswax, with Dross on the facing seat holding his ledger on his knees. At every corner a Slate wall stood with a door lowered into it, and at every door two Wardens looked at the carriage, and at the crest on its panel, and stood aside. Nobody asked what was inside. I have never seen so clearly what a name is worth. It opens every door in a city that's shut.
+We rode up through the Terraces in a closed box that smelled of leather and beeswax, with Dross on the facing seat holding his ledger on his knees. At every corner a Slate wall stood with a door lowered into it, and at every door two Wardens looked at the carriage, and at the crest on its panel, and stood aside. Nobody asked what was inside. I've never seen so clearly what a name is worth. It opens every door in a city that's shut.
 
-"Sit up straight," said Linnea. "You are looking at the ceiling."
+"Sit up straight," said Linnea. "You're looking at the ceiling."
 
-"I am not."
+"I'm not."
 
-"Your coat is looking at the ceiling. You are going up again." She hooked the iron foot of her pole through my belt without taking her eyes from the window, and I came down on the cushion with a small bump.
+"Your coat is looking at the ceiling. You're going up again." She hooked the iron foot of her pole through my belt without taking her eyes from the window, and I came down on the cushion with a small bump.
 
-"That is irregular," said Dross.
+"That's irregular," said Dross.
 
-"That is a precaution," said Linnea. "Record it as one."
+"That's a precaution," said Linnea. "Record it as one."
 
 She let the curtain fall. For a time the only sounds were the wheels and Dross turning a page.
 
-"If it is a trap," she said then, low, so that it passed under the noise of the horses, "it is a good one, and I should like it recorded that I thought of it first."
+"If it's a trap," she said then, low, so that it passed under the noise of the horses, "it's a good one, and I should like it recorded that I thought of it first."
 
-"Do you think it is a trap?"
+"Do you think it's a trap?"
 
-"I think a person who is lying does not mind being measured. He minded." She turned the pole in her hands. "He hated the column. He hated it for a whole evening and sat through it anyway. That is not what a liar does. That is what a person does who has made up his mind and is afraid of the price." She looked at me then, plainly, which she seldom did. "I do not say I trust him. I say that I have run out of columns, Thale, and I find it very uncomfortable. And if tonight comes to what I think it comes to, I shall not be able to rule a line for your aunt either. I want you to know that I know."
+"I think a person who is lying doesn't mind being measured. He minded." She turned the pole in her hands. "He hated the column. He hated it for a whole evening and sat through it anyway. That's not what a liar does. That's what a person does who has made up his mind and is afraid of the price." She looked at me then, plainly, which she seldom did. "I don't say I trust him. I say that I have run out of columns, Thale, and I find it very uncomfortable. And if tonight comes to what I think it comes to, I shall not be able to rule a line for your aunt either. I want you to know that I know."
 
 "Know what?"
 
-"That you would take the whole of the Under Street on your back for her." She turned back to the window. "I am recording that I would help you lift it."
+"That you'd take the whole of the Under Street on your back for her." She turned back to the window. "I'm recording that I'd help you lift it."
 
 The Valcourt house stood at the top of the highest Terrace, a long grey building with no windows on the side that faced the Well and a great many on the other. A boy took our coats. Another opened a door. A third, in a green coat, bowed to Dross, which no one had ever done, and led us down a hall so long and high that our footsteps came back to us from the far end like a second party following. And at the end of it, framed in the door of the dining room, in a clean white shirt with my green scarf still wound round his neck three times, stood Lucan.
 
-"Thale," he said. "Drummond. The Warden, whom I do not know."
+"Thale," he said. "Drummond. The Warden, whom I don't know."
 
 "Dross," said Dross. "Slate, fourth rank. I count."
 
@@ -58,17 +58,17 @@ The table would have seated twenty. It was set for four, two on each side, with 
 
 It was a good pen. I didn't need to be told whose.
 
-"My father is detained at the Office," said Lucan, in a perfectly level voice. "He sends his regrets. He sends his pen." He sat down at the foot of the table, as far from the chair as the room would allow, and didn't look at it. "He is very strict about the pen. I am told to see that it is not moved."
+"My father is detained at the Office," said Lucan, in a perfectly level voice. "He sends his regrets. He sends his pen." He sat down at the foot of the table, as far from the chair as the room would allow, and didn't look at it. "He's very strict about the pen. I'm told to see that it's not moved."
 
 "Has it ever been moved?" I said.
 
-"Once. By me, when I was ten." He turned his spoon over. "He knew at once. It was not the pen. It was the angle."
+"Once. By me, when I was ten." He turned his spoon over. "He knew at once. It wasn't the pen. It was the angle."
 
 There was a light under the door at the far end of the room. It was a thin line of yellow on the floorboards, and as I watched it a shadow passed across it, slow, a pair of feet, and was gone. A moment later, from behind the wall, faint and dry, I heard a scratching. It was the sound of a pen being drawn across paper by a hand that was in no hurry at all.
 
 I looked at Lucan. He was looking at his soup spoon.
 
-"The Office is very busy," said Linnea, who had also heard it, and hadn't looked up from the ledger she had put beside her plate. "I have noted it."
+"The Office is very busy," said Linnea, who had also heard it, and hadn't looked up from the ledger she had put beside her plate. "I've noted it."
 
 We ate. I won't describe it, because Linnea has described it for the record in forty lines, with prices. There were nine forks at each place, and Dross counted them in an undertone as each was used, and told the footman at the sixth that he had taken an extra. There was a soup, and a fish, and a bird that had been stuffed with a smaller bird, and a pudding that burned with a blue flame and was carried in with a ceremony that made me think of a funeral. Linnea asked the footman what the pheasant had cost. He didn't know. She asked Lucan. Lucan didn't know either, and said so with such surprise at himself that she wrote it down, "HE DOES NOT KNOW," and underlined it, and looked more cheerful than she had looked all week.
 
@@ -82,11 +82,11 @@ We ate. I won't describe it, because Linnea has described it for the record in f
 
 A grey Warden stood at the door the whole time, with his hands behind him and his face like a shut shutter. He was Ferrow's, and he was there to remember what we said, and we said nothing at all that was worth remembering, with enormous care. Lucan talked about the weather in the Terraces. Linnea talked about the price of candles. I talked about the Well, in the way of a boy who knows nothing about it, and at the third mention of the postern my heart jumped, and the chair dropped away from under me, and Linnea's pole took me by the belt before the Warden had turned his head.
 
-"A tight belt," said Linnea, to the room. "He is growing."
+"A tight belt," said Linnea, to the room. "He's growing."
 
 I was sitting again before Dross could say a word. He wrote a line down very slowly and didn't look at either of us.
 
-When the pudding was gone, Lucan stood. "Thale," he said. "You will wish to wash your hands. I will show you the way."
+When the pudding was gone, Lucan stood. "Thale," he said. "You'll wish to wash your hands. I'll show you the way."
 
 The passage behind the dining room was dark and narrow, with a carpet that swallowed our steps. Lucan walked ahead with a candle. We passed a long row of closed doors, and a staircase, and a window that looked out on the wall of a Slate seal with a Warden's lamp moving on it, and then, at the end, a door of black wood with a brass keyhole. A line of light lay under it. The scratching had stopped.
 
@@ -98,7 +98,7 @@ I saw one thing through it before I could stop myself. It was a wall, hung with 
 
 He pulled me on, past the door and round the corner to a small cold washroom with a marble basin, and shut the door behind us, and set the candle on the shelf. His hands were shaking so badly that the flame jumped.
 
-"Listen," said Lucan. "I have very little time, and a Warden is counting the length of this errand. Your Drummond sent me a copy of her chart. Don't look like that, she sent it by Fitch, wrapped round a bun. I have read it." He took a breath. "The order reaches your gate at dawn tomorrow. They will come for the four in the House who are named, and for the one who isn't, and they will call it protection. There's no more time for choosing. The door under the Under Street has two keys. Mine is at the far end. The near end is in the floor of your own coal cellar, under the wash house, and the only person in Highmarch who still holds that key is your groundskeeper."
+"Listen," said Lucan. "I have very little time, and a Warden is counting the length of this errand. Your Drummond sent me a copy of her chart. Don't look like that, she sent it by Fitch, wrapped round a bun. I've read it." He took a breath. "The order reaches your gate at dawn tomorrow. They'll come for the four in the House who are named, and for the one who isn't, and they'll call it protection. There's no more time for choosing. The door under the Under Street has two keys. Mine is at the far end. The near end is in the floor of your own coal cellar, under the wash house, and the only person in Highmarch who still holds that key is your groundskeeper."
 
 "Anselm."
 

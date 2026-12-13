@@ -92,7 +92,7 @@ And at the end of the wall Lucan stood alone, with his two grey coats pressed be
 
 The wind came up the wall again. The vine swayed. The girl turned slowly in the air, light as a seed, with her hand in mine.
 
-"Do not let go," she said, gravely.
+"Don't let go," she said, gravely.
 
 "I won't," I said.
 

@@ -6,7 +6,7 @@ It didn't help as much as one would hope. The bolt had gone back downstairs, the
 
 "The frame," I breathed.
 
-Lucan was already there. I couldn't see him. I heard the little screw creak, and the wood settle, and him swear softly in the manner of a person who has had no practice. "It won't go back," he whispered. "It's bent. It will always be bent."
+Lucan was already there. I couldn't see him. I heard the little screw creak, and the wood settle, and him swear softly in the manner of a person who has had no practice. "It won't go back," he whispered. "It's bent. It'll always be bent."
 
 "Leave it."
 
@@ -16,7 +16,7 @@ We went out of the study on the side of the floor that didn't creak and pulled t
 
 He had come up to fetch us. He had taken a long black cloak from a peg, for reasons that he afterwards couldn't explain, and put it on, and a tall hat, and when he saw the light coming he did the only thing that he could think of. He stood against the wall with both arms held out, very straight, and became a coat stand.
 
-I have never seen anything so bad. He was the widest coat stand in the world. He had flour from the night before still in one eyebrow, and he was breathing, and on his left arm, to complete the effect, he had hung his own wet socks.
+I've never seen anything so bad. He was the widest coat stand in the world. He had flour from the night before still in one eyebrow, and he was breathing, and on his left arm, to complete the effect, he had hung his own wet socks.
 
 "Come," said Lucan, and pulled me past him through the nearest door, which was a linen room hardly larger than a cage, with shelves to the ceiling and a smell of lavender.
 
@@ -26,19 +26,19 @@ The boots came along the passage. They stopped beside Fitch. For a long moment n
 
 The boots went on.
 
-I don't know why. I have thought that the man was too tired to see what was in front of him. I have thought, too, that he saw it perfectly and had more urgent matters than a fat boy in his cloak. The lamp went by our crack, and I had one glimpse of a sleeve, very fine and grey, and a hand on the lamp ring with an ink stain on the second finger. Then the study door swung, unlatched, and he stopped.
+I don't know why. I've thought that the man was too tired to see what was in front of him. I've thought, too, that he saw it perfectly and had more urgent matters than a fat boy in his cloak. The lamp went by our crack, and I had one glimpse of a sleeve, very fine and grey, and a hand on the lamp ring with an ink stain on the second finger. Then the study door swung, unlatched, and he stopped.
 
 Lucan was so close to me in the linen that I felt him cease to breathe.
 
 We heard the lamp set down on the desk. We heard the chair. There was a long quiet, in which he must have been looking at the pen, pointed crooked at the place where he sat, and at the frame, standing a straw's width out from its glass.
 
-"You have left it at an angle," said Delver Valcourt.
+"You've left it at an angle," said Delver Valcourt.
 
 It was a quiet voice, dry and careful, with every letter in it finished off. He didn't raise it. He didn't turn it toward the passage. He spoke as if the person he meant were standing at his elbow.
 
 Lucan's hand found my sleeve and gripped it until it hurt.
 
-"I can smell lavender," said the voice, after a while. "The linen room was shut when I left this evening. It has not been open since your mother."
+"I can smell lavender," said the voice, after a while. "The linen room was shut when I left this evening. It hasn't been open since your mother."
 
 There it was. There was nothing more to be done with being quiet, and I think Lucan knew it before I did. He let go of my sleeve. He straightened the scarf, three turns, and pushed the door, and walked out into the passage in his stockings.
 
@@ -52,19 +52,19 @@ I couldn't see his father. The study door stood half closed, and all I had was L
 
 "Did the other boy?"
 
-"He copied it. He has a good hand." Lucan's voice shook and he let it. "You may call the Wardens. There is a man of yours on the front step. You have only to raise your voice."
+"He copied it. He has a good hand." Lucan's voice shook and he let it. "You may call the Wardens. There's a man of yours on the front step. You've only to raise your voice."
 
-"I have never raised my voice."
+"I've never raised my voice."
 
 "No, sir. It was a great disappointment to me."
 
-The silence that came after that was the longest thing I have been inside. I stood among the pillow cases with the cold gathering in my stomach and my heels beginning to leave the boards, and I held on to a shelf, and the shelf held three dozen folded sheets and one china jug, and I watched the jug begin to lift.
+The silence that came after that was the longest thing I've been inside. I stood among the pillow cases with the cold gathering in my stomach and my heels beginning to leave the boards, and I held on to a shelf, and the shelf held three dozen folded sheets and one china jug, and I watched the jug begin to lift.
 
-"I was asked tonight," said Delver Valcourt, "how I had lost an entire rank of my own Terrace's children. The Speaker was most patient. She asked me three times. After the third time she asked whether the paper in my study was still safe." A pause. "She did not ask whether my son was."
+"I was asked tonight," said Delver Valcourt, "how I had lost an entire rank of my own Terrace's children. The Speaker was most patient. She asked me three times. After the third time she asked whether the paper in my study was still safe." A pause. "She didn't ask whether my son was."
 
 Lucan didn't say anything. I don't think that he could.
 
-"The Wardens are at the front," said the voice. "They will be at the garden wall by the next count. The boot room shutter is on the side that nobody watches, as you know, since you have been going out by it for years and supposing that I did not."
+"The Wardens are at the front," said the voice. "They'll be at the garden wall by the next count. The boot room shutter is on the side that nobody watches, as you know, since you've been going out by it for years and supposing that I didn't."
 
 "You knew?"
 
@@ -76,7 +76,7 @@ Lucan stood quite still. The jug had reached the height of my chin. I took it ou
 
 "What line?"
 
-"He will know. Go now. I am about to notice that the lock is broken, and when I have noticed it I shall be obliged to shout."
+"He will know. Go now. I'm about to notice that the lock is broken, and when I've noticed it I shall be obliged to shout."
 
 We went. I seized Fitch by the cloak as I passed, and he came away from the wall still holding his arms out, and we went down the back stair in a heap with Sorrel at the bottom of it hissing at us like a kettle. The boot room was black and smelled of polish. Fitch gave me a leg up to the shutter. I went through it on my belly, into a garden of clipped bushes and raked gravel, and turned to take Sorrel's hands.
 
@@ -94,7 +94,7 @@ There was no going left. There was no going right, for there a third lamp had co
 
 "Thale," said Lucan, "there are three of us."
 
-"I can count. Dross is not the only one."
+"I can count. Dross isn't the only one."
 
 Fitch took my belt. Sorrel climbed on his back. Lucan looked up once at the lit window of the study, where a shadow stood with its hands behind it, not shouting any longer, and then he took my wrist. I didn't think about whether it could be done. If I had thought about it I should have been frightened, and if I had been frightened we should have gone up and not down. I thought about the salt being right. I let the cold go into all three of them, thin, thinner than I liked, and jumped.
 
@@ -120,7 +120,7 @@ We crossed behind the chair one at a time. Lucan stopped beside it. The man's co
 
 Dross was waiting at our gate. He had a lamp and the ledger, and he held the ledger open at the page where he had written us down going out.
 
-"That is three who were to go," he said, "and one who was to go instead of another, which I have entered as four. That is four back." He raised the lamp. "That is a cloak. There was no cloak. That is a hat. Where are Pennywhistle's stockings?"
+"That's three who were to go," he said, "and one who was to go instead of another, which I've entered as four. That's four back." He raised the lamp. "That's a cloak. There was no cloak. That's a hat. Where are Pennywhistle's stockings?"
 
 Fitch looked down. He was quiet for a long moment.
 
@@ -146,4 +146,4 @@ I had seen Anselm tired, and sour, and once, very nearly, amused. I had never se
 
 He leaned the broom against the pump. He did it with his whole attention, setting the head of it square on the stones, and when it was standing he let go of it, and it was a long while before he let go of it entirely.
 
-"Then it will not wait till I am ready," he said.
+"Then it'll not wait till I'm ready," he said.

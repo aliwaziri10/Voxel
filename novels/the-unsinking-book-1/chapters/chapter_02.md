@@ -54,7 +54,7 @@ He was sixteen, Clay, heir of the Valcourt house, and he wore his Band outside h
 
 "A third attempt." He had a pleasant voice, which made it worse. "They say the Stone gets bored of the same face."
 
-A few of the younger candidates laughed, because he was sixteen and wore a Band, and it was safer. I wanted a clever answer. By evening I would have forty of them. At that moment I had "Hello," which I had already used.
+A few of the younger candidates laughed, because he was sixteen and wore a Band, and it was safer. I wanted a clever answer. By evening I'd have forty of them. At that moment I had "Hello," which I had already used.
 
 Linnea, who was sitting behind me with her ledger shut for once, put her foot on my foot and kept it there. That was the whole of her speech. It was a good one.
 
@@ -120,7 +120,7 @@ Lowell took the sack from him gently. Then he drew a small stone cuff from his c
 
 "Mr. Pennywhistle. By the rule, you put it on yourself."
 
-That's the rule. Nobody puts your Band on you. It's cut open so that it will spring over your wrist, and the hand it goes over has to be your own. I had watched forty people do it, over two springs. Fitch took it between his thumb and finger and pushed it over his knuckles, and it clicked shut round his wrist with a small flat sound, like a latch.
+That's the rule. Nobody puts your Band on you. It's cut open so that it'll spring over your wrist, and the hand it goes over has to be your own. I had watched forty people do it, over two springs. Fitch took it between his thumb and finger and pushed it over his knuckles, and it clicked shut round his wrist with a small flat sound, like a latch.
 
 He was a Delver.
 
@@ -132,7 +132,7 @@ And underneath it, quite separate, a cold stone sat down in my stomach and staye
 
 Linnea had come up beside me at the rail. She didn't say anything. She slid her hand into the crook of my elbow, the way you take someone's arm on a bad stair, and left it there. I let her.
 
-Fitch came across the paving in a daze, holding up his wrist, and his mother reached him halfway and took him off the ground. Loam doesn't act on bodies. It doesn't need to. She is a large woman.
+Fitch came across the paving in a daze, holding up his wrist, and his mother reached him halfway and took him off the ground. Loam doesn't act on bodies. It doesn't need to. She's a large woman.
 
 "Did you see?" he said, over her shoulder, to me. "Em, did you see it?"
 

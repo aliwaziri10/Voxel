@@ -2,13 +2,13 @@
 
 Lowell read page nineteen the way a man reads out the date of his own hanging, and I don't think half the House had ever heard it before.
 
-"A challenge between ranked persons shall be crossed together," he read, "on one iron and at one time, the challenger leading by a pace, that the House may see one beam answer two. Each shall carry the weight appointed. Neither shall set it down. If both reach the far stanchion, the ranking goes to the one who arrives with the steadier weight." He lifted his eyes from the Book. "It does not say what follows if only one of them does."
+"A challenge between ranked persons shall be crossed together," he read, "on one iron and at one time, the challenger leading by a pace, that the House may see one beam answer two. Each shall carry the weight appointed. Neither shall set it down. If both reach the far stanchion, the ranking goes to the one who arrives with the steadier weight." He lifted his eyes from the Book. "It doesn't say what follows if only one of them does."
 
-"It is very sparing on that point," said Ferrow, from the end of the line. "I have always admired it."
+"It's very sparing on that point," said Ferrow, from the end of the line. "I've always admired it."
 
 A hundred people did a sum at once, and I heard it. It sounded like pigeons shifting on a ledge.
 
-"Together," said Linnea at my shoulder. Her mouth hardly moved. "It did not say with. Now it says with." Her pole came down on the cobbles once. "Em, there is one beam, and it has been weighed for one sack on a chain."
+"Together," said Linnea at my shoulder. Her mouth hardly moved. "It didn't say with. Now it says with." Her pole came down on the cobbles once. "Em, there's one beam, and it has been weighed for one sack on a chain."
 
 "I know."
 
@@ -18,19 +18,19 @@ A hundred people did a sum at once, and I heard it. It sounded like pigeons shif
 
 "Master Wyn," said Lowell, without looking round.
 
-"It is only that I have not got a column for it."
+"It's only that I've not got a column for it."
 
-"Then you will have to get one. Sit on your satchel." The corner of his mouth moved, once, and he sat on it.
+"Then you'll have to get one. Sit on your satchel." The corner of his mouth moved, once, and he sat on it.
 
 Fitch had my sack by then. He had taken it from the clerk's thumb and the clerk's grey wax, and he knelt at the near stanchion with Cindra's cord in both fists, and he didn't look up. He passed it over my shoulder and down across my back and through the neck of the sack, and I felt the loop settle against the bone.
 
-"Nine times it let go," he said, to the knot. "This one will not. I have sworn at it, and it is frightened of me now."
+"Nine times it let go," he said, to the knot. "This one won't. I have sworn at it, and it's frightened of me now."
 
 "Is that how a hitch works?"
 
-"It is how I work." He drew it tight. His big hands were quite steady, and his lips had begun to move. He was humming already. "A sack on a shoulder has not been set down. Say it back."
+"It's how I work." He drew it tight. His big hands were quite steady, and his lips had begun to move. He was humming already. "A sack on a shoulder hasn't been set down. Say it back."
 
-"A sack on a shoulder has not been set down."
+"A sack on a shoulder hasn't been set down."
 
 "Good. Go and be tidy."
 
@@ -38,7 +38,7 @@ Lowell came down off the line with the House Book shut on his thumb, and stopped
 
 I looked at the beam. It ran out from the stanchion into the white noon like a pencil line drawn over a hole in the world. "I accept it as it is, headmaster."
 
-"That is not the form." His thumb pressed the corner of the Book. "It will do. Mind the middle." And he went back up the line without once looking at the man in the carpeted chair.
+"That's not the form." His thumb pressed the corner of the Book. "It'll do. Mind the middle." And he went back up the line without once looking at the man in the carpeted chair.
 
 Lucan stood a pace in front of me with his sack in both hands, low at his hip, the way a man carries a basin he has been told is full to the brim. He had taken off his coat. It lay folded on the rail with the sleeves tucked in, and I saw that it had been pressed even folded. He didn't turn his head.
 
@@ -46,7 +46,7 @@ Lucan stood a pace in front of me with his sack in both hands, low at his hip, t
 
 "I know."
 
-"I know you know. I am saying it for me."
+"I know you know. I'm saying it for me."
 
 "Cross," said Lowell.
 
@@ -76,7 +76,7 @@ It came as clear as if Linnea had said it into my ear. For the length of a step 
 
 I was so ashamed that my ears rang.
 
-Lucan caught it. The metal flattened under his heel with a hot hiss, the sack came back to his hip, and he stood a moment with his chest going and his back to me. He didn't look round. I think he knew. I think he had known since the bean rows what I had in my pocket, and had taken the trouble to walk in front of it anyway. In the carpeted chair the tall man hadn't moved at all, not when the boot went, not when the sack swung, and the hat lay on his knee as still as a stone. I would sooner have seen him stand.
+Lucan caught it. The metal flattened under his heel with a hot hiss, the sack came back to his hip, and he stood a moment with his chest going and his back to me. He didn't look round. I think he knew. I think he had known since the bean rows what I had in my pocket, and had taken the trouble to walk in front of it anyway. In the carpeted chair the tall man hadn't moved at all, not when the boot went, not when the sack swung, and the hat lay on his knee as still as a stone. I'd sooner have seen him stand.
 
 "Right foot," he said, hoarsely, and went on.
 
@@ -108,7 +108,7 @@ It was a small sound, at first, in the middle of the beam, under Lucan's boots a
 
 "I hear it."
 
-"Do not step."
+"Don't step."
 
 "Then I fall," said Lucan, very quietly. He didn't stop. I think he couldn't have said how.
 

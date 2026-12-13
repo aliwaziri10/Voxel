@@ -4,9 +4,9 @@ The toes of my boots hung over the edge of the open shaft, and Anselm had told m
 
 "Count," he said.
 
-"You are the one who knows how."
+"You're the one who knows how."
 
-"I am counting. You are standing." He sat on an upturned bucket behind me with his broom across his knees, in the manner of a man guarding a gate against a very slow enemy. "Forty. Then breakfast. If you wobble, I begin again at one, and I shall enjoy it no more than you."
+"I'm counting. You're standing." He sat on an upturned bucket behind me with his broom across his knees, in the manner of a man guarding a gate against a very slow enemy. "Forty. Then breakfast. If you wobble, I begin again at one, and I shall enjoy it no more than you."
 
 It was the fifth day of autumn, and the sun hadn't yet cleared the wheel house. I had signed the House Book at first light, which took one line and a pen that Lowell held out without looking up. Anselm had been waiting at the study door. "Grounds hours," he had said, and he had walked me across the yard and past the wheel house to the one place in the House I had spent my whole life walking round.
 
@@ -16,19 +16,19 @@ Now I looked. The shaft was a square throat in the yard, as wide as a barn and r
 
 "Deep."
 
-"That is not a number."
+"That's not a number."
 
-"It is the one I was given." He shifted on the bucket. "I have swept this yard fifty years and learned which questions it answers. That is not one."
+"It's the one I was given." He shifted on the bucket. "I have swept this yard fifty years and learned which questions it answers. That's not one."
 
 Across the throat of it, from the rail on my side to the rail on the far, ran a single iron beam. It was black, flat on top, and no wider than my two hands laid side by side. The cages had hung from it once, in the years when the hoist ran. The hoist had been chained and the cages carried below, and nobody had taken the beam down, because nobody wished to be the person who did it. Anselm had paced it for me on the way across the yard, in the voice of a man giving the price of a loaf. Forty paces, rail to rail.
 
 The rail ran all round the shaft except for a gap the width of a gate at the beam's foot, where a worn stone lip let a person step onto the iron. I stood in the gap. The beam began at my left boot and went away from me into the morning.
 
-"Here is the rule," said Anselm. "You stand on the lip with your toes over it, and you do nothing. You do not step. You do not sway. You do not use it. Today the count is forty. Tomorrow it is fifty. It grows each day, and each day you stand it, until you can stand the count at the edge of this shaft with the whole yard watching and Ferrow's pen going."
+"Here is the rule," said Anselm. "You stand on the lip with your toes over it, and you do nothing. You don't step. You don't sway. You don't use it. Today the count is forty. Tomorrow it's fifty. It grows each day, and each day you stand it, until you can stand the count at the edge of this shaft with the whole yard watching and Ferrow's pen going."
 
 "And after that?"
 
-"After that you may think about the beam." He said it flat. "A boy who cannot stand still at the edge walks the beam like a goose. I have watched it tried by men who were very sure of themselves. They were loud until the middle."
+"After that you may think about the beam." He said it flat. "A boy who can't stand still at the edge walks the beam like a goose. I've watched it tried by men who were very sure of themselves. They were loud until the middle."
 
 "One," said Anselm.
 
@@ -46,9 +46,9 @@ I said the gate. I said it inside my head, the way I had said it under Lowell's 
 
 "Fourteen. Your left knee is thinking."
 
-"My knee is not thinking."
+"My knee isn't thinking."
 
-"It has opinions. Tell it I am not interested."
+"It has opinions. Tell it I'm not interested."
 
 I told it. The knee listened, with an ill grace. A bird came over the yard wall, making for the far roofs. At the rail it swung wide, as birds always did at the Well, and went the long way round. I envied it. Nobody had told it to stand there with its toes over the edge.
 
@@ -68,7 +68,7 @@ My heels came up. It wasn't much, the thickness of a coin. Anselm didn't say a w
 
 "Thirty-four."
 
-"There," said Anselm, "it is not so hard when you do not talk."
+"There," said Anselm, "it's not so hard when you don't talk."
 
 At forty he said, "Good," in the voice of a man pronouncing the weather fair, and my knees went out from under me. I sat down on the lip with my back to the drop, and my hands shook on my boots, and the cold in my wrist went down into the bone like a hound lying down. It hadn't been beaten. It had been told to wait.
 
@@ -76,39 +76,39 @@ Anselm got up off the bucket and stood over me with the broom.
 
 "I crossed that at fifteen," he said.
 
-"You did not."
+"You didn't."
 
-"Loam, in my second year. The ranking was the same, and so was the beam." He looked out at the iron. "I was sick over the side halfway. I am told it is still falling."
+"Loam, in my second year. The ranking was the same, and so was the beam." He looked out at the iron. "I was sick over the side halfway. I'm told it's still falling."
 
 I laughed, and couldn't stop for a moment, and he waited with his face blank. It was the longest speech he had made to me that autumn, and I understood that it was a gift, and that he would deny it if I thanked him.
 
-"Nobody saw," he said. "That is why you are hearing it."
+"Nobody saw," he said. "That's why you're hearing it."
 
 "Anselm."
 
 "Mm."
 
-"Is there more to it? To mine." I flexed the wrist. "I can go up. I cannot go anywhere. It is like being a cork."
+"Is there more to it? To mine." I flexed the wrist. "I can go up. I can't go anywhere. It's like being a cork."
 
 He was quiet so long that I thought he hadn't heard. The wind came up the shaft and moved his coat and went on.
 
-"There is a second thing past Lightness," he said. "I know its name. I will not say it."
+"There's a second thing past Lightness," he said. "I know its name. I'll not say it."
 
 "Why?"
 
-"Because it is not taught. I could not teach it if I wished, and I do not wish." He leaned on the broom. "It comes when a man has let go of a thing he has held too long. He does not choose what. He does not know what it was until his hand is empty."
+"Because it's not taught. I couldn't teach it if I wished, and I don't wish." He leaned on the broom. "It comes when a man has let go of a thing he has held too long. He doesn't choose what. He doesn't know what it was until his hand is empty."
 
 "I let go on the ledge," I said. "In the spring."
 
-"You let go of one thing. That bought you the one." He looked at me, and for a moment the flat voice was only a voice. "It will want another. Do not go looking for it. Least of all on that beam."
+"You let go of one thing. That bought you the one." He looked at me, and for a moment the flat voice was only a voice. "It'll want another. Don't go looking for it. Least of all on that beam."
 
-"I was not going to."
+"I wasn't going to."
 
 "You were," said Anselm. "Sixty-six days."
 
 "You know the number?"
 
-"I can count. It is the whole of my trade." He picked up the bucket. "Breakfast."
+"I can count. It's the whole of my trade." He picked up the bucket. "Breakfast."
 
 I sat the long room all that day with my hand under the desk. Ferrow's chair stood at the back, and his pen moved when I breathed. The cold lay under my palm like a dog that has been walked and wants more. Wyn sat beside me and gave me half a bun and a full account of what the first-years believed happened to a person who fell down the shaft. I won't repeat it. It had a goat in it. Linnea, across the aisle, wrote the number sixty-six on the inside of her wrist and underlined it, and when I looked at her she didn't look back, which was how I knew she had counted it too.
 

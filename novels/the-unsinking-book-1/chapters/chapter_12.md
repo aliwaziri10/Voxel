@@ -6,7 +6,7 @@ I looked down. It wasn't far, for a fall. The landing below the third stair of t
 
 "You said a pretty fall is a fall you planned," I said.
 
-"I did. This one I have planned, so it is pretty, and I am ashamed of it. Jump."
+"I did. This one I've planned, so it is pretty, and I'm ashamed of it. Jump."
 
 It was the nineteenth day of spring. Four days since Ferrow's tower, four since Cindra's cord, which I wore under my sleeve and had told nobody about. I wanted to turn it over by myself a little longer. Its small weight lay against my wrist like a pulse.
 
@@ -22,19 +22,19 @@ I climbed back up. I jumped. I named a ring, a ledge, a post, a rock. At the six
 
 "I'm helping," he said, from underneath me.
 
-"You are lying in the landing zone."
+"You're lying in the landing zone."
 
 "I'm part of the landing zone. I'm a premium sack." He didn't move. "Can I use Bearing? To catch you?"
 
-"No," said Linnea, from her rail, without looking up. "Gifts do not act on people. It's the first line of every textbook."
+"No," said Linnea, from her rail, without looking up. "Gifts don't act on people. It's the first line of every textbook."
 
 "I know. I only asked if it might work this once."
 
-"It will not work this once."
+"It'll not work this once."
 
 "It might feel better."
 
-"It will feel the same, with more paperwork." She licked her pencil. "Fall again. I have you down as seven."
+"It'll feel the same, with more paperwork." She licked her pencil. "Fall again. I have you down as seven."
 
 "Eight," said Anselm.
 
@@ -70,7 +70,7 @@ Anselm came down the stair to me, unclipped the rope, and looked me over. I was 
 
 "How much higher?"
 
-"The fifth stair." Before I climbed he made me stand still while he went round me like a farrier round a horse. He tugged the clip, and the knot, and each of the eight stones in turn, through my coat, as if he were counting his own fingers. "A stone loose is a lie in the belt. I will not have my belt lying." Fitch, below, said that it was like watching a sad man dress a very thin scarecrow, and Anselm told him to hold his tongue or be the sack.
+"The fifth stair." Before I climbed he made me stand still while he went round me like a farrier round a horse. He tugged the clip, and the knot, and each of the eight stones in turn, through my coat, as if he were counting his own fingers. "A stone loose is a lie in the belt. I'll not have my belt lying." Fitch, below, said that it was like watching a sad man dress a very thin scarecrow, and Anselm told him to hold his tongue or be the sack.
 
 At my wrist his hand stopped.
 
@@ -80,13 +80,13 @@ The cuff had ridden up with the tugging. The cord lay on my skin, dark and waxed
 
 "A cord."
 
-"I can see it is a cord. Whose?"
+"I can see it's a cord. Whose?"
 
 "My mother's."
 
-He stood still for the length of one breath, and not a breath longer. "Surveyors wore them," he said. "That is all." He turned away, and bent to the iron ring, and fussed with a knot that didn't need fussing. "It will catch on a rung. Roll it above the elbow."
+He stood still for the length of one breath, and not a breath longer. "Surveyors wore them," he said. "That's all." He turned away, and bent to the iron ring, and fussed with a knot that didn't need fussing. "It'll catch on a rung. Roll it above the elbow."
 
-I rolled the cord up my arm to the elbow, where it couldn't catch anything, and I didn't ask what he knew. I had the sense that I would get a lie, and I didn't want it from him.
+I rolled the cord up my arm to the elbow, where it couldn't catch anything, and I didn't ask what he knew. I had the sense that I'd get a lie, and I didn't want it from him.
 
 "Go," he said. "Fifth stair."
 
@@ -98,7 +98,7 @@ I looked at the rock.
 
 "Not at it. Into it. Where is the stone cut, and where is it only wet?"
 
-He made me find them. The lip of a step, which is a shelf. The edge of a rung, which is a bar. A crack as wide as a finger, which is a promise. A face of smooth stone, which is a lie. "Take the lip, not the face," said Anselm. "Take a rung with the wrist hooked over it, not the fingers curled. Fingers open. Wrists do not. If you have nothing, take the rope. If you have nothing and no rope, make yourself wide, like a cat on a curtain, and let the wall slow you down. And never grab a thing that is also falling."
+He made me find them. The lip of a step, which is a shelf. The edge of a rung, which is a bar. A crack as wide as a finger, which is a promise. A face of smooth stone, which is a lie. "Take the lip, not the face," said Anselm. "Take a rung with the wrist hooked over it, not the fingers curled. Fingers open. Wrists don't. If you have nothing, take the rope. If you have nothing and no rope, make yourself wide, like a cat on a curtain, and let the wall slow you down. And never grab a thing that's also falling."
 
 "Why not?"
 
@@ -118,13 +118,13 @@ I hung by one wrist from an iron rung with my feet kicking over the whole blue m
 
 "I heard you," said Anselm, dryly, from above. "The whole Rim heard you. Now get your other hand on it."
 
-From the landing Linnea wrote it down. "First catch," she said. "I am recording that as a triumph."
+From the landing Linnea wrote it down. "First catch," she said. "I'm recording that as a triumph."
 
 "Record that it hurt!"
 
-"Pain is not a measurement."
+"Pain isn't a measurement."
 
-"It is to me!"
+"It's to me!"
 
 I caught the ninth as well, and I was grinning like a fool when I climbed back to the lip for the tenth. The warm wind came up out of the Well and tugged at my coat. The rope trailed slack behind me. I chose the second rung from the top, and I thought, wrist, and I stepped off.
 
@@ -152,16 +152,16 @@ I had seen him dry, and gruff, and amused, and once or twice nearly kind. I had 
 
 Linnea had come up the stair at a run, her ledger forgotten on the rail. She didn't write. She stood with the pencil in her fist, and then the pencil snapped. Fitch came up behind her, white to the lips, and for once in his life he had no joke, not even a bad one.
 
-"The belt held," said Linnea. Her voice shook, and she made it stop. "You weighed the belt. The belt did not rise. The air took you. In the weigh-house the draught moved you six strides. Today it moved you out over the Well."
+"The belt held," said Linnea. Her voice shook, and she made it stop. "You weighed the belt. The belt didn't rise. The air took you. In the weigh-house the draught moved you six strides. Today it moved you out over the Well."
 
 "I know."
 
-"I am only saying it so that it is said."
+"I'm only saying it so that it's said."
 
-"Down the stair," said Anselm. "All of you. We are done."
+"Down the stair," said Anselm. "All of you. We're done."
 
 "It's early," I said.
 
-"It is early," he said.
+"It's early," he said.
 
 It was the first time since the shed that he had ended a lesson before I had failed it.

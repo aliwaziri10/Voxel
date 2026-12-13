@@ -6,7 +6,7 @@ I had never seen the whole House in one place. I had seen the Weighing Hall full
 
 It was the seventy-first day of autumn. The wrist that Linnea kept pushed up on the rail said today, and under it, ten.
 
-"Do not look at the chair," said Linnea.
+"Don't look at the chair," said Linnea.
 
 I looked at the chair.
 
@@ -24,17 +24,17 @@ The far stanchion stood out over the shaft on the other side, forty paces off ac
 
 "The third rung."
 
-"The third rung. I read it myself, with the slate against it, at noon." She didn't raise her voice. "That is the fifth."
+"The third rung. I read it myself, with the slate against it, at noon." She didn't raise her voice. "That's the fifth."
 
 It was. The short white bar that Master Vey had drawn on the day of Ferrow's walk, the day of the plumb line and the pot of paint, was gone from the third rung. A new one sat on the fifth, the same length, the same flat white, with a little shine on the lower edge where it hadn't finished drying. And under it, if you knew where to look, a faint ghost showed through the new paint where the old one had been wiped and not quite wiped out.
 
 "The beam gives more than it did yesterday," I said.
 
-"Iron does not weaken in a night. Paint does what it is told." She said it like a woman reading a verdict. "He has changed the mark. In the dark, with a pot and a brush, and the clerk's leave, and Master Vey's, because Master Vey is the only man in the House who could do it without the board looking wrong. And when the clerk comes to read it this morning, the beam will be within its tolerance for the weight of two."
+"Iron doesn't weaken in a night. Paint does what it is told." She said it like a woman reading a verdict. "He has changed the mark. In the dark, with a pot and a brush, and the clerk's leave, and Master Vey's, because Master Vey is the only man in the House who could do it without the board looking wrong. And when the clerk comes to read it this morning, the beam will be within its tolerance for the weight of two."
 
 "Two sacks."
 
-"Two boys." She turned her face to me. "Do you see it? A mark that said the beam would not take two would have stopped page nineteen. A mark that says it will, lets the House stand on its own ruled line and say, we did not make this crossing, the iron said it was fit."
+"Two boys." She turned her face to me. "Do you see it? A mark that said the beam wouldn't take two would have stopped page nineteen. A mark that says it will, lets the House stand on its own ruled line and say, we didn't make this crossing, the iron said it was fit."
 
 "A formality."
 
@@ -48,7 +48,7 @@ I put my hands on the rail. The iron was cold under them and the cold went all t
 
 "I'm steady," I said. "I don't know why."
 
-"Good," said Linnea. "I am not. Someone must be."
+"Good," said Linnea. "I'm not. Someone must be."
 
 Lowell lifted his stick and let it fall on the cobbles with a crack that cut the whispers off at the root.
 
@@ -88,7 +88,7 @@ I looked. On the rail of the nearest cart, beside her flask, a small brass disc 
 
 "Does it?"
 
-"No. But it is making Master Vey sweat, and I think she knew it would." He ate a third of the bun in one go. "I counted the net. It is four first-years deep and two Slates wide and nobody has hit the stone yet. I shall tell you if anyone does. I thought you would want a fact."
+"No. But it's making Master Vey sweat, and I think she knew it would." He ate a third of the bun in one go. "I counted the net. It's four first-years deep and two Slates wide and nobody has hit the stone yet. I shall tell you if anyone does. I thought you'd want a fact."
 
 "I did. Thank you, Wyn."
 
@@ -108,13 +108,13 @@ Ferrow hadn't moved. I hadn't seen him arrive. He stood at the end of the master
 
 A step sounded on the stone behind my left shoulder. I didn't turn round. I knew the weight of it, the unhurried stress, the tap of a book against a coat.
 
-"The offer stands until the end of the contest," said Ferrow, very low, in the voice he kept for the long room. "I am told that is perhaps ten minutes."
+"The offer stands until the end of the contest," said Ferrow, very low, in the voice he kept for the long room. "I'm told that's perhaps ten minutes."
 
 "No."
 
-"A boy may be forgiven for hesitating. A man is not."
+"A boy may be forgiven for hesitating. A man isn't."
 
-"I am not hesitating, sir. I am watching the beam." It came out of me with such a clean edge that I felt it go, and I saw Linnea's head turn on the rail, and the corner of her mouth.
+"I'm not hesitating, sir. I'm watching the beam." It came out of me with such a clean edge that I felt it go, and I saw Linnea's head turn on the rail, and the corner of her mouth.
 
 "I see," said Ferrow. He might have been looking over my shoulder at the beam. "Then I shall see you at the middle."
 

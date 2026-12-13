@@ -16,13 +16,13 @@ I understood it before he touched the rope. The turn was our friend. The iron ha
 
 "Don't," I said. It came out very small.
 
-"A rail is town property," said the storekeeper. "I should not like it said that anything of mine was made fast to it." He set the hook under the strands and drew it toward him.
+"A rail is town property," said the storekeeper. "I shouldn't like it said that anything of mine was made fast to it." He set the hook under the strands and drew it toward him.
 
 The rope parted with a flat crack.
 
 Fitch was lifted nearly off the stone. The turn spun loose and whipped round the bar and was gone, and the whole load came onto his two hands at once, straight up to the ring and straight down again. His shoulders cracked. He slid. The gap at the end of the rail, the one he had drawn wrong and rubbed out with his heel, was a stride from his left boot, and he was going toward it a thumb's width at a time.
 
-"Em," he said. It wasn't a shout. It was the voice he uses to ask whether there is any more supper.
+"Em," he said. It wasn't a shout. It was the voice he uses to ask whether there's any more supper.
 
 The man with the bad back had stopped yelling. His hand was a dark red, and he was staring at it with great attention. Behind me wood scraped on stone.
 
@@ -34,7 +34,7 @@ I could go to the seventh. It was two paces off. I could lay hold of it and make
 
 Or I could go to the edge.
 
-I did the sum. I have been told that I do sums when I shouldn't, and that I get the wrong things into them, so I want to set this one down exactly. In one column was the crate: Lowell, the hall, the Speaker's empty chair, Cindra's tag, my own neck. It was a very long column. In the other column was Fitch's name.
+I did the sum. I've been told that I do sums when I shouldn't, and that I get the wrong things into them, so I want to set this one down exactly. In one column was the crate: Lowell, the hall, the Speaker's empty chair, Cindra's tag, my own neck. It was a very long column. In the other column was Fitch's name.
 
 It didn't take any time at all.
 
@@ -44,7 +44,7 @@ The tether was too short. I had asked for that. I had complained that it was too
 
 I clawed at the knot round my waist. My fingers were no more use than five pieces of candle. A cage hitch comes undone with one pull if you know which end, and I didn't know which end, and Fitch's boot went past the corner of my eye, sliding. I gave up on the knot. I got my hands into the rope above it, turned my whole body head downward over the edge, and let my legs go up behind me. That gave me the length of myself.
 
-I have seen the Well every day of my life. I had never looked into it upside down. The wall went away below, grey and then blue and then no color, with the lamps of Loam town very small on one side of it like crumbs. The wind came up and took my coat over my head. I put out one hand into all that and found the lid.
+I've seen the Well every day of my life. I had never looked into it upside down. The wall went away below, grey and then blue and then no color, with the lamps of Loam town very small on one side of it like crumbs. The wind came up and took my coat over my head. I put out one hand into all that and found the lid.
 
 Not you. Not heavy. Not now.
 
@@ -54,7 +54,7 @@ The crate rose under my palm.
 
 "Now, Fitch! Take him off it!"
 
-I couldn't see what he did. I heard it. I heard the man with the bad back say, "Ah, ah, ah," and then a long wet sob of relief, and Fitch's voice, very gentle, saying, "There, there is your hand, tuck it up safe." Then he said, "I am letting go now, Em. Anselm told me twice."
+I couldn't see what he did. I heard it. I heard the man with the bad back say, "Ah, ah, ah," and then a long wet sob of relief, and Fitch's voice, very gentle, saying, "There, there's your hand, tuck it up safe." Then he said, "I'm letting go now, Em. Anselm told me twice."
 
 "Let go."
 
@@ -68,7 +68,7 @@ I came back over the lip feet first, because that was where my feet wanted to be
 
 "You did."
 
-"I did not want to. The hands." He swallowed. "I mean I wanted to very much."
+"I didn't want to. The hands." He swallowed. "I mean I wanted to very much."
 
 The man with the bad back sat against the wall with his bad hand in his good one. He hadn't run, and I don't think it had occurred to him that he could. He was looking at the stump of rope on the rail.
 
@@ -78,11 +78,11 @@ Nobody answered, so he said it again, louder, to the storekeeper himself. "You c
 
 "You wound it there."
 
-"I have a wife," said the man, as if that settled the question of who had wound what. He turned his head and found me, hanging in the air with my boots drifting. "The big one could have let go. Any man would. He sat there with his hands coming to pieces because of my wrist, and he does not even know what I am called."
+"I have a wife," said the man, as if that settled the question of who had wound what. He turned his head and found me, hanging in the air with my boots drifting. "The big one could have let go. Any man would. He sat there with his hands coming to pieces because of my wrist, and he doesn't even know what I am called."
 
 "What are you called?" said Fitch, from the floor, with real interest.
 
-The man opened his mouth, looked at the storekeeper, and shut it again. "I will say it to the headmaster," he muttered. "I will say all of it to him. The knot too."
+The man opened his mouth, looked at the storekeeper, and shut it again. "I'll say it to the headmaster," he muttered. "I'll say all of it to him. The knot too."
 
 It was the first good thing I had heard since the lamps came out. It hadn't come from any plan of ours. Linnea had put no column on her page for a thief who was grateful, and I didn't think I could have talked her into one. Fitch had got it by being unable to drop a stranger.
 
@@ -92,17 +92,17 @@ Up the stair there was a splitting noise and a roar of approval. A board had gon
 
 He didn't run. He went past all of us to the broken mouth of the hall, stepping neatly over Fitch's legs, and started down the cleared path toward the arch.
 
-"You will not wait," said the storekeeper, without looking up.
+"You'll not wait," said the storekeeper, without looking up.
 
-"I was paid to see nothing," said the tall man mildly, over his shoulder. "I am beginning to see all sorts of things."
+"I was paid to see nothing," said the tall man mildly, over his shoulder. "I'm beginning to see all sorts of things."
 
 He ducked under the arch and was gone. The storekeeper watched him go. Then he spread his hands on the seventh crate again.
 
 It had one end out over the drop already. It sat there balanced, nodding a little in the wind, with the sacking flapping from its corner. He looked at me, floating there, and I looked at him, and I think we both knew that I couldn't reach it and couldn't have held it if I had.
 
-"You chose the boy," said the storekeeper. He sounded truly interested. "I should not have. I have been wondering all evening which you would do."
+"You chose the boy," said the storekeeper. He sounded truly interested. "I shouldn't have. I've been wondering all evening which you'd do."
 
-"He is my friend."
+"He's my friend."
 
 "Yes," said the storekeeper. "I had one."
 

@@ -6,9 +6,9 @@ She made it standing over the pack with her scarred hands on her hips, at the op
 
 "A boy's weight in stone," she said. "No pebble of it hollow. I should like that written."
 
-"It is written," said Linnea, from the rail. She had checked the weigher's tally twice and the weigher's thumb once.
+"It's written," said Linnea, from the rail. She had checked the weigher's tally twice and the weigher's thumb once.
 
-The court was fuller than it had been for the sitting, which I would have said couldn't be done. People sat along the top of the wall with their boots hanging over, and a boy had climbed the gatepost. Beside the gate stood the thin man with his barrow, who had moved his clay jars up from the pump and added a second row and a new board. It read STILL FOR A BOY. A woman was buying one. I decided not to ask what she meant to put in it.
+The court was fuller than it had been for the sitting, which I'd have said couldn't be done. People sat along the top of the wall with their boots hanging over, and a boy had climbed the gatepost. Beside the gate stood the thin man with his barrow, who had moved his clay jars up from the pump and added a second row and a new board. It read STILL FOR A BOY. A woman was buying one. I decided not to ask what she meant to put in it.
 
 The elders sat on a bench set out before the first row: the Slate elder, upright in his long robe, with the voice like a dropped plate; the Shale woman, who had finished her speech and sat down hard on it; the Granite elder, with his hands folded on his stomach and his eyes already shut. They had named their tests the evening before, by letter, and Lowell had read them to me in a voice he kept perfectly flat. There were two. I liked neither.
 
@@ -24,11 +24,11 @@ The gallery laughed, and I went red to the ears.
 
 Fitch came across the paving with the rope over his shoulder. The bandages were down to one strip across each palm, and the skin around them was pink and shiny, and Linnea had made him swear on the chained book to use them for nothing else all day. He knotted the rope to my belt himself, with his tongue between his teeth.
 
-"I will not touch you," he said. "Only the rope. If you go up, I hold. If you do not go up, I also hold. So you will feel loved either way."
+"I'll not touch you," he said. "Only the rope. If you go up, I hold. If you don't go up, I also hold. So you will feel loved either way."
 
 "Thank you, Fitch."
 
-"It is a very good rope."
+"It's a very good rope."
 
 There was no wind. That was the first thing I noticed when he stepped back. The vines hung down the wall as straight as plumb lines, and the pennant over the gate drooped on its pole like a wet sock. In all my life I hadn't seen the Well so still. At the end of the rail Lucan stood with his two grey coats behind him, looking at the sky again, which was the white of a bedsheet and had nothing in it to look at.
 
@@ -94,9 +94,9 @@ The noise died by degrees.
 
 "The second test, then," said the Slate elder, after a pause that was a shade too short. "The weigh-house. The pack on the scale, and the boy to make the pointer fall to the half."
 
-"A Gift works in the dark," said the Shale woman. "Ask any Delver. If it is his, it will work in the dark."
+"A Gift works in the dark," said the Shale woman. "Ask any Delver. If it's his, it'll work in the dark."
 
-I said yes before Lowell could open his mouth. I would like to say I weighed it. I had never been so pleased with myself in my life, and a boy who is pleased with himself says yes to anything that has a roof.
+I said yes before Lowell could open his mouth. I'd like to say I weighed it. I had never been so pleased with myself in my life, and a boy who is pleased with himself says yes to anything that has a roof.
 
 I noticed one more thing, and I didn't know what to do with it. Ferrow's pen had started to move before the old man finished speaking. He didn't look up. He didn't look surprised. He wrote as if he were filling in a line he had ruled himself.
 
@@ -114,7 +114,7 @@ The pointer slid down the dial by the width of a finger. It stopped there and tr
 
 "Is that all?" said the Slate elder.
 
-The weigher put his nose to the dial. "A finger, sir," he said. "On a dial that wide, I would call it a draught."
+The weigher put his nose to the dial. "A finger, sir," he said. "On a dial that wide, I'd call it a draught."
 
 A man at the back made a noise that was nearly a laugh, and turned it into a cough.
 
@@ -128,13 +128,13 @@ My face went hot. With it came the old feeling, the one I knew best of all, the 
 
 Linnea's boot came down hard on my ankle.
 
-She wasn't looking at me. She was writing. "Do not apologize," she said, to the page, in the voice of a girl reading a price. "They will put it in the Book."
+She wasn't looking at me. She was writing. "Don't apologize," she said, to the page, in the voice of a girl reading a price. "They'll put it in the Book."
 
 I shut my mouth.
 
 "The pointer says a finger," said the Shale woman.
 
-"And the scale says it cannot be trusted any longer," said the Slate elder, with a faint cough that might have been satisfaction.
+"And the scale says it can't be trusted any longer," said the Slate elder, with a faint cough that might have been satisfaction.
 
 "A boy who is light for a girl in the wind," said the Granite elder, "and heavy for a bag under a roof." He didn't say it unkindly. He said it plainly, and he said it to the roof. "I have no more questions."
 
@@ -146,24 +146,24 @@ The crowd drained out of the weigh-house in a long, damp, whispering line. I wen
 
 Anselm stopped on the step below. He stood with the broom against his shoulder and looked out over the empty court at the pack, which a hauler had carried out and left on the paving like a dead sheep.
 
-"Roof," he said. "Rock. I thought it might be so, and I did not know, and I did not say. That is mine to carry."
+"Roof," he said. "Rock. I thought it might be so, and I didn't know, and I didn't say. That's mine to carry."
 
 "You could have told me."
 
 "Yes."
 
-"I would have said yes anyway."
+"I'd have said yes anyway."
 
-"I know. That is why I did not want to be the one who sent you in." He turned the broom in his hands. "In open air you have the whole of it. In sealed rock you have a quarter, and a quarter is not much to hold up with. Remember it. It will matter again."
+"I know. That's why I didn't want to be the one who sent you in." He turned the broom in his hands. "In open air you have the whole of it. In sealed rock you have a quarter, and a quarter isn't much to hold up with. Remember it. It'll matter again."
 
 "Em," said Linnea.
 
 She had come out behind us with the chained book shut on her thumb. She wasn't looking at me. She was looking at the weigh-house door, where Ferrow stood in the shadow buttoning his grey coat, and her face was the face she wears when two columns won't add.
 
-"He is happy," she said.
+"He's happy," she said.
 
-"Of course he is happy. I broke a scale."
+"Of course he's happy. I broke a scale."
 
-"That is why I do not like it."
+"That's why I don't like it."
 
 At the foot of the steps Ferrow put on his gloves, one finger at a time, and set off down the lane toward the hall. As he went, he began to whistle, a thin dry little tune with no beginning and no end. Nobody in Highmarch had ever heard him whistle before.

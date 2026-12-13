@@ -16,7 +16,7 @@ My boots were a hand clear of the slates. I had been lifting all week, and it di
 
 The Valcourt house turned its back on the Well. We came at it from that side, the blind side, where there was nothing but grey stone and a drain and one small shutter high under the eaves. Lucan looked up at it for a long while.
 
-"The boot room," he said. "It does not latch. I used to go out by it."
+"The boot room," he said. "It doesn't latch. I used to go out by it."
 
 "Where did you go?"
 
@@ -60,17 +60,17 @@ I put my hand flat against the wall beside the frame. I didn't float. I stayed e
 
 "What is it?" said Lucan.
 
-"Nothing. It is how she wrote."
+"Nothing. It's how she wrote."
 
 He looked at the paper, and at me, and didn't ask anything else. He took the candle so that I shouldn't have to hold it.
 
-At the foot of the sheet, ruled off by itself, was a last entry. DEPTH OF THE WELL, it said, BY CORD AND ECHO, FROM THE LOWEST LEDGE OF THE CROWN. Under it were the lengths of cord let down, knot by knot, and the counts for the echo, and the sum of them, and a line under the sum. And she had written out the answer in words, as one does with a thing that must not be mistaken. THREE THOUSAND AND THIRTY FATHOMS TO THE FLOOR.
+At the foot of the sheet, ruled off by itself, was a last entry. DEPTH OF THE WELL, it said, BY CORD AND ECHO, FROM THE LOWEST LEDGE OF THE CROWN. Under it were the lengths of cord let down, knot by knot, and the counts for the echo, and the sum of them, and a line under the sum. And she had written out the answer in words, as one does with a thing that mustn't be mistaken. THREE THOUSAND AND THIRTY FATHOMS TO THE FLOOR.
 
 A line had been drawn through it.
 
 It was one stroke, long and black and perfectly level, made with a good pen and a ruler. It went through every word of her answer and stopped exactly at the end of the last one. Beside it, in another writing, small and clear and beautifully even, was written DEPTH NOT KNOWN.
 
-"The Well has no known depth," said Lucan slowly. He said it in the voice of a boy saying a lesson. "That is the first thing on the first page of the first book. I have written it out for punishment." He swallowed. "No living person has seen the Floor."
+"The Well has no known depth," said Lucan slowly. He said it in the voice of a boy saying a lesson. "That's the first thing on the first page of the first book. I have written it out for punishment." He swallowed. "No living person has seen the Floor."
 
 "She didn't see it," I said. "She heard it."
 
@@ -80,7 +80,7 @@ The pebble in my seventh pocket had begun to grow hot. I put my hand over it. Th
 
 "Linnea will want it exactly."
 
-"Then you will copy it exactly, and I will tell you when you are wrong. I have had a great deal of practice."
+"Then you'll copy it exactly, and I'll tell you when you're wrong. I've had a great deal of practice."
 
 He looked about for paper. The desk had one drawer. He stood before it for a moment with his hand not quite on the knob, and I understood that this was a thing he had never done, not at ten, not ever. Then he pulled it out.
 
@@ -98,7 +98,7 @@ I didn't know what to say. A man might keep a thing to gloat over it. A man migh
 
 He held it a long time. His thumb moved along the first line. Then he folded it in three, exactly on the old folds, and laid it back beside the wax, and turned it until it lay at the angle at which he had found it, and shut the drawer.
 
-"No," he said. "It is his." He put his back against the desk, where the floor creaked, and didn't seem to hear it. "Fitch would tell me that I am being brave."
+"No," he said. "It's his." He put his back against the desk, where the floor creaked, and didn't seem to hear it. "Fitch would tell me that I'm being brave."
 
 "Fitch would offer you a bun."
 

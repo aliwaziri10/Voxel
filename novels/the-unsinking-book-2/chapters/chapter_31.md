@@ -1,10 +1,10 @@
 # Chapter 31: Practice Fall
 
-"Seven," said Linnea, to her wrist, "and under it seventeen. If you fall tonight, Em, I shall have to change two numbers, and I have been very neat."
+"Seven," said Linnea, to her wrist, "and under it seventeen. If you fall tonight, Em, I shall have to change two numbers, and I've been very neat."
 
 "Then I shall try not to be untidy."
 
-"Do." She didn't smile. She stood at the gap in the rail with her pole in the crook of her arm and the ledger shut under it, and her face in the lantern light had the look it gets when she has counted a thing three times and the count has come out the same each time and she hates it. "Lucan's drawing is on the rail, if anyone has forgotten. I have copied it, and the numbers are mine. Nobody is to speak while he is on it. Fitch, the rope. Wyn, the light. I shall count aloud, because he has told me it helps, and if it does not help he may tell me so afterward."
+"Do." She didn't smile. She stood at the gap in the rail with her pole in the crook of her arm and the ledger shut under it, and her face in the lantern light had the look it gets when she has counted a thing three times and the count has come out the same each time and she hates it. "Lucan's drawing is on the rail, if anyone has forgotten. I've copied it, and the numbers are mine. Nobody is to speak while he's on it. Fitch, the rope. Wyn, the light. I shall count aloud, because he has told me it helps, and if it doesn't help he may tell me so afterward."
 
 It was the sixty-fourth day of autumn, an hour after the last lamp, and the east shaft was breathing up past my knees. The yard had gone to bed. The cart rattled somewhere far off and stopped. The gap in the rail had been left open, with the iron bar leaned neatly against the post, and at the far end of the lip road a broom was going tock, tock, tock, on a patch of cobbles that had been swept so often it had begun to shine. Anselm had said nothing. He had said it clearly.
 
@@ -12,7 +12,7 @@ Linnea had found the sheet on the bench that morning, with Lucan's drawing on th
 
 Fitch knelt at the near stanchion with the hauler's line in both fists. It was a good line, as thick as my wrist, that had come off Cindra's cart and had pulled up more barrows than it had ever been asked to. He had passed one end round the stanchion twice and the other round my chest, under the arms, and tied it with a knot that Cindra had taught him in the spring and that he had refused to let anyone else check. Then he had stood up and looked at me, enormous and grave in the half dark, with the Clay Band showing at his cuff.
 
-"It will hold," he said. "I do not say that to be kind. I say it because I have my Loam in it. I can stand a good deal. I cannot say how much, because nobody has asked me."
+"It'll hold," he said. "I don't say that to be kind. I say it because I have my Loam in it. I can stand a good deal. I can't say how much, because nobody has asked me."
 
 "Then we shall find out."
 
@@ -38,7 +38,7 @@ I said the gate.
 
 At the fifteenth pace Fitch began to hum. I couldn't see him. I could hear, from behind me, low, a tune with no shape to it at all, the kind a man hums at a barrow, and I understood that he was keeping time for my feet and for his own hands, and that it was helping, and I didn't look round.
 
-"Eighteen," said Linnea, in a voice so level that it had stopped being her own. "Nineteen. Em, you are keeping to the right. Good. That is good."
+"Eighteen," said Linnea, in a voice so level that it had stopped being her own. "Nineteen. Em, you're keeping to the right. Good. That's good."
 
 The scrape came up out of the dark under the lantern's last reach, a short bright smear on the black iron, the width of a heel. I knew it at once, from a drawing on the back of a sheet. A boy had gone down there on the fifth night of term with a sack on his chest, and I had watched him do it from the corner of the wheel house. I stepped over it, and my heart went through my chest like a nail through a board, and I thought of nothing at all but the two paces after.
 
@@ -46,7 +46,7 @@ One. Two.
 
 I felt it. It was exactly what he had said, a hair, a very little, a lowness in the iron that no eye would have found. It gave under my left boot. It gave the way a plank gives when a man has stepped on the end of it and then thought better of it, and the whole of me leaned, toward the shaft, toward the dark on the left hand, and every bone in my body began a small and rapid conversation about gravity.
 
-Don't correct it, Lucan had said. If you correct it you will rock.
+Don't correct it, Lucan had said. If you correct it you'll rock.
 
 I corrected it.
 
@@ -56,7 +56,7 @@ I don't know why. It's a thing the body does. A boy who has been warned all week
 
 My left foot went off the iron into nothing.
 
-I didn't scream. I have been asked since, and I have been quite sure of it. What I did was hold. The sack was in my arms, and I held it, as one holds a child that has been handed over a wall, and the rope came tight with a sound I have never heard before or since, a long hard hum like a bowstring, and I swung.
+I didn't scream. I've been asked since, and I've been quite sure of it. What I did was hold. The sack was in my arms, and I held it, as one holds a child that has been handed over a wall, and the rope came tight with a sound I've never heard before or since, a long hard hum like a bowstring, and I swung.
 
 Far off across the dark, thin and high and perfectly clear, a note began. It was the far stanchion. It took the shock that ran down the iron as I struck, and it sang, a single small note like a wet finger on the rim of a glass, and I knew with the part of me that wasn't terrified that every word Lucan had said had been true.
 
@@ -72,11 +72,11 @@ It was a dull flat sound, like a mallet on a post. A white light went up the leg
 
 "Haul," said Fitch.
 
-I don't know how he did it. I have a clear picture of his face in the lantern light when they got me over the stanchion. It was running with sweat and perfectly calm, and his hands on the line had gone the color of tallow, and his Loam was in them still like a hum in a wire. He had held the whole of me and a first-year's weight of sand across a drop, at the end of twenty paces of rope, one-handed for the last of it, and he said, when I was down on the stone, only: "Well. That is how much."
+I don't know how he did it. I have a clear picture of his face in the lantern light when they got me over the stanchion. It was running with sweat and perfectly calm, and his hands on the line had gone the color of tallow, and his Loam was in them still like a hum in a wire. He had held the whole of me and a first-year's weight of sand across a drop, at the end of twenty paces of rope, one-handed for the last of it, and he said, when I was down on the stone, only: "Well. That's how much."
 
 I sat. Wyn set the lantern on the flags with the air of a man laying down the last of a long argument. Linnea was on her knees beside me with her pole across her lap and her hands going over my shin, quick and cold, without asking, and when she touched the place she said a word I hadn't known she knew.
 
-"It is bruised," she said. "It is not broken. I will have it wrapped by morning. Em. Em. Are you all right?"
+"It's bruised," she said. "It's not broken. I'll have it wrapped by morning. Em. Em. Are you all right?"
 
 "I corrected it."
 
@@ -88,9 +88,9 @@ I sat. Wyn set the lantern on the flags with the air of a man laying down the la
 
 "Yes."
 
-"The whole time. In the air. With your arm over the iron and the whole of the drop under you. You did not put it down."
+"The whole time. In the air. With your arm over the iron and the whole of the drop under you. You didn't put it down."
 
-"The notice does not say what happens if you do."
+"The notice doesn't say what happens if you do."
 
 "I know what the notice says," said Linnea, and wiped her face with the back of her hand, furiously, as if it were a spot of ink. "I have it by heart."
 
@@ -102,9 +102,9 @@ He had sat down beside me on the stone with the rope in a great loose coil on hi
 
 "Good," said Fitch. "I should worry if you weren't."
 
-"I'm stronger than I was in the first week. I couldn't have held that, in the first week." I said it to the shaft. "And I'm afraid. Both. I have been trying to make one of them go away, and they won't."
+"I'm stronger than I was in the first week. I couldn't have held that, in the first week." I said it to the shaft. "And I'm afraid. Both. I've been trying to make one of them go away, and they won't."
 
-"They don't," said Fitch, with great authority. "I have had both since I was eight."
+"They don't," said Fitch, with great authority. "I've had both since I was eight."
 
 Somewhere beyond the wheel house the broom stopped. It stopped in the middle of a stroke, and a silence followed in which I distinctly heard an old man draw breath. Then it began again, tock, tock, tock, going away.
 

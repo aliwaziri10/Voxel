@@ -2,13 +2,13 @@
 
 The notice went up on the fifty-fourth day of autumn, and by the time I reached the yard there were forty students standing in front of it and nobody was talking.
 
-That was the part that frightened me. A yard of forty students always talks. They had gone quiet the way a pond goes quiet when a large animal has stopped moving under it, and when I came across the cobbles the ones at the back turned, saw who it was, and stepped aside without a word. I have been looked at in a good many ways in my life. I hadn't been given room before.
+That was the part that frightened me. A yard of forty students always talks. They had gone quiet the way a pond goes quiet when a large animal has stopped moving under it, and when I came across the cobbles the ones at the back turned, saw who it was, and stepped aside without a word. I've been looked at in a good many ways in my life. I hadn't been given room before.
 
 Fitch and Linnea were at the front, shoulder to shoulder, with a first-year pressed against each of them. Linnea had her wrist turned up and wasn't looking at it. It said seventeen, and under it, twenty-seven. Fitch had the Clay Band pushed up out of his sleeve, because there was no longer any use in hiding it, and he was reading with his lips moving, a thing he does only when he can't believe the line.
 
 "Read it to me," I said.
 
-"Read it yourself," said Linnea. "It does not get better aloud."
+"Read it yourself," said Linnea. "It doesn't get better aloud."
 
 The notice was on the board outside the long room, pinned flat at all four corners on a clean sheet of House paper, and the hand was Lowell's, cramped and upright. It had the plain look of a thing written to be obeyed. I read it once from the top, and then again from the bottom, as one walks a path twice to be sure of where it goes.
 
@@ -18,15 +18,15 @@ Under it ran Lowell's name, in his cramped hand.
 
 "Equal mass for every contestant," said Fitch, at last. "That's fair. It says so. It's fair."
 
-"It is the fairest thing I have ever read," said Linnea. "I could frame it. Fitch, how much does a House weight weigh?"
+"It's the fairest thing I have ever read," said Linnea. "I could frame it. Fitch, how much does a House weight weigh?"
 
 "A good deal. About as much as a first-year, I think. It depends."
 
-"It does not depend, because it says equal mass. So the weight is the same, and the person is not." She lifted the pole out of the crook of her arm and laid it against the board, and her voice went flat, the way it does when she is angry enough to be exact. "Think about who carries it. A boy who works in Loam, with a Reserve in his legs and his back, who has hauled barrows since he could walk. A girl in Slate whose whole Gift is the weight of a hand on stone. They carry it and they are glad of it. A load that size across a beam is a thing they have practiced all term without knowing."
+"It doesn't depend, because it says equal mass. So the weight is the same, and the person isn't." She lifted the pole out of the crook of her arm and laid it against the board, and her voice went flat, the way it does when she's angry enough to be exact. "Think about who carries it. A boy who works in Loam, with a Reserve in his legs and his back, who has hauled barrows since he could walk. A girl in Slate whose whole Gift is the weight of a hand on stone. They carry it and they're glad of it. A load that size across a beam is a thing they've practiced all term without knowing."
 
 "And a person who is light," said Fitch, slowly.
 
-"A person who is light has the same sack and half the legs under it. The weight does not know that. It is equal to everybody, which is the beauty of it. It is equal in the way that the cold is equal to a man in a coat and a man without one." She shut her mouth. A muscle ticked at the corner of it. "It is a very honest rule. I will say that for it."
+"A person who is light has the same sack and half the legs under it. The weight doesn't know that. It's equal to everybody, which is the beauty of it. It's equal in the way that the cold is equal to a man in a coat and a man without one." She shut her mouth. A muscle ticked at the corner of it. "It's a very honest rule. I'll say that for it."
 
 I stood in front of the notice with the whole yard at my back and thought about the brass loaf.
 
@@ -38,7 +38,7 @@ It wasn't a rule for a contest. It was a rule for me.
 
 "No," I said. "It doesn't."
 
-Nobody said a word to that, because it was true, and because the truest thing I have learned about the House is that it never needs to say the false one.
+Nobody said a word to that, because it was true, and because the truest thing I've learned about the House is that it never needs to say the false one.
 
 The yard behind us shifted. A voice I knew came across it, level and without hurry, and the crowd opened a lane for it as it had opened one for me.
 
@@ -46,39 +46,39 @@ The yard behind us shifted. A voice I knew came across it, level and without hur
 
 Lucan had come out of the long room door in his pressed coat, alone. He stopped three paces off, which was as near as he had come to me in public since the first day, and he looked at the notice, and then at me, and I saw him decide to speak. His father wasn't in sight. I didn't look for the long coat in the windows. I think that's how I knew Lucan had been looking for it himself, all the way across the yard.
 
-"It is a fair test," said Lucan, loud enough for the first rows. "Everyone in the ranking carries the same. I will carry it. So will you." And lower, so that perhaps only I and Linnea could hear: "You will want to be near the door when you are called, Thale. The beam is narrower than it looks from here."
+"It's a fair test," said Lucan, loud enough for the first rows. "Everyone in the ranking carries the same. I'll carry it. So will you." And lower, so that perhaps only I and Linnea could hear: "You'll want to be near the door when you're called, Thale. The beam is narrower than it looks from here."
 
 "How do you know?"
 
-"I have walked it." He didn't look at me. "Every dusk since the term began, with a grain sack. It was full, and I walked it anyway."
+"I've walked it." He didn't look at me. "Every dusk since the term began, with a grain sack. It was full, and I walked it anyway."
 
 He turned and went back inside, straight as a rule. A quiet followed him. I saw one of the second-years, a thick boy who had thrown a bun at my head in the second week, take a small step backward, and I knew it wasn't from me.
 
-"He told you," said Linnea, quietly. "He told you where to stand. And you are going to say it was a kindness, and I am going to say that Lucan does not do kindnesses, and neither of us will be right."
+"He told you," said Linnea, quietly. "He told you where to stand. And you're going to say it was a kindness, and I'm going to say that Lucan doesn't do kindnesses, and neither of us will be right."
 
-"Perhaps we will both be half right."
+"Perhaps we'll both be half right."
 
-"That is the worst kind," she said, and rolled up her sleeve, and looked at her wrist for the first time that morning.
+"That's the worst kind," she said, and rolled up her sleeve, and looked at her wrist for the first time that morning.
 
 Fitch took out the stub of chalk he keeps for the bench and began working it out on the flagstones, kneeling, with his tongue between his teeth. A boy of Loam, he wrote, and a line under it. A girl of Slate, and a line under that. Then he wrote a very small boy, and looked at it, and rubbed it out with his sleeve, and wrote my name instead, and looked at that for longer.
 
-"You are the only one I cannot work out," he said. "Everybody else is a sum. You are a sum with the answer left off."
+"You're the only one I can't work out," he said. "Everybody else is a sum. You're a sum with the answer left off."
 
-"That is Linnea's line."
+"That's Linnea's line."
 
-"I am borrowing it. She will not mind, she is busy being right." He stood and dusted his knees. "I do not like that there is nothing on the paper that says you may not set it down. It says without setting it down. It does not say what happens if you do."
+"I'm borrowing it. She won't mind, she's busy being right." He stood and dusted his knees. "I don't like that there's nothing on the paper that says you may not set it down. It says without setting it down. It doesn't say what happens if you do."
 
 "What happens?" said Linnea.
 
-"I do not know. That is why I do not like it. A rule that does not name its penalty is keeping it for later."
+"I don't know. That's why I don't like it. A rule that doesn't name its penalty is keeping it for later."
 
 Lowell came out onto the step then with a hammer in one hand, which I hadn't known he owned. He had driven one last nail into the corner of the notice, and he straightened and looked down at the yard with the expression of a man at a funeral who has been told to hold the door.
 
-"The Carry will be practiced on the open beam at the east shaft," he said. His voice was thin and even. "Each contestant will have two trial crossings before the seventy-first day, under supervision. The first trial is the day after tomorrow. You will be called by name."
+"The Carry will be practiced on the open beam at the east shaft," he said. His voice was thin and even. "Each contestant will have two trial crossings before the seventy-first day, under supervision. The first trial is the day after tomorrow. You'll be called by name."
 
 "Master Lowell," said Fitch, and put his hand up like a first-year, which in fairness he nearly was. "Is the weight the same for everyone? Does it say what it is?"
 
-"It is a House weight, Pennywhistle. It is certified."
+"It's a House weight, Pennywhistle. It's certified."
 
 "Certified by whom?"
 
@@ -88,7 +88,7 @@ That was when I saw Ferrow. I hadn't seen him come, which is how he comes. He wa
 
 Then he inclined his head, very slightly, and went in.
 
-It was a small bow, and he gave it as one gives a coin to a man one has decided to keep at the table a little longer. I understood the thing then, all of it at once, the way a pattern comes up out of a rug when the light changes. I had thought the Carry was meant to beat me. It wasn't. A beam over an open shaft, a sack the same as everyone's, and a boy whose one Gift lightens whatever he leans on. If I carried it as a Gift would, the sack would weigh less, and the whole House would see it weigh less, and the Book would write down what the sack was and what I had done to it. If I carried it as anyone does, I would have to do what a person with half my legs and none of my training could do, over a drop.
+It was a small bow, and he gave it as one gives a coin to a man one has decided to keep at the table a little longer. I understood the thing then, all of it at once, the way a pattern comes up out of a rug when the light changes. I had thought the Carry was meant to beat me. It wasn't. A beam over an open shaft, a sack the same as everyone's, and a boy whose one Gift lightens whatever he leans on. If I carried it as a Gift would, the sack would weigh less, and the whole House would see it weigh less, and the Book would write down what the sack was and what I had done to it. If I carried it as anyone does, I'd have to do what a person with half my legs and none of my training could do, over a drop.
 
 It didn't need me to fail. It only needed me to choose. Whichever I picked, he got to look.
 
@@ -98,7 +98,7 @@ It didn't need me to fail. It only needed me to choose. Whichever I picked, he g
 
 "Say it plainly."
 
-"Plainly." She looked at the notice and not at me. "Lift takes weight off. The rule says every contestant must carry a House weight. It is the first rule in the House that was ever written to find out what the weight does when you are holding it. Whatever you do, you answer him."
+"Plainly." She looked at the notice and not at me. "Lift takes weight off. The rule says every contestant must carry a House weight. It's the first rule in the House that was ever written to find out what the weight does when you are holding it. Whatever you do, you answer him."
 
 "And if I do nothing?"
 
@@ -110,11 +110,11 @@ It didn't need me to fail. It only needed me to choose. Whichever I picked, he g
 
 "So it works."
 
-"It works as well as it ever has, which is not well enough to have a name."
+"It works as well as it ever has, which isn't well enough to have a name."
 
 "That isn't a reason to be calm," said Fitch.
 
-"It is not meant to be one."
+"It's not meant to be one."
 
 The first-years had begun to drift back from the board in twos and threes, whispering, and the long call went up from the gate for the changing of the lines, a slow breath of noise under the arch. The yard turned like a school of fish and began to pour toward the doors.
 
@@ -122,11 +122,11 @@ The first-years had begun to drift back from the board in twos and threes, whisp
 
 I followed her. I had gone three steps when a hand caught my sleeve from the side, light and quick as a bird's foot, and I looked down into Wyn's face, which was white under the freckles.
 
-"I saw the bottom of it," he said, very low. "I was reading over somebody's elbow. There is a line under his name."
+"I saw the bottom of it," he said, very low. "I was reading over somebody's elbow. There's a line under his name."
 
 "Under Lowell's name?"
 
-"Under it. It is small. They stuck it on after, I think, with a clerk's pin. It is a different hand." He swallowed. "The tall ones do not read the bottom of a notice. The tall ones read from the top and stop when they have been told what to do. I read from the bottom, because I am short and the bottom is level with my nose."
+"Under it. It's small. They stuck it on after, I think, with a clerk's pin. It's a different hand." He swallowed. "The tall ones don't read the bottom of a notice. The tall ones read from the top and stop when they've been told what to do. I read from the bottom, because I'm short and the bottom is level with my nose."
 
 I went back. I pushed through the last of the crowd to the board, past a second-year who looked at my face and let me, and I bent until my own nose was level with the foot of the sheet, as Wyn's had been.
 

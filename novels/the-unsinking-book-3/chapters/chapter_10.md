@@ -4,7 +4,7 @@
 
 Nobody argued. Two cage hands in leather aprons unhooked the loop from the iron ring as if it were a live snake and carried it across the landing between them. The rest of us stood on the stones and let our legs remember what they were for. Linnea leaned on her pole with both hands. Sorrel had sat straight down where she stood. Fitch came out of the cage last of the three of us who weren't Wardens, and he walked wrong. Every step came down late, like a man crossing a bed of feathers, and a finger of daylight showed under his heel before it met the ground.
 
-"Em," he whispered. "I am still a little bit gone."
+"Em," he whispered. "I'm still a little bit gone."
 
 "It fades a pound at a time. Walk slowly and look heavy."
 
@@ -18,7 +18,7 @@ At the bench the rope lay in a pale coil with its dead splice splayed out like a
 
 "Every strand has gone the same way," she said. "Long and soft, like a rope that has rubbed on one edge for years. Nobody cut this."
 
-"No," said the cage master. His voice had gone low and dangerous. "I would have taken it for a cut, and I would have hanged the man who made it. This is wear. This rope should have been drawn from the hoist two winters ago."
+"No," said the cage master. His voice had gone low and dangerous. "I'd have taken it for a cut, and I'd have hanged the man who made it. This is wear. This rope should have been drawn from the hoist two winters ago."
 
 "Then why was it not?"
 
@@ -28,11 +28,11 @@ He turned the loop over until the eye lay in the lamplight. A leather tag hung f
 
 "A sad business," said Ferrow.
 
-He had come up behind us the way he does, with no sound at all. His gloves were in his hand and his smile was in its place, and he looked at the rope as a doctor looks at a wound that's none of his making. "Wear, I think. The House is hard on its ropes. May I?" He held out a gloved palm. "The Stores will wish to have this explained, and I would sooner explain it to them myself."
+He had come up behind us the way he does, with no sound at all. His gloves were in his hand and his smile was in its place, and he looked at the rope as a doctor looks at a wound that's none of his making. "Wear, I think. The House is hard on its ropes. May I?" He held out a gloved palm. "The Stores will wish to have this explained, and I'd sooner explain it to them myself."
 
 The cage master looked at the hand. I watched him weigh a man's rank against a man's rope, and I watched the rank win, as it does. He cut the tag from the eye with his own knife and laid it in the glove.
 
-Ferrow slid it between two pages of the grey book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp on the second dawn, when the Stores has sent a rope and I have had my answers. Tonight, I am told, there are lamps."
+Ferrow slid it between two pages of the grey book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp on the second dawn, when the Stores has sent a rope and I've had my answers. Tonight, I'm told, there are lamps."
 
 He walked away. Brindle fell in behind him with a fresh apple from nowhere. Dross, who had finally reached the last strand, said "Eleven," to nobody, and looked as though he wished he hadn't.
 
@@ -40,7 +40,7 @@ He walked away. Brindle fell in behind him with a fresh apple from nowhere. Dros
 
 "I saw."
 
-"A man who thought it was wear would have left it on the rope." She wrote the word *tag* in her ledger and put a box around it. "I do not yet know what that means. I only know that I did not like how gently he did it."
+"A man who thought it was wear would have left it on the rope." She wrote the word *tag* in her ledger and put a box around it. "I don't yet know what that means. I only know that I didn't like how gently he did it."
 
 ---
 
@@ -56,9 +56,9 @@ Beyond her the arcade went on under a low painted roof, lit like a long hall, th
 
 "Not in there," she said.
 
-"It is only a roof. It is ten paces."
+"It's only a roof. It's ten paces."
 
-"It is ten paces of nothing." She didn't shout. She doesn't. "I cannot feel it, Em. I cannot feel anything under there, and everybody in it is shouting, and I cannot tell which of them is lying." She swallowed. "It is loud inside my head even though I cannot feel it. That is the worst of it. It is loud and it is empty."
+"It's ten paces of nothing." She didn't shout. She doesn't. "I can't feel it, Em. I can't feel anything under there, and everybody in it is shouting, and I can't tell which of them is lying." She swallowed. "It's loud inside my head even though I can't feel it. That's the worst of it. It's loud and it's empty."
 
 I looked at Linnea. Linnea looked at the map in her head, where the long way round the outside rail was four times the length.
 
@@ -88,11 +88,11 @@ The big man's smile went out. Fitch walked twelve paces with the sack at the end
 
 Someone cheered. Someone else didn't.
 
-"Em," said Linnea, softly, at my elbow. "He is carrying a sack that three men tried and failed to carry."
+"Em," said Linnea, softly, at my elbow. "He's carrying a sack that three men tried and failed to carry."
 
 "I know."
 
-"He is carrying it because you took half of him away this morning."
+"He's carrying it because you took half of him away this morning."
 
 "I know."
 
@@ -102,7 +102,7 @@ I turned my head. Dross stood at the edge of the stall light with his long hands
 
 "That," said Dross, in a voice that carried exactly as far as it needed to, "is a great deal of weight for a boy of Clay."
 
-Fitch heard him. I saw it reach him. A slow dreadful light came across his big open face, and I saw him decide, like a man putting his foot into a river, to do the one thing he is worst at, which is lie.
+Fitch heard him. I saw it reach him. A slow dreadful light came across his big open face, and I saw him decide, like a man putting his foot into a river, to do the one thing he's worst at, which is lie.
 
 "Oh no," said Fitch.
 
@@ -110,11 +110,11 @@ He picked the sack up again, high over his head. He let out a long, loud, theatr
 
 The sound of it was enormous. Fitch howled, hopped, seized his boot, hopped into the stall, took the board with him, and sat down in the onions. For a second nobody breathed. Then the road burst into a roar, the biggest laugh I had heard since the spring, and the big man in the Loam Band was slapping his knee and crying out that the Clay boy had been showing off, the Clay boy was a fraud, give the Clay boy an onion for his foot.
 
-"That was acting," said Linnea, from behind her hand, in awe. "I did not know he had it in him."
+"That was acting," said Linnea, from behind her hand, in awe. "I didn't know he had it in him."
 
 "He has a great deal in him," I said. "It's a matter of getting it out."
 
-Dross looked at the heap of boy and onions for a long moment. "That is a very bad drop," he said, and he began to count again, and he didn't stop until we were out of the light.
+Dross looked at the heap of boy and onions for a long moment. "That's a very bad drop," he said, and he began to count again, and he didn't stop until we were out of the light.
 
 ---
 
@@ -122,25 +122,25 @@ A hand tugged my coat while Fitch was still being pulled out of the onions.
 
 It was a boy of about fourteen with his left arm in a sling and a paper cone of hot onions in the other fist. He had a face I knew. He had been under the gantry on the second day of spring, with a hailstone as big as an egg in his arm and his teeth shut hard on a scream.
 
-"Auditor," said Wat. "I am the one from the Stone."
+"Auditor," said Wat. "I'm the one from the Stone."
 
 "I remember. How is it?"
 
-"Broken. Mended. I passed." He held up the cone to me with great ceremony, like a man handing over a bar of gold. "The re-run. They turned the glass. I put my hand on it with the other arm and I held. It is the only thing in my life I have ever done right." He had gone red to the ears. "I wanted to say it. Nobody else would let me near you."
+"Broken. Mended. I passed." He held up the cone to me with great ceremony, like a man handing over a bar of gold. "The re-run. They turned the glass. I put my hand on it with the other arm and I held. It's the only thing in my life I have ever done right." He had gone red to the ears. "I wanted to say it. Nobody else would let me near you."
 
 I took an onion. It was scalding, and wonderful, and I could think of nothing to say, so I ate it, and burned my tongue, and he laughed at me.
 
 "Wat," said Linnea, appearing at my other elbow with her pencil. "Where does your family haul?"
 
-"The Shale road, Miss. Up from the Shelf." He wiped his nose on his sling. "It is not a good road this year. The carts come up covered, all of them. Nobody lifts a cover. They are stamped, so nobody asks."
+"The Shale road, Miss. Up from the Shelf." He wiped his nose on his sling. "It's not a good road this year. The carts come up covered, all of them. Nobody lifts a cover. They're stamped, so nobody asks."
 
 I stopped chewing.
 
 "Covered with what?" said Linnea.
 
-"Iron, my father says. Shale iron. A very great deal of it, and the price of it dropping, and he says that is not right." He looked from one of us to the other and saw our faces, and stopped. "I have said a thing I should not."
+"Iron, my father says. Shale iron. A very great deal of it, and the price of it dropping, and he says that's not right." He looked from one of us to the other and saw our faces, and stopped. "I've said a thing I shouldn't."
 
-"No," I said. "You have said exactly what you should. Thank you for the onion."
+"No," I said. "You've said exactly what you should. Thank you for the onion."
 
 He grinned, went red again, and was gone into the crowd.
 
@@ -154,15 +154,15 @@ She said so, once, at the foot of the stairs, in her flat way. Then she took her
 
 Behind us, in the yard, a man stood at the foot of the lodging wall with a lantern and an apple. He didn't look up. He had been told to stand there, I think, and he stood there very well.
 
-"He is watching the roof," said Sorrel.
+"He's watching the roof," said Sorrel.
 
-"He is watching the roof not look at you."
+"He's watching the roof not look at you."
 
-"It is the same." She turned her head on the ridge and looked at me in the lamplight. "Em. It is a good place. I mean the town. I did not know people made so many lamps for nothing."
+"It's the same." She turned her head on the ridge and looked at me in the lamplight. "Em. It's a good place. I mean the town. I didn't know people made so many lamps for nothing."
 
 "They make them for the dark."
 
-"There is a great deal of dark." She dug in her coat and held out a hand, and in the palm lay a smooth grey pebble, no bigger than a thumbnail, polished by somebody's pocket until it shone. "Hold it. When you think. It helps me."
+"There's a great deal of dark." She dug in her coat and held out a hand, and in the palm lay a smooth grey pebble, no bigger than a thumbnail, polished by somebody's pocket until it shone. "Hold it. When you think. It helps me."
 
 I took it. It was warm from her coat. It sat in my palm as heavy as a drop of water and as strangely sure, and I held it a long minute, and thought about a splice that had worn through on the very morning we rode it, and a tag that had gone into a grey book as gently as a pressed flower. It did help. That was the annoying part.
 
@@ -170,7 +170,7 @@ I gave it back.
 
 "It's yours," I said. "You may need it."
 
-She looked at it, and then at me, and put it away. "I will keep it for later," she said. "Somebody will want it."
+She looked at it, and then at me, and put it away. "I'll keep it for later," she said. "Somebody will want it."
 
 She went to sleep like a stone going into a pond. I sat on the slates for a long time with my belt buckled and my hands empty, and I didn't use Lift, though I wanted to, and I didn't ask what I wanted it for. Terrace One cost me nothing. That was what everyone said about it, and it was true. It was the Terrace after it that I couldn't stop thinking about.
 
@@ -192,11 +192,11 @@ The carter sat on the board with his hat down over his eyes. He didn't look at u
 
 "May I see it?"
 
-"It is stamped, sir."
+"It's stamped, sir."
 
 The mule shifted. Sorrel, standing at my elbow, put her head on one side.
 
-"It is not afraid of me," she said, quietly. "It is afraid of the cart."
+"It's not afraid of me," she said, quietly. "It's afraid of the cart."
 
 Then the Well breathed.
 
@@ -204,8 +204,8 @@ It was only a small breath, a long cold sigh up the wall, and it caught the loos
 
 The carter slapped the canvas down. His hand was shaking.
 
-"I was told to keep it covered, sir," he said, to the road. "I was told by a man who was told. That is all I have."
+"I was told to keep it covered, sir," he said, to the road. "I was told by a man who was told. That's all I have."
 
 I didn't say a word. Behind me Linnea was already writing, in her ruled hand, in the ledger, in the column she had kept for six years of a tally that didn't change. She didn't need to look at the iron twice. I carried the broken Rib shell from the hauler's leg in a rag in my coat, and she had turned it over in her hands a dozen times. She knew what a clean seam looked like.
 
-"Em," she said, and she was whispering. "It is going up. All of it. And nobody is counting."
+"Em," she said, and she was whispering. "It's going up. All of it. And nobody is counting."

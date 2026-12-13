@@ -4,11 +4,11 @@ The first thing Perrin Vey took from us at the head of the stair was Linnea's ch
 
 He did it with an apology, which made it worse. He stood under the wheel house arch in the grey before sunrise on the seventy-third day of autumn, with a flat basket on his arm and his ten inky fingers spread along its rim, like a man proving he had nothing up his sleeves, and he said that by order of Master Ferrow there was to be no loose iron below the sill.
 
-"It is not loose," said Linnea. "It is attached to a ledger."
+"It's not loose," said Linnea. "It's attached to a ledger."
 
 "Master Ferrow was very exact."
 
-"I am sure he was." She unhooked the chain from her belt, link by link, with the face of a woman unlacing a child's boots in front of its enemies, and laid it in the basket, where it lay coiled and sulky. Without it her ledger looked like a dog that had lost its lead. She held it against her chest with both arms. "If it comes to harm, Master Vey, I shall know which of your fingers to count."
+"I'm sure he was." She unhooked the chain from her belt, link by link, with the face of a woman unlacing a child's boots in front of its enemies, and laid it in the basket, where it lay coiled and sulky. Without it her ledger looked like a dog that had lost its lead. She held it against her chest with both arms. "If it comes to harm, Master Vey, I shall know which of your fingers to count."
 
 "Yes," said Vey, rather faintly, and counted them himself.
 
@@ -22,11 +22,11 @@ It was as it had been. Round and black, and without an echo. The great beam hung
 
 Ferrow stood at the beam with the grey book open on his glove.
 
-"Master Thale." His smile arrived before the rest of his face, as it always did, and left the book out of it. "You have color this morning. I am so glad. I did worry. I had a poor view of your afternoon, I fear. The north rail is a long way from a ledge."
+"Master Thale." His smile arrived before the rest of his face, as it always did, and left the book out of it. "You have color this morning. I'm so glad. I did worry. I had a poor view of your afternoon, I fear. The north rail is a long way from a ledge."
 
 "It was a long way down as well," I said.
 
-"So everyone tells me." He turned a page. "The House has called a weighing, under page eleven, and I am the House's servant in this as in all things. Two scales, as before. The belt first."
+"So everyone tells me." He turned a page. "The House has called a weighing, under page eleven, and I'm the House's servant in this as in all things. Two scales, as before. The belt first."
 
 I unbuckled it. There were six stones in it now, and the sixth sat in its pocket under three rows of waxed stitches that no flap would ever lift. I hung the belt by its buckle from the hook of the oat scale and let go, and the arm dipped and swung and settled.
 
@@ -40,11 +40,11 @@ Ferrow looked at the sixth pocket for the length of a breath.
 
 "With a stone more than last time?"
 
-"The oat scale does not say true to what, Master Ferrow." Vey's fingers lay flat on the table. They weren't quite still. "It says whether."
+"The oat scale doesn't say true to what, Master Ferrow." Vey's fingers lay flat on the table. They weren't quite still. "It says whether."
 
 Nobody breathed, in a room that eats breath. Then Ferrow smiled at the little scale, as at an old friend who has told a joke at a funeral.
 
-"So it does," he said. "It is why I admire it. And now the man."
+"So it does," he said. "It's why I admire it. And now the man."
 
 I took the belt from the hook and buckled it on, and the new stone settled on my hip like a small hard hand, and I stepped up onto the iron plate in the floor.
 
@@ -58,27 +58,27 @@ The arm rose a hair.
 
 I stepped off. I stood on the stone with a boot either side of the plate's rim and Linnea's eyes on the side of my face like a hand, and I did what I should have done the first time. I stopped trying.
 
-That's the nearest I can come. All autumn I had treated my weight as a thing I carried, or failed to carry, or cheated, and on that plate I had tried to hold it down by main force, as a boy sits on a lid. It had very nearly worked. What I had learned on the cobbles at dusk, tied to a wheel, was that I didn't have to hold it at all. I was held. There was a small hard stone at my hip with three rows of thread over it, and a boy in a blanket had said right foot to me at the edge of a cart's shadow, and an old man had watched me fall and kept his broom upright and said nothing, very clearly. I thought of the stone as one thinks of a hand in the dark. Now it's on you and it will stay.
+That's the nearest I can come. All autumn I had treated my weight as a thing I carried, or failed to carry, or cheated, and on that plate I had tried to hold it down by main force, as a boy sits on a lid. It had very nearly worked. What I had learned on the cobbles at dusk, tied to a wheel, was that I didn't have to hold it at all. I was held. There was a small hard stone at my hip with three rows of thread over it, and a boy in a blanket had said right foot to me at the edge of a cart's shadow, and an old man had watched me fall and kept his broom upright and said nothing, very clearly. I thought of the stone as one thinks of a hand in the dark. Now it's on you and it'll stay.
 
 I stepped back on. I didn't say the gate. I didn't lean toward anything. I stood on the plate as a post stands in a field, which is to say without any opinion about it. On the stairs I had been afraid that, having set down the heaviest thing I owned, I should read a great deal lighter for it. The arm swung, and slowed, and found the notch, and lay level on its chains like a plank on a floor. A grudge, it appeared, weighs exactly nothing. My own hand had told me so on a wet beam, and I hadn't believed it until a brass scale agreed.
 
-"True," said Vey, and this time his voice didn't crack. "It is true."
+"True," said Vey, and this time his voice didn't crack. "It's true."
 
-"Once more," said Ferrow, pleasantly. "I find I am not hurried."
+"Once more," said Ferrow, pleasantly. "I find I'm not hurried."
 
 He had me step off and on a third time, and stand while he counted a hundred aloud, in the voice of a man reading a list of fruit.
 
 "The Book says weighed, Henrik," said Lowell, from the dais.
 
-"It does not say how often, Idris."
+"It doesn't say how often, Idris."
 
-"It does not. I have been meaning to amend it."
+"It doesn't. I've been meaning to amend it."
 
 The arm lay level through all of it. Linnea hadn't moved. I could hear her not moving, which is a sound.
 
 At last Ferrow stopped counting and looked at the beam for a long while, and not at me, as a man looks at a lock that has opened for a key he didn't cut.
 
-"Weighed true," he said, "and I am bound to say so."
+"Weighed true," he said, "and I'm bound to say so."
 
 He wrote it. I read it upside down, as I have read since I was small. The line began with my name and the word weighed and went on in his small grey hand for exactly as long as it needed, and the word true stood in it, and the glove didn't come down over any of it. In the margin the narrow column he had ruled in the autumn was still headed with nothing. I couldn't decide whether an empty head was better than a hidden word.
 
@@ -96,7 +96,7 @@ Fitch rose off the highest step with a bun in each hand and the face of a boy wa
 
 He ate both buns at once, which is his way of weeping.
 
-"Not you, Master Pennywhistle," said Lowell, coming up the last steps behind me with his stick. "You have a wide, honest face, and Henrik reads those for his living. You will stay here and look at the east gate. Masters Thale and Drummond, my study."
+"Not you, Master Pennywhistle," said Lowell, coming up the last steps behind me with his stick. "You have a wide, honest face, and Henrik reads those for his living. You'll stay here and look at the east gate. Masters Thale and Drummond, my study."
 
 It was a narrow room at the head of the masters' stair, with one window that looked out on the east gate, a desk with a green blotter, and a single chair that Lowell didn't offer. He shut the door and stood a moment with his back to it and his hand flat on the wood, listening, as a man listens at the wall of a house where he has been a lodger a very long time. Then he laid the House Book on the blotter, opened it without looking, turned it around, and slid it across the desk to me with two fingers, the way one slides a cup to a guest who isn't supposed to be there.
 
@@ -104,11 +104,11 @@ It was a narrow room at the head of the masters' stair, with one window that loo
 
 The upper half was as I remembered it, a single line in a firm black hand: *An auditor is House while he audits.* Below it the page went on, close and brown and small, a block of lines I had never seen, and I understood that a man's thumb is a better lock than iron, because it asks for no key.
 
-"I shall not read it to you," said Lowell. "A thing I read aloud I have said before witnesses, and there is a man in this House who counts witnesses. A thing you read, you have found." His eyes went to Linnea. "The clause, Master Thale, was written to keep you in the House. It happens that the House, while it is House, may read its own Book. I have never known the clause to do a day's work. I find I am curious what it will do with a page. Master Drummond may read it as the clause's witness. I have been a headmaster a long while, and in all that time I have been thanked by one hen. I should like to be thanked by a clause."
+"I shall not read it to you," said Lowell. "A thing I read aloud I've said before witnesses, and there's a man in this House who counts witnesses. A thing you read, you've found." His eyes went to Linnea. "The clause, Master Thale, was written to keep you in the House. It happens that the House, while it's House, may read its own Book. I've never known the clause to do a day's work. I find I'm curious what it will do with a page. Master Drummond may read it as the clause's witness. I've been a headmaster a long while, and in all that time I've been thanked by one hen. I should like to be thanked by a clause."
 
 "Thank you," I said, since he seemed to want it.
 
-"It is a start."
+"It's a start."
 
 Linnea set the ledger down at last and bent over the page with her hands behind her back, as she does with anything she thinks may bite. She reads in her date voice, flat and slow. She read the first line of the lower half aloud.
 
@@ -124,10 +124,10 @@ It wasn't a pause for breath. Linnea doesn't pause for breath; she breathes when
 
 "No?"
 
-"I do not read half a thing, Headmaster. I have three sheets that have never been in a room with this page, and I will not read it to a bare wall." Her voice was perfectly level. Her finger wasn't. "I shall read it with them pinned up beside it, or not at all. When may I?"
+"I don't read half a thing, Headmaster. I have three sheets that have never been in a room with this page, and I'll not read it to a bare wall." Her voice was perfectly level. Her finger wasn't. "I shall read it with them pinned up beside it, or not at all. When may I?"
 
 Lowell looked at her for a long moment. A thing that was nearly respect got as far as his mouth and was sent back.
 
-"The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik does not trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I am a poor shutter of books." He closed it now, though, with the flat of his hand, and I have never seen anything shut so reluctantly. "Bring your sheets, Master Drummond. Bring the boy who eats. And do not read it aloud on the stair."
+"The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik doesn't trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I'm a poor shutter of books." He closed it now, though, with the flat of his hand, and I've never seen anything shut so reluctantly. "Bring your sheets, Master Drummond. Bring the boy who eats. And don't read it aloud on the stair."
 
 Linnea took up her ledger and held it against her chest. She didn't look at me. She had stopped on the word Stone, and I didn't need her to tell me which of her three sheets it belonged to.

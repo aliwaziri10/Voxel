@@ -14,29 +14,29 @@ Nothing pressed on me at all. I only held a sack, and then I didn't.
 
 "Failed," said the Witness. She said it without cruelty, which was worse than if she had said it with. Her pen scratched once in the book.
 
-The gallery didn't make a sound. I would have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
+The gallery didn't make a sound. I'd have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
 
-Lucan Valcourt didn't say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I would swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
+Lucan Valcourt didn't say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I'd swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
 
 "Mr. Thale," said Lowell. "A word."
 
-He took me to the far end of the court, by the low wall where the bean vines hung over the drop. He walked slowly, so that I could keep up without looking as if I needed to. He had a way of doing kind things as if they were ordinary things, and I have never decided whether that was a skill or a habit.
+He took me to the far end of the court, by the low wall where the bean vines hung over the drop. He walked slowly, so that I could keep up without looking as if I needed to. He had a way of doing kind things as if they were ordinary things, and I've never decided whether that was a skill or a habit.
 
-"I am going to tell you the rule," he said, "and I am going to tell you it once, because you deserve to hear it from me and not from a notice board."
+"I'm going to tell you the rule," he said, "and I'm going to tell you it once, because you deserve to hear it from me and not from a notice board."
 
 "I know the rule."
 
-"I know you know it. Three attempts. After the third, the Winding House takes your name off its rolls, and the Delver houses will not take you, and the cage masters will not carry you below the gate. I did not make that rule, and I have argued against it more than once, and I have lost." He folded his hands. "You are finished, Mr. Thale. As a candidate. I am sorry."
+"I know you know it. Three attempts. After the third, the Winding House takes your name off its rolls, and the Delver houses won't take you, and the cage masters won't carry you below the gate. I didn't make that rule, and I've argued against it more than once, and I have lost." He folded his hands. "You're finished, Mr. Thale. As a candidate. I'm sorry."
 
 *Finished.* It's a strange word. It sounds like a door being closed by someone who is being careful with the latch.
 
-"You were the most stubborn candidate I have seen in thirty years," Lowell said. "I want you to know that I noticed. It is not a Gift, but it is not nothing. If you want a letter to the hauling guild, I will write it tonight."
+"You were the most stubborn candidate I've seen in thirty years," Lowell said. "I want you to know that I noticed. It's not a Gift, but it's not nothing. If you want a letter to the hauling guild, I'll write it tonight."
 
-I wanted to make it easier for him. I always do. It's my worst habit, worse than the stubbornness, and I have never been cured of it.
+I wanted to make it easier for him. I always do. It's my worst habit, worse than the stubbornness, and I've never been cured of it.
 
 "At least my eyebrows are still on," I said.
 
-Lowell's mouth moved a little. "They are very good eyebrows."
+Lowell's mouth moved a little. "They're very good eyebrows."
 
 Then he turned and went back to the Stone, because there were ten more names on the list, and I stood by the wall and looked at the drop for as long as I could stand it, which wasn't long.
 
@@ -54,7 +54,7 @@ I stopped. I took the thought by the scruff and set it down, the way you set dow
 
 The cage lurched, and the cage hand, who hadn't looked at me once, said "Rim," and opened the gate.
 
-The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I would have gone straight past the notice board if I hadn't seen the clerk.
+The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I'd have gone straight past the notice board if I hadn't seen the clerk.
 
 It was the same clerk, the one with the paste pot. He was standing on a box in front of the board with a brush in his hand, slapping paste over yesterday's list so that he could stick up a fresh sheet. I could see my own name going under the paste, THALE, EMRYS, and the two words after it, and the red line beneath them, one stroke, torn through the paper.
 
@@ -78,7 +78,7 @@ She was standing at the end of the yard beside her cart, where she had stood a t
 
 I walked over. I didn't know what to do with my hands, so I put them in my pockets, and then I took them out again.
 
-She didn't say "I'm sorry." She didn't say "It's all right," which it wasn't, or "There will be other chances," which there wouldn't. She didn't make a speech, and I will love her for it until the day I die. She unfolded her arms and stepped to one side of the cart, as you move over on a bench for someone, and she nodded at the second handle.
+She didn't say "I'm sorry." She didn't say "It's all right," which it wasn't, or "There will be other chances," which there wouldn't. She didn't make a speech, and I'll love her for it until the day I die. She unfolded her arms and stepped to one side of the cart, as you move over on a bench for someone, and she nodded at the second handle.
 
 It's a two-handled cart. It needs two people for a full load, and for as long as I could remember, there had been only one. I had pushed from the back sometimes. I had never had a handle of my own.
 

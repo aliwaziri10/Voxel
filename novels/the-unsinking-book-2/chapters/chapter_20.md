@@ -38,7 +38,7 @@ Ferrow had been standing at the beam with his back to me and the grey book open 
 
 I looked at the beam. Cindra had said that a beam can't smile. She was right. I could feel the man doing it at the side of my face, like a lamp.
 
-"You are pale," said Ferrow. "Have you slept? I do worry."
+"You're pale," said Ferrow. "Have you slept? I do worry."
 
 "I ate porridge," I said.
 
@@ -80,7 +80,7 @@ I stepped off. The cold didn't come back, because the room wouldn't allow it, an
 
 "Master Ferrow," said Lowell. "The Book says one weighing."
 
-"The Book says weighed, Idris. It does not say how often." Ferrow smiled at the beam. "Master Thale?"
+"The Book says weighed, Idris. It doesn't say how often." Ferrow smiled at the beam. "Master Thale?"
 
 Linnea dropped her ledger.
 
@@ -88,13 +88,13 @@ I don't know how she did it. She has told me since that the chain slipped. It wa
 
 It was the plate. It was the plain black iron under my feet that had been laid before the House was built and had borne the weight of a hundred years of people without comment, and I put everything I had that I didn't have onto it, and it was there. It was exactly there. The weight came up through my boots like water into a pail.
 
-"I am so sorry," said Linnea. "The chain."
+"I'm so sorry," said Linnea. "The chain."
 
 "Of course," said Ferrow. He said nothing else to her. He looked at her for as long as it takes to read a sentence, and then he looked back at the beam, and said in the same voice, "Master Thale. If you would."
 
 I stepped onto the plate. The arm swung. It slid, and slowed, and found the notch, and lay level on its chains as a plank lies on a floor.
 
-"True," said the storekeeper. It cracked in the middle. "It is true."
+"True," said the storekeeper. It cracked in the middle. "It's true."
 
 I looked at him. He didn't look at me. His ten fingers lay flat on the table, perfectly still, and I thought of a figure drying on a road, and couldn't tell whether he was afraid of the man in the grey coat or for me.
 

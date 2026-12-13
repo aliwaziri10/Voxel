@@ -6,7 +6,7 @@ We had dragged the door across the plate to the foot of the nearest pillar, beca
 
 It was a thin sound, like a wet finger run around the rim of a glass, and it came up through my kneecaps before it reached my ears. Sorrel went stiff beside me with her chin in the air.
 
-"That is it," she said. "That is the thing."
+"That's it," she said. "That's the thing."
 
 The note climbed. The dust on the plate began to jump. It didn't blow, for there was no wind. It hopped in small rings, the way salt does on a drum, and the rings ran together and spread out across the stone. Over our heads the pillar took up the note, and then the next pillar, and then all of them, round the whole ring, until the air was full of a ringing with no bell in it, and I could feel it in my teeth.
 
@@ -34,27 +34,27 @@ The hum went out. It didn't fade. It went out like a lamp, and the silence left 
 
 Ferrow hadn't raised his voice. In that silence it carried perfectly. He had set the chair upright with his own hands, and he wasn't sitting in it.
 
-"I wonder whether you would be so good as to come to the wall. I would rather not shout, and I would rather not be the only one standing."
+"I wonder whether you'd be so good as to come to the wall. I'd rather not shout, and I'd rather not be the only one standing."
 
 I went. I stopped a long pace short of the stile, which is as far as a man can reach with a glove. Ferrow noticed, and smiled at the distance as at a good joke.
 
-"Do you not like my hill?" I said.
+"Don't you like my hill?" I said.
 
-"I like it very well. Only, even here at the wall I can feel it start." He drew a small knife with a bone handle from inside his coat and held the blade up to the light. "I sharpened this at dawn. I am told that it will split a hair at ten paces. This morning it would hardly butter a loaf." He put it away. "I have been a man with an edge since I was a boy, Master Thale. I find that I do not care to be a man with a butter knife."
+"I like it very well. Only, even here at the wall I can feel it start." He drew a small knife with a bone handle from inside his coat and held the blade up to the light. "I sharpened this at dawn. I'm told that it'll split a hair at ten paces. This morning it would hardly butter a loaf." He put it away. "I've been a man with an edge since I was a boy, Master Thale. I find that I don't care to be a man with a butter knife."
 
-"Then do not come in."
+"Then don't come in."
 
-"I have no intention of coming in. That is why I am being so pleasant." He folded his hands. "Let us be sensible. I have three things to give you and one to ask.
+"I have no intention of coming in. That's why I'm being so pleasant." He folded his hands. "Let's be sensible. I have three things to give you and one to ask.
 
-"The first is your House. Since dawn the Office has been sorry about the barley, and I find that I can be sorrier. A cart will reach the wall within the hour. The wall will have a door in it, and the carts will come through that door every day. The children of the third rank will be sent home to their mothers, and I will see that nobody troubles the mothers."
+"The first is your House. Since dawn the Office has been sorry about the barley, and I find that I can be sorrier. A cart will reach the wall within the hour. The wall will have a door in it, and the carts will come through that door every day. The children of the third rank will be sent home to their mothers, and I'll see that nobody troubles the mothers."
 
 "You said that you knew where they lived."
 
-"I said that I knew where they lived. I did not say what I should do about it." He let that stand a moment, to see whether I liked it better. "The second is your aunt. There is a surgeon at the foot of the path, a competent woman who dislikes me. She will come over the wall alone, and mend the leg, and go away again. Miss Thale will not be moved from the hill. The third is the hut. My Wardens will leave it, and you may have wood, and blankets, and a kettle, since you were so anxious about one."
+"I said that I knew where they lived. I didn't say what I should do about it." He let that stand a moment, to see whether I liked it better. "The second is your aunt. There's a surgeon at the foot of the path, a competent woman who dislikes me. She will come over the wall alone, and mend the leg, and go away again. Miss Thale won't be moved from the hill. The third is the hut. My Wardens will leave it, and you may have wood, and blankets, and a kettle, since you were so anxious about one."
 
 "And the one you ask."
 
-"That you stay." He looked past me at the plate. "Inside that ring, where I can see you, until the fiftieth day of autumn. On that day the Speaker will receive you at the Office, as she has wished to do since the summer. It is your birthday, you know. She remembered it herself."
+"That you stay." He looked past me at the plate. "Inside that ring, where I can see you, until the fiftieth day of autumn. On that day the Speaker will receive you at the Office, as she has wished to do since the summer. It's your birthday, you know. She remembered it herself."
 
 I counted. It's a habit that I have caught from Sorrel. "That's thirty-three days."
 
@@ -62,9 +62,9 @@ I counted. It's a habit that I have caught from Sorrel. "That's thirty-three day
 
 There are words that would have sent me up like a kite anywhere else in the world. On the plate I stayed exactly where I was, with both boots on the stone, and my heels didn't even tremble. I think that's the only reason I was able to answer in a level voice.
 
-"I will want it in writing."
+"I'll want it in writing."
 
-"I had hoped that you would ask," said Ferrow, and took out his grey book and a little silver pencil.
+"I had hoped that you'd ask," said Ferrow, and took out his grey book and a little silver pencil.
 
 I thought about Linnea, who reads every page from the bottom up. She says that the line with the fewest words is the one that costs you. Ferrow wrote in a small clear hand, tore the leaf out along its fold, laid it on the top of the stile, and stepped back from it, as one steps back from a dog that one hasn't yet decided to trust. I went up and read it with my hands behind me.
 
@@ -78,51 +78,51 @@ He took the leaf back. He wrote every day.
 
 "I should have asked that myself." He wrote it, and for the first time his smile looked as though it had been put on a little late.
 
-"My belt comes up with the first cart. It has river stones in it. If I float off your hill, you will be sorry, because I will not be in your sight."
+"My belt comes up with the first cart. It has river stones in it. If I float off your hill, you'll be sorry, because I'll not be in your sight."
 
 "That has been a concern of mine for a long while."
 
 "And nobody takes Anselm Brannoch from the Winding House while this paper stands."
 
-He stopped. "The groundskeeper is not mentioned in the paper."
+He stopped. "The groundskeeper isn't mentioned in the paper."
 
-"Then it will cost you one line."
+"Then it'll cost you one line."
 
 "Master Thale, I have no intention of touching him."
 
-"Then it will cost you only one line."
+"Then it'll cost you only one line."
 
 He wrote it. He wrote it slowly, and I watched the tip of the pencil, and I thought that he hated every letter, and that this was the best thing to happen to me since the Stair.
 
 "Em."
 
-It was my aunt, loud and cracked, from the door behind me. She had sat up. Her face was the color of candle wax. "Don't sign it. You will be signing it for the soup."
+It was my aunt, loud and cracked, from the door behind me. She had sat up. Her face was the color of candle wax. "Don't sign it. You'll be signing it for the soup."
 
-"I am signing it for the soup, and for you, and for more than a hundred and forty children."
+"I'm signing it for the soup, and for you, and for more than a hundred and forty children."
 
 "Hm," said Cindra, and considered this with her whole fevered attention. "Then sign it twice." She lay down again.
 
-Ferrow wrote his name at the bottom in large, clear letters. HENRIK FERROW. "I have never in my life broken a signed word," he said. "It is the only habit I am proud of." He held out the pencil on his flat palm, as one offers a lump of sugar to a horse. I took it and wrote beneath his name, and my hand was steadier than I deserved. He held the leaf out over the stone for me to take. His glove stayed a hand's width from my wrist for as long as it took me to fold the page. It didn't move. I have thought since that he was being careful of the paper, and not of me.
+Ferrow wrote his name at the bottom in large, clear letters. HENRIK FERROW. "I've never in my life broken a signed word," he said. "It's the only habit I'm proud of." He held out the pencil on his flat palm, as one offers a lump of sugar to a horse. I took it and wrote beneath his name, and my hand was steadier than I deserved. He held the leaf out over the stone for me to take. His glove stayed a hand's width from my wrist for as long as it took me to fold the page. It didn't move. I've thought since that he was being careful of the paper, and not of me.
 
 The surgeon came up the goat path within the hour, as he had promised. She was a woman of about fifty with her sleeves rolled, a leather bag, and a face like a shut door. She climbed the stile without anybody's hand and walked past Ferrow as one walks past a post. She looked at the pillars, and the plate, and the boy and the girl and the woman on the door, and said to nobody, "Which of you is the patient?"
 
 "I'm the one lying down," said Cindra.
 
-"Good. That is usually the one." She knelt, took the poker and the bed slats off the leg, looked at what was under them, and said a word that I won't write. "Who tied this?"
+"Good. That's usually the one." She knelt, took the poker and the bed slats off the leg, looked at what was under them, and said a word that I won't write. "Who tied this?"
 
 "I did," I said.
 
 "The knots are bad."
 
-"I have been told."
+"I've been told."
 
-"This will hurt," said the surgeon, to my aunt, in the voice of a woman reading out a price. "It is going to be set, and it is going to hurt a good deal, and I want someone at your head who will not faint."
+"This will hurt," said the surgeon, to my aunt, in the voice of a woman reading out a price. "It's going to be set, and it's going to hurt a good deal, and I want someone at your head who won't faint."
 
 "I won't faint," said Cindra.
 
 "Not you. Him."
 
-"I can't faint," I said. "I would float."
+"I can't faint," I said. "I'd float."
 
 "Then float quietly."
 
@@ -142,10 +142,10 @@ I stood beside her and looked at the little door in the grey wall, and I knew wh
 
 Ferrow rose when the light began to turn yellow. He folded the grey book into his coat and had the chair lifted. He didn't leave at once. He stood with his glove on the top of the stile, which wasn't dancing now, and he spoke as a man does who is giving back change.
 
-"One thing more, which is not in the paper, because it is not a term but a courtesy. The plate keeps its own hours. If you wake in the night and hear it begin, do not walk toward it."
+"One thing more, which isn't in the paper, because it's not a term but a courtesy. The plate keeps its own hours. If you wake in the night and hear it begin, don't walk toward it."
 
 "Why?"
 
-"Because the last Delver who walked to the middle of it was carried down this hill by four men," said Ferrow, "and did not hold his Gift for a season after. He has been sweeping your yard ever since."
+"Because the last Delver who walked to the middle of it was carried down this hill by four men," said Ferrow, "and didn't hold his Gift for a season after. He has been sweeping your yard ever since."
 
 He went down the goat path with the chair borne empty behind him, very carefully, as though it were still expecting someone.

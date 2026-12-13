@@ -2,19 +2,19 @@
 
 I told Lowell, because I had promised myself that I was done with going places and telling no one.
 
-"I am an old man," he said, not looking up from the House Book. "I am asleep by the end of the lamps on the ninety-second day of spring and very hard to wake. I should be sorry to hear anything that was said to me tonight." He turned a page. "Wear the thick coat. And Emrys."
+"I'm an old man," he said, not looking up from the House Book. "I'm asleep by the end of the lamps on the ninety-second day of spring and very hard to wake. I should be sorry to hear anything that was said to me tonight." He turned a page. "Wear the thick coat. And Emrys."
 
 "Yes, headmaster?"
 
-"Stay below the chain." He did turn his head then, and the ink on his cuff caught the lamp. "It is the town's, not mine. I cannot lend you my word against it."
+"Stay below the chain." He did turn his head then, and the ink on his cuff caught the lamp. "It's the town's, not mine. I can't lend you my word against it."
 
 So at the end of the lamps we went out through the grounds by the shed gate, four of us, with one lantern.
 
 Fitch carried the lantern under his coat, with its shutter closed to a slit, so that it laid a single yellow hand's breadth on the path ahead of us and no more. Linnea rode on his back. She had said she would walk it, and had got to the first bend of the ridge road before her leg gave a small decided shudder, and Fitch had stopped without being asked and crouched. She didn't argue. She climbed on with her pole across his shoulders like a rider with a lance, and her chained book in her coat, and her mirror in her fist.
 
-"I am not carried," she said. "I am transported by a friend."
+"I'm not carried," she said. "I'm transported by a friend."
 
-"You are very light," said Fitch, politely. "It's like a cat that has read a great deal."
+"You're very light," said Fitch, politely. "It's like a cat that has read a great deal."
 
 Anselm went in front. He had put on the old brown coat that he kept at the back of the shed, and he walked without his broom, which I had never seen. His hands hung empty at his sides. He didn't speak, and nobody spoke to him, because every time anyone looked at his back it seemed to ask us not to.
 
@@ -26,11 +26,11 @@ A lantern came down the ridge road toward us, swinging, with a slow uneven step 
 
 "It is," said Anselm.
 
-"I am to count loads," said the old man. "On the road, overnight, before witnesses. It is the oldest line in the Book." He rubbed his nose. "I have counted nothing tonight. A boy is not a load. Nor is a girl on a boy. I should call that plain law." He lowered his lantern to the path and turned it so that the beam fell on his own boots and nowhere else. "I shall be at the other end of the road for the better part of the night, looking at a gutter. It is a very interesting gutter."
+"I'm to count loads," said the old man. "On the road, overnight, before witnesses. It's the oldest line in the Book." He rubbed his nose. "I've counted nothing tonight. A boy isn't a load. Nor is a girl on a boy. I should call that plain law." He lowered his lantern to the path and turned it so that the beam fell on his own boots and nowhere else. "I shall be at the other end of the road for the better part of the night, looking at a gutter. It's a very interesting gutter."
 
 "Thank you," said Linnea, from over Fitch's shoulder, with great dignity.
 
-"I did not hear that," said the old man, and went on down the path, humming, with his lantern pointed at his feet.
+"I didn't hear that," said the old man, and went on down the path, humming, with his lantern pointed at his feet.
 
 It was the ridge path, the same one. I had gone up it on the night of the storm with the wind driving the rain flat, and I had slid along it with my weight gone to nothing, and I had caught an iron post with both hands and cried. Now it was a dry path in the dark, with a long thin line of grit along the middle where boots had worn it, and I knew it so well that my feet found it without my looking. The Well lay on our left, a great black breathing absence. The air that came up out of it was warm.
 
@@ -38,11 +38,11 @@ It was the ridge path, the same one. I had gone up it on the night of the storm 
 
 "There are never birds," I said.
 
-"There is a gull on the wall of the Winding House. I have seen it twice." She sounded faintly hurt for the gull. "But it has never come out over the Well. I have kept a column. They turn back at the rim, all of them, every time, as though they had remembered a letter." She took out the pencil and wrote in the dark, by feel, with her tongue between her teeth. "I have forty-one turnings. It is the best column I have."
+"There's a gull on the wall of the Winding House. I've seen it twice." She sounded faintly hurt for the gull. "But it has never come out over the Well. I've kept a column. They turn back at the rim, all of them, every time, as though they had remembered a letter." She took out the pencil and wrote in the dark, by feel, with her tongue between her teeth. "I have forty-one turnings. It's the best column I have."
 
 "What does it mean?"
 
-"I do not know. That is why it is a column."
+"I don't know. That's why it's a column."
 
 The chain was above us before the first pillar was.
 
@@ -52,15 +52,15 @@ The first pillar stood below it, as Anselm had said, and a long way below.
 
 It rose out of the ridge like a tooth. It was a plain grey pillar of cut stone, thicker than a barrel, taller than Fitch and a half again, and it leaned. I had seen that by lightning and believed that I had been mistaken. It leaned out, away from the Well, toward the rock of the mountain, like a tired man leaning on a wall.
 
-"It is only stone," said Anselm.
+"It's only stone," said Anselm.
 
 They were the first words he had spoken since the shed. He had stopped three paces from the pillar, with his back to it, and he did not turn round.
 
-"I do not go past this," he said. His voice was level. "I told you. This is as far as I go."
+"I don't go past this," he said. His voice was level. "I told you. This is as far as I go."
 
 "I know."
 
-"Then go. I will stand here."
+"Then go. I'll stand here."
 
 He stood. He was straight, in the brown coat, with the Well breathing at his back, and I understood that he wasn't going to move, and that it didn't mean what I had thought it meant. He had been standing guard. He had been standing between the pillar and everything that was above it, and he would stand there until we were finished, and then he would walk us home.
 
@@ -70,13 +70,13 @@ I went up to the stone and put my hand on it. It was cold and a little damp, and
 
 He opened the shutter by a hair. The yellow hand went up the pillar, a long slow stroke, and the face that looked at the path came out of the dark. It was plain grey stone, cut square and weathered smooth, with a stain of damp down one edge and nothing else on it at all. I went over it with my eyes and then with my fingers, and it gave me nothing. Fitch held the light for me without being asked, as steady as a post, and Linnea, on his back, leaned out far enough to see the top and said that it was taller than a pillar had any right to be.
 
-"Perhaps it is not here," said Linnea, quietly, from Fitch's back. "Pillars have four faces."
+"Perhaps it's not here," said Linnea, quietly, from Fitch's back. "Pillars have four faces."
 
 I stood back and looked up at it as far as the lantern would go. It leaned, as I had seen by lightning, away from the Well and toward the rock, and the lean wasn't small. A man who hung a plumb line beside it would have lost the line in the stone.
 
 "Why does it lean that way?" said Fitch.
 
-"Pillars do not lean," said Linnea. "That is what pillars are for." She wrote it down, by feel, in the dark, and underlined it twice.
+"Pillars don't lean," said Linnea. "That's what pillars are for." She wrote it down, by feel, in the dark, and underlined it twice.
 
 "Mind the edge," said Anselm, without turning, which was all he said. I took the edge to mean the ledge, and set my feet with care, the nearest fixed thing first, as I had been taught.
 
@@ -100,17 +100,17 @@ The stone was pale there, in a patch the width of my two hands. The grey skin of
 
 I had come up the ridge to find a name worn nearly flat, a mark gone soft with years, and to lay my thumb in it as you lay your foot in a footprint. I had been ready for that. I had carried it in my coat all the way from the shed. I hadn't been ready for a name that was newer than the last time I had slept in my own bed, and I stood on the swept ground with my hands hanging, and my head went quite empty and clear.
 
-"It is days," said Linnea. She had gone quite still. "Two nights, or three. The chips have not blown. Look at the dust on the flakes."
+"It's days," said Linnea. She had gone quite still. "Two nights, or three. The chips haven't blown. Look at the dust on the flakes."
 
 "Who would cut a name on the wrong side?" I said.
 
 Nobody answered. Behind us, on the other side of the stone, Anselm hadn't moved, and I didn't hear him breathe.
 
-"I did not do it," he said, at last, without turning. His voice was flat and very careful. "I will say that now, so that you need not ask me. I did not."
+"I didn't do it," he said, at last, without turning. His voice was flat and very careful. "I'll say that now, so that you need not ask me. I didn't."
 
 "Who did?"
 
-"I do not know."
+"I don't know."
 
 "Then who swept the ground?"
 

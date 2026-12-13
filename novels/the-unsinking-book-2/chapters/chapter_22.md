@@ -4,11 +4,11 @@ Anselm handed me a hen's feather and told me to hold it over the Well and not be
 
 "It's a feather," I said.
 
-"It is the speckled hen's, and she has opinions. Hold it by the quill, at arm's length, past the lip." He lowered himself onto his bucket with the broom across his knees, and the bucket groaned as it always did. "Do not look at it yet."
+"It's the speckled hen's, and she has opinions. Hold it by the quill, at arm's length, past the lip." He lowered himself onto his bucket with the broom across his knees, and the bucket groaned as it always did. "Don't look at it yet."
 
 "You told me to hold it."
 
-"Hold it. Do not look. I did not say you were to do both at once."
+"Hold it. Don't look. I didn't say you were to do both at once."
 
 It was the thirty-eighth day of autumn, and the sun had only just cleared the wheel house roof. I stood in the gap in the rail with my toes over the worn stone, where I had stood every morning of the term, and for the first time since the Hall I felt the place for what it was. Two nights before, at the bottom of twenty-one steps, the cold in my wrist had stopped dead, and I had stood on an iron plate and felt nothing, and I had lain awake afterward wondering how long a thing stays gone once it has learned the way out. Now the air rolled up the shaft and over my shins, smelling of wet iron, and the cold stood up out of the bone and tugged at me like a boy at a sleeve. I was so glad of it that I was ashamed.
 
@@ -38,7 +38,7 @@ I thought about it. The feather shivered, bent over at the tip, and straightened
 
 "I shall fall in."
 
-"You are a boy on a wall holding a hen's feather. You will not fall in. Close them."
+"You're a boy on a wall holding a hen's feather. You'll not fall in. Close them."
 
 I closed them. The dark was a great relief, and then it wasn't, because the Well went on without me. The quill tugged between my finger and thumb, and eased, and tugged. For a long while it was only a nuisance. Then I understood that it kept time. The Well breathed out for as long as it takes to say the gate five times over, and then it paused, and in the pause the feather hung in my fingers like a wet leaf, and then it breathed out again, a little harder than before.
 
@@ -46,7 +46,7 @@ I closed them. The dark was a great relief, and then it wasn't, because the Well
 
 "Mm."
 
-"It is going to stop now. Now."
+"It's going to stop now. Now."
 
 The feather dropped and hung. I opened my mouth to be pleased with myself.
 
@@ -54,7 +54,7 @@ The feather dropped and hung. I opened my mouth to be pleased with myself.
 
 "Nobody said I had to be early."
 
-"I am saying it." He said it flat, as he said everything. "You are not to pick the air up, Em. If you pick it up, it is Lightness, and anyone with eyes may see it. You are only to know it before it comes, as you know your own front step in the dark. That is the whole of the lesson. There is nothing hidden in it, and nothing in it that sounds like a spell."
+"I'm saying it." He said it flat, as he said everything. "You're not to pick the air up, Em. If you pick it up, it's Lightness, and anyone with eyes may see it. You're only to know it before it comes, as you know your own front step in the dark. That's the whole of the lesson. There's nothing hidden in it, and nothing in it that sounds like a spell."
 
 I tried again. Eyes shut, feather out, my wrist sitting up and begging. I can't say how much I wanted to answer it. The wind came up and the cold leaned out to meet it, the way a plank leans to a hand, and each time I felt it lean I said the gate and put my weight on the iron post of the rail, plain and cold and fixed, and the leaning went out of me again. Over and over. Anselm said nothing. The broom handle creaked on his knees. By the sixth breath I was early by one, and by the ninth I was early by two, and by the twelfth I had stopped counting my own cleverness, which Anselm told me afterward was the only part of it that mattered.
 
@@ -62,11 +62,11 @@ A door banged across the yard.
 
 I opened my eyes without being told. The yard had started, as it does, all at once: a cart wheel, a shout from the jar man, the lamp watch's old man crossing from the lip road with his slate under his arm and his staff going tap on the cobbles. And at the wheel house arch, where they had stood every morning of the term, two men in good coats held a mug each and had nothing in the world to do. They weren't looking at me. They were looking at the sky above my head with the great care of men who are paid to look at nothing.
 
-"Do not look at them," said Anselm.
+"Don't look at them," said Anselm.
 
-"They are looking at me."
+"They're looking at me."
 
-"They are looking at their tea."
+"They're looking at their tea."
 
 I had my eyes on the beam instead, which was worse. It ran out from the foot of the rail into the grey, flat and black and no wider than two hands. At the middle of it the iron had a bright scrape the width of a heel, which the damp hadn't managed to dull, and I thought of a boy going out and stopping, and standing, and coming back, again and again in the dusk with nobody to see him. I looked away from it.
 
@@ -80,31 +80,31 @@ Anselm had got up. He did it in three parts, without hurry, and he carried the b
 
 "What are you doing?"
 
-"I am an old man in the way," said Anselm. "It is the best Gift I have left. It is on no list."
+"I'm an old man in the way," said Anselm. "It's the best Gift I've left. It's on no list."
 
 I laughed. I couldn't help it, and it came out as a squeak, and he didn't turn his head.
 
 "Did they see?"
 
-"A thumb, in a poor light, at the far end of a yard, over a mug of tea? They saw a boy stand up straight." He settled the broom. "Do it twice, and they will see a boy and an old man who thinks too much of his bucket. I can be both. I have had the practice."
+"A thumb, in a poor light, at the far end of a yard, over a mug of tea? They saw a boy stand up straight." He settled the broom. "Do it twice, and they'll see a boy and an old man who thinks too much of his bucket. I can be both. I've had the practice."
 
 The lamp watch's old man had come up the rail while we talked, and he stopped at the gap with his slate against his chest and looked us over, the way he looked over any load that stood still.
 
 "One bucket," he said. "One boy." He considered the feather. "One feather."
 
-"It is not a load," said Anselm.
+"It's not a load," said Anselm.
 
-"I have said so," said the old man, "to nobody, for most of my life," and he went on toward his bed, tapping.
+"I've said so," said the old man, "to nobody, for most of my life," and he went on toward his bed, tapping.
 
 "You aren't holding my belt," I said, when he had gone.
 
-"No. I held it the once." Anselm looked out at the Well. "A man who holds your belt teaches you to lean on it. You may lean on the post. The post has not complained."
+"No. I held it the once." Anselm looked out at the Well. "A man who holds your belt teaches you to lean on it. You may lean on the post. The post hasn't complained."
 
 So I stood. The wind came up and the feather lifted and my wrist said what it always said, and I didn't answer it. And because it was the wrong time to, I thought of a narrow column ruled down the margin of a grey page, and the word Linnea had copied over a gloved shoulder, and the numbers she had inked on the inside of her wrist that morning: thirty-three days to the beam and forty-three to the second weighing. Fear is very patient. It waits until your hands are busy with another thing. I put it on the iron post with the rest, and said the gate, and stood.
 
 "Again," said Anselm. "Not the feather. A feather has too much to say."
 
-He pulled a loose grey thread from the cuff of his sleeve, which took a while, and held it up between finger and thumb, so fine that I could see it only against the black of the wall. "Watch what a thread does. It has no opinions. That is why I use it."
+He pulled a loose grey thread from the cuff of his sleeve, which took a while, and held it up between finger and thumb, so fine that I could see it only against the black of the wall. "Watch what a thread does. It has no opinions. That's why I use it."
 
 He held it out past the lip and let go.
 
@@ -114,15 +114,15 @@ It rose. It went up in a slow curl on the breath of the Well, a hand above the r
 
 "The sun is on the east wall."
 
-"And warm things climb. The wall warms, the air along it climbs, and the breath of the Well leans after it. It is a draft in a chimney. Any boy who has sat by a hearth has felt it, and nobody has ever called it a Gift."
+"And warm things climb. The wall warms, the air along it climbs, and the breath of the Well leans after it. It's a draft in a chimney. Any boy who has sat by a hearth has felt it, and nobody has ever called it a Gift."
 
 "Is this the second thing?" I said. "Past Lightness. Does it ride the breath like that?"
 
-"I said I would not name it. I did not say I would not hear you wonder."
+"I said I'd not name it. I didn't say I'd not hear you wonder."
 
-"Then I am wondering."
+"Then I'm wondering."
 
-"Wonder quietly." But his mouth moved, a small reluctant movement, like Lowell's in the study. "You cannot ride anything yet. You can learn the breath, so that when your hand is empty you know the room it is in. That is all I have. It is more than I was given."
+"Wonder quietly." But his mouth moved, a small reluctant movement, like Lowell's in the study. "You can't ride anything yet. You can learn the breath, so that when your hand is empty you know the room it's in. That's all I have. It's more than I was given."
 
 He gave me a second thread, and a third, and I stood on the lip with my eyes shut and my face to the rising air, and said where each would go before I let it fall from my fingers. The air told me, in the end, as plainly as a palm laid on my cheek: warm on the left side of my face, where the sun lay on the wall, and cold on the right.
 
@@ -134,11 +134,11 @@ East. The thread climbed and curled and slid across to the far side and hung in 
 
 I said it to the shaft. It came out louder than I had meant, and it went away across the black blocks and the grey, and nothing answered. Anselm didn't turn his head.
 
-"The shaft will not repeat it," he said.
+"The shaft won't repeat it," he said.
 
-"I was not talking to the shaft."
+"I wasn't talking to the shaft."
 
-"I know. I was not listening either." The broom creaked. After a while he said, to the Well, quite flat, "It is the first time in a week I have heard you say a thing that was not a question or a number."
+"I know. I wasn't listening either." The broom creaked. After a while he said, to the Well, quite flat, "It's the first time in a week I've heard you say a thing that wasn't a question or a number."
 
 I didn't know what to say to that, so I held out my hand for another thread, and he gave it to me without comment, and I saw that his own hands, which had held me over this same drop by the belt not four days before, weren't quite steady. He hadn't slept either. I wondered what he had been doing in the dark, with the broom, and decided that I wouldn't ask, and that he knew I had decided it.
 
@@ -150,7 +150,7 @@ It rose. I felt the breath of the Well come up against my shins as it had all mo
 
 I felt the air on my shins. It was still coming up.
 
-"That is wrong," said Anselm.
+"That's wrong," said Anselm.
 
 "What is?"
 

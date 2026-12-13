@@ -1,24 +1,24 @@
 # Chapter 14: Three and One
 
-The pipe knocked three times, stopped, and knocked once, and Dross, who was sitting on the cellar stair with his ledger on his knees, said, "That is four."
+The pipe knocked three times, stopped, and knocked once, and Dross, who was sitting on the cellar stair with his ledger on his knees, said, "That's four."
 
 It was the dead of the twelfth night. I had come down because I couldn't sleep, and because the cellar was the one place in the House where the old pipe could be heard properly. It came out of the arch in the far wall, a round iron throat as wide as a barrel, ran along under the vaulting with a skin of cold sweat on it, and turned up through the floor toward the spout in the yard. The water had been thundering through it for a day and a night. Under the thunder, if I stood still, there was a smaller sound. I had stood still for a long time, with my palm flat on the iron, until Dross came down the steps in his stockings and sat.
 
-"It is not the water," he said. "The water does not pause. I have been counting the pauses since midnight."
+"It's not the water," he said. "The water doesn't pause. I've been counting the pauses since midnight."
 
 "How many?"
 
-"That was the fourth time. Three, a pause the length of a breath, and one." He turned a page. "It is very regular. I do not like regular things that I did not order."
+"That was the fourth time. Three, a pause the length of a breath, and one." He turned a page. "It's very regular. I don't like regular things that I didn't order."
 
 I didn't answer. I could feel it coming down the iron into my hand, a tiny hard tick under the great low roar, like a pebble dropped into a river and heard from the bank. Three and one. I had heard it every morning of my life. Cindra gave it on whatever stood between us, a door, a wall, the lid of the stew pot, with one knuckle, never loud, and I had never once asked myself what it meant.
 
 "Fetch Drummond," I said. "Fetch Pennywhistle and Lucan. Nobody else."
 
-"I am detained," said Dross. "I may not fetch."
+"I'm detained," said Dross. "I may not fetch."
 
 "Then count them in as they arrive."
 
-He thought about it. "That is within my duties," he said, and went up the stair as though the idea had been his own.
+He thought about it. "That's within my duties," he said, and went up the stair as though the idea had been his own.
 
 They came down in a line with a single lantern between them. Linnea had her ledger under one arm and her pole in the other hand, and her hair was flat on one side from the pillow, which I had never seen and didn't mention. Fitch had put his boots on the wrong feet and brought a ladle. Lucan came last, wrapped in the green scarf to the chin, and stood with his back against the wall like a man who expects to be asked a question.
 
@@ -36,17 +36,17 @@ We listened. The roar of the water filled the cellar to the roof. Then, out of i
 
 "Does it?"
 
-"I do not know. I am asking. The Terraces have always had a spring somewhere above them, and nobody ever told me where."
+"I don't know. I'm asking. The Terraces have always had a spring somewhere above them, and nobody ever told me where."
 
-Linnea had already opened the ledger. She didn't ask whether I was sure. She ruled a line with the edge of her pole, as fast as other people breathe. "If it is your aunt, she can only answer yes or no," she said. "So we ask only what can be answered by one knock or two. Every question goes in a column before it goes in the pipe. I will not have this done by feeling."
+Linnea had already opened the ledger. She didn't ask whether I was sure. She ruled a line with the edge of her pole, as fast as other people breathe. "If it's your aunt, she can only answer yes or no," she said. "So we ask only what can be answered by one knock or two. Every question goes in a column before it goes in the pipe. I'll not have this done by feeling."
 
-"I would like it known," said Lucan, "that I find that very restful."
+"I'd like it known," said Lucan, "that I find that very restful."
 
 I took the ladle from Fitch. The iron was so cold that it burned through my sleeve. I set the bowl of the ladle against it, and drew breath, and rapped three, and waited, and rapped one.
 
 The roar went on. I counted ten. I counted twenty. I had begun to think that I had imagined all of it, that the old pipe was only settling in its sleep, when out of the dark under the vault came the answer, three and one, so exactly as she gave it every morning that my knees went loose.
 
-"That is a reply," said Dross. He had come back down with a clerk's lamp and a dignified expression. "I am recording it as a reply. I am not recording what it means, since I do not know, and I have been careful not to learn."
+"That's a reply," said Dross. He had come back down with a clerk's lamp and a dignified expression. "I'm recording it as a reply. I'm not recording what it means, since I don't know, and I've been careful not to learn."
 
 "Question one," said Linnea. "Are you well?"
 
@@ -56,13 +56,13 @@ I knocked three, which is asking. The pipe knocked one.
 
 Three. Two.
 
-"She is not hurt," said Linnea, and wrote it, and her pen stopped for a moment before she began the next line more slowly. "Question three. Have you food?"
+"She's not hurt," said Linnea, and wrote it, and her pen stopped for a moment before she began the next line more slowly. "Question three. Have you food?"
 
 Three. The pipe answered one, and one, and one, and one, and one, a long happy rattle like a drummer who has found his rhythm and means to keep it.
 
 "That's the knock of a woman with an apple," said Fitch, with great respect. "I can hear her chewing."
 
-"You cannot hear her chewing," said Linnea.
+"You can't hear her chewing," said Linnea.
 
 "I can hear the principle."
 
@@ -84,7 +84,7 @@ I raised the ladle. I didn't get to knock. The pipe, at the place where it passe
 
 I did what I always do. I flinched, and the cold went out of me in a rush, and my boots left the flagstones. I went up like a cork, with the water running down my neck and the ladle in my fist, and I had gone the height of a man's knee before the iron foot of Linnea's pole came round my belt and jerked me down again.
 
-"That is a leak," said Dross. "I should like to say that I saw it first."
+"That's a leak," said Dross. "I should like to say that I saw it first."
 
 "Lucan," said Linnea.
 
@@ -104,7 +104,7 @@ Three. The pipe said two.
 
 "Six what?" said Fitch.
 
-"The sixth time she has told me no. I counted. There were five at the top of the coal cellar stair." My voice came out odd. "She is a very consistent woman."
+"The sixth time she has told me no. I counted. There were five at the top of the coal cellar stair." My voice came out odd. "She's a very consistent woman."
 
 "I have written it down as consistent," said Linnea.
 
@@ -114,13 +114,13 @@ I didn't put it in the column. I put the ladle against the iron and knocked, thr
 
 The roar went on. I waited so long that I felt the cold begin to climb my legs, and I held on to the pipe with the other hand, and I thought of barley at three coppers the sack. Then, so softly that I had to put my ear to the iron, came a single knock. It wasn't struck. It was laid, the way a hand is laid flat on a door.
 
-"That is a yes to a question that you did not ask," said Linnea.
+"That's a yes to a question that you didn't ask," said Linnea.
 
 "I know."
 
 She wasn't writing. I saw that her pen was lifted off the page and that she was looking at the lantern, and I understood that it was the first thing that had happened in that House all week that she hadn't recorded. Fitch blew his nose with a sound like a trumpet. Lucan inspected the arch of the vault with the closest attention.
 
-"That is enough," said a rough voice from the stair.
+"That's enough," said a rough voice from the stair.
 
 Anselm stood at the top with the broom on his shoulder and the yard dark behind him. He came down slowly, one hand on the wall. He hadn't looked at the pipe, and then he did, as a man looks at a dog he has known for years that has done a new and surprising thing.
 
@@ -130,7 +130,7 @@ Anselm stood at the top with the broom on his shoulder and the yard dark behind 
 
 "I know where it goes." He put his scarred hand flat on the iron, beside mine. "It runs up from the Hall tank, a mile and a half of it under the hill, to the spring-house below the shoulder of the Crown. The spring-house is ten paces from the hut door. The Hall built its tank across the line a long time after, and the north valve shut the old pipe off. Open it, and the spring has a straight way down to us." He lifted the hand. "A pipe is a long ear, lad. It carries what is said into it to the one who is listening at the far end. It carries it to everyone who is listening in between."
 
-"There is nobody in between," said Linnea. "There is a tank and a valve."
+"There's nobody in between," said Linnea. "There's a tank and a valve."
 
 "There's the pipe-man," said Lucan.
 
@@ -142,17 +142,17 @@ We looked at him. He had gone the color of candle wax. "Every cistern has one. A
 
 I had my hand on the iron. I felt it before I heard it. It wasn't Cindra's knock. It came from the other end of the pipe, the end that ran away into the wall toward the Terraces, and it was nearer, and harder, and cleaner than anything that had come to us from the hill. It was three, and a breath, and one.
 
-It was a copy. It was a perfect copy. It had the same gap, and the same weight, and the same little lift at the end, like a man who has learned a signature and means you to see that he has. I have thought about that knock a great many times since. It was the knock of a person tapping a glass before a toast.
+It was a copy. It was a perfect copy. It had the same gap, and the same weight, and the same little lift at the end, like a man who has learned a signature and means you to see that he has. I've thought about that knock a great many times since. It was the knock of a person tapping a glass before a toast.
 
 Then one more. A single, polite, well-bred knock. Yes.
 
 It was the answer I hadn't asked for, played back to me.
 
-"They have heard every word," said Linnea. Her face didn't change, but her hand on the ledger went white at the knuckles. "Every question. Every no. They have heard that she is alone, and that she has food, and that she will not come down." She shut her eyes for one breath. "I wrote down the risk. I wrote it on the first page. I chose it anyway, and it is mine, and I will put it under COSTS."
+"They've heard every word," said Linnea. Her face didn't change, but her hand on the ledger went white at the knuckles. "Every question. Every no. They've heard that she's alone, and that she has food, and that she won't come down." She shut her eyes for one breath. "I wrote down the risk. I wrote it on the first page. I chose it anyway, and it's mine, and I'll put it under COSTS."
 
 "I told you," said Anselm, not unkindly.
 
-"You did, and you were right, and I am not going to say it twice," said Linnea.
+"You did, and you were right, and I'm not going to say it twice," said Linnea.
 
 The pipe knocked again. Four.
 
@@ -164,4 +164,4 @@ Above us, through the floor, out in the yard, the spout coughed. It coughed agai
 
 Nobody moved. Fitch stood with the ladle held up as if he were about to bless somebody. Dross had lowered his lamp to the flags.
 
-"That is the end of the water," said Dross at last, in a small voice, and for the first time since I had known him, he didn't say it as if it were a count.
+"That's the end of the water," said Dross at last, in a small voice, and for the first time since I had known him, he didn't say it as if it were a count.

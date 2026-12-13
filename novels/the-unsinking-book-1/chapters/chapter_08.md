@@ -10,11 +10,11 @@ The weigh-house was a long low shed of black stone with a pair of wide doors at 
 
 "That door is open," I said.
 
-"It is always open."
+"It's always open."
 
 "It's open onto a drop."
 
-"I'm aware of the drop. I've lived beside it for fifteen years." She set the ledger on a barrel and uncapped her ink. "Boots off. Belt on. Stand in the middle and do not lean on anything."
+"I'm aware of the drop. I've lived beside it for fifteen years." She set the ledger on a barrel and uncapped her ink. "Boots off. Belt on. Stand in the middle and don't lean on anything."
 
 Fitch sat on an upturned crate by the wall with a second ledger on his knees. He had been given the job of holding it, which was Linnea's way of keeping his hands busy. He had also been sworn to silence on the subject of everything he was about to see, and he had practiced a secret face for the occasion, which involved shutting one eye and pressing his lips together until they went white. It looked like a man trying to hold in a sneeze.
 
@@ -26,11 +26,11 @@ Fitch sat on an upturned crate by the wall with a second ledger on his knees. He
 
 She had been at it since dawn. She had weighed me before the first cage, with the belt and without it, and again at noon, and again an hour ago, writing each number in a column in her small square hand. I had been weighed more times that day than a prize sheep. The numbers hadn't moved. I weighed what a boy of my size weighs, and the stones weighed what eight river stones weigh, and when I stepped off and on again the brass bead slid to the same notch and sat there, polite as a cat.
 
-"Eleven readings," said Linnea. "Same weight, within a hair. So the scale is not wrong, and you are not lighter at night, and it is not hunger, because I fed you three buns. Whatever it is, it does not happen on a schedule."
+"Eleven readings," said Linnea. "Same weight, within a hair. So the scale isn't wrong, and you're not lighter at night, and it's not hunger, because I fed you three buns. Whatever it is, it doesn't happen on a schedule."
 
 "Maybe it's finished."
 
-"It is not finished. Try to make it happen."
+"It's not finished. Try to make it happen."
 
 "I can't make it happen."
 
@@ -104,11 +104,11 @@ He had crossed the shed in two strides, with his ledger left behind him on the c
 
 And Linnea, who had every right in the world to be frightened, wasn't. She stood three paces away with her ledger open on one arm and her pencil going. She was looking at the beam. She was writing.
 
-"Keep still," she said. "Both of you. Do not move. The bead is on the stop." Her voice shook only a little. "You weigh exactly your belt, Em. Not a hair over. I can read it off the notch. Hold on."
+"Keep still," she said. "Both of you. Don't move. The bead is on the stop." Her voice shook only a little. "You weigh exactly your belt, Em. Not a hair over. I can read it off the notch. Hold on."
 
 "Are you serious?"
 
-"I am always serious. Count for me."
+"I'm always serious. Count for me."
 
 I counted. It was the longest ten breaths of my life. The draught pushed and Fitch pulled and the post creaked, and I could feel the old weight begin to come back the way blood comes back into a numb foot, from the toes upward, with a great deal of complaint. First my boots pressed into the planks. Then my knees. Then the rest of me, all at once, in a heap with Fitch on top of it.
 
@@ -116,7 +116,7 @@ The bead slid back up the beam to its old notch and stopped.
 
 Nobody moved for a while. The warm wind went on blowing through the shed. In the corner, the pigeon had returned to the rafters and sat looking down at the three of us with deep contempt.
 
-"Well," said Linnea. She shut the ledger. Her pencil, I noticed, had left a long smear across the page. "That is entry six."
+"Well," said Linnea. She shut the ledger. Her pencil, I noticed, had left a long smear across the page. "That's entry six."
 
 "I want it noted," I said, from underneath Fitch, "that it was the draught."
 
@@ -124,7 +124,7 @@ Nobody moved for a while. The warm wind went on blowing through the shed. In the
 
 "It was a sneeze in a draught."
 
-"It was a sneeze," said Linnea, "and it is going in the book, and you are never to be allowed a handkerchief again."
+"It was a sneeze," said Linnea, "and it's going in the book, and you're never to be allowed a handkerchief again."
 
 Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I hadn't seen on him in fifteen years. He wasn't laughing. His face was trying hard to do four things at once.
 
@@ -144,7 +144,7 @@ Fitch finally let go of me. He sat up on the planks with his hair on end and his
 
 Linnea sat down beside us on the oak, cross-legged, with the ledger on her knee, and the three of us looked at one another across the planks, and I understood that we had just become a thing. It wasn't a club. We had no name. It was only that there were now three people in Highmarch who knew, and each of them was sitting very close to the other two.
 
-"Rules," said Linnea. "Who is told. Anselm already knows. That is one."
+"Rules," said Linnea. "Who is told. Anselm already knows. That's one."
 
 "Lowell?"
 
@@ -172,7 +172,7 @@ It was a bundle, long as a barrel, wrapped in dark canvas and lashed with rope, 
 
 They came to the door. They looked. It was the first time I had ever seen Fitch go quiet without being asked.
 
-"That is not a cage load," said Linnea, very softly.
+"That's not a cage load," said Linnea, very softly.
 
 The rope came up empty. The two men coiled it, and one of them looked back along the rail, toward the gate and the weigh-house and the three small shapes in the doorway, and I felt his eyes go over us as if they were checking whether we were a post.
 

@@ -4,9 +4,9 @@
 
 I took it anyway. I took three, as far as the stile, and there I stood with my hands on the top stone and the lantern beside me. The man who tended it didn't look up. He had a stool and a blanket and nothing to do but see whether I came over.
 
-If I came over, the paper was done. No Warden crosses the stile would be done with it, and nobody takes Anselm Brannoch from the Winding House, and my aunt would be lying on her door with a chair waiting for her. If I didn't come over, I would stand on a hill and watch.
+If I came over, the paper was done. No Warden crosses the stile would be done with it, and nobody takes Anselm Brannoch from the Winding House, and my aunt would be lying on her door with a chair waiting for her. If I didn't come over, I'd stand on a hill and watch.
 
-"Think," said Linnea, at my shoulder. "You are very bad at it when you are upright. What can you do down there?"
+"Think," said Linnea, at my shoulder. "You're very bad at it when you're upright. What can you do down there?"
 
 "Stop them."
 
@@ -24,15 +24,15 @@ At first there was nothing but lamps. They moved about the yard without any sens
 
 "Tell us," I said to Sorrel.
 
-She shut her eyes. She turned her head a little, this way and that, as she does for weather. "A woman is shouting at another woman," said Sorrel. "She says, he is my sister's child. The other says, then feed him." She listened. "Somebody has thrown a pot."
+She shut her eyes. She turned her head a little, this way and that, as she does for weather. "A woman is shouting at another woman," said Sorrel. "She says, he's my sister's child. The other says, then feed him." She listened. "Somebody has thrown a pot."
 
-"An empty one," said Fitch miserably. "It will be an empty one."
+"An empty one," said Fitch miserably. "It'll be an empty one."
 
 "A man is citing an article."
 
 "Which?"
 
-"He has not got to the number. Somebody has taken his chair."
+"He hasn't got to the number. Somebody has taken his chair."
 
 It would have been funny. It was funny, and I heard myself make the noise of laughing, and it hurt the whole way up. These were people who had shared one ladle. I had seen the kitchen women give their own bread to the third rank and call them limpets and wipe their noses. It had taken Ferrow one empty day.
 
@@ -40,7 +40,7 @@ It would have been funny. It was funny, and I heard myself make the noise of lau
 
 "You have none."
 
-"No," said Fitch. He thought it through, and it was a painful thing to watch him do. "And if I go, who turns her?" He didn't look at Cindra. "She has to be turned, the surgeon said, or she gets sores, and she won't let the rest of you, because you are bad at it."
+"No," said Fitch. He thought it through, and it was a painful thing to watch him do. "And if I go, who turns her?" He didn't look at Cindra. "She has to be turned, the surgeon said, or she gets sores, and she won't let the rest of you, because you're bad at it."
 
 "I won't let him either," said my aunt.
 
@@ -52,11 +52,11 @@ The House gate is old. It had held a Slate wall against its face for more than a
 
 "The wall has moved back," said Lucan.
 
-I hadn't heard him come. He was scratched from the thorn and grey with stone dust, and he stood holding his side. "I could not get in. I got as far as the Terrace steps. They drew the wall back a pace from the gate at dusk, as a favor, so that the House could open it. And it has opened."
+I hadn't heard him come. He was scratched from the thorn and grey with stone dust, and he stood holding his side. "I couldn't get in. I got as far as the Terrace steps. They drew the wall back a pace from the gate at dusk, as a favor, so that the House could open it. And it has opened."
 
 "Did you see the carts?"
 
-"Loaded. Under covers. A Warden sitting on each." He breathed. "They are not going to drive them in. They are going to let people walk out to them, and take their names as they come." He was quiet for a moment. "I saw the list. A woman was holding it under a lamp, and I lay on the step above her. It is ruled in two columns, the child and then the street. The sevens have a bar through them and every line ends with a full stop."
+"Loaded. Under covers. A Warden sitting on each." He breathed. "They're not going to drive them in. They're going to let people walk out to them, and take their names as they come." He was quiet for a moment. "I saw the list. A woman was holding it under a lamp, and I lay on the step above her. It's ruled in two columns, the child and then the street. The sevens have a bar through them and every line ends with a full stop."
 
 "A full stop after a street?" said Linnea.
 
@@ -70,17 +70,17 @@ The gate swung. The bar must have fallen on the flags, for Sorrel flinched. Ligh
 
 "What is he doing?"
 
-"Counting." Her eyes opened. "He is counting very loud. He is standing on a barrel, I think. He is doing it so loud that his voice cracks." She looked at me. "Why is he doing it so loud?"
+"Counting." Her eyes opened. "He's counting very loud. He's standing on a barrel, I think. He's doing it so loud that his voice cracks." She looked at me. "Why is he doing it so loud?"
 
-"So that we will have it," said Linnea. Her voice wasn't steady. She dropped to her knees, pulled the ledger round, and licked the pencil. "Give it to me. Every number. Do not tidy it."
+"So that we'll have it," said Linnea. Her voice wasn't steady. She dropped to her knees, pulled the ledger round, and licked the pencil. "Give it to me. Every number. Don't tidy it."
 
-So we stood on the ridge while Sorrel said them after him, one by one, in her flat voice. Twenty. Twenty-one. Two persons together, one carried. Forty. She didn't give barley between. There was nothing to put between. At sixty she said, "A man with a goose," and then, "They are taking the goose's book," and then, "They have not taken it. He is sitting on it." That would be Vey. At ninety Fitch turned his back and stood with his great shoulders heaving, and the girl with the plait began to mouth the numbers with Sorrel, to be of use.
+So we stood on the ridge while Sorrel said them after him, one by one, in her flat voice. Twenty. Twenty-one. Two persons together, one carried. Forty. She didn't give barley between. There was nothing to put between. At sixty she said, "A man with a goose," and then, "They're taking the goose's book," and then, "They've not taken it. He's sitting on it." That would be Vey. At ninety Fitch turned his back and stood with his great shoulders heaving, and the girl with the plait began to mouth the numbers with Sorrel, to be of use.
 
 Dross stopped at a hundred and thirty-eight.
 
 We waited. The wind came and went.
 
-"There are six who have not come out," said Linnea, doing the sum. "Seven. Eight, with that one." She pointed at the child beside her without looking. "The rest are in the carts."
+"There are six who haven't come out," said Linnea, doing the sum. "Seven. Eight, with that one." She pointed at the child beside her without looking. "The rest are in the carts."
 
 The carts didn't turn down the hill toward home. I watched the lamps on them. They turned up the Upper Street, through door after door in wall after wall, every door open, one behind another all the way to the Hall of the Terraces. The Office was able.
 
@@ -88,7 +88,7 @@ Then the House lamp went out. Somebody had always tended the one over the gate. 
 
 I sat down on the ground. I don't remember deciding to. All of it had been for me. Lowell had walked into the Office in another man's coat. Linnea had taken the skin off her hands. A hundred and three people had voted to keep me, not knowing what I would cost, and I hadn't been there when the bill came in. I had been up on a hill with a signed piece of paper.
 
-"Master Thale." Ferrow was at the stile. He hadn't climbed in a hurry. "I am told that the House is closed for want of residents. I could not let them go hungry. You will agree that I have supplied them." He waited. "There seems little to stay up here for. You may come to your birthday whenever you like."
+"Master Thale." Ferrow was at the stile. He hadn't climbed in a hurry. "I'm told that the House is closed for want of residents. I couldn't let them go hungry. You'll agree that I've supplied them." He waited. "There seems little to stay up here for. You may come to your birthday whenever you like."
 
 I didn't get up. I hadn't got an answer in me anywhere. I looked at him, and looked at the ground, and he studied me with great care, and I think that he was satisfied, for he didn't trouble to say another thing. He went back to his stool.
 
@@ -102,33 +102,33 @@ I held it before I understood. He let himself down on his knees in front of me, 
 
 I pushed up my sleeve. It had been on my arm so long that it had left its own pattern in the skin. He didn't take it off. He turned my arm toward the fire and set his great blunt thumb on the first knot.
 
-"You have worn it for a keepsake," said Anselm. "It is a page. A single knot is ten fathoms. A doubled knot is a hundred. Where she has tied in a bit of the red thread, she went back and measured again." His thumb walked up my arm. "Feel it. Do not look. She read it in the dark."
+"You have worn it for a keepsake," said Anselm. "It's a page. A single knot is ten fathoms. A doubled knot is a hundred. Where she has tied in a bit of the red thread, she went back and measured again." His thumb walked up my arm. "Feel it. Don't look. She read it in the dark."
 
 I shut my eyes. Under my finger there was a knot, and a knot, and a fat one, and then a place where the hemp had been worried soft, as though a person had stood a long while with it between her fingers.
 
 "What is that?"
 
-"That is where she was thinking." He drew my sleeve down and buttoned the cuff. "You will learn the rest by yourself. Cindra has the market sums. It is the same hand."
+"That's where she was thinking." He drew my sleeve down and buttoned the cuff. "You'll learn the rest by yourself. Cindra has the market sums. It's the same hand."
 
 When I looked up he was already past me with his brown coat buttoned to the neck.
 
-"No," I said. "Anselm. No. He is between. You are between, the whole way down."
+"No," I said. "Anselm. No. He's between. You're between, the whole way down."
 
 "I know where I am."
 
-"You will not reach the gate."
+"You'll not reach the gate."
 
-"There is nobody left at the gate, lad." He stopped, a pace short of the wall. "He has a hundred and thirty-eight people in the Hall, and they are there for want of you, and he cannot have you till your birthday unless you break your word. So he will begin on them. Unless there is a thing that he wants more for a few days." He touched his own chest. "Eleven years of cupboard. They cannot find the end of my line."
+"There's nobody left at the gate, lad." He stopped, a pace short of the wall. "He has a hundred and thirty-eight people in the Hall, and they're there for want of you, and he can't have you till your birthday unless you break your word. So he will begin on them. Unless there's a thing that he wants more for a few days." He touched his own chest. "Eleven years of cupboard. They can't find the end of my line."
 
-"You will tell him."
+"You'll tell him."
 
-"I have shown that I am very good at not telling." His mouth went crooked. "It is my one Gift that the plate did not take."
+"I have shown that I'm very good at not telling." His mouth went crooked. "It's my one Gift that the plate didn't take."
 
 I scrambled up and caught his coat. I had no cold in my hands and no weight worth the name, and he was a large old man who had hauled stone, and I hung on him like a child. I said things. I said that I was still angry, that he wasn't allowed to go while I was angry, that he had to stay and be shouted at, that he owed me years of it. I said that he had taught me to fall and hadn't taught me anything about this.
 
 He let me get to the end. Then he took my wrists, one at a time, and removed them.
 
-"I let one walk out of my door because she asked me to," said Anselm. "I am not asking you. I am telling you that I am going, so that you will not have to wonder whether I wanted to." He looked at me very hard. "I do not want to. Put that in your head and leave it there. *I do not want to.*"
+"I let one walk out of my door because she asked me to," said Anselm. "I'm not asking you. I'm telling you that I'm going, so that you'll not have to wonder whether I wanted to." He looked at me very hard. "I don't want to. Put that in your head and leave it there. *I do not want to.*"
 
 Cindra had raised herself on one elbow. For once she had nothing sharp ready. "Your coat is done up wrong," she said at last, and her voice went to pieces on the end of it.
 
@@ -138,7 +138,7 @@ The man with the lantern stood up so fast that his stool fell. Anselm walked by 
 
 I stood holding the hat. It smelled of the yard.
 
-Nobody came near me. Linnea started to, and stopped. Fitch had the poker again and didn't seem to know it. After a long while I walked out onto the plate and lay down on my back by the iron ring, where it could have me if it wanted me, and I didn't care. I wanted it to sing. I would have walked to the middle gladly and laid my cheek on the iron and counted until there was nothing but the count.
+Nobody came near me. Linnea started to, and stopped. Fitch had the poker again and didn't seem to know it. After a long while I walked out onto the plate and lay down on my back by the iron ring, where it could have me if it wanted me, and I didn't care. I wanted it to sing. I'd have walked to the middle gladly and laid my cheek on the iron and counted until there was nothing but the count.
 
 It didn't sing. It lay under me, cold and flat, and gave me nothing at all. Even the hill didn't want me that night.
 

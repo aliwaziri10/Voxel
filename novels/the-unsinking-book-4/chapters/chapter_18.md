@@ -6,7 +6,7 @@ The first thing to go was the lamp flame, which stood up straight and thin as a 
 
 They came off the floor in the dark, a hundred and three people in their stockings, and there was none of the noise that there should have been, because nothing fell as fast as it ought. A blanket stayed in the air where a clerk had thrown it. A child sneezed and drifted backward off her own bed with a look of great interest. My boots had already left the boards.
 
-"Rope," said Linnea. She held up her wrapped hands and looked at them with cold dislike. "Pennywhistle. I cannot tie."
+"Rope," said Linnea. She held up her wrapped hands and looked at them with cold dislike. "Pennywhistle. I can't tie."
 
 Fitch tied me. He put the loop round my waist and the other end round the neck of the pump in the yard, and hauled on it twice, and patted the pump. Then he ran for his place, and ran wasn't the word. He went in long, slow bounds with his knees coming up to his chin.
 
@@ -16,7 +16,7 @@ There was a great moon, and every roof in Highmarch lay under it like wet slate.
 
 That was the thing we hadn't thought of. We had practiced pushing for half a night with our own weight under us, and now we had none. The front row laid their palms on the inside of the wall, where the gate had been propped open to bare the Slate, and leaned, and every one of them went gently backward off his feet like a swimmer pushing from a bank.
 
-"Braced," I shouted. "You must be braced! Linnea, they are floating off it!"
+"Braced," I shouted. "You must be braced! Linnea, they're floating off it!"
 
 I saw her face turn up, small and white. I saw her look at the yard, at the trough, at the steps of the House, at the long stone sill under the kitchen windows. It took her perhaps the space of two breaths.
 
@@ -30,7 +30,7 @@ A hundred pairs of legs straightened.
 
 The wall went as dough goes. I saw it from above, the whole long bar of it, and at the end by the lamp arch it bellied outward a hand, and a second hand, and then the end came free of the arch with a wet, sucking noise and began to move.
 
-"It is going!" I called. "The end is going! Again!"
+"It's going!" I called. "The end is going! Again!"
 
 "Again," said Linnea, and they drew up their knees and walked their shoulders forward along the cobbles, all together, and straightened.
 
@@ -40,7 +40,7 @@ All but one.
 
 At the foot of the lamp post, at the very end that had to travel farthest, a boy knelt with both palms buried to the wrists and his head down, and he was pushing. He was pushing with everything he had. He was the boy who told. The end of the wall came out a pace into the Upper Street and met him, and shuddered, and stopped.
 
-"One of them is holding it," I shouted. "By the lamp. He is pushing back."
+"One of them is holding it," I shouted. "By the lamp. He's pushing back."
 
 "Can you reach him?"
 
@@ -48,11 +48,11 @@ I couldn't. I hung forty paces over him on the end of a rope, and if I had had h
 
 Dross got down on the far side. He drifted rather than dropped. He arranged his coat, opened his ledger, and walked up behind the boy at the lamp post in the manner of a man who has walked up behind a great many junior Wardens.
 
-"That is time," said Dross. "Third rank, lamp post, that is the end of your shift."
+"That's time," said Dross. "Third rank, lamp post, that's the end of your shift."
 
-The boy didn't look round. "It is not dawn."
+The boy didn't look round. "It's not dawn."
 
-"I did not say dawn. I said the end of your shift. I count the shifts." Dross turned a page with a crisp snap, and the page stayed standing up in the air. He flattened it with dignity. "That is eight hundred counts. That is the whole of it. A Warden who pushes past his count is pushing without authority, and I shall be obliged to take your name, and your father will be told that you cannot keep to a number."
+"I didn't say dawn. I said the end of your shift. I count the shifts." Dross turned a page with a crisp snap, and the page stayed standing up in the air. He flattened it with dignity. "That's eight hundred counts. That's the whole of it. A Warden who pushes past his count is pushing without authority, and I shall be obliged to take your name, and your father will be told that you can't keep to a number."
 
 I don't know what the boy's father was like. I know what the boy did. He took his hands out of the wall so fast that the stone smacked.
 
@@ -64,7 +64,7 @@ He was walking down the middle of the road.
 
 He didn't bound, as Fitch had bounded. He didn't drift. He came down through one lowered door and then the next at exactly the pace at which he had crossed our long room, with his gloves on and his book under his arm, and where he set his feet the flags stayed flags. Every Warden at every crossing sat asleep with his chin on his chest. A flag hung dead above him. Whatever Flint does at the seventh rank, it didn't let the Well take the weight out of Henrik Ferrow.
 
-"Ferrow," I said. My voice would hardly come. "He is on the road. He is three walls up."
+"Ferrow," I said. My voice would hardly come. "He's on the road. He's three walls up."
 
 "How long?"
 
@@ -100,9 +100,9 @@ They stayed where they were. They had been told so often what would happen if th
 
 Fitch got up first. He had lost a stocking and most of the back of his shirt. He didn't say anything wise to them. He went to the kettle, which had come to rest against the gatepost, looked into it, and turned round with an expression of real tragedy.
 
-"It is empty," he said. "I have invited forty people, and it is empty."
+"It's empty," he said. "I've invited forty people, and it's empty."
 
-"You did not invite them," said Linnea, from the ground. "You pushed a wall off them."
+"You didn't invite them," said Linnea, from the ground. "You pushed a wall off them."
 
 "Where I come from that is an invitation."
 
@@ -110,13 +110,13 @@ The girl with the plait came as far as the line where the gate would close, and 
 
 "Is it here?" she said. "The fever?"
 
-"There is no fever."
+"There's no fever."
 
 "You said that through the wall. A person can say anything through a wall."
 
 Lucan was sitting on the bottom step with his head between his knees. He raised it. He unwound the green scarf, came to the gate, and stood on his own side of the line, so near to her that they were breathing the same air, and he breathed it on purpose, in and out, where she could see.
 
-"I am a Valcourt," he said. "My father sent you. Do you think he would have left me in a house with a fever in it?" He stopped. I watched him hear what he had said. "He would not have meant to," he finished, more quietly.
+"I'm a Valcourt," he said. "My father sent you. Do you think he would have left me in a house with a fever in it?" He stopped. I watched him hear what he had said. "He wouldn't have meant to," he finished, more quietly.
 
 She considered him for a long time. Then she stepped over the line.
 
@@ -126,13 +126,13 @@ The small boy with no front teeth came after her, and then they all came, not fa
 
 Dross opened the ledger. He looked at the page, and at the boy's hands, which were bleeding a little at the nails.
 
-"I appear to have written nothing," said Dross. "It is very irregular. Go and wash."
+"I appear to have written nothing," said Dross. "It's very irregular. Go and wash."
 
 Linnea hadn't tried to get up. Her bandages had come off in the push, and she lay with her raw palms turned upward on her chest and counted the children in under her breath as they passed her head. At forty she stopped. She counted our own people after them, row by row, out of the list in Vey's ledger, which Vey held over her face. She went through the list once, and then she made him go back to the top.
 
 "One hundred and four," she said. "There should be five, with the Warden."
 
-"He is there, peeling," said Vey.
+"He's there, peeling," said Vey.
 
 "Then where is the Headmaster?"
 

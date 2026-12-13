@@ -10,7 +10,7 @@ Some of them were doing more than stretching. A Clay Delver by the water trough 
 
 I took the sack. The weight went through my arms and into my knees and kept going. It wasn't half of anything. If it was half a proving sack, then the Winding House had been lying to candidates for years.
 
-I had hauled the dawn route with Cindra, as arranged, and come in at sunup with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They will watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
+I had hauled the dawn route with Cindra, as arranged, and come in at sunup with lamp oil on my cuffs. That was the bargain. Mornings on the cart, afternoons in the yard, and not one hour of either to be late for. At the gate that morning she had pushed a heel of bread into my hand and said, "They'll watch you. Let them. You do the work and keep your mouth shut, and when they've seen you carry something heavy twice, they'll stop looking." She had said it to the cart, not to me. It was the longest speech she had made since my father's funeral, or so Linnea's mother claimed.
 
 When I came through the yard arch, a thirteen-year-old with a sunburned nose nudged the boy beside him and whispered, quite audibly, "That's him. Three times." The other boy whispered back, "Does he know?" and I thought, it's hard to know how to answer that.
 
@@ -38,7 +38,7 @@ Then he did look up. "Oh," he said. "Sorry, Em. Reflex."
 
 The yard laughed. It wasn't a cruel sound, which made it much worse. It was the easy laugh of people watching a thing go wrong in a way they could never do themselves, and it started in the Delvers and ran across the candidates and out to the grey tunics.
 
-Lucan didn't laugh. He waited until it had died, and then he spoke, quietly, in the voice you use for a line you have been saving.
+Lucan didn't laugh. He waited until it had died, and then he spoke, quietly, in the voice you use for a line you've been saving.
 
 "An audit means you stand in the room, Thale. It doesn't mean you move the furniture."
 
@@ -102,7 +102,7 @@ Linnea had come back out. She hadn't been called, and she hadn't gone in. She wa
 
 "You'll miss the hall."
 
-"I know the hall. I've sat in it two years." She didn't look up. "Fitch is telling them you were ill. He is telling them very badly. He said you had a swollen elbow, and then he said it was the other elbow."
+"I know the hall. I've sat in it two years." She didn't look up. "Fitch is telling them you were ill. He's telling them very badly. He said you had a swollen elbow, and then he said it was the other elbow."
 
 I laughed. It surprised me. It came out of my chest like a hiccup, and I put a sack down and sat on it and laughed until my ribs, which hadn't forgiven the post, told me to stop. Linnea went on writing. The corner of her mouth was doing something she would have denied in court.
 
@@ -116,7 +116,7 @@ There was a broom leaning on the rain barrels by the gutter, and I should have n
 
 He didn't praise me. He didn't look at the stacks. He looked at my hands, which were shaking, and at my boots, and at the little crooked nick in the cobbles where I had stepped on the wet patch, and he nodded once.
 
-"Grounds shed," he said. "Before light. Bring boots you do not love."
+"Grounds shed," he said. "Before light. Bring boots you don't love."
 
 "Why?"
 

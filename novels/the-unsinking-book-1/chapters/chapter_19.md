@@ -1,6 +1,6 @@
 # Chapter 19: Eve of the Stone
 
-"Hand flat," said Anselm. "Fingers close, and a Stone takes that for a grip. It does not care to be gripped."
+"Hand flat," said Anselm. "Fingers close, and a Stone takes that for a grip. It doesn't care to be gripped."
 
 I stood at the iron pump post before light with my right palm laid on the cold metal, and Anselm walked a slow ring around me carrying a bucket. There was no mat in the yard and no Fitch to fall on. Nobody stood at the ladder foot with a glass. Fitch had gone straight down to the vault two mornings running, and Linnea had stopped coming, and the yard was very large without them.
 
@@ -8,11 +8,11 @@ I stood at the iron pump post before light with my right palm laid on the cold m
 
 "A hat?"
 
-"I have watched a candidate lose his year to a hat." He tipped the bucket. A sheet of cold water slapped the cobbles at my heel. "Hand."
+"I've watched a candidate lose his year to a hat." He tipped the bucket. A sheet of cold water slapped the cobbles at my heel. "Hand."
 
-"It is on the post."
+"It's on the post."
 
-"It is on the post now. Keep it there." He went behind me, where a voice is worst. "The cage has come loose. Hand. There is a fire in the weigh-house. Hand. The Speaker is crossing the yard."
+"It's on the post now. Keep it there." He went behind me, where a voice is worst. "The cage has come loose. Hand. There's a fire in the weigh-house. Hand. The Speaker is crossing the yard."
 
 "Is she?"
 
@@ -24,9 +24,9 @@ I stood at the iron pump post before light with my right palm laid on the cold m
 
 I don't know why that one worked. My fingers lifted a hair's width off the iron before I knew it, and Anselm was at my left shoulder, not unkind.
 
-"That is the one. That is the one you will lose to."
+"That's the one. That's the one you'll lose to."
 
-"I would not."
+"I'd not."
 
 "Everyone says so." He set the bucket on the cobbles. "Hear me. Tomorrow that field will hold a Witness, a headmaster and a score of haulers, and every one of them will have a hand free. Whatever happens near you, one of them can reach it. Yours is spoken for."
 
@@ -50,11 +50,11 @@ When I stopped, she drew the pins out one at a time and pushed each into the cus
 
 "Yes."
 
-"I knew it was a lie." She bit the thread. "I did not know what it was a lie about. That is a different load, Emrys, and I have carried it since the middle of last month."
+"I knew it was a lie." She bit the thread. "I didn't know what it was a lie about. That's a different load, Emrys, and I've carried it since the middle of last month."
 
 "I should have told you."
 
-"You should." She pulled the needle through and said nothing for a stitch, and then another. "There is more. You have the face of a boy with more."
+"You should." She pulled the needle through and said nothing for a stitch, and then another. "There's more. You have the face of a boy with more."
 
 So I told her about Ferrow and the grey book, and the curl of wood he had taken, and the remark about a hauler's file being a delicate thing. She stopped sewing at that.
 
@@ -62,7 +62,7 @@ So I told her about Ferrow and the grey book, and the curl of wood he had taken,
 
 "Yes."
 
-"A man who is sure of his fish does not tell the boy about the hook." She laid the shirt flat and smoothed it, hard, as if it had been rude to her. "Good. Then he is not sure. Hold out your arm."
+"A man who is sure of his fish doesn't tell the boy about the hook." She laid the shirt flat and smoothed it, hard, as if it had been rude to her. "Good. Then he's not sure. Hold out your arm."
 
 I held it out. She measured it against the sleeve with the flat of her hand, and the hand found the cord under my cuff, rolled above the elbow where Anselm had told me to wear it.
 
@@ -70,17 +70,17 @@ I held it out. She measured it against the sleeve with the flat of her hand, and
 
 "No."
 
-"Isaura's cord." It wasn't a question. "Then I will make it a place." She turned back the cuff, cut a strip from the hem, and began to stitch a narrow loop above the elbow, so that the cord couldn't slide. "Your mother tied that to a post in this yard once, to measure how far a cart swings on a turn. She was wrong by a hand. She said so loudly for a week."
+"Isaura's cord." It wasn't a question. "Then I'll make it a place." She turned back the cuff, cut a strip from the hem, and began to stitch a narrow loop above the elbow, so that the cord couldn't slide. "Your mother tied that to a post in this yard once, to measure how far a cart swings on a turn. She was wrong by a hand. She said so loudly for a week."
 
-The shirt was the lightest linen she owned, washed thin. "A boy in a thinner shirt has less to hold up," she said. "They say the Stone presses on cloth. I have heard it both ways." The belt was the thing she was proud of. She dragged it out from under the table, my belt of river stones, and I saw that she had opened the lining and stitched a row of flat axle washers behind the stones.
+The shirt was the lightest linen she owned, washed thin. "A boy in a thinner shirt has less to hold up," she said. "They say the Stone presses on cloth. I've heard it both ways." The belt was the thing she was proud of. She dragged it out from under the table, my belt of river stones, and I saw that she had opened the lining and stitched a row of flat axle washers behind the stones.
 
 "It clinks," said Cindra. "I could hear you coming up the lane from the pump. Now it doesn't, and it weighs half as much again."
 
 "You never asked what it is for."
 
-"No." She hauled the buckle tight, one hole too far, and I breathed out harder than I had planned to. "Your mother asked me where to find flat river stones, the week before she went. I told her. I have not asked either of you what they are for, and I will not start on the eve of a Rite. If you have a thing to tell me, you will tell me when you can."
+"No." She hauled the buckle tight, one hole too far, and I breathed out harder than I had planned to. "Your mother asked me where to find flat river stones, the week before she went. I told her. I've not asked either of you what they are for, and I'll not start on the eve of a Rite. If you have a thing to tell me, you'll tell me when you can."
 
-I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's cord above my elbow, and I knew that I wanted the Band. I wanted it more than I had ever let myself say. I wanted it more than I wanted to learn why my weight left me in a wind. If the gatekeeper had offered to take every leak I would ever have and give me one plain grey cuff that nobody looked at twice, I would have taken the cuff and thanked him. I knew that about myself the way you know about a bad tooth. I thought of the porter on the paving, and the white stripe where a false cuff had sat. I wanted a real one on that wrist, and a wrist nobody counted.
+I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's cord above my elbow, and I knew that I wanted the Band. I wanted it more than I had ever let myself say. I wanted it more than I wanted to learn why my weight left me in a wind. If the gatekeeper had offered to take every leak I'd ever have and give me one plain grey cuff that nobody looked at twice, I'd have taken the cuff and thanked him. I knew that about myself the way you know about a bad tooth. I thought of the porter on the paving, and the white stripe where a false cuff had sat. I wanted a real one on that wrist, and a wrist nobody counted.
 
 "Stand straight," said Cindra. "The Stone will want to see a boy who means to be there."
 
@@ -88,11 +88,11 @@ Twice, the Stone had never noticed me. Fitch said it came down on him like a war
 
 The latch of the yard gate clicked at dusk. Fitch stood outside with his bucket in one hand and a paper packet in the other, and he wasn't whistling.
 
-"Four wheel pins," he said, and held the packet out at arm's length, as you hold out a bone to a strange dog. "You did not buy them at the market. Cindra told the baker, and the baker told me. They are the right size. I measured against the cart."
+"Four wheel pins," he said, and held the packet out at arm's length, as you hold out a bone to a strange dog. "You didn't buy them at the market. Cindra told the baker, and the baker told me. They're the right size. I measured against the cart."
 
 "Fitch."
 
-"I did not want to bring them. I brought them. That is how it goes."
+"I didn't want to bring them. I brought them. That's how it goes."
 
 I took the packet. The pins were iron, bright, and exactly right. "I'm sorry," I said. "I looked at you for a breath too long."
 
@@ -100,21 +100,21 @@ I took the packet. The pins were iron, bright, and exactly right. "I'm sorry," I
 
 "It was one."
 
-"I count slowly." His round face worked. "I am still a little hurt. I will be hurt until supper, and then I will be better, because there is going to be supper." He studied his boots. "I told him about the coat. You said to say nothing, and I told him about the coat. He gave me a bun and I forgot what a bun is for."
+"I count slowly." His round face worked. "I'm still a little hurt. I'll be hurt until supper, and then I'll be better, because there's going to be supper." He studied his boots. "I told him about the coat. You said to say nothing, and I told him about the coat. He gave me a bun and I forgot what a bun is for."
 
 "What is a bun for?"
 
-"Eating. And remembering that the man who gives you one wants a favor back." He looked up. "I have started telling him the floor is very clean. He seems to find it dull."
+"Eating. And remembering that the man who gives you one wants a favor back." He looked up. "I've started telling him the floor is very clean. He seems to find it dull."
 
 Linnea came up the lane behind him with a book the size of a chopping board under one arm and a length of cart chain looped around her waist.
 
 "What is that?"
 
-"A notebook." She unhooked the chain, and I saw that it ran to the spine. "It is large so that it cannot be taken quietly, and chained so that it cannot be taken at all. I have rewritten the page from memory. It took me the night, and it is right."
+"A notebook." She unhooked the chain, and I saw that it ran to the spine. "It's large so that it can't be taken quietly, and chained so that it can't be taken at all. I have rewritten the page from memory. It took me the night, and it's right."
 
-"I do not doubt it."
+"I don't doubt it."
 
-"You should check it. I may have changed a date out of spite." She didn't look at Fitch. Then she did. "Fitch. I'm sorry I asked it in front of everyone, while you were emptying your pockets. I still needed it asked. I would like both of those to be true, and I expect you to tell me they can't be."
+"You should check it. I may have changed a date out of spite." She didn't look at Fitch. Then she did. "Fitch. I'm sorry I asked it in front of everyone, while you were emptying your pockets. I still needed it asked. I'd like both of those to be true, and I expect you to tell me they can't be."
 
 "They can," said Fitch, after thought. "A bun can be good and also a mistake. I'm a living example."
 
@@ -124,13 +124,13 @@ She fed us as she feeds the carters on the eve of a long haul, with a ladle and 
 
 "You wrote it down," I said.
 
-"I write everything down. It is the only reason I am ever right."
+"I write everything down. It's the only reason I'm ever right."
 
-"Tomorrow I will stand at the rail where the Witness can see me," said Fitch, with his mouth full. "If you pass, I will make a noise. If you fail, I will make a bigger one, so that nobody has leisure to look at your face."
+"Tomorrow I'll stand at the rail where the Witness can see me," said Fitch, with his mouth full. "If you pass, I'll make a noise. If you fail, I'll make a bigger one, so that nobody has leisure to look at your face."
 
-"That is not a plan."
+"That's not a plan."
 
-"It is the only one I have, and I have been working on it all day."
+"It's the only one I have, and I've been working on it all day."
 
 Cindra took the bowls without a word. Over her shoulder, to the wall, she said, "Wind tomorrow. The Well has been breathing hard since noon." Linnea nodded without looking up. She had been watching the same cloth hang in the yard all afternoon, and had already put it in the book.
 
@@ -140,9 +140,9 @@ I walked them to the end of the lane. Fitch went off down the hill with the buck
 
 "I will."
 
-"And do not be heroic tomorrow. If it is not your day, it is not your day. There is a thing after it, and a thing after that."
+"And don't be heroic tomorrow. If it's not your day, it's not your day. There's a thing after it, and a thing after that."
 
-"That is the least comforting speech I have ever heard."
+"That's the least comforting speech I have ever heard."
 
 "I know." She went.
 
@@ -158,9 +158,9 @@ Cindra stood in the kitchen door, drying her hands.
 
 "No, madam."
 
-"It will be, by the end." She went in, and left the door open a hand's breadth.
+"It'll be, by the end." She went in, and left the door open a hand's breadth.
 
-Lucan waited until the latch fell. "I have read your friend's page again," he said. "She notes the weather beside every entry. Wind. Wind. A storm on the ridge. Wind." His voice was perfectly level, the voice of a man reading figures aloud. "You go light only when the sky moves. I should have seen it in the yard. I have been looking in the wrong direction."
+Lucan waited until the latch fell. "I've read your friend's page again," he said. "She notes the weather beside every entry. Wind. Wind. A storm on the ridge. Wind." His voice was perfectly level, the voice of a man reading figures aloud. "You go light only when the sky moves. I should have seen it in the yard. I've been looking in the wrong direction."
 
 I said nothing. My throat had stopped working.
 

@@ -32,15 +32,15 @@ Linnea came down the line on her pole with the ledger open along her forearm and
 
 "Four and a quarter what?"
 
-"Minutes to a load. I have timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who is not already angry will be." She looked at the scale with her head on one side. "It is the House's own. I weighed a sack of oats on it at first light, and it agreed with our oat scale to the grain. I should like it noted that I could not find a fault. I should like it noted that I looked."
+"Minutes to a load. I've timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who isn't already angry will be." She looked at the scale with her head on one side. "It's the House's own. I weighed a sack of oats on it at first light, and it agreed with our oat scale to the grain. I should like it noted that I couldn't find a fault. I should like it noted that I looked."
 
-"Then it is a true scale."
+"Then it's a true scale."
 
-"It is a true scale in a bad temper. There is a difference between a thing that is honest and a thing that is not wrong." She wrote. "Where is Fitch?"
+"It's a true scale in a bad temper. There's a difference between a thing that's honest and a thing that's not wrong." She wrote. "Where is Fitch?"
 
 "At the baker's, learning what forgives."
 
-"Then he is the only one of us in a good mood." She moved off along the line with her pole going tock on the cobbles, and a hauler in her way stepped smartly aside, as people did.
+"Then he's the only one of us in a good mood." She moved off along the line with her pole going tock on the cobbles, and a hauler in her way stepped smartly aside, as people did.
 
 We crept up a cart at a time. The haulers behind us had been there since the lamps went out, and they had the manners that come with it. A woman three carts back had a theory about Ferrow's mother. A man with a barrow of rope said the House might weigh its own head and he would be delighted to see the figure. Each time the storekeeper said "True," a cheer went up, ironic and ugly, and each time he wrote and said "Next" in a smaller voice.
 
@@ -48,15 +48,15 @@ The trouble came at the cart in front of ours. It carried a single crate, a big 
 
 "Forty-nine," said the storekeeper. He looked at the lid, where a tally was chalked in a square hand. "The lid says sixty."
 
-"The lid says sixty because it is sixty."
+"The lid says sixty because it's sixty."
 
-"The beam says forty-nine. That is eleven pounds short."
+"The beam says forty-nine. That's eleven pounds short."
 
-"Then your beam is wrong." The hauler's voice had been a rumble. Now it filled the road. "I saw that crate weighed at the cage head at dawn. I saw it chalked. I have not had it out of my hands, and if the House has put its thumb on the pan..."
+"Then your beam is wrong." The hauler's voice had been a rumble. Now it filled the road. "I saw that crate weighed at the cage head at dawn. I saw it chalked. I've not had it out of my hands, and if the House has put its thumb on the pan..."
 
-"It is the House scale," said the storekeeper. "It is true."
+"It's the House scale," said the storekeeper. "It's true."
 
-"True!" The word went along the queue like a spark along a dry rope. "It is always true! A short load is a thief, and that is me, is it? Eleven pounds, and the tag, and my children at supper..."
+"True!" The word went along the queue like a spark along a dry rope. "It's always true! A short load is a thief, and that's me, is it? Eleven pounds, and the tag, and my children at supper..."
 
 A sack hit the plinth. I don't know whose. Somebody shouted that the scale had been bought, and somebody else that the storekeeper had, and a third voice, higher, wanted to know what the House weighed itself on. The storekeeper stood up behind his table with his hands held out in front of him, empty, as I had seen him hold them on the day the oat scale came home, and I saw that they were shaking. Ten fingers. All ten of them.
 
@@ -68,9 +68,9 @@ She did it slowly, one on top of another, on the cobbles. Then she took the sock
 
 She held up the sock.
 
-"It is a sock," said the storekeeper.
+"It's a sock," said the storekeeper.
 
-"It is the finest sock in the lower town. It has a heel. It has been waiting for a foot since the spring." The queue made a noise. "If the House scale is honest, it will tell us what a sock with no foot in it weighs. If it is a liar, it will say the sock is heavy, and I shall go home and weep with it."
+"It's the finest sock in the lower town. It has a heel. It has been waiting for a foot since the spring." The queue made a noise. "If the House scale is honest, it'll tell us what a sock with no foot in it weighs. If it's a liar, it'll say the sock is heavy, and I shall go home and weep with it."
 
 Somebody laughed. It was a startled laugh, choked at once, but it was a laugh. The storekeeper looked at Ferrow's empty stool, and at the sock, and at Cindra, and I watched him decide that no order in the world covered it. He took the sock by the heel between two fingers and laid it on the plank.
 
@@ -78,13 +78,13 @@ The beam didn't move.
 
 "Nothing," said the storekeeper, in a whisper. "It weighs nothing. True."
 
-The road went up. I have heard the yard cheer and the long room groan, but I had never heard a hundred haulers laugh like that, on a morning like that, at the weight of a sock. Cindra stood in the middle of it with her face quite straight.
+The road went up. I've heard the yard cheer and the long room groan, but I had never heard a hundred haulers laugh like that, on a morning like that, at the weight of a sock. Cindra stood in the middle of it with her face quite straight.
 
-"So it knows the difference between a thing and no thing," she said, when she could be heard. "That is more than I can say for most of the House. Now, friend." She turned to the hauler built like a door, who stood with his mouth half open and his fists half closed. "Eleven pounds is not nothing. Show me your lid."
+"So it knows the difference between a thing and no thing," she said, when she could be heard. "That's more than I can say for most of the House. Now, friend." She turned to the hauler built like a door, who stood with his mouth half open and his fists half closed. "Eleven pounds isn't nothing. Show me your lid."
 
 He lifted the crate down, still sullen. She had the lid off in a breath, with her thumbnail under the pegs. Inside lay a bed of straw, and in the straw, candles in rows, tallow, each as thick as my wrist. She laid her hand flat across the top row and drew it along, the way a woman feels a loaf for heat.
 
-"There is a layer gone. From the bottom. It has been made up with straw to look right. Did you open it at the cage head?"
+"There's a layer gone. From the bottom. It has been made up with straw to look right. Did you open it at the cage head?"
 
 "I never opened it. The cage hands load them and rope them. I carry."
 
@@ -92,7 +92,7 @@ He lifted the crate down, still sullen. She had the lid off in a breath, with he
 
 "Theirs."
 
-"Then ask whose scale chalks sixty over forty-nine." She put the lid back and tapped the pegs home with the heel of her hand. "The crate was light before it came to you, and it was light before it came to this plinth. The House scale has told you so, which is more than the cage head did. A man who wished you a thief would have written sixty and taken your tag at the gate. Enter it forty-nine, friend. That is what is in the box."
+"Then ask whose scale chalks sixty over forty-nine." She put the lid back and tapped the pegs home with the heel of her hand. "The crate was light before it came to you, and it was light before it came to this plinth. The House scale has told you so, which is more than the cage head did. A man who wished you a thief would have written sixty and taken your tag at the gate. Enter it forty-nine, friend. That's what is in the box."
 
 The hauler looked at the storekeeper. The storekeeper, very carefully, wrote forty-nine. The hauler went away with his crate on his shoulder and a look I didn't envy the cage hands.
 

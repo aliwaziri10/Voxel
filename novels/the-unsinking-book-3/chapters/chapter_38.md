@@ -8,9 +8,9 @@ The rope snapped tight. Fitch said, "Oof," and slid. His boots scraped across th
 
 "Fitch, cut it," I shouted.
 
-"I will not cut it."
+"I'll not cut it."
 
-"She weighs nothing, I weigh nothing, you are the only one who can fall!"
+"She weighs nothing, I weigh nothing, you're the only one who can fall!"
 
 "Then I shall be very interesting to watch," said Fitch, through his teeth, and his knees struck the stone, and he began to go over.
 
@@ -40,11 +40,11 @@ Brindle lay on a hand cart under a blanket. It was the third day of his Crush, a
 
 I hung above the trough and felt sick.
 
-"Sixth landing. Everything stopped. I was holding and then I was only kneeling." He turned again. "And here is a drawing. It is a small ring, with a man in it. It is not a very good drawing. The hands are too large."
+"Sixth landing. Everything stopped. I was holding and then I was only kneeling." He turned again. "And here is a drawing. It's a small ring, with a man in it. It's not a very good drawing. The hands are too large."
 
 "Give it back," said Sorrel, who had woken.
 
-"It is House property, my dear. So is Warden Brindle."
+"It's House property, my dear. So is Warden Brindle."
 
 Brindle opened his eyes. He looked up at me from under the blanket for a long time. I don't know what he wanted me to see in his face. He had knelt on that slab and wept while he got his landing back, and then he had gone home and written it all down, because that was what he had been told to do, and I couldn't even hate him for it. He lifted one hand, slowly, and held it out to Ferrow for the book.
 
@@ -58,9 +58,9 @@ That was that. A man can deny a rumor. He can say that four Gifts were tired. He
 
 "No."
 
-"It is a deep trough."
+"It's a deep trough."
 
-"Then he would be wet, and he would still have it," said Linnea, behind us. She had come up without my hearing her. She spoke to Fitch. "He has wanted a thing to write since the Stone at Clay town. Now he has it in another person's hand, which is better. If it turns out wrong, he did not write it."
+"Then he would be wet, and he would still have it," said Linnea, behind us. She had come up without my hearing her. She spoke to Fitch. "He has wanted a thing to write since the Stone at Clay town. Now he has it in another person's hand, which is better. If it turns out wrong, he didn't write it."
 
 She went past us to the trough, drank from her palm, and didn't wait for an answer.
 
@@ -68,11 +68,11 @@ A child was waiting for us under the arch where the ramp turns out toward Terrac
 
 "You left it," said the child.
 
-"I did not leave it. It was drying."
+"I didn't leave it. It was drying."
 
-"It is dry."
+"It's dry."
 
-Sorrel looked at it. She didn't take it at once. She had been given very few things in her life, and she treated each one as if it might be asked for again. "It won't fly," she said. "I have been up and down the Well since. Things that are made don't fly. They fall off."
+Sorrel looked at it. She didn't take it at once. She had been given very few things in her life, and she treated each one as if it might be asked for again. "It won't fly," she said. "I've been up and down the Well since. Things that are made don't fly. They fall off."
 
 The child considered this. Then she looked up, past Sorrel, at me, floating at the end of my rope.
 
@@ -102,7 +102,7 @@ The wheel clanked. The lip of the Rim came down to meet us.
 
 Anselm Brannoch stood at the shaft gate with a broom. He had said that he would be there. I don't know how many days he had been sweeping that one flagstone, but it was much cleaner than its neighbors. Beside him stood Cindra in her hauling straps, who won't stand by a gate while the wheel turns, standing by the gate.
 
-"You are late," said Anselm.
+"You're late," said Anselm.
 
 "The Stair fell down, sir."
 
@@ -110,17 +110,17 @@ Anselm Brannoch stood at the shaft gate with a broom. He had said that he would 
 
 "No, sir."
 
-"Then you are late."
+"Then you're late."
 
 He looked at the end of rope still hanging from my middle. He looked at my boots. He looked at the four of us, the way one counts sacks off a cart, and when he got to four the handle of the broom shook a little, and he began to sweep again very fast.
 
 Cindra didn't say anything. She took my face in both her hands, which smelled of rope, and turned it to one side and then the other, and then she let go and did the same to Fitch, who had to stoop for it, and to Sorrel, who bared her teeth and then allowed it. When she came to Linnea she saw the wrist. She looked at the wrist, and at me, and asked nothing, and Linnea's mouth began to work.
 
-"I shall go on," said Linnea. "My mother does not know that I am up."
+"I shall go on," said Linnea. "My mother doesn't know that I'm up."
 
 She got as far as the gate. She had one hand on the post of it, and the others had gone ahead with Fitch talking about supper, and I was coming through behind her, coiling my rope. She didn't move out of my way. She stood there with her back to me.
 
-"Em," said Linnea. It was the first time she had said it since the drain stone. "I have a column for it, and I cannot fill it in. I have been trying since the Shelf." She turned round. Her eyes were quite dry and very direct. "What did it feel like, when you let go?"
+"Em," said Linnea. It was the first time she had said it since the drain stone. "I have a column for it, and I can't fill it in. I've been trying since the Shelf." She turned round. Her eyes were quite dry and very direct. "What did it feel like, when you let go?"
 
 I knew the answer. That was the dreadful part. I knew it exactly. For one breath, under all the rest of it, under the horror and the noise I made, it had felt easy.
 

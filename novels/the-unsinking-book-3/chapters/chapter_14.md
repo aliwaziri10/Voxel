@@ -6,17 +6,17 @@ The whole town had come. I hadn't expected that. I had pictured a quiet ledge, a
 
 "It's very quiet," whispered Sorrel.
 
-"It is a Rite."
+"It's a Rite."
 
-"I know it is a Rite. I mean it is too quiet. I cannot hear anything." She had worked her way in beside me, small and sharp in her cut-down coat, with the mud bird riding on her shoulder. She tilted her head. "There is a roof."
+"I know it's a Rite. I mean it's too quiet. I can't hear anything." She had worked her way in beside me, small and sharp in her cut-down coat, with the mud bird riding on her shoulder. She tilted her head. "There's a roof."
 
 I looked up. By day I could see what the dark had hidden from me the night before. Above the Clay Stone, leaning out from the wall of the Well like the brim of an enormous hat, hung a great shelf of rock, so that the Stone and the lip and the whole small square of the Rite stood in its shade. It wasn't a roof. It was open to the sky at the edge, and the Well breathed under it. But it was close enough to a roof to do what a roof does to Sorrel.
 
-"Under that rock," she said, "I am deaf. It is like putting my head in a bucket. I cannot feel the Well at all." She didn't sound frightened. She sounded flat and exact, the way she sounded when she was most frightened. "If it turns while I am under here I will not know. I will not know until it has done it."
+"Under that rock," she said, "I'm deaf. It's like putting my head in a bucket. I can't feel the Well at all." She didn't sound frightened. She sounded flat and exact, the way she sounded when she was most frightened. "If it turns while I'm under here I won't know. I'll not know until it has done it."
 
-"I will stand next to you."
+"I'll stand next to you."
 
-"You are not a weather."
+"You're not a weather."
 
 "No," I said. "But I'm here."
 
@@ -36,17 +36,17 @@ It wasn't the fat candle of the yard. It was taller, white as bone, and wrapped 
 
 "Four loaves of brass."
 
-"It is iron."
+"It's iron."
 
 "It's four loaves of a thing that's very heavy and doesn't go in a mouth," said Fitch, from my other side. He had been standing there for several minutes, so large and so still that I had taken him for part of the wall. He had a bun in his right hand. His left hand was clenched in front of his chest. His whole face was wet. "Don't look at me, Em. I'm not doing it on purpose. It's just coming out."
 
-"You are crying into the bun."
+"You're crying into the bun."
 
-"It is a very absorbent bun."
+"It's a very absorbent bun."
 
 Linnea came up the lane.
 
-She walked through the crowd, and the crowd opened for her, and I heard the murmur of it go along the stone like wind in barley. She had put her hair up tight. She wore the plain brown tunic that Tarn had lent her, and her sleeves were rolled to the elbow, and her pole was in her left hand, carried, not leaned on. She didn't look at me. She didn't look at anyone. She had the face she wore when she was setting down a sum, small and shut and far away, and I would have done anything in the world for her, which was the one thing I had sworn not to do.
+She walked through the crowd, and the crowd opened for her, and I heard the murmur of it go along the stone like wind in barley. She had put her hair up tight. She wore the plain brown tunic that Tarn had lent her, and her sleeves were rolled to the elbow, and her pole was in her left hand, carried, not leaned on. She didn't look at me. She didn't look at anyone. She had the face she wore when she was setting down a sum, small and shut and far away, and I'd have done anything in the world for her, which was the one thing I had sworn not to do.
 
 At the Stone she stopped. She handed her pole to Tarn, who took it in both hands, as one takes a thing that has been entrusted. He laid it on the rock. She turned and put her left hand flat on the Stone, as the Book commanded, and I saw her breath go out of her, small and white, and the Stone, I think, take it.
 
@@ -58,7 +58,7 @@ She bent. She took the strap in her right hand.
 
 The Pressure came down.
 
-I have tried since to say what it was like to watch. I felt none of it myself. I was a boy with no Terrace and no Band, and the Pressure of the Second Terrace didn't so much as touch me beyond a faint thickness in the air, like the closeness before a storm. But I could see it land on her, and it was the most terrible thing I had ever seen done to a person who was standing perfectly still. Her shoulders went down a finger's width. Her hair, tied tight, flattened against her skull. The loose pebbles on the Stone around her hand, which had been rolling in the draft, pressed down into the rock and lay still. A thread of dust along the edge of the Stone sank into the cracks as if poured. The flame of the candle stood straight up and didn't waver, and I saw that it had gone short and broad.
+I've tried since to say what it was like to watch. I felt none of it myself. I was a boy with no Terrace and no Band, and the Pressure of the Second Terrace didn't so much as touch me beyond a faint thickness in the air, like the closeness before a storm. But I could see it land on her, and it was the most terrible thing I had ever seen done to a person who was standing perfectly still. Her shoulders went down a finger's width. Her hair, tied tight, flattened against her skull. The loose pebbles on the Stone around her hand, which had been rolling in the draft, pressed down into the rock and lay still. A thread of dust along the edge of the Stone sank into the cracks as if poured. The flame of the candle stood straight up and didn't waver, and I saw that it had gone short and broad.
 
 Linnea breathed. She took a breath, and held it, and let it out, and her face didn't change.
 
@@ -76,7 +76,7 @@ I couldn't help it. I counted. In, and hold, and out. In, and hold, and out. Fou
 
 "Is she good?" whispered Sorrel.
 
-"She is very good."
+"She's very good."
 
 "Is she going to be all right?"
 
@@ -88,9 +88,9 @@ The flame touched the first band. The black wax hissed and went out in a little 
 
 A sound went through the crowd like a long sigh. Fitch made a noise that began as a hiccup and ended as a sob, and shoved the bun into his mouth whole.
 
-"She is steady," said somebody behind me, a woman, to nobody. "That girl is as steady as a table."
+"She's steady," said somebody behind me, a woman, to nobody. "That girl is as steady as a table."
 
-I thought, She isn't steady. She is Linnea.
+I thought, She isn't steady. She's Linnea.
 
 Ferrow hadn't moved.
 
@@ -102,7 +102,7 @@ When the first third was done he spoke.
 
 His voice was soft. It was exactly as soft as it had been the night before, and it carried across the stillness of the Rite as a drop of ink carries through a glass of water.
 
-"The Book is clear on certain conditions. The candidate may touch the Stone and the load, and nothing else. She may not lean on a wall. She may not use a pole, and I am glad to see the pole has been laid aside. She may not accept a hand from any person." He paused. "And she may not brace a boot against any rock."
+"The Book is clear on certain conditions. The candidate may touch the Stone and the load, and nothing else. She may not lean on a wall. She may not use a pole, and I'm glad to see the pole has been laid aside. She may not accept a hand from any person." He paused. "And she may not brace a boot against any rock."
 
 There was a silence.
 
@@ -124,7 +124,7 @@ There was a small gasp in the crowd. Somebody laughed and caught it. Ferrow smil
 
 "Just so," he said. "We understand each other."
 
-Behind me Dross, in a voice like a clerk's, said "That is twice," and Brindle took a large bite of his apple.
+Behind me Dross, in a voice like a clerk's, said "That's twice," and Brindle took a large bite of his apple.
 
 "Second third," said Tarn, and his voice cracked.
 

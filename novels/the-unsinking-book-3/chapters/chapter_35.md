@@ -8,11 +8,11 @@ I had it round me, two hands wide, cold and exact. I lay on the tilted landing w
 
 "No."
 
-"Only a very little. It is for my hands. They have gone quiet, you see, and I do not care for it."
+"Only a very little. It's for my hands. They've gone quiet, you see, and I don't care for it."
 
 I remembered him at supper, peeling a curl of stone off the table with his thumb as easily as the skin off a plum. I remembered the night in the tally office, when he poured the tea and wouldn't let the pot rest anywhere that he couldn't reach, and looked at his fingers again and again as he talked. He was a man who hadn't been without his Gift for a single waking hour since he was younger than Fitch. Now he knelt in a hole in a wall and found that he had only hands.
 
-"They are perfectly good hands," said Linnea, from below. Her voice was thin. "You might use them to hold on."
+"They're perfectly good hands," said Linnea, from below. Her voice was thin. "You might use them to hold on."
 
 He didn't look down at her. He looked at me, and he began, quite slowly, to draw his palms back along the iron toward himself, toward the dark, where the edge of my ring was.
 
@@ -24,7 +24,7 @@ Nothing happened. I reached for the rim of the cold place as I had before, and I
 
 Vask's fingers slid out of the ring. I felt them go, one after another, like pegs coming out of a line.
 
-"Ah," he said, with real warmth. "There we are. I am so sorry."
+"Ah," he said, with real warmth. "There we are. I'm so sorry."
 
 "Dross," I said. "Seal him."
 
@@ -32,9 +32,9 @@ Vask's fingers slid out of the ring. I felt them go, one after another, like peg
 
 "The hatch. A slab. Can you bring one up?"
 
-Dross lay flat against the wall where Fitch had thrown him, clutching his long arms about himself. He blinked at me. "I can raise a barrier of one hand's thickness from any stone floor," he said. "I cannot raise it where you are. I have tried that. It was on the report."
+Dross lay flat against the wall where Fitch had thrown him, clutching his long arms about himself. He blinked at me. "I can raise a barrier of one hand's thickness from any stone floor," he said. "I can't raise it where you are. I've tried that. It was on the report."
 
-"I am not going to be where he is. I am going to stay exactly here."
+"I'm not going to be where he is. I'm going to stay exactly here."
 
 "Exactly?"
 
@@ -46,29 +46,29 @@ That was the other thing I learned, and it was a better thing than the first. I 
 
 Dross looked at the strip. He measured it with one eye. He put two long fingers on the floor beyond it.
 
-"Master Vask," he said, in his high careful voice, "I am about to raise a slab across that opening. I am obliged to tell you that your left hand is in the way of it. I am not permitted to raise it at your hand. So I will raise it at the doorway, and I will count to three first, and you will please take your hand out. That is one."
+"Master Vask," he said, in his high careful voice, "I'm about to raise a slab across that opening. I'm obliged to tell you that your left hand is in the way of it. I'm not permitted to raise it at your hand. So I will raise it at the doorway, and I'll count to three first, and you'll please take your hand out. That's one."
 
 "My dear Warden," said Vask. "Do you know how long it took me to fit that hinge?"
 
-"That is two."
+"That's two."
 
 Vask looked at the floor of the hatch, where a thin grey line had begun to rise. He looked at me. He set his left hand on it for a moment, as if it were a dog that he hoped would know him, and nothing came out of his palm at all, because the hand was stretched forward, over the sill, into the edge of my ring.
 
-"That is three."
+"That's three."
 
 The slab came up. It came slowly, a flat grey tongue of rock, and Vask snatched both hands back into the dark with a small cry, more of surprise than of pain. The lamp light narrowed to a bar, and the bar narrowed to a thread, and the thread went out. I heard his feet on the gallery floor behind the wall, quick and soft, going up.
 
-"Up," said Fitch. "He is going up. Why is he going up?"
+"Up," said Fitch. "He's going up. Why is he going up?"
 
-"Because that is where we are going," said Linnea.
+"Because that's where we are going," said Linnea.
 
-The slab stopped at the lintel. Dross let his hand fall and lay with his cheek on the stone. "That is irregular," he whispered. "I have never counted at a person before."
+The slab stopped at the lintel. Dross let his hand fall and lay with his cheek on the stone. "That's irregular," he whispered. "I've never counted at a person before."
 
 It was a fine slab. It did nothing whatever about the iron. The two cuts that Vask had made stayed made, bright and flat, one of them a hand from my elbow. I looked into it and saw how far it ran. My ring could stop a man from cutting. It couldn't put back one grain of what he had cut.
 
 The landing groaned, to remind me.
 
-"Rope," said Fitch. He was already on his knees, hauling the coil from under his coat. He had wound it round his middle, on top of a bun, and the bun came away on the third turn and bounced once and went over the edge. He watched it go. "That was the last one with seeds," he said, and then he made a loop, and leaned out, and let it down the face of the flight. "Linnea! Put it under your arms. I will have you up like a sack of meal. Like a very light and clever sack."
+"Rope," said Fitch. He was already on his knees, hauling the coil from under his coat. He had wound it round his middle, on top of a bun, and the bun came away on the third turn and bounced once and went over the edge. He watched it go. "That was the last one with seeds," he said, and then he made a loop, and leaned out, and let it down the face of the flight. "Linnea! Put it under your arms. I'll have you up like a sack of meal. Like a very light and clever sack."
 
 The loop came to rest beside her shoulder.
 
@@ -76,9 +76,9 @@ Linnea looked at it. Ferrow had risen and stepped back from her, and was brushin
 
 "No, thank you," she said.
 
-"What do you mean, no thank you? It is a rope. One does not turn down a rope."
+"What do you mean, no thank you? It's a rope. One doesn't turn down a rope."
 
-"I mean that I have been let go of once this morning, Fitch, and I find that once is enough."
+"I mean that I've been let go of once this morning, Fitch, and I find that once is enough."
 
 She didn't look at me when she said it. She didn't need to.
 
@@ -94,7 +94,7 @@ Sorrel had both fists in my belt. Her eyes were shut and her face was turned out
 
 "Ninety what?"
 
-"Ninety breaths. Yours, not fast ones. Then she blows again, and it is not like the others." She swallowed. "It is pulling from very far down. It is pulling at all of my teeth."
+"Ninety breaths. Yours, not fast ones. Then she blows again, and it's not like the others." She swallowed. "It's pulling from very far down. It's pulling at all of my teeth."
 
 Two flights. Sixty steps, and a landing between them, with one woman climbing on a bad leg and a man who had just cried himself empty. I did the sum. I didn't like it, and I had nobody to check it, because the person who checks my sums was coming up over the lip of the flight on her elbows.
 
@@ -110,13 +110,13 @@ She stared at me.
 
 Brindle held up his hand. It shook badly. He folded down fingers until two were left.
 
-"That is twelve spent out of fourteen," said Linnea, who had been counting his draws all day under her breath, through everything, even, I suppose, on the way down. "And a large one costs three."
+"That's twelve spent out of fourteen," said Linnea, who had been counting his draws all day under her breath, through everything, even, I suppose, on the way down. "And a large one costs three."
 
 "He hasn't got a large one," said Fitch.
 
 "Then he will make a small one and be very exact about where he puts it."
 
-"He could eat first. He has not had his apple since the fourth landing."
+"He could eat first. He hasn't had his apple since the fourth landing."
 
 Brindle looked at Fitch with great sorrow. Fitch looked into his own coat, searched two pockets and then a third, and came up with a heel of bread with lint on it. Brindle took it, lint and all. He put the whole thing in his mouth, heaved himself to his feet, and started up the seventh flight.
 
@@ -124,7 +124,7 @@ We went after him. Fitch got Dross upright. Sorrel pushed me by the small of the
 
 We were halfway up the flight when the rail stump beside Dross came out of its socket. There was no warning and no wind. It simply leaned, and tore loose, and swung on the last of its iron, and struck him across the right forearm as he put it up to save his face. I heard it. Dross sat down on the step.
 
-"That is one arm," he said, in great surprise.
+"That's one arm," he said, in great surprise.
 
 Fitch had him up before he could say anything more.
 
@@ -136,7 +136,7 @@ The stone went still under him. I felt it from the steps, a dead calm, as if the
 
 "One draw left," said Linnea. "If that."
 
-"Then we are all right," said Fitch. "Are we not? He has it. We walk across and we go up and that's all there is."
+"Then we're all right," said Fitch. "Are we not? He has it. We walk across and we go up and that's all there is."
 
 Sorrel opened her eyes. She wasn't looking at the sky this time. She was looking down.
 

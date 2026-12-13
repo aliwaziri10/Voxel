@@ -4,17 +4,17 @@ The clerk had waited all summer to measure me, and he wasn't going to be hurried
 
 He stood in the middle of the anteroom with his bone spool in one hand and his long pale face tipped toward the ceiling, his lips moving over a count that had nothing to do with me. I stood in front of him with my arms held out like a scarecrow. Fitch leaned by the door with a bun in each hand, because he had decided that the Speaker's Office was a place where a person ought to be ready for anything. Linnea sat on the only bench with her pole across her knees and her ledger on top of the pole, and every time the clerk sighed she wrote down the time. The page was nearly full.
 
-"That is five," said Dross.
+"That's five," said Dross.
 
 He was at the door, tall and thin and pedantic, in a Warden's grey coat that fitted him much better than the hat had in spring. The arm that was broken on the Stair now hung quite normally at his side. He had said those words nine times since we arrived. Dross counted the way other people breathe, and since the order named one person and the House had brought five, he counted us every time the door so much as creaked, in case we had multiplied.
 
 "The order names the Auditor," said the clerk, without looking round.
 
-"The order names the Auditor's House," said Idris Lowell. He sat beside Linnea with the brass goose on his knee and the face of a man who had read one page of the Book so often that it had begun to read him back. "Any person measured under the Speaker's seal may bring witnesses of his House. It does not say how many."
+"The order names the Auditor's House," said Idris Lowell. He sat beside Linnea with the brass goose on his knee and the face of a man who had read one page of the Book so often that it had begun to read him back. "Any person measured under the Speaker's seal may bring witnesses of his House. It doesn't say how many."
 
-"It does not say five."
+"It doesn't say five."
 
-"It does not say fewer."
+"It doesn't say fewer."
 
 The clerk shut his mouth. I had watched him lose to Lowell once already, over a yard trough, and he had learned from it. He had learned to lose faster.
 
@@ -44,25 +44,25 @@ He unbuckled the satchel. I had been dreading the cord for five months, and it w
 
 EMRYS THALE. Small square capitals. The ink had gone brown at the edges and cracked where the cord had been rolled and unrolled, and I had spent half a year hoping that somebody in the Office would lose it.
 
-"It is the old way," said the clerk. He didn't like explaining it, and he got through it quickly, like medicine. "A Delver lays his wrist on the notch of his Terrace. The cord says whether his Band is true, and what it weighs against the House. It is how every Band in Highmarch was passed, once. The order says the ninth."
+"It's the old way," said the clerk. He didn't like explaining it, and he got through it quickly, like medicine. "A Delver lays his wrist on the notch of his Terrace. The cord says whether his Band is true, and what it weighs against the House. It's how every Band in Highmarch was passed, once. The order says the ninth."
 
 "There are eight Terraces," said Linnea, not looking up from her page. "I counted the notches in the spring. I counted twice."
 
-"Then it will be very quickly done," said the clerk, which was what he had said in the spring, and he seemed to like it just as well the second time.
+"Then it'll be very quickly done," said the clerk, which was what he had said in the spring, and he seemed to like it just as well the second time.
 
 I pushed up my left sleeve. Isaura's cord stayed where it was, above the elbow, under the cloth. I held my bare wrist out over the yellow space and didn't lay it down.
 
-"Flat," said Linnea. "Please do not make me write down a Float."
+"Flat," said Linnea. "Please don't make me write down a Float."
 
 It was the longest sentence she had spoken to me since the shaft gate that wasn't about business or arithmetic. I didn't turn my head. If I had turned it, I might have said something, and then she would have had to write that down too.
 
-I will say what I was afraid of, since I'm telling the truth. I wasn't afraid of the cord. I was afraid of my own hands. I had a hand's width of Thin in me like a held breath, and I had carried it all summer the way you carry a full cup across a crowded room, with my elbows tight and my eyes on the brim. Nothing in that room was a Gift, so nothing could have lapsed, but a ring of cold at the wrong moment isn't a thing the Speaker's clerk would be able to forget. All I had to do wasn't spill it. I breathed out slowly and let the cold sink down my arm to where I could feel it sitting, small and quiet, below the wrist.
+I'll say what I was afraid of, since I'm telling the truth. I wasn't afraid of the cord. I was afraid of my own hands. I had a hand's width of Thin in me like a held breath, and I had carried it all summer the way you carry a full cup across a crowded room, with my elbows tight and my eyes on the brim. Nothing in that room was a Gift, so nothing could have lapsed, but a ring of cold at the wrong moment isn't a thing the Speaker's clerk would be able to forget. All I had to do wasn't spill it. I breathed out slowly and let the cold sink down my arm to where I could feel it sitting, small and quiet, below the wrist.
 
 Then I laid my wrist on the cord, on top of my own name.
 
 It was cold. That was all, for as long as it takes to say so. Then it began to warm under my skin, the way a loaf warms when you pull it out of the oven and hold it against your chest. In my seventh pocket the pebble answered it, hot all at once through the leather and the stitching. The cold in my hands came up. The warmth in the cord came up to meet it. The two of them reached my wrist at the same time and stuck there, like two people trying to get through the same door, and for a moment neither would give way.
 
-"Do not move," said the clerk. His voice had changed.
+"Don't move," said the clerk. His voice had changed.
 
 I didn't move. I looked down.
 
@@ -72,21 +72,21 @@ The brown ink of my name had a shine on it. It wasn't the shine of a thing that 
 
 He snatched the cord away. It came out from under my wrist with a small sticky sound, and he held it up between two clean fingers and looked at it the way a man looks at a bird that has bitten him. A little of the ink had come off on me. The word EMRYS lay across the inside of my wrist, backward and shining.
 
-"Time," said Linnea, writing. She had gone as white as her page. "Ink wet. Hand did not move. Pebble hot." She didn't look up. "Fitch, stop eating."
+"Time," said Linnea, writing. She had gone as white as her page. "Ink wet. Hand didn't move. Pebble hot." She didn't look up. "Fitch, stop eating."
 
-"I am not eating," said Fitch, in a small voice. "I am holding it very tightly."
+"I'm not eating," said Fitch, in a small voice. "I'm holding it very tightly."
 
 "Has it done that before?" said Lowell.
 
-"I carried this cord for eleven years," said the clerk. "It has been in the dry cupboard for every one of them. It has never done anything. It is a cord." He turned it over and held the end close to his eyes, and I saw his lips moving as he read my name again, like a child at its letters. "That name was cut into it before I was born."
+"I carried this cord for eleven years," said the clerk. "It has been in the dry cupboard for every one of them. It has never done anything. It's a cord." He turned it over and held the end close to his eyes, and I saw his lips moving as he read my name again, like a child at its letters. "That name was cut into it before I was born."
 
 "By whom?" said Linnea.
 
-"I should not like to say."
+"I shouldn't like to say."
 
-"You mean you do not know."
+"You mean you don't know."
 
-"I mean that I should not like to say," said the clerk, and that was worse.
+"I mean that I shouldn't like to say," said the clerk, and that was worse.
 
 I turned my wrist over. The ink was already drying, a thin brown stain in the creases of the skin, and the cold in my hands had drained away to nothing at all, as if it had been frightened off. I wanted to be sick. I wanted to put my wrist under a pump. I wanted, more than I could have said, for somebody in that room to tell me it was a trick of the light, and nobody did. Even Fitch had gone quiet, and when Fitch is quiet the whole world should take notice.
 
@@ -94,11 +94,11 @@ Before anybody could ask the clerk anything else, the floor spoke.
 
 It began far below us, a long grinding rumble like a very large man clearing his throat, and then it was in the walls and the bench and the soles of my boots. Fitch's bun rolled off his palm and across the floor and nobody went after it. The stone beneath us went tight. I felt it in my feet before I understood it: the weight of me changing, the ground settling on my soles like a firm hand, as if the whole building had been told to stand still and had obeyed. I had felt that once in a sealed hall last autumn. Granite. Not one Warden. A great many of them, all at once, all over the city, Standing.
 
-"That is the gates," said Dross. His face had gone the color of paper. "That is every gate in Highmarch. I was told it was an exercise. I was told it was for next week."
+"That's the gates," said Dross. His face had gone the color of paper. "That's every gate in Highmarch. I was told it was an exercise. I was told it was for next week."
 
 "Sorrel?" I said.
 
-She had her face to the Well and her eyes shut tight. "There is no weather," she said. "Nothing is coming. All my teeth are quiet." Her voice dropped. "That is not the Well. That is people."
+She had her face to the Well and her eyes shut tight. "There's no weather," she said. "Nothing is coming. All my teeth are quiet." Her voice dropped. "That's not the Well. That's people."
 
 "The Hall doors are shutting," said Lowell. He had got to his feet. I had never seen him stand so fast. "Listen."
 
@@ -114,7 +114,7 @@ There was no lamp behind it. There was no face. There was only dark and a smell 
 
 "Warden," it said. "Count again, please."
 
-Dross's mouth worked. "That is five," he said.
+Dross's mouth worked. "That's five," he said.
 
 "Count me."
 

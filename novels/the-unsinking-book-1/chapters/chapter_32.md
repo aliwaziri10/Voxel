@@ -1,6 +1,6 @@
 # Chapter 32: Dusk on the Ledge
 
-"You have brought a friend," said the tall man.
+"You've brought a friend," said the tall man.
 
 He was sitting on the fourth step with his collar up and his hands in his pockets, and he didn't rise. He looked past me, up the stair, to where Fitch was coming down sideways because the steps were narrow and he wasn't. It was the sixty-seventh day of spring. The sun was still on the far wall of the Well, and the third lamp above us was dark.
 
@@ -16,7 +16,7 @@ The tall man looked at him for a long moment. He took in the shoulders, and the 
 
 "Very."
 
-"Well," said the tall man, and stood up out of the way, "we cannot have that."
+"Well," said the tall man, and stood up out of the way, "we can't have that."
 
 We went down. I didn't count the steps. I found that I was counting them anyway, under my breath, and I clamped my teeth on the nineteenth and held them there to the bottom.
 
@@ -38,7 +38,7 @@ I think the second one saved us. No person on earth would invent a thing that ba
 
 The storekeeper considered this. He looked at the old iron ring in the rock, and at the foot of the rail, and at the two men who had come out of the arch behind him. They weren't large men. One of them was already holding the small of his back.
 
-"A bun is a bun," said the storekeeper, "and a rope is a rope." He nodded at the coil on the stones. "You will take the tail, and you will do as that gentleman tells you, and if you do it well there will be a currant one."
+"A bun is a bun," said the storekeeper, "and a rope is a rope." He nodded at the coil on the stones. "You'll take the tail, and you'll do as that gentleman tells you, and if you do it well there will be a currant one."
 
 Fitch's face lit with honest joy, and for one dreadful moment I believed we had lost him.
 
@@ -52,9 +52,9 @@ The storekeeper made my own rope himself. I had told him I wouldn't lift without
 
 I looked away over the drop so that he wouldn't see me see it. A hundred men tie that knot. I said it to myself in Linnea's voice, and her voice said that a knot was still not proof, and that I might all the same remember who had tied this one.
 
-"Too long," I said, of the slack. "If I go up I will go over."
+"Too long," I said, of the slack. "If I go up I'll go over."
 
-"Then do not go up," said the storekeeper pleasantly. But he shortened it.
+"Then don't go up," said the storekeeper pleasantly. But he shortened it.
 
 Far above, at the top of the stair, there was the road. I couldn't see it from the middle of the shelf, because the rock bellied out over our heads. I could see it from one place only, hard against the rail at the open end, if I leaned back and looked up past the overhang. I leaned there as though I were feeling sick, which was no great feat of acting. There was the rail of the lip road, black on the grey sky. A woman in a dyer's apron was leaning on it, talking to another woman. A rope-seller had set down his coils beside them to rest. A little farther along an old man of the lamp watch was trimming a wick that didn't need it. There were more, in twos and threes, doing nothing whatever in a hardworking way.
 
@@ -74,7 +74,7 @@ The swifts were out. They nest in the cracks under the lip road, and at dusk the
 
 "Does she say whose?"
 
-"She says it is not ours to ask."
+"She says it's not ours to ask."
 
 The wind was coming up out of the Well in its long warm pushes. The cloud lid overhead was the color of a wet slate and no different from any other evening, and still the birds went to a certain place and came back. I didn't like it. I couldn't have said why, since they did it every night of the year.
 
@@ -86,9 +86,9 @@ Here was the sling. Our whole plan hung on where it sat, and the tall man reache
 
 "Let me," said Fitch. "I did the oil cans."
 
-"You will do the tail."
+"You'll do the tail."
 
-"I will do it low," said Fitch, with complete truth and no face at all, "so it doesn't slip."
+"I'll do it low," said Fitch, with complete truth and no face at all, "so it doesn't slip."
 
 The tall man had been about to kneel on the stone. He looked at the stone, which was wet, and at his knees, and he handed Fitch the lashing. Fitch passed it under the crate, a good hand below the middle, and drew it tight, and patted the lid.
 
@@ -106,17 +106,17 @@ I watched them put it down. I watched them turn round. The fifth had a split cor
 
 "There are seven."
 
-"There were to be three tonight, and three tomorrow, and so on, like sensible people." He set his lamp down on the nearest lid. "But a roof has come down in my hall, and I am told a girl was under it, and I do not care to have physicians asking about stairs. So there will be no tomorrow. Everything that was not broken goes tonight."
+"There were to be three tonight, and three tomorrow, and so on, like sensible people." He set his lamp down on the nearest lid. "But a roof has come down in my hall, and I'm told a girl was under it, and I don't care to have physicians asking about stairs. So there will be no tomorrow. Everything that wasn't broken goes tonight."
 
 He didn't look at me when he spoke of the girl. He looked at the lamp wick, and trimmed it.
 
-"I cannot do seven."
+"I can't do seven."
 
-"You have not tried."
+"You've not tried."
 
-"I will Float."
+"I'll Float."
 
-"You are tied to a good iron rail." He gave the knot at my waist a friendly tug. "Think how safe you will be."
+"You're tied to a good iron rail." He gave the knot at my waist a friendly tug. "Think how safe you will be."
 
 I thought about stopping. It would have been easy to say that my hands were numb already, or that the wind was wrong, and sit down on the stone. He couldn't make Lift come out of me by hitting me. But then the crates would go back up the path into the dark, and the arch would shut, and the next time they came out nobody would know the day. I thought about Linnea saying, you counted me, and I turned my head to Fitch.
 
@@ -128,7 +128,7 @@ He understood me. He isn't quick at sums, but he had heard the same ones I had, 
 
 "You can go home. Nobody will think anything."
 
-"I would be lonely," said Fitch, and this time he said it quite quietly, and it was perfect.
+"I'd be lonely," said Fitch, and this time he said it quite quietly, and it was perfect.
 
 He wiped his palms on his coat and took up the tail.
 
@@ -146,7 +146,7 @@ The tall man went on looking up. A swift went by his ear, swung out, and came ba
 
 The storekeeper thought about it. In the dark a lamp on the road would show them nothing, and every plan we had made on the infirmary floor needed the last of the light. I held my face as still as I could. Fitch, who couldn't hold his, bent down and retied his boot.
 
-"No," said the storekeeper at length. "The man below will not wait, and the other gentleman was very clear about the hour." He picked up his lamp. "Auditor. You will stand there, and you will put your hand where I tell you. Boy, lean back."
+"No," said the storekeeper at length. "The man below won't wait, and the other gentleman was very clear about the hour." He picked up his lamp. "Auditor. You'll stand there, and you'll put your hand where I tell you. Boy, lean back."
 
 Which other gentleman, he didn't say.
 

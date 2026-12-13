@@ -12,7 +12,7 @@ I had slept badly for five nights, and none of it was the field's fault. The rop
 
 Lucan Valcourt had come across the yard with his two grey-coated friends and the Clay Witness, a short broad woman with a sandglass in her fist and a face that had watched boys of every sort do every foolish thing. Lucan wore his Band as though it had been polished for the occasion. He didn't wait to be greeted.
 
-"The yard crosses this field today," he said. "The second years will do it by shaping, as the Witness taught them. I have been wondering how an auditor does it."
+"The yard crosses this field today," he said. "The second years will do it by shaping, as the Witness taught them. I've been wondering how an auditor does it."
 
 "With his feet," I said.
 
@@ -22,11 +22,11 @@ Lucan Valcourt had come across the yard with his two grey-coated friends and the
 
 "You tell me what you said in the tower, and what the belt is for."
 
-"That is two things."
+"That's two things."
 
-"I am generous," said Lucan.
+"I'm generous," said Lucan.
 
-Behind me Linnea closed her ledger with a snap. "Don't," she said. "It is a trap. Look at it. It is a very large trap with a ridge on it."
+Behind me Linnea closed her ledger with a snap. "Don't," she said. "It's a trap. Look at it. It's a very large trap with a ridge on it."
 
 "I know."
 
@@ -34,7 +34,7 @@ Behind me Linnea closed her ledger with a snap. "Don't," she said. "It is a trap
 
 "Then he finds another way to ask," I said, quietly, "and the next way will be worse." I didn't say the rest. If I said no, Lucan would watch me for a month, and I didn't think I could be watched for a month.
 
-The Witness lifted a hand. "I will state the rules once. A boy may walk the rail and look. Looking is free, and it is the first lesson of Clay, so no one may complain of it. A thrown thing is a probe and a probe is allowed. A Gift on a person is against the Law, and a Gift under a person is against mine, so Master Valcourt will keep his hands in his belt from the first step. Is that understood?"
+The Witness lifted a hand. "I'll state the rules once. A boy may walk the rail and look. Looking is free, and it's the first lesson of Clay, so no one may complain of it. A thrown thing is a probe and a probe is allowed. A Gift on a person is against the Law, and a Gift under a person is against mine, so Master Valcourt will keep his hands in his belt from the first step. Is that understood?"
 
 "It is," said Lucan, and tucked his thumbs into his belt as though he had planned it.
 
@@ -92,7 +92,7 @@ Then my hand closed on the iron foot of the fence, and the foot didn't move. It 
 
 She held it up. A single grain hung at the neck, trembling, and then dropped.
 
-The yard exploded. I have never heard anything like it. Fitch's voice rose above the rest like a horn in a thunderstorm, saying my name, and the second years were shouting, and the cook was banging his spoon on a pan, and Linnea had got both fists in the air and was jumping, with her ledger flying, which I hadn't seen her do since she was ten.
+The yard exploded. I've never heard anything like it. Fitch's voice rose above the rest like a horn in a thunderstorm, saying my name, and the second years were shouting, and the cook was banging his spoon on a pan, and Linnea had got both fists in the air and was jumping, with her ledger flying, which I hadn't seen her do since she was ten.
 
 Lucan didn't shout.
 
@@ -102,7 +102,7 @@ He had gone white about the mouth, and it made his eyes look very dark. He cross
 
 "I looked at it." I sat up. "Looking is free. The Witness said so."
 
-"Nobody reads shaped ground. A student of the second year cannot read shaped ground." His voice was quite flat. "I knelt in those places myself. I was at the sixth spot all of a long night, with my two friends on either side of me, because it was the only way to reach the ridge. I have never studied my own knees in my life, Thale. Not once. And you read them for the time it takes to walk a rail."
+"Nobody reads shaped ground. A student of the second year can't read shaped ground." His voice was quite flat. "I knelt in those places myself. I was at the sixth spot all of a long night, with my two friends on either side of me, because it was the only way to reach the ridge. I've never studied my own knees in my life, Thale. Not once. And you read them for the time it takes to walk a rail."
 
 "You should have looked," I said, and regretted it, because it was clever, and I had been trying not to be.
 
@@ -112,7 +112,7 @@ The skin parted like a curtain. He went in to the thigh, with a sound like a lar
 
 For about the length of a breath nobody laughed.
 
-Then Fitch did, and after him the cook, and after the cook the entire second year. It was a kind laugh, if it is possible for a laugh to be kind, and Lucan heard every note of it. His face didn't change. The two grey coats hauled him out by the arms, and he didn't look at them, or at the field, or at the yard, and his hands were shaking at his sides in a way that I didn't think he knew about.
+Then Fitch did, and after him the cook, and after the cook the entire second year. It was a kind laugh, if it's possible for a laugh to be kind, and Lucan heard every note of it. His face didn't change. The two grey coats hauled him out by the arms, and he didn't look at them, or at the field, or at the yard, and his hands were shaking at his sides in a way that I didn't think he knew about.
 
 I had won. It didn't feel the way I had expected winning to feel. I had expected the feeling at the end of a long drill. It felt more like standing too near a wall that has just fallen down.
 
@@ -122,7 +122,7 @@ Anselm had come out of the shed during the noise. I hadn't seen him. He stood at
 
 "Yes."
 
-"You went up the hand-lip on the last ridge." It wasn't a question. "That was not in the lesson. I did not teach you that."
+"You went up the hand-lip on the last ridge." It wasn't a question. "That wasn't in the lesson. I didn't teach you that."
 
 "No."
 
@@ -132,8 +132,8 @@ He went in, and shut the door.
 
 I washed at the pump. Linnea held my coat and the ledger and a towel, and wrote nothing down, and Fitch told every person in the yard what had happened as though they hadn't been there. The water ran grey and then brown. When I straightened up Lucan was standing a stride away with the field's mud drying on him to the belt, quite alone. The grey coats had gone to find him a clean pair of trousers. He didn't seem to have noticed that he had followed me to the pump.
 
-"A month of water," he said. "I will do it. I keep my word."
+"A month of water," he said. "I'll do it. I keep my word."
 
-"You do not have to."
+"You don't have to."
 
-"I keep it." His eyes went to my belt, and held there. "You think you are very clever. You went over my field as if it were a street. A boy who fails the Stone three times does not read ground like that. So you have been taught, or you were born with a thing nobody has told me about, and I will find out which." He said it without heat, which was worse than if he had said it with. "Ferrow thinks you are hiding a secret, and so do I. The only difference is that I mean to learn what it is before he does."
+"I keep it." His eyes went to my belt, and held there. "You think you're very clever. You went over my field as if it were a street. A boy who fails the Stone three times doesn't read ground like that. So you have been taught, or you were born with a thing nobody has told me about, and I'll find out which." He said it without heat, which was worse than if he had said it with. "Ferrow thinks you're hiding a secret, and so do I. The only difference is that I mean to learn what it is before he does."

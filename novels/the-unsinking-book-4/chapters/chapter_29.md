@@ -20,59 +20,59 @@ I had wanted her to be angry with me. It would have been easier. I had stood on 
 
 "Say what?"
 
-"That I am a fool."
+"That I'm a fool."
 
-"You are a person who was holding a fever, a broken leg, and a man in a grey coat who has been doing this since before you were born. If I write fool I shall have to write it in several columns." She took up her pencil between two fingers. "I am writing that he meant it from the start. That is more useful."
+"You're a person who was holding a fever, a broken leg, and a man in a grey coat who has been doing this since before you were born. If I write fool I shall have to write it in several columns." She took up her pencil between two fingers. "I'm writing that he meant it from the start. That's more useful."
 
 Fitch had been taking stock of the food. It hadn't taken him long. He came round the pillar with the sack held upside down and shook it, and one grain of barley dropped out and lay on the stone, and he looked at it for a long time with real feeling.
 
-"There is yesterday's gruel," he said. "There is one bowl of it. It has a skin."
+"There's yesterday's gruel," he said. "There's one bowl of it. It has a skin."
 
 "Give it to Cindra," I said.
 
 "I don't want it," said my aunt. "It has a skin."
 
-"You will have it," said Fitch, in a voice that I had never heard him use to anybody, "and you will have the skin, because the skin is the part that stays with you." He knelt down by the door and fed her with the handle of the spoon turned toward himself, and she was so astonished that she opened her mouth.
+"You'll have it," said Fitch, in a voice that I had never heard him use to anybody, "and you'll have the skin, because the skin is the part that stays with you." He knelt down by the door and fed her with the handle of the spoon turned toward himself, and she was so astonished that she opened her mouth.
 
 Sorrel stood at the drop. She had been there since the grey light. She didn't turn when I came up beside her.
 
-"There is one smoke," she said. "The kitchen. There should be two. The second is the copper for the wash." She waited. "They are saving wood."
+"There's one smoke," she said. "The kitchen. There should be two. The second is the copper for the wash." She waited. "They're saving wood."
 
 "Can you hear them?"
 
-"I hear weather. I do not hear soup." Her mouth was tight. "If I could hear soup I would be a great deal more use."
+"I hear weather. I don't hear soup." Her mouth was tight. "If I could hear soup I'd be a great deal more use."
 
 Far below us the House sat in its square of walls like a button in a box. I could see the gatehouse roof, where Linnea and I had sat, and the yard, and small dark dots moving in it. More than a hundred and forty of them. I tried not to count and couldn't stop, and every dot that I counted was somebody who had put up a hand to keep me there. They hadn't voted for an empty pot.
 
-"I will go down," said Lucan.
+"I'll go down," said Lucan.
 
-He hadn't slept. He had his scarf on and his father's manner, the dry careful one, which he wears when he is most frightened.
+He hadn't slept. He had his scarf on and his father's manner, the dry careful one, which he wears when he's most frightened.
 
 "And do what?"
 
-"Look. You are not permitted to leave. Nothing in that paper forbids me." He glanced at Linnea. "Does it?"
+"Look. You're not permitted to leave. Nothing in that paper forbids me." He glanced at Linnea. "Does it?"
 
-She read it again, bottom to top, though she knew it. "It does not mention you. It does not mention any of us but Thale and the old man."
+She read it again, bottom to top, though she knew it. "It doesn't mention you. It doesn't mention any of us but Thale and the old man."
 
-"Then I'm a person of no importance," said Lucan. "I have been trained for it."
+"Then I'm a person of no importance," said Lucan. "I've been trained for it."
 
 He didn't wait to be argued with. He stepped over the stile and went down the goat path with his hands in plain sight, past the first lantern and the second, and nobody stopped him. I watched until the path took him behind a shoulder of rock. Then I watched the rock.
 
 Anselm hadn't said a word all morning. He sat against his pillar with his hat on his knee and looked at nothing, and when I brought him water he thanked me in the manner of a person thanking a stranger. It was as though the telling had been a load that held him upright, and he had put it down, and there was nothing left to lean on. I didn't know what to say to him. I didn't know whether I wished to say anything. I put the cup on the stone beside him, a little harder than it needed.
 
-"You are angry," he said.
+"You're angry," he said.
 
 "Yes."
 
-"Good," said Anselm. "Be angry at me. I can stand under that. Do not be angry at her."
+"Good," said Anselm. "Be angry at me. I can stand under that. Don't be angry at her."
 
 I walked away from him. I didn't get far. There isn't far to get in a ring of pillars.
 
-Ferrow came at noon, as he had said. He is a man who is always exactly on time, and I have since come to think it the most unpleasant thing about him. The chair came behind him, empty, and behind the chair came Dross.
+Ferrow came at noon, as he had said. He's a man who is always exactly on time, and I have since come to think it the most unpleasant thing about him. The chair came behind him, empty, and behind the chair came Dross.
 
 Dross didn't look well. He had the ledger under his bad arm and he was counting the stones of the path under his breath, and when he reached the stile he didn't stop counting. He only went quieter.
 
-"I have been asked to bring the Warden," said Ferrow, "so that there should be a witness on my side. You have so many on yours." He rested his glove on the wall. "I have been to the Office. I have pleaded. I find that the door could be freed by this evening."
+"I've been asked to bring the Warden," said Ferrow, "so that there should be a witness on my side. You have so many on yours." He rested his glove on the wall. "I've been to the Office. I've pleaded. I find that the door could be freed by this evening."
 
 "By the Slate hand who lost his hold."
 
@@ -86,19 +86,19 @@ It sounded almost kind. It was a thing that could be agreed to. I saw Fitch's fa
 
 "Sit down," said Linnea.
 
-"It is soup for a hundred and forty, girl."
+"It's soup for a hundred and forty, girl."
 
 "Sit down, Brannoch. Read me the line, Thale."
 
 I didn't need the paper. "Nobody takes Anselm Brannoch from the Winding House while this paper stands."
 
-"From the Winding House," said Linnea. She turned her face to the stile. "He is not in it. He will not be in it until he has walked down that path and through the gate. What is he on the path, Examiner?"
+"From the Winding House," said Linnea. She turned her face to the stile. "He's not in it. He won't be in it until he has walked down that path and through the gate. What is he on the path, Examiner?"
 
 Ferrow didn't answer at once. He looked at her for a long moment with real interest, as a man looks at a tool that he would like to own.
 
-"He is a man out walking," said Ferrow.
+"He's a man out walking," said Ferrow.
 
-"Then he will not walk."
+"Then he won't walk."
 
 I felt it go through me then, colder than any Lift. Linnea had said it on the gatehouse roof, days ago, with her hands in her lap. He may be collecting a reason for Brannoch to walk. The first reason had been Cindra, silent on the pipe, and Anselm couldn't fit. The second had been a sick woman shouting at him to come in before the soup got cold, and that had brought him up to the hill. Now the third was waiting at the bottom. I had written him into the House to keep him safe, and Ferrow had only to get him out of it.
 
@@ -108,25 +108,25 @@ I felt it go through me then, colder than any Lift. Linnea had said it on the ga
 
 Anselm's hand closed on the brim of his hat until the straw cracked.
 
-"Until this evening," said Ferrow. He put the glove on again. "Warden, you will note the time."
+"Until this evening," said Ferrow. He put the glove on again. "Warden, you'll note the time."
 
 Dross noted it. He was very slow. Ferrow didn't wait for him, but turned and went down with the chair swaying after him, and Dross stayed bent over his book on the far side of the wall, writing and writing, much more than any time requires.
 
-"I am to note the time," said Dross, to the page. "I have noted it. I have also a count which I was not asked for, and which is therefore not an order, and I do not see that there is anybody to whom I am forbidden to say it, provided that I say it to myself." He licked his pencil. "At first light there were three carts at the foot of the wall. Loaded. Twenty-seven sacks. At first light the door was open. I counted a grey Warden speak to the Slate hand. I counted the Slate hand kneel. After which there was no door."
+"I'm to note the time," said Dross, to the page. "I've noted it. I have also a count which I wasn't asked for, and which is therefore not an order, and I don't see that there's anybody to whom I'm forbidden to say it, provided that I say it to myself." He licked his pencil. "At first light there were three carts at the foot of the wall. Loaded. Twenty-seven sacks. At first light the door was open. I counted a grey Warden speak to the Slate hand. I counted the Slate hand kneel. After which there was no door."
 
 None of us moved.
 
-"He did not lose his hold," said Dross. "I have seen a great many holds lost. A person falls over." He shut the book. "Nobody fell over."
+"He didn't lose his hold," said Dross. "I've seen a great many holds lost. A person falls over." He shut the book. "Nobody fell over."
 
 "Dross," I said. "Will you say that to somebody else?"
 
 He looked at me, and then down the path where Ferrow's hat was still to be seen, and his broken arm seemed to hurt him very much.
 
-"I have said it to myself," said Dross. "That was one. I am not certain that I can get as far as two."
+"I've said it to myself," said Dross. "That was one. I'm not certain that I can get as far as two."
 
 He went. Linnea had her pencil going before he was out of sight, and then she stopped, and looked at what she had, and shook her head.
 
-"I did not see it," she said. "I have only that a man said it to himself. The Office will say that Dross is a person who counts clouds."
+"I didn't see it," she said. "I've only that a man said it to himself. The Office will say that Dross is a person who counts clouds."
 
 The afternoon dragged. Cindra's fever came up again and she talked about flour. Sorrel stood at the drop. I sat on the plate and tried to think of a way to get twenty-seven sacks over a wall without lifting any of them, and every way began with my being somewhere else. The kitchen smoke went thin. In the middle of the afternoon it stopped altogether, and stayed stopped, and I didn't tell anybody, because Sorrel was looking straight at it.
 
@@ -142,11 +142,11 @@ It was the girl from the third rank.
 
 I got water into her. She pushed the cup away and caught hold of my sleeve.
 
-"They have put tables at the wall," she said. "On the House side. There is a new door, a little one, only our height. There is bread. There is soup with fat on it." Her eyes were enormous. "And a woman reading out names, and the names of our mothers, and the streets where they live."
+"They have put tables at the wall," she said. "On the House side. There's a new door, a little one, only our height. There's bread. There's soup with fat on it." Her eyes were enormous. "And a woman reading out names, and the names of our mothers, and the streets where they live."
 
 "How many have gone?"
 
-"Nineteen when I ran." She swallowed. "They are reading them in order. They have not got to mine."
+"Nineteen when I ran." She swallowed. "They're reading them in order. They've not got to mine."
 
 Down in the dark, where the House was, one lamp was moving across the yard toward the wall, and another after it, small and steady.
 

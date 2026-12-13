@@ -18,13 +18,13 @@ The cage master shut the gate. He gave the signal cord three short pulls, and ab
 
 The floor dropped away. The wall began to slide upward past the open side, grey and wet and ribbed with old drill marks, and the vines came down to meet us, long green ropes of them hanging from the lip, trailing their leaves across the bars. Fitch moved over, which made the cage tilt, and the cage master said a word I won't put down.
 
-"Do not look down," said Linnea.
+"Don't look down," said Linnea.
 
 "I'm not looking down," said Fitch, looking down. "I'm looking at a very small bean."
 
-"It is a roof."
+"It's a roof."
 
-"Then I am looking at a very small house."
+"Then I'm looking at a very small house."
 
 Sorrel sat on the floor in the middle of us with her back against Linnea's legs. She had her head tipped up and her eyes half shut, and her face had the loose pleased look of a cat on a warm stone. She was in the open air again. Under the roof of the Winding House she had been grey for weeks. Here the wind came up the shaft and blew her hair about, and she breathed it as other people breathe bread.
 
@@ -46,7 +46,7 @@ We hung.
 
 Nobody said anything. The cage turned a little on its rope, and the shaft turned with it, grey wall and then nothing and then grey wall. Above us, a long way up, the little square of the platform had stopped growing smaller.
 
-"Splice," said the cage master. He hadn't raised his voice. He pulled the signal cord four times, short and hard, and waited, and his hand was white on it. "The hoist splice has gone, or most of it. Everybody on the bars. Nobody stands. They will lower us on the wheel, slow."
+"Splice," said the cage master. He hadn't raised his voice. He pulled the signal cord four times, short and hard, and waited, and his hand was white on it. "The hoist splice has gone, or most of it. Everybody on the bars. Nobody stands. They'll lower us on the wheel, slow."
 
 I looked up. The loop of rope came down from the iron ring over our heads, and some arm's lengths above the ring it ran into the long splice, where two ropes are woven into one. I could see it quite clearly. A few of the strands had burst and were standing out from it like the hairs of a broom. The others were pulled so tight that they hummed.
 
@@ -54,7 +54,7 @@ I looked up. The loop of rope came down from the iron ring over our heads, and s
 
 "How do you know?"
 
-"I can count, Em. It is the only thing I am doing at present."
+"I can count, Em. It's the only thing I'm doing at present."
 
 The wheel began to turn again, slowly. We went down by a hand's breadth at a time, and every hand's breadth the strands above us sang. Fitch had his eyes shut and one fist full of bun. Dross, folded on the bench, had gone the color of paper and was counting the bars under his breath, over and over, and the number was never right.
 
@@ -62,7 +62,7 @@ Brindle hadn't moved. He stood where he had stood, apple in his hand, one broad 
 
 "It isn't the knot," said Fitch, with his eyes shut. "I want that known. It isn't the knot."
 
-"It is the splice," said Linnea.
+"It's the splice," said Linnea.
 
 "I shall lodge a complaint with the splice."
 
@@ -74,17 +74,17 @@ She hadn't made a sound. She sat on the floor with her head up and her mouth a l
 
 "What is it?"
 
-"Big one." She wasn't looking at me. She was looking at the opening on the shaft side, where the grey went down and down. "From the Well. It is coming up the wall on the left. It has not got here yet." She swallowed. "Three minutes. It will take us sideways into the rock."
+"Big one." She wasn't looking at me. She was looking at the opening on the shaft side, where the grey went down and down. "From the Well. It's coming up the wall on the left. It hasn't got here yet." She swallowed. "Three minutes. It'll take us sideways into the rock."
 
 The cage master turned his head slowly. He was a man of about fifty, weathered as a boot, and he had run that shaft since before I was born. He looked at a child on the floor of his cage in a coat cut from a sack.
 
 "Girl," he began.
 
-"Three minutes," said Sorrel. "It's a long one, and it's wet. It will swing us. The rope has two strands. It will go."
+"Three minutes," said Sorrel. "It's a long one, and it's wet. It'll swing us. The rope has two strands. It'll go."
 
 Nobody breathed. Then the cage master looked, as I did, at Ferrow's back. It didn't move. Ferrow stood with his face to the rock and his hands behind him, and he gave no sign at all of having heard.
 
-"Everybody on the floor," said the cage master. "Hold the bars with both arms. Do not let go for anything. If she says it is coming, I will believe her." He said it flatly, as a man says his own name. He pulled the signal cord twice, and I felt, rather than heard, the wheel above us slow to a creep.
+"Everybody on the floor," said the cage master. "Hold the bars with both arms. Don't let go for anything. If she says it's coming, I'll believe her." He said it flatly, as a man says his own name. He pulled the signal cord twice, and I felt, rather than heard, the wheel above us slow to a creep.
 
 "Linnea," I said. "Every strand."
 
@@ -96,19 +96,19 @@ She understood me at once. "It's the weight that breaks them. The wind only adds
 
 It was the first time in my life I had been told to use it by somebody who wasn't afraid of it. I crawled across the floor on my knees. Fitch opened one eye.
 
-"Em," he said. "I know that face. It is the face you make before an odd thing happens."
+"Em," he said. "I know that face. It's the face you make before an odd thing happens."
 
 "Hold still."
 
-"I am on a bar. I am not going anywhere."
+"I'm on a bar. I'm not going anywhere."
 
 I laid my hand flat on his sleeve. The cold came up from my heels all the way, the small cold of Lightness, which is the oldest thing I have and the plainest. I let it run down my arm into him until I felt a hollow where the weight should be, the exact shape of me. Fitch is as big as two of me, and when I was done he was as big as one. He gave a sort of hiccup. His whole body rose a little against the bar, as a boat rises when a man steps out of it.
 
-"Oh," said Fitch, in a very small voice. "Oh, that is quite horrible. I like it."
+"Oh," said Fitch, in a very small voice. "Oh, that's quite horrible. I like it."
 
 "Hold on with both arms."
 
-"I have never held on with so little."
+"I've never held on with so little."
 
 Above us the strands gave a thin, high note, and went quiet. I didn't know whether that was better.
 
@@ -134,7 +134,7 @@ I felt it before it came. The air in the shaft changed. It went still and then i
 
 The Well breathed out.
 
-I have never heard anything like it, and I hope to hear it again from a long way off. It came up the shaft wall in a single roar, a wet black wind with the cold of a cellar in it, and it hit us side-on like a hand thrown against a door. The cage didn't move. The vines tore sideways from the lip and streamed out past us. My hair went flat. Linnea's pole went rattling out of her armpit and hung in the air by its cap and fell, and the whole of the wind pushed on the brass and on the six of us and on the rope above, and the cage didn't move, and the two strands sang like wires.
+I've never heard anything like it, and I hope to hear it again from a long way off. It came up the shaft wall in a single roar, a wet black wind with the cold of a cellar in it, and it hit us side-on like a hand thrown against a door. The cage didn't move. The vines tore sideways from the lip and streamed out past us. My hair went flat. Linnea's pole went rattling out of her armpit and hung in the air by its cap and fell, and the whole of the wind pushed on the brass and on the six of us and on the rope above, and the cage didn't move, and the two strands sang like wires.
 
 "Six," said Dross. "Seven." He was shouting. "Eight."
 

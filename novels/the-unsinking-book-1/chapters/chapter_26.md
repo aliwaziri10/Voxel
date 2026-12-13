@@ -10,13 +10,13 @@ Cindra sat across from me with her chits spread on the board. She had ruled thre
 
 "That's trade," I said.
 
-"That is a man who has found a hole in the world." She pushed the basket an inch toward me with one finger. "Eat what you like. Do not break your teeth where I can hear."
+"That's a man who has found a hole in the world." She pushed the basket an inch toward me with one finger. "Eat what you like. Don't break your teeth where I can hear."
 
 A boy knocked at the yard gate, and Cindra went out to it with the chit still in her hand.
 
 He was the baker's smaller boy, floured to the elbows. I stayed at the window. He took his cap off to speak to her, which told me how bad it was.
 
-"The flour is at the landing," he said. "Six sacks. It has stood since yesterday and the damp is getting in, and the master's two boys cannot push a barrow along the lip road, they have tried, they sat down in it. Is the cart out?"
+"The flour is at the landing," he said. "Six sacks. It has stood since yesterday and the damp is getting in, and the master's two boys can't push a barrow along the lip road, they've tried, they sat down in it. Is the cart out?"
 
 His eyes went to the shape under the sheet in the corner of the yard. One end of it showed, with a bare nail in the tailboard where the tag had hung.
 
@@ -26,11 +26,11 @@ The boy put his cap back on and went away down the lane with his head low, a boy
 
 Cindra stood at the gate a long time after he had gone. When she came in she sat down in front of her columns and looked at the one marked FLOUR.
 
-I did a sum of my own. I want that on the record, because I have been accused since of acting without thinking, and this once I did think. It was a short sum.
+I did a sum of my own. I want that on the record, because I've been accused since of acting without thinking, and this once I did think. It was a short sum.
 
-A barrow with six sacks on it weighed about four of me. I could take one of me off it, and no more, which Anselm had made me say back to him until I said it in my sleep. That left three of me, which is a great deal of barrow. But a boy who has spent a spring running ledge stairs under a belt of river stones can push three of himself along a road, if he is stubborn, and I have never been anything else.
+A barrow with six sacks on it weighed about four of me. I could take one of me off it, and no more, which Anselm had made me say back to him until I said it in my sleep. That left three of me, which is a great deal of barrow. But a boy who has spent a spring running ledge stairs under a belt of river stones can push three of himself along a road, if he's stubborn, and I've never been anything else.
 
-Fitch could have done it in half the time with Bearing. His palms had bled through their strips two days before, and Linnea had forbidden him every rope, handle and door, and he obeyed her because he was frightened of her. Linnea would have wanted the number. She would have ruled a stair and a column, and I would have been sensible, and the flour would have gone on standing in the damp. So I told neither of them.
+Fitch could have done it in half the time with Bearing. His palms had bled through their strips two days before, and Linnea had forbidden him every rope, handle and door, and he obeyed her because he was frightened of her. Linnea would have wanted the number. She would have ruled a stair and a column, and I'd have been sensible, and the flour would have gone on standing in the damp. So I told neither of them.
 
 I went to the baker at noon by the back lane.
 
@@ -44,7 +44,7 @@ His yard stood on the lip road just short of the third lamp, which is why Cindra
 
 "Has enough to think about."
 
-He narrowed his eyes. I thought he would send me home. Instead he wiped his hands on his apron, which only moved the flour about, and said, "Then I have not asked you, and you have not answered. Two coppers a trip and a bun."
+He narrowed his eyes. I thought he would send me home. Instead he wiped his hands on his apron, which only moved the flour about, and said, "Then I've not asked you, and you've not answered. Two coppers a trip and a bun."
 
 "Three. Without the bun."
 
@@ -68,7 +68,7 @@ The lamps were lit when I came out on the lip road, one, two, three, each with a
 
 He looked at the barrow. He looked at the sacks, and at the coat, and then he studied the sky with great attention.
 
-"I have not seen a barrow," he said. "My eyes are poor at the end of a shift. I cut a tag two days ago and I have not been well since." He didn't look at me while he said it. "The guild's board says carts."
+"I've not seen a barrow," he said. "My eyes are poor at the end of a shift. I cut a tag two days ago and I've not been well since." He didn't look at me while he said it. "The guild's board says carts."
 
 "I know," I said. "I read it."
 
@@ -92,7 +92,7 @@ A square of paper was tied to the post at the height of my chest. The wind had b
 
 The baker came out with a lantern at the crash. He took in the barrow on its side, the sacks, and the boy attached to his lamp post, and said a word I won't write down, and he took me by the belt, not the coat, as you take in a kite, and walked me into the cellar. He stood the last two sacks inside himself, grunting, and wouldn't let me touch them.
 
-"You are the color of my dough," he said.
+"You're the color of my dough," he said.
 
 He counted fifteen coppers into my hand, and then, after a pause, a sixteenth, and put the bun on top. I didn't argue about the bun.
 
@@ -114,11 +114,11 @@ I sat. I could feel the chair but not my legs.
 
 "Not past the third lamp." I thought that would help. It didn't.
 
-"In your father's coat, with a thing the hall has not finished arguing about, and nobody there to say stop." Her voice didn't go up. Cindra's voice never goes up. It goes level, and then it goes low, and that's when the pots in the house stand very still. "Do you know what Master Ferrow is reading tonight? A record. Every line of it is a thing you did by daylight, in front of a Witness, with Fitch on a rope and Linnea at a desk. You have written a page of your own in the dark, for a baker. Do you know what it will say? That the auditor hauls for coin with a thing he swears he cannot do."
+"In your father's coat, with a thing the hall hasn't finished arguing about, and nobody there to say stop." Her voice didn't go up. Cindra's voice never goes up. It goes level, and then it goes low, and that's when the pots in the house stand very still. "Do you know what Master Ferrow is reading tonight? A record. Every line of it is a thing you did by daylight, in front of a Witness, with Fitch on a rope and Linnea at a desk. You have written a page of your own in the dark, for a baker. Do you know what it will say? That the auditor hauls for coin with a thing he swears he can't do."
 
-"I did not swear."
+"I didn't swear."
 
-"Do not be clever. I have no room for clever tonight." She still had hold of my belt. I saw that her knuckles were white and that her hand wasn't quite steady. "I came in and the chest was open and the coat was gone, and I did not need to be told where. I have been standing in this kitchen. When you came through that door in it, with the left shoulder down, I did not know for one breath which of you it was."
+"Don't be clever. I have no room for clever tonight." She still had hold of my belt. I saw that her knuckles were white and that her hand wasn't quite steady. "I came in and the chest was open and the coat was gone, and I didn't need to be told where. I've been standing in this kitchen. When you came through that door in it, with the left shoulder down, I didn't know for one breath which of you it was."
 
 I couldn't answer that. I opened my fist on the table instead. Fifteen coppers, and a bun.
 
@@ -128,7 +128,7 @@ Cindra looked at the coppers for a long time. Then she took the bun, examined it
 
 "I did it for the flour."
 
-"I know why you did it for the flour." She had her back to me. "You will not do it again."
+"I know why you did it for the flour." She had her back to me. "You'll not do it again."
 
 She didn't ask for a promise. She had asked me for one before, about a lamp and a crate, and I knew exactly how I had kept it.
 

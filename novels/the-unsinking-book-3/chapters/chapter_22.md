@@ -4,9 +4,9 @@ Fitch dropped a bone stick, and the whole room flinched.
 
 It was a small noise, a dry clack on stone, but the Reckoning House was a place where nothing had been dropped in a very long time. Haskell turned her head and looked at the stick where it lay. Fitch looked at it too. Then he bent and picked it up in both hands, as a man picks up a bird that has fallen out of a tree, and set it back in the rack in the exact gap it had come from.
 
-"I am sorry," he said. "It was heavier than it looked."
+"I'm sorry," he said. "It was heavier than it looked."
 
-"They are all heavier than they look," said Haskell. "Count it as a lesson. Most of the House has not learned it."
+"They're all heavier than they look," said Haskell. "Count it as a lesson. Most of the House hasn't learned it."
 
 It was not yet full light. She had led us there along the back of the Shelf in a grey that was hardly day, her shawl pulled tight and her stick tapping the rock in front of her, and she had not said one word on the way. Sorrel had come with us as far as the door, looked up at the low roof, and sat down on the step outside with a heel of bread, where she could, she said, keep an ear on the real sky. She was the only one of us who did not have to go in.
 
@@ -32,15 +32,15 @@ I counted. I couldn't help it. It's a habit I have caught from Dross, along with
 
 "Forty-three," said Linnea, who had counted faster.
 
-"Forty-three cuts over two winters," said Haskell. "Forty Ribs in the gallery, and three more in the old workings below the Stair foot that nobody has walked since my grandmother's day. I walked there in the autumn. I did not tell the Master. I went down with a lamp and a rope and I put my hand on the walls, and where the iron should have been there was a channel the width of a man's arm, and a bright seam in the stone."
+"Forty-three cuts over two winters," said Haskell. "Forty Ribs in the gallery, and three more in the old workings below the Stair foot that nobody has walked since my grandmother's day. I walked there in the autumn. I didn't tell the Master. I went down with a lamp and a rope and I put my hand on the walls, and where the iron should have been there was a channel the width of a man's arm, and a bright seam in the stone."
 
 "A clean cleave," said Fitch.
 
-"The cleanest I have seen. A Delver's work. A good one."
+"The cleanest I've seen. A Delver's work. A good one."
 
 "Then why do they ring true?" said Linnea. "Two of the forty rang wrong yesterday. The rest rang like bells."
 
-"Because he is careful, and I do not say it kindly." Haskell took a short iron plug from her sleeve and set it on the table, a thick stub as long as my hand, dark with grease. "He cuts the core through a hand above the foot and a hand below the head, and draws the middle out in lengths. Then he drives a plug like this into each end and greases it in, and the Rib rings true to anyone who knocks. It stands. It will go on standing until it is asked to carry. Thirty-eight of the forty he has done so. Two he did in haste, in the cold of one night, and you have heard them."
+"Because he's careful, and I don't say it kindly." Haskell took a short iron plug from her sleeve and set it on the table, a thick stub as long as my hand, dark with grease. "He cuts the core through a hand above the foot and a hand below the head, and draws the middle out in lengths. Then he drives a plug like this into each end and greases it in, and the Rib rings true to anyone who knocks. It stands. It'll go on standing until it's asked to carry. Thirty-eight of the forty he has done so. Two he did in haste, in the cold of one night, and you've heard them."
 
 I looked at the plug. It was a small ugly thing, and it had held up a piece of the world for two winters by being polite.
 
@@ -54,11 +54,11 @@ They were all the same. I do not mean that they said the same thing. I mean that
 
 TRUE.
 
-"Every one," said Haskell. "I asked if the Ribs were being cut. I asked who had given the order. I asked what was done with the iron. Four letters, four answers, and the same word at the foot of every one. I have kept a tally for thirty years, Auditor, and I have never been answered with a word that was not an answer."
+"Every one," said Haskell. "I asked if the Ribs were being cut. I asked who had given the order. I asked what was done with the iron. Four letters, four answers, and the same word at the foot of every one. I've kept a tally for thirty years, Auditor, and I've never been answered with a word that wasn't an answer."
 
 "The stamp," said Linnea slowly.
 
-"The stamp." Haskell's mouth was thin. "I will not say more than that. I do not say who holds it. I say it was pressed on those pages, and it was pressed on the iron that goes out by the lower spur in the middle of the night, cart after cart, and the iron is called sound, and the Ribs are called whole, and the House is told to be at peace." She put one thin finger on the red word. "It is a very easy thing, to be told a thing is true. I have thought about that a great deal this winter."
+"The stamp." Haskell's mouth was thin. "I'll not say more than that. I don't say who holds it. I say it was pressed on those pages, and it was pressed on the iron that goes out by the lower spur in the middle of the night, cart after cart, and the iron is called sound, and the Ribs are called whole, and the House is told to be at peace." She put one thin finger on the red word. "It's a very easy thing, to be told a thing is true. I've thought about that a great deal this winter."
 
 I thought of Vey, who had told me to ask the Reckoner, and who hadn't said why. I looked at the word in front of me and felt a thing I hadn't expected, which wasn't anger. It was tiredness, as if I had been carrying a weight a long way and had just been told how far I still had to go.
 
@@ -66,7 +66,7 @@ Fitch put up his hand like a boy in a schoolroom.
 
 "Master Haskell. If the Ribs are cut, why has the Shelf not fallen?"
 
-"Because the Ribs are not the whole of it, and I was about to come to it." She looked at him with very nearly approval. "A good question. Auditor, you may close your mouth. Come with me."
+"Because the Ribs aren't the whole of it, and I was about to come to it." She looked at him with very nearly approval. "A good question. Auditor, you may close your mouth. Come with me."
 
 She took a lamp from a hook and led us through a low door at the back of the room, and down a passage so narrow that Fitch went sideways, and out onto a landing.
 
@@ -80,35 +80,35 @@ She held the lamp up. A dull line of metal showed in the wall, thick as a man's 
 
 "And now?" said Linnea.
 
-"Fourteen." She let the lamp fall. "Do your sum, girl. I know you are itching to."
+"Fourteen." She let the lamp fall. "Do your sum, girl. I know you're itching to."
 
 Linnea didn't take offence. She took out her pencil, and her book, and went down on one knee on the cold stone with the page against the other, and began to write in the tiny square hand I had watched since the first week. She muttered as she wrote. I caught words, landings, and spans, and weight at the head. Fitch leaned over her shoulder and breathed on the paper, and she said without looking up that if he breathed on it again she would cleave him.
 
-"Seven landings," she said at last. "Fourteen cores, one pair to a landing. A landing holds on one core if it is asked to hold little. A full Stair is not little. A landing needs both."
+"Seven landings," she said at last. "Fourteen cores, one pair to a landing. A landing holds on one core if it's asked to hold little. A full Stair isn't little. A landing needs both."
 
 "And?"
 
-"And Vask cuts a core in a night when he is sure of his time," she said. "He has had two winters and he was never in a hurry. He is short of time now, because the audit is here." She tapped the page. Her pencil stopped. "Fourteen cores, seven pairs. Take one core from three different landings and three landings are standing on one leg. Not a crowd on them. Not the climb."
+"And Vask cuts a core in a night when he's sure of his time," she said. "He has had two winters and he was never in a hurry. He's short of time now, because the audit is here." She tapped the page. Her pencil stopped. "Fourteen cores, seven pairs. Take one core from three different landings and three landings are standing on one leg. Not a crowd on them. Not the climb."
 
 "The climb," I said.
 
 Nobody spoke. Haskell raised the lamp until I could see the whole turn of the Stair above us, going up and round into the black.
 
-"There is a day coming," she said, "when the whole Shelf goes up it, behind the Speaker, in good coats. I do not know the date. The Examiner knows it. I think the Master of the Ribs knows it better. And I think the Master needs the audit, Auditor, because the iron in the Stair cannot be cut by a man the House is watching. It can be cut by a man who is helping the Auditor to climb."
+"There's a day coming," she said, "when the whole Shelf goes up it, behind the Speaker, in good coats. I don't know the date. The Examiner knows it. I think the Master of the Ribs knows it better. And I think the Master needs the audit, Auditor, because the iron in the Stair can't be cut by a man the House is watching. It can be cut by a man who is helping the Auditor to climb."
 
 I understood her then. It went through me slowly, like cold water through a coat.
 
-Vask hadn't been delaying the audit. He had been waiting for it. I had come all the way down the Well to find the man who was cutting the Ribs, and he had met me at the Stair foot with his good coat on and shown me a staged fortieth Rib and said, with perfect sorrow, that he was sorry I couldn't see more. He had needed me to look the other way. He had needed me to be satisfied. When I was, I would climb, and he would have the Stair.
+Vask hadn't been delaying the audit. He had been waiting for it. I had come all the way down the Well to find the man who was cutting the Ribs, and he had met me at the Stair foot with his good coat on and shown me a staged fortieth Rib and said, with perfect sorrow, that he was sorry I couldn't see more. He had needed me to look the other way. He had needed me to be satisfied. When I was, I'd climb, and he would have the Stair.
 
 I had thought of it as a thing I was finding out. It was a thing I was being used for.
 
-"It is not an audit now," I said. My voice sounded odd. "Is it?"
+"It's not an audit now," I said. My voice sounded odd. "Is it?"
 
 "No," said Haskell.
 
-"It is a rescue."
+"It's a rescue."
 
-"I did not use that word," said the Reckoner, and laid a thing in my hand.
+"I didn't use that word," said the Reckoner, and laid a thing in my hand.
 
 It was one of her sticks, the smallest, a hand's length of pale bone, smooth with handling. The cuts down the side were neat. I turned it to the lamp and read them, and I didn't need Dross to tell me what they said, because I had counted them in the Reckoning House without knowing I was doing it, and I had seen the notches on the table too. Fourteen small cuts, and three long ones beside them.
 

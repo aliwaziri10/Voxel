@@ -42,13 +42,13 @@ The tall man didn't waste a breath on the road. He went to the foot of the steps
 
 "That will do for a while," said the tall man.
 
-The storekeeper looked up toward the noise for what couldn't have been longer than a swallow. Then he looked at the six crates on the shelf, and at the edge. I saw him work it out, because I would have worked it out the same way. A crate on a shelf with a boy and a lamp beside it was proof. A crate at the bottom of the Well was nothing at all. An empty box swinging on a rope could have come from anywhere.
+The storekeeper looked up toward the noise for what couldn't have been longer than a swallow. Then he looked at the six crates on the shelf, and at the edge. I saw him work it out, because I'd have worked it out the same way. A crate on a shelf with a boy and a lamp beside it was proof. A crate at the bottom of the Well was nothing at all. An empty box swinging on a rope could have come from anywhere.
 
-"All of it," he said. "Over. Boy, you will hold."
+"All of it," he said. "Over. Boy, you'll hold."
 
 "I'm holding," said Fitch.
 
-"You on your belly. When the weight comes on, you take it off him, or he goes with it." He nodded at the foot of the rail. "I will not stop sending them because he is tired."
+"You on your belly. When the weight comes on, you take it off him, or he goes with it." He nodded at the foot of the rail. "I'll not stop sending them because he's tired."
 
 It wasn't a threat in the voice. It was a piece of information, like the price of coal. The two men had the second crate already tipping, and they hadn't bothered to open Fitch's turn or ask him whether he was ready.
 
@@ -68,25 +68,25 @@ By the fourth I understood what I was doing. Every crate I made light went down 
 
 Between the third and the fourth the storekeeper squatted down beside me. He did it with a little groan, like any man of his age, and set the lamp between us where it wouldn't trouble his eyes.
 
-"You are very good at this," he said. "I should like you to know that I mean it. I have handled loads all my life and I have never seen one go so sweetly."
+"You're very good at this," he said. "I should like you to know that I mean it. I've handled loads all my life and I've never seen one go so sweetly."
 
 I didn't answer. My jaw wasn't working well.
 
-"They will ask you what you did tonight. You will say you were trying to stop a thief." He watched the crate slide past my shoulder. "And a hundred people will say they saw you lie on your belly and send his goods down to him as fast as ever you could. Which do you suppose a gentleman with a small grey book will write?"
+"They'll ask you what you did tonight. You'll say you were trying to stop a thief." He watched the crate slide past my shoulder. "And a hundred people will say they saw you lie on your belly and send his goods down to him as fast as ever you could. Which do you suppose a gentleman with a small grey book will write?"
 
 "I'm tied," I said.
 
 "So is a bucket."
 
-He patted me between the shoulders and got up. I would like to report that I thought of a fine answer. I thought of nothing except that he had tied the knot himself, and that nobody on the road was near enough to know whose hands had done it. Linnea's thin answer had just got thinner.
+He patted me between the shoulders and got up. I'd like to report that I thought of a fine answer. I thought of nothing except that he had tied the knot himself, and that nobody on the road was near enough to know whose hands had done it. Linnea's thin answer had just got thinner.
 
 Fitch had heard. He couldn't turn his head far, but he turned his eyes.
 
-"I saw him tie it," he said. "I will tell them."
+"I saw him tie it," he said. "I'll tell them."
 
-"They will say you are my friend."
+"They'll say you're my friend."
 
-"I am your friend." He said it with real puzzlement, as if I had offered him a very poor objection. "I also have eyes. I can have both. Lift."
+"I'm your friend." He said it with real puzzlement, as if I had offered him a very poor objection. "I also have eyes. I can have both. Lift."
 
 Linnea would have seen it sooner. I lay with my cheek on the stone and tried to think as she would. One crate was gone to rock in the open and couldn't be gathered up. Its box still hung under the shelf, and a box was only wood. What the town had seen it had seen from a long way up, at dusk. What Lowell needed was a crate he could put his hand on, with the lid off and the rock in it, and there were three left.
 
@@ -98,7 +98,7 @@ It wasn't far. It was a finger's width, then two. The rope at my waist came roun
 
 "I have it."
 
-"You have not got anything. You are above it."
+"You've not got anything. You're above it."
 
 He was right. I pulled myself down the rope hand over hand, got my knee under the rail, and hooked it there. I laid my hand on the crate. The cold was waiting for me. It had stopped coming down my arm and started simply being in it, and the crate went light, and Fitch eased, and they let it go.
 
@@ -110,7 +110,7 @@ It was the dreadful tune from Lowell's stair. He hummed it through his teeth, in
 
 "It helps," said Fitch.
 
-"It does not help me."
+"It doesn't help me."
 
 "You aren't the one holding," said Fitch, which was true, and hummed louder.
 
@@ -122,18 +122,18 @@ I didn't move toward it. I turned my head to Fitch, and I saw his arms. They sho
 
 "How many is that?" I said.
 
-He knew what I was asking. "Do not make me do sums."
+He knew what I was asking. "Don't make me do sums."
 
 "Fitch. How many have you got?"
 
-"Linnea said six." He shut his eyes. "The light ones are little ones. You have been keeping them little." His lips moved. "There has been that many little ones." He opened one hand just far enough to show me his fingers, all of them, and shut it again quickly.
+"Linnea said six." He shut his eyes. "The light ones are little ones. You've been keeping them little." His lips moved. "There has been that many little ones." He opened one hand just far enough to show me his fingers, all of them, and shut it again quickly.
 
 Five. He had one small draw left to him, and a crate with no hand on it wouldn't be a small one. Behind my boots sat the seventh, with its split corner and its stuffing of sacking, the only one that hadn't yet moved.
 
-"That one stays," I said to the storekeeper. "He has nothing left. If you put the sixth on him he will Crush, and the rope will run, and it will take your man's hand off."
+"That one stays," I said to the storekeeper. "He has nothing left. If you put the sixth on him he will Crush, and the rope will run, and it'll take your man's hand off."
 
 The storekeeper did me the honor of considering it. He looked at Fitch's arms, and at his own man, who went pale and began picking at the turn on his wrist with real urgency. Then he looked at the grille, where a board had split and Anselm's voice, high up and out of breath, was telling persons to get out of an old man's way.
 
-"I think," said the storekeeper, "that you will find the strength between you."
+"I think," said the storekeeper, "that you'll find the strength between you."
 
 He put his boot to the sixth crate and sent it over the edge himself, all at once, with no hand on the line but Fitch's.

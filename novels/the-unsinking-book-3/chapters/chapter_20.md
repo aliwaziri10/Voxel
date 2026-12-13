@@ -4,7 +4,7 @@ The roof opened over our heads like a sheet being torn.
 
 It made no noise I could name. There was a long dry ripping, and a line of bright stone ran across the ceiling five paces behind us, thin as a thumbnail, with grey dust sifting out of it. Dross opened his mouth.
 
-"That is one," he said.
+"That's one," he said.
 
 The ceiling fell in.
 
@@ -12,9 +12,9 @@ Not all of it. A wedge of rock the size of a door came down out of the line and 
 
 Beyond that, in the dust, a small grey light. The door. Ferrow's door.
 
-"He is cutting the roof," said Dross, in a high flat voice. "From the other side of the bolt. He cannot see us. He is cutting it by the line."
+"He's cutting the roof," said Dross, in a high flat voice. "From the other side of the bolt. He can't see us. He's cutting it by the line."
 
-"A Gift will not touch a person," said Linnea. She was on one knee with her pole across her thighs and her ledger clamped under her arm, and she said it as one says a prayer that's losing its hold. "It will not touch a person. It will touch the roof. The roof is permitted."
+"A Gift won't touch a person," said Linnea. She was on one knee with her pole across her thighs and her ledger clamped under her arm, and she said it as one says a prayer that's losing its hold. "It'll not touch a person. It'll touch the roof. The roof is permitted."
 
 "I don't think the roof was told," said Fitch.
 
@@ -28,15 +28,15 @@ It came out of the dark beyond us and went over our heads like a pencil over pap
 
 "Yes."
 
-Brindle put his apple in his coat. I will remember that to the end of my days. He took out the apple, which was half eaten, and he put it away with great care, as a man might fold a letter, and then he laid both his broad hands flat against the roof and set his feet apart.
+Brindle put his apple in his coat. I'll remember that to the end of my days. He took out the apple, which was half eaten, and he put it away with great care, as a man might fold a letter, and then he laid both his broad hands flat against the roof and set his feet apart.
 
 Brindle stands better than any man alive. I had been told so, and I hadn't seen it. The gallery grew still around him as a pond goes still. The dust stopped falling. The stone above us took on the quality of a thing that has made up its mind, and I felt, through my boots, through the floor, the whole weight of the mountain settle onto his hands and be refused.
 
-"Standing," said Dross, quietly. "He is making the roof immovable. It will hold." And he put out his own hand, long and white, and a slab of slate came out of the floor under the second line, grey and smooth, rising on its edge like the lid of a coffin, and wedged itself between floor and ceiling.
+"Standing," said Dross, quietly. "He's making the roof immovable. It'll hold." And he put out his own hand, long and white, and a slab of slate came out of the floor under the second line, grey and smooth, rising on its edge like the lid of a coffin, and wedged itself between floor and ceiling.
 
 "Fitch."
 
-"I am doing it. I am doing it." He had torn a hatch plate off the wall with both hands, the iron plate with its notches, and he was working it between his palms like dough. It ran, and spread, and became a long flat strap, and he flung it up and over the first crack and pressed it to the roof with his whole body, grunting. "Iron does not like this. I do not like this. We are all of us in agreement."
+"I'm doing it. I'm doing it." He had torn a hatch plate off the wall with both hands, the iron plate with its notches, and he was working it between his palms like dough. It ran, and spread, and became a long flat strap, and he flung it up and over the first crack and pressed it to the roof with his whole body, grunting. "Iron doesn't like this. I don't like this. We're all of us in agreement."
 
 For three breaths it held. I saw it hold. The slate stood. The strap lay across the stone like a bandage. Brindle's face went the color of tallow and the sweat ran off his chin, and above him the line paused, uncertain.
 
@@ -48,7 +48,7 @@ It ran straight through the slate as if the slate were a rumor, parting it clean
 
 She was under it. She had gone to the wall, to the wedge, to the gap, to look at the way out, and she was standing in it with her pole in one hand and her brace gleaming at her knee and her face turned up. The roof above her had a bright line across it, and the line was widening, and the stone on either side of the line had begun to sag toward her, a long grey belly of rock the size of a cart.
 
-I can't tell you what I thought. I have tried. I didn't think of the Book, or the audit, or my own hands. I thought: she can't run. I thought: that knee. I thought it so loudly that I felt it in my teeth.
+I can't tell you what I thought. I've tried. I didn't think of the Book, or the audit, or my own hands. I thought: she can't run. I thought: that knee. I thought it so loudly that I felt it in my teeth.
 
 My hands went cold.
 
@@ -68,15 +68,15 @@ Above Brindle the roof sagged by the width of a finger. I saw it go. His hands c
 
 Fitch's strap slid off the crack and hung from his fist like a ribbon. He stared at it. It stayed in the shape he had made, long and flat, and it didn't move, and it didn't weep, and it was no longer his.
 
-"I cannot feel it," he said. His voice cracked. "Em. I had it. I had it in my hand. It is not there."
+"I can't feel it," he said. His voice cracked. "Em. I had it. I had it in my hand. It's not there."
 
 "Stop talking," said Linnea.
 
 She hadn't moved. She stood under the great grey belly of stone with her face turned up and her chin lifted, and I understood, a long time before I should have, that she wasn't afraid of the roof. She was afraid of me.
 
-"Em," she said. She spoke very quietly and very exactly. "Whatever you are doing, do not stop doing it until I am out from under this. Do you understand? Do not stop and do not breathe out."
+"Em," she said. She spoke very quietly and very exactly. "Whatever you are doing, don't stop doing it until I'm out from under this. Do you understand? Don't stop and don't breathe out."
 
-"I do not know what I am doing."
+"I don't know what I am doing."
 
 "Then do it harder."
 
@@ -96,7 +96,7 @@ I don't remember the running. I remember the dust, and Sorrel's weight on my sle
 
 I understood what that meant a moment too late.
 
-"Em." Linnea, ahead, white-faced, with her hand out toward me. "Em, the line. When you are gone, it will start again."
+"Em." Linnea, ahead, white-faced, with her hand out toward me. "Em, the line. When you're gone, it'll start again."
 
 "I know."
 

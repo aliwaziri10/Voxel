@@ -8,13 +8,13 @@ A boy sat on the wheel house roof with his legs over the gutter. He was a first-
 
 "Nobody move," said Ferrow, mildly, from his chair. Nobody had been going to.
 
-Cold came up into my wrist. It was the old cold, the one I had spent the summer learning to sit on, and it knew exactly how far up that roof was. A hair of Lift would make the boy weigh as much as a sleeping cat. It wouldn't get me up to him. That part I would have to do with my hands.
+Cold came up into my wrist. It was the old cold, the one I had spent the summer learning to sit on, and it knew exactly how far up that roof was. A hair of Lift would make the boy weigh as much as a sleeping cat. It wouldn't get me up to him. That part I'd have to do with my hands.
 
-"You will use nothing today," Anselm had said. "Not a hair of it." And behind me, at the end of the table, sat a man with a grey book who wanted to know how a column began.
+"You'll use nothing today," Anselm had said. "Not a hair of it." And behind me, at the end of the table, sat a man with a grey book who wanted to know how a column began.
 
 I said the gate to myself, the way Anselm had told me. The cold stayed where it was.
 
-"He is not stuck," said Linnea, beside me, in her ledger voice. "He is hiding. Stuck people look down."
+"He's not stuck," said Linnea, beside me, in her ledger voice. "He's hiding. Stuck people look down."
 
 She was right. The boy was looking at the long table with the black scale on it, and he looked at it the way a goat looks at a dog.
 
@@ -48,15 +48,15 @@ Fitch wound it twice and braced, and I watched him go heavy the way Loam goes he
 
 The first hold was the trouble. The wall of the arch rose sheer for the height of two men, and the only thing to grip was a lamp bracket of black iron, rusted to a crust. I put a boot on it. It folded like wet paper.
 
-"Not that," said a voice behind me. "It is rotten."
+"Not that," said a voice behind me. "It's rotten."
 
 Lucan Valcourt came out of the line in his pressed coat, and laid his bare palm flat on what was left of the bracket. The iron went soft under his hand like warm wax. He drew it out and down into a stout square step, pushed the end into the mortar, and the metal set again, cold and hard, in the time it takes to tie a boot.
 
-"Do not say anything," said Lucan.
+"Don't say anything," said Lucan.
 
 "Thank you."
 
-"I said not to." He looked annoyed with his own hand. "It will hold a horse. Go up."
+"I said not to." He looked annoyed with his own hand. "It'll hold a horse. Go up."
 
 "The next one is the crack by the corner stone," said Linnea, and pointed her pole at it, and Lucan looked at her, and at the pole, and turned his back on both of us in the manner of a boy who had decided not to be asked to do it twice. When I looked again there was a second step in the crack.
 
@@ -70,7 +70,7 @@ The cold in my wrist leaned toward the boy like a dog at a door. I said the gate
 
 "Any gate. Give me your hand."
 
-"I cannot. I am holding my sins."
+"I can't. I'm holding my sins."
 
 "Then give me the sins."
 
@@ -82,7 +82,7 @@ This was no crack. A whole sheet of the roof, the size of a door, let go togethe
 
 We swung. The rope snapped taut. Below me Fitch grunted, one low animal note, and I heard cobbles shift.
 
-"I have you," he said. "I have you. Do not do anything clever."
+"I have you," he said. "I have you. Don't do anything clever."
 
 "He has you," said Linnea, from a long way below.
 
@@ -110,9 +110,9 @@ He didn't hurry. He crossed the cobbles with the grey book shut under his arm an
 
 "Master Thale," he said. "I was watching your hands."
 
-"They are not much to watch."
+"They're not much to watch."
 
-"I thought that, at the start." He bent and looked at the sock. "You went up a wall and came down it on a rope, with a child on your arm and a hundred people looking, and you used nothing at all. I counted." He said it quietly, as a man admires a clean sum. "It is a rare thing, in a boy with so much to be tempted by. A boy who could have used a thing and did not. That is a column all by himself."
+"I thought that, at the start." He bent and looked at the sock. "You went up a wall and came down it on a rope, with a child on your arm and a hundred people looking, and you used nothing at all. I counted." He said it quietly, as a man admires a clean sum. "It's a rare thing, in a boy with so much to be tempted by. A boy who could have used a thing and didn't. That's a column all by himself."
 
 He opened the book, wrote one line, and closed it.
 
@@ -130,11 +130,11 @@ Linnea caught my sleeve as the line began to shuffle forward again. She hadn't s
 
 "Lowell said noon."
 
-"Lowell said noon in his study. I said noon in the shed. One of us will have to be late." She tucked the pencil behind her ear. "I have a column on that table's Bands, and I want the oat scale. It is the only scale in the grounds that has never been wrong."
+"Lowell said noon in his study. I said noon in the shed. One of us will have to be late." She tucked the pencil behind her ear. "I have a column on that table's Bands, and I want the oat scale. It's the only scale in the grounds that has never been wrong."
 
 "Anselm said to use nothing."
 
-"A scale is not a Gift."
+"A scale isn't a Gift."
 
 Lowell kept the upper years until the sun stood over the wheel house and a little past it, which suited us. Fitch went with a bun in each pocket and his cuff in his fist. We came to the grounds shed by the back path, past the beans, with Linnea limping on her pole and talking all the way about density, a word I didn't like the sound of.
 
@@ -146,7 +146,7 @@ The oat scale was gone.
 
 "Anselm," I said.
 
-"I did not take it." He hadn't turned, and the broom hadn't stopped. He said it to the cobbles, very flat, the way he had said it on the ridge. "I went to the well for water while the line was forming, and it was on its hook, and I came back, and it was not."
+"I didn't take it." He hadn't turned, and the broom hadn't stopped. He said it to the cobbles, very flat, the way he had said it on the ridge. "I went to the well for water while the line was forming, and it was on its hook, and I came back, and it wasn't."
 
 "Who was in the grounds?"
 

@@ -6,11 +6,11 @@ The storekeeper had read my name in Linnea's handwriting and said "Interesting s
 
 Linnea kept her notebook buttoned inside her coat and touched the place whenever a door opened. She no longer wrote in it where anyone could see.
 
-"I am being careful," she said, on the thirty-fifth day of spring, when I asked. "If you plan to call it hiding, say so now, so I can ignore you in advance."
+"I'm being careful," she said, on the thirty-fifth day of spring, when I asked. "If you plan to call it hiding, say so now, so I can ignore you in advance."
 
 "I was going to say your coat is lumpy."
 
-"It is a very good coat."
+"It's a very good coat."
 
 Cindra had sent me to the market with a list and a threat. Linseed oil, a leather strap for the near-side trace, and four wheel pins. "Buy them in daylight," she said, without looking up from the harness, and I understood that I wouldn't hear the end of the lip road if I lived to be as old as Anselm. Linnea came along. She said it was to buy thread, and then she bought no thread. She wanted an hour outside the House where nobody could read over her shoulder. I wanted an hour of anything that wasn't waiting.
 
@@ -20,11 +20,11 @@ It was the hour after noon, when the Well breathes out. Anyone on the Rim can te
 
 "Three coppers," said the oil seller, "for the good linseed."
 
-"Three coppers for oil that is half water."
+"Three coppers for oil that's half water."
 
-"It is the damp, miss."
+"It's the damp, miss."
 
-"It is the water," said Linnea. She unscrewed the cap and held the jar up so the whole row could watch the cloud turn in it. The oil seller discovered that he had a better jar. We came away with the oil for two coppers and a look of respect.
+"It's the water," said Linnea. She unscrewed the cap and held the jar up so the whole row could watch the cloud turn in it. The oil seller discovered that he had a better jar. We came away with the oil for two coppers and a look of respect.
 
 At the far end the road opened into a square of trodden dirt, and a board hung on a post there with two prices chalked on it. BANDED, DOUBLE. UNBANDED, SINGLE. Under it a carter's boy with a very large voice was calling for hands.
 
@@ -38,17 +38,17 @@ I knew that stride. I had been rehearsing it in my head since the vault.
 
 "Em," said Linnea, in her market voice. "Look at his wrist."
 
-"I am looking."
+"I'm looking."
 
 "Look at the edge."
 
 A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine grey dust had come off onto the linen of his sleeve. I didn't need to rub it between my fingers.
 
-"Filed to fit," said Linnea. She turned the jar in her hand without looking at it. "Eleven crates do not vanish."
+"Filed to fit," said Linnea. She turned the jar in her hand without looking at it. "Eleven crates don't vanish."
 
-"I am standing by a post. I have done nothing."
+"I'm standing by a post. I've done nothing."
 
-"That is how it starts."
+"That's how it starts."
 
 By then the carter's boy had the load ready. It was a porter's pack frame of ash poles, and strapped to it, flat, a stack of cast iron stove plates as tall as the man's chest. Two ordinary men would have dragged it between them. He heaved it onto the porter's back with a grunt of his own and shouted, to nobody, "Band rate, and no resting on the way!"
 
@@ -56,9 +56,9 @@ The porter didn't take the road. The road belonged to the carts, so Band men wit
 
 I watched the top of the frame slide along above the stalls at a steady pace. It slowed. It stopped.
 
-"He is resting," said Linnea.
+"He's resting," said Linnea.
 
-"A Band does not rest under a load."
+"A Band doesn't rest under a load."
 
 I don't remember deciding to go. I remember the iron post leaving my hand.
 
@@ -74,7 +74,7 @@ Then my weight came back from the toes up, and I landed badly.
 
 I took the paving on my left hip and the rail stone on my left shoulder and slid on my back into the porter's boots. A string flicked across my fingers. I shut my hand on it, and it snapped and came away with a cloth seller's shears on the end. They hang at every stall post, on a cord, for customers who want a handspan cut.
 
-The porter's mouth was open and no sound came out of it. The chest strap had pulled tight across his ribs, and the stack was folding him against the rail an inch at a time. His eyes opened and found mine. "It does not hold," he said, as if I might argue.
+The porter's mouth was open and no sound came out of it. The chest strap had pulled tight across his ribs, and the stack was folding him against the rail an inch at a time. His eyes opened and found mine. "It doesn't hold," he said, as if I might argue.
 
 "I know," I said. "Don't talk."
 
@@ -82,11 +82,11 @@ The porter's mouth was open and no sound came out of it. The chest strap had pul
 
 I got it down. She slid her hands under the bar, set her feet, and said a word to herself that wasn't meant for anyone else. The whole frame rose off the porter's back by a hand's breadth, as though a much larger person had picked it up. Bearing is only that, a body able to take what it couldn't take before, and the load keeps all its weight. Her arms shook anyway.
 
-"Cut," she said, in a voice gone thin. "I cannot hold it long."
+"Cut," she said, in a voice gone thin. "I can't hold it long."
 
 The cloth seller's shears were made for linen. The strap was leather as thick as two fingers. I sawed at it with my bad shoulder, and the blades bit and slipped and bit again, and each time the strap gave a fraction the porter made a thin sound. Then it parted with a crack like a whip. I caught him under the arms and hauled backward, and the pair of us slid down the rail and fetched up against a stall leg. She walked the frame three paces to the wall of hangings and lowered it with the care of a person setting down a very full bowl. It leaned there, creaking. She stood over it with her hands on her knees.
 
-"I would like a long sit-down," she said, "before I am old."
+"I'd like a long sit-down," she said, "before I'm old."
 
 The porter lay with his chest going in short pulls. When the strap came off his arm it had dragged the cuff against the rail, and the cuff had split. It lay on the paving in two pieces, grey inside and shedding dust. The skin where it had sat was white and damp, a stripe a finger wide, and he looked at it as though the wrist belonged to a stranger.
 
@@ -108,7 +108,7 @@ The place filled up quickly after that. Cloth sellers pushed their heads out thr
 
 Two men of the lamp watch came down the row in their grey coats, one tall and one in a hurry. The tall one looked at the frame, and the porter, and the pieces on the paving. He crouched and picked up the larger piece with two fingers and turned it over. The inside was bright, like a cut turnip.
 
-"That is not a Band," he said.
+"That's not a Band," he said.
 
 "It was a Band at the gate," said the caller, who had followed everyone in and was the color of milk. "He showed it to me. I looked."
 
@@ -124,7 +124,7 @@ The tall watchman wrote on a slate. He asked who had cut the strap, and I said I
 
 "Your name?"
 
-"Emrys Thale. I am an auditor at the Winding House."
+"Emrys Thale. I'm an auditor at the Winding House."
 
 The chalk stopped. "Then the House will want to hear about this," he said, and wrote it twice.
 
@@ -154,13 +154,13 @@ When I came to the stall he stopped.
 
 He said nothing for as long as it took the lamplighter to go the length of the wall. Then he said, "And the cuff."
 
-"Band rock, filed to fit. It is the grit from the crate on the lip road, Anselm. I would know it blind."
+"Band rock, filed to fit. It's the grit from the crate on the lip road, Anselm. I'd know it blind."
 
 "Where is it now?"
 
 "The watch has it. They have my name. I gave it to them."
 
-"Then it will be in the House by morning." He picked up the pot again. "It had better come from your mouth first. Tell Lowell about the cuff. All of it, or none of it. Not the half."
+"Then it'll be in the House by morning." He picked up the pot again. "It had better come from your mouth first. Tell Lowell about the cuff. All of it, or none of it. Not the half."
 
 I looked at the hinge. "To tell him how I know the grit, I have to say where I saw it. On the lip road, after dark. Past the third lamp."
 

@@ -10,19 +10,19 @@ I had meant to say it calmly. I had practiced it for the length of the kitchen p
 
 "Is that all?"
 
-"No. It is the part that you have right." He didn't reach up to steady me. It was the first time that he hadn't. "Come down, lad."
+"No. It's the part that you have right." He didn't reach up to steady me. It was the first time that he hadn't. "Come down, lad."
 
-"I cannot."
+"I can't."
 
-"Then you will hear it from the ceiling."
+"Then you'll hear it from the ceiling."
 
 But he didn't go on. He sat with his big hands hanging between his knees, and the silence went on so long that I began to hear the drip of the old pipe, which was dry now, and had one drop left in it that it couldn't get rid of. At length Linnea came down the steps. She came sideways, holding the lamp against her ribs with her forearm, for her hands were still in cloth.
 
-"I was not invited," she said. "I have come." She looked up. "You are on the ceiling."
+"I wasn't invited," she said. "I've come." She looked up. "You're on the ceiling."
 
 "I know where I am."
 
-"Good. Stay there. It is easier to think when you cannot walk about." She held out her elbow. "The copy, please."
+"Good. Stay there. It's easier to think when you can't walk about." She held out her elbow. "The copy, please."
 
 I let it drop. It didn't drop; it came down to her like a leaf, turning, and she trapped it on the top of a barrel with the lamp and bent over it. She read it for a long while. She read the columns first and the heading last, which is how she reads everything, and when she came to the line with the stroke through it she didn't move at all.
 
@@ -44,11 +44,11 @@ It was a question that hadn't occurred to me. I had swallowed the whole sheet, t
 
 "The one who took it from her hand." He shut his mouth.
 
-"I see," said Linnea. She drew a breath. "Then I have a column for what you will not say, and I shall leave it empty for the present, and you should know that an empty column is very visible." She turned to the stair. "Fitch. I know that you are there."
+"I see," said Linnea. She drew a breath. "Then I have a column for what you won't say, and I shall leave it empty for the present, and you should know that an empty column is very visible." She turned to the stair. "Fitch. I know that you're there."
 
 "I'm not," said Fitch.
 
-"You are eating."
+"You're eating."
 
 He came down with a heel of bread, followed by Sorrel, and after her Lucan, who had slept for an hour and looked worse for it. They stood among the coal looking up at me and down at the paper, and Fitch read the figure aloud with his mouth full and then said it again with it empty.
 
@@ -60,7 +60,7 @@ It was the only sensible thing that had been said. It stops. Every child in High
 
 "She has his name on the order already."
 
-"She had it on a polite order. He is safe in here under article the ninth, and under Vey's stamps." Lucan sat down on the bottom step. "An article is paper. A stamp is paper. My father has a very good pen."
+"She had it on a polite order. He's safe in here under article the ninth, and under Vey's stamps." Lucan sat down on the bottom step. "An article is paper. A stamp is paper. My father has a very good pen."
 
 Sorrel had been standing under the grating, where a little open air came down from the yard. She put up her hand for quiet without turning round.
 
@@ -68,7 +68,7 @@ Sorrel had been standing under the grating, where a little open air came down fr
 
 "Where?"
 
-"There is none." She frowned. "I have been smelling it. Every morning since the tenth, very thin, from the ridge. It comes down with the cool air. It did not come down today."
+"There's none." She frowned. "I've been smelling it. Every morning since the tenth, very thin, from the ridge. It comes down with the cool air. It didn't come down today."
 
 I looked at Anselm. He had risen from the bucket so fast that it went over.
 
@@ -82,7 +82,7 @@ We went up to the gatehouse roof, all of us, me on the end of a rope like washin
 
 "She will burn the bed." I knew her. "She would burn the door off its hinges before she sat cold."
 
-Linnea was looking at the sky and counting days on her bandages. "She knows that it is seen," she said. "We told her. Ferrow knows where she is, and has known for a week, and has not troubled to fetch her, because a woman who sits in a hut where he can see her is as good as a woman in a cupboard. He would not fetch her now unless he had a use for her." She stopped. "I do not like the next line. I am going to say it, because you will have thought of it, Thale, and it is worse if it is left to you. He has taken the Headmaster, who walked. He wants Brannoch, who will not. He may be collecting a reason for Brannoch to walk."
+Linnea was looking at the sky and counting days on her bandages. "She knows that it's seen," she said. "We told her. Ferrow knows where she is, and has known for a week, and hasn't troubled to fetch her, because a woman who sits in a hut where he can see her is as good as a woman in a cupboard. He wouldn't fetch her now unless he had a use for her." She stopped. "I don't like the next line. I'm going to say it, because you'll have thought of it, Thale, and it's worse if it's left to you. He has taken the Headmaster, who walked. He wants Brannoch, who won't. He may be collecting a reason for Brannoch to walk."
 
 Nobody contradicted her. She didn't look as if she wished to be right.
 
@@ -94,13 +94,13 @@ We stayed on the leads after the others had gone down, because somebody had to w
 
 "Fitch can do it."
 
-"Fitch cries." She looked at the ridge. "He is very gentle, and he cries the whole time, and I have to look after him." There was a long pause. "There is a clean strip in my pocket."
+"Fitch cries." She looked at the ridge. "He's very gentle, and he cries the whole time, and I have to look after him." There was a long pause. "There's a clean strip in my pocket."
 
 I did it hanging at the end of the rope, a little above her, which isn't the way that any physician would choose. I unwound the right hand first. The palm wasn't pretty. The rope had taken the skin from the heel to the roots of the fingers, and in one place it had gone deeper. I hadn't looked at it properly since the gatehouse. I had found reasons.
 
-"You may say that it is nothing," said Linnea. "People do."
+"You may say that it's nothing," said Linnea. "People do."
 
-"It is not nothing. You held me with it."
+"It's not nothing. You held me with it."
 
 "I did."
 
@@ -108,17 +108,17 @@ I did it hanging at the end of the rope, a little above her, which isn't the way
 
 It was out before I knew that it was coming. I kept my eyes on the cloth and went round her wrist once, and twice. She didn't move. Down in the yard the third rank were being taught to peel by the young Warden, and one of them shrieked with laughing, and stopped, as though she had broken a rule.
 
-"You did," said Linnea. "I have it written. I have read it over several times." She watched me tie the knot. "I wrote what happened. I did not write what I would have told you to do, if there had been time to ask me." She gave me the other hand. "There was not time to ask me."
+"You did," said Linnea. "I have it written. I've read it over several times." She watched me tie the knot. "I wrote what happened. I didn't write what I would have told you to do, if there had been time to ask me." She gave me the other hand. "There wasn't time to ask me."
 
 "What would you have told me?"
 
-"Tie it tighter," said Linnea. "It will slip."
+"Tie it tighter," said Linnea. "It'll slip."
 
 She didn't say any more, and I didn't make her. I tied it tighter. She shut her eyes against the sun, and left her hand lying in both of mine a good deal longer than the knot needed, and remarked that the barley was late.
 
 Vey climbed the ladder before we had finished. He came up one rung at a time with his ledger in his teeth, which I had never seen and don't expect to see again.
 
-"The barley cart did not come," he said, when he had taken the book out. "It was due by the paper of shelter. There is a notice on the far side of the new wall. A Warden threw it over, wrapped round a stone." He flattened it. "The Office regrets that rations cannot be delivered to a house with which it has no road."
+"The barley cart didn't come," he said, when he had taken the book out. "It was due by the paper of shelter. There's a notice on the far side of the new wall. A Warden threw it over, wrapped round a stone." He flattened it. "The Office regrets that rations can't be delivered to a house with which it has no road."
 
 We all looked down at the great grey bar across the Upper Street, with the print of two hundred hands in it. We had been proud of it.
 
@@ -130,15 +130,15 @@ We all looked down at the great grey bar across the Upper Street, with the print
 
 When I came down, at last, the girl with the plait was waiting at the foot of the ladder. She had heard the word barley. Children who have been made to wait for their food hear it through any number of floors.
 
-"We can go back," she said. She had her hands behind her. "If there is not enough. They have food at the wall. After the shift."
+"We can go back," she said. She had her hands behind her. "If there's not enough. They have food at the wall. After the shift."
 
 Linnea looked at her for a long moment. "Do you wish to go back?"
 
 "No."
 
-"Then do not offer it again. It will be taken up by a person who means well." She held out her new bandage for the child to see. "Can you tie a knot?"
+"Then don't offer it again. It'll be taken up by a person who means well." She held out her new bandage for the child to see. "Can you tie a knot?"
 
-The girl considered the knot. "That one is wrong," she said. "It will slip."
+The girl considered the knot. "That one is wrong," she said. "It'll slip."
 
 "Thale tied it."
 
@@ -146,7 +146,7 @@ The girl considered the knot. "That one is wrong," she said. "It will slip."
 
 It was a little before noon that the pipe spoke. I had gone back down, because I couldn't look at the ridge any longer, and I was sitting on the flags with the dry iron against my ear and the belt across my knees. I had knocked three and one. I had knocked it twenty times and heard nothing, not even the man with the large ears. Anselm sat on his bucket across the cellar. Neither of us had said a word since the roof.
 
-"I did not tell you," said Anselm suddenly, "because the last person I told it to was asked about it, and she went."
+"I didn't tell you," said Anselm suddenly, "because the last person I told it to was asked about it, and she went."
 
 I didn't turn my head. "Where did she go?"
 
@@ -160,18 +160,18 @@ A long scrape is danger.
 
 Anselm was on his knees beside me before the second one ended. He laid his hand on the pipe, and felt it, and then he looked along it to where it went into the dark of the wall, a round black throat as wide as a barrel.
 
-"I cannot get my shoulders in that," he said.
+"I can't get my shoulders in that," he said.
 
 The scrape came a third time, and didn't finish.
 
-He saw where I was looking. "It is a mile and a half," he said. "It is rock the whole way, over your head and under you. You will have a quarter of yourself in there, or less, and no room to turn, and if the valve at the far end is opened while you are in it you will drown in the dark, and I will be sitting here with my hand on the iron, hearing it."
+He saw where I was looking. "It's a mile and a half," he said. "It's rock the whole way, over your head and under you. You'll have a quarter of yourself in there, or less, and no room to turn, and if the valve at the far end is opened while you're in it you'll drown in the dark, and I'll be sitting here with my hand on the iron, hearing it."
 
 "Yes."
 
-"You will not go alone."
+"You'll not go alone."
 
-"You cannot fit."
+"You can't fit."
 
-"No," said Anselm, and his face worked. "I cannot."
+"No," said Anselm, and his face worked. "I can't."
 
 I began to take off my belt.

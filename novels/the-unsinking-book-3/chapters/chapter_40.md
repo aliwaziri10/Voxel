@@ -8,7 +8,7 @@ Fitch came down the passage like a loaded cart. He didn't ask who it was. He too
 
 "You won't strangle him before breakfast," said Fitch. "He has had a very trying spring."
 
-"I am not strangling him," said the man, perfectly calmly, from the air. "I am measuring him. I am a clerk of the Speaker's Office, and I have an order under seal, and you are creasing it."
+"I'm not strangling him," said the man, perfectly calmly, from the air. "I'm measuring him. I'm a clerk of the Speaker's Office, and I have an order under seal, and you're creasing it."
 
 Fitch thought about the word seal. He set the man down with great care, brushed off the front of his coat, and picked up my bread, which he didn't give back.
 
@@ -28,7 +28,7 @@ For a moment there was only the winding wheel outside.
 
 "He hasn't got one," said Fitch. He seized my wrist and shoved my sleeve up to the elbow, where there was nothing but Isaura's cord and a scab. "Look. Bare. You could have saved yourself the climb."
 
-"There is nothing to measure," said Linnea.
+"There's nothing to measure," said Linnea.
 
 Lowell laid the sheet on the desk and set the brass goose on it, and left his hand on the goose.
 
@@ -36,7 +36,7 @@ Lowell laid the sheet on the desk and set the brass goose on it, and left his ha
 
 The word sat in the room. She. I had never heard him use it of the Speaker. I had never heard him use any word at all. The clerk heard it too, and his eyes moved to Lowell and stayed there a moment, and Lowell, who had gone rather grey, didn't take it back.
 
-"He is House," said Lowell. "An auditor is House while he audits."
+"He's House," said Lowell. "An auditor is House while he audits."
 
 "The audit is closed, Headmaster. You closed it two days ago, under your own hand." The clerk was sorry to have to mention it. "The Office was told. A Warden counted."
 
@@ -44,7 +44,7 @@ So there it was. We had shut the Book to keep Vey safe, and in shutting it we ha
 
 "I'm a boy of the House whether I audit or not," I said.
 
-"You are a boy of no Terrace," said the clerk. "The House does not hold a Band for you. No House does. It was looked up."
+"You're a boy of no Terrace," said the clerk. "The House doesn't hold a Band for you. No House does. It was looked up."
 
 Anselm hadn't moved. He stood by the door with both hands on the head of the broom. "I have swept out better clerks," he said.
 
@@ -52,11 +52,11 @@ Anselm hadn't moved. He stood by the door with both hands on the head of the bro
 
 "The boy stays."
 
-"The order does not ask him to go today." The clerk smiled for the first time. "It asks me to take his length today, so that the Office may be ready for him. I have until noon."
+"The order doesn't ask him to go today." The clerk smiled for the first time. "It asks me to take his length today, so that the Office may be ready for him. I have until noon."
 
 "Why until noon?" said Linnea sharply.
 
-"Because at noon the cage goes down, and there are two names on my second paper." He touched the satchel. "If the first matter is refused, I am to proceed to the second. I hope that I shall not be asked to read it. It concerns a woman who hauls to the cage platform."
+"Because at noon the cage goes down, and there are two names on my second paper." He touched the satchel. "If the first matter is refused, I'm to proceed to the second. I hope that I shall not be asked to read it. It concerns a woman who hauls to the cage platform."
 
 My mother's name didn't need to be said. The cold was in my hands before he had finished. I shut it down hard, and shut it too hard, for Fitch, who had been leaning his weight on the desk and shaping the brass corner of it without noticing, snatched his fingers back and stared at them. The clerk saw. Nothing moved in his face. He merely unbuckled the satchel, took out a small book, wrote one line in it, and buckled the satchel again.
 
@@ -68,7 +68,7 @@ I went to the lip. It's where I go. There's a flat stone there, a little past th
 
 "Where?"
 
-"Haulers have places. I have slept in all of them. There is one under the bread ovens that is warm." She counted them off on her fingers. "He would not find you. He does not look like a person who has ever looked under anything."
+"Haulers have places. I have slept in all of them. There's one under the bread ovens that's warm." She counted them off on her fingers. "He wouldn't find you. He doesn't look like a person who has ever looked under anything."
 
 I thought about it. I thought about it far harder than I like to admit. I could be gone before the sun was a hand higher, and grow up under an oven, and nobody would ever put a cord round any part of me again. Then I thought of a second paper in a satchel.
 
@@ -80,7 +80,7 @@ I put my hand over the seventh pocket. The pebble was warm. It hadn't cooled in 
 
 "How is the weather?" I said.
 
-"There's none." Sorrel shut her eyes and lifted her face. "Nothing is coming. All my teeth are quiet. It will be still until night."
+"There's none." Sorrel shut her eyes and lifted her face. "Nothing is coming. All my teeth are quiet. It'll be still until night."
 
 I looked down. The vines below us were moving.
 
@@ -88,7 +88,7 @@ It wasn't much. They swung out from the wall, all of them together, as far down 
 
 "Sorrel," I said. "Look."
 
-She looked. She watched them go out and return three times, and her face became small. "That isn't her," said Sorrel. "That isn't the Well breathing. I would know."
+She looked. She watched them go out and return three times, and her face became small. "That isn't her," said Sorrel. "That isn't the Well breathing. I'd know."
 
 I should have called someone. I did a thing that Anselm would have had me carry stones for until I was forty. I reached for the edge of the cold place and let it out, gently, one hand's width all round, because I wanted to hear.
 
@@ -110,11 +110,11 @@ She hadn't said anything about the stamp on the audit, or about the clerk, or ab
 
 I didn't look up. If I had looked up I couldn't have got any further.
 
-"You asked me at the gate. It was the worst thing I have done, and I knew that while I was doing it, and I screamed, and all of that is true. But under it, for about one breath, when the weight went, it was the easiest thing in the world. My arms were glad." My voice had gone strange. "That is what it felt like. I am afraid that it will be easier the next time."
+"You asked me at the gate. It was the worst thing I've done, and I knew that while I was doing it, and I screamed, and all of that is true. But under it, for about one breath, when the weight went, it was the easiest thing in the world. My arms were glad." My voice had gone strange. "That's what it felt like. I'm afraid that it'll be easier the next time."
 
 The pole didn't move. I watched its iron foot for a long while. There was a little grit beside it, and an ant going round the grit.
 
-She didn't say that it was all right. She didn't say that she forgave me, for she had written down that she didn't, and she is a person who means what she writes. What she did was shift her grip on the pole, and take one short, awkward step, so that she was no longer behind me. She stood beside me, on the very edge, where a push would have done for her. Her sleeve touched my shoulder. She left it there.
+She didn't say that it was all right. She didn't say that she forgave me, for she had written down that she didn't, and she's a person who means what she writes. What she did was shift her grip on the pole, and take one short, awkward step, so that she was no longer behind me. She stood beside me, on the very edge, where a push would have done for her. Her sleeve touched my shoulder. She left it there.
 
 "Master Thale," said a mild voice. "It wants a few minutes of noon."
 
@@ -124,17 +124,17 @@ The clerk had come out to the lip. Behind him came Lowell, without his goose, an
 
 It was a good offer. I looked at my mother's back. Then I stood up, and held out both my arms from my sides, the way one stands for a tailor.
 
-"Measure what you like," I said. "You will find that there's nothing there."
+"Measure what you like," I said. "You'll find that there's nothing there."
 
-"Then it will be very quickly done," said the clerk.
+"Then it'll be very quickly done," said the clerk.
 
 He opened the satchel and took out a roll of cord. It wasn't the cord he had thrown round my neck. This one was old and flat and pale, wound on a bone spool, and he held the end of it under my heel with the toe of his shoe and began to draw it upward, and notches came off the spool under his clean thumb.
 
-"That is Loam," said Linnea, as the first went by. She couldn't help herself. She counts everything that passes her. "Clay. Shale."
+"That's Loam," said Linnea, as the first went by. She couldn't help herself. She counts everything that passes her. "Clay. Shale."
 
 The notches were cut deep and each was bound with a thread. They rose past my knee and past my belt. The one for Slate went by the seventh pocket, and the pebble turned so hot against my hip that I drew in my breath. Granite. Basalt. I saw Anselm's eyes follow that one and leave it. Flint.
 
-"Adamant," said Linnea. "That is eight." She stopped. "That is all there are."
+"Adamant," said Linnea. "That's eight." She stopped. "That's all there are."
 
 The clerk went on unrolling.
 
@@ -144,4 +144,4 @@ Fitch read it first, because he was tallest. I saw the buns go slack in his hand
 
 It was my name. EMRYS THALE, in small square capitals. The ink wasn't new. It had gone brown at the edges and cracked where the cord had been wound and unwound, and I didn't need a clerk or a Speaker to tell me that it had been lying on that spool, waiting, since long before anybody went down to count a single Rib.
 
-"There," said the clerk, with real satisfaction. "I did say that you would fit."
+"There," said the clerk, with real satisfaction. "I did say that you'd fit."

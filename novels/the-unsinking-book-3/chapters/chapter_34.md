@@ -1,18 +1,18 @@
 # Chapter 34: Let Go
 
-"Only the stone," said Garrick Vask again, quite gently, as one says it to a child who has been frightened by a noise in the night. "I am so sorry about the girl. It cannot be helped. A landing has to come down in one piece or not at all, and it will do it a good deal more kindly if nobody holds it up."
+"Only the stone," said Garrick Vask again, quite gently, as one says it to a child who has been frightened by a noise in the night. "I'm so sorry about the girl. It can't be helped. A landing has to come down in one piece or not at all, and it'll do it a good deal more kindly if nobody holds it up."
 
 I didn't answer him. I couldn't. I had a wrist in both my fists and a dark space under it, and the whole of my mind was a single bright wire drawn tight between my hands and her pulse.
 
 The cold had gone past my shoulders. It lay on my chest like a slab. Behind my teeth the hum had risen until I could feel it in my eyes, and the stone under my ribs was no longer stone. It was a thing that had been told something and was thinking it over.
 
-"That is three hands," said Dross, from the wall, in a voice like a thread pulled out of a hem. "The landing is three hands down. Warden Brindle is saying a word and it is not working. That is irregular. That is very irregular. I do not wish to be the one to say it."
+"That's three hands," said Dross, from the wall, in a voice like a thread pulled out of a hem. "The landing is three hands down. Warden Brindle is saying a word and it's not working. That's irregular. That's very irregular. I don't wish to be the one to say it."
 
 "Say it," said Linnea.
 
-"It is going to fall."
+"It's going to fall."
 
-I turned my head. It was the hardest thing I have done, because it meant looking away from her. Over the edge of the landing I could see Brindle, kneeling in the middle of the tilted slab with his hands spread flat on the stone, and his face was grey and slack and soaked with sweat, and his lips were still forming the shape of a word. He was holding. I don't think he knew what had happened. He was holding with the whole of himself, as a man holds a door against a flood, and the door was leaning, and the flood was me.
+I turned my head. It was the hardest thing I've done, because it meant looking away from her. Over the edge of the landing I could see Brindle, kneeling in the middle of the tilted slab with his hands spread flat on the stone, and his face was grey and slack and soaked with sweat, and his lips were still forming the shape of a word. He was holding. I don't think he knew what had happened. He was holding with the whole of himself, as a man holds a door against a flood, and the door was leaning, and the flood was me.
 
 "It's the field," I said.
 
@@ -20,11 +20,11 @@ I turned my head. It was the hardest thing I have done, because it meant looking
 
 Her voice came from below my chin, close, level. She had stopped scrabbling. She hung from my hands with her face turned up and her braid hanging over the drop like a plumb line, and she was looking at me with exactly the face she wears for a column that won't add.
 
-"Em," she said. "Listen to me. I am going to do a sum, and you are going to let me finish it."
+"Em," she said. "Listen to me. I'm going to do a sum, and you're going to let me finish it."
 
-"I am not going to let go."
+"I'm not going to let go."
 
-"I did not say that. Do the sum. There is a landing, and it has a Warden holding it up. The Warden holds it by Standing, which is a Gift that must be kept, and a kept Gift dies in your field. It is dying now. You can feel that it is dying. How many persons are on the landing?"
+"I didn't say that. Do the sum. There's a landing, and it has a Warden holding it up. The Warden holds it by Standing, which is a Gift that must be kept, and a kept Gift dies in your field. It's dying now. You can feel that it's dying. How many persons are on the landing?"
 
 "Linnea."
 
@@ -32,33 +32,33 @@ Her voice came from below my chin, close, level. She had stopped scrabbling. She
 
 "Fitch," I said. "Dross. Brindle. Me."
 
-"And on the flight, ten paces below, the Weather Hand with her fist in your coat, who has no Gift to die and a great deal of sense. That is five." She drew a breath, and it shook, and she drew another. "Five, against one. I was always very good at sums."
+"And on the flight, ten paces below, the Weather Hand with her fist in your coat, who has no Gift to die and a great deal of sense. That's five." She drew a breath, and it shook, and she drew another. "Five, against one. I was always very good at sums."
 
-"I will not."
+"I'll not."
 
-"If you let go, I will never forgive you." She said it quite calmly, in her ledger voice, and I felt it go into me like a nail. "If you do not let go, I will never forgive you either. They will all go down, and you will have killed four people and a girl who is not very important, and I shall not be at all pleased. Choose the one in which I have a chance to be angry."
+"If you let go, I'll never forgive you." She said it quite calmly, in her ledger voice, and I felt it go into me like a nail. "If you don't let go, I'll never forgive you either. They'll all go down, and you'll have killed four people and a girl who isn't very important, and I shall not be at all pleased. Choose the one in which I have a chance to be angry."
 
-"That is not a choice."
+"That's not a choice."
 
-"It is the only kind there is." Her eyes didn't leave my face. "You have done this before. You did it on a beam, in the autumn, with a boy hanging from your belt. You opened your hand. It is only a hand, Em. It is the easiest thing you own."
+"It's the only kind there is." Her eyes didn't leave my face. "You've done this before. You did it on a beam, in the autumn, with a boy hanging from your belt. You opened your hand. It's only a hand, Em. It's the easiest thing you own."
 
-"It is not." My voice broke on the word. "It is the hardest thing I own. It is the only thing I have ever been good at, holding on. Anselm made me into a person who holds on. I have a belt of stones for it."
+"It's not." My voice broke on the word. "It's the hardest thing I own. It's the only thing I have ever been good at, holding on. Anselm made me into a person who holds on. I have a belt of stones for it."
 
-"Then I am afraid you have been well taught," said Linnea, "and now you have to be taught the other half."
+"Then I'm afraid you've been well taught," said Linnea, "and now you have to be taught the other half."
 
-"Em," said Fitch, from somewhere over my shoulder. His great voice was wet and cracked. "Em, do not. I will take the landing. I will shape it. I will put a rope on it, I will wrap the whole of it in iron, I will make the ugliest thing that has ever been made. Only do not."
+"Em," said Fitch, from somewhere over my shoulder. His great voice was wet and cracked. "Em, don't. I'll take the landing. I'll shape it. I'll put a rope on it, I'll wrap the whole of it in iron, I'll make the ugliest thing that has ever been made. Only don't."
 
-"Fitch, you cannot," said Dross. "Not in the field. That is three. I am saying three. It is only a number."
+"Fitch, you can't," said Dross. "Not in the field. That's three. I'm saying three. It's only a number."
 
 "Em."
 
-That was Sorrel. She was a flight below me and a long way off, and she shouldn't have been able to make herself heard over the wind, which had begun to rise, a long low pull from the bottom of the Well like the first breath of a sleeper who has decided to wake. But she is a person who has spent her whole life making herself heard over weather. I didn't look down. I heard each word as a separate stone dropped into a pail.
+That was Sorrel. She was a flight below me and a long way off, and she shouldn't have been able to make herself heard over the wind, which had begun to rise, a long low pull from the bottom of the Well like the first breath of a sleeper who has decided to wake. But she's a person who has spent her whole life making herself heard over weather. I didn't look down. I heard each word as a separate stone dropped into a pail.
 
-"Ten. Ten before the second breath. I am sorry. I am only counting."
+"Ten. Ten before the second breath. I'm sorry. I'm only counting."
 
 I looked at Linnea.
 
-I think I have never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the grey light in her eyes. I looked at the smudge of ink on her chin that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
+I think I've never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the grey light in her eyes. I looked at the smudge of ink on her chin that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
 
 "Nine," said Sorrel.
 
@@ -74,7 +74,7 @@ I won't say that it was brave. It was nothing like brave. It was a thing the han
 
 She didn't scream. She said my name. She said it quite plainly, the way she says everything. Then she wasn't there, and I was lying on my chest with both arms hanging over a drop and nothing in them, and the sound I made was one I don't wish to describe.
 
-I saw her go. I saw her fall past the face of the flight, one long turn in the grey light, with her coat spread out around her like a bird that has forgotten how, and the pale line of her braid. She fell a flight. It doesn't sound like a great distance. It's the length of thirty steps, and I have never seen anything take so long.
+I saw her go. I saw her fall past the face of the flight, one long turn in the grey light, with her coat spread out around her like a bird that has forgotten how, and the pale line of her braid. She fell a flight. It doesn't sound like a great distance. It's the length of thirty steps, and I've never seen anything take so long.
 
 The iron post of the fifth landing took her.
 
@@ -98,7 +98,7 @@ Under me the hum changed note.
 
 It went down. It didn't go out. It dropped a step, and then another, and settled somewhere beneath the Stair like the low string of an instrument that has been tuned, and I thought, quite clearly, that a thing which can be made quieter has an amount in it, and that somebody had once known how much.
 
-"Oh," said Dross. It was a small sound. "Oh, that is much better. That is one. The landing has stopped. Warden Brindle, I think you are doing it."
+"Oh," said Dross. It was a small sound. "Oh, that's much better. That's one. The landing has stopped. Warden Brindle, I think you're doing it."
 
 Behind me Brindle drew in a huge, ragged breath, like a man coming up from under water. The slab beneath me stiffened. I felt it take the weight of itself again, the sag going out of it from the edge inward, and from the middle of the landing I heard the dry small sound of a large man beginning to cry without noise.
 
@@ -108,7 +108,7 @@ I couldn't answer. I was looking at the hands on the iron.
 
 They hadn't moved. Garrick Vask knelt in the open hatch with both his palms laid flat on the iron seam to either side of the cut, his shoulders hunched, his mild face lit from below, and he was looking at me. It was a odd look. It wasn't hatred. I think that was the worst of it. He looked like a man who has put his shoulder to a door he has pushed every day for eleven winters and found, this once, that it opens the other way.
 
-"I had meant to be quick," said Vask. "I am so very sorry."
+"I had meant to be quick," said Vask. "I'm so very sorry."
 
 I knew what he meant. He had been about to cut. His hands were on the root of the landing, two hands from my ribs, and in the next breath he would have begun, as a baker begins on a loaf, with a long steady pressure, and the seam would have run its bright line through the last of the sixth landing's iron.
 
@@ -138,7 +138,7 @@ It came up the wall of the Stair, and it was big, bigger than the first, and the
 
 It leaned back. The note dropped. The wind sagged out of my coat.
 
-"That was the second," said Sorrel, in a faint, tired, dreadfully flat voice. "That was a very good one. We are still here."
+"That was the second," said Sorrel, in a faint, tired, dreadfully flat voice. "That was a very good one. We're still here."
 
 I rolled over, and I got my face over the edge, and I looked down.
 

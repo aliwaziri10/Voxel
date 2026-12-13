@@ -8,11 +8,11 @@ Dross had counted them twice, once at the gate and once on the way to the kitche
 
 She said it at the kitchen door, with the ladle in her fist and flour to the elbow. Behind her, in a grey Warden's coat with his hands clasped behind his back, stood the young man who had said her name on the platform. He had been posted there when we came home. He was to see that she didn't leave the House, and he had been seeing it for six hours with great seriousness and a face that grew redder every time she looked at him.
 
-"You are watching me," said Cindra, in the middle of the afternoon.
+"You're watching me," said Cindra, in the middle of the afternoon.
 
-"Yes, hauler. I am sorry."
+"Yes, hauler. I'm sorry."
 
-"Then you will watch me peel." She put a knife in his hand and a sack of onions at his feet. "A man who watches should have work for his hands. It looks better."
+"Then you'll watch me peel." She put a knife in his hand and a sack of onions at his feet. "A man who watches should have work for his hands. It looks better."
 
 He peeled. By evening he had peeled the sack and a second one, wept openly, and been given a bowl, and it was the first time I ever saw a Warden of the Office eat soup standing up with his eyes shut. Cindra gave him the second ladle without being asked. "You may watch me on a full stomach," she said. "It's more reliable."
 
@@ -22,17 +22,17 @@ Perrin Vey measured the barley. He was a thin, stooping man with ten fingers per
 
 "It isn't necessary to record every cup," said Cindra.
 
-"It is entirely necessary." He didn't look up. "A thing that is not recorded has not happened. I should not like to be told in a month that the soup did not occur." He dipped his pen. "I understand that I am on a list. I intend to be the best-documented person on it."
+"It's entirely necessary." He didn't look up. "A thing that's not recorded hasn't happened. I shouldn't like to be told in a month that the soup didn't occur." He dipped his pen. "I understand that I'm on a list. I intend to be the best-documented person on it."
 
 "That's the nicest thing anyone has said to me all week," said Fitch, from the paddle.
 
-"It was not meant to be nice. It was meant to be accurate."
+"It wasn't meant to be nice. It was meant to be accurate."
 
 At the long table Lowell sat with the brass goose on his knee and the House Book open on the goose, reading aloud to the eleven children. They understood none of it. They listened anyway, in a row on the floor with their chins on their knees, because he did the voices, and when he came to the part about the Founders and the Well he did a very bad bear, and a small girl at the end of the row laughed so hard that she fell over and had to be set up again. I stood in the door and watched it, and for the length of a breath I forgot that the whole city had been nailed shut.
 
 On my way through the hall I met Fitch coming the other way with a bowl in each hand and the expression of a man smuggling treasure. He had left the kettle to Vey and the paddle to the Warden, which I took to be a measure of how serious it was.
 
-"Not for me," he said. "The one at the gate. He has been standing there since noon, and nobody has fed him. I asked Dross, and Dross says it is not forbidden, only unrecorded, and Vey says that is worse."
+"Not for me," he said. "The one at the gate. He has been standing there since noon, and nobody has fed him. I asked Dross, and Dross says it's not forbidden, only unrecorded, and Vey says that's worse."
 
 "Which boy?"
 
@@ -46,11 +46,11 @@ She was on the roof of the Winding House, beside the great wheel that didn't tur
 
 "I brought soup."
 
-"Put it down. I am counting. I have been counting since noon." She didn't stop. "Eighty-nine. Ninety." The wind dropped, and she opened her eyes. "There. That is the end of it. It was longer than the last."
+"Put it down. I'm counting. I've been counting since noon." She didn't stop. "Eighty-nine. Ninety." The wind dropped, and she opened her eyes. "There. That's the end of it. It was longer than the last."
 
 "Longer how?"
 
-"Between breaths. At noon the Well waited a short count. Now it waits a long one. And when it comes it comes harder." She took the bowl and warmed her hands on it. "It is like a man who is saving up."
+"Between breaths. At noon the Well waited a short count. Now it waits a long one. And when it comes it comes harder." She took the bowl and warmed her hands on it. "It's like a man who is saving up."
 
 I didn't like that. I didn't like how exact it was. I sat down beside her on the cold slates and thought about the cracks that fear leaves in stone, and about two Wardens swaying at the lip for ninety counts with nobody coming, and I didn't say anything for a while.
 
@@ -66,7 +66,7 @@ I had a second bowl. I held it out. He leaned the broom against his shoulder and
 
 When the bowl was empty he handed it back to me and nodded once toward the kitchen. It meant the salt was right. I had learned to read that nod over eleven years, and it was the nearest thing to a speech I got from him all day.
 
-"I will tell her," I said.
+"I'll tell her," I said.
 
 He picked up the broom.
 
@@ -74,25 +74,25 @@ Linnea was in the long room at the end of the table, with the lamp turned down a
 
 "You went up a full hand at the lip before Sorrel talked you down," she said. "Sorrel reported it. I have written it."
 
-"I know. I am sorry. The crack was mine."
+"I know. I'm sorry. The crack was mine."
 
 "I wrote that too." She turned the ledger round to show me. She had ruled a third column down the right-hand side of the page, narrow, in her small cold hand, and at the top of it she had written one word. COSTS. Under it, in a neat row: the Warden's knee. The anchor block, a finger. One hairline, from the left heel. "I did not put it under FAULTS. They are different columns. A fault is something you could have chosen not to do. A cost is the price of a thing you did." She paused. "I have started to think I was wrong to keep only two."
 
-"You never think you are wrong."
+"You never think you're wrong."
 
-"I am wrong rarely. I record it when I am." She tapped the page. "The shaft had three Standing holds, two near and one far. You told me so through a sack, which I will remember for the rest of my life. The far one was tired. Sorrel says the Well is slowing and coming harder. If those are the same fact, Thale, then the thing holding the shaft shut is going to fail on a count we can predict, and I should like to know the count before somebody else does."
+"I'm wrong rarely. I record it when I am." She tapped the page. "The shaft had three Standing holds, two near and one far. You told me so through a sack, which I'll remember for the rest of my life. The far one was tired. Sorrel says the Well is slowing and coming harder. If those are the same fact, Thale, then the thing holding the shaft shut is going to fail on a count we can predict, and I should like to know the count before somebody else does."
 
 "Sorrel says to write it twice."
 
-"She is right." She wrote it twice.
+"She's right." She wrote it twice.
 
 I sat down in the chair beside hers. The soup bowl steamed gently in the lamplight, and in the kitchen I could hear Fitch singing to the kettle. Linnea turned back to a fresh page and ruled it down the middle, and I saw that at the top of the left column she had written four names and under the last of them, nothing at all.
 
-"I tried to rule a line," she said. "Under the four names. Who goes through the door. I have never in my life failed to rule a line." She put the pen down. She was looking at the page and not at me. "Fitch cried in the larder last night. Do not tell him I told you. He is very brave about it. He said that if he were a better person he would give up his place for any one of them, and that he did not think he was a better person, and that he was frightened of finding out."
+"I tried to rule a line," she said. "Under the four names. Who goes through the door. I've never in my life failed to rule a line." She put the pen down. She was looking at the page and not at me. "Fitch cried in the larder last night. Don't tell him I told you. He's very brave about it. He said that if he were a better person he would give up his place for any one of them, and that he didn't think he was a better person, and that he was frightened of finding out."
 
-I didn't know what to say. I said, "He is a good person."
+I didn't know what to say. I said, "He's a good person."
 
-"I know. I have recorded it." She picked up the spoon at last and ate one mouthful of cold soup with great composure, and I saw that her hand was shaking. "Eat something, Thale. It is the only instruction I have for tonight."
+"I know. I've recorded it." She picked up the spoon at last and ate one mouthful of cold soup with great composure, and I saw that her hand was shaking. "Eat something, Thale. It's the only instruction I have for tonight."
 
 I ate. It was the best soup I have ever had, and nobody had to tell me that.
 
@@ -108,4 +108,4 @@ At dusk it had stood a street's width from our gate.
 
 It stood half of that now. I could see the clean pale scar it had drawn across the cobbles as it came, a fresh stripe of bare stone, and while I watched, it moved again. It wasn't fast. It crept forward the width of a hand, without a sound, with nobody touching it that I could see, and the little door in its middle slid closed like an eyelid.
 
-"It is not breathing," said Sorrel. Her voice was perfectly flat, the way it gets when she is most afraid. "It is being pushed."
+"It's not breathing," said Sorrel. Her voice was perfectly flat, the way it gets when she's most afraid. "It's being pushed."

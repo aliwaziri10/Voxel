@@ -6,9 +6,9 @@ I hadn't asked. I had come over the rim of the shaft in Fitch's arms with black 
 
 "Stand still," said Cindra. She ran the end of the belt twice round the near wheel and knotted it with a hitch I didn't know, and the cart took my weight as a post takes a kite.
 
-"It is only until the Thinning goes."
+"It's only until the Thinning goes."
 
-"Then it is only until the Thinning goes." She sat back on her heels. Her hands were steady. Her face was the color of cold porridge, and I don't think she had drawn a full breath since the beam folded, until the moment she had my belt in her fists. "Do not argue with the wheel. The wheel has been in this family longer than you."
+"Then it's only until the Thinning goes." She sat back on her heels. Her hands were steady. Her face was the color of cold porridge, and I don't think she had drawn a full breath since the beam folded, until the moment she had my belt in her fists. "Don't argue with the wheel. The wheel has been in this family longer than you."
 
 Fitch sat on the cobbles beside us with the sack off my back across his knees and the cord from its neck in both hands, and he couldn't get the knot undone.
 
@@ -26,29 +26,29 @@ Nobody answered. Page nineteen had a line for the one who set his weight down an
 
 "Is that a heat?" said Wyn, from under my elbow.
 
-"I do not know what it is, Master Wyn."
+"I don't know what it is, Master Wyn."
 
-"Then I have a column for it," said Wyn, with enormous relief, and held up a page. "It's headed Nobody Knows. The clerk is in it. So is the Master of the Shale benches, and a boy from the east wing who cried. I also counted the net. Nobody hit the stone. I said I would tell you." He tucked the page away. "It's only a net."
+"Then I have a column for it," said Wyn, with enormous relief, and held up a page. "It's headed Nobody Knows. The clerk is in it. So is the Master of the Shale benches, and a boy from the east wing who cried. I also counted the net. Nobody hit the stone. I said I'd tell you." He tucked the page away. "It's only a net."
 
 He went off to find another Master to put in the column.
 
 The House hadn't gone in. It stood in knots round the shaft and along the rail and under the east awning, a hundred people talking very low, and the sound was the sound of a roof being nailed. Linnea came down the line to the cart with her pole in one hand and the chained ledger held against her chest. She had found the pole where it rolled. Her eyes were red, and her voice was dry and perfectly level, and I understood that she had decided to be a clerk until she could be a friend in private.
 
-"I have collected the versions," she said. "I thought you would want them. There are three."
+"I've collected the versions," she said. "I thought you'd want them. There are three."
 
 "Only three?"
 
-"There are a great many. They come to three." She read from the air. "One. A Slate in the second rank raised a barrier under you. The Slate in question is sitting on the low step with her head between her knees, and says she raised nothing and has not eaten since morning. Two. Lucan Valcourt shaped the old lamp ledge up out of the wall to meet you. That is the favorite."
+"There are a great many. They come to three." She read from the air. "One. A Slate in the second rank raised a barrier under you. The Slate in question is sitting on the low step with her head between her knees, and says she raised nothing and hasn't eaten since morning. Two. Lucan Valcourt shaped the old lamp ledge up out of the wall to meet you. That's the favorite."
 
 "Why?"
 
-"Because it breaks no rule. A Gift acts on stone and metal, a ledge is stone, and a Clay hand was in the shaft. It is the one dry rock in the river, and the whole House is standing on it." Her pole tapped the cobbles once. "Three. The first-years say you caught the wind and rode it down. Nobody is listening to the first-years. It is a law of the place. They are the only ones who are right."
+"Because it breaks no rule. A Gift acts on stone and metal, a ledge is stone, and a Clay hand was in the shaft. It's the one dry rock in the river, and the whole House is standing on it." Her pole tapped the cobbles once. "Three. The first-years say you caught the wind and rode it down. Nobody is listening to the first-years. It's a law of the place. They're the only ones who are right."
 
 She looked at the belt, and the wheel, and the inch of daylight under my boots, and her mouth went down hard at one corner. "Em. Did you use it on him?"
 
-"No. I leaned on the Well's breath where it climbs the east wall in the sun, and it held us. I do not know how else to say it."
+"No. I leaned on the Well's breath where it climbs the east wall in the sun, and it held us. I don't know how else to say it."
 
-"That is a form," said Linnea, and wrote it, and her pencil slipped once on the paper, and she didn't mention it.
+"That's a form," said Linnea, and wrote it, and her pencil slipped once on the paper, and she didn't mention it.
 
 Across the yard the man in the slate-colored coat had come down off his carpet. He didn't hurry. I don't think he knew how. He walked with his hat in one hand and a small grey object shut in the other, and the House opened for him as it opens for weather, and he stopped in front of his son at the near stanchion.
 
@@ -62,7 +62,7 @@ Lucan stood in a House blanket with the dust still in his hair. His hands hung a
 
 I saw Lucan look for the answer where he had always found one, in the line of his father's collar, and not find it there. He looked at the shaft instead. He looked at the two broken leaves hanging from their stanchions like arms.
 
-"He is a hauler's nephew," he said. "He fell with me."
+"He's a hauler's nephew," he said. "He fell with me."
 
 It was the whole of it. He said it flat, as he says everything, and he didn't turn toward the cart. His father waited, as a man waits for the second half of a sum, and there was none.
 
@@ -70,15 +70,15 @@ It was the whole of it. He said it flat, as he says everything, and he didn't tu
 
 Lowell's stick came down on the stones.
 
-He had come to the rail without anyone seeing him go there. "The House will hear the headmaster." He didn't shout. He had never needed to. "The beam failed at the middle before either person reached the far stanchion. The Book says what follows when one arrives, and says nothing of the iron. I shall not write what I did not read. The last crossing is not entered."
+He had come to the rail without anyone seeing him go there. "The House will hear the headmaster." He didn't shout. He had never needed to. "The beam failed at the middle before either person reached the far stanchion. The Book says what follows when one arrives, and says nothing of the iron. I shall not write what I didn't read. The last crossing isn't entered."
 
 A sound went round the yard, half a groan and half its opposite.
 
-"A House that sees a thing it cannot name will name it badly," said Lowell. "I would rather give it a thing it can." His eyes went along the line of the masters and stopped at the north rail. "Under page eleven the auditor is weighed in the Hall at the House's call. I call it. The Hall, at first light, the day after tomorrow."
+"A House that sees a thing it can't name will name it badly," said Lowell. "I'd rather give it a thing it can." His eyes went along the line of the masters and stopped at the north rail. "Under page eleven the auditor is weighed in the Hall at the House's call. I call it. The Hall, at first light, the day after tomorrow."
 
 "Idris," said Ferrow, from the rail, quite pleasantly. "I had meant to ask."
 
-"I know, Henrik. I have saved you the breath."
+"I know, Henrik. I've saved you the breath."
 
 Beside me Linnea put her thumb across the ink on her wrist, where the ten had stood all day, and rubbed it out, and wrote a two in its place. Her hand was steady. Her mouth wasn't.
 
@@ -90,7 +90,7 @@ He came the long way round, past the wheel and not through the haulers, and stop
 
 "I am."
 
-"I know you are. It is the best lie I have ever told, and every word of it was true." He put a finger inside his collar and pulled, as though his neck had been caught telling the truth. "On the ledge I said you did that on purpose."
+"I know you are. It's the best lie I have ever told, and every word of it was true." He put a finger inside his collar and pulled, as though his neck had been caught telling the truth. "On the ledge I said you did that on purpose."
 
 "I heard."
 
@@ -98,21 +98,21 @@ He came the long way round, past the wheel and not through the haulers, and stop
 
 "I know."
 
-"It did not come out as one." The finger came out of the collar. "I owed you a roof, and a scale, and a fall. I have counted again and it is four. I do not know the name of the fourth. I do not like owing, Thale, and I find I like being even a good deal less."
+"It didn't come out as one." The finger came out of the collar. "I owed you a roof, and a scale, and a fall. I've counted again and it's four. I don't know the name of the fourth. I don't like owing, Thale, and I find I like being even a good deal less."
 
-"Then we are even."
+"Then we're even."
 
 "Even is worse. Even means one of us has to begin again."
 
 "At the scrape," I said. "On the beam."
 
-I made myself say it. "I wanted you to go." It came out on one breath, as the sack had come off my back. "For one step. I wanted you to go, and I have wanted it since the bean rows, and I have never said it to anyone. I am sorry. I am sorrier than I know how to say."
+I made myself say it. "I wanted you to go." It came out on one breath, as the sack had come off my back. "For one step. I wanted you to go, and I've wanted it since the bean rows, and I've never said it to anyone. I'm sorry. I'm sorrier than I know how to say."
 
 "I know," said Lucan.
 
 "You know?"
 
-"I could feel it on my neck, like a cold breeze in a cellar." He said it with no heat at all. "It is why I did not turn round. I should have had to see it, and then I should have had to be angry, and I had not the strength to be angry and walk straight. I chose the walking." He hitched the blanket higher. "I should take it kindly if nobody thanked me in public. My father is writing everything down behind his face."
+"I could feel it on my neck, like a cold breeze in a cellar." He said it with no heat at all. "It's why I didn't turn round. I should have had to see it, and then I should have had to be angry, and I hadn't the strength to be angry and walk straight. I chose the walking." He hitched the blanket higher. "I should take it kindly if nobody thanked me in public. My father is writing everything down behind his face."
 
 "Right foot," I said.
 
@@ -124,7 +124,7 @@ Fitch walked me to the shed at dusk on the end of my belt, like a boy with a ver
 
 Inside, the lamp was turned to a bean. Before I lay down, Linnea stood me against the wall on the end of the belt, with Fitch holding the other end like a man holding a dog that has seen a squirrel, and laid her pencil level on my crown against the old mark.
 
-"A hand and a thumb," she said. "It is the highest you have been." She wrote the day beside it, in words. Under that she wrote: *cold from the soles up. Not the wrist.* "That is new. Lie down. You will rise, and you will not like it, and there is nothing in the ledger for that."
+"A hand and a thumb," she said. "It's the highest you've been." She wrote the day beside it, in words. Under that she wrote: *cold from the soles up. Not the wrist.* "That's new. Lie down. You'll rise, and you'll not like it, and there's nothing in the ledger for that."
 
 I lay on the bench with the belt buckled round its leg, and the rest of me rose and stopped, an inch off the planks, with a clean line of yellow running under my shoulders. It didn't hurt. It was only strange, like lying on a bed I had stopped believing in. Wyn slept in the oats with a bun in his fist.
 
@@ -136,13 +136,13 @@ I didn't sleep. I lay with my right hand open on my chest and went looking for i
 
 "I told you not to try to find out in a fall."
 
-"I did not try."
+"I didn't try."
 
-"No," said Anselm. "I watched." The broom stopped. "I said I knew its name and would not say it. A name is cheap once the thing is done. It is called Draft. Do not say it in the yard, nor in your sleep. Master Wyn snores like a clerk but he hears like a cat." The broom began again. "Hm."
+"No," said Anselm. "I watched." The broom stopped. "I said I knew its name and wouldn't say it. A name is cheap once the thing is done. It's called Draft. Don't say it in the yard, nor in your sleep. Master Wyn snores like a clerk but he hears like a cat." The broom began again. "Hm."
 
 Cindra came in with the lantern and a roll of waxed thread, and she took the pale stone from my pocket, where it had ridden down the shaft and back, and put it in my hand. It was warm, and it was blank. She drew a needle out of her collar and held it to me with the point away.
 
-"It is yours to mark," she said. "When you know what for."
+"It's yours to mark," she said. "When you know what for."
 
 "I know what for."
 
@@ -156,7 +156,7 @@ She set it in the sixth pocket. She didn't fold down a flap. She took the thread
 
 "I shall not be able to take it out," I said.
 
-"No. That is the use of it. Three went into the Well in the spring because they had flaps." She put her hand flat on the belt, over the stitches, and held it there, and I felt it through the leather. "There. Now it is on you and it will stay."
+"No. That's the use of it. Three went into the Well in the spring because they had flaps." She put her hand flat on the belt, over the stitches, and held it there, and I felt it through the leather. "There. Now it's on you and it'll stay."
 
 The broom outside stopped.
 

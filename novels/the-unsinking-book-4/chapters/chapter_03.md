@@ -16,15 +16,15 @@ Dross counted us at the door. A clerk with spectacles and a cold counted us agai
 
 "What does Granite mean?"
 
-"It means that you are in no danger of being given the small loaf."
+"It means that you're in no danger of being given the small loaf."
 
 Fitch looked down at himself, and I saw him decide to be proud of it. "Granite," he said, with dignity.
 
-"I do not think you should," said Linnea.
+"I don't think you should," said Linnea.
 
-"It is on the form."
+"It's on the form."
 
-"It is on the form because he wants you to say it. Ask yourself why."
+"It's on the form because he wants you to say it. Ask yourself why."
 
 Fitch thought about that for as long as it took the clerk to dip his pen, and then said, "Large," in a very small voice, and the clerk wrote Granite anyway.
 
@@ -38,7 +38,7 @@ I was next. I had thought about what I would say for most of the night, and it d
 
 "None."
 
-The clerk looked up for the first time. His eyes behind the spectacles were red and watery and not unkind, and I think that made it worse. "I am to write a reason."
+The clerk looked up for the first time. His eyes behind the spectacles were red and watery and not unkind, and I think that made it worse. "I'm to write a reason."
 
 "I'm unmeasured," I said. "The Office says so. I have the card."
 
@@ -52,15 +52,15 @@ At the head of the long table, Idris Lowell stood up, took the notice from the h
 
 He lowered it. There wasn't a word in it that I could have put my finger on, and every word made my skin creep.
 
-"It is a very reasonable notice," said Lowell.
+"It's a very reasonable notice," said Lowell.
 
-"It is the most reasonable notice that I have ever seen," said Linnea. She had the ledger open on her knee. She turned to a new page and ruled it down the middle, with the edge of her pole for a straightedge, and headed the left column in her small cold hand. WHAT THE HOUSE SAYS. She headed the right column WHAT IS THERE. We had done it in the spring, on the Stair. I hadn't expected to see it again so soon.
+"It's the most reasonable notice that I have ever seen," said Linnea. She had the ledger open on her knee. She turned to a new page and ruled it down the middle, with the edge of her pole for a straightedge, and headed the left column in her small cold hand. WHAT THE HOUSE SAYS. She headed the right column WHAT IS THERE. We had done it in the spring, on the Stair. I hadn't expected to see it again so soon.
 
-"Left," she said. "Closed for safety. The Well breathes harder than ever. Rations fair." She wrote them in, one under the other. "Right. The gates were ready before the doors of the Hall shut. Dross: 'I was told it was for next week.' Sorrel: the breath is longer than in spring, and it holds the top. The Speaker named one person." She paused, with the pen over the page. "Left has three lines. Right has four. I do not like how fast it is growing."
+"Left," she said. "Closed for safety. The Well breathes harder than ever. Rations fair." She wrote them in, one under the other. "Right. The gates were ready before the doors of the Hall shut. Dross: 'I was told it was for next week.' Sorrel: the breath is longer than in spring, and it holds the top. The Speaker named one person." She paused, with the pen over the page. "Left has three lines. Right has four. I don't like how fast it is growing."
 
 "Is that an entry?" said Fitch.
 
-"It is an observation. I will put it on the right."
+"It's an observation. I'll put it on the right."
 
 By midmorning the House had settled into the shape of a siege, which is to say that it smelled of soup. Cindra had taken over the kitchen. She had come across to us from the cage platform at a run when the winding wheel stopped, since a hauler with no cage to haul to is a hauler with opinions, and she had spent the night teaching the cook how to stretch a sack of oats over three days without anybody noticing. She caught my arm as I went by with an empty bucket and turned my wrist over in her red hands.
 
@@ -70,7 +70,7 @@ The ink had faded to a brown smear, but the shape of the letters was still there
 
 "The cord," I said. "At the Office. It came off on me."
 
-"Ink does not come off on a person who is standing still." She said it very low, and she didn't let go. "Say it plainly. It is me, not the Speaker."
+"Ink doesn't come off on a person who is standing still." She said it very low, and she didn't let go. "Say it plainly. It's me, not the Speaker."
 
 I said it plainly. I told her all of it, the warm cord, the wet name, the pebble gone hot. She heard it out with her face shut, and then took a lump of lye soap from the shelf and scrubbed my wrist until it smarted, hard, the way she would have scrubbed a pot.
 
@@ -80,15 +80,15 @@ The ink came away. The soap was another matter. It was warm all the way through 
 
 "Why not?"
 
-"Because I will not know what to say if he asks me why it was warm."
+"Because I'll not know what to say if he asks me why it was warm."
 
 At noon the Slate boy came.
 
-Dross brought him to the gate and stood him on the step like a parcel. He was in the grey coat that was too big at the shoulder, and he had been crying, and he had washed his face in a trough to hide it, and the wash had left tracks. "That is one," said Dross, to the air. "Warden of the third rank, Slate. By the Examiner's order he is posted to the gate of the House, to stand watch, until the Examiner says otherwise."
+Dross brought him to the gate and stood him on the step like a parcel. He was in the grey coat that was too big at the shoulder, and he had been crying, and he had washed his face in a trough to hide it, and the wash had left tracks. "That's one," said Dross, to the air. "Warden of the third rank, Slate. By the Examiner's order he's posted to the gate of the House, to stand watch, until the Examiner says otherwise."
 
 "What for?" said Fitch.
 
-"For standing," said Dross. He looked past us. "There is a view that a Warden whose Gift gives out on a wall is better employed where no wall is required." He swallowed. "I did not write that. I wrote the stone under the pavement. It was not believed."
+"For standing," said Dross. He looked past us. "There's a view that a Warden whose Gift gives out on a wall is better employed where no wall is required." He swallowed. "I didn't write that. I wrote the stone under the pavement. It wasn't believed."
 
 "By whom?"
 
@@ -98,11 +98,11 @@ The boy took up his place in the yard, beside the gate, with his hands behind hi
 
 By dusk I couldn't stand it. I took one of Fitch's buns from the tin without asking, and went out, and sat down on the step beside him.
 
-"Slate," said Fitch, from the doorway, who had followed me out. He had already given the boy a nickname, which with Fitch is a kind of adoption. "Have this. It's a good one. It has a currant in it that I have been saving."
+"Slate," said Fitch, from the doorway, who had followed me out. He had already given the boy a nickname, which with Fitch is a kind of adoption. "Have this. It's a good one. It has a currant in it that I've been saving."
 
 The boy looked at the bun as if it might be a trap. Then he took it in both hands and ate the whole of it in three bites, like a dog. He hadn't eaten since yesterday, I think.
 
-"They say it was my Gift," he said, when he could. "They do not say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens do not give out. He says a Warden who gives out on a wall has no business in a grey coat. I cannot go home until I know what I did. I have lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
+"They say it was my Gift," he said, when he could. "They don't say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens don't give out. He says a Warden who gives out on a wall has no business in a grey coat. I can't go home until I know what I did. I have lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
 
 I opened my mouth. The truth was right there. It sat on my tongue, plain and small and entirely mine to give him: it wasn't you, it was me. I had a ring of cold in my palm and I put it on your wall, and your wall is the only wall in Highmarch that stands at that height, and every hour you stand here I'm the reason.
 
@@ -118,15 +118,15 @@ I shut my mouth.
 
 He nodded slowly and sat looking at his hands. I got up. I went back inside, and past Linnea in the passage, and she didn't say anything at all until we were in the long room with the door shut.
 
-"You cannot tell him," said Linnea.
+"You can't tell him," said Linnea.
 
 "I know."
 
-"I did not say it to be kind." She was white to the lips. "He is a boy who has not slept in two nights and is afraid of his father. If he knows, he will carry it to Ferrow within a day. Not to betray you. To be rid of it. People do. It is too heavy to hold alone, and Ferrow is the only person in Highmarch who will take it."
+"I didn't say it to be kind." She was white to the lips. "He's a boy who hasn't slept in two nights and is afraid of his father. If he knows, he will carry it to Ferrow within a day. Not to betray you. To be rid of it. People do. It's too heavy to hold alone, and Ferrow is the only person in Highmarch who will take it."
 
-"You think I do not know that?"
+"You think I don't know that?"
 
-"I think you know it and do not like it, which is a different thing." She looked at the ledger. She didn't write in it. "I have put a tick on the right. Only a tick. No words. If anyone reads this book, it is a tick."
+"I think you know it and don't like it, which is a different thing." She looked at the ledger. She didn't write in it. "I have put a tick on the right. Only a tick. No words. If anyone reads this book, it's a tick."
 
 I stood there a moment and then sat down all at once on the floor. My boots were coming off the boards again. They had been drifting up all afternoon, a hand's width at the worst, and Cindra had tied a loop of her hauling rope round my ankle and made the other end fast to the leg of the bench, as she had done once before. It was humiliating. It was also useful, because it meant that for the first time in two days I could hold something still.
 
@@ -136,7 +136,7 @@ She wasn't talking about the floating. I knew exactly what she was asking, and i
 
 "Like holding a door shut against a crowd," I said. "And then not."
 
-She didn't write it down. She didn't forgive me, she had said so, and she is a person who means what she writes. But she didn't write it down either, and I sat there in the lamplight with my feet tied to a bench and thought that perhaps there were three columns, and not two.
+She didn't write it down. She didn't forgive me, she had said so, and she's a person who means what she writes. But she didn't write it down either, and I sat there in the lamplight with my feet tied to a bench and thought that perhaps there were three columns, and not two.
 
 Cindra came in without knocking. She had flour on her sleeves and her face was an odd flat color.
 
@@ -144,12 +144,12 @@ Cindra came in without knocking. She had flour on her sleeves and her face was a
 
 "In the yard," said Fitch, from the window. "He was sweeping at noon."
 
-"He is not in the yard." She put one hand on the doorframe. "I have been through the kitchen, the cellar and the shed. His cot is made. His broom is leaning on the gatepost. Fitch, that man has not been parted from that broom since before you were born. Without it he would be like you without a bun."
+"He's not in the yard." She put one hand on the doorframe. "I've been through the kitchen, the cellar and the shed. His cot is made. His broom is leaning on the gatepost. Fitch, that man hasn't been parted from that broom since before you were born. Without it he would be like you without a bun."
 
 "That's a medical emergency," said Fitch, and was ashamed of it at once.
 
-"His good coat is gone," said Cindra. "The brown one, from the bottom of the chest. I haven't seen that coat out in the open since I was a girl. Since before your mother, Em. I have never once asked why."
+"His good coat is gone," said Cindra. "The brown one, from the bottom of the chest. I haven't seen that coat out in the open since I was a girl. Since before your mother, Em. I've never once asked why."
 
 The window was open above Fitch's head. I could hear Sorrel on the roof, where she had gone to sit in the only air that suited her. The tiles creaked. She leaned over the edge, upside down, with her hair hanging, and her voice dropped in, flat and sharp and quite sure.
 
-"There's a man on the ridge road," said Sorrel. "He is walking as if he were carrying a wall."
+"There's a man on the ridge road," said Sorrel. "He's walking as if he were carrying a wall."

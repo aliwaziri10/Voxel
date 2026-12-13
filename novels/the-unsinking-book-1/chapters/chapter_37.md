@@ -6,7 +6,7 @@ It had an E pressed into the top with a thumb, which was the baker's idea of my 
 
 "Sorry!" he shouted, from a long way down.
 
-"It is fine!" I shouted back. It wasn't fine, because the bun was as hard as a hinge, but I caught it on the second bounce off the gate arch and ate it. When you have been in the air for a night you learn quickly that no food is bad food.
+"It's fine!" I shouted back. It wasn't fine, because the bun was as hard as a hinge, but I caught it on the second bounce off the gate arch and ate it. When you've been in the air for a night you learn quickly that no food is bad food.
 
 They had tied me to the hoist post by the belt, with forty feet of tarred line run through an iron ring in the gate wall, so that I rode a little above the top of the arch like a flag nobody had asked for. When the wind came out of the Well I swung over the yard with my arms trailing. When it drew back I swung home. In between I hung and turned, slowly, and looked at the same hundred faces. The weight hadn't come back. Five stones pulled at my hips, and the rest of me paid them no attention at all.
 
@@ -22,7 +22,7 @@ The cage crews took the line in shifts of three. A crew had rigged a bucket on a
 
 "Whose bone?"
 
-"It is not stated!"
+"It's not stated!"
 
 I drank it. It was good. It had come from a house in the lane that had never in its life had a reason to send me soup, and by noon there were eleven jars at the foot of the post and a loaf the size of a saddle, and I couldn't have said which household had sent what. The hard buns kept coming. The baker had stopped pressing the E in by thumb and had made a stamp.
 
@@ -30,9 +30,9 @@ The girl in the red cap came in the middle of the day.
 
 She came with her mother, who stood at the back with her arms folded and her face set, as a woman stands who has decided to allow a thing and won't enjoy it. The girl walked straight up to the foot of the post, past Fitch and past the soup, and tipped her head back so far that her new hat fell off. She had a new hat. She didn't pick it up.
 
-"Why do you not come down?" she said.
+"Why don't you come down?" she said.
 
-"I am too light."
+"I'm too light."
 
 "You were light before."
 
@@ -42,7 +42,7 @@ It was a drawing. It showed a boy with a round head and two long arms held strai
 
 "There are no birds out there," I called down.
 
-"I know," said the girl. "I put them in so you would not be by yourself."
+"I know," said the girl. "I put them in so you wouldn't be by yourself."
 
 I didn't say anything. I couldn't have, with the wind coming up and my throat the size it was. I held the drawing against my chest with both hands until the wind took me out over the yard and the paper began to flap, and then I folded it small and put it inside my shirt, next to my mother's cord.
 
@@ -54,7 +54,7 @@ At the end of the afternoon a handcart came through the gate.
 
 It was pulled by four haulers and pushed by the tall physician, who had the expression of a woman who has lost an argument to a handcart. On the cart, lashed down with two coats and a quantity of straps, lay a cot. On the cot lay Linnea, flat on her back, her left leg splinted from knee to ankle on a roll of blankets, her chained book on her chest and her hand mirror in her fist. She had been told that she wasn't to leave the infirmary for another fortnight. She looked cross, and happy, and exactly like a queen who has been carried out to inspect a flood.
 
-"Do not say anything," she said, before I could. "I know. I have been told a great many things about my leg. Cindra, may I have the lamp? I will need a clean page."
+"Don't say anything," she said, before I could. "I know. I've been told a great many things about my leg. Cindra, may I have the lamp? I'll need a clean page."
 
 She made them set the cot in the dust at the foot of the post. She held the mirror out over the edge of it so that she could watch me in the glass, and she wrote in her lap with the book propped on the knee that wasn't broken.
 
@@ -62,11 +62,11 @@ She made them set the cot in the dust at the foot of the post. She held the mirr
 
 "Four arms," said Fitch, from the soup. "And a bit."
 
-"It is the wind, then. It is holding you where it likes. When it turns for good, so will you." She looked at me in the mirror, and her mouth changed. "I have put the sixty-seventh day in the book. All of it, from the lip to the road. It is the only entry in which you did not do anything stupid by yourself."
+"It's the wind, then. It's holding you where it likes. When it turns for good, so will you." She looked at me in the mirror, and her mouth changed. "I have put the sixty-seventh day in the book. All of it, from the lip to the road. It's the only entry in which you didn't do anything stupid by yourself."
 
-"That is not true."
+"That's not true."
 
-"It is mostly true. I have rounded." She wrote a line and underlined it. "The knot upside down, however, is going in a column of its own."
+"It's mostly true. I've rounded." She wrote a line and underlined it. "The knot upside down, however, is going in a column of its own."
 
 I laughed, and the wind took me out over the yard, and when it brought me back she was still looking at the glass.
 
@@ -74,25 +74,25 @@ I laughed, and the wind took me out over the yard, and when it brought me back s
 
 "He knows I float."
 
-"He knows you go up. He does not know what it takes off you when you do, or how long, or what brings you down." She turned a page. "A man who does not know a price cannot name it. That is the whole of my plan."
+"He knows you go up. He doesn't know what it takes off you when you do, or how long, or what brings you down." She turned a page. "A man who doesn't know a price can't name it. That's the whole of my plan."
 
 It was the only plan she had ever made that was shorter than four fingers. I thought it was the best one yet.
 
 Lowell came near the end of the afternoon, with a face like a wrung cloth, to tell us what Ferrow had found.
 
-"He opened the stores at first light, as he said he would," he said. He stood at the foot of the post with his hat in his hands and didn't look up at me, because looking up at a floating boy is difficult for a dignified man. "With a clerk. I stood in the door. The vault was clean. The floor had been scrubbed, and the iron pen stood open and empty with its padlock lying on the counter, key in it. The tally book had been rebound in new thread and was entered in one hand from the first line to the last. I have never seen a neater vault in my life."
+"He opened the stores at first light, as he said he would," he said. He stood at the foot of the post with his hat in his hands and didn't look up at me, because looking up at a floating boy is difficult for a dignified man. "With a clerk. I stood in the door. The vault was clean. The floor had been scrubbed, and the iron pen stood open and empty with its padlock lying on the counter, key in it. The tally book had been rebound in new thread and was entered in one hand from the first line to the last. I've never seen a neater vault in my life."
 
-"It is the tidiest vault in Highmarch," said Linnea, to her page.
+"It's the tidiest vault in Highmarch," said Linnea, to her page.
 
-"Henrik says thieves emptied it ahead of the watch." Lowell's mouth thinned. "He says the tall man must have walked straight through the arch while the whole town was looking at a boy. He is very sorry. He has told me so three times."
+"Henrik says thieves emptied it ahead of the watch." Lowell's mouth thinned. "He says the tall man must have walked straight through the arch while the whole town was looking at a boy. He's very sorry. He has told me so three times."
 
 "And the storekeeper?"
 
-"Will not speak to me. He has asked for water, and for a candle, and for the hall. He says he will tell it what he did." He turned the hat once in his hands. "The man with the hurt hand has given me his account, with his wife in the room. It was the knife and the knot, in that order, and he named the tall man's gloves. He will say it again before the hall. I do not think a great deal will come of it. I think that is what Henrik is counting on."
+"Won't speak to me. He has asked for water, and for a candle, and for the hall. He says he will tell it what he did." He turned the hat once in his hands. "The man with the hurt hand has given me his account, with his wife in the room. It was the knife and the knot, in that order, and he named the tall man's gloves. He will say it again before the hall. I don't think a great deal will come of it. I think that's what Henrik is counting on."
 
 "What does the hall want?" said Cindra. It was the first thing she had said since noon, and she hadn't stopped knitting to say it.
 
-Lowell took a breath and let it go. "I do not know yet. Ask me when I do."
+Lowell took a breath and let it go. "I don't know yet. Ask me when I do."
 
 He crossed the yard slowly, a tired man with a book, and nobody called out to him.
 

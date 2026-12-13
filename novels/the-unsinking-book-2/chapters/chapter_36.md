@@ -2,7 +2,7 @@
 
 The beam didn't snap. It folded.
 
-I have gone over it since, with Linnea's pencil and a great many bad nights, and that's the nearest I can come. The crack ran out from the middle to Lucan's boot, and under his heel, and on past it, and for the length of a breath nothing at all happened. Then the iron let go of itself along the whole of its line, like a hand that has held a heavy thing too long. The middle sank. Both halves swung down on their ends like the leaves of a trapdoor.
+I've gone over it since, with Linnea's pencil and a great many bad nights, and that's the nearest I can come. The crack ran out from the middle to Lucan's boot, and under his heel, and on past it, and for the length of a breath nothing at all happened. Then the iron let go of itself along the whole of its line, like a hand that has held a heavy thing too long. The middle sank. Both halves swung down on their ends like the leaves of a trapdoor.
 
 My half went out from under me. I hit it with my chest and hooked both arms over its edge, and the beam that had been two hands wide was a slope now, black and slick, tilting away. The sack dragged at my back in Cindra's hitch. The net, slung from the beam's own rings, tore from its pegs and went down with the middle, and the throat of the shaft opened under my boots with nothing in it. Cold air came up past my ankles. It smelled of wet iron.
 
@@ -14,11 +14,11 @@ His sack went first. The iron dropped and his hands flew open, and the House wei
 
 For a moment I thought he had it.
 
-"Thale." His voice came across the gap through his teeth, quite level. "Do not."
+"Thale." His voice came across the gap through his teeth, quite level. "Don't."
 
 "Hold on."
 
-"I am holding. It is a bad iron." He turned his face against the leaf and looked at me, and I saw that he knew exactly what my wrist was asking. "The whole yard is watching, and a man in a grey coat is writing it down. Do not give yourself away for me."
+"I'm holding. It's a bad iron." He turned his face against the leaf and looked at me, and I saw that he knew exactly what my wrist was asking. "The whole yard is watching, and a man in a grey coat is writing it down. Don't give yourself away for me."
 
 I had no answer for that. I had a hand on the iron and a cold in my wrist, and he was telling me, with his boots over the dark, to keep a secret he had kept for me all autumn.
 
@@ -58,11 +58,11 @@ I had my right hand out. It wasn't shut any more. It was only a hand, open, with
 
 We hit the stream together.
 
-I will tell it as it came. A great warm shoulder of air rose under us from the east wall and took us, and it wasn't like falling and it wasn't like floating. It was like the moment on a sledge when the snow gets deeper than the runners. The wall slowed. The roar thinned. Lightness had only ever taken weight away. This gave. It was a shelf of thick warm air that hadn't been there a moment ago, and it held us up as water holds a plank, and I didn't know how I was making it. I only knew that I was leaning into it, as I had leaned against the feather, with a boy hanging from my fist and a House weight on my back, and that if I stopped leaning I should stop. I didn't use Lift on him. I should like that written in Linnea's column. The stones held him. So did my arm.
+I'll tell it as it came. A great warm shoulder of air rose under us from the east wall and took us, and it wasn't like falling and it wasn't like floating. It was like the moment on a sledge when the snow gets deeper than the runners. The wall slowed. The roar thinned. Lightness had only ever taken weight away. This gave. It was a shelf of thick warm air that hadn't been there a moment ago, and it held us up as water holds a plank, and I didn't know how I was making it. I only knew that I was leaning into it, as I had leaned against the feather, with a boy hanging from my fist and a House weight on my back, and that if I stopped leaning I should stop. I didn't use Lift on him. I should like that written in Linnea's column. The stones held him. So did my arm.
 
 The cold came up.
 
-It came from the soles of my boots, as if I had stepped into a river in the dead of winter and the river were climbing. It was in my knees. It was in my hips. It poured up through me the way water pours into an empty jar, steadily and without malice, and where it passed I couldn't feel what I stood on. Linnea had a word for it, a word she kept in a column. I had never felt it so quickly. I thought: it will reach my heart and I shall stop leaning. I thought, absurdly, of his voice at the stanchion. Right foot. I'm saying it for me.
+It came from the soles of my boots, as if I had stepped into a river in the dead of winter and the river were climbing. It was in my knees. It was in my hips. It poured up through me the way water pours into an empty jar, steadily and without malice, and where it passed I couldn't feel what I stood on. Linnea had a word for it, a word she kept in a column. I had never felt it so quickly. I thought: it'll reach my heart and I shall stop leaning. I thought, absurdly, of his voice at the stanchion. Right foot. I'm saying it for me.
 
 "Lean," I said, aloud, to nobody.
 
@@ -70,7 +70,7 @@ We slid. The east wall slid by, courses of black block with the sun on them, and
 
 I lay there with the taste of iron in my mouth and my teeth ringing, and I didn't try to stand.
 
-The cold had reached my ribs, and stopped. I could breathe round it. My legs belonged to somebody else. When I tried to move them, my heels came up off the stone a finger's width of their own accord, and I clamped a hand on the lip of the ledge to hold myself down. The stones on my belt dragged. I have never been so fond of them.
+The cold had reached my ribs, and stopped. I could breathe round it. My legs belonged to somebody else. When I tried to move them, my heels came up off the stone a finger's width of their own accord, and I clamped a hand on the lip of the ledge to hold myself down. The stones on my belt dragged. I've never been so fond of them.
 
 Above us, a long way up, the sky was a white ribbon with a rim of faces round it. I counted nothing. I had no count left. I could see the broken ends of the beam hanging from their stanchions like two arms. I could see Ferrow at the north rail. He had taken one step toward the edge. It was the only step I ever saw him take that he hadn't planned. I could see, far across, in the place where a carpeted chair stood, a tall man in a slate-colored coat on his feet at last, with his hat in his hand.
 

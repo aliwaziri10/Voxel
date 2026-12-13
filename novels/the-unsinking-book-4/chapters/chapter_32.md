@@ -6,7 +6,7 @@ Ferrow hadn't reached the first bend before I had one leg over the stile.
 
 "He said the afternoon."
 
-"I heard him. I also heard him wish you to hear it." She had the ledger open against her hip and wasn't looking at it. "A man who has a whole afternoon to do a wicked thing does not stop to tell you about it unless he wishes you to run. Where will you run?"
+"I heard him. I also heard him wish you to hear it." She had the ledger open against her hip and wasn't looking at it. "A man who has a whole afternoon to do a wicked thing doesn't stop to tell you about it unless he wishes you to run. Where will you run?"
 
 "To the Hall. To Anselm."
 
@@ -16,11 +16,11 @@ I stood astride the wall. My two halves were different. The leg on the hill side
 
 Dross hadn't gone down with his master. He stood on the path below the stile with the look of a person who has burned his own house and is wondering where he will sleep.
 
-"I have not been dismissed," said Dross. "I was looked at."
+"I've not been dismissed," said Dross. "I was looked at."
 
 "Come with us," I said.
 
-"I have said a thing twice. I do not think that I could run as well." He unlaced his boots. He did it slowly, the left and then the right, and set them on top of the wall side by side. "I counted your boots. There is one. I find that it troubles me more than anything else that has happened."
+"I've said a thing twice. I don't think that I could run as well." He unlaced his boots. He did it slowly, the left and then the right, and set them on top of the wall side by side. "I counted your boots. There's one. I find that it troubles me more than anything else that has happened."
 
 They were far too big. I stuffed the toes with sacking and tied them round the ankles with string, and Dross stood in his grey stockings on the sharp path and regarded them on my feet with deep satisfaction.
 
@@ -30,21 +30,21 @@ Then there was my aunt. We couldn't carry her down. The surgeon had said that th
 
 "No," said Cindra.
 
-"I cannot leave you. There is nothing in the paper now. They can come over."
+"I can't leave you. There's nothing in the paper now. They can come over."
 
-"They can come over as what?" She pointed her poker at the plate. "In here a Warden is a man in a coat. So is that great soft lump, but he is a much larger man in no coat at all, and I have a poker, and I'm in a very poor temper." She looked at Fitch. "Can you hit anybody?"
+"They can come over as what?" She pointed her poker at the plate. "In here a Warden is a man in a coat. So is that great soft lump, but he's a much larger man in no coat at all, and I have a poker, and I'm in a very poor temper." She looked at Fitch. "Can you hit anybody?"
 
 Fitch considered it honestly.
 
 "I could sit on them," said Fitch.
 
-"Then you will sit." She caught my sleeve and pulled me down till our foreheads touched. She smelled of fever and barley and smoke. "I have kept you alive for eleven years by keeping you next to me. It was the only way that I knew. It is a bad way now. Get along."
+"Then you'll sit." She caught my sleeve and pulled me down till our foreheads touched. She smelled of fever and barley and smoke. "I've kept you alive for eleven years by keeping you next to me. It was the only way that I knew. It's a bad way now. Get along."
 
 "The knock," I said.
 
-"Three and one. If it is not three and one you do not come, you hear? Not for any noise that I make."
+"Three and one. If it's not three and one you don't come, you hear? Not for any noise that I make."
 
-"That is backward."
+"That's backward."
 
 "I'm a sick woman," said my aunt, and let go.
 
@@ -58,7 +58,7 @@ We couldn't take the path to the bottom, for the lanterns were on it. Lucan led 
 
 We jumped. It wasn't like the night at his father's house. I had been a week without the cold, and it came back to me as water comes back into a pipe, all at once and knocking. I didn't have to coax it. I let out what I thought was enough and we hung over the roofs like four leaves and a small thistle, scarcely sinking at all. I had to take some of it back. That was new. I had never before had so much that I needed to take any of it back.
 
-Linnea noticed. Her face was close to mine. "You have rested," she said.
+Linnea noticed. Her face was close to mine. "You've rested," she said.
 
 "On a dead rock."
 
@@ -74,7 +74,7 @@ We came down on the gatehouse roof of the House a little after noon.
 
 I had never heard it quiet. It isn't a quiet house. There's always a pot, or a quarrel, or somebody on the stair who has lost a sock. The gate stood open with the bar on the flags. Ladles lay in the yard. A child's shoe stood in the trough, full of water, upright, like a little boat. The great soup copper was on its side, and somebody had trodden in what was in it and walked away across the stones, and I followed the prints with my eye to the gate, where they stopped.
 
-"Do not look at the small ones," said Linnea. She meant the prints. She was looking at them.
+"Don't look at the small ones," said Linnea. She meant the prints. She was looking at them.
 
 "Six," said the girl with the plait. "Or seven. You said."
 
@@ -88,15 +88,15 @@ He stood up so fast that he struck his head on the vault.
 
 "Did they take her? Your mother?"
 
-"I do not know." He rubbed his head. "I do not know, I do not know. There is a knocking."
+"I don't know." He rubbed his head. "I don't know, I don't know. There's a knocking."
 
 We all stopped breathing. The old iron pipe came out of the cellar wall at the height of my knee and went in again. It was quite silent.
 
-"Before," said Slate. "Before you came. I did not know what it was. It went on and on."
+"Before," said Slate. "Before you came. I didn't know what it was. It went on and on."
 
 "Three and one?"
 
-"It was not three and anything. It was long." He drew his hand through the air, slowly, from one side to the other.
+"It wasn't three and anything. It was long." He drew his hand through the air, slowly, from one side to the other.
 
 A long scrape is danger.
 
@@ -106,7 +106,7 @@ Somebody at the far end of a mile and a half of rock struck the pipe one great b
 
 "That wasn't Cindra," said Sorrel, very low. "She hasn't the arm for it today."
 
-"It is Fitch."
+"It's Fitch."
 
 "It may be Fitch," said Linnea. "It may be anybody who has found a poker."
 

@@ -6,13 +6,13 @@ She didn't announce it. She hadn't told Fitch or me. She set the pole in the cor
 
 "Eleven," said Fitch, in a whisper. He had a bun halfway to his mouth, and it stayed there.
 
-"Do not count," said Linnea, without turning. "I am counting."
+"Don't count," said Linnea, without turning. "I'm counting."
 
 "Twelve."
 
 "Fitch."
 
-"I am counting for the bun. It wishes to know."
+"I'm counting for the bun. It wishes to know."
 
 Fourteen. Fifteen. Her left knee gave on sixteen, a small sideways lurch, and I took one step toward her and she said "No" in a voice that stopped me where I stood. She didn't look round. She set her jaw, and her foot, and went on.
 
@@ -26,7 +26,7 @@ She stopped. She stood at the far end of the long room, under the high window, w
 
 "You write everything down," said Fitch, thickly.
 
-"I do. It is the whole of my trade." She walked back. It took her longer than it had taken her to go out. When she reached the corner she put her hand on the pole and didn't lift it. "I shall carry it. I am not a fool. But I shall carry it, and not lean on it, and it is a great deal lighter that way."
+"I do. It's the whole of my trade." She walked back. It took her longer than it had taken her to go out. When she reached the corner she put her hand on the pole and didn't lift it. "I shall carry it. I'm not a fool. But I shall carry it, and not lean on it, and it's a great deal lighter that way."
 
 Fitch put the bun in his mouth whole, which is how he weeps.
 
@@ -42,11 +42,11 @@ It was Cindra, at my elbow, with the cart a little way off and a bun in a paper 
 
 "The license," I said, because I had been meaning to ask for four days and it was the one question left. "The Master of Stores. Did he put your load right again?"
 
-"He put it right the morning after the beam." She didn't look at me. "Perrin Vey came to the cart before it was light, with his ten fingers and a face like a boiled egg, and he put a line through the old tally and wrote my real weights in ink, in front of two haulers, and signed it. He said the House had made an error." Her mouth moved. "I said it had. I said I was glad the House had learned to count. He said he was sorry, and that he had been afraid, and that he did not know who he was more afraid of. I told him that was the beginning of sense."
+"He put it right the morning after the beam." She didn't look at me. "Perrin Vey came to the cart before it was light, with his ten fingers and a face like a boiled egg, and he put a line through the old tally and wrote my real weights in ink, in front of two haulers, and signed it. He said the House had made an error." Her mouth moved. "I said it had. I said I was glad the House had learned to count. He said he was sorry, and that he had been afraid, and that he didn't know who he was more afraid of. I told him that was the beginning of sense."
 
 "Did he tell you why?"
 
-"No. I did not ask. He is a boy with ink on his hands, and I think he has found a thing he did not want." She looked at the carts. "That one will answer a question before the end, Em. Ask it softly."
+"No. I didn't ask. He's a boy with ink on his hands, and I think he has found a thing he didn't want." She looked at the carts. "That one will answer a question before the end, Em. Ask it softly."
 
 I looked where she looked.
 
@@ -66,21 +66,21 @@ His father said a few words I couldn't hear. Lucan got into the carriage. The do
 
 "Second," said Fitch, at my other elbow. He had come up with his mouth full. "He ranked second, and his father took him home in a carriage without a name on it, and I think it's the saddest thing I have ever seen. Em. Do you think he will come back?"
 
-"I do not know."
+"I don't know."
 
-"I shall have to be a Delver without anyone to be rude about." He wiped his hands on his coat, and a paper in the pocket crackled, and he took it out and looked at it as if it might bite. "Em. I have been posted."
+"I shall have to be a Delver without anyone to be rude about." He wiped his hands on his coat, and a paper in the pocket crackled, and he took it out and looked at it as if it might bite. "Em. I've been posted."
 
 "I know."
 
-"Clay Delver, Terrace Two, by order of the House. They gave me a Band and a list and a boot allowance." He turned the paper over. "There is a line at the bottom for a signature. I have signed it. I did it in the stairwell, and I was sick on the first step, and I did not tell anyone." He swallowed. "I am not even a little afraid of being a Delver. I am afraid of how pleased I am."
+"Clay Delver, Terrace Two, by order of the House. They gave me a Band and a list and a boot allowance." He turned the paper over. "There's a line at the bottom for a signature. I've signed it. I did it in the stairwell, and I was sick on the first step, and I didn't tell anyone." He swallowed. "I'm not even a little afraid of being a Delver. I'm afraid of how pleased I am."
 
-"That is the right thing to be afraid of."
+"That's the right thing to be afraid of."
 
-"You are only saying that because you are a coward who is also brave." He put the paper away, and looked at me sidelong, and his eyes were suddenly bright. "I shall go down first and I shall tell the rock you said hello."
+"You're only saying that because you're a coward who is also brave." He put the paper away, and looked at me sidelong, and his eyes were suddenly bright. "I shall go down first and I shall tell the rock you said hello."
 
-"Do not tell the rock anything."
+"Don't tell the rock anything."
 
-"It is a very good listener. It never answers back."
+"It's a very good listener. It never answers back."
 
 A clerk came out of the long room door at noon with a hammer and a sheet of paper, and a boy behind him with a pot of paste, and every head in the yard turned.
 
@@ -102,7 +102,7 @@ FERROW, H. EXAMINER.
 
 I read it twice. The second time I read it the way Linnea reads, with a finger an inch above the paper, so that I shouldn't mistake a letter. It didn't change. It said that in the spring the boy who had been last on the list in autumn, who hadn't been a Delver, who had been told by a whole hall that the Rite was closed to him for good, would go down to the Third Terrace under the eye of the man who had written that line.
 
-"The Third Terrace," said Linnea, quietly. "Shale. A Shale Gift cleaves. It parts the rock along a line, and the rock obeys. Lowell taught us that the first morning. That is the whole of a Shale hand." She didn't take her eyes from the paper. "A party that goes into Shale needs Witnesses of the Second to stand for anyone who goes below it. It is a rule of the Book. It has always been a rule. That is Fitch. They have put Fitch in because the Book needs him, and it is the first time in my life I have been sorry for a man being needed."
+"The Third Terrace," said Linnea, quietly. "Shale. A Shale Gift cleaves. It parts the rock along a line, and the rock obeys. Lowell taught us that the first morning. That's the whole of a Shale hand." She didn't take her eyes from the paper. "A party that goes into Shale needs Witnesses of the Second to stand for anyone who goes below it. It's a rule of the Book. It has always been a rule. That's Fitch. They have put Fitch in because the Book needs him, and it's the first time in my life I've been sorry for a man being needed."
 
 "I'm a very good Witness," said Fitch, with immense dignity. "I shall stand where I'm told, and I shall eat my buns."
 
@@ -116,11 +116,11 @@ I was no longer the boy who might be a Delver. I was the boy who had stepped off
 
 "Spring," I said.
 
-"Spring," said Linnea. She put her pole under her arm, and took one step, and didn't lean. "It is a very long way off. It is a hundred days and more. I shall count them."
+"Spring," said Linnea. She put her pole under her arm, and took one step, and didn't lean. "It's a very long way off. It's a hundred days and more. I shall count them."
 
 "I know you will."
 
-"I shall write it on my wrist and shall not wash it." She looked at me. Her chin was up. "Em. It is not a thing to be afraid of, a quarter-year. It is a thing to be ready for."
+"I shall write it on my wrist and shall not wash it." She looked at me. Her chin was up. "Em. It's not a thing to be afraid of, a quarter-year. It's a thing to be ready for."
 
 "Master Thale."
 
@@ -130,15 +130,15 @@ Lowell had come up behind us on the long room step with his stick and his book. 
 
 "Yes, Headmaster."
 
-"I have found that a window is an excellent place to be an old man." His mouth moved. "Master Pennywhistle, I am told you are posted. I congratulate you. Do not eat on the first level. The Rock does not like it."
+"I've found that a window is an excellent place to be an old man." His mouth moved. "Master Pennywhistle, I'm told you're posted. I congratulate you. Don't eat on the first level. The Rock doesn't like it."
 
 "I shall eat on the stair, Headmaster."
 
-"Good." He turned to me, last. "The House Book will say what it says. I have never known it to be wrong about the weather." And he went in again with his stick.
+"Good." He turned to me, last. "The House Book will say what it says. I've never known it to be wrong about the weather." And he went in again with his stick.
 
 A shadow fell across the notice from behind my shoulder, and I didn't need to turn.
 
-"Master Thale." Ferrow's voice was as warm as a stove. He stood at my elbow in his clean grey coat with the book shut under his arm and his gloves on, and he didn't look at the paper. He looked at me, and at the pole, and at Fitch, and the bun. "A good term. A very full one. I should say that none of us will forget it." His smile arrived. "I look forward to the spring. I find it is such a very long way down, and I should be sorry to go it alone."
+"Master Thale." Ferrow's voice was as warm as a stove. He stood at my elbow in his clean grey coat with the book shut under his arm and his gloves on, and he didn't look at the paper. He looked at me, and at the pole, and at Fitch, and the bun. "A good term. A very full one. I should say that none of us will forget it." His smile arrived. "I look forward to the spring. I find it's such a very long way down, and I should be sorry to go it alone."
 
 He bowed. He went away across the yard toward the east gate, slow and unhurried, and the carts opened for him as water opens round a stone.
 

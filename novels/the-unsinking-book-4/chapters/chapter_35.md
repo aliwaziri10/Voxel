@@ -24,11 +24,11 @@ I looked down. It was. I have no idea how.
 
 "No."
 
-"It does not want me." He had to shout it into the wind, and he did it quite calmly, as he gave directions in the yard. "It wants whatever holds the line. I am the weight on it. It only needs to wait."
+"It doesn't want me." He had to shout it into the wind, and he did it quite calmly, as he gave directions in the yard. "It wants whatever holds the line. I'm the weight on it. It only needs to wait."
 
-"Then I will be heavier."
+"Then I'll be heavier."
 
-"That is not an argument."
+"That's not an argument."
 
 "I'm not arguing," I said.
 
@@ -36,25 +36,25 @@ I put my right hand flat on his chest and let go of the weight I had tied off. I
 
 But we didn't stop. The line hummed like a plucked string, and every third beat of the hum the whole of us jerked downward by a hand's width, and then a long rest, and then another three.
 
-"It is counting," said Anselm.
+"It's counting," said Anselm.
 
 "I can feel it."
 
-"It is pulling on the rest."
+"It's pulling on the rest."
 
 I could feel that too. It came up through the hemp, through his arm, through my own palm on his chest, and it made my teeth ache. Three. A long wait, and in the wait the line drew down like a hand closing slowly on a cord. Three. Down. It wasn't cruel. That was the awful thing. It had no more spite in it than a tide.
 
 "Cut it," I said. "Anselm, there must be a way."
 
-"With what? It is a hundred nights of my splicing. I made it so that it would not part." He laughed, once, a terrible small sound. "I did that well."
+"With what? It's a hundred nights of my splicing. I made it so that it wouldn't part." He laughed, once, a terrible small sound. "I did that well."
 
 The wall went by. The knock came again, and the jerk, and I felt the price of the lightness I was pouring into him begin to come out of me like blood from a cut. I know what Thinning feels like when it's going wrong. It doesn't hurt. The world gets a little farther away, and the edges go soft, and you begin to find the idea of rising very reasonable. My hand on his chest looked a long way off, like somebody else's hand holding on to somebody else's friend.
 
-"You are going thin," said Anselm sharply. He had seen it in my face. "Em. Look at me. You are going, lad. Another minute of that and you will be up in the clouds and I shall be at the bottom, and nobody will have been helped."
+"You're going thin," said Anselm sharply. He had seen it in my face. "Em. Look at me. You're going, lad. Another minute of that and you'll be up in the clouds and I shall be at the bottom, and nobody will have been helped."
 
-"I am not letting go."
+"I'm not letting go."
 
-"I know. That is the trouble with you. You have never in your life let go of a thing that mattered."
+"I know. That's the trouble with you. You've never in your life let go of a thing that mattered."
 
 I think that he meant it for a scolding. It went into me somewhere under the ribs and stuck there, and I didn't understand it yet.
 
@@ -82,13 +82,13 @@ Someone had knocked three and three to her from the bottom of the Well. And she,
 
 "Anselm."
 
-"I know." He was looking at my wrist. His face was wet, and I don't think that it was the wind. "I know, lad. I have felt it come up the line the last three times. I did not dare."
+"I know." He was looking at my wrist. His face was wet, and I don't think that it was the wind. "I know, lad. I have felt it come up the line the last three times. I didn't dare."
 
 "She didn't leave," I said.
 
 I said it aloud. I hadn't known that I was going to. It came out of me as a stone comes out of a shoe.
 
-"She did not leave me. She went to see who was knocking."
+"She didn't leave me. She went to see who was knocking."
 
 It's the strangest thing. I had said those words to myself in every other order. *She left me. She left me and didn't say. She left me and I was five.* They had sat in my chest for eleven years like a stone in a socket, and I had walked around all that time with the weight of them, and I had thought that the weight was grief. It was only the stone. When I said the true thing, the socket was empty, and I felt it go out of me, and the cold came into the place where it had been.
 
@@ -106,17 +106,17 @@ The line went slack.
 
 It went slack so suddenly that Anselm's arm flew up. We were no longer being drawn. We hung in the middle of the dark, he and I, in a small round hush with the wind turned gentle, turning slowly, and nothing under us at all. I was still holding him. I was holding his coat and my own arm with the cord on it, and my feet were pointed down at three thousand fathoms of dark, and I wasn't afraid.
 
-I would like to say that I wasn't tired. I was more tired than I have ever been. My hands shook. My knees had turned to water. But the cold in me didn't run. It lay open and quiet round the two of us, like a pool, and I knew that I could have taken it back or let it go, as I chose, and I chose to lift.
+I'd like to say that I wasn't tired. I was more tired than I have ever been. My hands shook. My knees had turned to water. But the cold in me didn't run. It lay open and quiet round the two of us, like a pool, and I knew that I could have taken it back or let it go, as I chose, and I chose to lift.
 
 We rose. It was easy. It was so easy that Anselm made a noise as we went.
 
-"I can feel the weight going," he said. "It is you. You are taking it off me. Em." His voice cracked. "That is a very great deal of cold."
+"I can feel the weight going," he said. "It's you. You're taking it off me. Em." His voice cracked. "That's a very great deal of cold."
 
 "I know."
 
 "You have the fourth."
 
-"I know." I didn't know what to say. I had always thought that I would be pleased. "I shall scratch it on a stone."
+"I know." I didn't know what to say. I had always thought that I'd be pleased. "I shall scratch it on a stone."
 
 The wall went by, backward now, vine and nest and crack. We passed a row of dark windows, and in one of them a clerk stood holding a cup of tea, quite motionless, with his mouth open. I lifted my hand to him. I don't know why. He didn't wave back. I held onto Anselm's collar and we went up past the dark stones as slowly as a bubble goes up a glass, with the line trailing out below us, loose and straight and not moving, down into the dark.
 
@@ -128,4 +128,4 @@ Three. A long rest.
 
 Then one.
 
-"Em," said Anselm. He said it in a whisper, as a man speaks in a church. He was staring at the line, and at my wrist, and at the cord, and I saw his whole old face come undone. "Em. That is her knock. That is the knock on the shed door."
+"Em," said Anselm. He said it in a whisper, as a man speaks in a church. He was staring at the line, and at my wrist, and at the cord, and I saw his whole old face come undone. "Em. That's her knock. That's the knock on the shed door."

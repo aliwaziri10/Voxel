@@ -18,7 +18,7 @@ I stood against the curved wall with my arms folded and my hands under them, so 
 
 Then the Pressure came.
 
-You can't see it. I have said so before, and it's still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who is only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
+You can't see it. I've said so before, and it's still the strangest part. Fitch's shoulders dropped, both at once, as they had in the spring, but this time they kept dropping. The Pressure of Terrace Two is a heavier hand than the Pressure of Terrace One, and the hand that comes down on a candidate is heavier again than the one that rests on a man who is only walking past. His knees bent and his back bent after them. The sack, which had been level, sagged toward the floor by a hand's width, and then another hand's width, and the whole of his right arm began to shake from the shoulder down like a rope with a boat on the end of it.
 
 I felt it too, though only a little. My shoulders, already dragged down a second inch by the rock, went down a third, and I leaned my back against the wall to keep it from showing. It was the faintest edge of what he was holding, and it was enough to make my teeth hurt.
 
@@ -34,11 +34,11 @@ I saw it go. It was in his left hand, the one in the hollow. The Pressure had fo
 
 "Dough forgives," said Fitch.
 
-It came out as a whisper, barely a word at all. He said it into the Stone. "Dough forgives. The baker does not."
+It came out as a whisper, barely a word at all. He said it into the Stone. "Dough forgives. The baker doesn't."
 
 His hand stopped sliding.
 
-"Dough forgives." The sweat stood on his forehead in beads, and his jaw was clenched so hard that the cords in his neck stood out like rope. "The baker does not. The baker does not. A thumb. I can look at a thumb." He fixed his eyes on the bright flat worn in the lip of the hollow, the size of a thumbnail, and he said it again, and again, and the sack came up a finger's breadth, and the hand went back into its dish and stayed.
+"Dough forgives." The sweat stood on his forehead in beads, and his jaw was clenched so hard that the cords in his neck stood out like rope. "The baker doesn't. The baker doesn't. A thumb. I can look at a thumb." He fixed his eyes on the bright flat worn in the lip of the hollow, the size of a thumbnail, and he said it again, and again, and the sack came up a finger's breadth, and the hand went back into its dish and stayed.
 
 I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from grey to the color of milk.
 
@@ -46,11 +46,11 @@ I had been waiting for the sourness to arrive, and it hadn't arrived. That was t
 
 "Em," said Fitch. It was barely a breath.
 
-"I am here."
+"I'm here."
 
-"Do not say anything."
+"Don't say anything."
 
-"I am not."
+"I'm not."
 
 "Good." His eyes were shut, I saw. He wasn't looking at the thumb any longer. He had gone somewhere past it. "Keep not saying it."
 
@@ -66,7 +66,7 @@ Then he sat down on the floor, quite suddenly, with the sack in his lap, and beg
 
 It wasn't a good laugh. It was cracked and high and a little wet, and it went on for a long while. I crossed the court in three strides and sat down beside him and didn't say a word, and he leaned against my shoulder, all of him, with his big head on my collarbone, and laughed until it turned into a different noise, and then turned back into laughing again.
 
-"I did not look at the thumb," he said.
+"I didn't look at the thumb," he said.
 
 "You did."
 
@@ -74,7 +74,7 @@ It wasn't a good laugh. It was cracked and high and a little wet, and it went on
 
 "I was holding a door shut."
 
-"I know. That is what held me." He took a long breath that shook at the bottom. "Do not tell Linnea. She will put it in a column."
+"I know. That's what held me." He took a long breath that shook at the bottom. "Don't tell Linnea. She will put it in a column."
 
 "She will anyway."
 
@@ -90,7 +90,7 @@ It wasn't a good laugh. It was cracked and high and a little wet, and it went on
 
 I didn't tell him he was wrong. Nobody had ever been wrong about a Valcourt in the long room, and there was no use starting on the morning of the best thing that had ever happened to him.
 
-I want to set down what I felt, because I didn't expect it, and because I won't feel it the same way again. I was glad. I was entirely glad. There was no sourness anywhere in it, no price I would pay later in the night. It went through me like the sun through a window, clean and warm and a little foolish. I thought of Lucan's house in its pressed coat, and what it would say about a barrow boy in the second Terrace, and I thought that it could say it to the mountain. I had my friend's head on my shoulder and my arm round the back of him, and I couldn't remember a morning in my life when I had been so little sorry for myself.
+I want to set down what I felt, because I didn't expect it, and because I won't feel it the same way again. I was glad. I was entirely glad. There was no sourness anywhere in it, no price I'd pay later in the night. It went through me like the sun through a window, clean and warm and a little foolish. I thought of Lucan's house in its pressed coat, and what it would say about a barrow boy in the second Terrace, and I thought that it could say it to the mountain. I had my friend's head on my shoulder and my arm round the back of him, and I couldn't remember a morning in my life when I had been so little sorry for myself.
 
 "Master Pennywhistle," said the Witness, quietly.
 
@@ -108,11 +108,11 @@ I watched his hands. They didn't tip. They bobbed, and steadied, and stood level
 
 I didn't say anything. I didn't say anything with great care. I thought of a column of Linnea's with four rows and a line ruled under it twice, and of a Slate cuff and a Loam cuff on a tin pan in a shed in the first week of autumn, and I kept my face as still as the Stone. Fitch looked at me for a moment, and then at the Bands, and then back at me, with an expression I couldn't read, and then he shrugged his big shoulders, the way he does at a riddle he has decided to eat later.
 
-"Well," he said. "It is a very good one."
+"Well," he said. "It's a very good one."
 
 He closed the Clay Band round his wrist, and it clicked shut with a small flat sound like a latch, and he held up his arm in the pale light and turned it this way and that.
 
-"Wait," said the Witness. She said it too quickly. "I am to enter the Band. I am to weigh it first and write the weight, for the stores' book."
+"Wait," said the Witness. She said it too quickly. "I'm to enter the Band. I'm to weigh it first and write the weight, for the stores' book."
 
 Fitch held out his wrist. She slid the Band back off it, with great care, and took it up in her left palm, and she held it there, flat on her hand, at the level of her waist. She was a girl with ink on both sleeves and a nervous face, and I saw her feel the weight of it as I had seen no one feel a thing before, with her whole attention gathered into the heel of her hand.
 

@@ -1,16 +1,16 @@
 # Chapter 15: Held
 
-"The Gift is not failing, sir," said Linnea. "The knee is. They are different things."
+"The Gift isn't failing, sir," said Linnea. "The knee is. They're different things."
 
 She said it to the air in front of her, in a clear flat voice that carried to the back of the lane, and the whole of Clay town heard it. Her left leg stood on the bare rock at an angle no leg should stand. The iron block hung at the end of her arm and shivered, and above it the candle burned down over the line between the second third and the last, and the black wax there ran in a thin bright thread to the stand.
 
 Ferrow's head tilted. It was a small movement, a bird's, a man who has been handed an interesting stone.
 
-"Is that so?" he said. "The Book does not distinguish, Miss Drummond. It speaks of the candidate. If the candidate is failing, the candidate may say so."
+"Is that so?" he said. "The Book doesn't distinguish, Miss Drummond. It speaks of the candidate. If the candidate is failing, the candidate may say so."
 
 "The Book names the Gift."
 
-It was Tarn who said it. I hadn't expected that. He stood at the head of the Stone with his white shirt buttoned to the throat and his hands knotted together, and the voice that came out of him was thin and high and shook a little, but it didn't stop. "The candidate holds the Gift she has against the Pressure of the Terrace. Those are the words. The Book names the Gift, Examiner. It does not name the knee." He swallowed. "The Witness may ask. The candidate may answer. She has answered."
+It was Tarn who said it. I hadn't expected that. He stood at the head of the Stone with his white shirt buttoned to the throat and his hands knotted together, and the voice that came out of him was thin and high and shook a little, but it didn't stop. "The candidate holds the Gift she has against the Pressure of the Terrace. Those are the words. The Book names the Gift, Examiner. It doesn't name the knee." He swallowed. "The Witness may ask. The candidate may answer. She has answered."
 
 "Then she has," said Ferrow, pleasantly, and stepped back a pace, and folded his hands behind him again, and I saw his smile go on being a smile.
 
@@ -20,13 +20,13 @@ I had one hand in my coat pocket and the other on my belt, and the leather was c
 
 Linnea shut her eyes.
 
-I have thought since that it was the bravest thing I saw done in the whole of that descent, and I saw her do it with her leg gone out from under her and a rock the size of a loaf bearing down on her arm. She didn't grit her teeth. She didn't call on her anger. She simply stopped asking the knee to hold.
+I've thought since that it was the bravest thing I saw done in the whole of that descent, and I saw her do it with her leg gone out from under her and a rock the size of a loaf bearing down on her arm. She didn't grit her teeth. She didn't call on her anger. She simply stopped asking the knee to hold.
 
 I saw it happen. I saw her take the Gift, which she had been running through the leg and the hip and the spine as a pipe carries a river, and change its course. The weight didn't leave the leg. It went out of it. It went up through her, the whole Pressure of the Second Terrace, and found her ribs, and her shoulders, and the long muscles of her back, and spread, so that every bone she had took a little and none took much. She was no longer a post with a bad foot. She was a bridge. The left knee hung there between the hip and the ground, locked straight, a bolt in a door, with nothing on it at all.
 
-"Tarn," said Dross, in a thin voice behind me, "that is a very odd way to stand."
+"Tarn," said Dross, in a thin voice behind me, "that's a very odd way to stand."
 
-"It is the only way," said Tarn, hardly above a whisper. "It was never meant to be done."
+"It's the only way," said Tarn, hardly above a whisper. "It was never meant to be done."
 
 The crowd let out its breath and drew it in again.
 
@@ -36,7 +36,7 @@ The flame went down.
 
 ---
 
-I have never known time to pass so slowly or so fast.
+I've never known time to pass so slowly or so fast.
 
 The candle burned. That was all it did, and it was the only thing in the world that moved. The Well breathed under the shelf of rock in long slow draughts, and the draughts shook the flame and it stood up again. A child began to cry and was hushed. The grave mud goat sat down. Dross's lips went on moving, and under my feet the pig snored, one small helpless snore, and I could have wept at it.
 
@@ -48,17 +48,17 @@ Her lips were drawn back from her teeth. A bead of sweat ran off her chin and fe
 
 "It is."
 
-"Why is it not stopping?"
+"Why isn't it stopping?"
 
-"It is stopping," said Fitch, in a voice I didn't know. "She is stopping it. Do not look."
+"It's stopping," said Fitch, in a voice I didn't know. "She's stopping it. Don't look."
 
 I looked. I couldn't do anything else. The iron hung at the end of her arm as steady as a plumb line. Her left hand lay on the Stone, white to the wrist, the fingers spread, and the warm rock under them had darkened to the color of wet slate. I thought of a girl at a fat candle in a yard with her heel on a clay lip. I thought of a column in a ledger that said, in a small hard hand, *Do it again.*
 
 The flame touched the last of the black wax. It hissed. The bands were gone.
 
-"The foot," said Tarn, in a cracked voice. "The last of the foot. It is almost done."
+"The foot," said Tarn, in a cracked voice. "The last of the foot. It's almost done."
 
-It was a stub. It was a puddle of bright wax no higher than my thumb, with a flame the size of a bean on top of it, standing up straight in the still air, and under it the stand glowed. Everybody saw it. Everybody in the lane leaned forward as one body. Linnea's eyes opened, and they weren't seeing anything near, and her lips moved, and I read them, because I have been reading them for a year.
+It was a stub. It was a puddle of bright wax no higher than my thumb, with a flame the size of a bean on top of it, standing up straight in the still air, and under it the stand glowed. Everybody saw it. Everybody in the lane leaned forward as one body. Linnea's eyes opened, and they weren't seeing anything near, and her lips moved, and I read them, because I've been reading them for a year.
 
 *One more.*
 
@@ -86,11 +86,11 @@ A sound rose in the crowd. It wasn't a word. It was the sound a field makes when
 
 "Five. Six."
 
-"Em," said Sorrel, in a voice like paper. "He is not going to."
+"Em," said Sorrel, in a voice like paper. "He's not going to."
 
 "He will."
 
-"He is not going to say it. He is going to make her stand here until she falls down."
+"He's not going to say it. He's going to make her stand here until she falls down."
 
 I said nothing, because she was right.
 
@@ -106,7 +106,7 @@ Fitch made a sound I never want to hear again. He took one step, and I caught hi
 
 She didn't shout it. She said it as a person says a word aloud in a dream to see whether the dream will answer. Her eyes were shut. Her lips were blue. The whole of her was trembling, a fine fast tremor from the crown of her head to the flat of her left foot, and her right arm, with the iron on it, had begun to lower by a hair, a hair, a hair.
 
-"Eleven," said Dross, with perfect clarity. "That is eleven."
+"Eleven," said Dross, with perfect clarity. "That's eleven."
 
 Ferrow's eyes moved.
 
@@ -132,7 +132,7 @@ I think Linnea saw it.
 
 She looked up at the three of us in a ring with our hands held out and our faces a fright, and she began to laugh. It was an ugly breathless laugh. It shook her whole body, and the blood ran down her chin, and the laugh turned into something else, and she put both hands over her face and sat there in front of the Clay Stone with the sun coming over the shelf of rock, laughing and crying at once, until her shoulders went slack.
 
-"I did not fall down," she said, from behind her hands, in a small voice. "Someone write that. I did not fall down. I sat."
+"I didn't fall down," she said, from behind her hands, in a small voice. "Someone write that. I didn't fall down. I sat."
 
 "I have it," said Fitch. He was sobbing outright. "I have it, Linnea. I have it in my head."
 
@@ -144,7 +144,7 @@ Tarn came forward.
 
 He had put his hands behind him, and they were trembling so badly that he had to clasp them together. His face had gone to pieces. He knelt, an old man in a white shirt, in front of the girl on the rock, and he looked at her for a long moment without a word. Then he reached out and laid his palm on the Stone beside her head.
 
-I have never seen a Band made. I didn't know how it was done. He didn't speak or hum. He drew his palm slowly down the side of the Stone, and the rock under his hand softened and gave, as dough gives, and a strip of it came away in his fingers as a ribbon comes from a roll, thick as two fingers and long enough to go round a wrist. He rolled it between his palms. He drew a thin wire from his sleeve and cut the ribbon to length, and he bent it round into a ring that didn't close. It was grey-brown. It had a damp, glossy look, as if it had been rained on from inside, and it lay in his hands like something living.
+I've never seen a Band made. I didn't know how it was done. He didn't speak or hum. He drew his palm slowly down the side of the Stone, and the rock under his hand softened and gave, as dough gives, and a strip of it came away in his fingers as a ribbon comes from a roll, thick as two fingers and long enough to go round a wrist. He rolled it between his palms. He drew a thin wire from his sleeve and cut the ribbon to length, and he bent it round into a ring that didn't close. It was grey-brown. It had a damp, glossy look, as if it had been rained on from inside, and it lay in his hands like something living.
 
 "Your hand, Miss Drummond," he said.
 
@@ -152,11 +152,11 @@ She held up her right wrist.
 
 "No," said Tarn, and smiled with his whole wrecked face. "The other. The Gift goes in the hand that held it."
 
-He laid the open ring across her left palm, the palm that had lain on the Stone for a whole candle. "It is yours," he said. "It is cut from the Stone and it is true. Close it."
+He laid the open ring across her left palm, the palm that had lain on the Stone for a whole candle. "It's yours," he said. "It's cut from the Stone and it's true. Close it."
 
-"I do not know how."
+"I don't know how."
 
-"You do. You have known since the third breath. You have only not been asked."
+"You do. You've known since the third breath. You've only not been asked."
 
 She looked down at the ring. I saw her frown, that small hard frown she wears over a sum that won't come out. She slid it over her left wrist, where it hung loose. Then, very carefully, with the thumb and finger of her right hand, she pinched the two open ends together.
 
@@ -172,11 +172,11 @@ Fitch crouched beside her. He took her wrist in his two huge hands, with enormou
 
 "Why would it not be?" said Linnea.
 
-"I do not know." He frowned. "I have only just noticed. They are all the same."
+"I don't know." He frowned. "I've only just noticed. They're all the same."
 
 I looked at the Band. I looked at the pig, which had waddled out into the middle of the lane and was eating a dropped bun with great seriousness. I didn't say anything. Behind me Dross had gone quiet, and I felt, and couldn't prove, that Ferrow's eyes had gone to the Band and rested on it, a moment, as on a figure that didn't add up.
 
-"Miss Drummond," said Linnea softly, to nobody. "Clay. Terrace Two." She turned her wrist. "It is not heavy at all."
+"Miss Drummond," said Linnea softly, to nobody. "Clay. Terrace Two." She turned her wrist. "It's not heavy at all."
 
 ---
 
@@ -204,7 +204,7 @@ She didn't look at the pole once.
 
 It lay across the Stone, with no cap, plain ash, a thing of no use to anybody now. Sorrel came out of my sleeve and picked it up. She held it in both hands as one holds a flag, and carried it to Linnea, and Linnea, with her hand against her side, took it from her and tucked it under her arm. She didn't use it. She carried it. She would carry it, I thought, until the day she was too old to lift it.
 
-"Did you see?" said Linnea, to me, in the middle of the lane. Her face was streaked with blood and tears and the white of the dust. "Em. Did you see? I did it. I did it on my own, and no one touched me, and I am walking."
+"Did you see?" said Linnea, to me, in the middle of the lane. Her face was streaked with blood and tears and the white of the dust. "Em. Did you see? I did it. I did it on my own, and no one touched me, and I'm walking."
 
 "I saw."
 
@@ -232,4 +232,4 @@ The crowd made way. Everybody did. He walked up to Linnea with that quiet easy w
 
 "Thank you, sir."
 
-"I hope Terrace Three will agree with you." He smiled. It was a small smile, a little rueful, the smile of a man who is sorry to be the one to say it. "It is not as kind as Terrace Two."
+"I hope Terrace Three will agree with you." He smiled. It was a small smile, a little rueful, the smile of a man who is sorry to be the one to say it. "It's not as kind as Terrace Two."

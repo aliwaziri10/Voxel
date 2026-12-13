@@ -2,11 +2,11 @@
 
 Fitch put his whole arm into the scoop and said it would hold a goose.
 
-"Do not put anything in it," said Linnea.
+"Don't put anything in it," said Linnea.
 
-"I am only measuring."
+"I'm only measuring."
 
-"You are measuring with your elbow. That is how things get lost." She had her pole out and her book open on her knee, and she was frowning at the rock as if it had spoken out of turn. "Take your arm out. Slowly. Master Haskell has told us that nobody has laid a hand on this wall since her grandmother, and I should like to keep it that way for at least another hour."
+"You're measuring with your elbow. That's how things get lost." She had her pole out and her book open on her knee, and she was frowning at the rock as if it had spoken out of turn. "Take your arm out. Slowly. Master Haskell has told us that nobody has laid a hand on this wall since her grandmother, and I should like to keep it that way for at least another hour."
 
 Fitch withdrew his arm. It came out with a faint grey dust on the sleeve, and he looked at it with respect.
 
@@ -14,29 +14,29 @@ We were standing at the back of the Shelf, where the town gave out. The yards an
 
 I don't know how better to say it. The rock had been taken out in rows. Each scoop was about the length of a man lying down, shallow in the middle and rounded at the ends, with a thin raised rim where it met the next, and they ran along the face one above another in long even courses, as the scales run on a fish. There were hundreds. There were more than hundreds. Near the ground they were worn almost flat. Higher up they were sharp as the day they were made.
 
-"A Delver's cleave leaves a flat seam," said Linnea. She said it to herself. "A flat seam and a clean edge. I have seen forty of them in three days. These have rims. A rim means a tool went in and turned and came out." She wrote. "Tools. Not Pressure. Somebody dug it."
+"A Delver's cleave leaves a flat seam," said Linnea. She said it to herself. "A flat seam and a clean edge. I've seen forty of them in three days. These have rims. A rim means a tool went in and turned and came out." She wrote. "Tools. Not Pressure. Somebody dug it."
 
-"Do not write that," said Haskell.
+"Don't write that," said Haskell.
 
 She had come up behind us without a sound, the bone stick held across her shawl. She looked at Linnea's page and then at Linnea, and her face didn't change, yet I thought a draught went through it, as through a house.
 
-"I have written it," said Linnea, quite gently. "I am sorry. I find that I cannot write the other thing."
+"I have written it," said Linnea, quite gently. "I'm sorry. I find that I can't write the other thing."
 
-"Then write that a girl wrote it, and that the Reckoner told her not to." Haskell turned and put her stick against the rock. "My grandmother brought me here when I was nine years old. She said the wall was older than the Rite. Those were her words. Before the Rite. I asked what she meant and she said that I should ask her again when I was old enough to be answered, and she died in the winter, and I was not."
+"Then write that a girl wrote it, and that the Reckoner told her not to." Haskell turned and put her stick against the rock. "My grandmother brought me here when I was nine years old. She said the wall was older than the Rite. Those were her words. Before the Rite. I asked what she meant and she said that I should ask her again when I was old enough to be answered, and she died in the winter, and I wasn't."
 
 "That's all?" I said.
 
-"That is all I have. I will not give you more than I have." She looked at me steadily. "I brought you here because the Examiner has never once asked me about this wall, and I have kept the tally of this Shelf for thirty years, and a man who has never asked about a thing is a man who has already been told."
+"That's all I have. I'll not give you more than I have." She looked at me steadily. "I brought you here because the Examiner has never once asked me about this wall, and I've kept the tally of this Shelf for thirty years, and a man who has never asked about a thing is a man who has already been told."
 
 No one answered. Behind us, a long way off, a cart went by on the ramp with a noise like a man clearing his throat.
 
 Sorrel had come as far as the mouth of the alcove and stopped. It was a deep niche cut into the wall at one end, the height of a door and the width of two, with the scoops curving inward round it like the inside of a shell. A strip of open sky showed above it, because the Shelf roof broke here, and a thin cold wind came down through the gap and stirred her hair. She stood with her hands in her armpits and her face up and her eyes shut.
 
-"It is going to turn," she said. "The weather. Three minutes."
+"It's going to turn," she said. "The weather. Three minutes."
 
 "Is that the breath?" said Linnea.
 
-"It is a bad one. It has a long way to come." She rocked on her heels. "You may go in and do whatever it is you have come to do. I shall stay out here with the sky."
+"It's a bad one. It has a long way to come." She rocked on her heels. "You may go in and do whatever it is you have come to do. I shall stay out here with the sky."
 
 I went in.
 
@@ -48,7 +48,7 @@ It didn't come as it had in the gallery, in a rush, with fear behind it. I wasn'
 
 "Em," said Linnea, from a long way off.
 
-"I am here."
+"I'm here."
 
 "Your hands. Em, your hands are white."
 
@@ -56,11 +56,11 @@ I looked. They were. The cold had gone up to the wrist and stopped, as if I had 
 
 Outside, Sorrel spoke sharply.
 
-"Three minutes," she said again. "I told you, three minutes. No." Her voice cracked. "No. It is not the weather. It is you."
+"Three minutes," she said again. "I told you, three minutes. No." Her voice cracked. "No. It's not the weather. It's you."
 
 "What is?" said Haskell.
 
-"It is him. It is him that is going. I can feel the Well breathe and there is a breath coming and it does not come from over my head. It comes from in there." She had her eyes open now, and she stared at me past the others with the look of a person who has put her ear to a door and heard her own name. "Em. Whatever you are doing, do not stop. Do not stop, and do not do it more."
+"It's him. It's him that's going. I can feel the Well breathe and there's a breath coming and it doesn't come from over my head. It comes from in there." She had her eyes open now, and she stared at me past the others with the look of a person who has put her ear to a door and heard her own name. "Em. Whatever you are doing, don't stop. Don't stop, and don't do it more."
 
 I didn't know how to do either. I stood with my hands on the rock and the hum in my teeth, and out in the open air the Well's breath came down over the Shelf with its long cold sigh, and I felt it come. I felt it as a thing, and not as a wind. It rolled in at the mouth of the alcove and over the scoops, and the wall answered it.
 
@@ -68,9 +68,9 @@ That's the only way I can say it. The hum answered. The note under my feet rose 
 
 I wanted, more than anything I have wanted since I was a child, to put my ear against the stone.
 
-I knew exactly what I would hear. I knew it the way you know the end of a song you have never sung. I would lean in, and the hum would be there, and it would be a voice, and it would say a word. I stood with my forehead an inch from the wall and I couldn't do it. I didn't think the wall would harm me. I thought the wall would answer.
+I knew exactly what I would hear. I knew it the way you know the end of a song you've never sung. I'd lean in, and the hum would be there, and it would be a voice, and it would say a word. I stood with my forehead an inch from the wall and I couldn't do it. I didn't think the wall would harm me. I thought the wall would answer.
 
-"Em." Linnea was beside me. She had come in without my hearing and put her hand flat between my shoulders, as she had in the guest hall, and I felt her tremble. "Step back. Please. Step back and give it to me, whatever it is. I will write it down. You need not know it."
+"Em." Linnea was beside me. She had come in without my hearing and put her hand flat between my shoulders, as she had in the guest hall, and I felt her tremble. "Step back. Please. Step back and give it to me, whatever it is. I'll write it down. You need not know it."
 
 "It's the same one," I said. "The same as under the pillar."
 
@@ -78,9 +78,9 @@ I knew exactly what I would hear. I knew it the way you know the end of a song y
 
 "I told myself it was my blood."
 
-"I know you did." She pulled me back, one step, two, and the cold let go of my hands with a feeling like a splinter drawn out. "It is not your blood. Fitch, do not stand there with your mouth open. Come and tell him he is an idiot."
+"I know you did." She pulled me back, one step, two, and the cold let go of my hands with a feeling like a splinter drawn out. "It's not your blood. Fitch, don't stand there with your mouth open. Come and tell him he's an idiot."
 
-"He isn't an idiot," said Fitch. He had gone very pale under his freckles. "I should say he is a very lucky one. I felt that in my knees at the door." He swallowed. "Em. In the first year, there was a little Clay child who made a bird out of nothing. She said it didn't need to cross. I didn't know what she meant. I thought it was a child's thing."
+"He isn't an idiot," said Fitch. He had gone very pale under his freckles. "I should say he's a very lucky one. I felt that in my knees at the door." He swallowed. "Em. In the first year, there was a little Clay child who made a bird out of nothing. She said it didn't need to cross. I didn't know what she meant. I thought it was a child's thing."
 
 "I remember," I said.
 
@@ -88,11 +88,11 @@ I knew exactly what I would hear. I knew it the way you know the end of a song y
 
 It was the most sensible remark anyone made that morning, and none of us said so. Haskell stood in the mouth of the alcove with her stick held in front of her in both hands, and she looked at me, and then at the wall, and then, slowly, as if she had made up her mind and didn't like it, at the strip of open sky.
 
-"You will not say what you heard," she said.
+"You'll not say what you heard," she said.
 
-"I do not know what I heard."
+"I don't know what I heard."
 
-"Good. Do not learn it from anyone but me." She drew a breath. "My grandmother said there are two sorts of wall in the Well. The ones the Rite built, and the ones it found."
+"Good. Don't learn it from anyone but me." She drew a breath. "My grandmother said there are two sorts of wall in the Well. The ones the Rite built, and the ones it found."
 
 I opened my mouth to ask her what the Rite had found, and I didn't get the chance, because a voice said from the mouth of the alcove, lightly, as a man speaks in his own garden:
 
@@ -100,4 +100,4 @@ I opened my mouth to ask her what the Rite had found, and I didn't get the chanc
 
 We all turned. Ferrow stood in the gap with his hands clasped behind his back and his head a little on one side, in his plain grey coat, as warm as a stove. He might have been standing there for a minute or an hour. He looked past us, up the curve of the scoops to where they went away into the dark, and his face was soft and thoughtful and quite without surprise.
 
-"I have always wondered," said the Examiner, "who finished it."
+"I've always wondered," said the Examiner, "who finished it."

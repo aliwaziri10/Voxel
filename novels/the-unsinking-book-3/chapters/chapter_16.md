@@ -6,27 +6,27 @@ Fitch had set it down at the head of the Stair three times. Three times it had l
 
 "It's a very loyal pig," said Fitch. His eyes were still pink from the morning. "It isn't my fault."
 
-"It has followed you for two days," said Linnea. "You fed it half a bun and told it you would never forget it. A promise made to a pig is still a promise."
+"It has followed you for two days," said Linnea. "You fed it half a bun and told it you'd never forget it. A promise made to a pig is still a promise."
 
-"I would have said it to anyone."
+"I'd have said it to anyone."
 
 "You said it to a pig."
 
 Sorrel was sitting on the parapet with her legs hanging over the Well, which turned my stomach and didn't trouble hers in the least. She kicked her heels against the stone. "It's a better soldier than you," she said. "It hasn't complained once."
 
-An old woman in a brown coat came up the lane with a basket on her arm. I had last seen her at the Rite, holding a mud goat. She didn't speak to us. She bent, scooped the pig into the basket as one scoops a loaf from an oven, and told it, "You are too fond of people. It will be the death of you." The pig screamed all the way back through the gate. Fitch watched it go with one hand flat on his chest, like a man seeing off a ship.
+An old woman in a brown coat came up the lane with a basket on her arm. I had last seen her at the Rite, holding a mud goat. She didn't speak to us. She bent, scooped the pig into the basket as one scoops a loaf from an oven, and told it, "You're too fond of people. It'll be the death of you." The pig screamed all the way back through the gate. Fitch watched it go with one hand flat on his chest, like a man seeing off a ship.
 
 "We have lost a quarter of an hour to a pig, Mr. Pennywhistle," said Henrik Ferrow.
 
-He stood a little apart in his clean grey coat, with his gloves on again and the small grey book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light is not. Shall we?"
+He stood a little apart in his clean grey coat, with his gloves on again and the small grey book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light isn't. Shall we?"
 
 The Shale Stair began where Clay town ended. There was no gate. The last curved wall simply stopped, and a flight of grey steps went over the edge of the ledge and down the face of the Well, cut into the living rock, wide enough for two porters to pass if neither was proud. On the outer side ran a stone parapet, waist high, its top worn smooth by generations of shoulders. On the inner side an iron rail was pinned into the wall. Eight flights, with a landing between each pair, so that there were seven landings in all, each a ledge about the size of a kitchen. Below the last of them, far down, the Terrace called Shale lay along the wall like a shelf in a larder.
 
 And below that, nothing. The Well breathed, as it always does, in long slow draughts that I felt in my coat and not on my face. The sky above us was the color of old pewter. Birds don't cross it.
 
-Dross went first, because he insisted. He is Ferrow's Warden of the Fourth Terrace, Slate, tall and thin as a ruler, and he counted aloud from the first step. "One. Two. Three." It was the voice of a clerk reading a ledger to a deaf man. At every landing he began again at one, which he said was proper.
+Dross went first, because he insisted. He's Ferrow's Warden of the Fourth Terrace, Slate, tall and thin as a ruler, and he counted aloud from the first step. "One. Two. Three." It was the voice of a clerk reading a ledger to a deaf man. At every landing he began again at one, which he said was proper.
 
-Brindle came behind us, broad and silent, with an apple in his fist that was already half gone. He is a Warden of the Fifth Terrace, Granite, and he walked on the outer side with his boot toe just touching the foot of the parapet. At every step it tapped. *Tok. Tok. Tok.* After the first flight I understood that it wasn't a habit. He knocked on that wall as a baker knocks on a loaf, and he was listening to what came back.
+Brindle came behind us, broad and silent, with an apple in his fist that was already half gone. He's a Warden of the Fifth Terrace, Granite, and he walked on the outer side with his boot toe just touching the foot of the parapet. At every step it tapped. *Tok. Tok. Tok.* After the first flight I understood that it wasn't a habit. He knocked on that wall as a baker knocks on a loaf, and he was listening to what came back.
 
 Ferrow came last. Nobody can be nervous of a man they can't see, he said, and then smiled, and I was nervous of him all the way down.
 
@@ -44,7 +44,7 @@ I didn't see it go. Linnea stepped onto the landing with her left foot, the brac
 
 It came out whole. The pin that held it slid from the rock like a nail from butter, and the whole length of iron swung outward on its remaining pins with Linnea hanging from it by one hand over the Well. The pole left her arm and went clattering down the fourth flight, end over end, and I heard Fitch say "Oh no" in a small voice.
 
-Then Linnea did a thing I had never seen anyone do, and I have seen it since only from her. She slapped her left hand, the hand with the new Band, flat against the rail where it met the wall. The iron ran. It flowed round the pin as water runs round a stone, poured itself into the socket, thickened, and took hold, and the rail stood still with a groan that I felt in my teeth. She hung from it a moment longer. Then she got a foot on the ledge, and Fitch had her round the waist with one arm and her pole in the other hand before I had moved, and I discovered that my own hand was out again in front of me with the fingers spread.
+Then Linnea did a thing I had never seen anyone do, and I've seen it since only from her. She slapped her left hand, the hand with the new Band, flat against the rail where it met the wall. The iron ran. It flowed round the pin as water runs round a stone, poured itself into the socket, thickened, and took hold, and the rail stood still with a groan that I felt in my teeth. She hung from it a moment longer. Then she got a foot on the ledge, and Fitch had her round the waist with one arm and her pole in the other hand before I had moved, and I discovered that my own hand was out again in front of me with the fingers spread.
 
 I put it back in my pocket. Linnea saw me do it and didn't say a word.
 
@@ -56,11 +56,11 @@ Over Linnea's head Dross looked at Brindle. Brindle looked at Dross. Dross's mou
 
 "One, sir."
 
-"Economical." He came down the last few steps without any hurry at all. His eyes went to the rail, and the pin, and the lip of stone that had dropped under her, and stayed there for the space of a breath. "A small pin. I am glad it was a small pin."
+"Economical." He came down the last few steps without any hurry at all. His eyes went to the rail, and the pin, and the lip of stone that had dropped under her, and stayed there for the space of a breath. "A small pin. I'm glad it was a small pin."
 
 Linnea was white to the mouth, and she took the pole from Fitch and stood on her own two legs and said nothing at all. When Ferrow had gone back up to his place she crouched, with a click, and put her thumbnail into the hole the pin had left. It was a round socket, and its inside was grey and soft and crumbled under her nail.
 
-"Mortar," she said, very low. "It was not set in the rock. Someone drilled the wall, filled the hole with new mortar and put the pin in the filling. It was fresh. It had not even gone hard." She took out the ledger and wrote one line in the second column, and I saw that her hand wasn't quite steady. "That is what is there."
+"Mortar," she said, very low. "It wasn't set in the rock. Someone drilled the wall, filled the hole with new mortar and put the pin in the filling. It was fresh. It hadn't even gone hard." She took out the ledger and wrote one line in the second column, and I saw that her hand wasn't quite steady. "That's what is there."
 
 "And the House says?"
 
@@ -84,11 +84,11 @@ She had stopped on the first step of the fifth flight. She stood still with her 
 
 "Then what is it, Weather Hand?"
 
-"It is wrong in the middle." She frowned at him as at a man who had asked a question in a foreign language. "This Stair. The middle of it is wrong. It sounds empty when we are on it, and it would sound empty if we were not."
+"It's wrong in the middle." She frowned at him as at a man who had asked a question in a foreign language. "This Stair. The middle of it is wrong. It sounds empty when we're on it, and it would sound empty if we weren't."
 
 "Sounds," said Ferrow.
 
-"I did not feel it," said Sorrel. "I heard it. There is a difference, and you are all very bad at it." She put her hands in her sleeves and began to walk again, and Dross, who had been staring at her with his mouth open, remembered where he was in his number and began again at one.
+"I didn't feel it," said Sorrel. "I heard it. There's a difference, and you're all very bad at it." She put her hands in her sleeves and began to walk again, and Dross, who had been staring at her with his mouth open, remembered where he was in his number and began again at one.
 
 I walked behind her with my head down. The fifth flight was good. The sixth landing wasn't. I felt it before I reached it, a flatness in the ring of the stone, and I put my heel down on it and the pot rang again, the same empty note, and I thought of a man in a cot with his leg bound, saying *an old fellow I carried with went through on the sixth flight, the same week.* I didn't look down the wall. I had no wish to see what was or wasn't on the ledges.
 
@@ -96,7 +96,7 @@ I walked behind her with my head down. The fifth flight was good. The sixth land
 
 "Written," she said at once, behind me. She had written the fourth one an hour ago, in her head, as I had. She wrote on the move now, with the ledger propped on her forearm and the pole tucked under it and her brace clicking. "Both. What else?"
 
-"I do not know."
+"I don't know."
 
 "You will."
 
@@ -106,7 +106,7 @@ I thought of a notice in the hall at the Winding House, a green table, a clean p
 
 We were taking it down. I wondered, for the first time, how we were meant to get back.
 
-"Seven," said Dross, in a thin voice, at the foot of the seventh flight. "That is the last landing. One."
+"Seven," said Dross, in a thin voice, at the foot of the seventh flight. "That's the last landing. One."
 
 "Are you quite well?" said Fitch kindly. He had carried a bun in each hand all afternoon and he gave one to Dross without being asked, and Dross took it, which told me more about the state of his nerves than anything else that day.
 
@@ -116,7 +116,7 @@ There was a man waiting at the foot.
 
 He stood on the last step with a lantern held low in one hand and his hat in the other, and he had the look of a person who had been standing there for a good while and didn't mind. He was broad and tidy and about fifty, in a brown coat that had been brushed, and his hair was combed flat, and his smile was the best I had seen on a living face. It was warm and honest and a little shy. It was the smile of an uncle who has been sent to meet you at a station.
 
-"Welcome, Auditor," said Garrick Vask. He bowed to me, to me, and not to Ferrow, and I felt every one of my sixteen years go up in my face like heat. "I am the Master of the Ribs. I do apologize for the lantern. I have been waiting for you all winter."
+"Welcome, Auditor," said Garrick Vask. He bowed to me, to me, and not to Ferrow, and I felt every one of my sixteen years go up in my face like heat. "I'm the Master of the Ribs. I do apologize for the lantern. I've been waiting for you all winter."
 
 Behind me, Brindle's boot didn't tap.
 

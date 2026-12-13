@@ -4,7 +4,7 @@ I tried to think about oats. I got as far as the barn.
 
 I stood with my forehead on the cold wall of the third flight, and I thought of a hayloft and a ladder and a girl with ink on her chin, and the girl was lying flat over an edge with her whole shoulder in the air. Oats didn't come into it. Above me the count went on, and I couldn't see the people it belonged to. That was the worst of it. It wasn't the fear. A fear can be breathed down, if one has time. It was the dark space where she had been.
 
-"You are doing it again," said Sorrel.
+"You're doing it again," said Sorrel.
 
 "I know."
 
@@ -12,21 +12,21 @@ I stood with my forehead on the cold wall of the third flight, and I thought of 
 
 "I know that too."
 
-"Then stop knowing it and move." She didn't say it unkindly. She said it as she says the price of bread. "I can hear Dross going up. They are climbing. If you stand here and think about her you will go on being cold, and nobody up there can count on a thing."
+"Then stop knowing it and move." She didn't say it unkindly. She said it as she says the price of bread. "I can hear Dross going up. They're climbing. If you stand here and think about her you'll go on being cold, and nobody up there can count on a thing."
 
-She was right, and I hated that I couldn't argue. The party was climbing again. I heard Linnea's pole, and Fitch's hitching tread, and Dross: "That is twelve. That is thirteen." I heard a small neat noise like a boot on a plate, which was Brindle tapping the parapet, one knuckle at every second step, and I leaned my head against the stone and felt a small plain relief, because he was alive and tapping, and I hadn't thought that I would hear it again.
+She was right, and I hated that I couldn't argue. The party was climbing again. I heard Linnea's pole, and Fitch's hitching tread, and Dross: "That's twelve. That's thirteen." I heard a small neat noise like a boot on a plate, which was Brindle tapping the parapet, one knuckle at every second step, and I leaned my head against the stone and felt a small plain relief, because he was alive and tapping, and I hadn't thought that I'd hear it again.
 
 "There's a place on this Stair," I said, "where my being afraid hurts nobody."
 
 Sorrel turned that over. "Say it."
 
-"Beside Ferrow. His Gift is a thing for knives. If it goes, he has lost a knife. And he is on the fifth landing, and the fifth landing has a core in it, and every core within ten paces of me is a core that Vask cannot touch." I opened my eyes. "It is the only place where I can be as afraid as I like and do everybody some good."
+"Beside Ferrow. His Gift is a thing for knives. If it goes, he has lost a knife. And he's on the fifth landing, and the fifth landing has a core in it, and every core within ten paces of me is a core that Vask can't touch." I opened my eyes. "It's the only place where I can be as afraid as I like and do everybody some good."
 
-"That is a terrible reason."
+"That's a terrible reason."
 
 "Yes."
 
-"I do not like him."
+"I don't like him."
 
 "Nobody does."
 
@@ -40,23 +40,23 @@ At the foot of the fifth flight I looked up, and there he was.
 
 He stood at the head of the steps, on the fifth landing, in his grey coat, with a lantern in one hand lit in the middle of the day. The flame hung quite still. He had his gloves on and a small grey book under his arm, and his kind, tired face was turned down the flight toward us, as if he had been standing there since the Stair was built.
 
-"Master Thale," said Henrik Ferrow. "Weather Hand. How good. I had begun to think you would not come."
+"Master Thale," said Henrik Ferrow. "Weather Hand. How good. I had begun to think you'd not come."
 
 I climbed. I did it the way a man crosses a frozen pond, with his eyes on the ice. Behind me Sorrel counted the steps under her breath, and at the twentieth, ten below the landing, I felt the cold come up my arms and didn't stop it. I let it. I let it come to the shoulder and the roots of my teeth and the hum rise behind them, and I kept climbing, and I watched his face.
 
 He didn't flinch. I don't think a man like that has done it in thirty years. He only moved the lantern a little to his other hand, and with the freed gloved fingers he took a small knife from his pocket and a little apple from the other, and he began, with great care, to peel it.
 
-I will say for the knife that it tried. It was a good knife. I had seen it take the skin off an apple at the Winding House in one long curl like a ribbon, and I had seen him cut a loaf with it so thin that Fitch had wept. But at the fifteenth step the blade took the skin off in a ragged strip. At the tenth, it was sawing. At the fifth landing's lip, when I stood at last on the stone beside him, panting, with my coat white to the elbows and my hair on end, he held up the apple and looked at it, and I saw he had pared it down to a lump the size of a plum.
+I'll say for the knife that it tried. It was a good knife. I had seen it take the skin off an apple at the Winding House in one long curl like a ribbon, and I had seen him cut a loaf with it so thin that Fitch had wept. But at the fifteenth step the blade took the skin off in a ragged strip. At the tenth, it was sawing. At the fifth landing's lip, when I stood at last on the stone beside him, panting, with my coat white to the elbows and my hair on end, he held up the apple and looked at it, and I saw he had pared it down to a lump the size of a plum.
 
 "Dear me," said Ferrow, with great interest. "It seems to be a very ordinary knife."
 
 I could think of nothing at all to say.
 
-"Warden Dross tells me it is customary to count a thing aloud." He closed the knife and put it away. "I have been counting for a good while, and I find that I enjoy it. Do sit, Master Thale. You look as if you had been climbing a stair."
+"Warden Dross tells me it's customary to count a thing aloud." He closed the knife and put it away. "I've been counting for a good while, and I find that I enjoy it. Do sit, Master Thale. You look as if you had been climbing a stair."
 
-"I would rather stand."
+"I'd rather stand."
 
-"Then stand. Weather Hand, there is a bench by the wall, and I should be honored if you would use it. It is a long climb for small legs."
+"Then stand. Weather Hand, there's a bench by the wall, and I should be honored if you'd use it. It's a long climb for small legs."
 
 "I'm not small," said Sorrel. "I'm short. It's a different thing." She didn't sit. She eyed his left hand, and I saw a faint, old, crescent-shaped mark at the root of the thumb. "You still have it."
 
@@ -66,13 +66,13 @@ I was glad of her, then, more than I can say. She had bitten him at the Winding 
 
 "Where are the others?" I said.
 
-"Above. On the sixth landing, I believe. Warden Dross has found a remark to make about it." He glanced up the wall, as a man glances at the weather. "I let them pass me. I find the best way to see a man's weight is to put him under it, and I do not like to stand in a thing's way when I wish to see it carry." He turned his kind eyes on me. "You have been a good while about the second landing, Master Thale. I noticed. A man could be forgiven for thinking you had been detained."
+"Above. On the sixth landing, I believe. Warden Dross has found a remark to make about it." He glanced up the wall, as a man glances at the weather. "I let them pass me. I find the best way to see a man's weight is to put him under it, and I don't like to stand in a thing's way when I wish to see it carry." He turned his kind eyes on me. "You've been a good while about the second landing, Master Thale. I noticed. A man could be forgiven for thinking you had been detained."
 
 "I stopped to listen to the Stair."
 
 "And what did the Stair say?"
 
-"That it is a very long way up."
+"That it's a very long way up."
 
 Not a muscle moved in his face. "How right it is."
 
@@ -80,41 +80,41 @@ I had meant to be careful. I had meant to be a clerk, one of the people who writ
 
 "Do you know what Garrick Vask is doing?"
 
-"Ah." He folded his gloved hands over the book. "I know what is written in the Book, Master Thale. A Master of the Ribs is House, as an Auditor is House while he audits. The Book is evenhanded. It is the only thing I have ever known that is." He tilted his head. "I should be very sorry to find that someone had broken it."
+"Ah." He folded his gloved hands over the book. "I know what is written in the Book, Master Thale. A Master of the Ribs is House, as an Auditor is House while he audits. The Book is evenhanded. It's the only thing I have ever known that is." He tilted his head. "I should be very sorry to find that someone had broken it."
 
-"That is not an answer."
+"That's not an answer."
 
-"It is a very good answer. It is merely not a short one."
+"It's a very good answer. It's merely not a short one."
 
-"He is cutting the cores. You have seen it. You have a Warden on every landing who could have told you, and you sent a runner at dawn to the Speaker and not a word to the Shelf, and you came up first so as not to see the cuts come down." It came out of me in one breath, and I didn't know I had it in me. "He said your sentence to me, Master Ferrow. He said it in your voice. Such a very long way up. Who told him?"
+"He's cutting the cores. You've seen it. You have a Warden on every landing who could have told you, and you sent a runner at dawn to the Speaker and not a word to the Shelf, and you came up first so as not to see the cuts come down." It came out of me in one breath, and I didn't know I had it in me. "He said your sentence to me, Master Ferrow. He said it in your voice. Such a very long way up. Who told him?"
 
 Ferrow looked at me for what felt like the length of a candle. The flame in his lantern didn't move at all, and I understood why. It was he who was holding it still.
 
-"I have told a great many people that it is a long way up," he said at last, gently. "It is a thing one says on stairs." He turned his head and looked down the Well, over the low wall, into all that grey. "Master Thale. I have a rule, and it is an old one. I do not go down a flight on the day of a Trial. I watch. A man who comes down to help has taken the examination out of the examiner's hands, and a man who has no examination has no Book. I am not helping. I am not hindering. I am only here."
+"I've told a great many people that it's a long way up," he said at last, gently. "It's a thing one says on stairs." He turned his head and looked down the Well, over the low wall, into all that grey. "Master Thale. I have a rule, and it's an old one. I don't go down a flight on the day of a Trial. I watch. A man who comes down to help has taken the examination out of the examiner's hands, and a man who has no examination has no Book. I'm not helping. I'm not hindering. I'm only here."
 
-"That is cowardice."
+"That's cowardice."
 
-"That is the Book." He said it quite without heat. "You will find that it is a great comfort, in the end, to have one."
+"That's the Book." He said it quite without heat. "You'll find that it's a great comfort, in the end, to have one."
 
 I wanted to hit him. I want that set down. I was sixteen and sick and cold from the elbows to the shoulder, and I had a Stair that stood on one leg and a girl above me with a brace on her knee, and I wanted to take his gloved hand off the little grey book and put my own in its place. I think what I felt was more than anger. It was the shame of being treated so gently by a man who had every one of us on a hook. If he had shouted, I should have known what to do.
 
-"Warden Brindle is very tired," said Ferrow. He said it quite softly, as one tells a man the time. "I should not have said so, if I did not think you ought to know. He has used six of fourteen since dawn and the Well has not yet breathed twice. And I should keep the young lady with the pole a good way off you, Master Thale. Not for her sake only. I think you will find that a thing is easier to carry when it is not looking at you."
+"Warden Brindle is very tired," said Ferrow. He said it quite softly, as one tells a man the time. "I shouldn't have said so, if I didn't think you ought to know. He has used six of fourteen since dawn and the Well hasn't yet breathed twice. And I should keep the young lady with the pole a good way off you, Master Thale. Not for her sake only. I think you'll find that a thing is easier to carry when it's not looking at you."
 
 I opened my mouth. Nothing in the world would come out of it.
 
-He turned his lantern a little, and the light moved along the wall, over a slab of fresh grey slate beside the fifth hatch. It stood quite straight. "A clean piece of work," said Ferrow. "Warden Dross would be gratified to hear me say so, and I shall not say it to him. He is very easily spoiled."
+He turned his lantern a little, and the light moved along the wall, over a slab of fresh grey slate beside the fifth hatch. It stood quite straight. "A clean piece of work," said Ferrow. "Warden Dross would be gratified to hear me say so, and I shall not say it to him. He's very easily spoiled."
 
-From above, a long way up the wall and thin, Dross's voice came down. "That is five of seven. That is irregular." And then, after a pause that went on a little too long: "Landing six."
+From above, a long way up the wall and thin, Dross's voice came down. "That's five of seven. That's irregular." And then, after a pause that went on a little too long: "Landing six."
 
 We all of us waited.
 
-"It rings," said Dross, in the voice of a clerk who has found a wrong total, "in two places. It is the sixth landing. It is wrong."
+"It rings," said Dross, in the voice of a clerk who has found a wrong total, "in two places. It's the sixth landing. It's wrong."
 
 "How wrong?" said Linnea, farther off than I had ever heard her. "Warden. How wrong?"
 
-"I should say," said Dross, "that it is standing on one leg."
+"I should say," said Dross, "that it's standing on one leg."
 
-"Well," said Ferrow, to nobody, quite pleasantly. "That is the second time this morning that somebody has said so."
+"Well," said Ferrow, to nobody, quite pleasantly. "That's the second time this morning that somebody has said so."
 
 Sorrel had gone still beside me. It's a thing she does. Her chin was up and her eyes weren't on the wall or on Ferrow, but on nothing at all, on the empty grey over the Well, and her hand had closed in my belt so tightly that I felt each finger.
 

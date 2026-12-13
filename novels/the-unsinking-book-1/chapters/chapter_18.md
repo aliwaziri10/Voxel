@@ -6,7 +6,7 @@ I hung from the shed's gutter iron by one wrist, with my boots well above the st
 
 "You said that yesterday."
 
-"I will say it until you stop needing it. Let go."
+"I'll say it until you stop needing it. Let go."
 
 I let go. The iron slid past the crook of my arm and I caught it on the way down, and the whole morning stopped at the end of my shoulder. Then the shoulder gave up the argument and dropped me into the straw, onto the part of the straw that was Fitch.
 
@@ -28,7 +28,7 @@ On the twelfth drop I got the iron right. I felt the bend of my arm take it and 
 
 "Was that it?"
 
-"That was a start. A start is an ugly thing, and you will do it again tomorrow." He got up, and his knees cracked like a box lid. "Coats. Then eat."
+"That was a start. A start is an ugly thing, and you'll do it again tomorrow." He got up, and his knees cracked like a box lid. "Coats. Then eat."
 
 Linnea took hers from the peg and did it up to the throat, every button, as she had since the market. Her hand moved to the lump inside. That was habit by now, and I had stopped seeing it. This morning she took the notebook out instead, and waited on the step with a pencil behind her ear, because Ferrow had promised the stores' book an examination and she wanted that written in the second column before it stopped being news.
 
@@ -36,7 +36,7 @@ The notebook fell open where it always fell open. She looked at it. She turned i
 
 "Linnea."
 
-"It is gone."
+"It's gone."
 
 "What is?"
 
@@ -48,13 +48,13 @@ The notebook fell open where it always fell open. She looked at it. She turned i
 
 "In your coat?"
 
-"It is a very good coat." She meant it as a joke, and she didn't smile. "It came off my back at the pegs this morning and nowhere else."
+"It's a very good coat." She meant it as a joke, and she didn't smile. "It came off my back at the pegs this morning and nowhere else."
 
 We both glanced at the door. It hung open. The middle peg was empty, and the boards beneath it were pale with straw dust.
 
 Then Fitch came out with a fresh sack on his shoulder, saw our faces, and put it down.
 
-"What are we looking for?" he said. "I am excellent at looking. I found Anselm's spectacles once. They were on his head."
+"What are we looking for?" he said. "I'm excellent at looking. I found Anselm's spectacles once. They were on his head."
 
 "A page," said Linnea. "From my notebook. Torn out this morning while it hung on that peg."
 
@@ -64,37 +64,37 @@ Fitch looked at the peg. It took him a while, and I watched the understanding ar
 
 "I know."
 
-"I did not go near your coat."
+"I didn't go near your coat."
 
-"Fitch." Linnea put the notebook away with great care, the way you put away a receipt. "I am not saying you took it. You could not draw a page out of a book like that if you were paid. You burst sacks."
+"Fitch." Linnea put the notebook away with great care, the way you put away a receipt. "I'm not saying you took it. You couldn't draw a page out of a book like that if you were paid. You burst sacks."
 
 "I have burst four sacks this week and paid for every one," said Fitch, with dignity.
 
-"I am asking what you told the storekeeper."
+"I'm asking what you told the storekeeper."
 
 The yard fell quiet. At the pump Anselm found a job for his hands.
 
-"Told him?" said Fitch. "Nothing. Em said not to. He asked why you button your coat in the vault, and I said because you are careful." He heard it as he said it. "That isn't telling. That's a fact about a coat."
+"Told him?" said Fitch. "Nothing. Em said not to. He asked why you button your coat in the vault, and I said because you're careful." He heard it as he said it. "That isn't telling. That's a fact about a coat."
 
 "He asked about my coat."
 
-"He asks about everybody. He is very friendly. He gave me a bun."
+"He asks about everybody. He's very friendly. He gave me a bun."
 
 "A bun," said Linnea.
 
-"A plain bun. He asked if you were a clever girl, and I said you were the cleverest in Highmarch, and he said he could tell." Fitch's voice had begun to climb. "That is not a crime. That is the truth."
+"A plain bun. He asked if you were a clever girl, and I said you were the cleverest in Highmarch, and he said he could tell." Fitch's voice had begun to climb. "That's not a crime. That's the truth."
 
-"It is a hole," said Linnea. "Everything he learns about me goes to a man with a burned thumb. You told the baker about Em's boots."
+"It's a hole," said Linnea. "Everything he learns about me goes to a man with a burned thumb. You told the baker about Em's boots."
 
-"That was once, and I have apologized to the boots."
+"That was once, and I've apologized to the boots."
 
 It should have been funny. Nobody laughed. Fitch's hands dived into his pockets, and he began to empty them onto the step with his chin up, item by item: a bun, a length of string, a wooden spoon, a boiled egg, a twist of paper with salt in it, and a very small knife.
 
-"Look," he said. "Breakfast. Breakfast. Breakfast, and the other breakfast. Look at all of it. There is no page."
+"Look," he said. "Breakfast. Breakfast. Breakfast, and the other breakfast. Look at all of it. There's no page."
 
 "Fitch, put your things away."
 
-"You want to see. You are looking at me as if I were a sum that has come out wrong." He turned to me. His round face had gone white around the mouth. "Em. You do not think so."
+"You want to see. You're looking at me as if I were a sum that has come out wrong." He turned to me. His round face had gone white around the mouth. "Em. You don't think so."
 
 I looked at him. It can't have been longer than a breath. I thought of the baker and the bun and the ceilings, and the storekeeper being so kind to a boy with a bucket, and I couldn't make the thought go anywhere, because Fitch was in front of me holding a wooden spoon.
 
@@ -104,13 +104,13 @@ But it was a breath. I knew it for one as I let it out, and so did he.
 
 "Fitch, wait."
 
-"No, it is all right. I understand. I am the one who talks." He swept the breakfast up in a single armful, and the egg rolled down his front, and he didn't stop for it. He picked up the scrubbing bucket from beside the door. "I am due in the vault. They will be wondering where I am. It is a great honor, being wondered about."
+"No, it's all right. I understand. I'm the one who talks." He swept the breakfast up in a single armful, and the egg rolled down his front, and he didn't stop for it. He picked up the scrubbing bucket from beside the door. "I'm due in the vault. They'll be wondering where I am. It's a great honor, being wondered about."
 
 He crossed the yard to the stores steps with the bucket swinging, and for the first time since I had known him he didn't hum. I thought about who would be waiting at the bottom of the nine steps to be kind to him, and my stomach turned over.
 
 Linnea had gone pale in her own way, which meant her mouth had gone thin.
 
-"I did not say it was him."
+"I didn't say it was him."
 
 "You said it with your whole face."
 
@@ -118,19 +118,19 @@ Linnea had gone pale in her own way, which meant her mouth had gone thin.
 
 "In front of Anselm," I said. I heard how it sounded, and said it anyway. "While he emptied his pockets."
 
-"He emptied them. I did not ask him to." She rounded on me. "And you just stood. You stared at him for an age. Do not tell me you did not."
+"He emptied them. I didn't ask him to." She rounded on me. "And you just stood. You stared at him for an age. Don't tell me you didn't."
 
 "It was a breath."
 
-"It was long enough." She was shaking, with cold or with temper, and she did up the top button again, though it was already done. "If it is not him, it is the yard, and the yard was full. If it is not the yard, it is you or me. I know it is not me."
+"It was long enough." She was shaking, with cold or with temper, and she did up the top button again, though it was already done. "If it's not him, it's the yard, and the yard was full. If it's not the yard, it's you or me. I know it's not me."
 
-"It is not me."
+"It's not me."
 
-"I know that too." She said it so quietly that I nearly lost it. "That is the horrible part. I knew all of it before I opened my mouth. I only did not want to be right about the one place it was possible."
+"I know that too." She said it so quietly that I nearly lost it. "That's the horrible part. I knew all of it before I opened my mouth. I only didn't want to be right about the one place it was possible."
 
 "Linnea."
 
-"And since it is out, I will say the other thing." She didn't raise her voice. "I said it was good, leaving the stores out of the report. I was wrong. Tomorrow the stores' book will say whatever Master Ferrow wants it to say, and the only proof it ever said different was on that page. Eleven crates. Nothing countersigned. Every line smeared by a thumb with no print. If you had told Lowell, there would be a man in that room who had heard it from your mouth. Now there is nobody."
+"And since it's out, I'll say the other thing." She didn't raise her voice. "I said it was good, leaving the stores out of the report. I was wrong. Tomorrow the stores' book will say whatever Master Ferrow wants it to say, and the only proof it ever said different was on that page. Eleven crates. Nothing countersigned. Every line smeared by a thumb with no print. If you had told Lowell, there would be a man in that room who had heard it from your mouth. Now there's nobody."
 
 I had no answer to that, and I had been looking for one since the shed. I had been so sure, in the headmaster's room, that I had done the honest thing that I had never gone back to look at the hole in it. The hole was exactly the size of the half I had kept.
 
@@ -140,7 +140,7 @@ There was a second fear under the first, and I didn't say it, because I could se
 
 He had come across from the pump without a sound, which he does when he wishes to be listened to. We both turned.
 
-"When you have both finished being right," he said, "I would like to know where each person was standing."
+"When you have both finished being right," he said, "I'd like to know where each person was standing."
 
 I told him. I had been on the roof, from which I could see the door and the mat and the glass, and I had seen Fitch go in twice and come out with a sack each time. Linnea had been at the ladder foot with her back to the door, watching the sand. He had sat on the bench with the wall of the shed between himself and the step.
 
@@ -148,7 +148,7 @@ I told him. I had been on the roof, from which I could see the door and the mat 
 
 "Lucan put his buckets down," I said.
 
-"He did not go in," said Linnea. "He is far too well brought up to put a hand in a girl's coat."
+"He didn't go in," said Linnea. "He's far too well brought up to put a hand in a girl's coat."
 
 "No," I said. "He wouldn't."
 
@@ -164,13 +164,13 @@ The light was going by the time I crossed the yard again. The notice board had i
 
 Lucan stood beside me with his two grey coats waiting at the gate. He didn't look at me. He looked at the notice, in the manner of a man reading a bill.
 
-"You said you would learn what I hide."
+"You said you'd learn what I hide."
 
 "I said before Master Ferrow does." He kept his eyes on the paper. "Entries and Crates. Eleven lines in the second column, and none of them before winter. Your friend writes a small hand. I had to hold it to the lamp."
 
 My mouth dried. "Where did you get that?"
 
-"Does it matter?" He asked it honestly, and waited as if the answer might interest him. "A boy with no Band keeps a list of crates. I should like to know why." He squared his shoulders. "I will not hurry you."
+"Does it matter?" He asked it honestly, and waited as if the answer might interest him. "A boy with no Band keeps a list of crates. I should like to know why." He squared his shoulders. "I'll not hurry you."
 
 He walked to the gate. The two grey coats fell in on either side, and none of the three looked back.
 

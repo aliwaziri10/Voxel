@@ -1,6 +1,6 @@
 # Chapter 2: The Barometer
 
-"Ten," said the voice on the roof. "Eleven. That is eleven."
+"Ten," said the voice on the roof. "Eleven. That's eleven."
 
 I stopped at the corner of the stores with a lamp in my hand and held still. The voice was thin and careful, and it came from above me. Against the last of the light stood a tall man in a slate-colored Band, stooped like a heron, with one long finger out. He was counting the roof slates.
 
@@ -22,41 +22,41 @@ One of the sacks was chewing.
 
 I came round the stack slowly. She sat on the floor with her back to the bins and the coat pulled down over her knees, and she had her hand in an open sack of oats up to the wrist. She was eating them dry. There were oats on her chin, in her hair and all down the stamp on her coat. She saw the lamp and didn't stop. She chewed faster, and her other hand went to the floor beside her, ready to push off.
 
-"You will be sick," I said.
+"You'll be sick," I said.
 
 "Not till after."
 
 "They swell."
 
-"Good. Then it lasts." She swallowed with an effort that went all the way down her neck. "You are the one who looked up."
+"Good. Then it lasts." She swallowed with an effort that went all the way down her neck. "You're the one who looked up."
 
-"I am Emrys."
+"I'm Emrys."
 
-"I did not ask what you are called. I asked nothing. I said what you are." Her eyes went to the door behind me, to the latch, to the gap under the planks, and back. "Is the thin one still counting?"
+"I didn't ask what you are called. I asked nothing. I said what you are." Her eyes went to the door behind me, to the latch, to the gap under the planks, and back. "Is the thin one still counting?"
 
-"He is up to the stores."
+"He's up to the stores."
 
-"He started at the infirmary. He is slow." She considered it. "He does not skip."
+"He started at the infirmary. He's slow." She considered it. "He doesn't skip."
 
 I sat down on an upturned pail, well away from the door, so that she could get to it before I could. Cindra had taught me that with a mule. I found the bun in my pocket, the one I had meant to give her on the landing, and it had been sat on in the cage and was now the shape of a river stone. I put it on the floor between us. It vanished.
 
 "What is your name?" I said.
 
-"That is for after the bun."
+"That's for after the bun."
 
-"You have had the bun."
+"You've had the bun."
 
 She thought about this and couldn't find a way round it. "Sorrel," she said. "The haulers call me the Says."
 
-"Because you say when it is coming."
+"Because you say when it's coming."
 
-"Says there is a storm. Says get the cart in. Says pull the washing." She picked an oat off her sleeve and ate it. "They give me bread. If I am right they give me bread after, and if I am wrong they give me a clout, so I do not be wrong."
+"Says there's a storm. Says get the cart in. Says pull the washing." She picked an oat off her sleeve and ate it. "They give me bread. If I'm right they give me bread after, and if I'm wrong they give me a clout, so I don't be wrong."
 
 "How do you know?"
 
 She looked at me as if I had asked how she knew she had feet. She opened her mouth and put one finger behind her front teeth.
 
-"There," she said. "It is a pulling at the back of the teeth. Like when you have got toffee."
+"There," she said. "It's a pulling at the back of the teeth. Like when you've got toffee."
 
 "Have you ever had toffee?"
 
@@ -64,25 +64,25 @@ She looked at me as if I had asked how she knew she had feet. She opened her mou
 
 "Is it pulling now?"
 
-"No. You cannot get it in here." She rapped the planks overhead without looking. "Under a roof I am deaf. Under a cart I am deaf. Down a drain I am very deaf. It has to be sky." Her face shut a little. "That is why I was on the iron. You have to be out in it."
+"No. You can't get it in here." She rapped the planks overhead without looking. "Under a roof I'm deaf. Under a cart I'm deaf. Down a drain I'm very deaf. It has to be sky." Her face shut a little. "That's why I was on the iron. You have to be out in it."
 
 I had no Terrace, no Band and no Gift, and I had once spent a whole autumn being told so by people with all three. I knew the sound of a person describing a thing that the Book didn't have a page for. She said it fast and flat and kept her eyes on the latch.
 
-"It is not a Gift," she said, before I could ask. "I put my hand on a rock one time to see. Nothing. It is only the teeth. It does not do. It only says." She drew her knees up. "So they cannot want it."
+"It's not a Gift," she said, before I could ask. "I put my hand on a rock one time to see. Nothing. It's only the teeth. It doesn't do. It only says." She drew her knees up. "So they can't want it."
 
-"Who cannot?"
+"Who can't?"
 
-"Him. The grey one." She dropped her voice, though there was only the barrow to hear. "He counts people. The haulers said. If he takes you to be counted you go in a house with a number on the door, and you get a number, and they do not do your number till they have done all the numbers before it. And there is always more numbers." Her chin shook once and she clamped it. "I would be the last one."
+"Him. The grey one." She dropped her voice, though there was only the barrow to hear. "He counts people. The haulers said. If he takes you to be counted you go in a house with a number on the door, and you get a number, and they don't do your number till they've done all the numbers before it. And there's always more numbers." Her chin shook once and she clamped it. "I'd be the last one."
 
 I didn't know whether any of that was true. I knew that Ferrow was patient, that he wrote things down, and that the things he wrote down had a way of coming to find a person later. I knew that he had written about her for what seemed a very long time.
 
-"I'm not going to tell him you are here," I said.
+"I'm not going to tell him you're here," I said.
 
 "Everybody says that."
 
 "Do they?"
 
-"No," she said, after a moment. "Mostly they do not say anything. They just shout where I am."
+"No," she said, after a moment. "Mostly they don't say anything. They just shout where I am."
 
 The door banged.
 
@@ -92,11 +92,11 @@ She was behind the sacks before I had turned my head. It was only Anselm Brannoc
 
 "Large ones."
 
-"Hm. Wardens on the stores roof. They will want the shed next."
+"Hm. Wardens on the stores roof. They'll want the shed next."
 
-"Anselm, there is a..."
+"Anselm, there's a..."
 
-"There is a boy on a pail," said Anselm. "That is all I see. My eyes are old." His eyes were as good as mine, and I had watched him read a maker's mark across a yard. He leaned the broom against the bins, took two full sacks off the top of the stack, one in each hand, and set them down in front of the gap where she had gone. He took two more. It was neatly done. When he finished there was no gap, only a rather high wall of oats and a small space behind it. "Breathe through the weave," he told the wall, and picked up his broom, and began to sweep the spilled oats into a pile with long, slow strokes, whistling between his teeth with no tune in it at all.
+"There's a boy on a pail," said Anselm. "That's all I see. My eyes are old." His eyes were as good as mine, and I had watched him read a maker's mark across a yard. He leaned the broom against the bins, took two full sacks off the top of the stack, one in each hand, and set them down in front of the gap where she had gone. He took two more. It was neatly done. When he finished there was no gap, only a rather high wall of oats and a small space behind it. "Breathe through the weave," he told the wall, and picked up his broom, and began to sweep the spilled oats into a pile with long, slow strokes, whistling between his teeth with no tune in it at all.
 
 I had just sat down again when I heard the crunch of an apple.
 
@@ -108,7 +108,7 @@ I found that I couldn't manage my own face. If I looked at the sacks, Brindle wo
 
 Feet came down a ladder outside, one rung at a time, and counted themselves.
 
-"Nine," said Dross, arriving. He bent his long neck to see past Brindle's shoulder. "A broom. A pail. A scale, which I recall. Thirteen sacks of oats." He paused. "There were thirteen on the list at harvest, and the horses have had the whole winter at them. That is too many sacks."
+"Nine," said Dross, arriving. He bent his long neck to see past Brindle's shoulder. "A broom. A pail. A scale, which I recall. Thirteen sacks of oats." He paused. "There were thirteen on the list at harvest, and the horses have had the whole winter at them. That's too many sacks."
 
 "Cheap year," said Anselm, sweeping.
 
@@ -136,17 +136,17 @@ Anselm swept until the footsteps were gone, and then for a while after. Then he 
 
 "Why did he do that?" I said.
 
-"I did not see him do anything." Anselm lowered himself onto a sack with a grunt. "I have seen that man stand through a rockfall. He moves when he pleases." He rubbed his knee. "Do not take it for a friend. It may be one. It may be a man who wishes to know where a thing is without having to carry it home tonight."
+"I didn't see him do anything." Anselm lowered himself onto a sack with a grunt. "I've seen that man stand through a rockfall. He moves when he pleases." He rubbed his knee. "Don't take it for a friend. It may be one. It may be a man who wishes to know where a thing is without having to carry it home tonight."
 
 I hadn't thought of that. I didn't like thinking of it now.
 
 The door pushed against the broom, and the broom bent.
 
-"It is only me," said a huge whisper from outside. "Em. I cannot find you. If you are in the shed, do not answer, because it is a secret."
+"It's only me," said a huge whisper from outside. "Em. I can't find you. If you're in the shed, don't answer, because it's a secret."
 
 I let him in. Fitch came sideways through the door with both coat pockets bulging and a third bundle clutched to his chest in a cloth. He had hail bruises on his forehead and he looked extremely pleased.
 
-"I have been told off by the headmaster," he said. "Then I was told off by Linnea. Then Wat's mother kissed me." He unwrapped the cloth. "Buns. I heard there was a hungry person."
+"I've been told off by the headmaster," he said. "Then I was told off by Linnea. Then Wat's mother kissed me." He unwrapped the cloth. "Buns. I heard there was a hungry person."
 
 "Who did you hear it from?"
 
@@ -162,15 +162,15 @@ Fitch had no answer to that. He opened his mouth and shut it, and then he took o
 
 We stayed so while the lamp burned down. Anselm dozed, or let us think so. By and by she crawled out and settled against the end of the sacks with the oats still in her hair. She was careful to keep the pail between us.
 
-"Why did you not shout?" she said to me. "When the thin one looked."
+"Why didn't you shout?" she said to me. "When the thin one looked."
 
 "You told me they take you to be counted."
 
-"You do not know me."
+"You don't know me."
 
 "No."
 
-"Then it is stupid."
+"Then it's stupid."
 
 "Very likely."
 
@@ -188,4 +188,4 @@ She nodded. Then she stopped with the bun almost at her mouth. She got up, went 
 
 Sorrel climbed down behind the sacks and pulled one half over herself, so that only her eyes showed.
 
-"The weather is going to turn again before morning," she said. "It is not weather."
+"The weather is going to turn again before morning," she said. "It's not weather."

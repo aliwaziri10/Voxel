@@ -64,7 +64,7 @@ The crate went over the rail. It was too wide for the gap. Its lower end struck 
 
 "It's wet."
 
-"It is not wet. It is you."
+"It's not wet. It's you."
 
 "Quiet."
 
@@ -78,7 +78,7 @@ The watchman came down the road with his lantern low. He was a wide man in a wid
 
 He didn't look at the paving. He didn't look at me.
 
-"Lamps, boy," he said, to the dark in general. "Haulers keep to the lamps after lamp-lighting. It is written up."
+"Lamps, boy," he said, to the dark in general. "Haulers keep to the lamps after lamp-lighting. It's written up."
 
 It took me a moment to understand that he was talking to me. He had known I was there all along. Then he turned and went back toward his hut, whistling through his teeth, and the lantern shrank and went out of the road like a closing eye.
 
@@ -128,11 +128,11 @@ I had never lied to her before about anything that mattered. It came out smooth 
 
 "I wasn't asking."
 
-"You are fifteen and you pick up things that have knots in them. Your father did the same." She closed her fist round the splinter. "A hauler without a license is a woman with a cart and no road. That is us, Em. That is the roof, the lamp, the boots on your feet. You will not ask. You will not look. You will not go past the third lamp again after dark, and if anyone asks you why you were late tonight, you will say that Cindra Thale's wheel pin snapped and her nephew is slow."
+"You're fifteen and you pick up things that have knots in them. Your father did the same." She closed her fist round the splinter. "A hauler without a license is a woman with a cart and no road. That's us, Em. That's the roof, the lamp, the boots on your feet. You'll not ask. You'll not look. You'll not go past the third lamp again after dark, and if anyone asks you why you were late tonight, you'll say that Cindra Thale's wheel pin snapped and her nephew is slow."
 
 "That's true."
 
-"That is why it will work." She didn't smile. "Swear."
+"That's why it'll work." She didn't smile. "Swear."
 
 "Cindra."
 
@@ -140,7 +140,7 @@ I had never lied to her before about anything that mattered. It came out smooth 
 
 "I swear."
 
-She nodded. She put the splinter in her apron pocket, and I knew that I would never see it again, and then she took up the cart handles and set her shoulder to the load and walked, and I walked beside her, with my hand on the wheel. I had never felt so thoroughly told.
+She nodded. She put the splinter in her apron pocket, and I knew that I'd never see it again, and then she took up the cart handles and set her shoulder to the load and walked, and I walked beside her, with my hand on the wheel. I had never felt so thoroughly told.
 
 I want to be honest about what I felt on that road, because I had two answers and they wouldn't agree. The first was the audit. I was a boy on probation with a Winding House rule to keep, and a crime had just rolled off the rail under my nose. A decent person tells somebody. The second answer was the sound of Cindra's voice saying haul mud by hand, and the cart creaking, and her boots on the stone. They didn't cancel each other. They sat in me like two stones in one pocket, and every step I took, they knocked.
 

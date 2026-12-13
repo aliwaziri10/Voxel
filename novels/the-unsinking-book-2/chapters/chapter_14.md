@@ -2,9 +2,9 @@
 
 I lost the count at two hundred and thirty, chasing a bun.
 
-It was the twenty-fourth day of autumn, and dusk, and I stood on the lip of the open shaft with my toes over the edge and a hauling line knotted round my ribs. Anselm had gone to the stores for lamp oil. "Three hundred," he had said, with the broom over his shoulder. "Do not make it shorter by being interesting." Since the roof, Linnea wouldn't let me stand at the shaft without a line on me and a person on the other end of it, and the person was Fitch, who sat on the rail post behind me with the rope looped twice round his forearm, eating.
+It was the twenty-fourth day of autumn, and dusk, and I stood on the lip of the open shaft with my toes over the edge and a hauling line knotted round my ribs. Anselm had gone to the stores for lamp oil. "Three hundred," he had said, with the broom over his shoulder. "Don't make it shorter by being interesting." Since the roof, Linnea wouldn't let me stand at the shaft without a line on me and a person on the other end of it, and the person was Fitch, who sat on the rail post behind me with the rope looped twice round his forearm, eating.
 
-"Two twenty-eight," said Linnea. She sat on Anselm's bucket with her pole across her knees. "You have stopped breathing. It is noted, and it is permitted. Please resume."
+"Two twenty-eight," said Linnea. She sat on Anselm's bucket with her pole across her knees. "You've stopped breathing. It's noted, and it's permitted. Please resume."
 
 On the inside of her wrist she had written forty-seven in ink, with the Weighing twelve days off and underlined beneath it. She didn't need to look at it. She looked at it anyway, the way other people touch a pocket for their keys.
 
@@ -18,11 +18,11 @@ Boots came round the corner of the wheel house at a run.
 
 They were small boots. They struck the stone, and then they went past my left shoulder in a rush of coat and satchel and one wrong button, and I turned my head, which Anselm says is the end of any count, and shot out a hand and caught the satchel's flap.
 
-The flap came away. I stood on the lip of the shaft with a bun in my fist. It was warm. I will say that for it.
+The flap came away. I stood on the lip of the shaft with a bun in my fist. It was warm. I'll say that for it.
 
 "Wyn!"
 
-"I shall only be a moment!" He was already on the beam. He ran it as a boy runs a pavement, arms out, coat flying, boots ringing on the black iron. "A bun a pace to the first band! It is ten paces! I have counted the paces and I have counted the buns, and they agree!"
+"I shall only be a moment!" He was already on the beam. He ran it as a boy runs a pavement, arms out, coat flying, boots ringing on the black iron. "A bun a pace to the first band! It's ten paces! I've counted the paces and I've counted the buns, and they agree!"
 
 "The iron is wet," said Fitch, on his feet now, the rope gone taut round his arm.
 
@@ -30,15 +30,15 @@ The flap came away. I stood on the lip of the shaft with a bun in my fist. It wa
 
 I don't remember deciding. I remember Anselm on this same lip, saying that a boy who can't stand still at the edge walks the beam like a goose, and after it, in the same flat voice, Least of all on that beam. I heard him clearly. Then I stepped onto the iron, and the line paid out behind me, and the shaft opened on both sides.
 
-I have said I'm not good with heights. I should like it recorded that I was worse on the iron. The beam was two hands wide, and the damp had come up with the dusk, and it shone under my boots like the back of a fish. Grey went down on my left and grey went down on my right, and the belt of stones dragged at my hips, glad of the work. I had watched Lucan go out to the middle eleven times and stop, and I understood now, in my knees, what he had been afraid of. The iron doesn't argue. It simply stops being under you. I ran. Anselm says that only geese and fools run wet iron, and I can report that he is right about both and that I was both. Ahead of me Wyn had reached the band, a strap of rivets across the beam, and stopped dead on it with both arms in the air.
+I've said I'm not good with heights. I should like it recorded that I was worse on the iron. The beam was two hands wide, and the damp had come up with the dusk, and it shone under my boots like the back of a fish. Grey went down on my left and grey went down on my right, and the belt of stones dragged at my hips, glad of the work. I had watched Lucan go out to the middle eleven times and stop, and I understood now, in my knees, what he had been afraid of. The iron doesn't argue. It simply stops being under you. I ran. Anselm says that only geese and fools run wet iron, and I can report that he's right about both and that I was both. Ahead of me Wyn had reached the band, a strap of rivets across the beam, and stopped dead on it with both arms in the air.
 
-"I touched it!" He turned round to the stair, where the good coats had gone very still. "That is ten! You owe me ten buns!"
+"I touched it!" He turned round to the stair, where the good coats had gone very still. "That's ten! You owe me ten buns!"
 
 He was beaming. He stamped on the band to prove it, and the wet took his heel.
 
 I won't describe the sound. He went down on his side and slid, and the far edge of the beam took him under the arms, and he caught it. Both hands. He hung there from the iron with his boots kicking over the grey and his coat rucked round his ears, and for the length of one breath he said nothing at all.
 
-"He is going over!" someone shouted on the stair. Then there was the noise of three pairs of good boots leaving.
+"He's going over!" someone shouted on the stair. Then there was the noise of three pairs of good boots leaving.
 
 I was at six paces, and the iron had never been so long. Behind me the beam gave a ring like a plucked string, and I looked back along it. Lucan stood at the beam's foot with his right palm flat on the iron and his Band shining on his sleeve. He had dropped his sack. All the color had gone out of his face, and he was staring at his own hand as if it were a dog he had to call.
 
@@ -52,15 +52,15 @@ It hung there in the air under his heels, trembling a little, with a gap above i
 
 "Come on," said Lucan, through his teeth, to nobody. "Come on. Come on."
 
-"It is a long way off," said Wyn, in a small interested voice. He had looked down. "It is not touching me."
+"It's a long way off," said Wyn, in a small interested voice. He had looked down. "It's not touching me."
 
 "Put your feet on it!"
 
-"It is not there! There is air!"
+"It's not there! There's air!"
 
 "Then swing!"
 
-"I cannot swing, I am holding!" His voice cracked in the middle. "Emrys. My fingers are going."
+"I can't swing, I'm holding!" His voice cracked in the middle. "Emrys. My fingers are going."
 
 I ran the last three paces on the wet. I went down on my chest along the iron and shot a hand over the edge, and I saw his fingers open one at a time, like a man letting go of a hat.
 
@@ -76,7 +76,7 @@ I hadn't done it since the spring. I opened my hand inside my head, and the cold
 
 The line came up out of the grey with a crack. I felt the whole length of it sing. Fitch's weight went onto the other end of it like a house going down on its foundations, and he didn't give a finger's breadth. The rope swung me out under the beam and back, as a clapper swings, and I hit the black wall below the lip with my shoulder. The boy hit nothing. He floated against me on the stone like a leaf against a window.
 
-"I have you," said Fitch's voice, from a long way up, wrecked with effort. "I have you. Do not do anything clever."
+"I have you," said Fitch's voice, from a long way up, wrecked with effort. "I have you. Don't do anything clever."
 
 "Too late," I said.
 
@@ -100,19 +100,19 @@ I looked up at the wheel house. Window after window, all of them dark. The stair
 
 "Is this what the true scale does?" said Wyn. He was patting himself all over. "I thought it would be further."
 
-"You are alive," said Linnea. She was on her knees beside him, and her hands weren't steady, and she held his face and examined it as she would a column that had added up wrongly. "You are very much alive. You will tell no one. You will tell not the water butt, and not your very big friend, and not the cook."
+"You're alive," said Linnea. She was on her knees beside him, and her hands weren't steady, and she held his face and examined it as she would a column that had added up wrongly. "You're very much alive. You'll tell no one. You'll tell not the water butt, and not your very big friend, and not the cook."
 
 "I closed my eyes," said Wyn, with dignity. "I always close them at the good part." He thought. "I did touch the band. Ten paces."
 
-"I will write it down."
+"I'll write it down."
 
 "Do I get the buns?"
 
 "No."
 
-"Three," he said sadly, counting the satchel. He looked at me. I held out the bun, and he took it back. "That is the one I owe."
+"Three," he said sadly, counting the satchel. He looked at me. I held out the bun, and he took it back. "That's the one I owe."
 
-Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I do not think it is allowed to be this sort of tired." "And you were not light," he said to me, with his head still on his knees. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
+Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." "And you weren't light," he said to me, with his head still on his knees. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
 
 Lucan stood at the foot of the beam, where the rope had left him, with his raw hands held out from his sides. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out had drawn itself back along its own stem the moment he let go of the beam to take the rope, like wax into a candle, and I hadn't seen it go. The beam was only a beam. He looked at it as though it had burned him.
 
@@ -122,4 +122,4 @@ He looked at Wyn, and at the line, and at me. He looked at the shaft last.
 
 Nobody answered.
 
-"It does that." His voice was dry and level and quite quiet. "It has always done that. It will come to a hand's breadth of a person and it will not close. Nobody has ever told me why, and I have never asked." He wet his lips. He was still looking at the grey. "Yours did not."
+"It does that." His voice was dry and level and quite quiet. "It has always done that. It'll come to a hand's breadth of a person and it'll not close. Nobody has ever told me why, and I've never asked." He wet his lips. He was still looking at the grey. "Yours didn't."

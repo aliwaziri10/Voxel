@@ -4,7 +4,7 @@ Ten breaths is a short time to be told to hold a rail.
 
 I held it. It was cold iron under my palm, the nearest fixed thing on the fifth landing, and I put the whole of my mind into it the way Anselm had taught me, until I could have drawn every pit in the metal with my eyes shut. Sorrel counted beside me in her flat small voice, with one fist in my belt and her face turned up and out toward the Well.
 
-"Nine," she said. "It is pulling at the back of my teeth. It is going to be a big one."
+"Nine," she said. "It's pulling at the back of my teeth. It's going to be a big one."
 
 "How big?"
 
@@ -14,7 +14,7 @@ Ferrow had shut the little grey book. He tucked it into his coat, drew his glove
 
 "Six," said Sorrel.
 
-Above us, from the sixth landing, I heard Linnea's voice, thin and exact. "Warden Brindle, now, if you please. A large one. Warden Dross, the slab beside the sixth hatch, and then lie down. Fitch, you are not to let go of anything you are holding, including me."
+Above us, from the sixth landing, I heard Linnea's voice, thin and exact. "Warden Brindle, now, if you please. A large one. Warden Dross, the slab beside the sixth hatch, and then lie down. Fitch, you're not to let go of anything you're holding, including me."
 
 "I should like it known," said Fitch, "that I hadn't planned to."
 
@@ -34,11 +34,11 @@ The Stair leaned back. It took its time about it. I felt the iron in my hand go 
 
 "That's the first," said Sorrel, from the end of my belt. "That was only the first. There's another behind it, and it's coming faster."
 
-From far above, Dross's voice came down the wall, high and strained. "That is irregular. That is one. That is two. Landing six is holding. That is three."
+From far above, Dross's voice came down the wall, high and strained. "That's irregular. That's one. That's two. Landing six is holding. That's three."
 
 And then a sound came out of the rock.
 
-I have tried to think how to set it down. It wasn't a crack. It was a deep, wet, flat sound, as if a big cupboard door had been shut underwater. I felt it through the soles of my boots before I heard it, and under it, behind my teeth, so faint I should have taken it for my own pulse, I felt the hum change note.
+I've tried to think how to set it down. It wasn't a crack. It was a deep, wet, flat sound, as if a big cupboard door had been shut underwater. I felt it through the soles of my boots before I heard it, and under it, behind my teeth, so faint I should have taken it for my own pulse, I felt the hum change note.
 
 "That was the core," said Sorrel, and her voice cracked in the middle. "That was under the sixth landing."
 
@@ -46,21 +46,21 @@ Above us the landing dropped.
 
 I didn't see it. I saw what came after: a long pale shudder that went up the face of the flight, and a puff of dust from the head of the steps, and the end of a rail, a whole yard of it, wheeling out into the air like a thrown stick. It turned over twice. It went down past me without a sound. Then Fitch roared, and what he roared was her name.
 
-"Linnea! Linnea! I have your sleeve! I have your sleeve, I have only your sleeve!"
+"Linnea! Linnea! I have your sleeve! I have your sleeve, I've only your sleeve!"
 
-"Fitch." She sounded perfectly calm. That was the thing that undid me. "Let go of my sleeve. You will pull me off your own landing."
+"Fitch." She sounded perfectly calm. That was the thing that undid me. "Let go of my sleeve. You'll pull me off your own landing."
 
-"I will not!"
+"I'll not!"
 
-"I am holding the lip. I have it with my left hand. There is a little iron under it and I am keeping it soft. I need you to stop pulling for the length of one breath, so that I can think."
+"I'm holding the lip. I have it with my left hand. There's a little iron under it and I'm keeping it soft. I need you to stop pulling for the length of one breath, so that I can think."
 
-"That is irregular," said Dross, in a voice no taller than a pin.
+"That's irregular," said Dross, in a voice no taller than a pin.
 
 I heard it then, the ring of the brace against the rock. It was the iron on her knee, scraping and knocking on the lip of a broken landing, a small bright, frantic sound, like a hammer tapping on a bell. It didn't stop.
 
 I was already running.
 
-I will say that I didn't decide it. I had a hand on the rail and then I had nothing on it, and there was a flight of steps in front of me, thirty of them, going up into the dust, and Sorrel's fist tore out of my belt and she shouted a word I didn't hear. I took one stride. My boots left the stone. The ache had put them a finger's breadth off the Stair at dawn, and a flight is a long thing to cross when one can't push against it.
+I'll say that I didn't decide it. I had a hand on the rail and then I had nothing on it, and there was a flight of steps in front of me, thirty of them, going up into the dust, and Sorrel's fist tore out of my belt and she shouted a word I didn't hear. I took one stride. My boots left the stone. The ache had put them a finger's breadth off the Stair at dawn, and a flight is a long thing to cross when one can't push against it.
 
 "Post," I said, out loud, like a fool. "Rail."
 
@@ -74,11 +74,11 @@ At the twelfth step the cold arrived.
 
 It came up my arms in one rush, as it had at the third landing, and the hum rose behind my teeth like a bell struck at my ear. I hadn't meant it. I had thought of nothing but her wrist, and the thought had done its work. Twenty paces above me a held thing let go. I felt it go.
 
-"Em!" Sorrel's voice, behind me and very far. "Em, it is the wind, it is the second one, it is coming in forty!"
+"Em!" Sorrel's voice, behind me and very far. "Em, it's the wind, it's the second one, it's coming in forty!"
 
 "Count it!"
 
-"I am counting it! I am counting it as I run!"
+"I'm counting it! I'm counting it as I run!"
 
 I took the stairs. I took the next ten steps on my hands. I came over the lip of the flight on my belly with my coat in tatters and the stone ripping at my elbows, and I saw the landing.
 
@@ -88,7 +88,7 @@ It wasn't where it had been. It had gone down a hand, as I had known it would, a
 
 "I see it."
 
-"It is not a great deal of her."
+"It's not a great deal of her."
 
 That was the Standing, under Brindle's hands. He was holding the landing up. Every grain of it, the whole sheet of the sixth landing, hung on one large man's silence. For the first time since the Winding House his mouth was empty. He opened one eye as I went past, and looked at my hands, and then at my face, and shut it again.
 
@@ -102,11 +102,11 @@ She looked up. Her face was the color of paper, and she looked quite ordinary an
 
 "I know."
 
-"I would be obliged if you would not come any nearer."
+"I'd be obliged if you'd not come any nearer."
 
 "I know that too."
 
-"Then you are a very poor listener."
+"Then you're a very poor listener."
 
 I think I laughed. I know I put my hand out, and that the cold came up through it to the shoulder, and that the whole hum in the rock went up a full note and stayed there. It wasn't a thing I did. It was a thing that I was.
 
@@ -116,7 +116,7 @@ It didn't do it gently. It set like a lock turning the wrong way, and her hand, 
 
 On the landing behind me, Brindle's palms came up off the stone with a sob.
 
-"That is two hands," said Dross, in a small, clear, terrible voice. "The landing is two hands down. That is irregular. That is irregular. That is very irregular."
+"That's two hands," said Dross, in a small, clear, terrible voice. "The landing is two hands down. That's irregular. That's irregular. That's very irregular."
 
 I didn't hear him properly. I was already flat on my chest at the edge, with the dust in my mouth and the lip cutting me under the ribs, and both my arms out over the drop, and I had her.
 
@@ -124,7 +124,7 @@ I had her by the left wrist, with both hands, and the weight came onto my should
 
 "Got you," I said.
 
-"That," said Linnea, quite faintly, through her teeth, "is not the point. Em. Em, your hands are freezing."
+"That," said Linnea, quite faintly, through her teeth, "isn't the point. Em. Em, your hands are freezing."
 
 "I know."
 
@@ -132,7 +132,7 @@ I had her by the left wrist, with both hands, and the weight came onto my should
 
 "I know."
 
-"Then you will want to hear that I am a great deal more afraid of that than I am of the Well."
+"Then you'll want to hear that I'm a great deal more afraid of that than I am of the Well."
 
 It wasn't a joke. It was the plainest thing she had ever said to me. Below the broken edge, in the grey, her free hand scrabbled at the face of the landing and found nothing to hold, and her brace rang against the stone, once, twice, and I understood in my belly where the cold was coming from. It was coming from me. It was coming from my fear, and my fear was her.
 

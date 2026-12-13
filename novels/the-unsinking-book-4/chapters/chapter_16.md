@@ -6,33 +6,33 @@ She had posted Sorrel on the ridge of the gatehouse roof at first light on the f
 
 "I should like to understand it," I said, "before I'm dead."
 
-"You will not be dead. I have it under WHAT IS THERE." She didn't look up. "On the sixth day, at the postern, you went up past the washing and said it was the ring. On the eleventh night you rose on the roof and said it was fear. It was neither. Sorrel felt the Well turn at the very moment you rose, both times. Each time the Well breathes out, the weight goes out of the world a little, and you have so little weight left that you go first." She pulled the knot tight. "Tomorrow, or today, it will breathe out harder. And when it does, I want you up in the air with a rope on you and a pencil in your head, because there is no other place in Highmarch from which a person can see every wall at once."
+"You'll not be dead. I have it under WHAT IS THERE." She didn't look up. "On the sixth day, at the postern, you went up past the washing and said it was the ring. On the eleventh night you rose on the roof and said it was fear. It was neither. Sorrel felt the Well turn at the very moment you rose, both times. Each time the Well breathes out, the weight goes out of the world a little, and you have so little weight left that you go first." She pulled the knot tight. "Tomorrow, or today, it'll breathe out harder. And when it does, I want you up in the air with a rope on you and a pencil in your head, because there's no other place in Highmarch from which a person can see every wall at once."
 
-"That is a dreadful plan."
+"That's a dreadful plan."
 
-"Yes. It is also the only one we have."
+"Yes. It's also the only one we have."
 
 "It's going to be a very short rope," said Lucan, from the chimney, with feeling.
 
-"It is forty paces. It is Cindra's. It has held you before."
+"It's forty paces. It's Cindra's. It has held you before."
 
 "It has never held me over a street."
 
-"Then it will be educational," said Fitch.
+"Then it'll be educational," said Fitch.
 
 That was when Sorrel came down the ladder at a run, which she had never done in her life, and stopped in front of me with her hands at her sides and her face the color of paper.
 
-"It is coming," she said. "It is the longest."
+"It's coming," she said. "It's the longest."
 
 "How long have we?"
 
-"Until the pump would have filled, if there were water. I have never felt one I could not see the end of." She swallowed. "Barley is three coppers. Barley is three coppers. Barley is three coppers."
+"Until the pump would have filled, if there were water. I've never felt one I couldn't see the end of." She swallowed. "Barley is three coppers. Barley is three coppers. Barley is three coppers."
 
-"She is saying it for herself," said Dross, from the hatch, where he had appeared with his ledger. "I should like to say that I am not frightened. I should like to say it very loudly."
+"She's saying it for herself," said Dross, from the hatch, where he had appeared with his ledger. "I should like to say that I'm not frightened. I should like to say it very loudly."
 
 Linnea passed the rope round my waist twice and knotted it in front, where I could see it. She hooked the iron foot of her pole through my belt. Lucan and Fitch took the rope behind her, one on either side, braced on the slates with their boots against the chimney, and Dross stood at the end with his ledger open and his pencil held up, as a man stands at a launching.
 
-"I shall count the paces," he said. "I am not recording who is on the other end of them."
+"I shall count the paces," he said. "I'm not recording who is on the other end of them."
 
 The wind stopped.
 
@@ -42,13 +42,13 @@ It didn't go suddenly. It went the way water goes out of a tub with the plug dra
 
 "Let go of the pole," I said.
 
-"I am letting go of the pole," said Linnea. "It has been very good to me."
+"I'm letting go of the pole," said Linnea. "It has been very good to me."
 
 I went up.
 
-I had thought I would be afraid. I was, a little, in the way that one is afraid of a sneeze. But the cold I keep in my stomach had gone, the way everything had gone, and there was nothing in me to spend. I went up past the chimney, and past the ridge, and past Sorrel's white face, and the rope paid out under me with a long dry hiss.
+I had thought I'd be afraid. I was, a little, in the way that one is afraid of a sneeze. But the cold I keep in my stomach had gone, the way everything had gone, and there was nothing in me to spend. I went up past the chimney, and past the ridge, and past Sorrel's white face, and the rope paid out under me with a long dry hiss.
 
-"That is ten paces," said Dross, from a long way below. "That is twenty. That is twenty-five, and it is a very great deal."
+"That's ten paces," said Dross, from a long way below. "That's twenty. That's twenty-five, and it's a very great deal."
 
 "Can you see?" Linnea called. Her voice was thin and clear. "Thale. What is there?"
 
@@ -68,13 +68,13 @@ She hadn't put out the fire.
 
 "Write it, Drummond," said Fitch, "he says that it's cold."
 
-"I am writing that it is cold. The walls, Thale. The walls."
+"I'm writing that it's cold. The walls, Thale. The walls."
 
 I looked at the walls.
 
 They lay across the streets like black bars across a window, grey Slate, blank and tall, each with its Wardens sitting at its foot, heads between their knees, because the Breath had taken them too. I counted them as I had been told to. I counted forty before I saw the shape.
 
-"Every wall across a side street is solid," I called. "No door. No gap." I felt the rope shiver. I was thirty paces up now, perhaps more. "But the Upper Street. The Upper Street is open. Every wall across it has a door lowered into it, all in a line, one after another, from the Hall to the bottom of the hill. It is a road. It is straight. It goes all the way down."
+"Every wall across a side street is solid," I called. "No door. No gap." I felt the rope shiver. I was thirty paces up now, perhaps more. "But the Upper Street. The Upper Street is open. Every wall across it has a door lowered into it, all in a line, one after another, from the Hall to the bottom of the hill. It's a road. It's straight. It goes all the way down."
 
 "Down to where?"
 
@@ -84,7 +84,7 @@ I looked. I looked at the long grey line of it, running through the walls like a
 
 Nobody on the roof said anything. I could see them, tiny, with their faces turned up like flowers, and I could see Linnea's pen stop. Then she put it to the page again, and the word that she wrote she wrote so hard that I saw her shoulder jerk.
 
-"They call it a lockdown," she said, and her voice came up to me through forty paces of air as clear as glass. "It is a funnel. They have closed every street in the city except the one they mean to walk down."
+"They call it a lockdown," she said, and her voice came up to me through forty paces of air as clear as glass. "It's a funnel. They've closed every street in the city except the one they mean to walk down."
 
 I looked at the lane at the foot of our wall.
 
@@ -96,13 +96,13 @@ It had gone soft. I could see it from where I hung. The great grey face of it sa
 
 "Say that again."
 
-"The wall is soft. It is as soft as clay. It has taken their hands." I felt the cold begin to creep back into me, a very little, as the thought came. "If it is pushed now, while the Breath is on it, it would go a hundred times as far."
+"The wall is soft. It's as soft as clay. It has taken their hands." I felt the cold begin to creep back into me, a very little, as the thought came. "If it's pushed now, while the Breath is on it, it would go a hundred times as far."
 
 Below me, in the lane, a girl lifted her head.
 
 She was at the corner. She had a thin pale face and a plait coming loose, and she was looking at the sky. She looked at me for the length of a long breath. I saw her mouth make a word, and I knew the word, though I couldn't hear it. It was you.
 
-Then she did the thing I have thought about every night since.
+Then she did the thing I've thought about every night since.
 
 She took her hands off the wall.
 
@@ -114,13 +114,13 @@ A boy beside her woke. He looked at her. He looked at the wall. Then, one after 
 
 I couldn't answer. I had no breath.
 
-"Barley is three coppers!" shouted Sorrel, from the ridge, in a high clear voice that cracked in the middle. "Thale! Barley is three coppers! It is going!"
+"Barley is three coppers!" shouted Sorrel, from the ridge, in a high clear voice that cracked in the middle. "Thale! Barley is three coppers! It's going!"
 
 It went.
 
 The weight came back all at once, like a hand pressing down a lid. I felt it in my knees and then in my whole body, a great cold clap of it, and the stones in my belt were suddenly stones. The air let go of me. I fell.
 
-I fell forty paces with the rope paying out behind me, and the city came up at me like a table, and I heard Dross, a long way above, say in a high squeak, "That is forty!" and then the rope came taut.
+I fell forty paces with the rope paying out behind me, and the city came up at me like a table, and I heard Dross, a long way above, say in a high squeak, "That's forty!" and then the rope came taut.
 
 It took me by the waist and flung me round. I swung in a great flat arc across the front of the gatehouse and struck the wall of it with both heels, and the breath went out of me with a bark, and I hung there against the stone, turning, with my teeth clacking and the whole sky going round.
 
@@ -138,18 +138,18 @@ Down in the lane I could hear the hum begin again, rising out of the stone like 
 
 "Linnea," I said. "The wall is soft in the Breath."
 
-"I heard you." She had picked up her pen in the heel of her hand and was writing, with her teeth set, on the clean page. She had written the word ROAD at the top and underlined it, and below it a little map, and she was drawing it fast. "A soft wall pushed in an hour goes farther than a hard wall in a month. And then, when the Breath is over, it sets." She stopped. "He does not need the bar to fail. He does not need the bar at all. He needs a Breath, and a push, and a road."
+"I heard you." She had picked up her pen in the heel of her hand and was writing, with her teeth set, on the clean page. She had written the word ROAD at the top and underlined it, and below it a little map, and she was drawing it fast. "A soft wall pushed in an hour goes farther than a hard wall in a month. And then, when the Breath is over, it sets." She stopped. "He doesn't need the bar to fail. He doesn't need the bar at all. He needs a Breath, and a push, and a road."
 
-"Plaster," said Fitch, in a hollow voice. "He is going to plaster us in."
+"Plaster," said Fitch, in a hollow voice. "He's going to plaster us in."
 
 "Where is the next one?" said Linnea. She didn't look up. "Sorrel."
 
 Sorrel had come down off the ridge and was sitting in the gutter with her knees drawn up and her arms round them. She didn't answer for a long time.
 
-"It has come on the first day, and the sixth, and the eleventh, and today," she said, at last, flatly. "Five nights, and five, and three. It is shortening. The next gap is two." She put her chin on her knees. "That is the dawn of the sixteenth day."
+"It has come on the first day, and the sixth, and the eleventh, and today," she said, at last, flatly. "Five nights, and five, and three. It's shortening. The next gap is two." She put her chin on her knees. "That's the dawn of the sixteenth day."
 
 "That's the day he said," said Lucan.
 
-"He did not choose it." Linnea put down her pen. "The Well chose it, and he found out. He has been counting it as I have. He has set his road and his wall and his children and his hour, and there is one thing in it he did not make." She looked, for a moment, almost frightened. "And it is the largest."
+"He didn't choose it." Linnea put down her pen. "The Well chose it, and he found out. He has been counting it as I have. He has set his road and his wall and his children and his hour, and there's one thing in it he didn't make." She looked, for a moment, almost frightened. "And it's the largest."
 
-"It will be longer than this one," said Sorrel. "I can feel it saving up."
+"It'll be longer than this one," said Sorrel. "I can feel it saving up."

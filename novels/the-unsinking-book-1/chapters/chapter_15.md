@@ -10,7 +10,7 @@ He said it aloud, wrote it down, eyed the pile again and crossed it out. The pil
 
 "I was falling," I said.
 
-"He was falling, sir, and they were catching him. It's what they are for." Fitch laid a large hand on the top sack, as you would pat a horse. "They have done enough for the House."
+"He was falling, sir, and they were catching him. It's what they are for." Fitch laid a large hand on the top sack, as you would pat a horse. "They've done enough for the House."
 
 He looked at Fitch for a long time. Then he began to count again.
 
@@ -18,7 +18,7 @@ It was the thirty-second day of spring, and the stores had sent Fitch three noti
 
 At the top of the steps he had stopped, bent double beneath the whole pile, like a snail carrying a house, and asked in a small voice whether he was being slow because he was too stupid for the clever part.
 
-"Slow is the clever part," said Linnea. "I need one person in this House who can stand still for a whole signing and look as though he has nothing else to do. I cannot. Em cannot. You were made for it."
+"Slow is the clever part," said Linnea. "I need one person in this House who can stand still for a whole signing and look as though he has nothing else to do. I can't. Em can't. You were made for it."
 
 Fitch took the steps like a man carrying a crown, and I noticed that nobody had told me my part was clever.
 
@@ -28,13 +28,13 @@ The stores ran beneath the north side of the wheel house, down nine worn steps, 
 
 The storekeeper himself was a spare, tidy man in a grey apron, with chalk on his cuffs and a voice like a drawer sliding shut. When he turned a page I saw his left thumb. It was burned, a shiny pink knot with no nail, as if it had been dipped in the wrong pot, and he held it clear of the paper when he wrote.
 
-Linnea waited at the far end of the counter with her ledger open and her pencil moving, as calm as a cat on a wall. The tally book was turned toward him, and she was reading it upside down. She had read accounts upside down since she was small, from the customers' side of her mother's dye shop. On the steps she had said to the wall in front of her, "I checked whether your bad days line up with the crate nights. They do not. Put it down as a result."
+Linnea waited at the far end of the counter with her ledger open and her pencil moving, as calm as a cat on a wall. The tally book was turned toward him, and she was reading it upside down. She had read accounts upside down since she was small, from the customers' side of her mother's dye shop. On the steps she had said to the wall in front of her, "I checked whether your bad days line up with the crate nights. They don't. Put it down as a result."
 
 "Is it a good one?"
 
-"It is a negative one, which is the only kind that is never wrong." Then she had pushed her small notebook up her sleeve, where she keeps whatever she doesn't wish to be asked about.
+"It's a negative one, which is the only kind that's never wrong." Then she had pushed her small notebook up her sleeve, where she keeps whatever she doesn't wish to be asked about.
 
-I picked up a coil of rope that didn't need moving and carried it down the aisle, and set it down, and picked up another. Nobody looked at me. A boy with no Band, carrying rope, is the most invisible thing in the Winding House. I have always found that sad. It was the first time it had been any use.
+I picked up a coil of rope that didn't need moving and carried it down the aisle, and set it down, and picked up another. Nobody looked at me. A boy with no Band, carrying rope, is the most invisible thing in the Winding House. I've always found that sad. It was the first time it had been any use.
 
 Behind the bars the racks stood three high, and on the racks lay pale crates, each as long as a man, with a mark burned into every lid: a circle, a hub, eight spokes. I had known they would be there. It was different to see them. My mouth went dry.
 
@@ -46,7 +46,7 @@ Then I put two fingers through the bars and rubbed a pinch of the grit between t
 
 I knew what rock it was, too. Every spring I had watched it carried into the Proving Court in a cloth, cut open down one side, and offered on a headmaster's palm. A Band is a piece of a Terrace. This was a crate of them before anyone had cut the gap. I had wanted that grey with my whole body for as long as I could remember, and it sat in the straw like turnips.
 
-For the length of one breath I thought about the slab. It wouldn't have gone through the bars. I want that on the record, because I would have tried.
+For the length of one breath I thought about the slab. It wouldn't have gone through the bars. I want that on the record, because I'd have tried.
 
 I had sworn to Cindra not to ask, and not to go past the third lamp after dark. I was in a cellar in daylight, asking nobody anything, and I knew perfectly well that this is what a person tells himself when he has found the door in a promise. I knelt there with grit under my nails and I wasn't sorry. That worried me more than being caught.
 
@@ -60,11 +60,11 @@ I stood up with my fingers shut. "House stock is looked at with the eyes," he sa
 
 That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed grey in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
 
-"Floor sweepings," he said. "Flawed pieces. Cracked through, condemned, crated and sent back down to the depth they came from. The House does not pay me to admire them."
+"Floor sweepings," he said. "Flawed pieces. Cracked through, condemned, crated and sent back down to the depth they came from. The House doesn't pay me to admire them."
 
 "Sent back down," I said.
 
-"It is the rule." He kept hold of my wrist a breath longer than the sentence needed. "Auditors audit what they are sent to audit, I believe. Who sent you to the back of my stores?"
+"It's the rule." He kept hold of my wrist a breath longer than the sentence needed. "Auditors audit what they are sent to audit, I believe. Who sent you to the back of my stores?"
 
 "Nobody. I was carrying rope."
 
@@ -72,7 +72,7 @@ We both looked at the coil in the middle of the aisle, which was in the wrong pl
 
 From the front of the vault there came a soft thump, and after it a sound like a hundred pillows deciding to leave at once.
 
-A white cloud rolled down the aisle between the shelves. Out of it came Fitch's voice, full of sorrow. "I am so sorry. It was resting."
+A white cloud rolled down the aisle between the shelves. Out of it came Fitch's voice, full of sorrow. "I'm so sorry. It was resting."
 
 The storekeeper let go of my wrist and went up the aisle at a speed that nobody would have believed of him, with his burned thumb raised out of harm's way. I followed at the pace of a boy with no reason to run.
 
@@ -82,17 +82,17 @@ Fitch stood in the middle of a white drift, floury to the eyebrows, with his arm
 
 "They were lent to you full," said the storekeeper, in a voice that had gone very thin.
 
-"Were they? I thought they were heavy because I am new."
+"Were they? I thought they were heavy because I'm new."
 
 Linnea hadn't moved. She stood in the white with her sleeve over her mouth and her pencil still going, and I had never seen her look so pleased. She had asked for time and been handed a great deal more of it, and she was spending every grain.
 
 I came up beside her. She didn't look at me. She wrote. The storekeeper had gone for a broom, and out in the drift Fitch was apologizing to the counter, which was taking it better than he had.
 
-"The grey in the pen," she said, low, from behind the sleeve. "That is Band rock."
+"The grey in the pen," she said, low, from behind the sleeve. "That's Band rock."
 
 "You saw me at the bars."
 
-"I saw you go still. You go very still when you are about to be foolish." Her pencil kept moving. "Eleven long crates. Entered since the start of winter as flawed rock, returned to depth. Before that the book shows none. Every line has the same smooth smear in the corner, where a thumb with no print has leaned on the wet ink. The countersign column is for a second hand, the headmaster's or one from the tower, and it is empty every time. Nobody above him has ever checked."
+"I saw you go still. You go very still when you're about to be foolish." Her pencil kept moving. "Eleven long crates. Entered since the start of winter as flawed rock, returned to depth. Before that the book shows none. Every line has the same smooth smear in the corner, where a thumb with no print has leaned on the wet ink. The countersign column is for a second hand, the headmaster's or one from the tower, and it's empty every time. Nobody above him has ever checked."
 
 I thought about it while the cloud settled. "A Band is only rock that has been cut."
 
@@ -100,29 +100,29 @@ I thought about it while the cloud settled. "A Band is only rock that has been c
 
 "Then anyone with a file and a crate of flawed pieces could make one."
 
-"And wear it," said Linnea. "Rock cannot give a person a Gift, Em. It only has to be believed at a gate."
+"And wear it," said Linnea. "Rock can't give a person a Gift, Em. It only has to be believed at a gate."
 
 I thought of a brown cuff on my own wrist, and a cage master running his finger down a sheet and finding nothing to stop him. It was a quick thought, and a clear one, and it had been waiting at the door for a chance to walk in. Linnea glanced at me over the top of her sleeve.
 
-"Your face has opinions," she said. "Do not."
+"Your face has opinions," she said. "Don't."
 
-"I did not say anything."
+"I didn't say anything."
 
-"You did not need to."
+"You didn't need to."
 
 Then the man came back up the aisle with a broom in each hand, and Linnea was a girl with a ledger and a very kind face, and I was a boy with flour on my boots. He wrote the return in the tally book with the burned thumb cocked out of the way, Fitch's name first and Linnea's beneath it as witness, and tore the chit along its line, and told Fitch that the House would send a bill for the sacks, and the flour, and the ceiling.
 
 "The ceiling isn't flour," said Fitch.
 
-"It will be," he said, and I glanced up. He was right.
+"It'll be," he said, and I glanced up. He was right.
 
-"Thank you, sir," said Linnea. "It is a very neat book." She took the chit and reached up to push it into her sleeve, and the sleeve gave up what was already in it.
+"Thank you, sir," said Linnea. "It's a very neat book." She took the chit and reached up to push it into her sleeve, and the sleeve gave up what was already in it.
 
 The notebook slid out, turned over once on its way down, and landed open at his elbow, in a small white drift.
 
 The page lay face up. I knew the writing and the heading before I could read either. EMRYS: WEIGHT. Below it ran two columns of dates in her small square writing, one headed ENTRIES and one headed CRATES, with a line drawn straight down between them where nothing matched.
 
-He picked it up. I would like to say that he did it without reading. He turned it toward the lamp with his good hand and went down the page with his eyes, with the burned thumb tucked away, and I saw his lips move on my name.
+He picked it up. I'd like to say that he did it without reading. He turned it toward the lamp with his good hand and went down the page with his eyes, with the burned thumb tucked away, and I saw his lips move on my name.
 
 Linnea saw what he held. The color went out of her face from the top down.
 

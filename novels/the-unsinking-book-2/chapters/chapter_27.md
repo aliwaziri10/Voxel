@@ -12,19 +12,19 @@ She was waiting at the shed door when I got there, with her ledger under her arm
 
 "Why?"
 
-"Because it is easier than me explaining in a doorway."
+"Because it's easier than me explaining in a doorway."
 
 I held it out. She laid a single sheet across the palm, folded in three. It was ruled paper of the good kind, and it was warm from being kept inside her coat.
 
-"Do not open it in front of Fitch," she said. "He will want to read it aloud, and it is not for aloud."
+"Don't open it in front of Fitch," she said. "He will want to read it aloud, and it's not for aloud."
 
 I didn't open it. I put it inside my shirt, where it lay against my ribs like a second pulse, and followed her in. Fitch was at the bench with his sleeves rolled to the elbow, flour to the wrist, and his back turned to me with the great stiff innocence of a boy standing in front of something.
 
-"Do not look," he said.
+"Don't look," he said.
 
-"I am not looking."
+"I'm not looking."
 
-"You are looking at my back, which is the same. Turn round and count to forty."
+"You're looking at my back, which is the same. Turn round and count to forty."
 
 I turned round and counted to forty. Behind me came the sound of a plate being set down with enormous care, and then Anselm's dry cough, which was how he laughed when he didn't wish to be seen at it.
 
@@ -32,13 +32,13 @@ I turned round and counted to forty. Behind me came the sound of a plate being s
 
 It was a cake. It wasn't a good cake, and I mean that with love. It leaned a little to the left, like a man listening at a wall, and the top had cracked in a long, deep line where the oven had been too eager, and he had filled the crack with dark, sticky jam from a jar. In the middle stood a stub of candle, bent, in a lump of clay he had pinched round its foot.
 
-"I made the dish too," he said. "The clay stayed up. I made it a bit wider than a bowl so that it could not argue."
+"I made the dish too," he said. "The clay stayed up. I made it a bit wider than a bowl so that it couldn't argue."
 
 "Where did you get the flour?"
 
-"A boy from the second floor owed Wyn a favor, and Wyn owed me a bun, and by the end of it I do not think anybody was sure who owed what. It is fine. It is a birthday. You are not supposed to ask where the flour comes from." He struck a spark off the stove door with his thumbnail, which I had never seen him do before, and lit the candle. "Sixteen. Go on."
+"A boy from the second floor owed Wyn a favor, and Wyn owed me a bun, and by the end of it I don't think anybody was sure who owed what. It's fine. It's a birthday. You're not supposed to ask where the flour comes from." He struck a spark off the stove door with his thumbnail, which I had never seen him do before, and lit the candle. "Sixteen. Go on."
 
-"I do not have a wish."
+"I don't have a wish."
 
 "You have thousands. Pick the least dangerous."
 
@@ -46,19 +46,19 @@ I looked at the small bent flame. Under the cake, under the grey book and the Ha
 
 "What was it?" said Fitch.
 
-"If I tell you, it does not happen."
+"If I tell you, it doesn't happen."
 
-"That is a wicked rule."
+"That's a wicked rule."
 
-"It is a very old one," said Anselm. "It has been wrong as often as right, which is why it lasts."
+"It's a very old one," said Anselm. "It has been wrong as often as right, which is why it lasts."
 
-We ate it standing, with our fingers, in the cold shed, and it was dry in the middle and wet at the edges and I have never in my life eaten anything I liked better. Linnea cut hers into four neat pieces and ate them in order. Wyn arrived halfway through, with the air of a boy who hasn't been following the cake, and put a warm bun on the bench in front of me without a word, as one lays down a coin for a ferryman.
+We ate it standing, with our fingers, in the cold shed, and it was dry in the middle and wet at the edges and I've never in my life eaten anything I liked better. Linnea cut hers into four neat pieces and ate them in order. Wyn arrived halfway through, with the air of a boy who hasn't been following the cake, and put a warm bun on the bench in front of me without a word, as one lays down a coin for a ferryman.
 
 "For the day," he said.
 
 "Who told you?"
 
-"Nobody. The shed smelled different." He studied the cake, and the cake studied him back, and he took a corner. "I am not hungry. I am only checking."
+"Nobody. The shed smelled different." He studied the cake, and the cake studied him back, and he took a corner. "I'm not hungry. I'm only checking."
 
 It was Linnea who said, afterward, with her mouth quite clear of crumbs, that there was a letter. She said it flatly, the way she said all the worst things, and she held it out at arm's length between two fingers, the way one holds a thing that has been in a drain.
 
@@ -70,7 +70,7 @@ I broke the wax. The writing inside was small and square and entirely without hu
 
 I read it to the end, and then I held it so that the others could, and Fitch said a word that I won't set down here, and Linnea didn't say anything at all. She took it out of my fingers, walked to the stove, opened the door with the poker, and put the paper in. The wax spat. A small, bad smell of burning grey went up the flue.
 
-"No spirit of accuracy," she said, "on a day when there is cake."
+"No spirit of accuracy," she said, "on a day when there's cake."
 
 "He knows what day it is," Fitch said, slowly. "He has a line in the Book for it. How does he know what day it is?"
 
@@ -84,13 +84,13 @@ She came to the gate in her good shawl, the blue one, with her hair pinned up un
 
 I saw her from the shed and I ran, which I hadn't done in the yard since the first week, and she put the basket down on the cobbles and held out both arms. I'm sixteen. I'm not ashamed of the next part.
 
-"Let me look at you," she said into my hair, which isn't looking. "You are thinner."
+"Let me look at you," she said into my hair, which isn't looking. "You're thinner."
 
 "Everybody says that."
 
 "Then everybody is right. Are you eating?"
 
-"I have been eating cake."
+"I've been eating cake."
 
 "Good. Cake is a start." She held me out at the length of her arms and went over me with her eyes, my coat and my cuffs and the belt, and she saw that there was still a sixth pocket with nothing in it, and her face did a small thing and stopped. "Hold your hand out."
 
@@ -104,11 +104,11 @@ It was a river stone, the length of my thumb and flat as a coin, smooth and pale
 
 "You scratch them. You did the fourth with the needle, before I came up."
 
-"I did." She picked up her basket again so that her hands would have a task. "I stood at the washing stones this morning for an hour with the needle in my fingers, and I could not think what to put. A line for a day, a line for a year, I have done all those. It did not seem right to put anything on it that I had decided." She looked at the stone, not at me. "It is yours to mark. When you know what for. Do not put it in the belt until you do. It can ride in your pocket, and wait."
+"I did." She picked up her basket again so that her hands would have a task. "I stood at the washing stones this morning for an hour with the needle in my fingers, and I couldn't think what to put. A line for a day, a line for a year, I've done all those. It didn't seem right to put anything on it that I had decided." She looked at the stone, not at me. "It's yours to mark. When you know what for. Don't put it in the belt until you do. It can ride in your pocket, and wait."
 
 I closed my hand on it. Her thumb pressed once across my knuckles, the way it used to when I had a splinter and she was about to take it out.
 
-"Sixteen," she said. "I have been trying to work out all week what I should say to you at sixteen, and I find I cannot. So here is a bun." And she pushed one into my other pocket, the way she had in the first week, and was gone down the yard with her basket, small and brisk, before the gatekeeper had finished counting her ten minutes.
+"Sixteen," she said. "I've been trying to work out all week what I should say to you at sixteen, and I find I can't. So here is a bun." And she pushed one into my other pocket, the way she had in the first week, and was gone down the yard with her basket, small and brisk, before the gatekeeper had finished counting her ten minutes.
 
 I thought afterward about what she had walked past on her way out. A long coat the color of wet slate was standing in a window on the second floor of the east wing, and had been standing there for some time.
 
@@ -124,11 +124,11 @@ Anselm hadn't come to the door of the shed all day with a gift, and I hadn't exp
 
 "Sir."
 
-"Sixteen is a poor age to give a present to. You have everything you need and nothing you want." He opened the fist. It was a nail. It was a plain iron nail, the length of my palm, with a flat head and a long bright shaft, no different from the ten thousand that hold the Well together. "That is for the day."
+"Sixteen is a poor age to give a present to. You have everything you need and nothing you want." He opened the fist. It was a nail. It was a plain iron nail, the length of my palm, with a flat head and a long bright shaft, no different from the ten thousand that hold the Well together. "That's for the day."
 
 "A nail."
 
-"A nail. It will hold what you hang on it. I have not found a better thing to give a person." He put it into my hand, and shut my fingers on it with his own, which were as hard as roots. "Keep it where you keep the stones."
+"A nail. It'll hold what you hang on it. I've not found a better thing to give a person." He put it into my hand, and shut my fingers on it with his own, which were as hard as roots. "Keep it where you keep the stones."
 
 I stood there with a nail in one hand and a pale blank stone in the other. I wanted, very badly, to ask him a thing. I had wanted to ask it since the Well. The question was the Crown, and what it was, and why the word had followed me up the terraces, and whether Anselm Brannoch of the grounds, with his broom and his bucket and his three-part rising, knew the answer and had known it since the day I came.
 

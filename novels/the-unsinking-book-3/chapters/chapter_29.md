@@ -2,7 +2,7 @@
 
 Dross went up the first flight like a man crossing a frozen pond.
 
-He took the hollow step in a stride so long that his coat split along the back seam, and I will say for him that he never mentioned it. He set a boot on the second step, tried it with his toe, counted it, and went on. "That is two. That is three." The Stair kept its mouth shut after that, which he seemed to think worse than the first noise. Brindle followed on the parapet side, tapping the low wall with one knuckle at every second step, his apple in the other fist and uneaten. Then Linnea, stepping round the hollow as one steps round a sleeping dog, with her pole in her left hand and the ledger buttoned inside her coat. Last came Fitch, with forty fathoms of House rope across one shoulder and the hot loaf in the crook of his arm. He looked at the first step for a long moment. Then he stepped over it with great courtesy, as if it might have feelings.
+He took the hollow step in a stride so long that his coat split along the back seam, and I'll say for him that he never mentioned it. He set a boot on the second step, tried it with his toe, counted it, and went on. "That's two. That's three." The Stair kept its mouth shut after that, which he seemed to think worse than the first noise. Brindle followed on the parapet side, tapping the low wall with one knuckle at every second step, his apple in the other fist and uneaten. Then Linnea, stepping round the hollow as one steps round a sleeping dog, with her pole in her left hand and the ledger buttoned inside her coat. Last came Fitch, with forty fathoms of House rope across one shoulder and the hot loaf in the crook of his arm. He looked at the first step for a long moment. Then he stepped over it with great courtesy, as if it might have feelings.
 
 I stood at the foot with my boots a finger's breadth off the stone and Sorrel's fist knotted in my belt, and I watched them go.
 
@@ -12,17 +12,17 @@ I stood at the foot with my boots a finger's breadth off the stone and Sorrel's 
 
 "Four heads."
 
-"You are counting out loud."
+"You're counting out loud."
 
-"It is how I stay on the ground."
+"It's how I stay on the ground."
 
-"You are not on the ground." She tugged the belt, and my heels came down on the dust with a small, reluctant tap. "Now you are."
+"You're not on the ground." She tugged the belt, and my heels came down on the dust with a small, reluctant tap. "Now you are."
 
 The Stair rose in long slanting flights up a wall that leaned a little out over our heads, each flight meeting the next at a landing that stuck from the rock like a shelf in a cupboard. From the foot I could see nearly all of it laid out, seven pale landings and a thread of steps between them, a ladder bent in the wind. High above the fourth landing a yellow bead was still climbing. It was Ferrow's lantern. It didn't stop, and it didn't once pause to look back.
 
-The sound of the party came down the wall the way a voice comes down a pipe. "That is ten," said Dross, far up and very small. "That is eleven." Inside my coat I put my thumb on the first cut of Haskell's stick and held it there. Behind us the whole Shelf stood in its doorways with the dust in its hair, and nobody spoke. At the corner of the nearest house a black shawl held up a bone in front of itself like a candle.
+The sound of the party came down the wall the way a voice comes down a pipe. "That's ten," said Dross, far up and very small. "That's eleven." Inside my coat I put my thumb on the first cut of Haskell's stick and held it there. Behind us the whole Shelf stood in its doorways with the dust in its hair, and nobody spoke. At the corner of the nearest house a black shawl held up a bone in front of itself like a candle.
 
-"That is twenty-nine," said Dross. "That is thirty. Landing."
+"That's twenty-nine," said Dross. "That's thirty. Landing."
 
 They gathered on the first landing, four small shapes and a loaf. Linnea was the one who leaned on nothing. I had been told not to look for her face, and at that distance there was no face to look for, only a grey shape with a stick. It was almost bearable.
 
@@ -34,27 +34,27 @@ I didn't ask whether she was sure. I had asked that once, on a cart ramp, and sh
 
 "Tell them."
 
-"You tell them. You are taller."
+"You tell them. You're taller."
 
-"You are louder."
+"You're louder."
 
-"I am blunt. Loud is a different trade." But she let go of my belt, the first time since the night, and I felt it like a missing stair. She stood in the dust with her feet apart and her hands cupped at her mouth, a thin girl in a coat cut from a sack, and she dragged in a breath, and what came out was a croak.
+"I'm blunt. Loud is a different trade." But she let go of my belt, the first time since the night, and I felt it like a missing stair. She stood in the dust with her feet apart and her hands cupped at her mouth, a thin girl in a coat cut from a sack, and she dragged in a breath, and what came out was a croak.
 
 "Again," I said.
 
 She glared at me. She tried again, and this time it carried. "LANDING!" It went up the wall in a long flat line, like a thrown plank. "STAY ON THE LANDING! THREE MINUTES! IT IS A LONG ONE!"
 
-A pause. Then, thin and exact, down the pipe: "Received. That is received."
+A pause. Then, thin and exact, down the pipe: "Received. That's received."
 
 "How long?" I said.
 
-"I said long." She had my belt again. "The whole Well has taken a breath and has not let it out yet."
+"I said long." She had my belt again. "The whole Well has taken a breath and hasn't let it out yet."
 
-On the landing Brindle walked to the outer edge, set his feet apart, and went still. I don't know how else to put it. He does it better than anyone alive, and from the foot of the Stair he looked like a man turning slowly into a post. Linnea's voice came down in pieces. "Large, Warden. Three draws. Do it properly." Dross answered, "Fourteen less three. That is eleven."
+On the landing Brindle walked to the outer edge, set his feet apart, and went still. I don't know how else to put it. He does it better than anyone alive, and from the foot of the Stair he looked like a man turning slowly into a post. Linnea's voice came down in pieces. "Large, Warden. Three draws. Do it properly." Dross answered, "Fourteen less three. That's eleven."
 
 "I can subtract."
 
-"I am only saying it. It is what I say."
+"I'm only saying it. It's what I say."
 
 Three minutes is a long time when a girl is counting them. Sorrel did it under her breath, in the bored flat voice she uses for bad news. "Two minutes." Far above, Fitch sat down on the landing with the loaf in his lap, and Linnea sat beside him, and I think nobody could find a thing to say. "One minute." I put four heads in front of my eyes and held them there. The cold had started in my wrists. I breathed it down, low and slow, and it stopped where it was.
 
@@ -64,17 +64,17 @@ The parapet began to sing. It was one low note, like a wet finger on the rim of 
 
 "Brindle has his apple halfway," said Sorrel. Her eyes are much better than mine. "He has stopped it. In the middle."
 
-"He is Standing."
+"He's Standing."
 
-"He is Standing with an apple. He is not going to put it down."
+"He's Standing with an apple. He's not going to put it down."
 
-Fitch's voice came down in a shout, in scraps, through the wind. "I wish it entered... that the loaf has not moved."
+Fitch's voice came down in a shout, in scraps, through the wind. "I wish it entered... that the loaf hasn't moved."
 
-"It is entered," said Linnea. "Please stop speaking."
+"It's entered," said Linnea. "Please stop speaking."
 
-"I speak when I am afraid."
+"I speak when I'm afraid."
 
-"I have noted it. Please be afraid quietly."
+"I've noted it. Please be afraid quietly."
 
 I laughed. It came out of me like a cough, and it frightened me, because I had no business laughing and the cold jumped in my hands at the noise. Four heads. Four. The landing shook and didn't fall. The note in the rail rose, and rose, and cracked off at the top like a plate.
 
@@ -82,17 +82,17 @@ It went out of the Well in one last long warm shove, and was gone.
 
 The Stair came back to its place with a sound I liked less than the swaying, a long low groan of stone settling, like a large animal turning over in its sleep. On the landing Brindle let go of whatever he had become and went down on one knee. A thin arm, which was Dross's, took him under the shoulder. The apple hadn't been dropped. Sorrel confirmed it.
 
-"It is out," she said. "It is done." She put her chin up. "It was long."
+"It's out," she said. "It's done." She put her chin up. "It was long."
 
 "You said long."
 
 "I said it would be."
 
-"That is three draws," said Dross, far up. "That is eleven. That is irregular."
+"That's three draws," said Dross, far up. "That's eleven. That's irregular."
 
-"It is a breath, Warden," said Linnea. "It is not an irregularity. It is the weather."
+"It's a breath, Warden," said Linnea. "It's not an irregularity. It's the weather."
 
-They went on. That was the part I hadn't understood when I stood in the cold at the foot of the Stair, and heard her lay it out in the dust: that the front party would simply go on, thirty steps at a time, and I would stand at the foot and be a stone. I wasn't allowed on the Stair until Fitch stood on the third landing. Two flights, sixty steps, and I counted every one with Dross, a hundred and seventy breaths of it by my own reckoning, and I have never in my life wanted a number to be smaller. At each landing I moved my thumb on the bone. The second cut was one of the long ones. I didn't like having my thumb in it.
+They went on. That was the part I hadn't understood when I stood in the cold at the foot of the Stair, and heard her lay it out in the dust: that the front party would simply go on, thirty steps at a time, and I'd stand at the foot and be a stone. I wasn't allowed on the Stair until Fitch stood on the third landing. Two flights, sixty steps, and I counted every one with Dross, a hundred and seventy breaths of it by my own reckoning, and I've never in my life wanted a number to be smaller. At each landing I moved my thumb on the bone. The second cut was one of the long ones. I didn't like having my thumb in it.
 
 "You count the heads," said Sorrel, at about the hundredth breath.
 
@@ -102,11 +102,11 @@ They went on. That was the part I hadn't understood when I stood in the cold at 
 
 "Five."
 
-"You count him. You do not count me."
+"You count him. You don't count me."
 
-I looked down. She was glaring at the dust, with her hand wound in my belt and the other end of the rope twice round her wrist. "You are the one holding the rope," I said.
+I looked down. She was glaring at the dust, with her hand wound in my belt and the other end of the rope twice round her wrist. "You're the one holding the rope," I said.
 
-"That is what I said."
+"That's what I said."
 
 It took me a moment, and then it didn't. "Four above," I said. "Two here. Six."
 
@@ -118,31 +118,31 @@ It took me a moment, and then it didn't. "Four above," I said. "Two here. Six."
 
 On the third landing a large dark shape raised a round pale one over its head.
 
-"He is waving the loaf," said Sorrel.
+"He's waving the loaf," said Sorrel.
 
-"That is the signal."
+"That's the signal."
 
-"It is a very good loaf."
+"It's a very good loaf."
 
 "Go."
 
 I stepped over the hollow step. I did it by not coming down, letting my heels rise and sliding through the air like a coat on a line, which Linnea would have called cheating and I called weather. Sorrel didn't step over it. She stamped on it once, with both boots, and it said *tok* in a deep flat voice like a door in an empty house.
 
-"It is a drum," she said.
+"It's a drum," she said.
 
 "Stop that."
 
 "It likes me."
 
-From a very long way up, Dross's voice came down the wall. "Master Thale. Weather Hand. Climbing. That is seven."
+From a very long way up, Dross's voice came down the wall. "Master Thale. Weather Hand. Climbing. That's seven."
 
 Sorrel stopped on the second step. "He said me first."
 
 "What?"
 
-"He said the Weather Hand. Then you. He turned it round." She stood straight for a moment, and then she took up the rope again. "I am not going to tell him I noticed."
+"He said the Weather Hand. Then you. He turned it round." She stood straight for a moment, and then she took up the rope again. "I'm not going to tell him I noticed."
 
-Thirty steps isn't far. I have climbed the Rim road in the dark and the lip in a gale. I climbed that flight the way a leaf climbs a wall, which is to say by being persuaded, with Sorrel on the rope and my own boots trying to leave. The ache sat in every joint. And somewhere about the twentieth step I felt the stone under me stop being a stair. It became a wager. It had fourteen iron cores for stakes and a man in the wall holding the other end of the bet, and I was walking on it as if it were still a road.
+Thirty steps isn't far. I've climbed the Rim road in the dark and the lip in a gale. I climbed that flight the way a leaf climbs a wall, which is to say by being persuaded, with Sorrel on the rope and my own boots trying to leave. The ache sat in every joint. And somewhere about the twentieth step I felt the stone under me stop being a stair. It became a wager. It had fourteen iron cores for stakes and a man in the wall holding the other end of the bet, and I was walking on it as if it were still a road.
 
 "A door," said Sorrel.
 
@@ -156,7 +156,7 @@ Dross was about to set his boot on the top step of the fourth flight. The hand r
 
 The hand went back. The door shut on it. The wall was a wall.
 
-Dross stopped with one boot in the air, like a heron. I heard him quite clearly, because the Stair had gone as quiet as a held breath. "That is cut," he said, in the voice of a clerk announcing a wrong total.
+Dross stopped with one boot in the air, like a heron. I heard him quite clearly, because the Stair had gone as quiet as a held breath. "That's cut," he said, in the voice of a clerk announcing a wrong total.
 
 "How wide?" said Linnea.
 
@@ -164,15 +164,15 @@ Dross stopped with one boot in the air, like a heron. I heard him quite clearly,
 
 "Does it move?"
 
-"I am not going to try."
+"I'm not going to try."
 
 "Then Fitch is going to try," said Linnea.
 
-I couldn't see their faces. I could see shapes. I saw Dross lengthen his stride and cross the cut as Ferrow had crossed the first step, in one stretch, his coat flapping. I saw Brindle follow, and turn at the top with one hand held out, and Sorrel said, "He has put the apple in his teeth. He wants the loaf." I saw a very large shape take a small one on its back, and heard, down the pipe, a voice I would have known in a coal cellar.
+I couldn't see their faces. I could see shapes. I saw Dross lengthen his stride and cross the cut as Ferrow had crossed the first step, in one stretch, his coat flapping. I saw Brindle follow, and turn at the top with one hand held out, and Sorrel said, "He has put the apple in his teeth. He wants the loaf." I saw a very large shape take a small one on its back, and heard, down the pipe, a voice I'd have known in a coal cellar.
 
-"I have been thinking about this since the foot of the Stair," said Fitch. "I should like it known that I have been thinking about it unhappily."
+"I've been thinking about this since the foot of the Stair," said Fitch. "I should like it known that I've been thinking about it unhappily."
 
-"It is known," said Linnea. "Run."
+"It's known," said Linnea. "Run."
 
 He backed three steps. He took a breath that I heard four flights down. And he ran.
 
@@ -186,7 +186,7 @@ The shape folded. A broad arm shot out and took a collar, and held. A thin arm t
 
 "Is he over?"
 
-"He is on the landing. Brindle has his collar. He has the loaf in his other hand, and the apple in his mouth." She drew a breath. "He is on one knee."
+"He's on the landing. Brindle has his collar. He has the loaf in his other hand, and the apple in his mouth." She drew a breath. "He's on one knee."
 
 Four heads. I counted them again. Four, and I let the air out of me in a long, shaking line.
 
@@ -194,6 +194,6 @@ Then a voice came all the way down the wall to me, thin and pleased with itself 
 
 "I didn't enjoy that," said Fitch.
 
-A pause. "That is irregular," said Dross, faintly. "That is one. Proceeding."
+A pause. "That's irregular," said Dross, faintly. "That's one. Proceeding."
 
 They went on up the next flight. I counted the heads, and I counted them twice. There were four, and one of them was limping.

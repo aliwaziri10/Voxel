@@ -2,19 +2,19 @@
 
 The trouble with leaving a house that's being counted is that somebody has to give the counter something to count.
 
-"Eleven loaves in the larder," said Fitch, in the passage, in a loud clear voice, to the passage at large. "That is what the cook told me. Eleven. I thought it was a good number, until I thought about it."
+"Eleven loaves in the larder," said Fitch, in the passage, in a loud clear voice, to the passage at large. "That's what the cook told me. Eleven. I thought it was a good number, until I thought about it."
 
 At the front door, Dross's head came up like a dog's at a whistle. "Eleven," he said.
 
-"Twelve, perhaps. It is very dark in there. I would not like to say."
+"Twelve, perhaps. It's very dark in there. I'd not like to say."
 
 "Twelve," said Dross, in a voice of terrible hope. He looked at the gate, where the Slate boy stood with his back to us, and at the passage, and at the gate again, and I saw him weigh his orders against a loaf. The loaf won. It generally does, with a numbers man. He went down the passage at a walk that was nearly a run, and Linnea, who was waiting by the larder door with her pole, gave me one flat look over his shoulder that said she would hold the loaves as long as there were loaves to hold.
 
-"Do not die," said Linnea, to the air, as I went.
+"Don't die," said Linnea, to the air, as I went.
 
 "That's a lot to ask," said Sorrel.
 
-"I was not asking you."
+"I wasn't asking you."
 
 We went out through the wash yard, past the pump and the long lines of sheets, and over the back wall where the ivy was thickest. I had Cindra's rope off my ankle and my belt of river stones buckled tight, and the stones held me down like bricks on a tablecloth, though not by much. Every step I took, my boots wanted to leave the ground a little, and I had to put them down hard. Sorrel walked ahead of me in her cut-down coat with her hands in her sleeves. She had stopped talking when we left the House, which was how I knew she was frightened.
 
@@ -34,7 +34,7 @@ He hadn't seen us yet. He stood with his heavy boots planted and his palms turne
 
 And I was afraid.
 
-It came up in me before I could stop it, as it always did, small and cold and very quick, right from the pit of my stomach to the ends of my fingers. If I went under that arch, I would pass within a few paces of a Granite Warden in the act of Standing. One flicker of the ring, one half breath of fear, and the whole of that great stone gate would forget what it was holding. Brindle would fold up like a dropped coat. Every Warden within a mile would feel it go.
+It came up in me before I could stop it, as it always did, small and cold and very quick, right from the pit of my stomach to the ends of my fingers. If I went under that arch, I'd pass within a few paces of a Granite Warden in the act of Standing. One flicker of the ring, one half breath of fear, and the whole of that great stone gate would forget what it was holding. Brindle would fold up like a dropped coat. Every Warden within a mile would feel it go.
 
 "Oats," said Sorrel.
 
@@ -42,7 +42,7 @@ It came up in me before I could stop it, as it always did, small and cold and ve
 
 She didn't look at me. She walked forward, quite steadily, with her chin up and her eyes on the arch, and began to talk in the flat voice of a hauler quoting a price.
 
-"At the carry fair in Loam town, oats were four coppers the sack last spring. Barley was three. A sack of barley goes further, because the oats are mostly husk. A hauler who buys oats is a fool, and I have said so to many haulers. Walk, Emrys. Barley was three coppers the sack."
+"At the carry fair in Loam town, oats were four coppers the sack last spring. Barley was three. A sack of barley goes further, because the oats are mostly husk. A hauler who buys oats is a fool, and I've said so to many haulers. Walk, Emrys. Barley was three coppers the sack."
 
 I walked. I don't remember deciding to. I put one foot in front of the other with Sorrel's voice going on at my elbow, calm and dull as a cart wheel, telling me about the price of barley and the quality of hay and the tricks of the sack-sellers in Clay town, and the cold sat in my hands and didn't move. We came up to the arch. We came up level with the man in it. He turned his head, slowly, and looked straight at me.
 
@@ -58,11 +58,11 @@ Sorrel didn't stop talking. We went by him close enough to touch the sleeve of h
 
 "Thank you."
 
-"You were not listening to a word." She sounded quite pleased. "It is the voice that matters. It is like a rope."
+"You weren't listening to a word." She sounded quite pleased. "It's the voice that matters. It's like a rope."
 
 The sky above the ridge was the color of an old pot. The thorns gave out, and the road wound up the last steep slope between slabs of bare grey rock, and there it was.
 
-I hadn't seen the Crown since the end of the spring before last, and I had forgotten what it did to the back of the neck. It's a ring of pillars on the top of a hill, broken in places, with gaps between them where others have fallen. They are taller than any house in Highmarch, and square, and very old, and they lean. Every one of them leans outward, away from the middle of the ring, and the middle of the ring faces the Well. Nobody knows who built them. The House says the Founders did. The House says that about everything.
+I hadn't seen the Crown since the end of the spring before last, and I had forgotten what it did to the back of the neck. It's a ring of pillars on the top of a hill, broken in places, with gaps between them where others have fallen. They're taller than any house in Highmarch, and square, and very old, and they lean. Every one of them leans outward, away from the middle of the ring, and the middle of the ring faces the Well. Nobody knows who built them. The House says the Founders did. The House says that about everything.
 
 There was a stile at the foot of them. It was nothing, a step of two flat stones set into a dry wall, the lowest edge of the Crown, where the goat path ended and the old ground began. A man sat on the top stone in a brown coat, with his hands folded on his knees and his hat on the wall beside him. He was looking at the pillars. His broom wasn't with him.
 
@@ -72,19 +72,19 @@ His voice was flat and dry, as it always was. I had never heard it sound so tire
 
 "So were you."
 
-"I am not named."
+"I'm not named."
 
-"No. I am." I sat down on the wall beside him because my legs wouldn't do anything else. "I am the only person in Highmarch the Speaker has found it necessary to name. I have a better excuse than you."
+"No. I am." I sat down on the wall beside him because my legs wouldn't do anything else. "I'm the only person in Highmarch the Speaker has found it necessary to name. I have a better excuse than you."
 
 "Hm," said Anselm. It might have been a laugh.
 
 Sorrel sat on the wall on his other side and put her head back and shut her eyes, with her ears turned up to the sky. "Open air," she said. "I can hear it. It's longer up here. It's holding the top of the breath as long as I could count to forty. It isn't natural."
 
-"No," said Anselm. "It is not."
+"No," said Anselm. "It's not."
 
 For a while none of us said anything. Behind the pillars the evening light was going out. Every one of the great stones leaned away from the Well, black against the grey, like a ring of people who have all seen the same terrible thing behind them and are trying not to turn round.
 
-"I have not been past this stile in thirty years," said Anselm.
+"I've not been past this stile in thirty years," said Anselm.
 
 I had known that. I hadn't known it in the way a person knows a fact when he hears it said aloud in that voice. "Cindra said you took your good coat out of the chest."
 
@@ -92,11 +92,11 @@ I had known that. I hadn't known it in the way a person knows a fact when he hea
 
 "Why have you not gone in?"
 
-"That is a long question." He folded and unfolded his big scarred hands. "I will tell you why when I know how to say it so that you will not hate me. I have been trying to find that way for thirty years, lad, and for eleven of them I have had your face to look at while I did not find it."
+"That's a long question." He folded and unfolded his big scarred hands. "I'll tell you why when I know how to say it so that you won't hate me. I've been trying to find that way for thirty years, lad, and for eleven of them I've had your face to look at while I didn't find it."
 
 I didn't answer. There wasn't any answer I could think of. Eleven years was exactly how long ago my mother had climbed toward this place in a storm, and I sat on that wall looking at the pillars and the great dark gap between two of them, and I didn't ask. Some questions sit on your tongue like a stone, and if you spit one out too early it breaks.
 
-"I come to the stile when the Well breathes wrong," said Anselm. "I sit, and I look at the pillars, and I measure. There is a ridge-stone at the foot of the third. When I was young I took the lean of the top of that pillar against it with a thread and a lead weight. I have taken it every autumn since. It is the width of my smallest finger wider than it was last year." He lifted his hand and showed me the finger. "I do not like it. The Crown has always leaned away from the Well. That much they teach. What they do not teach is that it has never leaned this far."
+"I come to the stile when the Well breathes wrong," said Anselm. "I sit, and I look at the pillars, and I measure. There's a ridge-stone at the foot of the third. When I was young I took the lean of the top of that pillar against it with a thread and a lead weight. I've taken it every autumn since. It's the width of my smallest finger wider than it was last year." He lifted his hand and showed me the finger. "I don't like it. The Crown has always leaned away from the Well. That much they teach. What they don't teach is that it has never leaned this far."
 
 "Is the Well pulling?" I said. "Or is the Crown pushing?"
 
@@ -110,13 +110,13 @@ He was sixteen. He had a good coat that was ruined by ridge dust, and his fair h
 
 "Thale," said Lucan Valcourt. "Don't shout."
 
-"I was not going to shout."
+"I wasn't going to shout."
 
-"You have the face of a person who is." He swallowed. His voice cracked in the middle, and he ignored it. "I told him that you would come, Brannoch. I did say."
+"You have the face of a person who is." He swallowed. His voice cracked in the middle, and he ignored it. "I told him that you'd come, Brannoch. I did say."
 
-"You did," said Anselm. "He always comes. It is his chief fault." He hadn't looked surprised. I turned and stared at him, and he stared calmly back, and I saw it all at once: the coat, the broom left on the gatepost, the long climb up a road he hadn't climbed in years. He hadn't run away. He had been sent for. He had laid down his broom and come up here to wait, so that I should have a reason to follow him.
+"You did," said Anselm. "He always comes. It's his chief fault." He hadn't looked surprised. I turned and stared at him, and he stared calmly back, and I saw it all at once: the coat, the broom left on the gatepost, the long climb up a road he hadn't climbed in years. He hadn't run away. He had been sent for. He had laid down his broom and come up here to wait, so that I should have a reason to follow him.
 
-"I have been trying to find you alone since the first day of summer," said Lucan. "The House is watched like an egg. You are never alone for the length of a sneeze." He took a step toward us, very carefully, and stopped. "I could not write. My father reads my letters. I could not come to the gate. I knew, if you were told, that you would not come to anyone who said it was safe. So I went to him." He jerked his chin at Anselm. "He is the only grown person in Highmarch who has never once said it was safe."
+"I've been trying to find you alone since the first day of summer," said Lucan. "The House is watched like an egg. You're never alone for the length of a sneeze." He took a step toward us, very carefully, and stopped. "I couldn't write. My father reads my letters. I couldn't come to the gate. I knew, if you were told, that you'd not come to anyone who said it was safe. So I went to him." He jerked his chin at Anselm. "He's the only grown person in Highmarch who has never once said it was safe."
 
 "What do you want?" I said.
 

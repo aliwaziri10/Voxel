@@ -2,7 +2,7 @@
 
 "Run," said Fitch.
 
-"Don't run," said Sorrel. "Forty. She is coming in forty, and if you are on the steps when she comes you will go off them. Walk to the landing. Hold the landing."
+"Don't run," said Sorrel. "Forty. She's coming in forty, and if you're on the steps when she comes you'll go off them. Walk to the landing. Hold the landing."
 
 "The landing is at the top of the steps. The steps are falling off the bottom!"
 
@@ -14,13 +14,13 @@ I didn't look again.
 
 Dross went first of us, on his long thin legs, holding his right arm against his chest with his left and counting the steps aloud as if he didn't trust them to be there. Linnea came next. She climbed with her weight on her good leg and both hands on the parapet, and at every third step the brace caught, and she stopped, and set her teeth, and went on. Fitch came behind her, close, with his arms half out.
 
-"Do not," she said, without turning.
+"Don't," she said, without turning.
 
-"I am only walking."
+"I'm only walking."
 
-"You are walking with your arms out."
+"You're walking with your arms out."
 
-"It is how I walk. I have always walked like this. Ask anyone."
+"It's how I walk. I've always walked like this. Ask anyone."
 
 At the eighth step the knee gave. It didn't buckle this time. It simply stopped, like a gate with a stone under it, and she stood on one foot clinging to the wall, and tried it, and tried it again.
 
@@ -42,11 +42,11 @@ I caught him by the collar.
 
 I had one idea and it was a poor one. He couldn't climb with one arm, because he was long and heavy and the steps were steep and the whole thing was shaking. But I was far too light. I had weight going begging. I put my hand flat between his shoulders, and felt for the heft of him the way I had felt for Fitch's in the cage, and I took it away from him and gave him mine to go without. It was Lift, the first thing I ever learned, the plainest of all of it.
 
-Dross rose onto his toes. "Oh," he said. "That is irregular."
+Dross rose onto his toes. "Oh," he said. "That's irregular."
 
 "Can you manage?"
 
-"I weigh very little," said Dross, wondering. He went up three steps in a single stride. "I weigh very little indeed. That is nine. That is ten. That is thirteen."
+"I weigh very little," said Dross, wondering. He went up three steps in a single stride. "I weigh very little indeed. That's nine. That's ten. That's thirteen."
 
 It left me with my own ring to hold, and his weight to hold off him, and I had never carried two things at once in my life. It was like rubbing my head and patting my stomach on a plank in a gale. The ring wobbled. I felt its edge drift outward toward Dross's heels, and I hauled it back, and held it small, tight, close against my ribs, where it could hurt nobody but me.
 
@@ -62,11 +62,11 @@ It began well. It went up from our landing for a dozen steps, sound and pale. Th
 
 Fitch set Linnea down at the lip of the gap. She looked at it for the space of two breaths.
 
-"That rail is good iron," she said. "He did not trouble to cut it. There is no money in a rail."
+"That rail is good iron," she said. "He didn't trouble to cut it. There's no money in a rail."
 
-"It is bent."
+"It's bent."
 
-"I can see that it is bent, Fitch. I am Clay. Bent is the thing I do." She lay down on her stomach and reached for the hanging end. "When I have it across, you will hold it, and you will not let it sag, and you will not mention buns until everyone is over."
+"I can see that it's bent, Fitch. I'm Clay. Bent is the thing I do." She lay down on her stomach and reached for the hanging end. "When I have it across, you'll hold it, and you'll not let it sag, and you'll not mention buns until everyone is over."
 
 "Not one?"
 
@@ -84,7 +84,7 @@ Sorrel had her face turned out. "Not yet. There's a short one coming. A little c
 
 Linnea crossed on her hands and knees, dragging the brace, and didn't stop in the middle. Dross crossed upright, because he couldn't crawl with one arm, and weighing no more than a goose he trotted over it with his eyes shut, counting. Then Sorrel said wait, and we waited, and the wind came and went. Then she said now, and Fitch lifted Brindle to his feet with his voice alone, shouting in his ear.
 
-"Warden! Over you go! There is an apple at the top!"
+"Warden! Over you go! There's an apple at the top!"
 
 Brindle took one hand from the stone, looked at it, and took away the other. The landing stayed where it was. He lumbered across the iron so that it bent in the middle like a bow, with Fitch purple in the face at the near end. He reached the far steps. He got up two of them. Then all the breath went out of him at once, and his knees folded, and he lay down on his face with his arms about his head.
 
@@ -96,11 +96,11 @@ That left three on the wrong side. Fitch couldn't hold the iron and cross it.
 
 "And who holds this end for you?"
 
-"I am not going to need it."
+"I'm not going to need it."
 
 He looked at my boots, which were a hand off the ground. He looked at my face. He didn't argue, which frightened me more than the gap did. He went over, and Linnea caught the end of the iron and pinned it, and he got his arm under Brindle and began to drag him up.
 
-"Twelve," said Sorrel. "No." Her voice changed. "No, I am wrong. She is early. She is coming now."
+"Twelve," said Sorrel. "No." Her voice changed. "No, I'm wrong. She's early. She's coming now."
 
 In all the weeks I had known her I had never heard her say that she was wrong. She stood beside me on the landing, small in her cut-down sack, with no time to cross and nothing to hold.
 
@@ -128,7 +128,7 @@ Garrick Vask came out of it on his knees. His good coat was grey with dust. He d
 
 My ring wouldn't come. I felt for it and found only the silver ache and my own heartbeat. I tried to get up, and floated, and couldn't get my feet to anything.
 
-"I am so very sorry," said Vask, to the stone.
+"I'm so very sorry," said Vask, to the stone.
 
 Ferrow stood perfectly still. He did not raise his voice. I do not believe that he has ever had to. He looked down at the back of the broad tidy head, and said one word, as quietly as one reads a name from a list.
 

@@ -4,39 +4,39 @@ The stair beside the third lamp had forty steps, and I counted every one, becaus
 
 It began behind the rail where the lamp light gave out, a gap no wider than a door where an iron chain hung slack from two rusted rings. The watch never lit the third lamp until the wind dropped, and on the fifty-ninth day of spring the wind didn't drop. It came up out of the Well in long warm pushes, one after another, and the lamp flame leaned toward the drop like a dog straining at a lead. I had stood at that rail three times since the market and never once looked over the chain. This evening I stepped over it, and I didn't feel clever.
 
-I want to be exact about the promise, because I have been exact about it ever since. In the loft I had said, "I will not go through it." I had said it to Linnea, with Fitch listening and the candle burning down, and the door I meant was a low arch with a bright new padlock behind the iron pen in the stores. I didn't intend to go through that arch. There are other ways into a place. I had learned that from a door in a promise to Cindra, twice, and I wasn't sorry then either.
+I want to be exact about the promise, because I've been exact about it ever since. In the loft I had said, "I'll not go through it." I had said it to Linnea, with Fitch listening and the candle burning down, and the door I meant was a low arch with a bright new padlock behind the iron pen in the stores. I didn't intend to go through that arch. There are other ways into a place. I had learned that from a door in a promise to Cindra, twice, and I wasn't sorry then either.
 
 The steps were cut into the face of the rock and worn hollow in the middle, as stairs are when a great many people have used them a long time ago. The wind pulled at my coat. Cindra's washers lay flat against my hips and the cord Isaura left sat snug above my elbow, and with every step down I felt the weight of the whole Rim above my head and the long dark of the Well on my left hand, breathing.
 
 At the bottom was a shelf. It was a stone landing the size of a cart bed, with a rail of old iron on the open side, and at the back of it, set into the wall, a grille of three thick bars. One of them had been bent aside and straightened again. The bend was bright. It had been done lately, by a person who liked their tools shining.
 
-"You said you would not go through it."
+"You said you'd not go through it."
 
-I didn't jump. I would like that known. I only turned slowly, the way a man turns when he has heard his own name in an empty church.
+I didn't jump. I'd like that known. I only turned slowly, the way a man turns when he has heard his own name in an empty church.
 
 Linnea stood on the bottom step with her chained book held against her chest and her coat buttoned to the chin. She was breathing hard. She had taken forty stairs in the dark at a run.
 
-"It is not the door you said," I whispered.
+"It's not the door you said," I whispered.
 
-"I know exactly which door I said." Her voice shook with more than the wind. "Fitch told me. He told me with his whole face. He came to the dye shop at dusk and stood in the doorway holding a bun and not looking at me, and I said what has he done, and he said nothing, and then he said you asked how many steps were under the third lamp, and then he wept." She drew a breath. "He is at the top. He is watching the road. I told him to hold nothing and to shout if a lantern came."
+"I know exactly which door I said." Her voice shook with more than the wind. "Fitch told me. He told me with his whole face. He came to the dye shop at dusk and stood in the doorway holding a bun and not looking at me, and I said what has he done, and he said nothing, and then he said you asked how many steps were under the third lamp, and then he wept." She drew a breath. "He's at the top. He's watching the road. I told him to hold nothing and to shout if a lantern came."
 
 "Go home, Linnea."
 
 "No."
 
-"There is nothing for you to do."
+"There's nothing for you to do."
 
-"I am a witness." She said it like a woman putting down a coin. "It was my column that said to bring a second pair of eyes. You told me it was a plan with you in the middle. I am not leaving you in the middle alone."
+"I'm a witness." She said it like a woman putting down a coin. "It was my column that said to bring a second pair of eyes. You told me it was a plan with you in the middle. I'm not leaving you in the middle alone."
 
 I could have argued. I didn't. Part of me was glad, and that's the part I'm least proud of. I turned to the grille, and she came and stood at my shoulder, and I put my hand on the bent bar and it came away from the rock with a small, oiled sigh.
 
 Inside, the dark was thick and cold and smelled of tar and old rope and wet lime. I had brought a stub of candle and a flint. Linnea held the light, because her hands were steadier than mine, and the little flame showed a low hall cut straight into the rock, long as a cart yard and twice as wide as a lane, with a roof of black beams so old they had gone the color of licorice. Between the old beams, jammed in tight, stood a row of new props of raw yellow wood, thick as my arm, wedged with splinters. They stood like teeth in a new gum. Whoever set them had done it in a hurry.
 
-"The roof was not sound," Linnea whispered.
+"The roof wasn't sound," Linnea whispered.
 
 "No."
 
-"They know it was not."
+"They know it wasn't."
 
 There was an iron winch against the wall with a drum as wide as a barrel and a coil of fresh rope on it, and a chalked tally beside it in a small upright hand. At the far end of the hall stood crates. I counted twelve, long and pale under straw, each stamped on its end with a wheel and eight spokes, and I knew before I touched one what it held. At the very back of the hall, in the wall opposite the grille, there was a low arch with a heavy bar across it, and in the bar a bright padlock. I stood looking at the back of it. I had looked at the front of it from the vault four days before.
 
@@ -46,15 +46,15 @@ There was an iron winch against the wall with a drum as wide as a barrel and a c
 
 "On that shelf, at dusk, three crates a night."
 
-"Open ledge." She was already writing. Her pencil made a small dry noise in all that stone. "Open air. Em, that is what we wanted. The ground is a shelf with a rail on one side and a stair on the other, and we can learn all of it before the sixty-seventh day." She stopped. Her face in the candle was thin and pleased and very frightened. "That is a good thing to have found."
+"Open ledge." She was already writing. Her pencil made a small dry noise in all that stone. "Open air. Em, that's what we wanted. The ground is a shelf with a rail on one side and a stair on the other, and we can learn all of it before the sixty-seventh day." She stopped. Her face in the candle was thin and pleased and very frightened. "That's a good thing to have found."
 
 "Yes."
 
 "Now we go."
 
-I should have gone. I stood there with my hand out toward the nearest crate instead, and I want to say why, since I have said what I did. I wanted to know what a quarter of me would do on a crate that long, here in the thick rock, in the place where I wouldn't be going to lift. I wanted to know the number before I stood in the open with a man watching me work. It was exactly what I would have said to Anselm, and exactly what he would have answered with one eyebrow.
+I should have gone. I stood there with my hand out toward the nearest crate instead, and I want to say why, since I've said what I did. I wanted to know what a quarter of me would do on a crate that long, here in the thick rock, in the place where I wouldn't be going to lift. I wanted to know the number before I stood in the open with a man watching me work. It was exactly what I would have said to Anselm, and exactly what he would have answered with one eyebrow.
 
-"Do not," said Linnea.
+"Don't," said Linnea.
 
 I put two fingers on the straw and said it, quietly, in my head. Not you. Not heavy. Not now.
 
@@ -82,7 +82,7 @@ She was holding it with Bearing. I know the Gift when I see it. I had seen it on
 
 "Come out!"
 
-"I cannot move my feet when I am holding it." Her voice cracked in the middle like a plate. "Em. Take the prop. Get under the end. Take the prop!"
+"I can't move my feet when I'm holding it." Her voice cracked in the middle like a plate. "Em. Take the prop. Get under the end. Take the prop!"
 
 I went back in. I want that known too. I went in under the dust with the wind at my back and the arch groaning beyond, and I got my hands on the nearest yellow prop, and I put into it everything I had. It was a quarter. It was a medium dog in thick rock, taken off a thing that weighed as much as a cart, and I felt the cold go up my arm to the shoulder and found it wasn't enough to move a hair. Linnea shook. I shoved the prop upright, and it didn't hold, and I shoved it again, and the slab above her sagged, and the whole hall rang.
 
@@ -106,9 +106,9 @@ Then Fitch arrived.
 
 I never heard him come down the stair. I only know that one moment the shelf was empty, and the next the whole grille was filled with him, on his knees with his arms in to the shoulders, and his voice, which I had never in my life heard raised in anger, going out through the hall like a bell.
 
-"Do not touch the rock! Em! Do not touch it! Hold what you can and keep it up!"
+"Don't touch the rock! Em! Don't touch it! Hold what you can and keep it up!"
 
-I held. I shoved a quarter of myself into the stone, and the slab lifted, perhaps the width of a finger, and trembled. Fitch took Linnea under the arms. He had no Gift in it. A Gift doesn't work on a person. He had only his own two arms, and the strips on his palms, which Linnea herself had wound, and he pulled with the whole of his back, and she came out across the grit with her book beneath her, a hand's width at a time, with the strips going red and the boot scraping and a small voice from the middle of the dust saying, quite clearly, "Do not drop the book."
+I held. I shoved a quarter of myself into the stone, and the slab lifted, perhaps the width of a finger, and trembled. Fitch took Linnea under the arms. He had no Gift in it. A Gift doesn't work on a person. He had only his own two arms, and the strips on his palms, which Linnea herself had wound, and he pulled with the whole of his back, and she came out across the grit with her book beneath her, a hand's width at a time, with the strips going red and the boot scraping and a small voice from the middle of the dust saying, quite clearly, "Don't drop the book."
 
 The slab fell the instant she cleared it. It struck the floor of the hall like a door slammed on a house.
 
@@ -120,11 +120,11 @@ Fitch was on the shelf with Linnea across his knees. He was saying her name, ove
 
 "I know."
 
-"You are the only one who can lift."
+"You're the only one who can lift."
 
 "I can take off a quarter," I said. "Not enough."
 
-He looked at me then. I will keep that look as long as I live. It wasn't anger. It was only a large boy, holding a very small friend, and finding that what he needed was the thing I had said I couldn't do.
+He looked at me then. I'll keep that look as long as I live. It wasn't anger. It was only a large boy, holding a very small friend, and finding that what he needed was the thing I had said I couldn't do.
 
 We carried her up the forty steps. Fitch took her in his arms, because I couldn't have, and at the first turn of the stair, out of the lee of the grille, I laid two fingers on her wrist and said the words. In the open air the cold came down on me like a door. She went light in his arms, light as a coat, and he gasped and nearly dropped her, and then he didn't, and he climbed. The wind pushed at us the whole way. I didn't count the steps. By the twentieth I couldn't feel my boots.
 

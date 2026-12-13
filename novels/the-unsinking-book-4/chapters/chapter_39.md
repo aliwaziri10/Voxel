@@ -12,7 +12,7 @@ On the plate was a bun. It was a small hard brown bun, and it had a currant in t
 
 "Fitch."
 
-"I have not eaten a bite. I looked at it every night. It was the hardest thing that I have ever done, and I have sat on three Wardens." He gave a gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you would take the first bite, so that I know it has been done."
+"I've not eaten a bite. I looked at it every night. It was the hardest thing that I have ever done, and I have sat on three Wardens." He gave a gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you'd take the first bite, so that I know it has been done."
 
 I took the first bite. I nearly lost a tooth. It was, without exception, the best bun that I have ever eaten, and I told him so, and he went red to the roots of his hair, and ate the other half in two swallows with his eyes shut.
 
@@ -30,25 +30,25 @@ I knew it. I had known it all my life. It was a plain round lid of grey wood, sc
 
 I held it. The last line was no longer than my hand. It was a row of little strokes, and little loops, and a long dash, and it was in the same blue chalk. It looked like nothing. It looked like a sum.
 
-"It is not a sum," said Linnea, from behind my shoulder.
+"It's not a sum," said Linnea, from behind my shoulder.
 
 I hadn't heard her come in. She had the ledger under one arm. She bent over the lid with her head on one side, and I saw her lips begin to move.
 
-"No," she said. "It is not. There are no figures. It is a *page.*" She straightened up. "I should like to borrow this, Thale. I should like to borrow it for the rest of the winter."
+"No," she said. "It's not. There are no figures. It's a *page.*" She straightened up. "I should like to borrow this, Thale. I should like to borrow it for the rest of the winter."
 
-"It is yours."
+"It's yours."
 
-"It is not mine. I should only like to read it." She took it as one takes a hot dish, with both hands and a cloth.
+"It's not mine. I should only like to read it." She took it as one takes a hot dish, with both hands and a cloth.
 
 Anselm came last. He stood in the door with his bandaged hands held in front of him, as if they were two loaves that he was afraid of dropping, and his hat under his arm. He didn't say happy birthday. He said, "Hold out your hand."
 
 It was a stone. It lay in the white cloth that bound his palm, flat and grey and river-polished, about the size of a hen's egg cut in half. I knew where it was from before he spoke. It had that cold, bright, scoured look that comes of lying for a long time at the foot of a great drop.
 
-"I went to the north lip," said Anselm. "Where the line went down. There is a little shelf under it where the water runs. I thought that you would be wanting one."
+"I went to the north lip," said Anselm. "Where the line went down. There's a little shelf under it where the water runs. I thought that you'd be wanting one."
 
 "For the fourth."
 
-"For the fourth." His mouth twisted. "You can scratch it yourself. I am not much use with a nail."
+"For the fourth." His mouth twisted. "You can scratch it yourself. I'm not much use with a nail."
 
 I scratched it that night, by the lamp, on the one I wore nearest the clasp, below the three that were already there. I did it with the point of Fitch's nail, which he had lent me with the air of a man lending a sacred relic. It took a long time, because I wished to do it properly. When I had finished I held it in my fist for a while, and it was warm.
 
@@ -64,15 +64,15 @@ The breath of the Well had come right. Sorrel said so. She said it breathed in a
 
 And on the fiftieth day, at the third hour of the morning, I went up the Upper Street to the Hall of the Terraces, with Lowell on one side of me and Linnea on the other, and Dross in front, counting the steps.
 
-"That is two hundred and twelve," said Dross, at the top. "I wish to say that I have missed them."
+"That's two hundred and twelve," said Dross, at the top. "I wish to say that I've missed them."
 
 It was the same anteroom. Same grey walls, same bench, same tall window open on the great grey nothing of the Well. The clerk stood in the middle of it with his bone spool in his hand and his long pale face turned to the ceiling, and when we came in he bowed to me, quite low.
 
-"Master Thale," said the clerk. "I am obliged to say that the ninth space is dry again. I have looked at it every morning. I thought that you would wish to know."
+"Master Thale," said the clerk. "I'm obliged to say that the ninth space is dry again. I've looked at it every morning. I thought that you'd wish to know."
 
 "Thank you."
 
-"I should like to say, if it is permitted, that I am glad it is." He swallowed. "It was a very uncomfortable thing to carry."
+"I should like to say, if it's permitted, that I'm glad it is." He swallowed. "It was a very uncomfortable thing to carry."
 
 The inner door stood wide.
 
@@ -82,11 +82,11 @@ The fourth wall was a window.
 
 It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with a old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
 
-"I had the desk moved," said the Speaker, "the week after your mother went. I have not looked at the city since."
+"I had the desk moved," said the Speaker, "the week after your mother went. I've not looked at the city since."
 
 She stood up from behind it. She was in the same plain dark gown, with the ink on the cuff, and she looked thinner than she had on the floor of the Hall, and a good deal older, and she didn't smile.
 
-"Please sit. All of you. Mr. Lowell, I am obliged. Miss Drummond, you may bring your book, I should be offended if you did not."
+"Please sit. All of you. Mr. Lowell, I'm obliged. Miss Drummond, you may bring your book, I should be offended if you didn't."
 
 We sat. She didn't. She went to the shelves and took down the first of the little grey books, from the far left-hand end of the bottom row, and put it in my hands.
 
@@ -98,7 +98,7 @@ It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that
 
 I looked up.
 
-"I was twenty-eight," said the Speaker. "I did not understand it. I have written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I did not understand, and I tell you that in the whole of them there are not twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. I should like you to. I have never shown them to anyone."
+"I was twenty-eight," said the Speaker. "I didn't understand it. I have written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I didn't understand, and I tell you that in the whole of them there aren't twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. I should like you to. I've never shown them to anyone."
 
 I read it for three hours.
 
@@ -106,11 +106,11 @@ I won't set down all that was in those books. It was a great deal. It was the lo
 
 And the Speaker told me, standing at her window with her back to us all, the rest of it. She told it as Anselm had, flatly, in order, as a woman reads out a will. She didn't leave out the thing that I should have liked to hear her leave out, which was that she had been afraid of me since the day that I was five.
 
-"You have the weight," said the Speaker. "I did not know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I do not mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he is the heaviest child I have ever seen."
+"You have the weight," said the Speaker. "I didn't know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I don't mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he's the heaviest child I have ever seen."
 
 I didn't say anything. I was holding the little grey book, and I couldn't feel my hands.
 
-"On the day before yesterday," said the Speaker, "I made a decision. I shall tell you what it was, because I have promised to tell you everything, and because Henrik has told you already."
+"On the day before yesterday," said the Speaker, "I made a decision. I shall tell you what it was, because I've promised to tell you everything, and because Henrik has told you already."
 
 "You mean to seal it."
 
@@ -118,20 +118,20 @@ I didn't say anything. I was holding the little grey book, and I couldn't feel m
 
 Nobody in the room moved. Linnea's pencil stopped.
 
-"I mean to seal it tomorrow," said the Speaker. "Forty men and three days. I have the order drawn. It would not open again from this side by any Gift that I know of, and I believe that it would not call anyone again, not you, not any of us." She turned from the window and looked at me with her small tired inked face. "I am not sure that it is right. I have never been sure of anything about that place. It took your mother. It very nearly took Brannoch, and it very nearly took you. And you have just stood in front of me and shown me that you are not afraid of it."
+"I mean to seal it tomorrow," said the Speaker. "Forty men and three days. I have the order drawn. It wouldn't open again from this side by any Gift that I know of, and I believe that it wouldn't call anyone again, not you, not any of us." She turned from the window and looked at me with her small tired inked face. "I'm not sure that it's right. I've never been sure of anything about that place. It took your mother. It very nearly took Brannoch, and it very nearly took you. And you've just stood in front of me and shown me that you're not afraid of it."
 
-"It will not take me."
+"It'll not take me."
 
-"That is what I should like to be told." She came and stood in front of me. She wasn't tall. I could see the grey in her parting. "I am asking you to prove it, Master Thale. I am not able to stop you, and I have stopped trying. I only ask that you show me, with your own feet, that the thing under that stone does not want you. If it does, I will seal it, and I will do it over your body if I must, and I will weep. And if it does not, I shall not."
+"That's what I should like to be told." She came and stood in front of me. She wasn't tall. I could see the grey in her parting. "I'm asking you to prove it, Master Thale. I'm not able to stop you, and I've stopped trying. I only ask that you show me, with your own feet, that the thing under that stone doesn't want you. If it does, I'll seal it, and I'll do it over your body if I must, and I'll weep. And if it doesn't, I shall not."
 
-"Then you will hold your hand."
+"Then you'll hold your hand."
 
-"I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It is a thing that I have found I can do."
+"I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It's a thing that I've found I can do."
 
 I stood up. I put the little grey book on the desk, carefully, in the exact place that I had taken it from.
 
-"I will go tonight," I said.
+"I'll go tonight," I said.
 
 "Yes. I thought that you would." She drew a long breath. She looked past me at Lowell, and at Linnea with her ledger, and at the great grey window with the Well behind it. Her mouth did a thing that I shouldn't have expected from it. It wasn't a smile. It was very nearly the opposite.
 
-"In that case," said the Speaker, "I shall come with you. I have been guarding that wall for thirty years, and I have never once gone over it. I should like to see what it is that I have been guarding."
+"In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I should like to see what it is that I have been guarding."

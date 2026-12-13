@@ -6,15 +6,15 @@
 
 She was eleven paces down the lip road with a cask of lamp oil on her right shoulder. Fitch ran backward in front of her with a bun in each fist, which nobody should do beside a drop. It was the sixteenth day of spring and the light had barely come. It lay along the stones in a grey strip. The carts slept with their shafts down and the Rim lay in its beds, so that only the five of us were about, which was why Cindra had chosen the hour. A girl who means to fall down should be allowed to do it in private.
 
-Cindra walked behind with her arms folded, the way she walks behind a mule she is fond of and doesn't trust.
+Cindra walked behind with her arms folded, the way she walks behind a mule she's fond of and doesn't trust.
 
-"Carrying is the easy half," she said. "Any mule can carry. The Rite is standing. You have passed the post, girl. Turn round."
+"Carrying is the easy half," she said. "Any mule can carry. The Rite is standing. You've passed the post, girl. Turn round."
 
 Linnea had passed it. She stopped, hitched the load, and turned with her left foot set a little outward, which I had long since stopped seeing and she never had. She didn't limp. It had taken her the whole winter not to. Twenty paces across the long room at the end of autumn had been a triumph. Standing still, it turned out, was a different country.
 
-The Rite asks for three things, and Cindra had found a stand-in for each. The Stone was the old toll block at the end of the road, a flat-topped lump as high as a woman's waist, where carters had once paid for leave to come up. The Pressure of the Second Terrace can't be had on the Rim for love or coin, so it was lamp oil in a barrel, and she had told us plainly what that was worth. "A load pushes down. Pressure leans on every part of you at once. If you stand under this, you haven't passed. You have only not failed yet, and I shall explain the difference until you are sick of me."
+The Rite asks for three things, and Cindra had found a stand-in for each. The Stone was the old toll block at the end of the road, a flat-topped lump as high as a woman's waist, where carters had once paid for leave to come up. The Pressure of the Second Terrace can't be had on the Rim for love or coin, so it was lamp oil in a barrel, and she had told us plainly what that was worth. "A load pushes down. Pressure leans on every part of you at once. If you stand under this, you haven't passed. You've only not failed yet, and I shall explain the difference until you're sick of me."
 
-The candle was Linnea's own. She had read the page in the Book and poured it in the Winding House kitchen with Fitch stirring the tallow, to the Book's measure, a hand long and a finger thick, with three rings of red thread wound round it. The flame must pass the first ring and the second, and when it reached the third the set time was out. It stood on a post beside the block in a tin lantern with a slit cut for the draft. She had poured six, because she is Linnea.
+The candle was Linnea's own. She had read the page in the Book and poured it in the Winding House kitchen with Fitch stirring the tallow, to the Book's measure, a hand long and a finger thick, with three rings of red thread wound round it. The flame must pass the first ring and the second, and when it reached the third the set time was out. It stood on a post beside the block in a tin lantern with a slit cut for the draft. She had poured six, because she's Linnea.
 
 "Left palm flat on the block," said Cindra. "Load on the right. No wall, no pole, no other hand, from the lighting of the wick to the end of the burn. That's the Book. She read it to me three times and I have it by heart. Pole."
 
@@ -24,9 +24,9 @@ Linnea's pole was a plain ash staff as tall as her shoulder, with an iron cap on
 
 They were in my coat pockets. "Behind your back, where I can see them."
 
-"That is not where hands go."
+"That's not where hands go."
 
-"It is where yours go this morning. If you are going to flinch, flinch where I can watch."
+"It's where yours go this morning. If you're going to flinch, flinch where I can watch."
 
 I put them there. I took hold of my own left wrist with my right hand and stood like a boy being measured for a coat.
 
@@ -34,7 +34,7 @@ Sorrel sat on the shaft of the cart with her face turned up to the grey and her 
 
 "The candle is the measure," said Linnea.
 
-"It is a candle."
+"It's a candle."
 
 Before she began, Linnea looked up toward the gate and along the roofs of the stores. Nobody was there. She looked a second time. Then she laid her left palm on the block, and Fitch took his place at the end of it with his hands behind him, so solemn that Sorrel choked on her bread, and Cindra touched a taper to the wick.
 
@@ -56,11 +56,11 @@ Linnea sat up. She had skinned the heel of her hand. "The first ring," she said.
 
 Cindra had already bent to the lantern. She put her thumb to the wax. The windward face had burned away in a long slant, and the burn had raced down the slant much faster than it would have on a still morning. "The girl is right," said Cindra. "It ran short. You were nowhere near a third."
 
-"I have been measured by a cheat," said Linnea, rather pleased to have caught it. "Fitch. There." She pointed him to the windward side of the post.
+"I've been measured by a cheat," said Linnea, rather pleased to have caught it. "Fitch. There." She pointed him to the windward side of the post.
 
-"I am a Witness."
+"I'm a Witness."
 
-"You are a wall."
+"You're a wall."
 
 He took his stand with his back to the wind and his coat spread wide, and the light in the lantern straightened as if it had been called to attention.
 
@@ -74,9 +74,9 @@ Sorrel took the sugar one and ate it in four bites.
 
 "It was the best one."
 
-"You are meant to save it!"
+"You're meant to save it!"
 
-"If I'm sent away in the middle," said Sorrel, "I have had it." She started on the plain one. "You eat the one you would lose first."
+"If I'm sent away in the middle," said Sorrel, "I've had it." She started on the plain one. "You eat the one you'd lose first."
 
 Fitch opened his mouth and shut it. Then, with ceremony, he put a hand into his coat and brought out a fourth bun, and set it at the end of the row. Sorrel regarded it with deep suspicion and ate it second.
 
@@ -88,13 +88,13 @@ With Fitch for a windbreak it burned as slowly as it ought. It passed the first 
 
 "Her foot is holding on," said Sorrel.
 
-Linnea didn't turn her head. "It is resting."
+Linnea didn't turn her head. "It's resting."
 
 I looked, and there it was. Her left boot had slid back by degrees until its heel hooked behind the stone footing of the block, and the whole of her left side leaned on that small ledge like a man who says he isn't leaning on the door.
 
 "Foot," said Cindra.
 
-"It is not in the Book."
+"It's not in the Book."
 
 "Foot, Linnea."
 
@@ -106,9 +106,9 @@ My hands came out from behind me. I didn't give them leave. The cold had begun i
 
 Fitch did the rest. He raced after it in four long strides and flung himself across it full length, with a crash that shook the stones, and it stopped with its end hanging over the lip. He lay on top of it with his arms round the staves and his face in the road.
 
-"I have it," he said. "Nobody tell her I am lying on her oil."
+"I have it," he said. "Nobody tell her I'm lying on her oil."
 
-"I can see that, Fitch," said Linnea, from the ground. "I can also see that you are still on it. Get up. You are cracking the staves."
+"I can see that, Fitch," said Linnea, from the ground. "I can also see that you're still on it. Get up. You're cracking the staves."
 
 He got up. The staves had held. Sorrel, who hadn't moved from the shaft of the cart, held up two fingers to him and then, after thought, a third, as she had once done for me. He flushed to the ears and looked as though he might weep.
 
@@ -120,17 +120,17 @@ Cindra came and stood beside me while the oil was rolled back from the edge. She
 
 I had a great many stories of my father, all of them Cindra's, and I hadn't been given this one before. "Did it work?"
 
-"No. It kept him from making it worse. That is worth a good deal."
+"No. It kept him from making it worse. That's worth a good deal."
 
 I had been told the rule often enough: no hand, no wall, no pole. I hadn't understood that it was meant for me. Everywhere else in the Well, what I do with my hands is called help. At a Stone it would be called a failure, and the failure would be hers.
 
-Cindra went and crouched in front of Linnea at the tail of the cart, which put her face level with Linnea's chin. "Listen to me, girl. The Gift is fine. I have been watching your face and not the oil, and you have Gift to spare, like a miser. The trouble is the leg."
+Cindra went and crouched in front of Linnea at the tail of the cart, which put her face level with Linnea's chin. "Listen to me, girl. The Gift is fine. I've been watching your face and not the oil, and you have Gift to spare, like a miser. The trouble is the leg."
 
-"I am aware of the leg."
+"I'm aware of the leg."
 
 "I know you are. And you hooked your boot."
 
-"The Book does not say foot."
+"The Book doesn't say foot."
 
 "The Book says hand, wall and pole," said Cindra. "It doesn't say foot. That's a hole, and I wouldn't stand you in it. The man at your shoulder will read what is written, and then he will read what isn't." She touched the bad knee quickly, as one touches a horse, and took her fingers away. "Ferrow will read every inch of you."
 
@@ -148,7 +148,7 @@ I don't think she knew it had begun. The leg stopped being a leg. She toppled ba
 
 The candle didn't care. It burned on toward the third thread without her, and Sorrel watched it all the way and said nothing, which for Sorrel was a kindness.
 
-Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the grey lid of the sky. Her eyes were dry and furious, the way they are at a column that won't add.
+Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the grey lid of the sky. Her eyes were dry and furious, the way they're at a column that won't add.
 
 "I held the Gift the whole time," she said. "I want that in the ledger."
 
@@ -158,4 +158,4 @@ Linnea lay flat on her back on the stones with her skinned hand on her chest, lo
 
 "Yes."
 
-"If I do not pass," said Linnea, to the sky, "I am going to carry the pole down the Well and drop it."
+"If I don't pass," said Linnea, to the sky, "I'm going to carry the pole down the Well and drop it."

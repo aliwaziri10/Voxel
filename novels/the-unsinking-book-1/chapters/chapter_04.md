@@ -8,7 +8,7 @@ The wind took my cap at once. I watched it tumble back down toward Highmarch, an
 
 Behind me the town was lighting its lamps, one street at a time. Ahead the path climbed the ridge in long tilted steps of grey rock, and the rain had begun, in big cold drops that came sideways and hit like thrown gravel.
 
-I had told Cindra I would be back for supper. I had meant it when I said it. That's the trouble with saying things at the moment you turn your back on them.
+I had told Cindra I'd be back for supper. I had meant it when I said it. That's the trouble with saying things at the moment you turn your back on them.
 
 Everyone in Highmarch knew which path my mother had climbed the night she left. Nobody had ever said it to me in plain words. I had worked it out when I was eight, from the way grown-up voices changed whenever the Crown came up, and in all the years since I had never once set foot on it. I had been to the rail above the Well a hundred times. The rail only led down. This led up, and I hadn't wanted to find out what a woman might be looking for on a ridge in the dark, in a storm, with a pack and a measuring cord.
 
@@ -46,7 +46,7 @@ It came out of the dark at the bend, waist high, with its ring on top. I hit it 
 
 My legs went out behind me and streamed in the wind like washing on a line. In the next flash I saw my own boots, pointing at the sky.
 
-I would like to say I made a brave remark to the storm. What I said, twice, to an iron post, was "Please."
+I'd like to say I made a brave remark to the storm. What I said, twice, to an iron post, was "Please."
 
 Get under it, I told myself, as I had told Fitch that very morning. Let it come to you. But my legs weren't available. The iron was freezing and wet and smelled of rust, and the ring dug into my chin. The wind got a hand under each of my boots and pulled. My arm had held a sack of sand in the Proving Court until it quit, and it had very little left. I gave it all of that. I held on. I don't know how long.
 
@@ -58,7 +58,7 @@ I lay there with the rain coming sideways into my ear. My hands wouldn't open. I
 
 Here is what I thought, once I could think, and I'm not proud of it. I didn't think about the drop, or what the wind might have done with me. I thought: nobody saw. And right behind it, quick and clear: I wish one pair of eyes had been here.
 
-Without them it was a thing my body had done to me in the dark, and by morning I would have argued myself out of it. I knew how that went. At the Stone, nothing had happened, and every person in the gallery had watched it. Here a great deal had happened, and I was the only one who knew.
+Without them it was a thing my body had done to me in the dark, and by morning I'd have argued myself out of it. I knew how that went. At the Stone, nothing had happened, and every person in the gallery had watched it. Here a great deal had happened, and I was the only one who knew.
 
 A light came around the bend below me.
 
@@ -74,7 +74,7 @@ He stopped beside me. Past us the ground went on up to the flat, where the first
 
 "Over."
 
-"Then you saw it." He looked at the post, and at my arms still wrapped around it, and at my boots, which lay where they had dropped. "You are hugging a post."
+"Then you saw it." He looked at the post, and at my arms still wrapped around it, and at my boots, which lay where they had dropped. "You're hugging a post."
 
 "It started it."
 
@@ -90,29 +90,29 @@ He dug in his coat with his free hand and held out my cap, wet through, with a l
 
 "Thank you."
 
-"Do not thank me. I only picked it up so I would not step on it."
+"Don't thank me. I only picked it up so I wouldn't step on it."
 
 "What are you doing up here?" I asked.
 
-"Shutting the path. Every storm the job falls to one man, and it is always me. This time I find the chain has been stepped over." He lifted the lantern toward the left, where the path had stopped, and the light went down the rock and didn't find a bottom. "A few steps that way and there is nothing under you for a long time. I have not yet had to go and fetch a boy off it. I would like to keep it so."
+"Shutting the path. Every storm the job falls to one man, and it's always me. This time I find the chain has been stepped over." He lifted the lantern toward the left, where the path had stopped, and the light went down the rock and didn't find a bottom. "A few steps that way and there's nothing under you for a long time. I've not yet had to go and fetch a boy off it. I'd like to keep it so."
 
 "I slipped," I said. "It was the wet. The wind caught my coat."
 
 It came out all in one piece, so there would be nowhere to get a grip on it, the same way I say things about my father. Anselm let it stand for a moment. The rain ran off his head.
 
-"I have swept up after a great many slips," he said. "That was not one."
+"I have swept up after a great many slips," he said. "That wasn't one."
 
 I had asked for one pair of eyes. Here they were, and I found I wasn't ready for them. I looked past his shoulder, up the slope, at the pillars where they stood leaning in the dark, and I heard my own voice go small.
 
 "I only wanted to look at them."
 
-"They will be there in the morning. They have had a lot of practice at it." He didn't turn his head. "Not tonight."
+"They'll be there in the morning. They've had a lot of practice at it." He didn't turn his head. "Not tonight."
 
 "My mother," I said, and stopped. I hadn't decided to say it. It had climbed out on its own, the way it had in the cage, and this time I couldn't get it by the scruff.
 
 Anselm's face didn't move. That was how I knew it had landed. The lantern light stayed exactly where it was, on my boots, and his hand around the handle went white at the knuckle and then, slowly, went back to its own color.
 
-"Your mother," he said, "is not the subject."
+"Your mother," he said, "isn't the subject."
 
 "Then what is?"
 

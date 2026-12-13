@@ -4,15 +4,15 @@
 
 Nobody looked up. That was the rule, or as good as one. When the Rite of Descent is running, with ten candidates laying their hands on the Loam Stone and the Pressure coming down on all of them together, you don't look up, you don't cough, and you certainly don't listen to a child sitting on the cage gantry with her legs hanging over.
 
-I looked up. I have always had trouble with rules of that sort.
+I looked up. I've always had trouble with rules of that sort.
 
 She was small and thin, and she wore a coat that had been cut down from a hauler's sack, with the stamp of the sack still across her back. She had both fists on the iron and her face pushed between them. Her hair stood out sideways. She wasn't looking at the court at all. She was looking out over the drop, where there was nothing to see but the grey lid of the sky and the same grey going down forever underneath it.
 
-"Em," said Linnea, without moving her mouth. "Eyes front. You are the Auditor."
+"Em," said Linnea, without moving her mouth. "Eyes front. You're the Auditor."
 
-"There is a girl."
+"There's a girl."
 
-"There is always a girl. There is also a roll, and it is under your elbow, and you are creasing it."
+"There's always a girl. There's also a roll, and it's under your elbow, and you're creasing it."
 
 I took my elbow off the roll.
 
@@ -24,7 +24,7 @@ I had found that out at breakfast. I hadn't enjoyed my breakfast afterwards.
 
 A year before, I had stood at that Stone for the third time while the whole gallery waited to see me fail, and I had obliged them. Now there was a Thale at the bottom of the page again, and this time it could unmake ten people with a blot. I had practiced my signature on the back of a bean sack until Cindra took the pen away.
 
-"Hail!" the girl shouted again. "Are you deaf? You are all deaf!"
+"Hail!" the girl shouted again. "Are you deaf? You're all deaf!"
 
 A cage hand in a leather apron walked to the foot of the gantry, flapped his cap at her as one does at a cat, and walked back.
 
@@ -32,7 +32,7 @@ At the front of the gallery, in the only chair with arms, Henrik Ferrow turned a
 
 Ferrow could.
 
-"Candidates," said Idris Lowell. He stood by the Stone with the glass of sand, thin and patient. "Left hands flat. Sacks at the full length of the arm. You will hear the Witness and nobody else."
+"Candidates," said Idris Lowell. He stood by the Stone with the glass of sand, thin and patient. "Left hands flat. Sacks at the full length of the arm. You'll hear the Witness and nobody else."
 
 Nobody else. He didn't glance toward the gantry as he said it, but his mouth went a little tight at the corner.
 
@@ -68,9 +68,9 @@ She looked at the washing. Then she looked at me, and I watched her decide how s
 
 Linnea listened. The girl had stopped yelling at the court. She had pulled her coat up over her head, there on the gantry, and she was counting under it in a flat quick voice, and she was counting down.
 
-"No," said Linnea slowly. "People who are playing do not hide."
+"No," said Linnea slowly. "People who are playing don't hide."
 
-The glass was about a third run. If the candidates stayed as they were, they would be standing in a bare ring in the middle of an open court with one hand glued to a rock. If any one of them lifted that hand, they had failed, for a year, and I would have to sign to it.
+The glass was about a third run. If the candidates stayed as they were, they would be standing in a bare ring in the middle of an open court with one hand glued to a rock. If any one of them lifted that hand, they had failed, for a year, and I'd have to sign to it.
 
 I had my mouth open to shout, and I shut it again. I couldn't stop a Rite. I had read the whole of my duties and there weren't many of them. An auditor looked, and an auditor signed. If I stood up and bawled about hail, the candidates would hear a voice that wasn't the Witness, and the best of them would ignore me, which was what Lowell had just told them to do. The worst of them would flinch, lift, and lose.
 
@@ -86,9 +86,9 @@ I got up. The legs of my chair scraped, and eight or nine mothers turned to glar
 
 Fitch watched me come and kept his face very solemn, because he was an official.
 
-"I cannot talk to you," he said out of the side of it. "I am witnessing."
+"I can't talk to you," he said out of the side of it. "I'm witnessing."
 
-"You can listen. There is hail coming."
+"You can listen. There's hail coming."
 
 "Is there? Who says?"
 
@@ -98,17 +98,17 @@ I pointed. The girl's feet stuck out from under the sack coat.
 
 "Her, and the washing."
 
-"Em." His voice sank. "I have been a Witness for a third of a glass. It is my first one. If I stop it and nothing falls out of the sky, I shall be the Delver who ruined the Rite because the laundry looked at him strangely. They will take my seal. They might take my boot allowance."
+"Em." His voice sank. "I've been a Witness for a third of a glass. It's my first one. If I stop it and nothing falls out of the sky, I shall be the Delver who ruined the Rite because the laundry looked at him strangely. They'll take my seal. They might take my boot allowance."
 
 "They might."
 
-"You are meant to tell me they will not."
+"You're meant to tell me they'll not."
 
-"I cannot. I do not know that she is right. I think she is." I made myself say the rest. "If she is wrong, I will write under the roll that I told you to do it."
+"I can't. I don't know that she's right. I think she is." I made myself say the rest. "If she's wrong, I'll write under the roll that I told you to do it."
 
 He looked at me for a long moment. He had known me since we were small, and he had seen me be wrong about a great many things, including the depth of a duck pond and the temper of a baker's dog. He was entitled to bring any of them up. His eyes went to the ring, to the ten bent backs and the boy with the ears, and then to the sky, and he didn't like what he found there.
 
-"Do not write that," he said. "If it is my word, it is my word."
+"Don't write that," he said. "If it's my word, it's my word."
 
 He drew in a breath. It went on and on. I had heard Fitch shout across a long room, across a yard, and once across the whole of a bathhouse in search of soap, and none of it had been practice enough.
 
@@ -132,7 +132,7 @@ Lowell looked at the sky. Nothing whatever was coming out of it.
 
 A man in the gallery laughed. It spread, as a laugh will when people have been holding their breath for their children, and there was an ugly edge to it. Wat's mother was on her feet, saying that her boy had held, he had been holding, anyone could see it. Fitch's ears turned scarlet. He didn't take back a word. He stood with his hands behind him again and his chin up and let them laugh at him, and I had never liked him more or felt worse.
 
-"Under the gantry!" That was Linnea. She was up, with the ledger under one arm and the pole in the other hand, and she was herding. "You heard the Witness. Under. No, not there, there is nothing over you there. Are you thirteen or are you sheep?"
+"Under the gantry!" That was Linnea. She was up, with the ledger under one arm and the pole in the other hand, and she was herding. "You heard the Witness. Under. No, not there, there's nothing over you there. Are you thirteen or are you sheep?"
 
 The iron floor of the cage gantry ran out from the wall of the shaft and covered a strip of paving about as wide as a cart is long. It was the only roof in the court. The candidates went to it in a straggle, rubbing their arms. I took three by the shoulders and pointed them. The girl overhead lay flat on the iron, and I could see her eye between two bars, fixed on me.
 

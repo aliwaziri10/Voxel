@@ -2,31 +2,31 @@
 
 Dross's count turned round.
 
-"That is nine," said Dross, very high and very small, and then, in a different voice, "That is eight."
+"That's nine," said Dross, very high and very small, and then, in a different voice, "That's eight."
 
-I stopped with one boot on the first step of the third flight. Sorrel stopped behind me a breath later and said, "He is going down."
+I stopped with one boot on the first step of the third flight. Sorrel stopped behind me a breath later and said, "He's going down."
 
-"They are all going down." I could hear it now, the way one hears a table dragged across the room above. Boots, and the dry tap of a pole, and Fitch's heavy tread with a hitch in it. "That is seven. That is six." The count came down the wall toward us a step at a time, like a man backing out of a cold bath. Then Linnea's voice, thin and precise, came down the pipe with every edge still on it.
+"They're all going down." I could hear it now, the way one hears a table dragged across the room above. Boots, and the dry tap of a pole, and Fitch's heavy tread with a hitch in it. "That's seven. That's six." The count came down the wall toward us a step at a time, like a man backing out of a cold bath. Then Linnea's voice, thin and precise, came down the pipe with every edge still on it.
 
-"Back to the fourth landing, all of you. Warden Brindle, a large one. I will say why when I have sat down."
+"Back to the fourth landing, all of you. Warden Brindle, a large one. I'll say why when I have sat down."
 
-"That is irregular," said Dross.
+"That's irregular," said Dross.
 
 "So is a landing on one leg."
 
-"We have been standing on it."
+"We've been standing on it."
 
-"Yes," said Linnea. "That is what concerns me."
+"Yes," said Linnea. "That's what concerns me."
 
 "I should like it known," said Fitch, "that I'm standing on it unhappily."
 
-"It is known, Fitch. Please be unhappy a little further to the left."
+"It's known, Fitch. Please be unhappy a little further to the left."
 
 I didn't need the reason. A man who cuts a step has already cut what the step stands on. Linnea had known that the Master's page named the fourth landing, and she had put a Warden against it in the dust. What she hadn't known was that he had begun, and she had walked ten steps up the real Stair before the sum caught up with her.
 
-"Large," she called, farther off now. "Landing four. That is three. Warden Brindle, you have eight."
+"Large," she called, farther off now. "Landing four. That's three. Warden Brindle, you have eight."
 
-"Eleven less three," said Dross. "That is eight."
+"Eleven less three," said Dross. "That's eight."
 
 "Thank you, Warden. I have it written."
 
@@ -36,7 +36,7 @@ The hum was with me again. I had heard it under the first pillar in the Crown, a
 
 I thought of Linnea's left knee going sideways on a ridge in Clay town.
 
-It worked at once. It worked far too well. The cold came up my arms like water up a wick, and the hum swelled behind my teeth, low and even, under the stone and under the Stair and a little under me. I have never been so ashamed of a thought that did exactly what I asked of it.
+It worked at once. It worked far too well. The cold came up my arms like water up a wick, and the hum swelled behind my teeth, low and even, under the stone and under the Stair and a little under me. I've never been so ashamed of a thought that did exactly what I asked of it.
 
 "Your coat is cold," said Sorrel.
 
@@ -44,7 +44,7 @@ I looked down. The buttons had a fur of white on them, like the rim of a pail on
 
 "How long?" I said.
 
-"Flat. I told you. The Well is asleep with its mouth open." She tilted her head up the wall. "They are at the landing. I can see Brindle's apple."
+"Flat. I told you. The Well is asleep with its mouth open." She tilted her head up the wall. "They're at the landing. I can see Brindle's apple."
 
 We came up onto the third landing, and I stopped, because from there I could see all of it.
 
@@ -62,29 +62,29 @@ I stood on the third landing with my hand in my coat on the bone. The third cut 
 
 "I have to tell her," I said.
 
-"You can't get your mouth near her ear," said Sorrel. "You would take the Gift out of her hand."
+"You can't get your mouth near her ear," said Sorrel. "You'd take the Gift out of her hand."
 
-"I know. I will go up part of the way, far enough to speak low and not so far that it can be heard past her. Count for me."
+"I know. I'll go up part of the way, far enough to speak low and not so far that it can be heard past her. Count for me."
 
 She did. She didn't want to; I could tell by the way she did it, in the bored flat voice she saves for the worst of news. "One. Two. Three." The cold followed me up the flight like a dog. "Eighteen. Nineteen." At the twentieth step she planted her boots and hauled on the belt and I stopped, with my breath smoking, ten steps below the lip of the landing and twenty above where I had begun.
 
 Linnea had heard us. She turned her head on the stone, with her cheek against the edge, and looked down the flight, and her face was the color of paper.
 
-"Em," she said, quite low. "That is as far as you go."
+"Em," she said, quite low. "That's as far as you go."
 
 "I have something I must tell you."
 
-"I am certain that you have. Tell me from there."
+"I'm certain that you have. Tell me from there."
 
-"I cannot. It is not for the pipe."
+"I can't. It's not for the pipe."
 
-She looked at me for the length of a breath. "Then tell me when the strap is finished. I have five draws and a very long crack, and I would take it as a kindness if you would stand exactly where you are, think about oats, and not move."
+She looked at me for the length of a breath. "Then tell me when the strap is finished. I have five draws and a very long crack, and I'd take it as a kindness if you would stand exactly where you are, think about oats, and not move."
 
 "Oats," I said.
 
-"Or turnips. I am not fussy." The corner of her mouth moved. "Brindle, you have the landing. Dross, I want that slab where I can see it."
+"Or turnips. I'm not fussy." The corner of her mouth moved. "Brindle, you have the landing. Dross, I want that slab where I can see it."
 
-It might have gone on being possible. I have thought about that since. I have thought that if she had stayed flat on her stomach with her arm out and her chin on the stone I might have stood there until the sun went round. But she needed another hand's breadth of iron under the lip, and she couldn't reach it from above. She did what Linnea does when a thing won't come to her: she leaned out and went to it. She pushed herself farther over the edge, with her whole shoulder over the Well and Fitch's fists straining on her belt and her left knee in its brace dragging on the stone.
+It might have gone on being possible. I've thought about that since. I've thought that if she had stayed flat on her stomach with her arm out and her chin on the stone I might have stood there until the sun went round. But she needed another hand's breadth of iron under the lip, and she couldn't reach it from above. She did what Linnea does when a thing won't come to her: she leaned out and went to it. She pushed herself farther over the edge, with her whole shoulder over the Well and Fitch's fists straining on her belt and her left knee in its brace dragging on the stone.
 
 I didn't decide to move. I was on the twentieth step, and then I was on the twenty-third, and I had no memory of the three between.
 
@@ -116,20 +116,20 @@ It cost me her. For the first time since the foot of the Stair I couldn't see wh
 
 "Out of range," said Sorrel, quite gently. "Ten paces and one. I counted."
 
-I leaned my forehead against the cold wall. Above, a long way up, I heard Dross's voice, shaky and exact. "Warden Brindle. Can you hear me? Say that you can hear me." There was a pause. "He nods." Then, "That is irregular." Then, from Linnea, flat and very quiet, "It is a landing, Warden. Do it again. Small. Hold it, please."
+I leaned my forehead against the cold wall. Above, a long way up, I heard Dross's voice, shaky and exact. "Warden Brindle. Can you hear me? Say that you can hear me." There was a pause. "He nods." Then, "That's irregular." Then, from Linnea, flat and very quiet, "It's a landing, Warden. Do it again. Small. Hold it, please."
 
-"Small," said Dross. "That is one. That is seven. I am only saying it."
+"Small," said Dross. "That's one. That's seven. I'm only saying it."
 
 "I know what you are doing. Thank you."
 
 I don't know how long we waited. I know that Sorrel counted breaths and kept the number to herself, and that the wind didn't turn. I know that somewhere above me Fitch spoke in a low voice and Linnea answered, and that he spoke again, and she laughed once, a short, cracked laugh. I know that I stood with my face against the stone and the cold running out of my fingers a little at a time.
 
-"I have done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I have finished the strap. It is the ugliest thing I have ever made, and I once made a pig."
+"I've done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I've finished the strap. It's the ugliest thing I have ever made, and I once made a pig."
 
-"It is sound," said Dross, after a moment, in a strangled voice. "It is exceedingly ugly, and it is sound."
+"It's sound," said Dross, after a moment, in a strangled voice. "It's exceedingly ugly, and it's sound."
 
 "I'm not offended," said Fitch. "I should like it known."
 
 Then there was a long silence. And at the end of it Linnea's voice came down the pipe, level and clear and without any edge on it at all. She spoke to me alone, though nobody on the Stair could have missed it.
 
-"Em. The fourth landing is standing on one leg. I would like you to stop being afraid. I know you cannot." A breath. "Please try."
+"Em. The fourth landing is standing on one leg. I'd like you to stop being afraid. I know you can't." A breath. "Please try."

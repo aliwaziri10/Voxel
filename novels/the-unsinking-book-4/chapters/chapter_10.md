@@ -2,7 +2,7 @@
 
 Cindra said no for the fifth time at the top of the coal cellar stair.
 
-"I will not go," she said. "A hundred and three people are under this roof because of a paper, and I will not be the woman who walked out and left them holding it."
+"I'll not go," she said. "A hundred and three people are under this roof because of a paper, and I'll not be the woman who walked out and left them holding it."
 
 It was the dead middle of the night, and the wash house smelled of soap and cold ashes. Lucan had come back with us in the carriage, to return the House's scarf in person, which he hadn't done, and Dross had counted him in at the gate with a voice of deep resignation. Now the five of us stood round the coal hatch in the dark, Lucan with a shuttered lantern, Sorrel with her boots in her hand, Linnea with her pole, and Cindra with a basket of apples on her arm, saying no. Fitch had taken the kettle watch. He had said that somebody must stir, and I think he couldn't bear to be present.
 
@@ -10,7 +10,7 @@ It was the dead middle of the night, and the wash house smelled of soap and cold
 
 It was the young Warden. He had followed us from the kitchen with a knife in one hand and a half-peeled onion in the other, and he stood in the doorway red to the ears, looking at the floor.
 
-"I am to take you to the Office at dawn," he said. "For protection. I asked what comes after protection. I was told that it is not my concern." He swallowed. "It is my concern. I have peeled a great many onions at your elbow." Then he turned his back on all of us, and faced the yard, and began, in a loud voice, to peel the onion. "I shall be here. Counting. I have not yet reached the end."
+"I'm to take you to the Office at dawn," he said. "For protection. I asked what comes after protection. I was told that it's not my concern." He swallowed. "It's my concern. I've peeled a great many onions at your elbow." Then he turned his back on all of us, and faced the yard, and began, in a loud voice, to peel the onion. "I shall be here. Counting. I've not yet reached the end."
 
 Cindra looked at his back for a long time.
 
@@ -20,7 +20,7 @@ Anselm came out of the dark with the broom over his shoulder. He hadn't said a w
 
 "Thirty years," said Anselm. His voice was a rasp, like a hinge long unused. "I carried it for a night like this one."
 
-Cindra looked at the key, and at him, and I saw her whole face give way and put itself together again. "Anselm Brannoch," she said. "You are a very silent fool."
+Cindra looked at the key, and at him, and I saw her whole face give way and put itself together again. "Anselm Brannoch," she said. "You're a very silent fool."
 
 "Yes."
 
@@ -28,17 +28,17 @@ Cindra looked at the key, and at him, and I saw her whole face give way and put 
 
 The coal cellar had a floor of black stone slabs, and under the third of them, when Lucan had scraped the dust away with the side of his boot, was a keyhole as wide as a thumb. Anselm's key went in with a sound like a breath. The slab lifted on a stair of cold wet stone going down into the dark. A smell came up out of it, of rain on ancient mortar, and old iron, and a long-shut dark that hasn't seen the sun since before the House was built.
 
-"The dark count at the lower gate," said Sorrel, flatly, at my elbow. "I counted it from the roof. It begins in forty. It lasts as long as it takes to say the price of barley eighty times." She put on her boots. "I can't count underground. I can hear nothing down there. You will have to feel it."
+"The dark count at the lower gate," said Sorrel, flatly, at my elbow. "I counted it from the roof. It begins in forty. It lasts as long as it takes to say the price of barley eighty times." She put on her boots. "I can't count underground. I can hear nothing down there. You'll have to feel it."
 
 "I can feel it," I said.
 
 Linnea put her hand on my arm. She didn't say anything. She only held it there for one breath, her fingers hard through my sleeve, and then she took the ledger from under her coat and held it out to Lucan, as if she were handing over a sword.
 
-"Record it," she said. "If I am not there to. Every door. Every count."
+"Record it," she said. "If I'm not there to. Every door. Every count."
 
 "I will," said Lucan.
 
-"Do not put adjectives in it."
+"Don't put adjectives in it."
 
 We went down. Cindra first, with the basket, then Sorrel, then Lucan with the lantern, and I came last with Cindra's rope round my waist and the cold sitting in my stomach, where I keep it, and my boots dragging at every step as though the stair didn't want me to arrive.
 
@@ -54,7 +54,7 @@ They came down out of the vault like teeth. Three of them, three great slabs of 
 
 "Walls have feet," said Lucan. "I didn't know they went this deep."
 
-"They are alive," I said. I could feel them already, through the soles of my boots. A low steady hum, like a hive. "A Slate seal knows what crosses it. If we crawl under that, the Warden above us will feel it as plainly as a hand on his sleeve."
+"They're alive," I said. I could feel them already, through the soles of my boots. A low steady hum, like a hive. "A Slate seal knows what crosses it. If we crawl under that, the Warden above us will feel it as plainly as a hand on his sleeve."
 
 "Then do what you do," said Cindra.
 
@@ -84,7 +84,7 @@ Sorrel went like an eel. Lucan went after her, with his lantern scraping. I got 
 
 She stopped. The rock had settled onto her shoulders like a yoke. I saw her whole body take it. I saw her arms shake and her knees go down and her face go grey, and the slab, which ought to have driven her flat, stopped.
 
-"I can carry a cage," said Cindra, through her teeth. "I have carried forty. Get your hands out of my road."
+"I can carry a cage," said Cindra, through her teeth. "I've carried forty. Get your hands out of my road."
 
 "Lucan!" I cried.
 
@@ -96,7 +96,7 @@ She slid. She came out from under the seal on her belly with the basket still on
 
 The far door stood at the end of the Under Street, a hundred paces on. It was low and black and bound with iron, with a small round hole in its middle the size of a thumb. Lucan went down on one knee in front of it with his own key in his hand. It was a little bright thing, silver and new, and it looked absurd beside Anselm's.
 
-"It will turn," he said. "But there is a Standing on the other side. My father had it set when the order was signed. Look."
+"It'll turn," he said. "But there's a Standing on the other side. My father had it set when the order was signed. Look."
 
 I laid my hand on the iron. One hold, as at the postern. One tired man, thin as a thread, with his palm pressed to the outside of the door. The dark count was passing. I could feel him begin to come back.
 
@@ -118,29 +118,29 @@ Cindra went out onto the ledge with the basket on her arm. She walked up to him 
 
 Brindle looked at the apple. He looked at the wall, for a long moment, and then at the apple again. He took it. He put it in his pocket, beside the other, and bit into the one he already had.
 
-"Very interesting wall," he said, to the wall. "I shall be looking at it for a good while yet. It is a very long wall. I could not say what goes past it."
+"Very interesting wall," he said, to the wall. "I shall be looking at it for a good while yet. It's a very long wall. I couldn't say what goes past it."
 
 "Thank you," said Cindra.
 
-"I have not seen anyone," said Brindle. "I should like that on record. Somebody keeps a record."
+"I've not seen anyone," said Brindle. "I should like that on record. Somebody keeps a record."
 
 She turned. I couldn't see her face, but I saw her put her hand to her pocket, where a brass tag lay against her hip. Then she held out both arms, and I walked into them, and she held me with her chin on the top of my head and her whole broad weight against me, and she smelled of onions and soap and old iron.
 
-"Eat," she said. "Do not float. Do not do anything clever."
+"Eat," she said. "Don't float. Don't do anything clever."
 
 "I love you," I said. I had never said it. I didn't know how it was done.
 
-"I know, you great fool." She let me go. "It is why I am walking up a goat path in the dark with a basket of apples."
+"I know, you great fool." She let me go. "It's why I'm walking up a goat path in the dark with a basket of apples."
 
 She went. She didn't look back. Haulers don't. I watched her figure grow small on the path, and thin, and vanish into the wind and the black, toward the old goatherd's hut at the foot of the Crown where I supposed that nobody had slept for thirty years, and I stood there until Sorrel took my sleeve.
 
 Lucan was still on his knees by the door. He had put the little silver key back in his pocket, and I saw him look at the sagging hinge, and the bent prop, and the long dark street behind us, and understand that none of it could be put back.
 
-"I cannot go home," he said. "My father will have heard the door."
+"I can't go home," he said. "My father will have heard the door."
 
 "No."
 
-"I have never been anywhere without a house." He got up, slowly. He looked at the ledge, and the ravine, and the gate with its lantern, and at the scarf round his neck, green and uneven at one end. "I find it is rather large."
+"I've never been anywhere without a house." He got up, slowly. He looked at the ledge, and the ravine, and the gate with its lantern, and at the scarf round his neck, green and uneven at one end. "I find it's rather large."
 
 I put my hand on his shoulder. It was the first time I had ever touched him on purpose.
 

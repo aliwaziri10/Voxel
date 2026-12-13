@@ -4,25 +4,25 @@ The first cart to reach the stile was pushed by Fitch, which is why it arrived a
 
 It came up the goat path with all the loose stone on the hill rattling out from under its wheels. Lucan hauled on the shafts in front with his green scarf wound three times round his neck and his teeth set. Linnea rode on top of the load with her pole across her knees like a lance. She had a sack of barley for a seat and her hands were bandaged to the wrist, and she looked like a small, very angry general who had been put on a cart by mutiny.
 
-"That is one cart," said Dross, coming up behind. He had been counting it all the way from the wall. "That is three sacks, one bundle of wood, six blankets, one kettle. I did not enter the kettle. I want it known that I did not decide against it."
+"That's one cart," said Dross, coming up behind. He had been counting it all the way from the wall. "That's three sacks, one bundle of wood, six blankets, one kettle. I didn't enter the kettle. I want it known that I didn't decide against it."
 
 "Cindra asked for the kettle," said Fitch, and held it up over his head like a prize.
 
 "Is that the kettle?" said my aunt, from her door.
 
-"It is the kettle."
+"It's the kettle."
 
 "Then take it off the cart before he drops it."
 
-Dross stopped at the stile. He hadn't been told to, but he stopped, as people do before a wall they have been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He didn't look at it for long. He looked at it the way you look at a dog that hasn't yet decided whether you are a guest.
+Dross stopped at the stile. He hadn't been told to, but he stopped, as people do before a wall they have been warned about, and stood with his toes a hand's width from the bottom stone and his eyes on the plate. He didn't look at it for long. He looked at it the way you look at a dog that hasn't yet decided whether you're a guest.
 
-"I am to go no farther," he said. "The Examiner was most clear. The Wardens will keep the foot of the path, and you are not to be alarmed by their lanterns." He unslung a heavy bundle from his shoulder and held it out at arm's length, over the wall. "Your belt, Master Thale. I counted the stones on the way up. There are five. I counted them a second time, and a third, in case the second had been wrong."
+"I'm to go no farther," he said. "The Examiner was most clear. The Wardens will keep the foot of the path, and you're not to be alarmed by their lanterns." He unslung a heavy bundle from his shoulder and held it out at arm's length, over the wall. "Your belt, Master Thale. I counted the stones on the way up. There are five. I counted them a second time, and a third, in case the second had been wrong."
 
 "There were five."
 
 "There were five," said Dross, with deep relief, and for a moment we both stood there, he on one side of a dry wall and I on the other, holding the two ends of a belt.
 
-I put it on. It's a strange thing to say, but I hadn't known I would miss it. On the plate nothing in me wanted to rise, for the rock had drunk that out of me the moment I came over the stile. But I had spent most of a year learning to wear that weight, and with the belt buckled round my hips I felt for the first time since the Valcourt garden that all of me was in the same place.
+I put it on. It's a strange thing to say, but I hadn't known I'd miss it. On the plate nothing in me wanted to rise, for the rock had drunk that out of me the moment I came over the stile. But I had spent most of a year learning to wear that weight, and with the belt buckled round my hips I felt for the first time since the Valcourt garden that all of me was in the same place.
 
 "It's still warm," said Fitch, watching me. "The pebble. I can see it through the leather."
 
@@ -48,7 +48,7 @@ Nobody said a word. Lucan had put down the shafts. Fitch stood with a sack of ba
 
 It was Cindra who spoke. She had been propped on her door against the nearest pillar with three blankets round her and a face the color of tallow, and she lifted her voice in the same tone in which she had once told a cage master where to put his license.
 
-"Anselm Brannoch," she said. "I have lain on this door for the whole of a day with a broken leg and the fever coming. I will not lie here all night watching you stand on that path like a post. Thirty years is a long time to stand outside a gate. Come in before the soup is cold."
+"Anselm Brannoch," she said. "I have lain on this door for the whole of a day with a broken leg and the fever coming. I'll not lie here all night watching you stand on that path like a post. Thirty years is a long time to stand outside a gate. Come in before the soup is cold."
 
 He looked at her. His whole old face worked, and then it went still. He took a long breath. He put his left foot on the first stone, and his right foot on the second, and stepped over the wall.
 
@@ -66,7 +66,7 @@ We made our camp inside the ring, in the lee of the nearest pillar, where Ferrow
 
 We built a lean-to out of the cart and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he couldn't bear it.
 
-"One moment," said Fitch. "I have been meaning to do this for a week."
+"One moment," said Fitch. "I've been meaning to do this for a week."
 
 He laid his palm flat on the lid. It's the easiest thing in the world for a Clay hand. A dent in a tin lid isn't a matter of strength. It's a matter of asking.
 
@@ -80,11 +80,11 @@ He frowned. He put out his tongue between his teeth, and pressed, and breathed, 
 
 He did it again. Lucan tried it on the iron tire of the cart wheel, which a Clay hand can soften with a touch, and got nothing. He tried it on a nail and got nothing, and sat down on the ground very suddenly with his mouth a little open, the way a person sits down in a room that has been rearranged.
 
-"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I will not test until I have eaten." She looked up. "That is why the Wardens could not Stand. It is a trick of the ground, and the ground is not Ferrow's. The whole ring is dead."
+"Gifts," said Linnea, writing. "None. Cause, the plate. Witnesses, Clay, Clay, and one Loam whose Reserve I'll not test until I have eaten." She looked up. "That's why the Wardens couldn't Stand. It's a trick of the ground, and the ground isn't Ferrow's. The whole ring is dead."
 
 "And the boy?" said Lucan. He didn't look at me. "Thale."
 
-"I have been wondering."
+"I've been wondering."
 
 I had been wondering for most of an hour. I was sitting a little apart with my back to the pillar and my knees drawn up, and I had been reaching for the cold in my hands every few minutes, as you press a bruise. The cold was gone. After the long nights in the House it had only been spent, and I knew the feeling of spent. This was a stair that wasn't there, and my foot went down through the dark and found the floor.
 
@@ -96,11 +96,11 @@ I had never been so ordinary. I had said that to myself once already, in a drain
 
 "Good," said Linnea, in a voice which meant that it wasn't.
 
-We ate barley. It was a thin gruel and there was a good deal of it, and Cindra took half a bowl, and complained of the salt, and I have never been so glad to hear a person complain. Anselm sat with his back to a pillar a little way off, in the place where the firelight gave out, with his hat on his knee. When I took him a bowl he took it in both hands, carefully, like a full cup.
+We ate barley. It was a thin gruel and there was a good deal of it, and Cindra took half a bowl, and complained of the salt, and I've never been so glad to hear a person complain. Anselm sat with his back to a pillar a little way off, in the place where the firelight gave out, with his hat on his knee. When I took him a bowl he took it in both hands, carefully, like a full cup.
 
-"You said that you would tell me when you knew how," I said.
+"You said that you'd tell me when you knew how," I said.
 
-"I know that I shall never know how." He didn't look at me. "Tomorrow, lad. I will try to do it tomorrow."
+"I know that I shall never know how." He didn't look at me. "Tomorrow, lad. I'll try to do it tomorrow."
 
 I let him go. I don't think that I could have borne it that night either.
 
@@ -126,7 +126,7 @@ There was a circle in the middle of it, ten paces across, a little darker than t
 
 I couldn't answer. I tried. My mouth wouldn't open. I went on.
 
-"Thale!" That was Linnea. I heard her pole strike the stone. I heard her breathe in, and I heard a sound I shouldn't have thought that I would hear on that hill, which was a girl with her hands in bandages throwing a stick. The iron foot caught my belt. It dragged me a half step, and she came after it on her stomach across the stone, shouting, with her knees skinned and her teeth set, and the pole slipped from her hands, and I took the next step.
+"Thale!" That was Linnea. I heard her pole strike the stone. I heard her breathe in, and I heard a sound I shouldn't have thought that I'd hear on that hill, which was a girl with her hands in bandages throwing a stick. The iron foot caught my belt. It dragged me a half step, and she came after it on her stomach across the stone, shouting, with her knees skinned and her teeth set, and the pole slipped from her hands, and I took the next step.
 
 I was three paces from the edge of the dark.
 
@@ -150,7 +150,7 @@ Anselm rolled off me. He sat up. He didn't let go of my belt.
 
 He was grey to the lips. In the dark I could see his big hands trembling in his lap.
 
-"I was forty. I was a Basalt Delver and I had a good name, and I walked to the middle of that plate in my sleep, as you did, and I did not stop. I walked until my knees folded under me. They carried me down the hill in a blanket." He swallowed. "I have thought for thirty years that it wanted my Gift. That is what it took. I thought it was greedy."
+"I was forty. I was a Basalt Delver and I had a good name, and I walked to the middle of that plate in my sleep, as you did, and I didn't stop. I walked until my knees folded under me. They carried me down the hill in a blanket." He swallowed. "I've thought for thirty years that it wanted my Gift. That's what it took. I thought it was greedy."
 
 He looked at me. I had never seen so much fear in a face that I trusted.
 

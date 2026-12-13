@@ -6,7 +6,7 @@ He said it to his tally sheet, not to me. He was a short man with forearms like 
 
 "I'm House," I said. "I'm an auditor."
 
-"You are a boy with a belt." He ran a thick finger down the sheet. "Pennywhistle, Loam. Drummond, Loam. Eleven candidates for next spring, who ride free. No Thale. And a finished candidate is not carried below the gate. The headmaster said so himself, in front of the whole yard."
+"You're a boy with a belt." He ran a thick finger down the sheet. "Pennywhistle, Loam. Drummond, Loam. Eleven candidates for next spring, who ride free. No Thale. And a finished candidate isn't carried below the gate. The headmaster said so himself, in front of the whole yard."
 
 "The headmaster is here," said Lowell, "and would like to say a second thing."
 
@@ -16,15 +16,15 @@ He had come across the yard behind me with the House Book under his arm, out of 
 
 The cage master read it twice, with his lips. Then he grunted and chalked THALE at the foot of the sheet, spelling it like a man settling a grudge.
 
-"Quickly now," Lowell said to me, lower, and shut the Book. "Master Ferrow is at the Speaker's office until evening. I would like you a long way down when he comes back, and a long way up if he sends for you. Brannoch asked for this, too. In writing. I have known him thirty years and I did not know he owned a pen."
+"Quickly now," Lowell said to me, lower, and shut the Book. "Master Ferrow is at the Speaker's office until evening. I'd like you a long way down when he comes back, and a long way up if he sends for you. Brannoch asked for this, too. In writing. I've known him thirty years and I didn't know he owned a pen."
 
 I thought of Anselm sitting on the stair with his hands on his knees. He had not said one word to me since. That morning I had found my belt on the shed step with every stone checked, and no note.
 
-"Get in, Em," said Linnea. "We are being stared at."
+"Get in, Em," said Linnea. "We're being stared at."
 
 We were. Two Delvers on the platform had stopped talking to watch the boy with no Band climb into the Band cage. I climbed. Fitch moved over, which made the cage tilt, and the cage master said a word I won't put down.
 
-I had ridden this cage six times. Down with a hundred candidates and my eyes shut, three springs running, and up again each time, the last time alone with them open. My father had died in a cage, and I had always known it the way you know the name of a street you have never walked. I made a point of not thinking about it. It took a great deal of effort, and I was proud of how little I managed.
+I had ridden this cage six times. Down with a hundred candidates and my eyes shut, three springs running, and up again each time, the last time alone with them open. My father had died in a cage, and I had always known it the way you know the name of a street you've never walked. I made a point of not thinking about it. It took a great deal of effort, and I was proud of how little I managed.
 
 Then the floor dropped and the wall began to slide upward past the open side.
 
@@ -34,29 +34,29 @@ Then the floor dropped and the wall began to slide upward past the open side.
 
 "That's too few."
 
-"It is a very good knot."
+"It's a very good knot."
 
-I glanced up. The cage hung from its great iron ring by a loop of rope, and the loop was tied in a cage hitch. I would have known it blind. Cindra had taught it to me at seven, with a bootlace and a patience that didn't come easily to her. It was the same loop that had been on the corner of the crate over the lip road. I watched it all the way down. It held, and I filed that under good news.
+I glanced up. The cage hung from its great iron ring by a loop of rope, and the loop was tied in a cage hitch. I'd have known it blind. Cindra had taught it to me at seven, with a bootlace and a patience that didn't come easily to her. It was the same loop that had been on the corner of the crate over the lip road. I watched it all the way down. It held, and I filed that under good news.
 
-"Your aunt's inspection," said Linnea, to the wall of the Well sliding by. "I did not ask. I have been very restrained."
+"Your aunt's inspection," said Linnea, to the wall of the Well sliding by. "I didn't ask. I've been very restrained."
 
 "She passed."
 
 "Of course she passed."
 
-"The inspector read your columns twice and could not find a hole in them. He fined her a copper for the drawing of a barrel."
+"The inspector read your columns twice and couldn't find a hole in them. He fined her a copper for the drawing of a barrel."
 
-"A drawing is not a receipt."
+"A drawing isn't a receipt."
 
-"That is what he said."
+"That's what he said."
 
-"Then I was right." She was pleased, and tried to hide it behind her ledger, and failed. "I was right about the barrel, and the dye vats, and the keeper. It is a great trial being right so often."
+"Then I was right." She was pleased, and tried to hide it behind her ledger, and failed. "I was right about the barrel, and the dye vats, and the keeper. It's a great trial being right so often."
 
-"You are welcome to the trial," I said, and Fitch said that he wished a friend would be right on his behalf for a change, and the cage went on dropping.
+"You're welcome to the trial," I said, and Fitch said that he wished a friend would be right on his behalf for a change, and the cage went on dropping.
 
 Loam town hangs on the wall of the Well like a row of shelves that a giant has stocked with houses. The first thing I saw was the gardens. They hung from ropes, long green ladders of beans and squash running down the rock, and between them people walked on ledges no wider than a table and carried what they liked. A girl of about Linnea's age went by with a full barrel on one shoulder, telling a friend about a quarrel, the way you carry a loaf. An old woman stooped to a cart of stone troughs, lifted the whole cart's load onto her back in one move, and went on up the steps, grumbling about her knees.
 
-"Bearing," said Linnea quietly, beside me. "That is what it looks like when nobody is showing off."
+"Bearing," said Linnea quietly, beside me. "That's what it looks like when nobody is showing off."
 
 The rope market began at the second ledge. I had never seen it. In three sittings I had seen the arch of the Proving Court and the road to the cage, and nothing else. Now there were ropes by the thousand, coiled and hung in rows from poles like pale fruit, and buyers hauling on them to test them while the merchants shouted what they could hold. "Rated for a house! Rated for two!" A boy my own age sold a rope to a man by hanging from it himself with one hand, eating an apple with the other.
 
@@ -68,9 +68,9 @@ Fitch stopped dead on the ledge ahead.
 
 "Feel what?"
 
-"It." He opened and shut his hands. His face had gone slack with astonishment. "It is like a hand on both my shoulders. A warm one. It likes me. Linnea, it likes me."
+"It." He opened and shut his hands. His face had gone slack with astonishment. "It's like a hand on both my shoulders. A warm one. It likes me. Linnea, it likes me."
 
-"It is Pressure," said Linnea, "and it is the same as it was at the Stone, only it does not stop." She said it crisply, but she had gone a little pale, and she held her ledger against her chest. "You will be hungry in an hour. Everyone is, the first night."
+"It's Pressure," said Linnea, "and it's the same as it was at the Stone, only it doesn't stop." She said it crisply, but she had gone a little pale, and she held her ledger against her chest. "You'll be hungry in an hour. Everyone is, the first night."
 
 I stood on the same ledge and breathed the same air as two of my oldest friends, and I felt nothing at all. The ledge held me the way it held a crate. It was an odd thing to find that I could still be fond of them at close range.
 
@@ -80,7 +80,7 @@ The bunkhouse was a long low room cut into the rock, with a keeper at the door a
 
 "I'd like to pay all of mine in advance," said Fitch. "For the rest of my life."
 
-"That is not how a month works."
+"That's not how a month works."
 
 "It should be."
 
@@ -104,11 +104,11 @@ Linnea sat down on it.
 
 She put her bowl on the boards beside mine, with the quiet firmness of a person filing a document. At the Band table a woman called her name and pointed at an empty place.
 
-"I am eating," said Linnea, to the room at large, "and the rule says that Bands sit at the table. It does not say Bands may not sit elsewhere. I checked the sign."
+"I'm eating," said Linnea, to the room at large, "and the rule says that Bands sit at the table. It doesn't say Bands may not sit elsewhere. I checked the sign."
 
 "You can't have checked the sign," I said. "You were sitting down."
 
-"I read it from the door." She took up her spoon. "Your beans are going cold, Thale. It is very rude to make a person eat alone in front of an audience. They will think you have no friends."
+"I read it from the door." She took up her spoon. "Your beans are going cold, Thale. It's very rude to make a person eat alone in front of an audience. They'll think you have no friends."
 
 "I have a very clever one."
 
@@ -116,7 +116,7 @@ She put her bowl on the boards beside mine, with the quiet firmness of a person 
 
 I finished the stew. I had decided to take my bowl up to the counter myself, just to have a reason to stand up, when Fitch came round the end of the Band table with half a loaf in each fist and an expression of great purpose.
 
-"I cannot sit," he said. "My legs want a job. Walk with me. Please. I am going to explode into a very large cabbage."
+"I can't sit," he said. "My legs want a job. Walk with me. Please. I'm going to explode into a very large cabbage."
 
 "Pressure does that," called Linnea, from the table, without looking up. "Go and walk. Take Em. Come back before the lamps go low."
 
@@ -136,14 +136,14 @@ I took the curl out of my coat. I did it slowly, the way you take a knife from a
 
 "It's the wheel on the crate two men lowered over the lip road the night my aunt's wheel pin broke," I said. It came out in a rush, because there was no good way to say it. "Same wood. Same length." I looked at the corner nearest me. It was whole. A loop of rope was tied through the corner, and the loop was a cage hitch.
 
-"Em, that could be anyone's. It is the House's wheel. It is on everything."
+"Em, that could be anyone's. It's the House's wheel. It's on everything."
 
-"It is on everything that the House sends down. This one is at the bottom of the Well, in a rope shop, at night, and the other was on its way down it." I turned the curl over. "The House is paying for it to come here, or a man in the House is."
+"It's on everything that the House sends down. This one is at the bottom of the Well, in a rope shop, at night, and the other was on its way down it." I turned the curl over. "The House is paying for it to come here, or a man in the House is."
 
 "Is that bad?"
 
-"I do not know."
+"I don't know."
 
 The shop door beside us opened. Light fell across the alley in a wide yellow square, and a wide man stood in it, with a rope merchant's leather apron and arms folded across his chest. He looked at Fitch's new Band. He looked at me. Then, slowly, his eyes went to the curl of wood in my hand, and I watched his face change, with no alarm in it, only a dull flat attention, like a man who has read a figure on a bill and not liked it.
 
-"That is House wood, lad," he said quietly. "And that is a House mark." He didn't move out of the doorway. "Now who sent you?"
+"That's House wood, lad," he said quietly. "And that's a House mark." He didn't move out of the doorway. "Now who sent you?"

@@ -10,23 +10,23 @@ He held the belt to the lantern and turned it until the dark stone with the pale
 
 "I opened the first flap I came to."
 
-"That was the buckle end. You were frightened and you were lucky. It is the only luck I allow." He put the belt into my hands, and it dragged at my wrists in the old comfortable way. "A mark is a step. One step in a summer is a poor harvest."
+"That was the buckle end. You were frightened and you were lucky. It's the only luck I allow." He put the belt into my hands, and it dragged at my wrists in the old comfortable way. "A mark is a step. One step in a summer is a poor harvest."
 
-"I was not offered another."
+"I wasn't offered another."
 
-"No. They come when they come, and they do not come for wanting." He looked at me over the lantern. "I only say that you will be counted. A boy with no Band wears his Band on his hip, and anyone who looks can read it."
+"No. They come when they come, and they don't come for wanting." He looked at me over the lantern. "I only say that you'll be counted. A boy with no Band wears his Band on his hip, and anyone who looks can read it."
 
 I buckled it on. It had been a summer of small things. I had learned to let a sack of grain down onto the shed step without a sound, and to lift one and keep the cold in my wrist to myself afterward. I could rise on purpose, a little. What I couldn't do was go anywhere once I had risen. I went up, and I came down, and in between I was a cork on a pond, turning with whatever the air felt like doing.
 
-"There is a notice on the gate," said Anselm.
+"There's a notice on the gate," said Anselm.
 
 "I read it three times." Fitch had read it four, aloud, with a bun. By order of the Speaker, and in consequence of the late matter of the false cuffs, every person within the House at the opening of term was to be weighed, Bands first, against the House weight, and entered in the stores' book. At the foot, in a clerk's small square hand: Master Ferrow to attend.
 
-"You are House while you audit," said Anselm. "Lowell wrote it in the Book. Ferrow reads the Book."
+"You're House while you audit," said Anselm. "Lowell wrote it in the Book. Ferrow reads the Book."
 
 "I have no Band to weigh."
 
-"Then he will find something of yours to weigh." He hung the lantern on its nail. "You will use nothing today. Not a hair of it. Not for a crumb."
+"Then he will find something of yours to weigh." He hung the lantern on its nail. "You'll use nothing today. Not a hair of it. Not for a crumb."
 
 "And if a child falls off something?"
 
@@ -40,31 +40,31 @@ Cindra's cart stood beside it with the brass tag hung back on its rail. She poli
 
 Linnea stood in the middle of the line with her ledger under one arm and her pole under the other. She still carried the pole. She used it for pointing now, mostly at me.
 
-"You are late."
+"You're late."
 
-"I am early. Anselm weighed my belt."
+"I'm early. Anselm weighed my belt."
 
-"Naturally. It is the only scale in the grounds that has never been wrong." She looked me over, and her eyes stopped on my hip and stayed there a moment too long. "Stand up straight. You look like a boy with something in his coat."
+"Naturally. It's the only scale in the grounds that has never been wrong." She looked me over, and her eyes stopped on my hip and stayed there a moment too long. "Stand up straight. You look like a boy with something in his coat."
 
 "I have nothing in my coat."
 
-"That is how you look when you have."
+"That's how you look when you have."
 
 Fitch came down the line at a run with flour to both elbows and a streak of it across one ear. He cut in beside us without apology, and nobody objected, because objecting to Fitch is like objecting to a landslide.
 
 "Where have you been?"
 
-"Kneading. Since the first lamp." He held up his hands. They were pink and shiny, with flour in every crease. "The Clay primer says to begin with a thing that forgives. I could not find a floor that would, so I went to the baker."
+"Kneading. Since the first lamp." He held up his hands. They were pink and shiny, with flour in every crease. "The Clay primer says to begin with a thing that forgives. I couldn't find a floor that would, so I went to the baker."
 
 "And?"
 
-"Dough forgives. The baker does not." He dropped his voice, which brought it down to the level of an ordinary shout. "Em, I have news. You remember I said the Clay Stone was a year off."
+"Dough forgives. The baker doesn't." He dropped his voice, which brought it down to the level of an ordinary shout. "Em, I have news. You remember I said the Clay Stone was a year off."
 
 "I do."
 
-"Lowell says that was before he saw my hands. I am to go down to Terrace Two in the middle of the term." He stood very straight, and flour sifted off his shoulders. "Loam is Loam, he says, and the Stone does not ask how old a Gift is. I have not slept. I am very well."
+"Lowell says that was before he saw my hands. I'm to go down to Terrace Two in the middle of the term." He stood very straight, and flour sifted off his shoulders. "Loam is Loam, he says, and the Stone doesn't ask how old a Gift is. I've not slept. I'm very well."
 
-"He has not slept," said Linnea, writing it down. "It is in the column."
+"He hasn't slept," said Linnea, writing it down. "It's in the column."
 
 "Which column?"
 
@@ -74,7 +74,7 @@ Three places ahead of us stood Lucan Valcourt, in a coat that someone had presse
 
 "Is he ill?" said Fitch.
 
-"He is practicing," said Linnea. "Leave him be."
+"He's practicing," said Linnea. "Leave him be."
 
 By the time we reached the arch I could see the table. It was a long board on trestles, and at the near end stood a beam scale of black iron, hip high, with a pan hung from each arm. In the left pan sat a copy of the House weight, a squat brass cylinder the size of a loaf, with a ring on top and one side worn bright by hands. Behind the scale a young man with ink to his wrists was unbuckling Bands, setting them in the right pan and reading the beam. He was the new storekeeper. The old one had gone below to the cut gangs, and this one had all ten fingers and showed them to anyone who looked at him, as a point in his favor.
 
@@ -90,11 +90,11 @@ Ferrow wrote. A Clay Band, true. A Shale Band, true. Another Slate, a big flat-f
 
 "What?"
 
-"My mother's vat lid is slate. Cindra's whetstone is Loam rock. I have carried both across a yard, and a lump of slate the size of the whetstone weighs half again as much." Her pencil was already going. "Those two cuffs are the same width. They should not both come out true."
+"My mother's vat lid is slate. Cindra's whetstone is Loam rock. I've carried both across a yard, and a lump of slate the size of the whetstone weighs half again as much." Her pencil was already going. "Those two cuffs are the same width. They shouldn't both come out true."
 
 "They cut them to," said Fitch.
 
-"Who cuts a rock to be lighter than it is?" She turned the page. "Nobody. That is the whole trouble with rock."
+"Who cuts a rock to be lighter than it is?" She turned the page. "Nobody. That's the whole trouble with rock."
 
 She went up to the table when she was called, laid her Loam cuff on the pan, and got her "true" with a face that gave away nothing. Fitch got his, and beamed as though he had been handed a ribbon. Then the storekeeper said "Next," and looked at my wrists, and found nothing on them, and looked at Ferrow.
 
@@ -102,17 +102,17 @@ She went up to the table when she was called, laid her Loam cuff on the pan, and
 
 "Good morning, Master Ferrow. I have no Band."
 
-"I know. The hall was most clear, and I was there." He folded his hands on the grey book. "A person is weighed whether or not he is banded. The House Book says an auditor is House while he audits. Idris wrote it himself, I believe, in the spring."
+"I know. The hall was most clear, and I was there." He folded his hands on the grey book. "A person is weighed whether or not he's banded. The House Book says an auditor is House while he audits. Idris wrote it himself, I believe, in the spring."
 
 "I did," said Lowell, to the air above the scale. "And have regretted most of it since."
 
-"The hall found that the matter of the weights you carry is not before the hall." Ferrow said it fondly, like a line of a song. "I have thought about those words all summer. They are very exact. The hall may not weigh your weights. The House," and he inclined his head to Lowell, "is not the hall. Your belt, if you please."
+"The hall found that the matter of the weights you carry is not before the hall." Ferrow said it fondly, like a line of a song. "I've thought about those words all summer. They're very exact. The hall may not weigh your weights. The House," and he inclined his head to Lowell, "isn't the hall. Your belt, if you please."
 
 My hand went to the buckle to cover it. For a whole spring I had arranged my coat over those stones without ever deciding to, the way a man covers a sore tooth with his tongue. I put the hand in my pocket instead, on the bun, and took the belt off with the other. The bun had an E on it. It was stamped, not thumbed, ever since the baker had cut himself a stamp in the spring, which meant he had gone into the business of me and didn't expect to stop.
 
-"It is the boy's own belt, Henrik," said Lowell. "It is not House stores."
+"It's the boy's own belt, Henrik," said Lowell. "It's not House stores."
 
-"It is weight within the House, Idris, and the House is weighed. Or have I misread the notice?"
+"It's weight within the House, Idris, and the House is weighed. Or have I misread the notice?"
 
 Lowell shut his jaw. "No."
 
@@ -126,13 +126,13 @@ Ferrow took the belt himself. The beam fell hard on its side, as it should, beca
 
 "Cindra's needle."
 
-"One scratch." He said it to the stone. "I find I am curious what it counts."
+"One scratch." He said it to the stone. "I find I'm curious what it counts."
 
 "Days I didn't fall off the shed," I said.
 
 A few people near the front laughed. Ferrow smiled at them too, at each in turn, a good smile that asked nothing and never reached the book.
 
-"Then it will be a short count," he said, "for a boy who is up before the lamps." He slid the stone home, flap and all, and wrote one line. "I do like to know how a column begins. The brass weight is for Bands, Master Thale. For persons the House keeps its true scale in the Weighing Hall, under the wheel house. We shall weigh the auditor there in the middle of the term, with his belt and the same number of stones. A formality. Idris will say that it is in the Book."
+"Then it'll be a short count," he said, "for a boy who is up before the lamps." He slid the stone home, flap and all, and wrote one line. "I do like to know how a column begins. The brass weight is for Bands, Master Thale. For persons the House keeps its true scale in the Weighing Hall, under the wheel house. We shall weigh the auditor there in the middle of the term, with his belt and the same number of stones. A formality. Idris will say that it's in the Book."
 
 "Page eleven," said Lowell, without joy.
 

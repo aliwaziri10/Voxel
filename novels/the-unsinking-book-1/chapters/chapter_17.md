@@ -6,13 +6,13 @@ I stood in front of it with a sore hip and a sentence in my mouth that I had pra
 
 "He was there yesterday," I said.
 
-"It is a large office," said the clerk.
+"It's a large office," said the clerk.
 
 Fitch had come up with me. A friend is a person who stands near a shut door, and Fitch took the duty seriously. He sat on the top stair with his scrubbing bucket between his boots, grey to the elbows from the stores' vault, and hummed at me in an encouraging key.
 
-"You are making the stair sad," I said.
+"You're making the stair sad," I said.
 
-"I am being a good thought."
+"I'm being a good thought."
 
 The door opened. Lowell stood in it, out of breath as always, with the House Book under one arm and ink on his cuff and the look of a man in the middle of a serious search. He went through his pockets, and then through the air in front of him, as if the pen might be hanging there.
 
@@ -20,7 +20,7 @@ The door opened. Lowell stood in it, out of breath as always, with the House Boo
 
 "It's behind your ear, sir," said Fitch.
 
-Lowell touched it. "So it is. Thank you, Mr. Pennywhistle. That is the most useful thing anyone has said to me this week." He looked at me then, and the searching look turned into a tired and exact one. "Thale. The clerk says you have been on my stair every morning. Come in. Mr. Pennywhistle, you may remain where you are and continue to be a comfort."
+Lowell touched it. "So it is. Thank you, Mr. Pennywhistle. That's the most useful thing anyone has said to me this week." He looked at me then, and the searching look turned into a tired and exact one. "Thale. The clerk says you've been on my stair every morning. Come in. Mr. Pennywhistle, you may remain where you are and continue to be a comfort."
 
 "Yes, sir," said Fitch, and hummed louder.
 
@@ -34,13 +34,13 @@ Lowell listened with his hands flat on the Book. He didn't interrupt. When I sto
 
 "You ran round the end of the row," he said at last, "and arrived before two men of the watch who were already in the street."
 
-"I am a very fast runner, sir."
+"I'm a very fast runner, sir."
 
 "So I see." He let that lie on the desk between us like a coin he had decided not to pick up.
 
-"The third lamp," he said. "I was in the room when Ferrow read it to you out of his little book. I know about the third lamp, Thale. I did not know about the crate."
+"The third lamp," he said. "I was in the room when Ferrow read it to you out of his little book. I know about the third lamp, Thale. I didn't know about the crate."
 
-"I did not know how to say it."
+"I didn't know how to say it."
 
 "You carried a splinter of House wood and said nothing."
 
@@ -50,31 +50,31 @@ Lowell listened with his hands flat on the Book. He didn't interrupt. When I sto
 
 "He sent me here."
 
-"Of course he did." A look that was nearly a smile crossed his face and left. "I have known that man for thirty years, and in all that time he has never said a thing to me directly. He sends people." He took the pen from behind his ear, looked at it, and set it down. "Does your aunt know?"
+"Of course he did." A look that was nearly a smile crossed his face and left. "I've known that man for thirty years, and in all that time he has never said a thing to me directly. He sends people." He took the pen from behind his ear, looked at it, and set it down. "Does your aunt know?"
 
 "No, sir."
 
-"Then she should hear it from you before she hears it from the lamp watch." He opened the Book and turned a page without looking. "Here is the difficulty. Your sitting stands on a single condition, that you break no rule of the House. The hauler's curfew belongs to the guild. The chain below the Crown belongs to the town. What you swore to your aunt belongs to her, and I would not take it from her. By the letter of my own Book you have broken nothing. Ferrow will say the letter is thin."
+"Then she should hear it from you before she hears it from the lamp watch." He opened the Book and turned a page without looking. "Here is the difficulty. Your sitting stands on a single condition, that you break no rule of the House. The hauler's curfew belongs to the guild. The chain below the Crown belongs to the town. What you swore to your aunt belongs to her, and I'd not take it from her. By the letter of my own Book you have broken nothing. Ferrow will say the letter is thin."
 
 "Is it?"
 
-"It is as thin as the edge of that cuff," said Lowell. "It will bear a great deal, so long as nobody leans."
+"It's as thin as the edge of that cuff," said Lowell. "It'll bear a great deal, so long as nobody leans."
 
 Nobody had to lean. A single knock came at the door, and it opened before anyone had said to come in, and Ferrow was in the room, neat from his collar to his heels, with the small grey book in one hand and a flat packet of papers in the other. The Flint on his wrist was as pale and glassy as a chip of window.
 
 "Headmaster." He didn't look at me, which was how I knew he had been told I was there. "The lamp watch's report was on its way to the Speaker's office, and I met it on your stair. It seemed a pity to let it travel unread."
 
-"Master Ferrow, the boy is making a report to me. I have not finished hearing it."
+"Master Ferrow, the boy is making a report to me. I've not finished hearing it."
 
-"I have heard the end of it already. Mr. Pennywhistle's humming does not cover a conversation as well as he supposes." He didn't sit. Ferrow never sat in a room that wasn't his own. "I have the porter's account. A stranger at dusk, a cloth across his face. Strangers with cloths across their faces are very tedious, Headmaster. There are a great many of them, and none can ever be found. The pieces of the cuff are in the Speaker's strongroom, where they will be properly kept. A forged Band is a matter for the Speaker's office and not for a school. I shall take charge of the inquiry, with your leave."
+"I've heard the end of it already. Mr. Pennywhistle's humming doesn't cover a conversation as well as he supposes." He didn't sit. Ferrow never sat in a room that wasn't his own. "I have the porter's account. A stranger at dusk, a cloth across his face. Strangers with cloths across their faces are very tedious, Headmaster. There are a great many of them, and none can ever be found. The pieces of the cuff are in the Speaker's strongroom, where they will be properly kept. A forged Band is a matter for the Speaker's office and not for a school. I shall take charge of the inquiry, with your leave."
 
-"I have not given it."
+"I've not given it."
 
 "You will." He said it kindly. "The alternative is to explain to the Speaker why a school is hunting criminals on the lip road. And I shall have the stores' book examined, naturally, for any flawed stock that has gone astray."
 
 I kept my face still. Linnea had spent years training it without ever telling me, and I made it as blank as Fitch's bucket. I thought of the tally with the smooth smear in the corner of every line and the countersign column empty. I thought of the man who would be asked to hand it over, and I thought of his thumb.
 
-"Then there is the matter of the wood," said Ferrow. "A piece of House property, taken from a House crate. I should like to have it."
+"Then there's the matter of the wood," said Ferrow. "A piece of House property, taken from a House crate. I should like to have it."
 
 Lowell said, "Master Ferrow," in a voice that meant a great deal. Ferrow waited with his palm up, and he waited pleasantly, which is the worst way to wait.
 
@@ -82,23 +82,23 @@ I took it out of my coat. It was a thumbnail of pale board with a burned edge an
 
 He looked at it for as long as it takes to read a short line. Then he slid it inside the grey cover and shut it.
 
-"The House thanks you. Your aunt's tag was renewed this spring, I believe." He said it the way a man mentions rain. "A hauler's file is a delicate thing, Master Thale. It would be a shame to see it carry a note about a nephew on the lip road after dark. I shall do what I can to see that it does not." He turned toward the door. "And I assume the sitting will not be needed now, with the audit under inquiry."
+"The House thanks you. Your aunt's tag was renewed this spring, I believe." He said it the way a man mentions rain. "A hauler's file is a delicate thing, Master Thale. It would be a shame to see it carry a note about a nephew on the lip road after dark. I shall do what I can to see that it doesn't." He turned toward the door. "And I assume the sitting won't be needed now, with the audit under inquiry."
 
 "The sitting is named in my Book," said Lowell.
 
-Ferrow paused at the latch. "So it is," he said. "The Stone is fair. I have always said so." He went out and closed the door, and the wheel turned in the window.
+Ferrow paused at the latch. "So it is," he said. "The Stone is fair. I've always said so." He went out and closed the door, and the wheel turned in the window.
 
 For a while neither of us moved. Then Lowell took up the pen and wrote one line in the House Book, and the nib stuttered and blotted, and he blew on it and wrote it again underneath.
 
-"There. It is entered." He didn't look up. "A special sitting of the Rite of Descent, on the forty-third day of spring. I will enter the lip road after the sitting and not before, and until then I intend to be extremely busy, which is a thing I am good at."
+"There. It's entered." He didn't look up. "A special sitting of the Rite of Descent, on the forty-third day of spring. I'll enter the lip road after the sitting and not before, and until then I intend to be extremely busy, which is a thing I'm good at."
 
 "And if I fail?"
 
-"Then I shall have a great deal of time to enter things." He set the pen down. "You did a hard and honest thing this morning, Thale. I would like you to know that I saw it."
+"Then I shall have a great deal of time to enter things." He set the pen down. "You did a hard and honest thing this morning, Thale. I'd like you to know that I saw it."
 
 "I gave him the curl."
 
-"You did. You had no choice, and I should have found you one, and I did not." He rubbed his eyes with an inky hand and left a streak across his brow, which he didn't know about. "Go and tell Brannoch the day. He will not thank you. He will say 'Again.'"
+"You did. You had no choice, and I should have found you one, and I didn't." He rubbed his eyes with an inky hand and left a streak across his brow, which he didn't know about. "Go and tell Brannoch the day. He won't thank you. He will say 'Again.'"
 
 Fitch was where I had left him, with a smudge of grey on his nose and the bucket between his boots. He stood up so fast that the bucket rang.
 
@@ -120,7 +120,7 @@ I found Anselm at the pump with the grease pot, which meant he knew where I had 
 
 "All of the cuff."
 
-"Mm." He wiped his hands on his coat, a long slow wipe, finger by finger. "Then you gave him the half you had, and I hope it was the better half." He took up the pot. "Before light tomorrow. And every day after. You are going to learn how much a person can be taught in very little time."
+"Mm." He wiped his hands on his coat, a long slow wipe, finger by finger. "Then you gave him the half you had, and I hope it was the better half." He took up the pot. "Before light tomorrow. And every day after. You're going to learn how much a person can be taught in very little time."
 
 The yard was full when we came down. People stood in a knot at the notice board, as they had on the day of my third attempt, and the same clerk was on the same box with the same pot of paste, smoothing a fresh sheet flat with the side of his hand. He gave me the look of a man who has never once been thanked for pasting.
 
@@ -130,7 +130,7 @@ At the edge of the crowd I saw Lucan with his two grey coats. He read it twice a
 
 Linnea found me at the board. She read it over my shoulder, and I felt her go through it once for the date and once for the spelling.
 
-"It is posted," she said.
+"It's posted," she said.
 
 "I gave Ferrow the curl."
 
@@ -140,7 +140,7 @@ Linnea found me at the board. She read it over my shoulder, and I felt her go th
 
 She went very still. It was the stillness she used on a sum that had come out wrong.
 
-"Then by tonight it will be the tidiest book in Highmarch." She shut her eyes for the length of a breath. "I called it good, you not telling him. I am not sure it was good. I am sure it is done."
+"Then by tonight it'll be the tidiest book in Highmarch." She shut her eyes for the length of a breath. "I called it good, you not telling him. I'm not sure it was good. I'm sure it's done."
 
 Her hand went to the place inside her coat, where the notebook was buttoned.
 

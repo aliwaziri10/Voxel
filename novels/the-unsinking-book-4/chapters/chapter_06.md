@@ -4,21 +4,21 @@ The sack said BARLEY on the front, and it was trying to leave.
 
 I was inside it. I had been inside it for a quarter of an hour, curled round my own knees in the dark, with Cindra's rope looped from my ankle through a hole in the corner and knotted to the cart rail, and every time I stopped thinking about the ground the top of the sack rose like a loaf in an oven. Fitch sat on it. He made an excellent lid.
 
-"Be still," he whispered, from somewhere above my head. "You are making the cart nervous."
+"Be still," he whispered, from somewhere above my head. "You're making the cart nervous."
 
-"I am not doing it on purpose."
+"I'm not doing it on purpose."
 
-"I know. That is why I am sitting on you. It is a kindness."
+"I know. That's why I'm sitting on you. It's a kindness."
 
 We had argued about Lucan's door for the whole of the third day, and nobody had chosen. Fitch said it should be Lowell. Lowell said it should be Vey, who was younger. Vey said it should be Brannoch, who was braver, and Brannoch said nothing at all and swept the same stretch of yard until the cobbles shone. Cindra said it wouldn't be her. She said it again, and when Linnea asked her why, she put down her ladle and announced that there were no oats left to stretch and she was going for barley.
 
 The Office had granted the House one cart, one hauler and one escort, from sunrise to noon, to fetch barley from the platform stores. Dross wore the paper pinned to his coat like a medal. I wasn't on it. I was on a different paper, the one that said I wasn't to leave the House, and Linnea had looked at me over the top of her ledger and said in her flattest voice, "You feel Standing through your boots. Nobody else can tell me how many hands are holding that shaft. I can only count the ones I see." Then she had told Cindra to find a sack.
 
-"Twenty-one sacks," said Dross, at the gate, to the whole morning. "One cart. One hauler. Fitch Pennywhistle, to push. Sorrel, called the Says, to sit. That is three persons and a cart, outward, and twenty-one sacks. I shall count them back."
+"Twenty-one sacks," said Dross, at the gate, to the whole morning. "One cart. One hauler. Fitch Pennywhistle, to push. Sorrel, called the Says, to sit. That's three persons and a cart, outward, and twenty-one sacks. I shall count them back."
 
 "Twenty-one," said Cindra.
 
-"I do not weigh them," said Dross. "I wish that to be noted. I count, and I do not weigh."
+"I don't weigh them," said Dross. "I wish that to be noted. I count, and I don't weigh."
 
 "Noted," said Cindra. On top of me Fitch made the noise of a man swallowing a bun the wrong way.
 
@@ -46,11 +46,11 @@ Near the far end two hooks hung side by side. The tag on the left was bright fro
 
 I had never been brought here. Cindra had never asked me to come.
 
-"A hauler who isn't on the board has never been on the platform," said Cindra. She said it to the wood. "That's older than the Office. Forty people will swear to it on their mothers. If the Office comes with a paper, they will ask the board who hauls here, and the board can't be made to lie unless somebody takes it down." She wiped her hands on her apron. "Linnea's plan. It's a good plan. It's the sort of plan she makes."
+"A hauler who isn't on the board has never been on the platform," said Cindra. She said it to the wood. "That's older than the Office. Forty people will swear to it on their mothers. If the Office comes with a paper, they'll ask the board who hauls here, and the board can't be made to lie unless somebody takes it down." She wiped her hands on her apron. "Linnea's plan. It's a good plan. It's the sort of plan she makes."
 
 "Then take it down," I said, gently.
 
-"I can carry a cage," said Cindra. Her voice was perfectly steady, and her hands hung at her sides, red and still. "I cannot do that. It hangs next to his."
+"I can carry a cage," said Cindra. Her voice was perfectly steady, and her hands hung at her sides, red and still. "I can't do that. It hangs next to his."
 
 She had never said so much about my father in my hearing, in all of thirteen years.
 
@@ -64,7 +64,7 @@ With the other hand she reached out and rubbed the black tag on the right with h
 
 "He would." It was very nearly a laugh. "He said it every morning of my life, at the foot of the cage stair, while I looked for my gloves." She took her hand away from the board. "It goes home with me. In my pocket. Not in theirs."
 
-"Em." Sorrel's voice came in at the door, flat and sharp and certain. "Now. It is coming now."
+"Em." Sorrel's voice came in at the door, flat and sharp and certain. "Now. It's coming now."
 
 I ran. My boots barely touched the planks.
 
@@ -96,12 +96,12 @@ On the cellar steps Dross sat up slowly from where he had thrown himself across 
 
 At ninety-one the relief came: four Wardens at a trot from the Hall side, and in the middle of them a clerk with spectacles and a cold, holding a paper out in front of him like a hot dish. The first man took one look at the kneeling Warden, clapped him on the back and took over the Standing without a word. The other three came across the platform toward the cage house, where a woman in a leather apron was walking out of the door with her hand over her pocket.
 
-A sack dropped over my head from behind. It smelled of dust and oats, and Fitch's voice said in my ear, very low, "I am netting you like a goose. Please do not take it personally."
+A sack dropped over my head from behind. It smelled of dust and oats, and Fitch's voice said in my ear, very low, "I'm netting you like a goose. Please don't take it personally."
 
 I stood in the dark inside the sack, with the rope round my ankle and a hand like a ham on each of my shoulders, and I heard the clerk sneeze, and I heard the paper rustle. I heard boots stop.
 
-"That is her," said a young man's voice, quietly, as if he didn't wish to be the one to say it. "That is Cindra Thale. She is on the paper."
+"That's her," said a young man's voice, quietly, as if he didn't wish to be the one to say it. "That's Cindra Thale. She's on the paper."
 
 The clerk sneezed again and began to read. Over the top of it, in the voice she used for carts that were in the wrong place, I heard Cindra.
 
-"I am," she said. "And you are standing on my cellar door."
+"I am," she said. "And you're standing on my cellar door."

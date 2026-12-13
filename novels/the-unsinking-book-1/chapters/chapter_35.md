@@ -10,7 +10,7 @@ I let go of the buckle and made myself hang still. It was the hardest thing I di
 
 "Say it in order," said Fitch from the stones. He couldn't see my face from there. He must have heard me not moving. "She would say."
 
-"The crate is down. I am up. There is a rope on it."
+"The crate is down. I'm up. There's a rope on it."
 
 The rope was the whole of the matter. One end of the cut line was still tied to the foot of the rail, made fast there by the tall man's own hands, and the rest of it ran over the edge and down through its loop to the crate. It was a road. A boy who weighed nothing couldn't climb down it, because he wouldn't go down. A boy who weighed a little could go hand over hand as easily as a spider.
 
@@ -22,7 +22,7 @@ He stood by the rail with the hooked knife in his hand again. He was looking at 
 
 "They can see you," I said. "Look up."
 
-"It is nearly dark."
+"It's nearly dark."
 
 "They have lamps."
 
@@ -42,7 +42,7 @@ It wasn't like falling. It was like hauling a bucket, except that the bucket was
 
 Halfway down the wind came out of the Well in one of its long warm pushes and swung me off the rock like washing on a line. I hung on. My legs went out sideways into nothing, and the rope hummed, and I saw the crate below me lift and rock on its knob as the line jerked it.
 
-Not during the push. Linnea hadn't said so about this. She had said it about the crates, to wait until the rope was singing and count one breath. But it was the same wind and the same rope, and she is a person who would want a thing used twice if it was any good. I stopped pulling. I waited out the push with my eyes shut. At the end of it the air drew back, as it does, and set me gently against the rock, and in the slack I went down three handfuls. Then the next push came and I stopped again.
+Not during the push. Linnea hadn't said so about this. She had said it about the crates, to wait until the rope was singing and count one breath. But it was the same wind and the same rope, and she's a person who would want a thing used twice if it was any good. I stopped pulling. I waited out the push with my eyes shut. At the end of it the air drew back, as it does, and set me gently against the rock, and in the slack I went down three handfuls. Then the next push came and I stopped again.
 
 That way I reached it.
 
@@ -60,13 +60,13 @@ There was a great noise then. Boots, and Anselm roaring, and a scuffle, and Fitc
 
 "Emrys."
 
-"It is tied. Pull it up."
+"It's tied. Pull it up."
 
-"I will pull you up."
+"I'll pull you up."
 
 "If you haul on this line with me on it and the crate on it, the loop will drag me off or drag the crate off." I had seen it as soon as I made the knot. The same rope couldn't bring up both of us, and there was only the one. "I have to come off first."
 
-Anselm looked at me for the space of two pushes of wind. He is a Basalt man, or was. He could have made the stone of that wall run like water and brought the crate and the knob and me up together, and a Gift won't settle on a living body, and I was lying against the rock with the whole front of me. He didn't even lift his hand.
+Anselm looked at me for the space of two pushes of wind. He's a Basalt man, or was. He could have made the stone of that wall run like water and brought the crate and the knob and me up together, and a Gift won't settle on a living body, and I was lying against the rock with the whole front of me. He didn't even lift his hand.
 
 "Then come off it toward the wall," he said. "Not away. Kick when the air is going in. Do you hear me? When it goes in."
 
@@ -90,7 +90,7 @@ There the lamps were. I came up past the underside of the road with its black ra
 
 "Em!"
 
-I was going to pass her. I was a cart's length out from the rail and rising, and the next push would take me farther. I fumbled at my belt for another thing to throw, which was exactly the wrong thing, and Linnea in my head said you are counting stones when you should be counting hands.
+I was going to pass her. I was a cart's length out from the rail and rising, and the next push would take me farther. I fumbled at my belt for another thing to throw, which was exactly the wrong thing, and Linnea in my head said you're counting stones when you should be counting hands.
 
 "Cindra," I said. "Rope."
 
@@ -108,7 +108,7 @@ Seven people took the other end. I counted them as they walked me in, because I 
 
 "You did. On the table."
 
-"I did not teach you upside down."
+"I didn't teach you upside down."
 
 "No," I said. "I did that part myself."
 
@@ -118,4 +118,4 @@ I hung at the end of her apron, a foot above the road, with three stones gone an
 
 The crowd made way before I saw who they were making way for. A neat man in grey came through them without hurrying. He walked to the crate and stood close beside it, took out a small grey book, and looked about him with polite interest until he found me.
 
-"How very fortunate," said Ferrow, "that I happened to be here when the lamps came out. Nobody is to touch this. It is under my seal."
+"How very fortunate," said Ferrow, "that I happened to be here when the lamps came out. Nobody is to touch this. It's under my seal."

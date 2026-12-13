@@ -6,11 +6,11 @@ I heard it before I saw it. There were feet, a great many, and over the feet the
 
 Dross reached the landing first. He had lost his coat and his hat, and he stood in the doorway in his grey stockings and his shirt, holding the key ring that he had taken from the Warden of the door, and he looked at the room. He looked at the eight men on their knees, and the great drum with its line, and the hole where the wall had been. Then he looked at the Speaker, who sat in her chair among the drifted papers with her hands in her lap and an air of having been caught in her nightgown.
 
-"I have opened everything that I could reach," said Dross, with great dignity. "I count the number of doors at forty. I should like it noted that I did not lose any."
+"I've opened everything that I could reach," said Dross, with great dignity. "I count the number of doors at forty. I should like it noted that I didn't lose any."
 
-"It is noted," said the Speaker.
+"It's noted," said the Speaker.
 
-"I should also like it noted that I am not at all sure that I am going to be forgiven."
+"I should also like it noted that I'm not at all sure that I'm going to be forgiven."
 
 "I shall see what can be done."
 
@@ -22,7 +22,7 @@ He had a black eye. He had a split lip. He had a bruise coming up along one whol
 
 "Cindra," said Fitch.
 
-"Do not you start," said my aunt, in a shaking voice. "You great ox. I told you to sit on them."
+"Don't you start," said my aunt, in a shaking voice. "You great ox. I told you to sit on them."
 
 "I sat on three."
 
@@ -30,11 +30,11 @@ He had a black eye. He had a split lip. He had a bruise coming up along one whol
 
 He crossed the floor and knelt down by her chair, and put his head into her lap with the hat still in his hands, and she took hold of his hair and said a number of things that I shall not write. I looked away. I found that I was looking at Anselm, who was sitting up against the drum, with his hands held out in front of him, palms up, blistered from the wrist to the fingers, and an expression of great peace.
 
-"It is nothing," he said. "I have had worse from a hot trowel."
+"It's nothing," he said. "I've had worse from a hot trowel."
 
 "You haven't," said my aunt, without turning her head.
 
-"No," said Anselm. "I have not."
+"No," said Anselm. "I've not."
 
 A surgeon came. It was a different one, a young man with a leather bag, who took one look at Anselm's hands and sent for goose fat. The eight Wardens were carried out on doors, one after another, still alive and quite unable to speak, and the last of them, as he went by, lifted his head a little and looked at me. I don't know what I had expected. It wasn't a thing that I could read. It might have been gratitude. It might have been the look of a man who has been frightened for a long time and isn't yet sure that it's over.
 
@@ -42,9 +42,9 @@ By then Linnea had come down from the roof.
 
 She came in with Lucan on one side and Sorrel on the other, and she didn't use the pole. She had put it down somewhere on the stair. She walked into the room on her own two legs, with the brace dragging on the boards, and her hands, which had come undone from their bandages, held out in front of her like two raw red flags. She stopped in front of me. She looked at me from my feet to my hair. She said nothing at all for such a long time that I began to count.
 
-"You are floating," said Linnea.
+"You're floating," said Linnea.
 
-"I am not."
+"I'm not."
 
 "A finger's breadth."
 
@@ -54,7 +54,7 @@ I looked down. I was. I put my boots on the floor.
 
 I don't think that anybody in that room had ever heard that sentence said so. The Speaker took off her spectacles and looked at her with an expression that I couldn't at first identify, and it wasn't until a good while afterward that I understood it was respect.
 
-"Miss Drummond," said the Speaker. "I had hoped that you would ask."
+"Miss Drummond," said the Speaker. "I had hoped that you'd ask."
 
 So it was done standing, in the ruin, with the wind still coming in at the window wall and the paper drifting across the boards. Linnea took out the ledger. She had lost her pencil, and Sorrel gave her one from behind her ear, which I hadn't known she carried. The Speaker dictated and Linnea wrote. Ferrow stood at his post by the window and said nothing whatever, and wrote nothing down, and I noticed that he hadn't once put on his gloves.
 
@@ -68,25 +68,25 @@ Linnea put down her pencil.
 
 "I should like to hear the next five words again," said Linnea. "I should like to hear them said by you."
 
-"I beg your pardon," said the Speaker, and a faint color came up under the grey of her skin. "I mean that it shall be supplied. Whether or not the Office is able. Whether the door sticks, or a Slate hand loses his grip, or the Hall's own cellars run out. If the Office has not got it, I shall buy it myself, from my own pocket, in the market." She was looking at Ferrow, though she was speaking to Linnea. "I am sorry for that paper. It was clever, and I should not have allowed it."
+"I beg your pardon," said the Speaker, and a faint color came up under the grey of her skin. "I mean that it shall be supplied. Whether or not the Office is able. Whether the door sticks, or a Slate hand loses his grip, or the Hall's own cellars run out. If the Office hasn't got it, I shall buy it myself, from my own pocket, in the market." She was looking at Ferrow, though she was speaking to Linnea. "I'm sorry for that paper. It was clever, and I shouldn't have allowed it."
 
 Linnea wrote it down. She wrote *whether or not*, and underlined it twice.
 
 There were four more terms. Anselm Brannoch was to hold his post at the Winding House for as long as he wished it, and no Warden was to cross his gate without the headmaster's leave. Cindra Thale was to be paid the pension that had been owed her for eleven years, with the arrears, by the Speaker's own hand. The plate on the ridge was to have no watch set on it, and no Warden at the stile.
 
-"And the fifth," said the Speaker. She had folded her hands in her lap. She wasn't looking at the ledger. She was looking at me. "On the fiftieth day of autumn, which is your birthday, Master Thale, I shall receive you in my Office, as I intended, and tell you everything that I know. All of it. I have kept a grey book for thirty years, and you shall have the pages. I shall not leave out a thing because it is unpleasant."
+"And the fifth," said the Speaker. She had folded her hands in her lap. She wasn't looking at the ledger. She was looking at me. "On the fiftieth day of autumn, which is your birthday, Master Thale, I shall receive you in my Office, as I intended, and tell you everything that I know. All of it. I've kept a grey book for thirty years, and you shall have the pages. I shall not leave out a thing because it's unpleasant."
 
 "And in return?"
 
-"In return I ask you to wait." She said it plainly. "I do not ask you not to go down. I know that you will. I should be a poor Speaker if I did not try to stop you, and I will, and I will tell you so to your face. I ask only that you do not walk to the middle of that plate before you have heard me. It is thirty days. It is not very long."
+"In return I ask you to wait." She said it plainly. "I don't ask you not to go down. I know that you will. I should be a poor Speaker if I didn't try to stop you, and I will, and I'll tell you so to your face. I ask only that you don't walk to the middle of that plate before you've heard me. It's thirty days. It's not very long."
 
 "It's thirty days too long," said my aunt.
 
 "Cindra."
 
-"No. Let me." Cindra took hold of the arm of her chair and pulled herself up a little straighter. She had a face the color of a candle and she looked at the Speaker as one looks at a wall that's going to be knocked down. "He is a boy who has been told to wait for eleven years. You may ask it. He may give it. But if you are lying to him, madam, I shall come to your Office on the fiftieth day on my own two feet, splint or no splint, and I shall bring this poker."
+"No. Let me." Cindra took hold of the arm of her chair and pulled herself up a little straighter. She had a face the color of a candle and she looked at the Speaker as one looks at a wall that's going to be knocked down. "He's a boy who has been told to wait for eleven years. You may ask it. He may give it. But if you're lying to him, madam, I shall come to your Office on the fiftieth day on my own two feet, splint or no splint, and I shall bring this poker."
 
-"I do not doubt it," said the Speaker.
+"I don't doubt it," said the Speaker.
 
 I thought about it. I think that I thought about it for a long time, though it can't have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that hour, and put its two hands on the iron ring.
 
@@ -112,27 +112,27 @@ I saw it as we came round the corner, the iron bracket over the gate with its sm
 
 Lowell had come up beside me with the goose. He didn't say a word. He took a taper out of his coat, and a flint, and he put them both in my hand.
 
-I stood on the cobbles of the yard on my toes, and I lit it. It took three tries. My hand wasn't steady. When it caught, and the little flame stood up inside the glass, a noise went up behind me that I will remember as long as I live. It came from a hundred and thirty-eight people and a goose. I don't think any of them could have said what it was for.
+I stood on the cobbles of the yard on my toes, and I lit it. It took three tries. My hand wasn't steady. When it caught, and the little flame stood up inside the glass, a noise went up behind me that I'll remember as long as I live. It came from a hundred and thirty-eight people and a goose. I don't think any of them could have said what it was for.
 
 Linnea was at my elbow. She had been there the whole time, I think. She held her ledger open against her chest, and there was a page in it that I had never seen, ruled into three columns in her small cold hand.
 
-"I have been keeping a third," she said. "Since the Stair. I have not shown it to anybody."
+"I've been keeping a third," she said. "Since the Stair. I've not shown it to anybody."
 
-"You do not have to."
+"You don't have to."
 
 "I know." She didn't look at me. She looked at the lamp. "I should like to read three lines. And then I shall shut it."
 
 I waited.
 
-"Column three. What he did." Her voice was level. "One. He let go of my hand so that we lived, and I wrote that I did not forgive it. Two. He went down after an old man with no Gift and his coat done up wrong, and did not ask anyone's leave. Three. He shut the cold on a floor, because the woman who had locked him up asked him to, and because it was right."
+"Column three. What he did." Her voice was level. "One. He let go of my hand so that we lived, and I wrote that I didn't forgive it. Two. He went down after an old man with no Gift and his coat done up wrong, and didn't ask anyone's leave. Three. He shut the cold on a floor, because the woman who had locked him up asked him to, and because it was right."
 
 "Linnea."
 
-"I have not finished." She turned a page, and turned it back. "I told you on the Stair that I do not forgive. I record. I said it to be cruel, and it was true, and I have been thinking about it ever since. It is a very long time to think about one sentence."
+"I've not finished." She turned a page, and turned it back. "I told you on the Stair that I don't forgive. I record. I said it to be cruel, and it was true, and I've been thinking about it ever since. It's a very long time to think about one sentence."
 
 She shut the book.
 
-"It appears," said Linnea, "that for me they are not different things."
+"It appears," said Linnea, "that for me they're not different things."
 
 I didn't trust my voice. I stood with my back to a hundred and thirty-eight people and an apple in my fist, and a little flame behind glass, and I did what I should have done on the Stair. I didn't say anything. I stood beside her, very close, so that our sleeves touched, and I left it there.
 
@@ -146,4 +146,4 @@ I turned round.
 
 He stood in the road a little way off, in a plain brown coat, with his hands hanging at his sides, bare and rather white, like the hands of a man who has just put a heavy thing down. There was no chair. There was no book. There was nobody behind him at all.
 
-"Master Thale," said Henrik Ferrow. "I should like a word, if you will give me one." He swallowed. "Not as the Examiner."
+"Master Thale," said Henrik Ferrow. "I should like a word, if you'll give me one." He swallowed. "Not as the Examiner."

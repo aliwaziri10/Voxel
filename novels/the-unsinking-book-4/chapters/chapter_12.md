@@ -2,13 +2,13 @@
 
 Lucan weighed what a coat weighs, and I was holding him over a drop of four stories with one hand.
 
-"I would like it known," he said, in a thin voice, "that I am not afraid."
+"I'd like it known," he said, in a thin voice, "that I'm not afraid."
 
 "I know."
 
-"I would like it known that this is not a thing I would do for anyone else."
+"I'd like it known that this isn't a thing I'd do for anyone else."
 
-"I know that too. Do not kick."
+"I know that too. Don't kick."
 
 We were crossing the gap between the Winding House roof and the roof of the tanners' loft, which was the width of a street and four stories above it, in the dark of the eleventh night. The Slate wall rose out of the lane below like a grey cliff. Beyond it the street ran on empty and lamp-lit, with a Warden at every crossing, and I could see the top of the nearest one's head, perfectly round, turned upward in the lamplight like a coin. I had Lucan by the wrist. I had the cold spread out of my hand into his sleeve, a single thin film of it, and I had never held one so for so long. I had taken the weight off people before, in a hurry, for the length of a breath. I had never carried one across a street.
 
@@ -22,13 +22,13 @@ The Warden below had turned. I saw his face come round and up, a pale smear unde
 
 "That's the third roof," said Lucan, when he could speak. "I counted. It's the third, and I have used every sentence I know."
 
-We had come out at dusk by the clerk's window, the three of us, and Linnea had stood at the foot of the stair with her pole and said nothing at all, which was worse than anything she could have said. Dross had been sitting there with his ledger open on his knees, detained. "I am to count what comes in and what goes out of this House," he had said, to the ceiling. "I cannot be expected to count what goes over it." Then he had turned his chair to face the wall and begun, very loudly, to count the bricks.
+We had come out at dusk by the clerk's window, the three of us, and Linnea had stood at the foot of the stair with her pole and said nothing at all, which was worse than anything she could have said. Dross had been sitting there with his ledger open on his knees, detained. "I'm to count what comes in and what goes out of this House," he had said, to the ceiling. "I can't be expected to count what goes over it." Then he had turned his chair to face the wall and begun, very loudly, to count the bricks.
 
 It had been her plan and Vey's. The cistern that fed the Terraces stood on the roof of the Hall, in a stone tank the size of a barn, with a bronze valve at either end. One feeds the pipe that runs under our wall. The other feeds a second pipe, an old one, which comes down the north side of the Terraces and ends in the House's own cellar behind a bricked-up arch. Vey had found it in a drawing in the stores, forty years old and spotted with damp. Nobody had used it since Anselm's father was a boy.
 
 "The north valve is shut," Vey had said. "It has been shut since the drawing. If somebody opens it, the old pipe will run, and the cellar will fill, and the House will have water. I have drawn it. I have drawn it twice."
 
-"It is bronze," Linnea had said, and looked at Lucan.
+"It's bronze," Linnea had said, and looked at Lucan.
 
 So we went by the roofs, because the streets belonged to the Wardens and the roofs belonged to nobody. Sorrel went first, because she could feel the wind, and she said where a slate would hold. Lucan went second, because he could soften iron and bronze with a touch, and I went last, because I was the lightest, and the loudest in every way that mattered, and because somebody had to be the anchor for somebody.
 
@@ -42,21 +42,21 @@ We stopped for a breath behind a chimney stack on the Salt Hall, where the wind 
 
 I didn't know what to say. I said, "It was a good letter."
 
-"It was a terrible letter. There were four errors." He almost smiled. "He was right about every one of them. That is what I cannot forgive." He put the scarf round his neck again, three turns. "Do not tell Drummond I said so. She will put it in a column."
+"It was a terrible letter. There were four errors." He almost smiled. "He was right about every one of them. That's what I can't forgive." He put the scarf round his neck again, three turns. "Don't tell Drummond I said so. She will put it in a column."
 
 "She has a column for it," said Sorrel, from the dark. "It's called Lucan."
 
-"That is not funny."
+"That's not funny."
 
 "It's a little funny," said Sorrel, which, from her, was a laugh.
 
 The fear came at the fifth roof. I hadn't expected it. It came in the form of a cold flat calm. I was crossing a gutter above a lamp, and the tile under my boot tilted, and I thought, as plainly as a bell, that I was going to fall and the fall was a long one. And the thought sent the cold out of me in one long flood. My boots left the slates. Lucan, who had hold of me, left them too.
 
-"Thale," said Lucan, rising, "you are lifting."
+"Thale," said Lucan, rising, "you're lifting."
 
 "I know."
 
-"We are both lifting."
+"We're both lifting."
 
 "I know." I could feel the lightness in my ears like water. The lamp in the lane went by below us like a coin at the bottom of a well. "Hold on."
 
@@ -66,13 +66,13 @@ The scarf went taut. It was Cindra's knitting. It didn't break. We swung out, th
 
 I breathed out. I breathed out longer than that. We came down onto the slates in a heap, all three of us, and lay there with our hearts going, and the tile that had caused all the trouble slid off the roof and fell into the dark and made a small, distant sound.
 
-"I will knit you another," said Sorrel. "It's a good scarf. It's the only one I have seen that works."
+"I'll knit you another," said Sorrel. "It's a good scarf. It's the only one I've seen that works."
 
 The cistern was on the roof of the Hall, as Vey had drawn it. It was bigger than I had thought. A great square tank of grey stone, brimming and black, with a coping round its rim and a smell of cold iron coming off it, and at either end a bronze valve as big as a dinner plate, green with age. The Hall was dark. I could see no Wardens. The Office had closed, I thought, and gone to bed.
 
 Lucan put his palm on the north valve.
 
-"It will be stiff," he said. He closed his eyes. I saw the Clay run down his arm, the faint warm flush that comes on him as it does on a man who is lifting something heavy, and the bronze under his hand softened and began to sag, a little, like butter by a fire. He gave a long, slow turn, and a longer one, and the wheel came round. "Now."
+"It'll be stiff," he said. He closed his eyes. I saw the Clay run down his arm, the faint warm flush that comes on him as it does on a man who is lifting something heavy, and the bronze under his hand softened and began to sag, a little, like butter by a fire. He gave a long, slow turn, and a longer one, and the wheel came round. "Now."
 
 The water went down with a roar.
 
@@ -88,7 +88,7 @@ They were kneeling in a ring round its foot, in the lamplight, thirty or forty o
 
 One of them was asleep on his knees. His hands had slid a little way down the stone, and his head had dropped on his chest, and the wall under his palms was growing, I thought, by the thickness of a hair.
 
-"They are children," said Lucan. He had stopped beside me with his hand on my arm. His voice was perfectly steady, and I have never been so afraid of a voice. "They are the third rank. My father sent them. I was in the room when he signed it. He said they were the only Slate that could be spared."
+"They're children," said Lucan. He had stopped beside me with his hand on my arm. His voice was perfectly steady, and I've never been so afraid of a voice. "They're the third rank. My father sent them. I was in the room when he signed it. He said they were the only Slate that could be spared."
 
 The nearest of them looked up.
 
@@ -98,7 +98,7 @@ Then she shut it. She turned her eyes down to the stone, and put her palms again
 
 She hadn't seen anyone. I think she had decided it a long time ago, as Dross had, and the Warden at the lip, and Brindle with his apple. It's the one Gift that every rank has. I didn't know until that night how many people in Highmarch were using it.
 
-We went down through the clerk's window, and the water was already running in the pump, and Vey stood at the spout with the old drawing in both hands and the water coming out into the trough in a thick bright rope, and he was crying openly, with great dignity, as a man weeps who has been right about a thing for forty years and hasn't once been thanked. "It works," he said. "It is not recorded that it did not."
+We went down through the clerk's window, and the water was already running in the pump, and Vey stood at the spout with the old drawing in both hands and the water coming out into the trough in a thick bright rope, and he was crying openly, with great dignity, as a man weeps who has been right about a thing for forty years and hasn't once been thanked. "It works," he said. "It's not recorded that it didn't."
 
 Linnea was waiting at the foot of the stair with a lamp and the ledger. She looked at the three of us, at the scarf hanging from Sorrel's fist in a green rope, at the slate dust on our knees. She didn't ask. She held out the pen to Lucan, as she had in the coal cellar, and said, "Every roof. Every count."
 
@@ -108,4 +108,4 @@ Linnea was waiting at the foot of the stair with a lamp and the ledger. She look
 
 SPENDING.
 
-"The Office is spending them," said Linnea. "It is a cost. I do not know yet whose."
+"The Office is spending them," said Linnea. "It's a cost. I don't know yet whose."
