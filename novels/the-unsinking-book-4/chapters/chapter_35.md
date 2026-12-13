@@ -96,7 +96,7 @@ It wasn't the cold that I knew. That had been a held breath, a ring a hand wide,
 
 I put my hand on the line, and reached down it, and the cold went with me.
 
-It went a very long way. It went farther than the light, along the hemp, down past the vines and the nests and the grey stone gone black, down past the place where the wall fell away altogether, and the line went on alone through nothing. I felt it the way you feel your own tooth with your tongue. A very long way below me there was a place where the line was held. It wasn't held by a hand. It was held by a habit. It had been held so long that the holding had grown its own roots, and sat in the dark like a knot in a tree.
+It went a very long way. It went farther than the light, along the hemp, down past the vines and the nests and the grey stone gone black, down past the place where the wall fell away altogether, and the line went on alone through nothing. I felt it the way you feel your own tooth with your tongue. Far below me there was a place where the line was held. It wasn't held by a hand. It was held by a habit. It had been held so long that the holding had grown its own roots, and sat in the dark like a knot in a tree.
 
 I took it out of its seat.
 

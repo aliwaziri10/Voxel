@@ -104,7 +104,7 @@ At the foot of the Upper Street, by the shaft gate, stood a very large man in a 
 
 "Very interesting boy," said Brindle.
 
-He held out the apple. It was a good one, red, with the shine still on it. I took it, because I didn't know what else to do, and I stood in the middle of the road holding it. He nodded at me, very slowly, and went on standing at his post, with his hands turned down to the cobbles and nothing at all under them.
+He held out the apple. It was a good one, red, with the shine still on it. I took it, because I didn't know what else to do, and I stood in the middle of the road holding it. He nodded at me, slowly, and went on standing at his post, with his hands turned down to the cobbles and nothing at all under them.
 
 The House gate lamp was out.
 

@@ -90,7 +90,7 @@ She stood up from behind it. She was in the same plain dark gown, with the ink o
 
 We sat. She didn't. She went to the shelves and took down the first of the little grey books, from the far left-hand end of the bottom row, and put it in my hands.
 
-It was very light. The cover was soft as a glove. Inside, in a hand that I shouldn't have known for hers, round and quick and very small, there was a date, and under it, a line.
+It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that I shouldn't have known for hers, round and quick and small, there was a date, and under it, a line.
 
 *First night of autumn. The Crown. Delver B., Basalt, aged forty, walked fourteen paces to the circle at the third hour. Hand on the ring. Eleven minutes. Carried down by four.*
 

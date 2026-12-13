@@ -166,7 +166,7 @@ It came down slowly, sheet by sheet, all over the room, settling on the boards a
 
 The Speaker had her hand over her mouth. She took it away.
 
-"It let go," she said. She said it in a small, astonished voice, as a person speaks who has put down a very heavy thing at the end of a very long road. "It has not done that since before I was born."
+"It let go," she said. She said it in a small, astonished voice, as a person speaks who has put down a heavy thing at the end of a long road. "It has not done that since before I was born."
 
 Nobody answered her. I stood with my aunt in my arms and the cold shut tight against my skin, and I looked at the woman who had written down the time that my mother walked into the earth, and I didn't know what I felt.
 

@@ -48,7 +48,7 @@ I looked at the cross. I had been looking at it, if I'm honest, since she drew i
 
 "The platform had three holds. The postern has one. And if I cannot tell you that it opens, we cannot plan around a door that might not."
 
-She was silent for a long time. Sorrel had turned her head and was looking at her. Fitch was looking at the chimney. I understood that she had been waiting all night for me to say it, and that she had hoped very much that I wouldn't.
+For a while she didn't speak. Sorrel had turned her head and was looking at her. Fitch was looking at the chimney. I understood that she had been waiting all night for me to say it, and that she had hoped hard that I wouldn't.
 
 "Conditions," said Linnea. "Cindra's rope. Fitch holds the rope. Sorrel counts aloud for you, in your ear, from the gutter, so you have a voice to come back to. You touch the door and nothing else. You drop the ring for a single count and not one beat longer. And you do not, Thale, you do not open it."
 

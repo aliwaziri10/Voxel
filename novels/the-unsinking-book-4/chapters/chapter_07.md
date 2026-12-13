@@ -98,7 +98,7 @@ I ate. It was the best soup I have ever had, and nobody had to tell me that.
 
 I was in the passage on my way to bed, half asleep on my feet, with the lightness pulling at my heels, when Sorrel came down the stairs three at a time with her hair on end and her boots in her hand. She caught my sleeve. It was well past midnight, and the House had gone quiet except for the kettle and a clerk snoring somewhere above us, and she didn't say anything. She pulled me up the stair by the arm, and out through the window, and along the ledge to the roof.
 
-The night was very still. The Well breathed in. It was a long time coming, a long count of ninety and beyond, and when it came it came hard, and every window in the House rattled in its frame.
+The night was still. The Well breathed in. It was slow in coming, a count of ninety and beyond, and when it came it came hard, and every window in the House rattled in its frame.
 
 "Look," said Sorrel. "Not at the Well. At the gate."
 

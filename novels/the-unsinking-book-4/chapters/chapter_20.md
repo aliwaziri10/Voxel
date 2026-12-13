@@ -92,7 +92,7 @@ There were four small black marks in it, each one neat, each one level.
 
 "He sent it back," said Lucan. His voice didn't change at all. "I burned it. I watched it burn in the boot room." He turned the sheet over, and looked at the fold, and at the softness of the fold. "This is a copy. He copied it out. In his own hand. With my mistakes."
 
-I didn't know what to say. A man might keep a thing to gloat over it. A man might keep it for the other reason. I couldn't tell which from the paper, and I didn't think that Lucan could, and I thought that not being able to tell was very likely the worst thing that had happened to him all week.
+I didn't know what to say. A man might keep a thing to gloat over it. A man might keep it for the other reason. I couldn't tell which from the paper, and I didn't think that Lucan could, and I thought that not being able to tell was likely the worst thing that had happened to him all week.
 
 "Do you want to take it?"
 

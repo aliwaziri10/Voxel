@@ -128,7 +128,7 @@ He went. Linnea had her pencil going before he was out of sight, and then she st
 
 "I did not see it," she said. "I have only that a man said it to himself. The Office will say that Dross is a person who counts clouds."
 
-The afternoon was very long. Cindra's fever came up again and she talked about flour. Sorrel stood at the drop. I sat on the plate and tried to think of a way to get twenty-seven sacks over a wall without lifting any of them, and every way began with my being somewhere else. The kitchen smoke went thin. In the middle of the afternoon it stopped altogether, and stayed stopped, and I didn't tell anybody, because Sorrel was looking straight at it.
+The afternoon dragged. Cindra's fever came up again and she talked about flour. Sorrel stood at the drop. I sat on the plate and tried to think of a way to get twenty-seven sacks over a wall without lifting any of them, and every way began with my being somewhere else. The kitchen smoke went thin. In the middle of the afternoon it stopped altogether, and stayed stopped, and I didn't tell anybody, because Sorrel was looking straight at it.
 
 Lucan hadn't come back.
 
@@ -148,6 +148,6 @@ I got water into her. She pushed the cup away and caught hold of my sleeve.
 
 "Nineteen when I ran." She swallowed. "They are reading them in order. They have not got to mine."
 
-Down in the dark, where the House was, one lamp was moving across the yard toward the wall, and another after it, very small and very steady.
+Down in the dark, where the House was, one lamp was moving across the yard toward the wall, and another after it, small and steady.
 
 "Emrys," said the girl, "the big ones are going to fight to stop them."

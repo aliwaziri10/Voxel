@@ -52,7 +52,7 @@ The grey Warden looked at the clerk. The clerk looked at his handkerchief. "On t
 
 "That is not how a record works," said the clerk.
 
-"It is exactly how a record works," said Vey, and for the first time I saw him smile. It was a very small, very bleak smile, the smile of a man who has found the only battlefield on which he can't be beaten.
+"It is exactly how a record works," said Vey, and for the first time I saw him smile. It was a small, bleak smile, the smile of a man who has found the only battlefield on which he can't be beaten.
 
 The grey Warden's face didn't change, but I saw his hand tighten on the paper.
 
@@ -88,13 +88,13 @@ Whisk.
 
 "I order you to stop!"
 
-Whisk, whisk. The clerk took a long step back. Anselm took one forward. It was a very slow dance, and a very silent one, and it went on across the whole width of the yard, until the clerk's heel struck the base of the pump and he sat down in the trough.
+Whisk, whisk. The clerk took a long step back. Anselm took one forward. It was a slow dance, and a silent one, and it went on across the whole width of the yard, until the clerk's heel struck the base of the pump and he sat down in the trough.
 
 A hundred and three people drew breath. I don't think I have ever heard such a silence. Then, somewhere at the back, a clerk from the Hall who had been asleep on our stair for three days began to clap. It was one pair of hands. Then it was ten. Then it was the whole yard, and the goats, and the children, and I saw Dross standing by the well with his ledger open and his pencil raised, and the look on his face was the look of a man who has been given a number he couldn't have invented.
 
 "That is," said Dross, softly, "a great many."
 
-The grey Warden rolled up the paper. He did it very slowly, and very carefully, as one folds a flag, and he looked at none of us.
+The grey Warden rolled up the paper. He did it slowly and with care, as one folds a flag, and he looked at none of us.
 
 "The Speaker will be informed," he said. "The order will be served again, under her seal. I would advise you all to consider your position." He turned to the gate. "I would advise you, above all, to be inside when it is done."
 

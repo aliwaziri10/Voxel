@@ -110,7 +110,7 @@ The ring was warm.
 
 It was as warm as breath. And there was a wind coming up out of the crack that ran all round it, a small wind, warm as a mouth, that went in, and waited, and went out.
 
-I could hear it counting. It was very low and very far down, and it wasn't a sound, it was a pressing in my knees. Three, and a long rest. Three. I had felt it all my life, I think, without once knowing what it was. I knelt there with the hum going over me and heard it count, and I didn't count with it.
+I could hear it counting. It was low and far down, and it wasn't a sound, it was a pressing in my knees. Three, and a long rest. Three. I had felt it all my life, I think, without once knowing what it was. I knelt there with the hum going over me and heard it count, and I didn't count with it.
 
 I made a fist. I lifted it. And I struck the iron ring, with the side of my hand, lightly, once, as one knocks at the door of a house in which one expects to be known.
 
@@ -136,7 +136,7 @@ I heard someone behind me begin to cry. I didn't turn round. I have never learne
 
 The ring moved.
 
-It didn't open. It only lifted, very slightly, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, grey with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
+It didn't open. It only lifted, a little, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, grey with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
 
 I held it. I didn't have to ask whose it was. I had been reading her cord for fifty days. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It's I.*
 

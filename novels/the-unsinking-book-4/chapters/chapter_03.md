@@ -128,7 +128,7 @@ He nodded slowly and sat looking at his hands. I got up. I went back inside, and
 
 "I think you know it and do not like it, which is a different thing." She looked at the ledger. She didn't write in it. "I have put a tick on the right. Only a tick. No words. If anyone reads this book, it is a tick."
 
-I stood there a moment and then sat down, quite suddenly, on the floor. My boots were coming off the boards again. They had been drifting up all afternoon, a hand's width at the worst, and Cindra had tied a loop of her hauling rope round my ankle and made the other end fast to the leg of the bench, as she had done once before. It was humiliating. It was also very useful, because it meant that for the first time in two days I could hold something still.
+I stood there a moment and then sat down all at once on the floor. My boots were coming off the boards again. They had been drifting up all afternoon, a hand's width at the worst, and Cindra had tied a loop of her hauling rope round my ankle and made the other end fast to the leg of the bench, as she had done once before. It was humiliating. It was also useful, because it meant that for the first time in two days I could hold something still.
 
 "What does it feel like?" said Linnea, very quietly.
 
