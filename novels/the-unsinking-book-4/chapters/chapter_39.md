@@ -12,7 +12,7 @@ On the plate was a bun. It was a small hard brown bun, and it had a currant in t
 
 "Fitch."
 
-"I have not eaten a bite. I looked at it every night. It was the hardest thing that I have ever done, and I have sat on three Wardens." He gave a sort of gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you would take the first bite, so that I know it has been done."
+"I have not eaten a bite. I looked at it every night. It was the hardest thing that I have ever done, and I have sat on three Wardens." He gave a gulp. "You may not want to eat it. You may want to keep it. But I should be very glad if you would take the first bite, so that I know it has been done."
 
 I took the first bite. I nearly lost a tooth. It was, without exception, the best bun that I have ever eaten, and I told him so, and he went red to the roots of his hair, and ate the other half in two swallows with his eyes shut.
 
@@ -104,7 +104,7 @@ I read it for three hours.
 
 I will not set down all that was in those books. It was a great deal. It was the long, patient, terrified life of a clever woman who had spent thirty years looking at a thing she could not understand, with a pencil. It was a page of numbers for every autumn's lean of the pillars. It was a list of the Delvers who had walked on the plate, and what they had lost, and the Delvers who had been asked to and said no, and the ones who had been ordered. It was nine hundred pages on a knock. It was one page that was nothing but the word *Isaura,* written eleven times, and a line drawn under it, and a blot.
 
-And the Speaker told me, standing at her window with her back to us all, the rest of it. She told it as Anselm had, flatly, in order, as a woman reads out a will. She did not leave out the thing that I should have liked to hear her leave out, which was that she had been afraid of me since the day that I was born.
+And the Speaker told me, standing at her window with her back to us all, the rest of it. She told it as Anselm had, flatly, in order, as a woman reads out a will. She did not leave out the thing that I should have liked to hear her leave out, which was that she had been afraid of me since the day that I was five.
 
 "You have the weight," said the Speaker. "I did not know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I do not mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he is the heaviest child I have ever seen."
 
@@ -118,15 +118,15 @@ I did not say anything. I was holding the little grey book, and I could not feel
 
 Nobody in the room moved. Linnea's pencil stopped.
 
-"I mean to seal it tomorrow," said the Speaker. "Forty men and three days. I have the order drawn. It would not open again from this side by any Gift that I know of, and I believe that it would not call anyone again, not you, not any of us." She turned from the window and looked at me with her small tired inked face. "I am not sure that it is right. I have never been sure of anything about that place. But I have watched it for thirty years and it has taken three people that I know of, and you have just stood in front of me and shown me that it will take no more."
+"I mean to seal it tomorrow," said the Speaker. "Forty men and three days. I have the order drawn. It would not open again from this side by any Gift that I know of, and I believe that it would not call anyone again, not you, not any of us." She turned from the window and looked at me with her small tired inked face. "I am not sure that it is right. I have never been sure of anything about that place. It took your mother. It very nearly took Brannoch, and it very nearly took you. And you have just stood in front of me and shown me that you are not afraid of it."
 
 "It will not take me."
 
-"That is what I should like to be told." She came and stood in front of me. She was not tall. I could see the grey in her parting. "I am asking you to prove it, Master Thale. I am not able to stop you, and I have stopped trying. I only ask that you show me, with your own feet, that the thing under that stone does not want you. If it does, I will seal it, and I will do it over your body if I must, and I will weep. And if it does not—"
+"That is what I should like to be told." She came and stood in front of me. She was not tall. I could see the grey in her parting. "I am asking you to prove it, Master Thale. I am not able to stop you, and I have stopped trying. I only ask that you show me, with your own feet, that the thing under that stone does not want you. If it does, I will seal it, and I will do it over your body if I must, and I will weep. And if it does not, I shall not."
 
-"Then you will not."
+"Then you will hold your hand."
 
-"Then I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It is a thing that I have found I can do."
+"I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It is a thing that I have found I can do."
 
 I stood up. I put the little grey book on the desk, very carefully, in the exact place that I had taken it from.
 
