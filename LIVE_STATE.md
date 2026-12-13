@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `164b3616` (2026-12-13 07:34 IST).
+Built from commit `cd466d3a` (2026-12-13 07:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `cd466d3a` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear, style fixes
 - `164b3616` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear, sub-beats: the slipped pipe and the fire
 - `de38f97c` 2026-12-13 07:34 IST: Book 4 ch23: The Long Ear
 - `1fb3ce70` 2026-12-13 07:34 IST: Book 4 ch22: What Is Not Put In, the pipe
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0ed43e93` 2026-12-13 07:30 IST: Book 4 ch19: Article the Ninth
 - `e5e86d7f` 2026-12-13 07:29 IST: Book 4 ch18: The Gate Swings, sub-beat: the children come in
 - `6d804dc3` 2026-12-13 07:29 IST: Book 4 ch18: The Gate Swings
-- `74d9ce16` 2026-12-13 07:29 IST: Book 4 ch17: Dough, hedge fix
