@@ -21,6 +21,13 @@ STRESS = re.compile(r"\b(?:how|what|where|whatever|wherever|who|as|than)\b[^,.;:
 def case(old, new):
     return new[0].upper() + new[1:] if old[0].isupper() else new
 
+# quoted Book wording and notices read aloud stay formal
+KEEP = ["matter of the weights you carry is not before the hall",
+ "Wherever the Book says he, it is to be read as whoever", "but only that it is true",
+ "It is for the safety of all", "Em, do not. *Do not.*", "because you will it to",
+ "Would you have had me come round", "nobody in it will be asked"]
+KEEP_PARAGRAPH = ["who is not a Delver", "\"The sitting is lost,\""]
+
 def swap(text, table, after="", guard=False):
     for a, b in table.items():
         def sub(m, b=b):
@@ -28,7 +35,7 @@ def swap(text, table, after="", guard=False):
                 return m[0]
             if guard:
                 before, rest = m.string[:m.start()], m.string[m.end():]
-                if re.search(r"\b(?:here|there|so|all|only|everything|nothing)\s+$", before, re.I):
+                if re.search(r"\b(?:here|there|so|all|only|everything|nothing|of|in|tied|whoever)\s+$", before, re.I):
                     return m[0]
                 if re.match(r"\s+(?:now|again|today|tonight|than|or)\b", rest):
                     return m[0]
@@ -46,10 +53,15 @@ def contract(t):
     return swap(t, NOT)
 
 def paragraph(p):
-    if p.startswith(("#", "<!--")) or COUNTS.search(p):
+    if p.startswith(("#", "<!--")) or COUNTS.search(p) or any(k in p for k in KEEP_PARAGRAPH):
         return p
+    for i, k in enumerate(KEEP):
+        p = p.replace(k, "\x00%d\x00" % i)
     bits = re.split(r"(\*[^*\n]+\*)", p)
-    return "".join(b if i % 2 else contract(b) for i, b in enumerate(bits))
+    p = "".join(b if i % 2 else contract(b) for i, b in enumerate(bits))
+    for i, k in enumerate(KEEP):
+        p = p.replace("\x00%d\x00" % i, k)
+    return p
 
 report = ["# Unsinking natural-voice pass", ""]
 for b in (1, 2, 3, 4):

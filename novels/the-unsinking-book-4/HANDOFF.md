@@ -10,6 +10,8 @@ Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinki
 - Checked: no clash for any name in the four books against the rest of the repo (Obbe clear; Barley is the grain). Dialogue by formal speakers in Book 4 has no contractions. No em dashes, digits, month or weekday names, or "particular" in any of the four books. Book 1 bells-as-hours are already gone.
 - This was a mechanical and targeted check, NOT a full line-by-line read of all four books.
 
+- 2026-12-14: all 5,744 changes of the natural-contraction pass (Books 1 to 4, all speakers) read; errors fixed in scripts/proofread_unsinking.py. Workflow run by Zia still PENDING; chapters unchanged until then.
+
 ## To do, in order
 1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker is not named on the page; BOOK_ARCS.md calls her Lady Harrowgate.
 2. Full human-style read: Book 4 chapters 17 to 23 and 29 to 34 for he/she/it clarity and continuity; check chapters 29 and 31 quote the paper the same way as chapter 25. Chapter 24 (about 2,080 words) is accepted; do not lengthen.
