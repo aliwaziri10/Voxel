@@ -1,0 +1,29 @@
+name: Proofread Unsinking All Books
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  proofread:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run the proofread script
+        run: python3 scripts/proofread_unsinking.py
+
+      - name: Save the changes
+        run: |
+          git config user.name "unsinking-proofread"
+          git config user.email "unsinking-proofread@users.noreply.github.com"
+          git add -A novels
+          if git diff --cached --quiet; then
+            echo "nothing to change"
+            exit 0
+          fi
+          git commit -m "ZIA-APPROVED: Unsinking Books 1 to 4, contractions and one-pass proofread"
+          git pull --rebase origin main
+          git push origin HEAD:main
