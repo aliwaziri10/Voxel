@@ -14,7 +14,7 @@ Sorrel lay flat with her ear to the slates. Lucan took one arm and I took the ot
 
 My boots were a hand clear of the slates. I had been lifting all week, and it did not go away overnight as it once had. Fitch saw them, and without a word he took hold of my ankle and did not let go of it again until we reached the top Terrace.
 
-The Valcourt house turned its back on the Well. We came at it from that side, the blind side, where there was nothing but grey stone and a drain and one small shutter high under the eaves. Lucan looked up at it for some time.
+The Valcourt house turned its back on the Well. We came at it from that side, the blind side, where there was nothing but grey stone and a drain and one small shutter high under the eaves. Lucan looked up at it for a long while.
 
 "The boot room," he said. "It does not latch. I used to go out by it."
 
@@ -80,9 +80,31 @@ The pebble in my seventh pocket had begun to grow hot. I put my hand over it. Th
 
 "Linnea will want it exactly."
 
-"Then you will copy it exactly, and I will tell you when you are wrong. I have some experience."
+"Then you will copy it exactly, and I will tell you when you are wrong. I have had a great deal of practice."
 
-I copied it on the blank back of a tailor's bill, which he had inside his coat. I copied the heading, and her name, and the sum, and the line through it. I drew the threes without having to think. He watched over my shoulder and made me do one word again. Somewhere below us a clock of the Office kind ticked, and the candle grew short.
+He looked about for paper. The desk had one drawer. He stood before it for a moment with his hand not quite on the knob, and I understood that this was a thing he had never done, not at ten, not ever. Then he pulled it out.
+
+There was no paper to spare in it. There was a stick of black wax, a second ruler, and one sheet, folded in three, worn soft along the folds as a paper goes when it has been opened very often.
+
+Lucan opened it. It was written in round careful letters that ran downhill. He did not need to read it, and I should not have read it, and I had seen the first line before I could look away. Dear Sir, I should like to be asked what I think.
+
+There were four small black marks in it, each one neat, each one level.
+
+"He sent it back," said Lucan. His voice did not change at all. "I burned it. I watched it burn in the boot room." He turned the sheet over, and looked at the fold, and at the softness of the fold. "This is a copy. He copied it out. In his own hand. With my mistakes."
+
+I did not know what to say. A man might keep a thing to gloat over it. A man might keep it for the other reason. I could not tell which from the paper, and I did not think that Lucan could, and I thought that not being able to tell was very likely the worst thing that had happened to him all week.
+
+"Do you want to take it?"
+
+He held it a long time. His thumb moved along the first line. Then he folded it in three, exactly on the old folds, and laid it back beside the wax, and turned it until it lay at the angle at which he had found it, and shut the drawer.
+
+"No," he said. "It is his." He put his back against the desk, where the floor creaked, and did not seem to hear it. "Fitch would tell me that I am being brave."
+
+"Fitch would offer you a bun."
+
+"Yes," said Lucan, and wiped his whole face on the end of the green scarf. "That is what I meant."
+
+In the end I copied the survey on the blank back of an old tailor's bill, which he had inside his coat. I copied the heading, and her name, and the sum, and the line through it. I drew the threes without having to think. He watched over my shoulder and made me do one word again. Somewhere below us a clock of the Office kind ticked, and the candle grew short.
 
 "Thale," came Sorrel's voice, very flat, from the foot of the back stair. "Wheels."
 
