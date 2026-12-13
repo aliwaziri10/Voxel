@@ -1,0 +1,29 @@
+name: Proofread Book 4
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  proofread:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run the proofread script
+        run: python3 scripts/proofread_book4.py
+
+      - name: Save the changes
+        run: |
+          git config user.name "book4-proofread"
+          git config user.email "book4-proofread@users.noreply.github.com"
+          git add -A novels/the-unsinking-book-4
+          if git diff --cached --quiet; then
+            echo "nothing to change"
+            exit 0
+          fi
+          git commit -m "ZIA-APPROVED: Book 4 allows contractions; one-pass proofread"
+          git pull --rebase origin main
+          git push origin HEAD:main
