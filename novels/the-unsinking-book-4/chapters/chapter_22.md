@@ -136,7 +136,7 @@ Linnea looked at her for a long moment. "Do you wish to go back?"
 
 "No."
 
-"Then do not offer it again. It will be taken up by some person who means well." She held out her new bandage for the child to see. "Can you tie a knot?"
+"Then do not offer it again. It will be taken up by a person who means well." She held out her new bandage for the child to see. "Can you tie a knot?"
 
 The girl considered the knot. "That one is wrong," she said. "It will slip."
 
@@ -163,5 +163,15 @@ Anselm was on his knees beside me before the second one ended. He laid his hand 
 "I cannot get my shoulders in that," he said.
 
 The scrape came a third time, and did not finish.
+
+He saw where I was looking. "It is a mile and a half," he said. "It is rock the whole way, over your head and under you. You will have a quarter of yourself in there, or less, and no room to turn, and if the valve at the far end is opened while you are in it you will drown in the dark, and I will be sitting here with my hand on the iron, hearing it."
+
+"Yes."
+
+"You will not go alone."
+
+"You cannot fit."
+
+"No," said Anselm, and his face worked. "I cannot."
 
 I began to take off my belt.
