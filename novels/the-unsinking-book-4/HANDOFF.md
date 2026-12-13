@@ -1,20 +1,23 @@
 # Handoff: The Unsinking, Book 4 (The Speaker's Silence)
 
-Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md in this folder. Verify every claim here against the live files before trusting it.
+Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and LEDGER_PART2.md in this folder. Verify every claim here against the live files before trusting it (LIVE_STATE.md first).
 
-## State
-- Chapters 1 to 31 are pushed. 1 to 16 proofread. 17 onward not second-read.
-- Live word counts (wc): ch.29 2194; ch.30 2380; ch.31 2112.
-- Short and needing sub-beats: ch.24 (about half length by file size), ch.31 (below the 2,300 floor), ch.29 (slightly below).
-- LEDGER.md stops at chapter 20 and needs entries for 21 to 31.
-- beat_map_approved is not set by Zia. Claude decides story questions on his behalf and says so.
-- Style bans are in CANON_LOCK.md. 2,300 to 2,700 words, ceiling 3,000.
+## State (2026-12-13)
+- All 40 chapters are drafted and pushed. Book total 94,390 words (live count). Arc One is complete: its last chapter ends the story and leaves one door open (Below).
+- Chapters 1 to 16 were proofread earlier. Chapters 17 onward have had a mechanical scan only; chapters 24 to 28 and 35 to 40 were scanned and fixed on 2026-12-13.
+- LEDGER.md stops at chapter 20; LEDGER_PART2.md covers chapters 21 to 40 and the state at the end.
+- beat_map_approved is not set by Zia. Claude decides story questions on his behalf and says so. The decisions are listed in BEAT_MAP.md (first seven) and LEDGER_PART2.md (eight more).
+- The beat map's plan for chapters 21 to 40 was not followed exactly. What happened: the paper in chapter 25 replaced the birthday in chapter 26; the Trial became the climb up the Hall wall (chapters 33 to 36); Altitude 4 and the Letting Go sit in chapter 35; the Speaker is shown in chapter 36; R2 is told in chapters 36 and 38; chapter 39 is the birthday and the Office; chapter 40 is the plate. LEDGER_PART2.md is the record.
 
-## End of chapter 31 (DELEGATED)
-- Birthday (day fifty) has not happened; the beat map's chapter 26 birthday was replaced by Ferrow's paper.
-- Ch.29: the paper says "every day as the Office is able"; the Office shut the door on purpose (Dross, the girl with the plait). Obbe is the Slate hand named once in ch.31 speech by the girl (check name against a repo-wide audit).
-- Ch.30: the House emptied; 138 taken to the Hall of the Terraces; Anselm walked down and was taken. He showed Emrys that Isaura's cord is a knot record (single knot ten fathoms, doubled a hundred, red thread a re-measure).
-- Ch.31: Ferrow signs "I did not keep it"; the paper is void on both sides. Emrys is free to leave the ring; Anselm is no longer protected. Ferrow says he has the afternoon free of his word.
+## To do, in order
+1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker's name is not on the page in this book; BOOK_ARCS.md calls her Lady Harrowgate. Decide whether the name appears in Book 5.
+2. Lift the chapters under the 2,300 floor without padding: ch.24 (about 2,100), 29 (2,194), 31 (2,112), 32 (1,899), 33 (1,910), 34 (1,819), 8, 9, 20, 22, 23. Chapters 32 to 34 are short but are the climb; add only sensory or character beats.
+3. Second read of chapters 17 to 23 and 29 to 34 (fresh eyes) for small slips. Known: ch.9 Lucan says "the three in the House who are named"; ch.3 has "something still" flagged earlier.
+4. Check the name "Obbe" (ch.31) against the whole repo before any reuse.
+5. Check that chapters 29 and 31 quote the paper the same way as chapter 25.
+6. The Arc One gate (SERIES_BIBLE.md): decide whether to publish Book 1 first, write Book 5, or both. Do not write Book 5 chapters before Zia confirms the gate.
+7. KDP front matter for Books 3 and 4 follows ../topics/kdp-manuscript-standards.md in memory (publisher name "Voxel Publications"); not started.
 
-## Next: Act Four, chapters 32 to 40
-Re-plan in sub-beats first. Ch.35 Letting Go and Altitude 4; ch.36 peak; chapters 37 to 39 the Speaker and the R2 reveal. Do not reveal that Isaura is alive before then.
+## Do not
+- Reveal anything about the Floor or the buried truth beyond what chapters 28, 35 and 36 say. The big reveals stay in Books 6 to 8.
+- Name the Speaker, the Slate boy, the girl with the plait or the young Warden without an audit over a full clone of the repo.
