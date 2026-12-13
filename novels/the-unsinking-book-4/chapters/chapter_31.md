@@ -86,6 +86,26 @@ I could not answer.
 
 "Good. Now take your filthy paper and go and frighten that man with it."
 
+Linnea said that I should not frighten anybody until I had practiced. She wanted someone to be Ferrow. Fitch offered and was refused, on the ground that he could not be unpleasant. In the end Sorrel did it. She had no gloves, so she drew a pair of Cindra's thick stockings up to her elbows, sat on a stone with her knees together, and smiled.
+
+It was a dreadful smile. She had studied it.
+
+"Master Thale," said Sorrel, without any rise or fall. "How well you look. I have brought you a chair, and there is no chair."
+
+"I have a question about the paper."
+
+"I have never broken a signed word. It is my habit. I also have gloves."
+
+"Were there carts?" I shouted. "Three carts! You liar!"
+
+"Stop," said Linnea. "You have lost. The moment that you call him a liar he has something to be hurt about, and he will go and be hurt about it instead. Ask. Only ask. Then shut your mouth, however long it takes."
+
+"How long will it take?"
+
+"Longer than you can bear," said Linnea. "Again."
+
+We did it five times. By the fifth I could ask a question and stand with my teeth together while a girl in stockings looked at me and said nothing whatever, and it was much harder than jumping off a roof.
+
 Ferrow came at noon. He had shaved. He had no chair this time, for he did not expect to need one before my birthday, but he had Dross, and Dross looked as though he had been up all night on a barrel.
 
 "You have had a sad evening," said Ferrow. "I will not intrude on it. Brannoch arrived safely. He is in a dry room. He asked for a broom."
@@ -118,13 +138,15 @@ Then he read. He read from the top, as most people do, pleasantly, with his hand
 
 The smile stayed where it was. Nothing else did.
 
-"One is not able," he said, after a moment, "when one's superiors forbid."
+I shut my mouth. The wind went by. A lantern chimney ticked as it cooled. I had so much to say that my jaw ached with it, about the lamp over the gate and the goose and the old man's buttons, and I kept my teeth together and looked at him, and Sorrel behind me breathed in threes.
 
-"Did they forbid it? Before you signed, or after?"
+"One is not able," he said at last, "when one's superiors forbid."
+
+"Did they forbid it before you signed, or after?"
 
 He did not answer.
 
-"Because if it was before, you wrote it knowing. And if it was after, you might have said to me that you could not keep it. You said the door had stuck."
+"Because if it was before, you wrote it knowing. And if it was after, you might have told me that you could not keep it. You said the door had stuck."
 
 "Warden," said Ferrow, without turning his head. "Was there a door at first light?"
 
@@ -137,6 +159,10 @@ Ferrow waited.
 "There were three carts and twenty-seven sacks. There was a door. You spoke to the hand. The hand asked to wait." The sweat was running into his eyes. "That is two," he whispered, to himself or to me. "That is two times that I have said it."
 
 Ferrow stood perfectly still. The wind moved the hem of the grey coat and nothing else about him. I had wanted to see him angry. What I saw was a man looking into the one drawer that he had always kept tidy.
+
+"Fifteen years," he said, not to us. "I have signed for coal, for boots, for persons. There was a widow on the lowest Terrace to whom I had promised a window. I put the glass in myself."
+
+Nobody knew what to do with the widow. I have thought about her since. I think that she was real, and that he had kept her carefully, as a thing to take out and look at on nights when he had done the other kind of work.
 
 At length he took out the grey book, found the stub of the torn leaf, and looked at it. He drew off his gloves, both of them, which I had never seen him do. His hands were small and pink and ordinary. He wrote a line, tore it out, and set it on the stile beside mine.
 

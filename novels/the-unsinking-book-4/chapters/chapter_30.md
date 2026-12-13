@@ -36,6 +36,16 @@ She shut her eyes. She turned her head a little, this way and that, as she does 
 
 It would have been funny. It was funny, and I heard myself make the noise of laughing, and it hurt the whole way up. These were people who had shared one ladle. I had seen the kitchen women give their own bread to the third rank and call them limpets and wipe their noses. It had taken Ferrow one empty day.
 
+"I could go," said Fitch suddenly. "It is not in the paper. I could go down and stand in the kitchen door." He was wringing the neck of the empty sack. "They listen to me about soup."
+
+"You have none."
+
+"No," said Fitch. He thought it through, and it was a painful thing to watch him do. "And if I go, who turns her?" He did not look at Cindra. "She has to be turned, the surgeon said, or she gets sores, and she will not let the rest of you, because you are bad at it."
+
+"I will not let him either," said my aunt.
+
+"You will," said Fitch, and sat down beside the door, and stayed.
+
 The little door in the wall showed as a square of yellow. Small shapes stood in a line before it. Some larger shapes came across the yard and got between, and the line broke, and made itself again farther along, and then I saw the gate.
 
 The House gate is very old. It had held a Slate wall against its face for more than a week, and the bar had bowed, and we had all heard it complain. Now people were lifting the bar off from the inside. They wanted to get out. There was bread on the other side of the wall, and the little door was only for children, and the big door was not yet open, and they meant to be standing by it when it was.
@@ -46,7 +56,13 @@ I had not heard him come. He was scratched from the thorn and grey with stone du
 
 "Did you see the carts?"
 
-"Loaded. Under covers. A Warden sitting on each." He breathed. "They are not going to drive them in. They are going to let people walk out to them, and take their names as they come."
+"Loaded. Under covers. A Warden sitting on each." He breathed. "They are not going to drive them in. They are going to let people walk out to them, and take their names as they come." He was quiet for a moment. "I saw the list. A woman was holding it under a lamp, and I lay on the step above her. It is ruled in two columns, the child and then the street. The sevens have a bar through them and every line ends with a full stop."
+
+"A full stop after a street?" said Linnea.
+
+"He cannot help it," said Lucan. "He puts one after the dog's name." He sat down very carefully on a stone. "My father wrote out those mothers. It would have taken him all night. I expect that he checked the spelling."
+
+Nobody had anything to say to him. The girl with the plait looked at him for a long while, and then she moved along the edge of the drop, away from where he sat.
 
 The gate swung. The bar must have fallen on the flags, for Sorrel flinched. Light came out of the little door and light came from the Wardens' side, and in between them the House began to empty.
 
@@ -80,7 +96,21 @@ Somebody set a hat in my lap.
 
 "Hold that," said Anselm.
 
-I held it before I understood. When I looked up he was already past me with his brown coat buttoned to the neck.
+I held it before I understood. He let himself down on his knees in front of me, with his back to the stile so that the man on the stool should see nothing but a brown coat.
+
+"Where is her cord?"
+
+I pushed up my sleeve. It had been on my arm so long that it had left its own pattern in the skin. He did not take it off. He turned my arm toward the fire and set his great blunt thumb on the first knot.
+
+"You have worn it for a keepsake," said Anselm. "It is a page. A single knot is ten fathoms. A doubled knot is a hundred. Where she has tied in a bit of the red thread, she went back and measured again." His thumb walked up my arm. "Feel it. Do not look. She read it in the dark."
+
+I shut my eyes. Under my finger there was a knot, and a knot, and a fat one, and then a place where the hemp had been worried soft, as though a person had stood a long while with it between her fingers.
+
+"What is that?"
+
+"That is where she was thinking." He drew my sleeve down and buttoned the cuff. "You will learn the rest by yourself. Cindra has the market sums. It is the same hand."
+
+When I looked up he was already past me with his brown coat buttoned to the neck.
 
 "No," I said. "Anselm. No. He is between. You are between, the whole way down."
 
@@ -88,7 +118,7 @@ I held it before I understood. When I looked up he was already past me with his 
 
 "You will not reach the gate."
 
-"There is nobody left at the gate, lad." He stopped, a pace short of the wall. "He has a hundred and thirty-eight people in the Hall, and they are there for want of you, and he cannot have you till your birthday unless you break your word. So he will begin on them. Unless he has something that he wants more for a few days." He touched his own chest. "Eleven years of cupboard. They cannot find the end of my line."
+"There is nobody left at the gate, lad." He stopped, a pace short of the wall. "He has a hundred and thirty-eight people in the Hall, and they are there for want of you, and he cannot have you till your birthday unless you break your word. So he will begin on them. Unless there is a thing that he wants more for a few days." He touched his own chest. "Eleven years of cupboard. They cannot find the end of my line."
 
 "You will tell him."
 
