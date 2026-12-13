@@ -28,13 +28,13 @@ I went in after the boots. The pipe was cold and it smelled of old pennies. Ther
 
 At three hundred the rope stopped me. I had come to the end of every washing line in the House, and the bell cord, and there was a small hard jerk at my ankle and no more. Somewhere behind, Fitch would be feeling it. I lay and thought about him, holding the end of a line with nothing to give. If I took it off, there would be no hauling me back. There would be no telling them anything. Linnea had arranged the whole of it so that I should not have to decide a thing like this alone in the dark.
 
-I gave three pulls, and a stop, and one. I waited. Very faint, from a long way down, came three pulls, and a stop, and one. Then there was one more, a hard one, which was not in the code at all, and which I knew at once. It meant don't you dare.
+I gave three pulls, and a stop, and one. I waited. Very faint, from a long way down, came three pulls, and a stop, and one. Then there was one more, a hard one, which was not in the code at all, and which I knew at once. It meant, do not dare.
 
 I untied it.
 
 We crawled. I do not know how long. The candle went out somewhere past the four hundreds, and there was no relighting it, and after that there was only her voice counting and the drag of her boots. My knees gave up and then my elbows. The pipe climbed, gently at first and afterwards not gently, and we slid back a little for every yard we gained, on a skin of wet rust. Once I put my face down on the iron and could not lift it. I thought of Anselm saying that the valve might be opened, and I listened for water so hard that I made it, a roar in my own ears, and lay with my heart banging and my mouth full of the taste of it.
 
-At seven hundred and something Sorrel's boots stopped. The hill had shifted here at some time and taken the pipe with it, and two lengths had slipped, so that one stood a hand down inside the other and left a mouth no bigger than a loaf of bread for a body to go through. Sorrel went through it sideways, saying several hauler's words. I got one arm and my head in and stuck.
+At seven hundred and fifty Sorrel's boots stopped. The hill had shifted here once and taken the pipe with it, and two lengths had slipped, so that one stood a hand down inside the other and left a mouth no bigger than a loaf of bread for a body to go through. Sorrel went through it sideways, saying several hauler's words. I got one arm and my head in and stuck.
 
 I could not go back. A person cannot crawl backward down a wet slope with his arm above his head. I lay with the iron edge across my ribs and each breath made me fatter than the last. There was no Clay here to soften it and no Fitch to pull. There was only the quarter of me that was left.
 
