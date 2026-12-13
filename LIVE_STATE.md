@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `95410d20` (2026-12-13 17:56 IST).
+Built from commit `9db945ac` (2026-12-13 17:56 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `9db945ac` 2026-12-13 17:56 IST: Book 4 ch37: fix timeline line (knocked, waited eleven years) and hedge wording
 - `95410d20` 2026-12-13 17:56 IST: Book 4 ch37: Whether or Not the Office Is Able (the House comes up the stair, the terms in writing, the gate lamp relit, Linnea's third column)
 - `e241b1fe` 2026-12-13 17:54 IST: Book 4 ch36: The Window (the Speaker seen; the knock heard by all; R2: the plate opened, the pillar was bait; the Well breathes out; the doors open)
 - `25aa558d` 2026-12-13 17:53 IST: Book 4 ch35: extend (Thinning cost, the scolding that sticks, the voices above, the clerk with the tea) and drop hedge phrasing
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1e78711d` 2026-12-13 09:29 IST: Book 4 ch28: The Line (the sounding, the three tugs, Isaura's last request, Ferrow keeps the letter of the paper)
 - `768b1e7e` 2026-12-13 09:27 IST: Book 4 ch27: What the Plate Took (Brindle at the stile; Anselm tells the thirty years; the clerk with the grey book; someone is counting)
 - `55366c99` 2026-12-13 09:26 IST: Book 4 ch26: Brannoch Crosses (the first cart, Anselm over the stile, Gifts dead on the plate, the night walk)
-- `1138b8b9` 2026-12-13 09:25 IST: Book 4 ch25: Terms (supplied by Zia; pushed verbatim, not in repo before)
