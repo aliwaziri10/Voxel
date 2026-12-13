@@ -128,6 +128,22 @@ We all looked down at the great grey bar across the Upper Street, with the print
 
 "Cindra would make it last eight," said Fitch, and then heard himself, and put the bread back in his pocket.
 
+When I came down, at last, the girl with the plait was waiting at the foot of the ladder. She had heard the word barley. Children who have been made to wait for their food hear it through any number of floors.
+
+"We can go back," she said. She had her hands behind her. "If there is not enough. They have food at the wall. After the shift."
+
+Linnea looked at her for a long moment. "Do you wish to go back?"
+
+"No."
+
+"Then do not offer it again. It will be taken up by some person who means well." She held out her new bandage for the child to see. "Can you tie a knot?"
+
+The girl considered the knot. "That one is wrong," she said. "It will slip."
+
+"Thale tied it."
+
+"Oh," said the girl, and looked at me with real pity, and undid it, and did it over, and Linnea permitted this with an expression that I would not have missed for a sack of barley.
+
 It was a little before noon that the pipe spoke. I had gone back down, because I could not look at the ridge any longer, and I was sitting on the flags with the dry iron against my ear and the belt across my knees. I had knocked three and one. I had knocked it twenty times and heard nothing, not even the man with the large ears. Anselm sat on his bucket across the cellar. Neither of us had said a word since the roof.
 
 "I did not tell you," said Anselm suddenly, "because the last person I told it to was asked about it, and she went."
