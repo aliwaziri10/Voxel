@@ -22,7 +22,7 @@ I saw her face turn up, small and white. I saw her look at the yard, at the trou
 
 "Lie down," said Linnea. "Backs to the stair. Feet on the backs in front. Make yourselves a beam."
 
-They did it. It was the most extraordinary sight I have ever looked down on. The back row lay with their shoulders against the bottom step, which was bedded in the rock, and set their feet against the shoulders of the middle row, and the middle row set their feet against the shoulders of the front, and the front row, lying on their backs with their arms straight up over their heads, put their palms against the foot of the wall. Vey lay in the second row with his ledger on his chest. The carter's wife had the baby tied to her front and was pushing with her heels. There was no weight in any of it. It did not need weight. It needed legs, and something that would not move behind them.
+They did it. It was the most extraordinary sight I have ever looked down on. The back row lay with their shoulders against the bottom step, which was bedded in the rock, and set their feet against the shoulders of the middle row, and the middle row set their feet against the shoulders of the front, and the front row, lying on their backs with their arms straight up over their heads, put their palms against the foot of the wall. Vey lay in the second row with his ledger on his chest. The carter's wife had the baby tied to her front and was pushing with her heels. There was no weight in any of it. It did not need weight. It needed legs, and a thing behind them that would not move.
 
 "Push," said Linnea.
 
@@ -95,6 +95,48 @@ He did not take it away.
 The wall went home against the tannery with a soft, thick thud. The weight came back in the same instant. I fell the length of the rope and was caught at the waist and swung into the side of the kitchen chimney, and below me a hundred people thumped down on the cobbles together and groaned as one. When I had my breath again and my head the right way up, I looked.
 
 The Slate had set. It stood square across the Upper Street, from the tannery wall to the old arch, taller than two men, grey and hard and with the print of two hundred hands in it. It had left our gate wide open on the lane. Forty children were standing there in the moonlight, looking in at us, and Cindra's kettle, and not one of them seemed to know whether they were allowed.
+
+They stayed where they were. They had been told so often what would happen if they came near our gate that they stood outside it in their grey sleeves, holding their sore hands away from their sides, and waited to catch the fever.
+
+Fitch got up first. He had lost a stocking and most of the back of his shirt. He did not say anything wise to them. He went to the kettle, which had come to rest against the gatepost, looked into it, and turned round with an expression of real tragedy.
+
+"It is empty," he said. "I have invited forty people, and it is empty."
+
+"You did not invite them," said Linnea, from the ground. "You pushed a wall off them."
+
+"Where I come from that is an invitation."
+
+The girl with the plait came as far as the line where the gate would close, and stopped with her toes on it. She looked past Fitch and past the rows of people picking themselves up, and she found me, hanging by the chimney like a ham.
+
+"Is it here?" she said. "The fever?"
+
+"There is no fever."
+
+"You said that through the wall. A person can say anything through a wall."
+
+Lucan was sitting on the bottom step with his head between his knees. He raised it. He unwound the green scarf, came to the gate, and stood on his own side of the line, so near to her that they were breathing the same air, and he breathed it on purpose, in and out, where she could see.
+
+"I am a Valcourt," he said. "My father sent you. Do you think he would have left me in a house with a fever in it?" He stopped. I watched him hear what he had said. "He would not have meant to," he finished, more quietly.
+
+She considered him for a long time. Then she stepped over the line.
+
+The small boy with no front teeth came after her, and then they all came, not fast, in a file, as they had been taught to go everywhere. The last was the boy from the lamp post. He stopped beside Dross, who had climbed back over the corner of the old arch and lost a button doing it.
+
+"Am I written down?" said the boy. "For pushing past my count?"
+
+Dross opened the ledger. He looked at the page, and at the boy's hands, which were bleeding a little at the nails.
+
+"I appear to have written nothing," said Dross. "It is very irregular. Go and wash."
+
+Linnea had not tried to get up. Her bandages had come off in the push, and she lay with her raw palms turned upward on her chest and counted the children in under her breath as they passed her head. At forty she stopped. She counted our own people after them, row by row, out of the list in Vey's ledger, which Vey held over her face. She went through the list once, and then she made him go back to the top.
+
+"One hundred and four," she said. "There should be five, with the Warden."
+
+"He is there, peeling," said Vey.
+
+"Then where is the Headmaster?"
+
+The brass goose stood on the step. It had been set down very carefully, facing the children.
 
 On the other side of the new wall, out of my sight now to the shoulders and then, as the rope turned, altogether, stood an old man in a nightshirt and a very patient man in a grey coat.
 
