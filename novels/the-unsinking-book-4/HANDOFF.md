@@ -1,23 +1,23 @@
 # Handoff: The Unsinking, Book 4 (The Speaker's Silence)
 
-Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and LEDGER_PART2.md in this folder. Verify every claim here against the live files before trusting it (LIVE_STATE.md first).
+Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and LEDGER_PART2.md in this folder. Verify every claim here against the live files before trusting it (LIVE_STATE.md first). Re-verify against live data; do not trust this doc at face value.
 
-## State (2026-12-13)
-- All 40 chapters are drafted and pushed. Book total 94,390 words (live count). Arc One is complete: its last chapter ends the story and leaves one door open (Below).
-- Chapters 1 to 16 were proofread earlier. Chapters 17 onward have had a mechanical scan only; chapters 24 to 28 and 35 to 40 were scanned and fixed on 2026-12-13.
-- LEDGER.md stops at chapter 20; LEDGER_PART2.md covers chapters 21 to 40 and the state at the end.
-- beat_map_approved is not set by Zia. Claude decides story questions on his behalf and says so. The decisions are listed in BEAT_MAP.md (first seven) and LEDGER_PART2.md (eight more).
-- The beat map's plan for chapters 21 to 40 was not followed exactly. What happened: the paper in chapter 25 replaced the birthday in chapter 26; the Trial became the climb up the Hall wall (chapters 33 to 36); Altitude 4 and the Letting Go sit in chapter 35; the Speaker is shown in chapter 36; R2 is told in chapters 36 and 38; chapter 39 is the birthday and the Office; chapter 40 is the plate. LEDGER_PART2.md is the record.
+## State (2026-12-14, verified live from a fresh clone after the all-books run)
+- All 40 chapters drafted and pushed. Book total about 94,000 words. Arc One complete (chapter 40 leaves one door open, Below).
+- Contractions approved by Zia 2026-12-14 for Books 2 to 4; Book 1 also run for series consistency (Zia may reverse). Narration and casual speakers contract; formal speakers (Linnea, Ferrow, Lowell, Speaker, Dross, Anselm, Vey, clerks) and all italic notes, letters and logs do not.
+- All-books run (commit 9d169df6, script `scripts/proofread_unsinking.py`, workflow `.github/workflows/proofread-unsinking.yml`, report `novels/the-unsinking-series/PROOFREAD_ALL_REPORT.md`): contractions now 87 to 100 per 10,000 words in all four books (before: B1 15, B2 0.1, B3 0, B4 95); narration "very" capped near five per chapter (now 15 to 20 per 10,000, before 19 to 30).
+- Book 4 repairs confirmed live: ch.38 "*Did not.*" restored (the text says "two words more"); ch.35, 38, 40 knock phrase back to "it is I"; ch.8, 31, 38, 39 Ferrow notes and log formal again; ch.25 "words in it's" fixed; ch.36 "three words more carefully" (was "two"); ch.37 "the next five words" (was "four").
+- Checked: no clash for any name in the four books against the rest of the repo (Obbe clear; Barley is the grain). Dialogue by formal speakers in Book 4 has no contractions. No em dashes, digits, month or weekday names, or "particular" in any of the four books. Book 1 bells-as-hours are already gone.
+- This was a mechanical and targeted check, NOT a full line-by-line read of all four books.
 
 ## To do, in order
-1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker's name is not on the page in this book; BOOK_ARCS.md calls her Lady Harrowgate. Decide whether the name appears in Book 5.
-2. Full proofread: follow PROOFREAD_PLAN.md. Chapter 24 (2,108 words) is accepted by Zia on 2026-12-14; do not lengthen it. Chapters within about 200 words of the floor are fine. Chapters 32 to 34 are shorter than that but are the climb; add only sensory or character beats, never padding.
-3. Second read of chapters 17 to 23 and 29 to 34 (fresh eyes) for small slips. Known: ch.9 Lucan says "the three in the House who are named"; ch.3 has "something still" flagged earlier.
-4. Check the name "Obbe" (ch.31) against the whole repo before any reuse.
-5. Check that chapters 29 and 31 quote the paper the same way as chapter 25.
-6. The Arc One gate (SERIES_BIBLE.md): decide whether to publish Book 1 first, write Book 5, or both. Do not write Book 5 chapters before Zia confirms the gate.
-7. KDP front matter for Books 3 and 4 follows ../topics/kdp-manuscript-standards.md in memory (publisher name "Voxel Publications"); not started.
+1. Zia: read chapters 35 to 40 (the ending) and say yes or change. The Speaker is not named on the page; BOOK_ARCS.md calls her Lady Harrowgate.
+2. Full human-style read: Book 4 chapters 17 to 23 and 29 to 34 for he/she/it clarity and continuity; check chapters 29 and 31 quote the paper the same way as chapter 25. Chapter 24 (about 2,080 words) is accepted; do not lengthen.
+3. Zia decisions still open: Book 3 Rib-cut disagreements and the ch.6 "up/down" flag (Book 3 HANDOFF); Book 2 list B and list D (Book 2 HANDOFF).
+4. Arc One gate (SERIES_BIBLE.md): decide Book 1 first, Book 5, or both. Do not write Book 5 before Zia confirms.
+5. KDP front matter for Books 3 and 4 (publisher name "Voxel Publications"); not started.
 
 ## Do not
-- Reveal anything about the Floor or the buried truth beyond what chapters 28, 35 and 36 say. The big reveals stay in Books 6 to 8.
+- Reveal anything about the Floor or the buried truth beyond chapters 28, 35 and 36. Big reveals stay in Books 6 to 8.
 - Name the Speaker, the Slate boy, the girl with the plait or the young Warden without an audit over a full clone of the repo.
+- Contract inside italic notes, logs or letters, or in a paragraph that counts words.
