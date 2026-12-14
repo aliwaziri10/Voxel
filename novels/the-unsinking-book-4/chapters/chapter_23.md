@@ -74,13 +74,13 @@ He looked down at the flask. "I was told to," he said. "I did it very well." The
 
 I didn't stay to hear the rest. I got my shoulder to the slatted door and went out into the thorn and the wind, and the wind took me.
 
-I had forgotten. I had been nailed down under the hill for so long, and I had spent so little, that when the open sky came round me all of my own lightness came back at once. My boots left the grass. I had no belt and no one on the end of the rope but a boy a mile and a half away. I went up as high as the lintel of the spring-house and was still going, and Sorrel came out of the door dripping, took one flying leap, and caught the trailing scarf.
+I had forgotten. I had been nailed down under the hill for so long, and I had spent so little, that when the open sky came round me all of my own lightness came back at once. My boots left the grass. I had no belt, no rope, and nobody within a mile and a half who could have hauled me back. I went up as high as the lintel of the spring-house and was still going, and Sorrel came out of the door dripping, took one flying leap, and caught my ankle.
 
 "You're a great deal of trouble," said Sorrel, and towed me.
 
-It's ten paces to the hut. She walked them with the scarf over her shoulder and me bobbing behind. The door was shut. There was no smoke, and no sound, and the latch was stiff with cold. Above us the pillars of the Crown leaned out against a white sky, much farther than I had seen them before.
+It's ten paces to the hut. She walked them with my ankle in her fist and me bobbing behind like a kite. The door was shut. There was no smoke, and no sound, and the latch was stiff with cold. Above us the pillars of the Crown leaned out against a white sky, much farther than I had seen them before.
 
-The hut was one room. A bed, a table, a chimney with a heap of grey ash, and along the wall a shelf of glass jars clouded with dust. The basket stood on the table. There were cores in it, set out in a row, neatly, and one whole apple, which she was saving.
+The hut was one room. A bed, a table, a chimney with a heap of grey ash, and along the wall a shelf of glass jars clouded with dust. The basket stood on the table. There were cores in it, set out in a row, neatly, and one whole apple, which somebody was saving.
 
 Cindra lay on the floor by the chimney with the iron poker in her hand and the end of it against the pipe where it came through the wall. Her left leg wasn't lying as a leg should.
 
