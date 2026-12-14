@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a6839e69` (2026-12-14 05:37 IST).
+Built from commit `1e566469` (2026-12-14 05:37 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `1e566469` 2026-12-14 05:37 IST: Book 4 ch23: rope was untied in the pipe, so Sorrel catches an ankle, not the scarf; apple line no longer jumps ahead to Cindra
 - `a6839e69` 2026-12-14 05:37 IST: Book 4 ch20 and ch22: clear the he/she ambiguities (father with the pen, Cindra named), candle held by Lucan
 - `6ef3f326` 2026-12-14 05:36 IST: Book 4 ch18: headcount matches the 103 in ch17 and 18 (102 present, Headmaster missing)
 - `6460b6fb` 2026-12-14 05:35 IST: Book 4 ch19: restore full chapter after accidental placeholder push; "the question" fix for the over-the-wall line
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `444a718a` 2026-12-14 03:52 IST: Create proofread-unsinking.yml
 - `80e874b8` 2026-12-14 03:51 IST: Create proofread_unsinking.py
 - `7be4415b` 2026-12-14 03:38 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
-- `1e2da34e` 2026-12-14 03:37 IST: Book 4: second-pass trims script (21 hand-judged edits)
