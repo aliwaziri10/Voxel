@@ -36,7 +36,7 @@ The plan was hers, and she had made it in the night, lying on her back with her 
 
 Lowell looked at the dough in Fitch's arms. He could count as well as anybody. "At a hand in ten counts," he said slowly, "that's a long breath indeed."
 
-"At a hand in ten counts it can't be done at all." Linnea didn't soften it. "It's on the right. But dough isn't Slate in a breath. Thale saw a thumb deep from a child who was asleep. If a sleeping child can go a thumb, a hundred and three who are awake may go a great deal. I don't know how much. I'll not know until it's too late to learn anything from it."
+"At a hand in ten counts it can't be done at all." Linnea didn't soften it. "You're right. But dough isn't Slate in a breath. Thale saw a thumb deep from a child who was asleep. If a sleeping child can go a thumb, a hundred and three who are awake may go a great deal. I don't know how much. I'll not know until it's too late to learn anything from it."
 
 "And if the children push against us?" said Vey.
 
@@ -134,7 +134,7 @@ That was when Sorrel came in from the yard. She didn't run. She walked, and she 
 
 "Counted what?" said Linnea.
 
-"Two nights. I said two. It was six, and then five, and then three, and I took one off each time because they had gone that way, and it doesn't go that way." She shut her eyes. "It's not saving up till morning. It's full. It's coming tonight."
+"Two nights. I said two. It was five, and then five, and then three, and I took off a little more each time because they had gone that way, and it doesn't go that way." She shut her eyes. "It's not saving up till morning. It's full. It's coming tonight."
 
 "When tonight?" I said, and she opened her eyes and looked at the children asleep in their rows on the floor.
 
