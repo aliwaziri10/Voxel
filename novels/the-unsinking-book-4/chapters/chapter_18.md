@@ -130,7 +130,7 @@ Dross opened the ledger. He looked at the page, and at the boy's hands, which we
 
 Linnea hadn't tried to get up. Her bandages had come off in the push, and she lay with her raw palms turned upward on her chest and counted the children in under her breath as they passed her head. At forty she stopped. She counted our own people after them, row by row, out of the list in Vey's ledger, which Vey held over her face. She went through the list once, and then she made him go back to the top.
 
-"One hundred and four," she said. "There should be five, with the Warden."
+"One hundred and two," she said. "There should be a hundred and three. Four, with the Warden."
 
 "He's there, peeling," said Vey.
 
