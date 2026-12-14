@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4667fa8e` (2026-12-14 05:35 IST).
+Built from commit `6460b6fb` (2026-12-14 05:35 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `6460b6fb` 2026-12-14 05:35 IST: Book 4 ch19: restore full chapter after accidental placeholder push; "the question" fix for the over-the-wall line
 - `4667fa8e` 2026-12-14 05:35 IST: Book 4 ch17: fix Sorrel's gap count to match ch16, "You're right" for Lowell's sum (proofread read, ch.17 to 23)
 - `b67230bd` 2026-12-14 04:06 IST: ZIA-APPROVED: Unsinking batch 1, second natural-contraction pass, Books 1-4
 - `2f9b9dae` 2026-12-14 04:03 IST: Unsinking: handoffs for Books 1 to 4 after verified contraction pass
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1e2da34e` 2026-12-14 03:37 IST: Book 4: second-pass trims script (21 hand-judged edits)
 - `e593d702` 2026-12-14 03:35 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
 - `e038d7ee` 2026-12-14 03:33 IST: Create proofread-book4.yml
-- `e7342d76` 2026-12-14 03:33 IST: Book 4: one-pass proofread script (contractions approved by Zia 2026-12-14)
