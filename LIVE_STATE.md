@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `6460b6fb` (2026-12-14 05:35 IST).
+Built from commit `6ef3f326` (2026-12-14 05:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:35 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:36 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6ef3f326` 2026-12-14 05:36 IST: Book 4 ch18: headcount matches the 103 in ch17 and 18 (102 present, Headmaster missing)
 - `6460b6fb` 2026-12-14 05:35 IST: Book 4 ch19: restore full chapter after accidental placeholder push; "the question" fix for the over-the-wall line
 - `4667fa8e` 2026-12-14 05:35 IST: Book 4 ch17: fix Sorrel's gap count to match ch16, "You're right" for Lowell's sum (proofread read, ch.17 to 23)
 - `b67230bd` 2026-12-14 04:06 IST: ZIA-APPROVED: Unsinking batch 1, second natural-contraction pass, Books 1-4
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7be4415b` 2026-12-14 03:38 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
 - `1e2da34e` 2026-12-14 03:37 IST: Book 4: second-pass trims script (21 hand-judged edits)
 - `e593d702` 2026-12-14 03:35 IST: ZIA-APPROVED: Book 4 allows contractions; one-pass proofread
-- `e038d7ee` 2026-12-14 03:33 IST: Create proofread-book4.yml
