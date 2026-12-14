@@ -74,7 +74,7 @@ It was one stroke, long and black and perfectly level, made with a good pen and 
 
 "She didn't see it," I said. "She heard it."
 
-The pebble in my seventh pocket had begun to grow hot. I put my hand over it. Three thousand and thirty fathoms. There was a bottom. Somebody had measured the way to it with a cord and an echo, and somebody else had sat down at a clean desk and ruled it out of the world, and had then put it in a frame where he could look at it while he worked. I didn't know why a man would keep the thing he had struck. I looked at the level black line for a long while, and I thought that it was like the letter with the four errors. He liked to have it by him, corrected.
+The pebble in my seventh pocket had begun to grow hot. I put my hand over it. Three thousand and thirty fathoms. There was a bottom. Somebody had measured the way to it with a cord and an echo, and somebody else had sat down at a clean desk and ruled it out of the world, and had then put it in a frame where he could look at it while he worked. I didn't know why a man would keep the thing he had struck. I looked at the level black line for a long while, and I thought that it was like the letter with the four errors. The man with the pen liked to have it by him, corrected.
 
 "We can't take it," said Lucan. "The frame is screwed to the wall, and the screws are painted."
 
@@ -114,7 +114,7 @@ In the end I copied the survey on the blank back of an old tailor's bill, which 
 
 "One minute more," I said. I hadn't finished. There was a line under the last line, half hidden by the edge of the frame, where the wood came down over the paper. It was smaller than the rest, and it wasn't struck. Perhaps the man with the pen had never seen it.
 
-Lucan laid his finger on the corner of the frame, and the Clay came, and the little brass screw softened and bent, and the wood lifted away from the glass by the width of a straw. I put my eye to the gap. I held the candle so close that the wax ran on my knuckles.
+Lucan laid his finger on the corner of the frame, and the Clay came, and the little brass screw softened and bent, and the wood lifted away from the glass by the width of a straw. I put my eye to the gap. Lucan held the candle so close that the wax ran on his knuckles.
 
 It was in her square small hand. Sounding witnessed, it said, and the cord held, by A. Brannoch.
 

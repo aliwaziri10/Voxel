@@ -74,7 +74,7 @@ I looked at Anselm. He had risen from the bucket so fast that it went over.
 
 We went up to the gatehouse roof, all of us, me on the end of a rope like washing. The morning was clear to the very top of the ridge. The Crown stood there in its broken ring, every pillar leaning out, and at the foot of it was the dark patch of thorn and the small grey lid of the surveyors' hut. No thread stood up from it. I looked until my eyes ran.
 
-"She has put out the fire at last," said Fitch. "She has been sensible."
+"Cindra has put out the fire at last," said Fitch. "She has been sensible."
 
 "She has never been sensible before breakfast."
 
