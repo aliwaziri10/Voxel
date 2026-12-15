@@ -4,23 +4,33 @@ Purpose: so no other session redoes or undoes these. Newest entries at the top. 
 
 Base commit for this session: bddeb251cde3435abe38f90386dbc0b6006723c7 (2026-12-15). Series log: novels/the-unsinking-series/FINAL_READ.md.
 
-## Claim
-- Book 1 ch.23 to 40 claimed for the final read, 2026-12-15. Do not start these chapters in another session.
+## Standing rules for every profile (Zia, 2026-12-15)
+1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
+2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
+3. Every profile records every change in the ledger and proofread log as it goes (file, what changed, what is done, what is left), so the next profile does not repeat the task.
 
-## Changes made to chapter files
-- ch26 (commit f649899): "Fifteen coppers, and a bun" changed to "Sixteen coppers, and a bun". The baker counts out fifteen, then a sixteenth, then the bun. COUNTED: diff against the old file shows this one line only.
+## PREPARED, NOT YET IN THE REPO (waiting for Zia to upload the files)
+Do not redo this work. To check if it is live: chapter_26.md contains "Thirty sacks". If it does, these are done.
+Made from commit 6b94851. Files: chapters 26, 27, 31, 33, 34, 35, 37, 39 and LEDGER.md.
+- ch26: thirty sacks at the landing, six per barrow load, five trips. Closes open item 1 below. LEDGER.md ch26 entry matches.
+- ch27: "a low arch I hadn't noticed in the spring" to "hadn't noticed before" (it is still spring).
+- ch31, ch33, ch34: Fitch's Reserve no longer printed as "six" (CANON_LOCK: never printed). ch33 also: the spilled crate's box no longer "still hung under the shelf".
+- ch35: Linnea is no longer "forty steps up and half the town away".
+- ch37: removed "exactly as the mother of the girl had done" (she never held his face).
+- ch39: Linnea was in the infirmary three weeks, not a fortnight (matches ch29 and the dates).
 
-## Chapters read in full, no change needed
-- ch23, ch24, ch25: READ. Day numbers match (43rd sitting, 47th proof, 49th barrel). Powers match CANON_LOCK (one body weight off, sealed rock a quarter, Float ends from the toes). The Speaker is "her" in ch23 and ch24, matching the ch38 fix.
-- ch26: READ, one fix above.
+## Already live
+- ch26 (commit f649899): "Fifteen coppers, and a bun" to "Sixteen coppers, and a bun". COUNTED: one line.
+- ch28 and ch29 (commit f767c8a): third lamp unlit in ch28; ch29 Crush matches CANON_LOCK.
+
+## Read status
+- ch23 to ch40: READ in full, 2026-12-15. Do not read them again. No change needed in ch23, 24, 25, 28, 29, 30, 32, 36, 38, 40 beyond the live fixes above.
+- Books 2 to 4: only a word scan for the sack, Reserve, Speaker, Flint Band and stores details (no clash found). Their final read is NOT done and is unclaimed.
 
 ## Mechanical scan of all 40 chapters at the base commit (COUNTED)
 - Em dashes: 0. Digits in body: 0. Month or weekday names: 0 (the one "May" hit is the word in dialogue, ch31).
-- The numbered-bell hours listed in the old HANDOFF (ch6, 7, 9, 10, 12): none remain. Remaining bell mentions are signals (cage bell, hall bell, noon bell), left as they are.
-- Words by wc (includes the heading line, about 4 extra words): below 2,300 in ch03, 04, 05, 06, 07, 11, 15, 17, 19, 20, 25, 35, 39, 40 (lowest ch03, 2,229). The contraction pass on 2026-12-14 shortened them. NOT padded. Charter: no padding to a number. Decision for Zia whether the 2,300 floor still applies to this finished book.
+- Numbered-bell hours listed in the old HANDOFF: none remain.
+- Some chapters are below 2,300 words after the contraction pass. NOT padded (charter: no padding to a number).
 
-## Found, not fixed (needs Zia's decision, not a mechanical error)
-1. ch26 sack count. The boy says six sacks at the landing. Emrys figures a six-sack barrow at about four of him. He then makes five trips, and on the fifth "only two sacks were left", yet the fifth trip is still "three of me in flour and iron". Six sacks cannot give five loads of six. Fix needs a choice: more sacks at the landing, or a lighter barrow per trip. The LEDGER entry repeats the same numbers. GUESSED: later chapters do not depend on the sack count (not yet read).
-
-## Still to read (in strict order)
-- ch27 to ch40, then a cross-check of Book 1 facts against Books 2 to 4 (belt stones, Band colors, Speaker, Ferrow, Isaura pillar, dates).
+## Found, being fixed by the pending upload
+1. ch26 sack count: six sacks could not give five loads of six.
