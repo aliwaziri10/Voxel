@@ -2,7 +2,9 @@
 
 This file is the place to see how far the final read has got. Where it disagrees with an older "open items" list in a book HANDOFF.md, this file is newer.
 
-🔒 Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 1 ch.06 bell, then Book 2, then Book 3.
+🔒 Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 2, then Book 3.
+
+🔒 Book 1 ch.1 to 19 (full re-read, because the earlier read of them was never logged) and the Book 1 cross-check against Books 2 to 4 claimed by a second Claude (Zia profile) session, 2026-12-15. Log: novels/the-unsinking-book-1/PROOFREAD_LOG.md. Do not start these in another session. Book 1 ch.20 to 40 is done, do not read it again.
 
 ## Standing rules for every profile (Zia, 2026-12-15)
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
@@ -11,19 +13,23 @@ This file is the place to see how far the final read has got. Where it disagrees
 4. FREE HAND (Zia, 2026-12-15, written into START_HERE.md as Rule 0g): fix anything, in any book, without asking. Frozen files and CANON_GUARD story rules still stand.
 
 ## Progress (2026-12-15, checked live in the second session of the day)
-- Book 1 ch.1 to 19: read by another session (reported by Zia; that session logged nothing). Its one finding, the Flint Band color, is fixed.
-- Book 1 ch.20 to 40: read in full. All the fixes prepared earlier are now LIVE: ch26, 27, 31, 35, 37, 39 (commits on 2026-12-15 10:5x IST), and ch33 and ch34 (this session: commits 3c90369 and 781e319). Ch33: the first crate's box "had gone over the edge after it" (it no longer "still hung under the shelf"), and "six draws", "Linnea said six" and "Five." no longer print Fitch's Reserve. Ch34: "a Loam boy's six" and "spent his six" now read "Reserve" and "all of it".
+- Book 1 ch.1 to 19: read by another session (reported by Zia; that session logged nothing). Its one finding, the Flint Band color, is fixed. Being re-read now (claim above).
+- Book 1 ch.20 to 40: read in full. All the fixes prepared earlier are now LIVE: ch26, 27, 31, 35, 37, 39 (commits on 2026-12-15 10:5x IST), and ch33 and ch34 (this session: commits 3c90369 and 781e319). Ch33: the first crate's box "had gone over the edge after it" (it no longer "still hung under the shelf"), and "six draws", "Linnea said six" and "Five." no longer print Fitch's Reserve. Ch34: "a Loam boy's six" and "spent his six" now read "Reserve" and "all of it". A second session also read ch.23 to 40 on the same day against the same commit and found the same problems; its three pushes (ch26, ch28, ch29, listed under Fixed) are live and compatible with the above.
 - Book 4 ch.14 to 16: checked live against the repo. They are the chapters written on 2026-12-13, with the contraction pass applied and Sorrel's gaps now five, five, three (days one, six, eleven, fourteen). Ledger already covers them. No change needed.
 - Book 4 ch.17 to 23: read in full in order, fixed and stamped (commits 4667fa8 to 1e56646). Do not read them again.
 - CANON_LOCK (series): the Reserve line now matches the page. Books 2 and 3 have characters count draws throughout ("three draws", "I have five more"), so the rule is: the narrator never prints a Terrace's daily total or a stat block, but a character may count draws in dialogue. Do not strip those counts out of finished books (commit 8070e36).
 - NEXT, unclaimed: Book 2 ch.1 to 40 (full read). Book 3 ch.1 to 40 (full read). Book 4 ch.24 to 34 (full read), then ch.35 to 40 (the ending; under Rule 0g this no longer waits for Zia).
 
 ## Found and not yet fixed
-- Book 1 ch.06 line 113: "the bell rang for noon" is a bell used as an hour. Replace with the sun overhead.
 - Book 3 ch.23 (1,866 words) and ch.24 (1,715 words), Book 4 ch.32, 33, 34 (1,843, 1,861, 1,758 words) are under the 2,300 floor. Charter: never pad to a number. Add a real sub-beat only if the read shows the chapter is thin.
+- Book 1 is also under 2,300 by wc in ch03, 04, 05, 06, 07, 11, 15, 17, 19, 20, 25, 35, 39, 40 (lowest ch03, 2,229, wc includes the heading line). Same rule: not padded, a decision logged in the Book 1 PROOFREAD_LOG.
 - "something" hedges: about 48 hits across the four books, nearly all ordinary uses. Zia's rule: do not hunt filler words for their own sake. Only fix one if a chapter read shows it standing in for a named feeling (for example Book 1 ch.05 line 53, Book 3 ch.05 line 89).
 
 ## Fixed
+- B1 ch06: "the bell rang for noon" (a bell used as an hour) now "with the sun standing over the yard" (commit 3177639).
+- B1 ch26: the baker's payment is "Sixteen coppers, and a bun" (he counts fifteen, then a sixteenth) (commit f649899).
+- B1 ch28: the third lamp is unlit in the wind, so the flame that leans is the second lamp's and the narrator stands "beside" the third lamp, not in its light (commit f767c8a).
+- B1 ch29: the physician's Crush line now matches CANON_LOCK: "Three days of ache, and a second one this moon would lock her Terrace for a season" (was "no Bearing for a moon") (commit f767c8a).
 - B1 ch10: Ferrow's Flint Band "black and glassy" to "pale and glassy" (matches ch5).
 - B1 ch19, 20, 21: sitting count. Ch.1 to 5 give three failures before the audit, so the ch.20 sitting is the fourth.
 - B1 ch20: Anselm's "child on the ledge path" line was said "the morning before" (ch.19), not "that morning".
