@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `33ae32ec` (2026-12-15 10:25 IST).
+Built from commit `f6498997` (2026-12-15 10:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:25 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:34 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:37 IST | 2026-12-14 05:38 IST | ok |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f6498997` 2026-12-15 10:34 IST: Proofread B1 ch26: coppers count matches the baker's payment (sixteen, not fifteen)
 - `33ae32ec` 2026-12-15 10:25 IST: ZIA-APPROVED: Book 1 ch38, Speaker finding line (the Speaker is not a man)
 - `0dc35aad` 2026-12-15 10:23 IST: Unsinking final read log: Book 1 to ch.22, Book 2 and 3 open items checked
 - `357f483d` 2026-12-15 10:23 IST: ZIA-APPROVED: Book 1 ch21, he has now lost four sittings, not three
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b67230bd` 2026-12-14 04:06 IST: ZIA-APPROVED: Unsinking batch 1, second natural-contraction pass, Books 1-4
 - `2f9b9dae` 2026-12-14 04:03 IST: Unsinking: handoffs for Books 1 to 4 after verified contraction pass
 - `c6461a59` 2026-12-14 04:03 IST: ZIA-APPROVED: Unsinking Books 1 to 4, contractions and one-pass proofread
-- `e4977fa8` 2026-12-14 04:02 IST: ZIA-APPROVED: Unsinking contraction pass, fixes after reading every change
