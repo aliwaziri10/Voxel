@@ -30,7 +30,7 @@ She reached the landing at the top and sat down on it all at once, as if a strin
 
 "It's the same Well."
 
-"No, it's not. I've looked at the ceiling of an infirmary for a fortnight." She looked down at her leg, and then at the hand that held the pole. "I've been lying on my back for a fortnight, and I've worked out a fact. It's going to be very hard for me to be a person who isn't carried. I was sure I'd hate it. It turns out I hate being helped. It's a different thing, and I don't think I knew."
+"No, it's not. I've looked at the ceiling of an infirmary for three weeks." She looked down at her leg, and then at the hand that held the pole. "I've been lying on my back for three weeks, and I've worked out a fact. It's going to be very hard for me to be a person who isn't carried. I was sure I'd hate it. It turns out I hate being helped. It's a different thing, and I don't think I knew."
 
 "You can be helped by us."
 
