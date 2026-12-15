@@ -48,7 +48,7 @@ I've seen the Well every day of my life. I had never looked into it upside down.
 
 Not you. Not heavy. Not now.
 
-For a moment nothing came. I thought I had spent it all, that there's a bottom to Lift as there is a bottom to a Loam boy's six, and that I had found it. I said the words again, aloud, with my mouth full of coat. The cold didn't come down my arm. It was in my arm already. It had to come from farther in, and it came slowly, from under my ribs, from a place I hadn't known had any warmth left to give.
+For a moment nothing came. I thought I had spent it all, that there's a bottom to Lift as there is a bottom to a Loam boy's Reserve, and that I had found it. I said the words again, aloud, with my mouth full of coat. The cold didn't come down my arm. It was in my arm already. It had to come from farther in, and it came slowly, from under my ribs, from a place I hadn't known had any warmth left to give.
 
 The crate rose under my palm.
 
@@ -62,7 +62,7 @@ He opened his hands. I took mine off the lid. The crate had all its weight back 
 
 I never heard it land.
 
-I came back over the lip feet first, because that was where my feet wanted to be, and hung on the tether a yard above the shelf. Fitch lay on his back. His hands were held up over his chest with the fingers curled, and the palms were all open again, and he was looking at them with surprise. His Band showed on his wrist. He hadn't Crushed. He had spent his six and stopped, with nothing left over, which is a thing Linnea would have written down with two lines under it.
+I came back over the lip feet first, because that was where my feet wanted to be, and hung on the tether a yard above the shelf. Fitch lay on his back. His hands were held up over his chest with the fingers curled, and the palms were all open again, and he was looking at them with surprise. His Band showed on his wrist. He hadn't Crushed. He had spent all of it and stopped, with nothing left over, which is a thing Linnea would have written down with two lines under it.
 
 "I opened them," said Fitch.
 
