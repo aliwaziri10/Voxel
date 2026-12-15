@@ -20,7 +20,7 @@ It was thirty paces up the hill. Two flat stones in a dry wall, and beyond them 
 
 "Anselm is a fool about that hill. That's not the same as a wall being a wall." Her eyes narrowed. She was thinking, through the pain, and I watched her do it. "Your mother used to say that the Wardens wouldn't work up there. The office people. She said they came over the stile with their palms out and couldn't find the bottom of anything."
 
-That was all we had. It was one sentence that a dead woman had said over a market sum. I stopped. I had never, in my own head, called her that before. I didn't know why I had done it now, and I didn't like it, and there was no time.
+That was all we had. It was one sentence that a dead woman had said over a market sum. I stopped. I had never, in my own head, called my mother that before. I didn't know why I had done it now, and I didn't like it, and there was no time.
 
 There was time for the leg. I wouldn't carry her up a hill with it hanging. I tore the blanket into strips with my teeth, and Sorrel held the poker along the outside of the break while I laid two slats from the broken bed against the other side, and I wound the strips round all three and knotted them as tight as I could. Cindra didn't make a sound. She looked at the ceiling with her lips pressed white and her whole body as stiff as a plank, and when I pulled the last knot she said, in a voice that I had never heard from her, a long quiet word that I won't set down.
 
@@ -82,7 +82,7 @@ Nothing happened. He laid the other one beside it. He frowned. He shut his eyes 
 
 "Sir," he said, "there's no ground."
 
-There was ground. I was lying on it. It was short turf and grey stones, and it was cold, and I could feel it under my cheek. I could feel a thing that I hadn't felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels weren't lifting at all.
+There was ground. I was lying on it. It was short turf and grey stones, and it was cold, and I could feel it under my cheek. I could feel my own weight, plain and ordinary, which I hadn't felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels weren't lifting at all.
 
 It was very quiet. I noticed that as I lay there. On the hill outside the wall the wind had been tugging at the thorn and the grass, and a bird somewhere had been complaining of the hour. Inside the ring there was none of it. The grass didn't move. The air lay on my face like a hand. It was the quiet of a room in which somebody has just stopped speaking, and I had the strongest feeling, with my cheek on that cold turf, that somebody had.
 
