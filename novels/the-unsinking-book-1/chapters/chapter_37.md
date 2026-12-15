@@ -132,7 +132,7 @@ He sat down in the dust with me in his lap. Neither of us said anything. His arm
 
 "In a column of its own."
 
-I could see the yard properly now, in the grey light, with the lamps all out and the hundred faces gone. Cindra had put down the stocking at last. She didn't say a word about the weather or my boots. She knelt in the dust and took my face in both her blue hands, exactly as the mother of the girl had done, and held it. I let her.
+I could see the yard properly now, in the grey light, with the lamps all out and the hundred faces gone. Cindra had put down the stocking at last. She didn't say a word about the weather or my boots. She knelt in the dust and took my face in both her blue hands, and held it. I let her.
 
 It was then that a clerk in the Speaker's grey came in at the gate.
 
