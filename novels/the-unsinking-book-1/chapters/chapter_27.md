@@ -58,7 +58,7 @@ The cold came down my arm, and it was a thin cold, as a quarter of anything is t
 
 I nodded, as a boy nods who's considering. It was easy. I was very cold.
 
-That was when I saw the door. It stood in the back wall behind the iron pen, a low arch I hadn't noticed in the spring, when crates had been stacked in front of it. It had a new padlock on it, bright as a coin among the old black iron, and a smear of fresh mortar around the frame. I looked away at once. I don't think he saw me look. I don't think he missed much.
+That was when I saw the door. It stood in the back wall behind the iron pen, a low arch I hadn't noticed before, when crates had been stacked in front of it. It had a new padlock on it, bright as a coin among the old black iron, and a smear of fresh mortar around the frame. I looked away at once. I don't think he saw me look. I don't think he missed much.
 
 Fitch met me at the top of the stairs with the lamp oil in both arms and a plain bun in his teeth. He took it out to speak.
 
