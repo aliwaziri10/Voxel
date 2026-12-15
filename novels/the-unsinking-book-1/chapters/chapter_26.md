@@ -16,7 +16,7 @@ A boy knocked at the yard gate, and Cindra went out to it with the chit still in
 
 He was the baker's smaller boy, floured to the elbows. I stayed at the window. He took his cap off to speak to her, which told me how bad it was.
 
-"The flour is at the landing," he said. "Six sacks. It has stood since yesterday and the damp is getting in, and the master's two boys can't push a barrow along the lip road, they've tried, they sat down in it. Is the cart out?"
+"The flour is at the landing," he said. "Thirty sacks. It has stood since yesterday and the damp is getting in, and the master's two boys can't push a barrow along the lip road, they've tried, they sat down in it. Is the cart out?"
 
 His eyes went to the shape under the sheet in the corner of the yard. One end of it showed, with a bare nail in the tailboard where the tag had hung.
 
@@ -58,7 +58,7 @@ Cindra went out when the lamps were being lit, to ask Linnea's mother whether a 
 
 My father's coat lay on top, folded the way she folds everything, which is hard. It was brown hauler's cloth, heavy as a dropped sack, with tar in the cuffs. I told myself I wanted it for the cold, and that was true, since I had Linnea's stairs to thank for knowing the cold was coming. It was also true that I wanted the coat. It was too wide in the shoulders and it smelled of rope, and when I put it on I stopped being a boy sneaking out and became a hauler going to work. I should say I asked. I didn't.
 
-The landing at the wheel house stood empty, with one lamp, six sacks in the wet under a tarpaulin and a two-wheeled barrow with a crooked handle that the baker's boys had abandoned in a temper. Each sack was larger than Linnea. I loaded them with my own arms, one at a time, and stood at the handles and did what I had been taught.
+The landing at the wheel house stood empty, with one lamp, thirty sacks in the wet under a tarpaulin and a two-wheeled barrow with a crooked handle that the baker's boys had abandoned in a temper. Each sack was larger than Linnea. I loaded the first six with my own arms, one at a time, and stood at the handles and did what I had been taught.
 
 "Hands," I said aloud, because there was nobody to write it down.
 
@@ -80,7 +80,7 @@ I made five trips. The cold came a little earlier on each. By the second it sat 
 
 Linnea's rule was simple. If I said boots, I stopped. On the fourth trip I said it, aloud, to the barrow, in the middle of the road, and nobody wrote it down and nobody said stop. It turned out that Linnea's rule had been Linnea.
 
-I took the fifth trip because only two sacks were left, and because a boy who has got away with four trips thinks he can afford a fifth. The wind was in my teeth by then. The lamps leaned. The baker's gate stood open with cellar light on its hinges, thirty strides ahead of me, and I had covered perhaps twenty of them when the paving let go.
+I took the fifth trip because it was the last, and because a boy who has got away with four trips thinks he can afford a fifth. The wind was in my teeth by then. The lamps leaned. The baker's gate stood open with cellar light on its hinges, thirty strides ahead of me, and I had covered perhaps twenty of them when the paving let go.
 
 It went fast. One heel, then the other. I rose the height of a hand with the barrow still in my fists, and the barrow rose with me, three of me in flour and iron, and I let go of it. It dropped with a crash that shook the lane. I didn't hear it. I was already reaching. The lamp post at the corner of the baker's gate was iron set in stone, the nearest fixed thing, as Anselm says, and I took it with both arms and both knees and hung there while the wind tried to take the rest of me out over the rail. The belt of stones swung out under me like a plumb line and pulled sideways. That was all that kept me.
 
@@ -90,7 +90,7 @@ I don't know how long I held on. The cold went up through my chest into my throa
 
 A square of paper was tied to the post at the height of my chest. The wind had been slapping it against my face for as long as I had hung there. I pulled it down, string and all, and put it in my father's pocket without reading it. I couldn't have read it. The lamp was swimming.
 
-The baker came out with a lantern at the crash. He took in the barrow on its side, the sacks, and the boy attached to his lamp post, and said a word I won't write down, and he took me by the belt, not the coat, as you take in a kite, and walked me into the cellar. He stood the last two sacks inside himself, grunting, and wouldn't let me touch them.
+The baker came out with a lantern at the crash. He took in the barrow on its side, the sacks, and the boy attached to his lamp post, and said a word I won't write down, and he took me by the belt, not the coat, as you take in a kite, and walked me into the cellar. He and his two boys carried the sacks down into the cellar, grunting, and wouldn't let me touch them.
 
 "You're the color of my dough," he said.
 
@@ -140,4 +140,4 @@ A LOAD GOES OVER THE LIP AT THE THIRD LAMP. LIGHT FOR THE CARRYING, THREE CRATES
 
 I read it twice. I did the sum, because I couldn't help it, and it came out to coal until the summer and flour until the autumn and the jar man's whole shelf.
 
-I had passed that post four times with my palm on the wall beside it, and the paper hadn't been there on the fourth. A stranger had waited until I went back for the last two sacks and tied it there. I turned the string over in the candle. The knot in it was a cage hitch.
+I had passed that post four times with my palm on the wall beside it, and the paper hadn't been there on the fourth. A stranger had waited until I went back for the last load and tied it there. I turned the string over in the candle. The knot in it was a cage hitch.
