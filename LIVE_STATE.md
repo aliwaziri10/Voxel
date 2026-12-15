@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f6498997` (2026-12-15 10:34 IST).
+Built from commit `86473a0e` (2026-12-15 10:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `86473a0e` 2026-12-15 10:34 IST: Book 1 PROOFREAD_LOG: claim ch23-40, record ch26 fix and open findings
 - `f6498997` 2026-12-15 10:34 IST: Proofread B1 ch26: coppers count matches the baker's payment (sixteen, not fifteen)
 - `33ae32ec` 2026-12-15 10:25 IST: ZIA-APPROVED: Book 1 ch38, Speaker finding line (the Speaker is not a man)
 - `0dc35aad` 2026-12-15 10:23 IST: Unsinking final read log: Book 1 to ch.22, Book 2 and 3 open items checked
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `4667fa8e` 2026-12-14 05:35 IST: Book 4 ch17: fix Sorrel's gap count to match ch16, "You're right" for Lowell's sum (proofread read, ch.17 to 23)
 - `b67230bd` 2026-12-14 04:06 IST: ZIA-APPROVED: Unsinking batch 1, second natural-contraction pass, Books 1-4
 - `2f9b9dae` 2026-12-14 04:03 IST: Unsinking: handoffs for Books 1 to 4 after verified contraction pass
-- `c6461a59` 2026-12-14 04:03 IST: ZIA-APPROVED: Unsinking Books 1 to 4, contractions and one-pass proofread
