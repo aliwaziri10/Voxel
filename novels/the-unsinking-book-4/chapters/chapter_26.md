@@ -62,9 +62,9 @@ Then the dust settled and the note was gone, and the ring was as quiet as a chur
 
 "It does," said Anselm. He was looking at his boots. He put on his hat, and took it off again, and Lucan, who had never in his life been of use to anybody that he hadn't been told to be of use to, stepped over without being asked and took the hat out of the old man's hands, and held it.
 
-We made our camp inside the ring, in the lee of the nearest pillar, where Ferrow's Wardens had left a chair. It was lying on its side where the young one had dropped it. Fitch set it upright and sat in it with an air of ruinous satisfaction and announced that it was the best chair he had ever sat in, which I believe to be true, since it was the only chair he had ever sat in that was built to carry the Examiner.
+We made our camp inside the ring, in the lee of the nearest pillar. Fitch stood a sack of barley on end against it and sat on that with an air of ruinous satisfaction, and announced that it was the best seat he had ever had, which I believe to be true, since it was the only one he had ever been permitted to eat.
 
-We built a lean-to out of the cart and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he couldn't bear it.
+Fitch and Lucan took the cart to pieces on the path and passed it over the wall in boards, and we built a lean-to out of the boards and four blankets, and a fire at the foot of the pillar out of the wood bundle, and Fitch put the kettle on, and then took it off again, because the dent in the lid had been bothering him since the second shift of soup, and he couldn't bear it.
 
 "One moment," said Fitch. "I've been meaning to do this for a week."
 
@@ -104,7 +104,7 @@ We ate barley. It was a thin gruel and there was a good deal of it, and Cindra t
 
 I let him go. I don't think that I could have borne it that night either.
 
-The wind went round to the east after dark and brought a little rain, and then took it away. Ferrow's Wardens lit their lanterns at the foot of the path, a little ring of yellow beads far down in the black. Sorrel curled up inside the lean-to with her coat over her ears. Fitch snored in the chair. Lucan lay in his scarf with his eyes open. I lay down beside Cindra's door, with my hand on its edge, and listened to her breathe, and fell asleep with the belt digging into my hip, and for a long time didn't dream at all.
+The wind went round to the east after dark and brought a little rain, and then took it away. Ferrow's Wardens lit their lanterns at the foot of the path, a little ring of yellow beads far down in the black. Sorrel curled up inside the lean-to with her coat over her ears. Fitch snored on his sack. Lucan lay in his scarf with his eyes open. I lay down beside Cindra's door, with my hand on its edge, and listened to her breathe, and fell asleep with the belt digging into my hip, and for a long time didn't dream at all.
 
 When I did, I was counting.
 
@@ -142,7 +142,7 @@ The silence came down on the ring so suddenly that I heard my own heart in it. I
 
 "You were four." She was shaking. "I counted."
 
-Fitch had woken in his chair and was standing in the middle of the ring with a blanket held out in front of him like a shield. Lucan had the poker. Linnea lay where she had fallen, flat on her back with her skinned palms turned up to the sky, saying a number over and over under her breath, and I think it was the number of times she had written my name that month.
+Fitch had woken and was standing in the middle of the ring with a blanket held out in front of him like a shield. Lucan had the poker. Linnea lay where she had fallen, flat on her back with her skinned palms turned up to the sky, saying a number over and over under her breath, and I think it was the number of times she had written my name that month.
 
 Anselm rolled off me. He sat up. He didn't let go of my belt.
 
