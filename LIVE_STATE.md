@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `61ccfe0b` (2026-12-15 10:53 IST).
+Built from commit `ac17ebbb` (2026-12-15 18:12 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `ac17ebbb` 2026-12-15 18:12 IST: Book 4 CANON_LOCK: style line matches the approved all-speakers contraction pass
 - `61ccfe0b` 2026-12-15 10:53 IST: Proofread B1 ch31: Reserve number no longer printed (CANON_LOCK)
 - `34da3a82` 2026-12-15 10:53 IST: Proofread B1 ch26: thirty sacks, so five barrow trips add up
 - `5a91da4c` 2026-12-15 10:52 IST: Proofread B1 ch39: Linnea was in the infirmary three weeks, not a fortnight
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `33ae32ec` 2026-12-15 10:25 IST: ZIA-APPROVED: Book 1 ch38, Speaker finding line (the Speaker is not a man)
 - `0dc35aad` 2026-12-15 10:23 IST: Unsinking final read log: Book 1 to ch.22, Book 2 and 3 open items checked
 - `357f483d` 2026-12-15 10:23 IST: ZIA-APPROVED: Book 1 ch21, he has now lost four sittings, not three
-- `939c46d3` 2026-12-15 10:22 IST: ZIA-APPROVED: Book 1 ch19 and ch20, sitting count matches ch1-5 (today is the fourth); Anselm's line was the morning before
