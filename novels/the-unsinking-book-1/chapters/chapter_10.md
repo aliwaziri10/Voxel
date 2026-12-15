@@ -34,7 +34,7 @@ Idris Lowell sat on a stool by the window with his hands on his knees. He didn't
 
 Ferrow sat behind the desk, sharpening a penknife.
 
-He was a long, neat man in a grey coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him at the gate on the third day of spring and across the yard on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, black and glassy, sat on his wrist. As I watched, he drew the blade along a small grey stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
+He was a long, neat man in a grey coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him at the gate on the third day of spring and across the yard on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, pale and glassy, sat on his wrist. As I watched, he drew the blade along a small grey stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
 
 "Sit, Master Thale."
 
