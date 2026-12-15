@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4c6d9574` (2026-12-15 18:41 IST).
+Built from commit `c3e56d42` (2026-12-15 18:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:28 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-15 18:41 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-15 18:42 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `c3e56d42` 2026-12-15 18:42 IST: Proofread B4 ch26: no Examiner's chair in the camp (Ferrow's Wardens carried it off in ch.25 and it returns in ch.28); cart passed over the wall in bo
 - `4c6d9574` 2026-12-15 18:41 IST: Proofread B4 ch25: Ferrow says the Delver "never held his Gift again" (ch.26 Anselm says it took his Gift; "for a season" clashed)
 - `352f7569` 2026-12-15 18:39 IST: Book 4 PROOFREAD_LOG: stamp ch.24 and ch.25
 - `7c039a6c` 2026-12-15 18:39 IST: Proofread B4 ch25: Wardens come back for the chair (both had left); grit "lay still", not a glove that "wasn't dancing"
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `10181531` 2026-12-15 18:16 IST: FINAL_READ: log Book 4 ch.17 to 23 read pass and fixes (so nobody redoes them)
 - `ac17ebbb` 2026-12-15 18:12 IST: Book 4 CANON_LOCK: style line matches the approved all-speakers contraction pass
 - `61ccfe0b` 2026-12-15 10:53 IST: Proofread B1 ch31: Reserve number no longer printed (CANON_LOCK)
-- `34da3a82` 2026-12-15 10:53 IST: Proofread B1 ch26: thirty sacks, so five barrow trips add up
