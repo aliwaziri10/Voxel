@@ -26,7 +26,7 @@ The tall physician in the leather apron had come out at the end of the morning. 
 
 "A Crush."
 
-"Three days of ache and no Bearing for a moon." She looked at his bandages and made a small noise in her throat. "She was carrying dye jars, her mother says. Down a stair, in a gale." It wasn't a question, and nobody answered it. "That's a great many jars. Go in, if you like. Don't let her sit up."
+"Three days of ache, and a second one this moon would lock her Terrace for a season." She looked at his bandages and made a small noise in her throat. "She was carrying dye jars, her mother says. Down a stair, in a gale." It wasn't a question, and nobody answered it. "That's a great many jars. Go in, if you like. Don't let her sit up."
 
 Fitch didn't go in. He held the bun and looked at the wall.
 

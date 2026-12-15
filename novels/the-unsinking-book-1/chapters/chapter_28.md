@@ -2,7 +2,7 @@
 
 The stair beside the third lamp had forty steps, and I counted every one, because Anselm says a man should know how far he has to fall.
 
-It began behind the rail where the lamp light gave out, a gap no wider than a door where an iron chain hung slack from two rusted rings. The watch never lit the third lamp until the wind dropped, and on the fifty-ninth day of spring the wind didn't drop. It came up out of the Well in long warm pushes, one after another, and the lamp flame leaned toward the drop like a dog straining at a lead. I had stood at that rail three times since the market and never once looked over the chain. This evening I stepped over it, and I didn't feel clever.
+It began behind the rail where the lamp light gave out, a gap no wider than a door where an iron chain hung slack from two rusted rings. The watch never lit the third lamp until the wind dropped, and on the fifty-ninth day of spring the wind didn't drop. It came up out of the Well in long warm pushes, one after another, and the flame at the second lamp leaned toward the drop like a dog straining at a lead. I had stood at that rail three times since the market and never once looked over the chain. This evening I stepped over it, and I didn't feel clever.
 
 I want to be exact about the promise, because I've been exact about it ever since. In the loft I had said, "I'll not go through it." I had said it to Linnea, with Fitch listening and the candle burning down, and the door I meant was a low arch with a bright new padlock behind the iron pen in the stores. I didn't intend to go through that arch. There are other ways into a place. I had learned that from a door in a promise to Cindra, twice, and I wasn't sorry then either.
 
@@ -128,6 +128,6 @@ He looked at me then. I'll keep that look as long as I live. It wasn't anger. It
 
 We carried her up the forty steps. Fitch took her in his arms, because I couldn't have, and at the first turn of the stair, out of the lee of the grille, I laid two fingers on her wrist and said the words. In the open air the cold came down on me like a door. She went light in his arms, light as a coat, and he gasped and nearly dropped her, and then he didn't, and he climbed. The wind pushed at us the whole way. I didn't count the steps. By the twentieth I couldn't feel my boots.
 
-At the top I stood in the light of the third lamp, which the watch had still not lit, and understood what I had been too busy to understand. I told her in the loft that I wouldn't go through the door, and I had kept my word to the letter. But I could have told Lowell on the fifty-fifth day. The House would have sent a Slate Delver down with a lantern to see what the stores were hiding, and nobody would have been under that roof.
+At the top I stood beside the third lamp, which the watch had still not lit, and understood what I had been too busy to understand. I told her in the loft that I wouldn't go through the door, and I had kept my word to the letter. But I could have told Lowell on the fifty-fifth day. The House would have sent a Slate Delver down with a lantern to see what the stores were hiding, and nobody would have been under that roof.
 
 I had kept my word. I want that written down somewhere, in case anyone is keeping records. It was the worst thing I've ever done with it.
