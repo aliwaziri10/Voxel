@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `781e3197` (2026-12-15 18:28 IST).
+Built from commit `8070e363` (2026-12-15 18:29 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `8070e363` 2026-12-15 18:29 IST: Series CANON_LOCK: Reserve page rule matches Books 2 and 3 (characters may count draws; no stat block)
 - `781e3197` 2026-12-15 18:28 IST: Proofread B1 ch34: no Reserve numbers printed (CANON_LOCK); two lines, Loam boy's Reserve and spent all of it
 - `3c903692` 2026-12-15 18:27 IST: Proofread B1 ch33: first crate's box went over the edge; no Reserve numbers printed (CANON_LOCK)
 - `65c36ee2` 2026-12-15 18:26 IST: START_HERE: Rule 0g, free hand to fix everything (Zia, 2026-12-15)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3d12029b` 2026-12-15 10:46 IST: Unsinking final read log: Book 1 read to ch.40, fixes awaiting upload; standing rules
 - `72d9f82a` 2026-12-15 10:46 IST: Book 1 PROOFREAD_LOG: ch23-40 read, fixes prepared but awaiting upload; standing rules
 - `f767c8af` 2026-12-15 10:36 IST: Proofread B1 ch28 and ch29: third lamp unlit in ch28 (second lamp's flame leans, narrator stands beside it); ch29 Crush matches CANON_LOCK (three days
-- `86473a0e` 2026-12-15 10:34 IST: Book 1 PROOFREAD_LOG: claim ch23-40, record ch26 fix and open findings
