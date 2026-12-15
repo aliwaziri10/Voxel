@@ -110,7 +110,7 @@ I went back to the stacks.
 
 Above me a window moved. I didn't look up. I knew whose it was, because the window at the top of the second stair looked straight down on the yard, and because I had felt the weight of a very still person standing behind the glass. Lowell. He had been there a while. He didn't open the window and he didn't call, and when I finally did look, there was nothing but a pane of grey sky and the long dark shape of the wheel.
 
-I finished the last stack as the bell rang for noon. I stood back. Three sacks high, nine stacks of them, on the chalk, the length of the wall.
+I finished the last stack with the sun standing over the yard. I stood back. Three sacks high, nine stacks of them, on the chalk, the length of the wall.
 
 There was a broom leaning on the rain barrels by the gutter, and I should have noticed that it wasn't leaning by itself. Anselm Brannoch stood beside it with his coat buttoned to the chin and his lantern unlit in the daylight. I don't know how long he had been there. He had the stillness of a man who spent his life near things that didn't move.
 
