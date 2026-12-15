@@ -44,7 +44,7 @@ Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. N
 | 7 | Flint | Edge: give any blade a perfect edge | 10 |
 | 8 | Adamant | Holding: command the pressure of a whole district (ground and structures only, never the people inside) | 12 |
 
-Reserve in draws per day (internal numbers for the progression ledger, never printed): T1 6, T2 8, T3 10, T4 12, T5 14, T6 16, T7 18, T8 20. A small use is 1 draw, a large use is 3.
+Reserve in draws per day (internal numbers for the progression ledger): T1 6, T2 8, T3 10, T4 12, T5 14, T6 16, T7 18, T8 20. A small use is 1 draw, a large use is 3. Page rule (set 2026-12-15 to match Books 2 and 3 as published): the narrator never prints a Terrace's daily total or a stat block, but a character may count draws spent or left in dialogue ("three draws", "I have five more"), as Books 2 and 3 do throughout. Do not strip those counts out of finished books.
 
 The Pressure Law (hard): Gifts act on ground, stone, metal and tools. They never act on flesh. A Delver can drop a floor but cannot squeeze a person. A Delver can sharpen a sword but cannot cut with the Gift alone. Fights are about terrain, weapons and position.
 No loopholes (added 2026-12-06): a Gift can never be aimed at a person, and it never works through the ground to hold, move, bury or crush one. Where a living body touches the target, the Gift stops short of it. Stone will not flow, close or settle on a person.
