@@ -6,13 +6,20 @@ This file is the place to see how far the final read has got. Where it disagrees
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
 2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
 3. Every profile records every change in the ledger and proofread log as it goes (file, what changed, what is done, what is left), so the next profile does not repeat the task.
+4. FREE HAND (Zia, 2026-12-15, written into START_HERE.md as Rule 0g): fix anything, in any book, without asking. Frozen files and CANON_GUARD story rules still stand.
 
-## Progress (2026-12-15)
+## Progress (2026-12-15, checked live in the second session of the day)
 - Book 1 ch.1 to 19: read by another session (reported by Zia; that session logged nothing). Its one finding, the Flint Band color, is fixed.
-- Book 1 ch.20 to 22: read in full.
-- Book 1 ch.23 to 40: read in full. Fixes to ch26, 27, 31, 33, 34, 35, 37, 39 and LEDGER.md are PREPARED, NOT YET IN THE REPO (see the-unsinking-book-1/PROOFREAD_LOG.md). Do not redo them.
-- Book 4 ch.17 to 23: read in full in order, 2026-12-15 (checked against ch.16 and CANON_LOCK). Fixes are LIVE (commits 4667fa8 to 1e56646, verified identical to the intended text; ch.19 was briefly a placeholder and was restored in 6460b6f). Stamped in the-unsinking-book-4/LEDGER.md and HANDOFF.md. Do not read them again.
-- NEXT: Book 2 ch.1 (unclaimed). Book 4 ch.29 to 34 (full read) is also unclaimed; Book 4 ch.35 to 40 wait for Zia.
+- Book 1 ch.20 to 40: read in full. All the fixes prepared earlier are now LIVE: ch26, 27, 31, 35, 37, 39 (commits on 2026-12-15 10:5x IST), and ch33 and ch34 (this session: commits 3c90369 and 781e319). Ch33: the first crate's box "had gone over the edge after it" (it no longer "still hung under the shelf"), and "six draws", "Linnea said six" and "Five." no longer print Fitch's Reserve. Ch34: "a Loam boy's six" and "spent his six" now read "Reserve" and "all of it".
+- Book 4 ch.14 to 16: checked live against the repo. They are the chapters written on 2026-12-13, with the contraction pass applied and Sorrel's gaps now five, five, three (days one, six, eleven, fourteen). Ledger already covers them. No change needed.
+- Book 4 ch.17 to 23: read in full in order, fixed and stamped (commits 4667fa8 to 1e56646). Do not read them again.
+- CANON_LOCK (series): the Reserve line now matches the page. Books 2 and 3 have characters count draws throughout ("three draws", "I have five more"), so the rule is: the narrator never prints a Terrace's daily total or a stat block, but a character may count draws in dialogue. Do not strip those counts out of finished books (commit 8070e36).
+- NEXT, unclaimed: Book 2 ch.1 to 40 (full read). Book 3 ch.1 to 40 (full read). Book 4 ch.24 to 34 (full read), then ch.35 to 40 (the ending; under Rule 0g this no longer waits for Zia).
+
+## Found and not yet fixed
+- Book 1 ch.06 line 113: "the bell rang for noon" is a bell used as an hour. Replace with the sun overhead.
+- Book 3 ch.23 (1,866 words) and ch.24 (1,715 words), Book 4 ch.32, 33, 34 (1,843, 1,861, 1,758 words) are under the 2,300 floor. Charter: never pad to a number. Add a real sub-beat only if the read shows the chapter is thin.
+- "something" hedges: about 48 hits across the four books, nearly all ordinary uses. Zia's rule: do not hunt filler words for their own sake. Only fix one if a chapter read shows it standing in for a named feeling (for example Book 1 ch.05 line 53, Book 3 ch.05 line 89).
 
 ## Fixed
 - B1 ch10: Ferrow's Flint Band "black and glassy" to "pale and glassy" (matches ch5).
@@ -34,5 +41,6 @@ This file is the place to see how far the final read has got. Where it disagrees
 - B2 item 7 (Fitch holds a rope with Loam, ch.31): fits Bearing. Closed.
 - B2 item 8 (intensity levels for ch.32 to 40): planning note for a finished book, and beat maps are locked. Closed.
 - B2 item 9 ("didn't look at me"): 13 uses across the chapter files now, at most two in a chapter. Closed.
-- Month and weekday names: none in any chapter. Month names in beat maps and ledgers are allowed by CALENDAR.md.
+- Month and weekday names: none in any chapter (counted this session on all four books). Month names in beat maps and ledgers are allowed by CALENDAR.md.
+- Em dashes: none in any chapter of the four books. Digits in body text: none (counted).
 - B2 review lists B and D: their text is not in the repo, so they cannot be checked from it.
