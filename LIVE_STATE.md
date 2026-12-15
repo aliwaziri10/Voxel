@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `72d9f82a` (2026-12-15 10:46 IST).
+Built from commit `43a70a5e` (2026-12-15 10:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:36 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:51 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:37 IST | 2026-12-14 05:38 IST | ok |
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `43a70a5e` 2026-12-15 10:51 IST: Proofread B1 ch27: the door was not noticed "before", not "in the spring"
+- `3d12029b` 2026-12-15 10:46 IST: Unsinking final read log: Book 1 read to ch.40, fixes awaiting upload; standing rules
 - `72d9f82a` 2026-12-15 10:46 IST: Book 1 PROOFREAD_LOG: ch23-40 read, fixes prepared but awaiting upload; standing rules
 - `f767c8af` 2026-12-15 10:36 IST: Proofread B1 ch28 and ch29: third lamp unlit in ch28 (second lamp's flame leans, narrator stands beside it); ch29 Crush matches CANON_LOCK (three days
 - `86473a0e` 2026-12-15 10:34 IST: Book 1 PROOFREAD_LOG: claim ch23-40, record ch26 fix and open findings
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1e566469` 2026-12-14 05:37 IST: Book 4 ch23: rope was untied in the pipe, so Sorrel catches an ankle, not the scarf; apple line no longer jumps ahead to Cindra
 - `a6839e69` 2026-12-14 05:37 IST: Book 4 ch20 and ch22: clear the he/she ambiguities (father with the pen, Cindra named), candle held by Lucan
 - `6ef3f326` 2026-12-14 05:36 IST: Book 4 ch18: headcount matches the 103 in ch17 and 18 (102 present, Headmaster missing)
-- `6460b6fb` 2026-12-14 05:35 IST: Book 4 ch19: restore full chapter after accidental placeholder push; "the question" fix for the over-the-wall line
-- `4667fa8e` 2026-12-14 05:35 IST: Book 4 ch17: fix Sorrel's gap count to match ch16, "You're right" for Lowell's sum (proofread read, ch.17 to 23)
