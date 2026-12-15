@@ -2,7 +2,7 @@
 
 I took the belt off the wrong way round.
 
-That's to say I didn't take it off at all. I had the buckle in my fingers, or my fingers had it and weren't telling me, and I was about to pull the tongue free and let all eight stones go at once, when I heard Linnea. She wasn't there. She was forty steps up and half the town away, flat on her back with a hand mirror. I heard her all the same, in the dry voice that goes with a clean page, asking me what happens to a boy with no stones and no rope.
+That's to say I didn't take it off at all. I had the buckle in my fingers, or my fingers had it and weren't telling me, and I was about to pull the tongue free and let all eight stones go at once, when I heard Linnea. She wasn't there. She was half the town away, flat on her back with a hand mirror. I heard her all the same, in the dry voice that goes with a clean page, asking me what happens to a boy with no stones and no rope.
 
 He goes up, and he doesn't stop.
 
