@@ -128,9 +128,9 @@ Fitch didn't answer at once. He sat down on the floor, in the middle of the hall
 
 Linnea made a small noise and turned her face to the wall for a moment. When she turned it back she was all business, except that her eyes were wet.
 
-"Then there are rules," she said. "Fitch will bear the rope and nothing else. Never a man, and never a man's coat while the man is in it. How many draws a day have you?"
+"Then there are rules," she said. "Fitch will bear the rope and nothing else. Never a man, and never a man's coat while the man is in it. How much have you in a day? Be honest, not brave."
 
-"Six."
+"As much as a gate, a few times over, if I'm careful."
 
 "You'll carry nothing on the sixty-seventh. Not oil, not Cindra's coal, not me. You'll sit all day like a very large cat."
 
