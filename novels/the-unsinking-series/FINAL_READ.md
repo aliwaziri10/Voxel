@@ -2,10 +2,16 @@
 
 This file is the place to see how far the final read has got. Where it disagrees with an older "open items" list in a book HANDOFF.md, this file is newer.
 
+## Standing rules for every profile (Zia, 2026-12-15)
+1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
+2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
+3. Every profile records every change in the ledger and proofread log as it goes (file, what changed, what is done, what is left), so the next profile does not repeat the task.
+
 ## Progress (2026-12-15)
 - Book 1 ch.1 to 19: read by another session (reported by Zia; that session logged nothing). Its one finding, the Flint Band color, is fixed.
-- Book 1 ch.20 to 22: read in full this session.
-- NEXT: Book 1 ch.23.
+- Book 1 ch.20 to 22: read in full.
+- Book 1 ch.23 to 40: read in full. Fixes to ch26, 27, 31, 33, 34, 35, 37, 39 and LEDGER.md are PREPARED, NOT YET IN THE REPO (see the-unsinking-book-1/PROOFREAD_LOG.md). Do not redo them.
+- NEXT: Book 2 ch.1 (unclaimed).
 
 ## Fixed
 - B1 ch10: Ferrow's Flint Band "black and glassy" to "pale and glassy" (matches ch5).
