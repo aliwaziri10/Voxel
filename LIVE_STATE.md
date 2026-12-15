@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e88f46c4` (2026-12-15 10:51 IST).
+Built from commit `761a936d` (2026-12-15 10:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:51 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:37 IST | 2026-12-14 05:38 IST | ok |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `761a936d` 2026-12-15 10:52 IST: Proofread B1 ch37: drop the gesture the girl's mother never made
 - `e88f46c4` 2026-12-15 10:51 IST: Proofread B1 ch35: Linnea is half the town away, not forty steps up
 - `43a70a5e` 2026-12-15 10:51 IST: Proofread B1 ch27: the door was not noticed "before", not "in the spring"
 - `3d12029b` 2026-12-15 10:46 IST: Unsinking final read log: Book 1 read to ch.40, fixes awaiting upload; standing rules
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `949c057b` 2026-12-15 10:21 IST: ZIA-APPROVED: Book 1 ch10, Ferrow's Flint Band is pale (matches ch5), one word
 - `1b099548` 2026-12-14 05:38 IST: Book 4 HANDOFF: stamp ch.17 to 23 read pass, list the fixes, drop stale no-contraction claim
 - `1e566469` 2026-12-14 05:37 IST: Book 4 ch23: rope was untied in the pipe, so Sorrel catches an ankle, not the scarf; apple line no longer jumps ahead to Cindra
-- `a6839e69` 2026-12-14 05:37 IST: Book 4 ch20 and ch22: clear the he/she ambiguities (father with the pen, Cindra named), candle held by Lucan
