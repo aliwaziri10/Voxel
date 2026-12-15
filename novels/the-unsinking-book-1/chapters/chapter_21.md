@@ -110,7 +110,7 @@ Nobody said a word. A woman near the front had begun to cry, quietly, into a sca
 
 It was the kindest thing he had ever said to me, and it was a verdict, and I hung there on the end of the line and felt both of them land.
 
-That's the second thing about being happy in the air. It comes down to meet the other thing. I had stood at that Stone three times and lost it three times, and every year I had told myself the next would be different. This one had been. The sand had run to a pale thread in the glass. I had held a sack for longer than I had ever believed I could. And I had opened my hand, and the Band had gone, and I had been in the air before I knew it was mine to give. I had meant to do it. I'd do it again. And I knew, floating there, laughing and with wet running down the side of my nose and into my ear, that I'd never stop grieving it.
+That's the second thing about being happy in the air. It comes down to meet the other thing. I had stood at that Stone four times and lost it four times, and every year I had told myself the next would be different. This one had been. The sand had run to a pale thread in the glass. I had held a sack for longer than I had ever believed I could. And I had opened my hand, and the Band had gone, and I had been in the air before I knew it was mine to give. I had meant to do it. I'd do it again. And I knew, floating there, laughing and with wet running down the side of my nose and into my ear, that I'd never stop grieving it.
 
 A great cold quiet came up through my chest. Joy and grief don't take turns. They come together, and neither lets the other pass.
 
