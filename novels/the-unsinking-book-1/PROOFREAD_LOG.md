@@ -8,16 +8,22 @@ Base commit for this session: bddeb251cde3435abe38f90386dbc0b6006723c7 (2026-12-
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
 2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
 3. Every profile records every change in the ledger and proofread log as it goes (file, what changed, what is done, what is left), so the next profile does not repeat the task.
+4. FREE HAND (Zia, 2026-12-15, START_HERE.md Rule 0g): fix anything without asking.
 
-## PREPARED, NOT YET IN THE REPO (waiting for Zia to upload the files)
-Do not redo this work. To check if it is live: chapter_26.md contains "Thirty sacks". If it does, these are done.
-Made from commit 6b94851. Files: chapters 26, 27, 31, 33, 34, 35, 37, 39 and LEDGER.md.
-- ch26: thirty sacks at the landing, six per barrow load, five trips. Closes open item 1 below. LEDGER.md ch26 entry matches.
-- ch27: "a low arch I hadn't noticed in the spring" to "hadn't noticed before" (it is still spring).
-- ch31, ch33, ch34: Fitch's Reserve no longer printed as "six" (CANON_LOCK: never printed). ch33 also: the spilled crate's box no longer "still hung under the shelf".
-- ch35: Linnea is no longer "forty steps up and half the town away".
-- ch37: removed "exactly as the mother of the girl had done" (she never held his face).
-- ch39: Linnea was in the infirmary three weeks, not a fortnight (matches ch29 and the dates).
+## Prepared fixes: ALL LIVE now (checked in the repo 2026-12-15, second session)
+Do not redo these. Live commits: ch26 thirty sacks (34da3a8), ch27 "hadn't noticed before" (43a70a5), ch31 (61ccfe0), ch35 (e88f46c), ch37 (761a936), ch39 (5a91da4), and in the second session ch33 (3c90369) and ch34 (781e319).
+- ch26: thirty sacks at the landing, six per barrow load, five trips. LIVE.
+- ch27: "a low arch I hadn't noticed before". LIVE.
+- ch31: Fitch's Reserve no longer printed as "six". LIVE.
+- ch33: the first crate's box "had gone over the edge after it" (it no longer "still hung under the shelf"); "he had six draws", "Linnea said six" and "Five." no longer print Reserve numbers. LIVE (3c90369).
+- ch34: "a Loam boy's Reserve" (was "six") and "spent all of it" (was "spent his six"). LIVE (781e319).
+- ch35: Linnea is no longer "forty steps up and half the town away". LIVE.
+- ch37: removed "exactly as the mother of the girl had done" (she never held his face). LIVE.
+- ch39: Linnea was in the infirmary three weeks, not a fortnight. LIVE.
+- Series CANON_LOCK Reserve rule now allows characters to count draws in dialogue (commit 8070e36), so the draw counts in Books 2 and 3 stay.
+
+## Still open in Book 1
+- ch06 line 113: "the bell rang for noon" is a bell used as an hour. Replace with the sun overhead.
 
 ## Already live
 - ch26 (commit f649899): "Fifteen coppers, and a bun" to "Sixteen coppers, and a bun". COUNTED: one line.
@@ -32,5 +38,5 @@ Made from commit 6b94851. Files: chapters 26, 27, 31, 33, 34, 35, 37, 39 and LED
 - Numbered-bell hours listed in the old HANDOFF: none remain.
 - Some chapters are below 2,300 words after the contraction pass. NOT padded (charter: no padding to a number).
 
-## Found, being fixed by the pending upload
-1. ch26 sack count: six sacks could not give five loads of six.
+## Found earlier, now fixed
+1. ch26 sack count: six sacks could not give five loads of six. Fixed (thirty sacks).
