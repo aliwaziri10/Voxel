@@ -2,6 +2,8 @@
 
 This file is the place to see how far the final read has got. Where it disagrees with an older "open items" list in a book HANDOFF.md, this file is newer.
 
+🔒 Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 1 ch.06 bell, then Book 2, then Book 3.
+
 ## Standing rules for every profile (Zia, 2026-12-15)
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
 2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
