@@ -84,7 +84,7 @@ I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's 
 
 "Stand straight," said Cindra. "The Stone will want to see a boy who means to be there."
 
-Twice, the Stone had never noticed me. Fitch said it came down on him like a warm hand and made him hungry. I had stood at it with a sack and my own two arms, and felt only the sack, until my arm gave out. I told myself that the third time would be different, and I didn't believe it, and I told myself again.
+Three times the Stone had never noticed me. Fitch said it came down on him like a warm hand and made him hungry. I had stood at it with a sack and my own two arms, and felt only the sack, until my arm gave out. I told myself that the fourth time would be different, and I didn't believe it, and I told myself again.
 
 The latch of the yard gate clicked at dusk. Fitch stood outside with his bucket in one hand and a paper packet in the other, and he wasn't whistling.
 

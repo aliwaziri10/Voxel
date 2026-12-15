@@ -2,7 +2,7 @@
 
 The sack was already out at the end of my arm, and the sand had been running for as long as it takes to say a name.
 
-I stood at the Stone on the forty-third day of spring with my left hand flat on the crack and my right arm straight, and I did what Anselm had drilled into me beside the pump. I didn't think about the hat. The Stone was cold under my palm. It was the same grey rock as the first two times, with the same pale seam running across it, and the same nothing came up through it. Nothing pressed on me. A sack of sand hung from my hand, and it was heavy, and that was the whole of the Rite.
+I stood at the Stone on the forty-third day of spring with my left hand flat on the crack and my right arm straight, and I did what Anselm had drilled into me beside the pump. I didn't think about the hat. The Stone was cold under my palm. It was the same grey rock as the first three times, with the same pale seam running across it, and the same nothing came up through it. Nothing pressed on me. A sack of sand hung from my hand, and it was heavy, and that was the whole of the Rite.
 
 "Steady," said the Witness, to her book, at the first third of the glass. She says it to the page at every third, and it commits her to nothing.
 
@@ -36,7 +36,7 @@ I didn't turn my head. A candidate who looks away has looked away. I kept my eye
 
 The breeze had taken it. I heard the wind do its work, the soft slap of a cloth cap along the stones and the pattering of small boots after it. A woman's voice rose in the gallery, sharp as a pin, saying a name I didn't catch. Heads turned in the benches. The Witness lifted her pen, uncertain, and Lowell's knuckles whitened on the glass.
 
-A child, on the ledge path. Anselm had said it behind my back that morning, flat and low, with a bucket in his hand, and it was the one thing that had moved my fingers.
+A child, on the ledge path. Anselm had said it behind my back the morning before, flat and low, with a bucket in his hand, and it was the one thing that had moved my fingers.
 
 The sand ran. I looked at it, because it was the only thing I was allowed to look at. A last thread of grains was left in the neck, thin as a hair. The Witness's pen hung over the page. I had hold of the sack, and the sack had hold of me, and every year of my life had been bent toward this single tiny sound of falling sand.
 
