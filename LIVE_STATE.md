@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c3e56d42` (2026-12-15 18:42 IST).
+Built from commit `31776390` (2026-12-15 18:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:28 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-15 18:42 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `31776390` 2026-12-15 18:52 IST: Proofread B1 ch06: noon is the sun standing over the yard, not a bell used as an hour
+- `33afbaae` 2026-12-15 18:42 IST: Book 4 PROOFREAD_LOG: stamp ch.26, update ch.25
 - `c3e56d42` 2026-12-15 18:42 IST: Proofread B4 ch26: no Examiner's chair in the camp (Ferrow's Wardens carried it off in ch.25 and it returns in ch.28); cart passed over the wall in bo
 - `4c6d9574` 2026-12-15 18:41 IST: Proofread B4 ch25: Ferrow says the Delver "never held his Gift again" (ch.26 Anselm says it took his Gift; "for a season" clashed)
 - `352f7569` 2026-12-15 18:39 IST: Book 4 PROOFREAD_LOG: stamp ch.24 and ch.25
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3c903692` 2026-12-15 18:27 IST: Proofread B1 ch33: first crate's box went over the edge; no Reserve numbers printed (CANON_LOCK)
 - `65c36ee2` 2026-12-15 18:26 IST: START_HERE: Rule 0g, free hand to fix everything (Zia, 2026-12-15)
 - `10181531` 2026-12-15 18:16 IST: FINAL_READ: log Book 4 ch.17 to 23 read pass and fixes (so nobody redoes them)
-- `ac17ebbb` 2026-12-15 18:12 IST: Book 4 CANON_LOCK: style line matches the approved all-speakers contraction pass
-- `61ccfe0b` 2026-12-15 10:53 IST: Proofread B1 ch31: Reserve number no longer printed (CANON_LOCK)
