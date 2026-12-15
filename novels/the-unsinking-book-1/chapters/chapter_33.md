@@ -88,7 +88,7 @@ Fitch had heard. He couldn't turn his head far, but he turned his eyes.
 
 "I'm your friend." He said it with real puzzlement, as if I had offered him a very poor objection. "I also have eyes. I can have both. Lift."
 
-Linnea would have seen it sooner. I lay with my cheek on the stone and tried to think as she would. One crate was gone to rock in the open and couldn't be gathered up. Its box still hung under the shelf, and a box was only wood. What the town had seen it had seen from a long way up, at dusk. What Lowell needed was a crate he could put his hand on, with the lid off and the rock in it, and there were three left.
+Linnea would have seen it sooner. I lay with my cheek on the stone and tried to think as she would. One crate was gone to rock in the open and couldn't be gathered up. Its box had gone over the edge after it, and an empty box was only wood. What the town had seen it had seen from a long way up, at dusk. What Lowell needed was a crate he could put his hand on, with the lid off and the rock in it, and there were three left.
 
 My hands had stopped being any use for telling me things. I could see my fingers on the stone and had to look to find out whether they were touching it. The washers didn't press on my hips any longer. The eight stones in the belt seemed to be resting there out of politeness. When the fifth crate swung out I reached down for it, and my knees left the ground.
 
@@ -118,7 +118,7 @@ It helped me. I couldn't feel the stone and I could barely feel the crate, but I
 
 "Sixth," said the storekeeper.
 
-I didn't move toward it. I turned my head to Fitch, and I saw his arms. They shook from the shoulder. His face wasn't smooth any more. He had sat all day like a very large cat and carried nothing but his dinner, and he had six draws, and each of these had been a large one. I had no ledger and no pencil. I didn't need either to see that a boy can't spend what he hasn't got.
+I didn't move toward it. I turned my head to Fitch, and I saw his arms. They shook from the shoulder. His face wasn't smooth any more. He had sat all day like a very large cat and carried nothing but his dinner, and then the crates had begun, and each of these had been a large one. I had no ledger and no pencil. I didn't need either to see that a boy can't spend what he hasn't got.
 
 "How many is that?" I said.
 
@@ -126,9 +126,9 @@ He knew what I was asking. "Don't make me do sums."
 
 "Fitch. How many have you got?"
 
-"Linnea said six." He shut his eyes. "The light ones are little ones. You've been keeping them little." His lips moved. "There has been that many little ones." He opened one hand just far enough to show me his fingers, all of them, and shut it again quickly.
+"Linnea said I had a day of them." He shut his eyes. "The light ones are little ones. You've been keeping them little." His lips moved. "There has been that many little ones." He opened one hand just far enough to show me his fingers, all of them, and shut it again quickly.
 
-Five. He had one small draw left to him, and a crate with no hand on it wouldn't be a small one. Behind my boots sat the seventh, with its split corner and its stuffing of sacking, the only one that hadn't yet moved.
+That was every finger he had. He had a small draw left to him, no more, and a crate with no hand on it wouldn't be a small one. Behind my boots sat the seventh, with its split corner and its stuffing of sacking, the only one that hadn't yet moved.
 
 "That one stays," I said to the storekeeper. "He has nothing left. If you put the sixth on him he will Crush, and the rope will run, and it'll take your man's hand off."
 
