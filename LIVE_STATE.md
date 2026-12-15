@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `65c36ee2` (2026-12-15 18:26 IST).
+Built from commit `3c903692` (2026-12-15 18:27 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 10:53 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:27 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-14 05:37 IST | 2026-12-14 05:38 IST | ok |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `3c903692` 2026-12-15 18:27 IST: Proofread B1 ch33: first crate's box went over the edge; no Reserve numbers printed (CANON_LOCK)
 - `65c36ee2` 2026-12-15 18:26 IST: START_HERE: Rule 0g, free hand to fix everything (Zia, 2026-12-15)
 - `10181531` 2026-12-15 18:16 IST: FINAL_READ: log Book 4 ch.17 to 23 read pass and fixes (so nobody redoes them)
 - `ac17ebbb` 2026-12-15 18:12 IST: Book 4 CANON_LOCK: style line matches the approved all-speakers contraction pass
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f767c8af` 2026-12-15 10:36 IST: Proofread B1 ch28 and ch29: third lamp unlit in ch28 (second lamp's flame leans, narrator stands beside it); ch29 Crush matches CANON_LOCK (three days
 - `86473a0e` 2026-12-15 10:34 IST: Book 1 PROOFREAD_LOG: claim ch23-40, record ch26 fix and open findings
 - `f6498997` 2026-12-15 10:34 IST: Proofread B1 ch26: coppers count matches the baker's payment (sixteen, not fifteen)
-- `33ae32ec` 2026-12-15 10:25 IST: ZIA-APPROVED: Book 1 ch38, Speaker finding line (the Speaker is not a man)
