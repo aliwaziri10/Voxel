@@ -120,7 +120,7 @@ I sat. I could feel the chair but not my legs.
 
 "Don't be clever. I have no room for clever tonight." She still had hold of my belt. I saw that her knuckles were white and that her hand wasn't quite steady. "I came in and the chest was open and the coat was gone, and I didn't need to be told where. I've been standing in this kitchen. When you came through that door in it, with the left shoulder down, I didn't know for one breath which of you it was."
 
-I couldn't answer that. I opened my fist on the table instead. Fifteen coppers, and a bun.
+I couldn't answer that. I opened my fist on the table instead. Sixteen coppers, and a bun.
 
 Cindra looked at the coppers for a long time. Then she took the bun, examined it, and put it in the basket with the others. The coppers she carried to the shelf, and dropped one at a time into the nearest jar. They rang.
 
