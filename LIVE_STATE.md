@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `31776390` (2026-12-15 18:52 IST).
+Built from commit `0bea091d` (2026-12-15 18:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0bea091d` 2026-12-15 18:52 IST: FINAL_READ: B1 ch06 bell fixed, ch26/28/29 fixes logged, claim B1 ch1-19 and cross-check
 - `31776390` 2026-12-15 18:52 IST: Proofread B1 ch06: noon is the sun standing over the yard, not a bell used as an hour
 - `33afbaae` 2026-12-15 18:42 IST: Book 4 PROOFREAD_LOG: stamp ch.26, update ch.25
 - `c3e56d42` 2026-12-15 18:42 IST: Proofread B4 ch26: no Examiner's chair in the camp (Ferrow's Wardens carried it off in ch.25 and it returns in ch.28); cart passed over the wall in bo
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `781e3197` 2026-12-15 18:28 IST: Proofread B1 ch34: no Reserve numbers printed (CANON_LOCK); two lines, Loam boy's Reserve and spent all of it
 - `3c903692` 2026-12-15 18:27 IST: Proofread B1 ch33: first crate's box went over the edge; no Reserve numbers printed (CANON_LOCK)
 - `65c36ee2` 2026-12-15 18:26 IST: START_HERE: Rule 0g, free hand to fix everything (Zia, 2026-12-15)
-- `10181531` 2026-12-15 18:16 IST: FINAL_READ: log Book 4 ch.17 to 23 read pass and fixes (so nobody redoes them)
