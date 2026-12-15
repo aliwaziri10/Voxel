@@ -6,6 +6,8 @@ This file is the place to see how far the final read has got. Where it disagrees
 
 🔒 Book 1 ch.1 to 19 (full re-read, because the earlier read of them was never logged) and the Book 1 cross-check against Books 2 to 4 claimed by a second Claude (Zia profile) session, 2026-12-15. Log: novels/the-unsinking-book-1/PROOFREAD_LOG.md. Do not start these in another session. Book 1 ch.20 to 40 is done, do not read it again.
 
+🔒 Book 2 ch.1 to 40 (full read) claimed by a third Claude (Zia profile) session, 2026-12-15. Per-chapter log: novels/the-unsinking-book-2/PROOFREAD_LOG.md. Book 3 stays unclaimed.
+
 ## Standing rules for every profile (Zia, 2026-12-15)
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
 2. Do not wait for Zia's input unless it is absolutely critical. Make story calls inside canon and genre, keep it interesting, record them.
@@ -18,7 +20,7 @@ This file is the place to see how far the final read has got. Where it disagrees
 - Book 4 ch.14 to 16: checked live against the repo. They are the chapters written on 2026-12-13, with the contraction pass applied and Sorrel's gaps now five, five, three (days one, six, eleven, fourteen). Ledger already covers them. No change needed.
 - Book 4 ch.17 to 23: read in full in order, fixed and stamped (commits 4667fa8 to 1e56646). Do not read them again.
 - CANON_LOCK (series): the Reserve line now matches the page. Books 2 and 3 have characters count draws throughout ("three draws", "I have five more"), so the rule is: the narrator never prints a Terrace's daily total or a stat block, but a character may count draws in dialogue. Do not strip those counts out of finished books (commit 8070e36).
-- NEXT, unclaimed: Book 2 ch.1 to 40 (full read). Book 3 ch.1 to 40 (full read). Book 4 ch.24 to 34 (full read), then ch.35 to 40 (the ending; under Rule 0g this no longer waits for Zia).
+- NEXT, unclaimed: Book 3 ch.1 to 40 (full read). Book 4 ch.24 to 34 (full read), then ch.35 to 40 (the ending; under Rule 0g this no longer waits for Zia).
 
 ## Found and not yet fixed
 - Book 3 ch.23 (1,866 words) and ch.24 (1,715 words), Book 4 ch.32, 33, 34 (1,843, 1,861, 1,758 words) are under the 2,300 floor. Charter: never pad to a number. Add a real sub-beat only if the read shows the chapter is thin.
@@ -30,9 +32,10 @@ This file is the place to see how far the final read has got. Where it disagrees
 - B1 ch26: the baker's payment is "Sixteen coppers, and a bun" (he counts fifteen, then a sixteenth) (commit f649899).
 - B1 ch28: the third lamp is unlit in the wind, so the flame that leans is the second lamp's and the narrator stands "beside" the third lamp, not in its light (commit f767c8a).
 - B1 ch29: the physician's Crush line now matches CANON_LOCK: "Three days of ache, and a second one this moon would lock her Terrace for a season" (was "no Bearing for a moon") (commit f767c8a).
-- B1 ch10: Ferrow's Flint Band "black and glassy" to "pale and glassy" (matches ch5).
-- B1 ch19, 20, 21: sitting count. Ch.1 to 5 give three failures before the audit, so the ch.20 sitting is the fourth.
+- B1 ch10: Ferrow's Flint Band "black and glassy" to "pale and glassy" (matches ch5) (commit 949c057).
+- B1 ch19, 20, 21: sitting count. Ch.1 to 5 give three failures before the audit, so the ch.20 sitting is the fourth (commits 939c46d, 357f483).
 - B1 ch20: Anselm's "child on the ledge path" line was said "the morning before" (ch.19), not "that morning".
+- B1 ch38: "can't be argued with by the man who wrote it" now "can't be argued with face to face" (the Speaker is a woman, and the old line did not make sense) (commit 33ae32e).
 - B4 ch17: Sorrel's gaps five, five, three (ch.16 says five, five, three); Linnea "You're right" (was a garbled "It's on the right").
 - B4 ch18: headcount 102 present of 103, four with the Warden (ch.17 and 18 both say 103).
 - B4 ch19, 20, 22: unclear "it", "He" and "She" fixed (the question over the wall; the man with the pen; Cindra named).
