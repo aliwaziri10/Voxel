@@ -146,6 +146,6 @@ Ferrow rose when the light began to turn yellow. He folded the grey book into hi
 
 "Why?"
 
-"Because the last Delver who walked to the middle of it was carried down this hill by four men," said Ferrow, "and never held his Gift again. He has been sweeping your yard ever since."
+"Because the last Delver who walked to the middle of it was carried down this hill by four men," said Ferrow, "and never held his Gift whole again. He has been sweeping your yard ever since."
 
 He went down the goat path with the chair borne empty behind him, very carefully, as though it were still expecting someone.

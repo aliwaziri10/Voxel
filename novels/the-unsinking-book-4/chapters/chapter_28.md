@@ -136,7 +136,7 @@ He had come up the goat path so quietly that none of us had heard. He stood at t
 
 I heard Linnea draw her breath.
 
-"The door has stuck," said Ferrow, gently. "A Slate hand lost his hold in the night, and the whole wall has had to be set again. These things happen. I have the greatest sympathy. I'm told it'll take several days." He spread his hands. "I wrote it, you'll remember. As the Office is able. I did say that I've never broken a signed word. It's the one habit I'm proud of."
+"The door has stuck," said Ferrow, gently. "A Slate hand lost his hold in the night, and the whole wall has had to be set again. These things happen. I have the greatest sympathy. I'm told it'll take several days." He spread his hands. "I wrote it, you'll remember. As the Office is able. I did tell you that I've never broken a signed word. It's the one habit I'm proud of."
 
 "You wrote *every day,*" I said.
 

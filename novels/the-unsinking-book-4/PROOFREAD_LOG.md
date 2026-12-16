@@ -13,5 +13,7 @@ Method this session: each chapter is read in full from the live file, in strict 
 
 - ch.35 to 40 READ in full (second Zia-profile session, 2026-12-16 IST, live file after pull). Two fixes: ch.36 "Not one." now "Not one or two." (reads as a complete thought); ch.39 "a old friend" now "an old friend". Checked and left: "I stood on the cobbles on my toes" and the ch.37 terms "as the Office is able" then "Whether or not the Office is able" (matches the paper); Ferrow's "I thought that I should stand here" (formal speaker, fine). Do not read these again.
 
-## Still to read (in order)
-ch.27 to 34 (being read now by the same session, 2026-12-16).
+- ch.27 to 34 READ in full (same session, 2026-12-16 IST). Fixes: ch.25 Ferrow "never held his Gift whole again" (ch.27 Anselm says it came back thin, never whole); ch.28 Ferrow "I did tell you that I've never broken a signed word"; ch.29 Anselm is now named as the speaker of "It's soup for a hundred and forty, girl"; ch.34 Thale no longer "had taken off my boots" (he wears Dross's boots, laced tight, into ch.35). Checked and left: Obbe is a Slate hand at the wall, not the Slate boy (LEDGER_PART2 covers it); 138 out plus 8 in the House matches "more than a hundred and forty"; scarf nine paces in ch.34 and a hundred in ch.40 (it keeps growing); ch.29, 31, 33 quote the paper as "as the Office is able" with "every day" above the line, same as ch.25. Chapters 32 to 34 are short by wc; not padded (charter).
+
+## Still to read
+Book 4 is fully read (ch.17 to 40). Next: Book 3 ch.1 to 40, unclaimed.

@@ -86,7 +86,7 @@ It sounded almost kind. It was a thing that could be agreed to. I saw Fitch's fa
 
 "Sit down," said Linnea.
 
-"It's soup for a hundred and forty, girl."
+"It's soup for a hundred and forty, girl," said Anselm.
 
 "Sit down, Brannoch. Read me the line, Thale."
 

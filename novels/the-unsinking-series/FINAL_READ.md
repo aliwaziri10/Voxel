@@ -2,11 +2,13 @@
 
 This file is the place to see how far the final read has got. Where it disagrees with an older "open items" list in a book HANDOFF.md, this file is newer.
 
-🔒 Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 2, then Book 3.
+✅ Book 4 ch.24 to 40 DONE 2026-12-16 IST (ch.35 to 40 and 27 to 34 read and fixed, see Book 4 PROOFREAD_LOG.md). Do not read Book 4 again. Original claim: Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 2, then Book 3.
 
 🔒 Book 1 ch.1 to 19 (full re-read, because the earlier read of them was never logged) and the Book 1 cross-check against Books 2 to 4 claimed by a second Claude (Zia profile) session, 2026-12-15. Log: novels/the-unsinking-book-1/PROOFREAD_LOG.md. Do not start these in another session. Book 1 ch.20 to 40 is done, do not read it again.
 
 🔒 Book 2 ch.1 to 40 (full read) claimed by a third Claude (Zia profile) session, 2026-12-15. Per-chapter log: novels/the-unsinking-book-2/PROOFREAD_LOG.md. Book 3 stays unclaimed.
+
+🔒 Book 3 ch.1 to 40 (full read) claimed 2026-12-16 IST by the same Zia-profile session that finished Book 4. Log: novels/the-unsinking-book-3/PROOFREAD_LOG.md.
 
 ## Standing rules for every profile (Zia, 2026-12-15)
 1. Always check live status (repo, logs, files) before acting or reporting. Never trust memory.
