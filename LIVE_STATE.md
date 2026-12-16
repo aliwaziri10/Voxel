@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d7b8a86b` (2026-12-15 18:54 IST).
+Built from commit `63153d7e` (2026-12-16 11:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-15 18:42 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-16 11:57 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `63153d7e` 2026-12-16 11:57 IST: ZIA-APPROVED: Book 4 ch35-40 read, two small fixes, log stamped
 - `d7b8a86b` 2026-12-15 18:54 IST: ZIA-APPROVED: FINAL_READ log ch38 fix and commit ids, claim Book 2 full read
 - `0bea091d` 2026-12-15 18:52 IST: FINAL_READ: B1 ch06 bell fixed, ch26/28/29 fixes logged, claim B1 ch1-19 and cross-check
 - `31776390` 2026-12-15 18:52 IST: Proofread B1 ch06: noon is the sun standing over the yard, not a bell used as an hour
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7e79872c` 2026-12-15 18:29 IST: FINAL_READ: free hand rule, Book 1 fixes live, Book 4 ch14-16 verified, CANON_LOCK Reserve rule, next list
 - `8070e363` 2026-12-15 18:29 IST: Series CANON_LOCK: Reserve page rule matches Books 2 and 3 (characters may count draws; no stat block)
 - `781e3197` 2026-12-15 18:28 IST: Proofread B1 ch34: no Reserve numbers printed (CANON_LOCK); two lines, Loam boy's Reserve and spent all of it
-- `3c903692` 2026-12-15 18:27 IST: Proofread B1 ch33: first crate's box went over the edge; no Reserve numbers printed (CANON_LOCK)
