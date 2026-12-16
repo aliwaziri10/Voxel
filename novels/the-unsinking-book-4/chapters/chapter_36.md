@@ -24,7 +24,7 @@ It was the voice from behind the door. It was dry, and patient, and tired. It wa
 
 Ferrow stood at her shoulder. He had his knife in his hand, the small one with the bone handle, held low against his leg. I don't think he knew it was there. He hadn't looked at me. He was looking past me, at the window, at the grey line running out over the sill, and I saw his throat move.
 
-"Every Standing in this Hall slipped," said the Speaker. "Not one. All of them. For the space of three breaths. I have eight Granite hands in this room, and they've not been relieved since midnight, and for three breaths they were eight men holding up nothing. The door of the Hall came open of itself. A Slate wall in the east court sat down in the road." She said it very quietly, as a person reads out a list. "Was that you?"
+"Every Standing in this Hall slipped," said the Speaker. "Not one or two. All of them. For the space of three breaths. I have eight Granite hands in this room, and they've not been relieved since midnight, and for three breaths they were eight men holding up nothing. The door of the Hall came open of itself. A Slate wall in the east court sat down in the road." She said it very quietly, as a person reads out a list. "Was that you?"
 
 "I think so."
 

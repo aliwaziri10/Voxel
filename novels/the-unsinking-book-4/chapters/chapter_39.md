@@ -80,7 +80,7 @@ I don't know what I had thought was in there. I had thought of it so often, sinc
 
 The fourth wall was a window.
 
-It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with a old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
+It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with an old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
 
 "I had the desk moved," said the Speaker, "the week after your mother went. I've not looked at the city since."
 
