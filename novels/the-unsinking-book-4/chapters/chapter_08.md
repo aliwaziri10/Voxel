@@ -16,7 +16,7 @@ The Well breathed out. It went across the roofs in one long grey sigh and stirre
 
 Four small figures at a trot from the Hall side. The relief. The two at the blocks stepped back and the four stepped in, and from this height it looked quite orderly, like people changing places at a dance.
 
-"Ninety-one," said Sorrel. She opened her eyes. "That's nine more than yesterday."
+"Ninety-one," said Sorrel. She opened her eyes. "That's longer than yesterday."
 
 Linnea wrote it down. She underlined it twice, and she smiled, a thin small smile of pure professional satisfaction that I had last seen on her when a clerk had contradicted himself. "Every hold in Highmarch is changed after a breath, never before," she said. "I watched it all day yesterday and I didn't understand it until Sorrel gave me the counts. The Wardens don't rotate on a timekeeper. They rotate on the Well. Which means that the longer the Well waits between breaths, the longer each man holds. And a hold is strongest just after relief and weakest just before."
 
@@ -44,7 +44,7 @@ I looked at the cross. I had been looking at it, if I'm honest, since she drew i
 
 "You said it yourself. A thing not tried is a thing not known."
 
-"That was Vey. I merely recorded it." She didn't look up. "The last time you tried a thing, you put a crack in the cage platform."
+"I did. I have regretted it since." She didn't look up. "The last time you tried a thing, you put a crack in the cage platform."
 
 "The platform had three holds. The postern has one. And if I can't tell you that it opens, we can't plan around a door that might not."
 
