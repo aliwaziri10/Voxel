@@ -32,3 +32,4 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.25 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.26 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.27 READ FIXED (2026-12-17 IST, Zia chat session). Cindra arrives at noon but had to be back "by midday": now "afterward".
+- ch.28 READ (2026-12-17 IST, Zia chat session, takeover 13:55). No change needed. Checked and left: countdown 54+17=71 and wrist "seventeen / twenty-seven" (term ends day 81); "first trial the day after tomorrow" = day 56, matches ch.29; Lucan "walked it every dusk" kept (ch.30 to confirm); the four-days-old burned note is ch.27; Ferrow's hand on the footer line, Wyn reads from the bottom (ch.2 Wyn).
