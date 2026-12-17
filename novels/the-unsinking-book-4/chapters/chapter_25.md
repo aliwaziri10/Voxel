@@ -98,7 +98,7 @@ He wrote it. He wrote it slowly, and I watched the tip of the pencil, and I thou
 
 It was my aunt, loud and cracked, from the door behind me. She had sat up. Her face was the color of candle wax. "Don't sign it. You'll be signing it for the soup."
 
-"I'm signing it for the soup, and for you, and for more than a hundred and forty children."
+"I'm signing it for the soup, and for you, and for more than a hundred and forty people."
 
 "Hm," said Cindra, and considered this with her whole fevered attention. "Then sign it twice." She lay down again.
 
