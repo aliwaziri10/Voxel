@@ -2,6 +2,8 @@
 
 This file is the place to see how far the final read has got. Where it disagrees with an older "open items" list in a book HANDOFF.md, this file is newer.
 
+PROTOCOL (2026-12-17 IST, Zia: logging matters more than proofreading): read PROOFREAD_MASTER_PLAN.md first, then the live board PROOFREAD_STATUS.md, and use CROSS_BOOK_FACTS.md. Write a CLAIM line before reading, a stamp line after every chapter, and update the board. Claims with no stamp for 12 hours IST are STALE and can be taken over with a TAKEOVER line. Book 4 ch.2 and ch.4 to 8 are claimed 2026-12-17 IST.
+
 ✅ Book 4 ch.24 to 40 DONE 2026-12-16 IST (ch.35 to 40 and 27 to 34 read and fixed, see Book 4 PROOFREAD_LOG.md). Do not read Book 4 again. Original claim: Book 4 ch.24 to 40 claimed by Claude (Zia profile), 2026-12-15 evening IST. A previous session read ch.25 to 34 in a container that was lost; none of its edits were pushed (Book 4 chapters last pushed 2026-12-14 05:37 IST), so every chapter is being re-read from the live file. Per-chapter log: novels/the-unsinking-book-4/PROOFREAD_LOG.md. After Book 4: Book 2, then Book 3.
 
 🔒 Book 1 ch.1 to 19 (full re-read, because the earlier read of them was never logged) and the Book 1 cross-check against Books 2 to 4 claimed by a second Claude (Zia profile) session, 2026-12-15. Log: novels/the-unsinking-book-1/PROOFREAD_LOG.md. Do not start these in another session. Book 1 ch.20 to 40 is done, do not read it again.
@@ -22,7 +24,7 @@ This file is the place to see how far the final read has got. Where it disagrees
 - Book 4 ch.14 to 16: checked live against the repo. They are the chapters written on 2026-12-13, with the contraction pass applied and Sorrel's gaps now five, five, three (days one, six, eleven, fourteen). Ledger already covers them. No change needed.
 - Book 4 ch.17 to 23: read in full in order, fixed and stamped (commits 4667fa8 to 1e56646). Do not read them again.
 - CANON_LOCK (series): the Reserve line now matches the page. Books 2 and 3 have characters count draws throughout ("three draws", "I have five more"), so the rule is: the narrator never prints a Terrace's daily total or a stat block, but a character may count draws in dialogue. Do not strip those counts out of finished books (commit 8070e36).
-- NEXT, unclaimed: Book 3 ch.1 to 40 (full read). Book 4 ch.24 to 34 (full read), then ch.35 to 40 (the ending; under Rule 0g this no longer waits for Zia).
+- NEXT: see PROOFREAD_STATUS.md. As of 2026-12-17 IST Book 4 is done except ch.2 and ch.4 to 8 (claimed); the Book 1 ch.1 to 19, Book 2 and Book 3 claims are stale.
 
 ## Found and not yet fixed
 - Book 3 ch.23 (1,866 words) and ch.24 (1,715 words), Book 4 ch.32, 33, 34 (1,843, 1,861, 1,758 words) are under the 2,300 floor. Charter: never pad to a number. Add a real sub-beat only if the read shows the chapter is thin.
