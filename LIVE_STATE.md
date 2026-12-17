@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `be36258c` (2026-12-17 11:01 IST).
+Built from commit `955e8490` (2026-12-17 11:01 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `955e8490` 2026-12-17 11:01 IST: Book 3 ch.1 to 6 read and stamped; release unfinished claims
 - `be36258c` 2026-12-17 11:01 IST: Claim rule for all profiles; Book 4 ch.2, 4 to 8 done; take over Book 3, claim Book 4 facts check
 - `f61f1433` 2026-12-17 10:46 IST: Book 1 ch3: "folding chair's legs" now "folding stool's legs" (ch2 calls it a folding stool)
 - `0cb33bef` 2026-12-17 10:44 IST: Book 4 PROOFREAD_LOG: record the 2026-12-17 ch.2, 4 to 8 stamp the paused session never pushed (fixes verified live)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `63153d7e` 2026-12-16 11:57 IST: ZIA-APPROVED: Book 4 ch35-40 read, two small fixes, log stamped
 - `d7b8a86b` 2026-12-15 18:54 IST: ZIA-APPROVED: FINAL_READ log ch38 fix and commit ids, claim Book 2 full read
 - `0bea091d` 2026-12-15 18:52 IST: FINAL_READ: B1 ch06 bell fixed, ch26/28/29 fixes logged, claim B1 ch1-19 and cross-check
-- `31776390` 2026-12-15 18:52 IST: Proofread B1 ch06: noon is the sun standing over the yard, not a bell used as an hour
