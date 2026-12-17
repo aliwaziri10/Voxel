@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `6926d127` (2026-12-17 12:38 IST).
+Built from commit `d184fada` (2026-12-17 12:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d184fada` 2026-12-17 12:43 IST: Book 1: KDP interior builder (6x9 PDF to KDP_MANUSCRIPT_STANDARDS.md) and book_config.json
 - `6926d127` 2026-12-17 12:38 IST: PROOFREAD_STATUS: claim Book 1 KDP manuscript build, sign off Book 1 proofread
 - `64081deb` 2026-12-17 12:34 IST: ZIA-APPROVED: board, Book 1 cross-check DONE and claim released
 - `81bc09bc` 2026-12-17 12:34 IST: ZIA-APPROVED: CROSS_BOOK_FACTS, Book 1 cross-check results (10 facts: 9 MATCHES, 1 CLASH fixed)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `88c7a454` 2026-12-17 11:52 IST: Book 2 ch.20 to 22 read and stamped; claim ch.23 to 40
 - `8df85e67` 2026-12-17 11:52 IST: Book 2 ch.16 to 19 read and stamped; ch.19 line fixed; claim ch.20 to 40
 - `97890d5a` 2026-12-17 11:50 IST: Book 2 ch.11 to 15 read and stamped; board updated
-- `cd787946` 2026-12-17 11:50 IST: Book 2 ch.14 and 15: fix head-on-knees slip and "first lie" clash with ch.12
