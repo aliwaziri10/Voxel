@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7bd1cd86` (2026-12-17 10:31 IST).
+Built from commit `4f0a9c50` (2026-12-17 10:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-16 11:58 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-14 01:45 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 10:34 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `4f0a9c50` 2026-12-17 10:34 IST: Proofread master plan, status board and cross-book facts sheet (logging protocol first); claim Book 4 ch.2 and ch.4 to 8
 - `7bd1cd86` 2026-12-17 10:31 IST: Book 4 LEDGER: stamp ch.17 to 23 proofread (2026-12-15), point to PROOFREAD_LOG for ch.24 to 40
 - `12b12642` 2026-12-16 11:58 IST: ZIA-APPROVED: Book 4 ch27-34 read and fixed, Book 4 read complete, claim Book 3
 - `63153d7e` 2026-12-16 11:57 IST: ZIA-APPROVED: Book 4 ch35-40 read, two small fixes, log stamped
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `32ebf8fd` 2026-12-15 18:39 IST: Proofread B4 ch24: "called my mother that" (was an unclear "her"); "my own weight" replaces the vague "a thing"
 - `ceb453e3` 2026-12-15 18:37 IST: FINAL_READ: claim Book 4 ch.24 to 40 (earlier session's edits were never pushed; re-reading from live files)
 - `6df4753f` 2026-12-15 18:30 IST: Book 1 PROOFREAD_LOG: prepared fixes are all live (ch33, ch34 done), free hand rule, ch06 bell still open
-- `7e79872c` 2026-12-15 18:29 IST: FINAL_READ: free hand rule, Book 1 fixes live, Book 4 ch14-16 verified, CANON_LOCK Reserve rule, next list
