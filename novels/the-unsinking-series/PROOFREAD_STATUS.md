@@ -9,7 +9,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 | 1 | 20 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-15 |
 | 1 | 1 to 19 | STALE claim (re-read) | FINAL_READ.md claim only; nothing stamped | 2026-12-15 (only ch.06 changed) |
 | 1 | cross-check against Books 2 to 4 | STALE claim | FINAL_READ.md claim only | 2026-12-15 |
-| 2 | 1 to 40 | STALE claim | FINAL_READ.md claim only; the claimed PROOFREAD_LOG.md does not exist | 2026-12-15 |
+| 2 | 1 to 40 | CLAIMED 2026-12-17 12:00 IST | this file |
 | 3 | 1 to 40 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
 | 4 | 1, 3, 9 to 16 | DONE (line-by-line read, before the facts sheet existed) | LEDGER.md stamps | 2026-12-13 |
 | 4 | 17 to 23 | DONE | LEDGER.md, HANDOFF.md, FINAL_READ.md | 2026-12-15 |
@@ -19,6 +19,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2026-12-17 12:00 IST: TAKEOVER and CLAIM (Zia chat session) Book 2 ch.1 to 40, full read. Book 3 is fully read; its claim is closed.
 - 2026-12-17 11:50 IST: CLAIM (Zia chat session) Book 3 ch.22 to 40, full read.
 - 2026-12-17 IST: RELEASE (Zia chat session) Book 3 ch.22 to 40. Ch.1 to 21 read and stamped. Free to claim.
 - 2026-12-17 11:45 IST: CLAIM (Zia chat session) Book 3 ch.7 to 40, full read, stamped in batches of five.
