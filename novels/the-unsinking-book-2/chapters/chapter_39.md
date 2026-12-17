@@ -4,7 +4,7 @@ Linnea wouldn't touch the Book until her sheets were pinned, and the only things
 
 "It's a doorstop," said Lowell, from beside the door. He had come no farther in than that. He stood with his shoulder against the wall and his eyes on the window, which looked out over the east gate, and he said it without turning. "It was a gift. It has never been used for anything else, and I should like it to stay that way."
 
-"I shall return it in the state in which I found it," said Linnea, and set the goose on the corner of the first sheet.
+"I shall return it in the state in which I found it," said Linnea, and set the goose on the corner of the third sheet.
 
 It was the seventy-fifth day of autumn, and the light in the window was the color of weak tea. Down in the yard the east gate stood open on the lip road, and under its arch a row of sealed sacks lay on a low bench, the term's weights, each tied in grey wax. A man in a grey coat walked along the row with a pot in one hand and a glove off the other. He pressed his bare thumb to each knot as he came to it, and each knot took his print and kept it. I counted eleven sacks. He wasn't hurrying. He had the look of a man who has promised himself the pleasure of doing a small thing perfectly.
 
