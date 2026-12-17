@@ -70,7 +70,7 @@ I had been reading it for days. I had got as far as the soft place, two hundred 
 
 I went past.
 
-There was a long run of single knots, steady as a heartbeat. A fat one. A fat one. A place wound with red thread, where she had gone back, and measured again, and not liked the answer. More knots. My thumb moved up my arm in the dark, with the Well pulling at my coat, and counted, and I knew the numbers as I had never known any numbers in my life. And then, at the very end, where the cord was tucked under the cuff and had lain against my skin for eleven years, there were no more fathoms.
+There was a long run of single knots, steady as a heartbeat. A fat one. A fat one. A place wound with red thread, where she had gone back, and measured again, and not liked the answer. More knots. My thumb moved up my arm in the dark, with the Well pulling at my coat, and counted, and I knew the numbers as I had never known any numbers in my life. And then, at the very end, where the cord was tucked under the cuff and had lain against my skin all that year, there were no more fathoms.
 
 There were three knots very close together. A gap. And then one.
 
