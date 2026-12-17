@@ -9,6 +9,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 | 1 | 20 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-15 |
 | 1 | 1 to 19 | DONE (ch.1 to 18 read 2026-12-17; ch.19 read 2026-12-15; ch.14 fixed) | PROOFREAD_LOG.md (stamps per chapter) | 2026-12-17 |
 | 1 | cross-check against Books 2 to 4 | DONE (10 facts: 9 MATCHES, 1 CLASH fixed in B4 ch.35) | CROSS_BOOK_FACTS.md | 2026-12-17 |
+| 1 | KDP manuscript build (Book 1 only) | CLAIMED 2026-12-17 (Zia chat session, the one that fixed B1 ch.06, 26, 28, 29) | this file | 2026-12-17 |
 | 2 | 1 to 27 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
 | 2 | 28 to 40 | CLAIMED 2026-12-17 (Zia chat session) | this file | 2026-12-17 |
 | 3 | 1 to 40 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
@@ -21,6 +22,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2026-12-17 IST: CLAIM (Zia chat session, the one that fixed Book 1 ch.06, 26, 28 and 29) Book 1 KDP manuscript build: front matter and chapters built from the live chapter files, checked against the KDP standard, delivered as PDF. Does not touch any chapter text. Also SIGN-OFF of the Book 1 proofread: Book 1 ch.1 to 40 and the cross-check are all stamped DONE above; the fixes of this session (ch.06 bell, ch.26 coppers, ch.28 third lamp, ch.29 Crush rule) are live and logged in the Book 1 PROOFREAD_LOG.md and FINAL_READ.md. Book 1 is closed for proofreading; any further Book 1 edit needs a new log line.
 - 2026-12-17 12:50 IST: DONE (Zia chat session, the one that took over Book 1) the Book 1 cross-check: ten facts grepped over a fresh clone of all four books, results in CROSS_BOOK_FACTS.md. One clash, fixed: Book 4 ch.35 said the cord had lain against Emrys's skin "for eleven years" (now "all that year", commit d397de4; stamped in the Book 4 PROOFREAD_LOG.md). The claim is released. Next unclaimed work: turning the remaining SET rows in CROSS_BOOK_FACTS.md (Book 2 to 4 facts) into MATCHES or CLASH, then the Phase E sign-off. Book 2 ch.28 to 40 stays with its claimant.
 - 2026-12-17 12:40 IST: DONE (Zia chat session, the one that took over Book 1) Book 1 ch.1 to 19: stamped per chapter in the Book 1 PROOFREAD_LOG.md (ch.14 fixed, commit 0df70e7). TAKEOVER and CLAIM the Book 1 cross-check against Books 2 to 4 (the old claim of 2026-12-15 logged nothing).
 - 2026-12-17 12:15 IST: TAKEOVER and CLAIM (Zia chat session, a different one from the Book 2 and Book 3 session) Book 1 ch.1 to 19, full read. The old claim (2026-12-15) logged no stamps; the only change since is the ch.06 bell fix, which stays. Stamps go in novels/the-unsinking-book-1/PROOFREAD_LOG.md. Not touching Book 2 ch.28 to 40.
