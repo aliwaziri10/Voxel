@@ -30,7 +30,7 @@ It came out of the dark beyond us and went over our heads like a pencil over pap
 
 Brindle put his apple in his coat. I'll remember that to the end of my days. He took out the apple, which was half eaten, and he put it away with great care, as a man might fold a letter, and then he laid both his broad hands flat against the roof and set his feet apart.
 
-Brindle stands better than any man alive. I had been told so, and I hadn't seen it. The gallery grew still around him as a pond goes still. The dust stopped falling. The stone above us took on the quality of a thing that has made up its mind, and I felt, through my boots, through the floor, the whole weight of the mountain settle onto his hands and be refused.
+Brindle stands better than any man alive. I had seen it once, in the cage. The gallery grew still around him as a pond goes still. The dust stopped falling. The stone above us took on the quality of a thing that has made up its mind, and I felt, through my boots, through the floor, the whole weight of the mountain settle onto his hands and be refused.
 
 "Standing," said Dross, quietly. "He's making the roof immovable. It'll hold." And he put out his own hand, long and white, and a slab of slate came out of the floor under the second line, grey and smooth, rising on its edge like the lid of a coffin, and wedged itself between floor and ceiling.
 

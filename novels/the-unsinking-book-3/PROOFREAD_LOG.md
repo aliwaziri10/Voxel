@@ -20,3 +20,9 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.14 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.15 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.16 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.17 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.18 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.19 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.20 READ (2026-12-17 IST). FIXED: Emrys had already seen Brindle Stand in ch.9.
+- ch.21 READ (2026-12-17 IST). FIXED: the stair rail was Linnea's work (ch.16), not Fitch's.
+- ch.34 SCANNED (2026-12-17 IST): "a odd" to "an odd" (not a read).

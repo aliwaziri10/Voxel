@@ -106,7 +106,7 @@ Behind me Brindle drew in a huge, ragged breath, like a man coming up from under
 
 I couldn't answer. I was looking at the hands on the iron.
 
-They hadn't moved. Garrick Vask knelt in the open hatch with both his palms laid flat on the iron seam to either side of the cut, his shoulders hunched, his mild face lit from below, and he was looking at me. It was a odd look. It wasn't hatred. I think that was the worst of it. He looked like a man who has put his shoulder to a door he has pushed every day for eleven winters and found, this once, that it opens the other way.
+They hadn't moved. Garrick Vask knelt in the open hatch with both his palms laid flat on the iron seam to either side of the cut, his shoulders hunched, his mild face lit from below, and he was looking at me. It was an odd look. It wasn't hatred. I think that was the worst of it. He looked like a man who has put his shoulder to a door he has pushed every day for eleven winters and found, this once, that it opens the other way.
 
 "I had meant to be quick," said Vask. "I'm so very sorry."
 

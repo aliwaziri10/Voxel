@@ -80,7 +80,7 @@ Linnea hadn't finished with the table. She copied the second row of marks into h
 
 "Who has the right to ask?"
 
-"Nobody has told me," he said, with great honesty. "It was here before the Hall had a door, I think. Or the door was cut to fit it. I put the cloth over it at night so that it doesn't get dusty." He looked at it fondly, as a man looks at a old dog. "Everyone's Band is weighed against it. I should be sorry to let it down."
+"Nobody has told me," he said, with great honesty. "It was here before the Hall had a door, I think. Or the door was cut to fit it. I put the cloth over it at night so that it doesn't get dusty." He looked at it fondly, as a man looks at an old dog. "Everyone's Band is weighed against it. I should be sorry to let it down."
 
 "Nobody is going to let it down," said Fitch. "It's a loaf."
 

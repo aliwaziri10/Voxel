@@ -2,7 +2,7 @@
 
 The spoon refused to bend.
 
-Fitch held it in both fists, a plain pewter spoon from the supper table, with his tongue between his teeth and his whole big face drawn up in the effort of asking it politely. He had melted a stair rail on the cart ramp and made an iron tire into a nail. He had pressed a roof strap to a ceiling that morning. The spoon lay across his palms and did exactly what a spoon does, which was nothing.
+Fitch held it in both fists, a plain pewter spoon from the supper table, with his tongue between his teeth and his whole big face drawn up in the effort of asking it politely. He had made an iron tire into a nail on the cart ramp. He had pressed a roof strap to a ceiling that morning. The spoon lay across his palms and did exactly what a spoon does, which was nothing.
 
 "Please," said Fitch.
 
