@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8911d982` (2026-12-17 18:47 IST).
+Built from commit `c22c814b` (2026-12-17 18:48 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-17 12:44 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 13:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:48 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 18:41 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 18:46 IST | no chapters here |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
 - `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
 - `0ca6583f` 2026-12-17 18:46 IST: Board: TAKEOVER and CLAIM Book 2 ch.38 to 40 (Zia order: Book 2, continue); ch.28 to 37 shown DONE
 - `28ac94d8` 2026-12-17 18:41 IST: Proofread B4 ch25 (Phase D): "a hundred and forty children" now "people" (103 in the House are mixed ages; the forty children are extra)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f8d62c4b` 2026-12-17 13:50 IST: Proofread log B2: stamp ch.30 (fixed) and ch.31
 - `da195010` 2026-12-17 13:49 IST: Book 2 PROOFREAD_LOG: stamp ch.29 READ
 - `06f63195` 2026-12-17 13:49 IST: Proofread B2 ch30: "an honest bun"
-- `d70b6133` 2026-12-17 13:48 IST: Book 2 PROOFREAD_LOG: stamp ch.28 READ
