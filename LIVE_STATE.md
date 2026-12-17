@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b57ad0e7` (2026-12-17 13:48 IST).
+Built from commit `d70b6133` (2026-12-17 13:48 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d70b6133` 2026-12-17 13:48 IST: Book 2 PROOFREAD_LOG: stamp ch.28 READ
 - `b57ad0e7` 2026-12-17 13:48 IST: PROOFREAD_STATUS: takeover and claim Book 2 ch.28 to 40 on Zia's order
 - `51a49e43` 2026-12-17 12:44 IST: PROOFREAD_STATUS: Book 1 KDP interior DONE and released, what is left listed
 - `c9461460` 2026-12-17 12:44 IST: Book 1 HANDOFF: rewrite to live state (proofread done, KDP interior built, gates left before upload)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `36526c3a` 2026-12-17 12:32 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, correct read dates (ch.1 to 18 on 12-17, ch.19 to 40 on 12-15)
 - `a91e382f` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, stamp ch.1 to 19 READ, log ch14 fix and earlier unlogged fixes
 - `0df70e7b` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 ch14, Fitch has one Band, so not "his newest Band"
-- `4b970818` 2026-12-17 12:29 IST: ZIA-APPROVED: claim line, takeover Book 1 ch.1 to 19 full read
