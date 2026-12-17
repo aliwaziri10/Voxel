@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `35b34e56` (2026-12-17 18:50 IST).
+Built from commit `b5964d30` (2026-12-17 18:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `b5964d30` 2026-12-17 18:57 IST: Proofread log B2: stamp ch.40 (read in full, fix verified live); Book 2 ch.1-40 all stamped
 - `35b34e56` 2026-12-17 18:50 IST: Proofread B2 ch40: Vey is not "a clerk" (now "a man"); "the first name on it" for the Shale girl on the list; "as an empty pocket waits for a stone" (
 - `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
 - `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5c77999d` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.34
 - `0a737887` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.32 (fixed) and ch.33
 - `a83918a6` 2026-12-17 13:51 IST: Proofread B2 ch32: unclear "He will be returning" made "The boy will be returning"
-- `f8d62c4b` 2026-12-17 13:50 IST: Proofread log B2: stamp ch.30 (fixed) and ch.31
