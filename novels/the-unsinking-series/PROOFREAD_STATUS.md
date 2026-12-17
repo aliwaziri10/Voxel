@@ -1,0 +1,23 @@
+# The Unsinking: proofread status board
+
+One place to see every chapter. Update it with every stamp. Protocol: PROOFREAD_MASTER_PLAN.md. States: DONE (read, fixed, logged), OPEN (nobody has logged a read), CLAIMED (a session says it is working), STALE (claim with no stamp for 12 hours IST).
+
+Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
+
+| Book | Chapters | State | Logged in | Last activity |
+|---|---|---|---|---|
+| 1 | 20 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-15 |
+| 1 | 1 to 19 | STALE claim (re-read) | FINAL_READ.md claim only; nothing stamped | 2026-12-15 (only ch.06 changed) |
+| 1 | cross-check against Books 2 to 4 | STALE claim | FINAL_READ.md claim only | 2026-12-15 |
+| 2 | 1 to 40 | STALE claim | FINAL_READ.md claim only; the claimed PROOFREAD_LOG.md does not exist | 2026-12-15 |
+| 3 | 1 to 40 | STALE claim | PROOFREAD_LOG.md has a header and no stamps | 2026-12-16 11:58 IST |
+| 4 | 1, 3, 9 to 16 | DONE (line-by-line read, before the facts sheet existed) | LEDGER.md stamps | 2026-12-13 |
+| 4 | 17 to 23 | DONE | LEDGER.md, HANDOFF.md, FINAL_READ.md | 2026-12-15 |
+| 4 | 24 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-16 |
+| 4 | 2, 4 to 8 | CLAIMED 2026-12-17 IST by the session that wrote this plan | this file | 2026-12-17 |
+
+Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
+
+## Claim and takeover lines (newest first)
+- 2026-12-17 IST: CLAIM Book 4 ch.2 and ch.4 to 8 (read, stamp in Book 4 PROOFREAD_LOG.md), then the Book 4 ch.1 to 16 check against CROSS_BOOK_FACTS.md.
+- 2026-12-17 IST: the Book 1 ch.1 to 19, Book 2 and Book 3 claims above are STALE by the 12-hour rule. They are not taken over yet. Whoever takes one over writes a TAKEOVER line here first.
