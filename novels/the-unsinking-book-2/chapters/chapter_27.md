@@ -80,7 +80,7 @@ None of us said who he might have asked. I thought of the first week, and the fo
 
 It was noon before Cindra came.
 
-She came to the gate in her good shawl, the blue one, with her hair pinned up under it and a basket on her arm, and the gatekeeper let her through the small door and not the big one, with the face of a man who has been told by a clerk that a woman in a blue shawl is to be allowed ten minutes. Ten minutes was what she had. She had walked up from the third terrace to get them. She would walk down again to the ovens by midday and tell nobody where she had been.
+She came to the gate in her good shawl, the blue one, with her hair pinned up under it and a basket on her arm, and the gatekeeper let her through the small door and not the big one, with the face of a man who has been told by a clerk that a woman in a blue shawl is to be allowed ten minutes. Ten minutes was what she had. She had walked up from the third terrace to get them. She would walk down again to the ovens afterward and tell nobody where she had been.
 
 I saw her from the shed and I ran, which I hadn't done in the yard since the first week, and she put the basket down on the cobbles and held out both arms. I'm sixteen. I'm not ashamed of the next part.
 

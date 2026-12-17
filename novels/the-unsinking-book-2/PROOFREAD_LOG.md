@@ -27,3 +27,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.20 READ (2026-12-17 IST, Zia chat session). No change. Checked and left: "thumb of Lift I had carried to bed" (no lift shown the night before).
 - ch.21 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.22 READ (2026-12-17 IST, Zia chat session). No change. OPEN: morning sun lights the "east wall" (physically the west wall). Same in ch.35, 36, 37, 40; left consistent, needs one pass if changed.
+- ch.23 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.24 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.25 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.26 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.27 READ FIXED (2026-12-17 IST, Zia chat session). Cindra arrives at noon but had to be back "by midday": now "afterward".
