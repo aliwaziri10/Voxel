@@ -4,8 +4,8 @@ Purpose: so no other session redoes or undoes these. Newest entries at the top. 
 
 Base commit for this session: bddeb251cde3435abe38f90386dbc0b6006723c7 (2026-12-15). Series log: novels/the-unsinking-series/FINAL_READ.md. Live board: novels/the-unsinking-series/PROOFREAD_STATUS.md.
 
-## Stamps for ch.1 to 19 (2026-12-17 IST, Zia chat session, full read of the live files at commit 7d60a85, claim in PROOFREAD_STATUS.md)
-Every chapter below was READ in full, then checked against CROSS_BOOK_FACTS.md and the neighbouring chapters.
+## Stamps for ch.1 to 19 (Zia chat session; claim in PROOFREAD_STATUS.md)
+Ch.1 to 18 were READ in full from the live files on 2026-12-17 IST (commit 7d60a85), then checked against CROSS_BOOK_FACTS.md and the neighbouring chapters. Ch.19 was READ in full on 2026-12-15 by the same chat session, when its sitting count was fixed (not re-read on 2026-12-17).
 - ch.01 READ. No change. Checked and left: Emrys 15; two earlier failures (13 and 14), so ch.2 and 3 are the third try; the "no Gift on a person" line (ch.21 gives the scope of a Gift as ground, stone, metal and tools; ch.1 is the narrator speaking loosely, left).
 - ch.02 READ. No change. Checked and left: twelve candidates, ten more names after Emrys (matches ch.3); Witness wears the Clay Band; folding stool is already "stool" (commit f61f1433).
 - ch.03 READ. No change. Checked and left: coat carried "twelve years", mother gone "ten years" (Emrys 15, father died at 3, mother left at 5).
@@ -24,7 +24,7 @@ Every chapter below was READ in full, then checked against CROSS_BOOK_FACTS.md a
 - ch.16 READ. No change. Checked and left: day 35; four wheel pins not bought (Fitch brings four in ch.19); the white stripe under the false cuff (matches ch.19, 23).
 - ch.17 READ. No change. Checked and left: day 38; the special sitting set for day 43 (matches ch.20); Lowell has known Anselm thirty years (matches ch.13).
 - ch.18 READ. No change. Checked and left: Lucan's month of water began day 28; Lucan's buckets and the torn page (answered in ch.23 and later).
-- ch.19 READ and FIXED earlier (commit 939c46d): "Twice, the Stone had never noticed me" now "Three times" and "third time" now "fourth time" (three earlier failures, ch.1 to 5).
+- ch.19 READ (2026-12-15) and FIXED (commit 939c46d): "Twice, the Stone had never noticed me" now "Three times" and "third time" now "fourth time" (three earlier failures, ch.1 to 5).
 
 ## Other fixes already live that were missing from this log
 - ch.20 (939c46d): "the first two times" now "the first three times"; Anselm's "child on the ledge path" was said "the morning before".
@@ -58,8 +58,8 @@ Do not redo these. Live commits: ch26 thirty sacks (34da3a8), ch27 "hadn't notic
 - ch28 and ch29 (commit f767c8a): third lamp unlit in ch28; ch29 Crush matches CANON_LOCK.
 
 ## Read status
-- ch01 to ch19: READ in full, 2026-12-17 IST (stamps above). Do not read them again.
-- ch20 to ch40: READ in full, 2026-12-15, and ch20 to 22 and 23 to 40 skimmed again against the facts sheet on 2026-12-17 by the Zia chat session. Do not read them again. No change needed in ch23, 24, 25, 28, 29, 30, 32, 36, 38, 40 beyond the live fixes above.
+- ch01 to ch18: READ in full, 2026-12-17 IST (stamps above). ch19: READ in full, 2026-12-15. Do not read them again.
+- ch20 to ch40: READ in full, 2026-12-15 (ch.20 to 22 and 23 to 40, by the Zia chat session and a second session). Not re-read on 2026-12-17. Do not read them again. No change needed in ch23, 24, 25, 28, 29, 30, 32, 36, 38, 40 beyond the live fixes above.
 - Books 2 to 4: see PROOFREAD_STATUS.md.
 
 ## Mechanical scan of all 40 chapters at the base commit (COUNTED)
