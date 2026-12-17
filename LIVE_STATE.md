@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c319a990` (2026-12-17 11:43 IST).
+Built from commit `f46ea989` (2026-12-17 11:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,16 +24,17 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 10:46 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 10:38 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:43 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f46ea989` 2026-12-17 11:43 IST: Book 3 ch.7 to 11 read, fixed, stamped; 'What is it?' fixed in three books
 - `c319a990` 2026-12-17 11:43 IST: Claim Book 3 ch.7 to 40
 - `955e8490` 2026-12-17 11:01 IST: Book 3 ch.1 to 6 read and stamped; release unfinished claims
 - `be36258c` 2026-12-17 11:01 IST: Claim rule for all profiles; Book 4 ch.2, 4 to 8 done; take over Book 3, claim Book 4 facts check
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7bd1cd86` 2026-12-17 10:31 IST: Book 4 LEDGER: stamp ch.17 to 23 proofread (2026-12-15), point to PROOFREAD_LOG for ch.24 to 40
 - `12b12642` 2026-12-16 11:58 IST: ZIA-APPROVED: Book 4 ch27-34 read and fixed, Book 4 read complete, claim Book 3
 - `63153d7e` 2026-12-16 11:57 IST: ZIA-APPROVED: Book 4 ch35-40 read, two small fixes, log stamped
-- `d7b8a86b` 2026-12-15 18:54 IST: ZIA-APPROVED: FINAL_READ log ch38 fix and commit ids, claim Book 2 full read
