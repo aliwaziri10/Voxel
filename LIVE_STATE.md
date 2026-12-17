@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `61cb0166` (2026-12-17 10:38 IST).
+Built from commit `c5d41aa8` (2026-12-17 10:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c5d41aa8` 2026-12-17 10:38 IST: Book 4 ch08: "longer than yesterday" (ch.6 and 7 already counted ninety and more); Linnea owns the line she is quoted on
 - `61cb0166` 2026-12-17 10:38 IST: Book 4 ch05: Linnea says "Gone the best part of a night" (the party left at dusk and it is nearly dawn; "four hours" did not fit)
 - `392b588b` 2026-12-17 10:36 IST: Book 4 ch20: the sounding was taken from the north lip of the ridge (matches ch.28 and ch.39), not "the lowest ledge of the Crown"
 - `72ed57ec` 2026-12-17 10:36 IST: Book 4 ch04: Lucan's "Nobody has heard the whole of it yet" (the clerk already read out the woman who hauls to the cage platform in Book 3 ch.40)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `33afbaae` 2026-12-15 18:42 IST: Book 4 PROOFREAD_LOG: stamp ch.26, update ch.25
 - `c3e56d42` 2026-12-15 18:42 IST: Proofread B4 ch26: no Examiner's chair in the camp (Ferrow's Wardens carried it off in ch.25 and it returns in ch.28); cart passed over the wall in bo
 - `4c6d9574` 2026-12-15 18:41 IST: Proofread B4 ch25: Ferrow says the Delver "never held his Gift again" (ch.26 Anselm says it took his Gift; "for a season" clashed)
-- `352f7569` 2026-12-15 18:39 IST: Book 4 PROOFREAD_LOG: stamp ch.24 and ch.25
