@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4f0a9c50` (2026-12-17 10:34 IST).
+Built from commit `2f83cb88` (2026-12-17 10:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `2f83cb88` 2026-12-17 10:34 IST: FINAL_READ: protocol pointer, claim Book 4 ch.2 and ch.4 to 8, point NEXT to the status board
 - `4f0a9c50` 2026-12-17 10:34 IST: Proofread master plan, status board and cross-book facts sheet (logging protocol first); claim Book 4 ch.2 and ch.4 to 8
 - `7bd1cd86` 2026-12-17 10:31 IST: Book 4 LEDGER: stamp ch.17 to 23 proofread (2026-12-15), point to PROOFREAD_LOG for ch.24 to 40
 - `12b12642` 2026-12-16 11:58 IST: ZIA-APPROVED: Book 4 ch27-34 read and fixed, Book 4 read complete, claim Book 3
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `7c039a6c` 2026-12-15 18:39 IST: Proofread B4 ch25: Wardens come back for the chair (both had left); grit "lay still", not a glove that "wasn't dancing"
 - `32ebf8fd` 2026-12-15 18:39 IST: Proofread B4 ch24: "called my mother that" (was an unclear "her"); "my own weight" replaces the vague "a thing"
 - `ceb453e3` 2026-12-15 18:37 IST: FINAL_READ: claim Book 4 ch.24 to 40 (earlier session's edits were never pushed; re-reading from live files)
-- `6df4753f` 2026-12-15 18:30 IST: Book 1 PROOFREAD_LOG: prepared fixes are all live (ch33, ch34 done), free hand rule, ch06 bell still open
