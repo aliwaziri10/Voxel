@@ -122,4 +122,4 @@ He was sixteen. He had a good coat that was ruined by ridge dust, and his fair h
 
 I had hated Lucan Valcourt for a year and a half. I had hung off a beam over a drop with him, and let go of that hate, and it had cost me more than I had told anyone. I looked at his blue lips and his shaking hands and his face, which wasn't proud at all, and I didn't know what I felt.
 
-"My father signed the order that closed the city," said Lucan. "I watched him do it. He used the good pen." He took a breath that shook. "He signed another one last week. Nobody has heard of it yet. It's a list of names, and he has underlined four of them, and one is a woman who hauls to the cage platform. It has your aunt's name on it, Thale."
+"My father signed the order that closed the city," said Lucan. "I watched him do it. He used the good pen." He took a breath that shook. "He signed another one last week. Nobody has heard the whole of it yet. It's a list of names, and he has underlined four of them, and one is a woman who hauls to the cage platform. It has your aunt's name on it, Thale."
