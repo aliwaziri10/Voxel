@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `81bc09bc` (2026-12-17 12:34 IST).
+Built from commit `6926d127` (2026-12-17 12:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 12:03 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 12:33 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 12:32 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 12:38 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6926d127` 2026-12-17 12:38 IST: PROOFREAD_STATUS: claim Book 1 KDP manuscript build, sign off Book 1 proofread
+- `64081deb` 2026-12-17 12:34 IST: ZIA-APPROVED: board, Book 1 cross-check DONE and claim released
 - `81bc09bc` 2026-12-17 12:34 IST: ZIA-APPROVED: CROSS_BOOK_FACTS, Book 1 cross-check results (10 facts: 9 MATCHES, 1 CLASH fixed)
 - `bae7952c` 2026-12-17 12:34 IST: ZIA-APPROVED: Book 4 PROOFREAD_LOG, stamp the ch.35 cord-year fix found by the Book 1 cross-check
 - `d397de4f` 2026-12-17 12:33 IST: ZIA-APPROVED: Book 4 ch35, the cord lay against his skin "all that year" (he has worn it since Book 1), not eleven years
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8df85e67` 2026-12-17 11:52 IST: Book 2 ch.16 to 19 read and stamped; ch.19 line fixed; claim ch.20 to 40
 - `97890d5a` 2026-12-17 11:50 IST: Book 2 ch.11 to 15 read and stamped; board updated
 - `cd787946` 2026-12-17 11:50 IST: Book 2 ch.14 and 15: fix head-on-knees slip and "first lie" clash with ch.12
-- `54fa192e` 2026-12-17 11:47 IST: Book 2 ch.6 to 10 read and stamped
-- `312b02e0` 2026-12-17 11:47 IST: Book 2 ch.1 to 5 read and stamped
