@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d184fada` (2026-12-17 12:43 IST).
+Built from commit `c9461460` (2026-12-17 12:44 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-17 12:44 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 12:03 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 12:33 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c9461460` 2026-12-17 12:44 IST: Book 1 HANDOFF: rewrite to live state (proofread done, KDP interior built, gates left before upload)
+- `ebb30c7c` 2026-12-17 12:43 IST: Book 1: book_config.json (title, pen name Garrett Ridley, Voxel Publications, 6x9)
 - `d184fada` 2026-12-17 12:43 IST: Book 1: KDP interior builder (6x9 PDF to KDP_MANUSCRIPT_STANDARDS.md) and book_config.json
 - `6926d127` 2026-12-17 12:38 IST: PROOFREAD_STATUS: claim Book 1 KDP manuscript build, sign off Book 1 proofread
 - `64081deb` 2026-12-17 12:34 IST: ZIA-APPROVED: board, Book 1 cross-check DONE and claim released
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `4b970818` 2026-12-17 12:29 IST: ZIA-APPROVED: claim line, takeover Book 1 ch.1 to 19 full read
 - `6f5d3155` 2026-12-17 12:03 IST: Book 2 ch.23 to 27 read and stamped; ch.27 time slip fixed; claim ch.28 to 40
 - `88c7a454` 2026-12-17 11:52 IST: Book 2 ch.20 to 22 read and stamped; claim ch.23 to 40
-- `8df85e67` 2026-12-17 11:52 IST: Book 2 ch.16 to 19 read and stamped; ch.19 line fixed; claim ch.20 to 40
-- `97890d5a` 2026-12-17 11:50 IST: Book 2 ch.11 to 15 read and stamped; board updated
