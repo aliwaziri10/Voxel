@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `cd787946` (2026-12-17 11:50 IST).
+Built from commit `97890d5a` (2026-12-17 11:50 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 11:50 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:47 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:50 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `97890d5a` 2026-12-17 11:50 IST: Book 2 ch.11 to 15 read and stamped; board updated
 - `cd787946` 2026-12-17 11:50 IST: Book 2 ch.14 and 15: fix head-on-knees slip and "first lie" clash with ch.12
 - `54fa192e` 2026-12-17 11:47 IST: Book 2 ch.6 to 10 read and stamped
 - `312b02e0` 2026-12-17 11:47 IST: Book 2 ch.1 to 5 read and stamped
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c319a990` 2026-12-17 11:43 IST: Claim Book 3 ch.7 to 40
 - `955e8490` 2026-12-17 11:01 IST: Book 3 ch.1 to 6 read and stamped; release unfinished claims
 - `be36258c` 2026-12-17 11:01 IST: Claim rule for all profiles; Book 4 ch.2, 4 to 8 done; take over Book 3, claim Book 4 facts check
-- `f61f1433` 2026-12-17 10:46 IST: Book 1 ch3: "folding chair's legs" now "folding stool's legs" (ch2 calls it a folding stool)
