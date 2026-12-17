@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c22c814b` (2026-12-17 18:48 IST).
+Built from commit `f5b729d5` (2026-12-17 18:48 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
 - `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
 - `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
 - `0ca6583f` 2026-12-17 18:46 IST: Board: TAKEOVER and CLAIM Book 2 ch.38 to 40 (Zia order: Book 2, continue); ch.28 to 37 shown DONE
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a83918a6` 2026-12-17 13:51 IST: Proofread B2 ch32: unclear "He will be returning" made "The boy will be returning"
 - `f8d62c4b` 2026-12-17 13:50 IST: Proofread log B2: stamp ch.30 (fixed) and ch.31
 - `da195010` 2026-12-17 13:49 IST: Book 2 PROOFREAD_LOG: stamp ch.29 READ
-- `06f63195` 2026-12-17 13:49 IST: Proofread B2 ch30: "an honest bun"
