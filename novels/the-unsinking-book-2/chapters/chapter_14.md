@@ -112,7 +112,7 @@ I looked up at the wheel house. Window after window, all of them dark. The stair
 
 "Three," he said sadly, counting the satchel. He looked at me. I held out the bun, and he took it back. "That's the one I owe."
 
-Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." "And you weren't light," he said to me, with his head still on his knees. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
+Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." He let his head drop onto his knees. "And you weren't light," he said to me. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
 
 Lucan stood at the foot of the beam, where the rope had left him, with his raw hands held out from his sides. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out had drawn itself back along its own stem the moment he let go of the beam to take the rope, like wax into a candle, and I hadn't seen it go. The beam was only a beam. He looked at it as though it had burned him.
 

@@ -164,7 +164,7 @@ It was then that Lucan came across the yard. He had both hands bound in clean li
 
 "It was very dull."
 
-He said it so flatly that the tall one laughed, and the others laughed after him, and they drifted off to find a more exciting morning. Lucan hadn't looked at me once. I stood with water running off my chin and understood that I had just watched a Valcourt lie for me in a voice that cost him nothing, and that his neck was going red above the collar, slowly, from the top down, because it was the first lie I had ever heard him tell.
+He said it so flatly that the tall one laughed, and the others laughed after him, and they drifted off to find a more exciting morning. Lucan hadn't looked at me once. I stood with water running off my chin and understood that I had just watched a Valcourt lie for me in a voice that cost him nothing, and that his neck was going red above the collar, slowly, from the top down. I had heard him tell only one lie before that, and it was about a pin.
 
 He set his sacks on the end of the trough. He took a long time about it, with the linen hands, so that his back was to the yard.
 
