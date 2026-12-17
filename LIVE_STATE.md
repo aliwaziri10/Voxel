@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0cb33bef` (2026-12-17 10:44 IST).
+Built from commit `f61f1433` (2026-12-17 10:46 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-15 18:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 10:46 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 10:38 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f61f1433` 2026-12-17 10:46 IST: Book 1 ch3: "folding chair's legs" now "folding stool's legs" (ch2 calls it a folding stool)
 - `0cb33bef` 2026-12-17 10:44 IST: Book 4 PROOFREAD_LOG: record the 2026-12-17 ch.2, 4 to 8 stamp the paused session never pushed (fixes verified live)
 - `c5d41aa8` 2026-12-17 10:38 IST: Book 4 ch08: "longer than yesterday" (ch.6 and 7 already counted ninety and more); Linnea owns the line she is quoted on
 - `61cb0166` 2026-12-17 10:38 IST: Book 4 ch05: Linnea says "Gone the best part of a night" (the party left at dusk and it is nearly dawn; "four hours" did not fit)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0bea091d` 2026-12-15 18:52 IST: FINAL_READ: B1 ch06 bell fixed, ch26/28/29 fixes logged, claim B1 ch1-19 and cross-check
 - `31776390` 2026-12-15 18:52 IST: Proofread B1 ch06: noon is the sun standing over the yard, not a bell used as an hour
 - `33afbaae` 2026-12-15 18:42 IST: Book 4 PROOFREAD_LOG: stamp ch.26, update ch.25
-- `c3e56d42` 2026-12-15 18:42 IST: Proofread B4 ch26: no Examiner's chair in the camp (Ferrow's Wardens carried it off in ch.25 and it returns in ch.28); cart passed over the wall in bo
