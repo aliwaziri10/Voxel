@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2339d4f6` (2026-12-17 13:52 IST).
+Built from commit `f8a2cac6` (2026-12-17 13:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
+- `9f5b9647` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.35 (fixed)
 - `2339d4f6` 2026-12-17 13:52 IST: Proofread B2 ch35: the lantern sighting was a week ago (day 64), not last night
 - `5c77999d` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.34
 - `0a737887` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.32 (fixed) and ch.33
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c9461460` 2026-12-17 12:44 IST: Book 1 HANDOFF: rewrite to live state (proofread done, KDP interior built, gates left before upload)
 - `ebb30c7c` 2026-12-17 12:43 IST: Book 1: book_config.json (title, pen name Garrett Ridley, Voxel Publications, 6x9)
 - `d184fada` 2026-12-17 12:43 IST: Book 1: KDP interior builder (6x9 PDF to KDP_MANUSCRIPT_STANDARDS.md) and book_config.json
-- `6926d127` 2026-12-17 12:38 IST: PROOFREAD_STATUS: claim Book 1 KDP manuscript build, sign off Book 1 proofread
-- `64081deb` 2026-12-17 12:34 IST: ZIA-APPROVED: board, Book 1 cross-check DONE and claim released
