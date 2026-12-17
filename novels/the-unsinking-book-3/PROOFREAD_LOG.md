@@ -31,3 +31,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.24 READ (2026-12-17 IST, Zia chat session). FIXED: the Speaker is a woman; 'six days' on the Shelf was wrong.
 - ch.25 READ (2026-12-17 IST, Zia chat session). FIXED: Haskell never named the tiredness.
 - ch.26 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.27 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.28 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.29 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.30 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.31 READ (2026-12-17 IST, Zia chat session). No change needed.
