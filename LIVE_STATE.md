@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b5964d30` (2026-12-17 18:57 IST).
+Built from commit `ce6173d0` (2026-12-17 18:58 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 18:41 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 18:46 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 18:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ce6173d0` 2026-12-17 18:58 IST: Board: Book 2 ch.38 to 40 DONE and claim released (ch.40 stamped, b5964d3)
 - `b5964d30` 2026-12-17 18:57 IST: Proofread log B2: stamp ch.40 (read in full, fix verified live); Book 2 ch.1-40 all stamped
 - `35b34e56` 2026-12-17 18:50 IST: Proofread B2 ch40: Vey is not "a clerk" (now "a man"); "the first name on it" for the Shale girl on the list; "as an empty pocket waits for a stone" (
 - `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2339d4f6` 2026-12-17 13:52 IST: Proofread B2 ch35: the lantern sighting was a week ago (day 64), not last night
 - `5c77999d` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.34
 - `0a737887` 2026-12-17 13:51 IST: Proofread log B2: stamp ch.32 (fixed) and ch.33
-- `a83918a6` 2026-12-17 13:51 IST: Proofread B2 ch32: unclear "He will be returning" made "The boy will be returning"
