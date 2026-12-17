@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a91e382f` (2026-12-17 12:31 IST).
+Built from commit `36526c3a` (2026-12-17 12:32 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `36526c3a` 2026-12-17 12:32 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, correct read dates (ch.1 to 18 on 12-17, ch.19 to 40 on 12-15)
 - `a91e382f` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, stamp ch.1 to 19 READ, log ch14 fix and earlier unlogged fixes
 - `0df70e7b` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 ch14, Fitch has one Band, so not "his newest Band"
 - `4b970818` 2026-12-17 12:29 IST: ZIA-APPROVED: claim line, takeover Book 1 ch.1 to 19 full read
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8064f27c` 2026-12-17 11:47 IST: Book 3 ch.32 to 40 read, fixed, stamped. Book 3 full read done
 - `9d6ad64e` 2026-12-17 11:46 IST: Book 3 ch.27 to 31 read and stamped
 - `c87d663c` 2026-12-17 11:45 IST: Book 3 ch.22 to 26 read and stamped
-- `71f7f481` 2026-12-17 11:45 IST: Claim Book 3 ch.22 to 40
