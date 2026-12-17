@@ -108,7 +108,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "There's a bun in the satchel by his hand," I said. "He will tell you it's a sin. It's the only bread in this shed that isn't a week old."
 
-Lucan looked at the sleeping boy for a while. Then, with the air of a man robbing a church, he took one bun from the open satchel, broke it in two, and held out half to me. We ate in silence, the two of us, in the lantern's thin light, with the wind going by the window. It was a honest bun.
+Lucan looked at the sleeping boy for a while. Then, with the air of a man robbing a church, he took one bun from the open satchel, broke it in two, and held out half to me. We ate in silence, the two of us, in the lantern's thin light, with the wind going by the window. It was an honest bun.
 
 The lantern guttered. Somewhere outside a door banged and a voice called along the yard, and the two of us sat very still, as boys do, until the sound had gone down the yard and away.
 
