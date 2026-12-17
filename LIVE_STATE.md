@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `bae7952c` (2026-12-17 12:34 IST).
+Built from commit `81bc09bc` (2026-12-17 12:34 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `81bc09bc` 2026-12-17 12:34 IST: ZIA-APPROVED: CROSS_BOOK_FACTS, Book 1 cross-check results (10 facts: 9 MATCHES, 1 CLASH fixed)
 - `bae7952c` 2026-12-17 12:34 IST: ZIA-APPROVED: Book 4 PROOFREAD_LOG, stamp the ch.35 cord-year fix found by the Book 1 cross-check
 - `d397de4f` 2026-12-17 12:33 IST: ZIA-APPROVED: Book 4 ch35, the cord lay against his skin "all that year" (he has worn it since Book 1), not eleven years
 - `0d7cffb8` 2026-12-17 12:32 IST: ZIA-APPROVED: board, Book 1 ch.1 to 19 DONE, claim Book 1 cross-check
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cd787946` 2026-12-17 11:50 IST: Book 2 ch.14 and 15: fix head-on-knees slip and "first lie" clash with ch.12
 - `54fa192e` 2026-12-17 11:47 IST: Book 2 ch.6 to 10 read and stamped
 - `312b02e0` 2026-12-17 11:47 IST: Book 2 ch.1 to 5 read and stamped
-- `6bb240fa` 2026-12-17 11:47 IST: Claim Book 2 full read
