@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f59eaa12` (2026-12-17 11:44 IST).
+Built from commit `5e3c7edf` (2026-12-17 11:44 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-14 04:06 IST | 2026-12-14 04:06 IST | ok |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 11:44 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:44 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:44 IST | no chapters here |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `5e3c7edf` 2026-12-17 11:44 IST: Book 3 ch.17 to 21 read and stamped; release ch.22 to 40
 - `f59eaa12` 2026-12-17 11:44 IST: Book 3 ch.12 to 16 read and stamped
 - `f46ea989` 2026-12-17 11:43 IST: Book 3 ch.7 to 11 read, fixed, stamped; 'What is it?' fixed in three books
 - `c319a990` 2026-12-17 11:43 IST: Claim Book 3 ch.7 to 40
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2f83cb88` 2026-12-17 10:34 IST: FINAL_READ: protocol pointer, claim Book 4 ch.2 and ch.4 to 8, point NEXT to the status board
 - `4f0a9c50` 2026-12-17 10:34 IST: Proofread master plan, status board and cross-book facts sheet (logging protocol first); claim Book 4 ch.2 and ch.4 to 8
 - `7bd1cd86` 2026-12-17 10:31 IST: Book 4 LEDGER: stamp ch.17 to 23 proofread (2026-12-15), point to PROOFREAD_LOG for ch.24 to 40
-- `12b12642` 2026-12-16 11:58 IST: ZIA-APPROVED: Book 4 ch27-34 read and fixed, Book 4 read complete, claim Book 3
