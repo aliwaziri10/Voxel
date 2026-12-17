@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0ca6583f` (2026-12-17 18:46 IST).
+Built from commit `8911d982` (2026-12-17 18:47 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
 - `0ca6583f` 2026-12-17 18:46 IST: Board: TAKEOVER and CLAIM Book 2 ch.38 to 40 (Zia order: Book 2, continue); ch.28 to 37 shown DONE
 - `28ac94d8` 2026-12-17 18:41 IST: Proofread B4 ch25 (Phase D): "a hundred and forty children" now "people" (103 in the House are mixed ages; the forty children are extra)
 - `c7338d5a` 2026-12-17 18:30 IST: ZIA-APPROVED: board, claim Phase D (Book 2 to 4 SET rows in CROSS_BOOK_FACTS), grep only
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `da195010` 2026-12-17 13:49 IST: Book 2 PROOFREAD_LOG: stamp ch.29 READ
 - `06f63195` 2026-12-17 13:49 IST: Proofread B2 ch30: "an honest bun"
 - `d70b6133` 2026-12-17 13:48 IST: Book 2 PROOFREAD_LOG: stamp ch.28 READ
-- `b57ad0e7` 2026-12-17 13:48 IST: PROOFREAD_STATUS: takeover and claim Book 2 ch.28 to 40 on Zia's order
