@@ -124,7 +124,7 @@ The strap went twice round the chest and was made fast on the lid with a knot I 
 
 "I know what it is," I said.
 
-It wasn't proof, and it didn't need to be. I stood in a stone room by the light of a saucer, with a book in front of me that was a crime in a fair hand, and a knot that was a confession in a frightened one, and I felt the thing Haskell had named in the Reckoning House, the great plain tiredness of a boy who has found out that a weight is heavier than it looked. An Auditor is supposed to want proof. I had wanted it. I had wanted it very much, and I hadn't understood that proof has a weight of its own, and that it doesn't get lighter by being found.
+It wasn't proof, and it didn't need to be. I stood in a stone room by the light of a saucer, with a book in front of me that was a crime in a fair hand, and a knot that was a confession in a frightened one, and I felt the thing I had first felt in the Reckoning House, the great plain tiredness of a boy who has found out that a weight is heavier than it looked. An Auditor is supposed to want proof. I had wanted it. I had wanted it very much, and I hadn't understood that proof has a weight of its own, and that it doesn't get lighter by being found.
 
 "Fitch," I said. "Put the book back where it was. Exactly where it was. Don't breathe on it."
 

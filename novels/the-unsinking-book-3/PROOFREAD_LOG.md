@@ -26,3 +26,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.20 READ (2026-12-17 IST). FIXED: Emrys had already seen Brindle Stand in ch.9.
 - ch.21 READ (2026-12-17 IST). FIXED: the stair rail was Linnea's work (ch.16), not Fitch's.
 - ch.34 SCANNED (2026-12-17 IST): "a odd" to "an odd" (not a read).
+- ch.22 READ (2026-12-17 IST, Zia chat session). FIXED: stick count wording; Emrys had only come DOWN the Stair.
+- ch.23 READ (2026-12-17 IST, Zia chat session). FIXED: Clay bird happened in ch.12, not in the first year.
+- ch.24 READ (2026-12-17 IST, Zia chat session). FIXED: the Speaker is a woman; 'six days' on the Shelf was wrong.
+- ch.25 READ (2026-12-17 IST, Zia chat session). FIXED: Haskell never named the tiredness.
+- ch.26 READ (2026-12-17 IST, Zia chat session). No change needed.

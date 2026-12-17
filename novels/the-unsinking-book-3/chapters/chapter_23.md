@@ -80,7 +80,7 @@ I knew exactly what I would hear. I knew it the way you know the end of a song y
 
 "I know you did." She pulled me back, one step, two, and the cold let go of my hands with a feeling like a splinter drawn out. "It's not your blood. Fitch, don't stand there with your mouth open. Come and tell him he's an idiot."
 
-"He isn't an idiot," said Fitch. He had gone very pale under his freckles. "I should say he's a very lucky one. I felt that in my knees at the door." He swallowed. "Em. In the first year, there was a little Clay child who made a bird out of nothing. She said it didn't need to cross. I didn't know what she meant. I thought it was a child's thing."
+"He isn't an idiot," said Fitch. He had gone very pale under his freckles. "I should say he's a very lucky one. I felt that in my knees at the door." He swallowed. "Em. Sorrel told me about the little Clay girl who made her that bird. The girl said it didn't need to cross. I didn't know what she meant. I thought it was a child's thing."
 
 "I remember," I said.
 

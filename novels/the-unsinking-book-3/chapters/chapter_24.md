@@ -16,7 +16,7 @@ I had walked it a dozen times, and never once at that hour, never with a man bes
 
 The path ran between the last of the Terrace yards and the edge itself, where a low wall of piled stone stood between the walker and the Well, no higher than a man's knee. Beyond it there was nothing. The Well fell away on that side in a long grey drop, and the far wall stood so many miles off that it was only a paler dark. A thin wind came up the drop and made the hem of Ferrow's coat lift.
 
-"I've always liked this walk," he said. "Do you know, I've done it every morning for six days, and I have yet to meet anyone else on it. It's a sad thing, an open view that nobody looks at. They live with the Well at their elbows and they can't spare it a glance." He smiled. "You're looking at it. I noticed that on your first day. Most of the young ones keep their eyes on the ground."
+"I've always liked this walk," he said. "Do you know, I've done it every morning since we came, and I have yet to meet anyone else on it. It's a sad thing, an open view that nobody looks at. They live with the Well at their elbows and they can't spare it a glance." He smiled. "You're looking at it. I noticed that on your first day. Most of the young ones keep their eyes on the ground."
 
 "I was told to."
 
@@ -46,7 +46,7 @@ The wind lifted. I put my hands in my sleeves, and found that the cold I had car
 
 "So you are. So you are." He laughed, and it was a good laugh, a warm dry sound with no edge in it, and I felt a worse fear than any I had felt in the gallery, because I liked him. I had always liked him. He had been kind to me on the first day, and on the third, and in the autumn when a kind man had been hard to find, and it's a dreadful thing to learn that you can't stop liking someone because he's dangerous. It's much easier to be afraid of a man who raises his voice.
 
-"I sent word up the Stair this morning," said Ferrow. "By runner, at dawn. I told the Speaker that the audit goes well, and that there are irregularities in the House of the Ribs, and that I'd write more when I knew more. He has been very patient, you know. He's a patient man. He has waited a good while for this."
+"I sent word up the Stair this morning," said Ferrow. "By runner, at dawn. I told the Speaker that the audit goes well, and that there are irregularities in the House of the Ribs, and that I'd write more when I knew more. She has been very patient, you know. She's a patient woman. She has waited a good while for this."
 
 "For the audit."
 
