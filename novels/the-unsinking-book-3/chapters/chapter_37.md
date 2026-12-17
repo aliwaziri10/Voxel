@@ -68,7 +68,7 @@ The woman with the pot set it down. That was the first thing. The man beside her
 
 "Two days round. With what mule? You bought the mules for your iron."
 
-The hammer came up a little. Fitch stepped in front of Vask. I don't think that he wished to. He looked at the man with the hammer, and at the prisoner, and he made a unhappy face.
+The hammer came up a little. Fitch stepped in front of Vask. I don't think that he wished to. He looked at the man with the hammer, and at the prisoner, and he made an unhappy face.
 
 "I don't like him either," said Fitch. "I should like that understood. But I've just carried a great many people up a great many stairs, and I'm not going to watch one go down the quick way."
 

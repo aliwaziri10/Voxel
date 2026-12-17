@@ -12,7 +12,7 @@ Fitch came down the passage like a loaded cart. He didn't ask who it was. He too
 
 Fitch thought about the word seal. He set the man down with great care, brushed off the front of his coat, and picked up my bread, which he didn't give back.
 
-The clerk wasn't old and not young. He had a long pale face, clean nails and no hat. He didn't seem in the least put out. He coiled his cord round two fingers, turn over turn, without looking at it, and all the time he looked at me, at the height of me, at the width of me, at my boots on the floor.
+The clerk wasn't old and wasn't young. He had a long pale face, clean nails and no hat. He didn't seem in the least put out. He coiled his cord round two fingers, turn over turn, without looking at it, and all the time he looked at me, at the height of me, at the width of me, at my boots on the floor.
 
 "Master Thale," he said. "You stay down very nicely."
 

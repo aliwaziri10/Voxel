@@ -36,3 +36,12 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.29 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.30 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.31 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.32 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.33 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.34 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.35 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.36 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.37 READ (2026-12-17 IST, Zia chat session). Fixed "a unhappy face".
+- ch.38 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.39 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.40 READ (2026-12-17 IST, Zia chat session). Fixed "wasn't old and not young".
