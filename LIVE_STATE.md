@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c7338d5a` (2026-12-17 18:30 IST).
+Built from commit `28ac94d8` (2026-12-17 18:41 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,13 +27,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-17 12:44 IST | ok |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 13:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 12:33 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 18:41 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 18:30 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `28ac94d8` 2026-12-17 18:41 IST: Proofread B4 ch25 (Phase D): "a hundred and forty children" now "people" (103 in the House are mixed ages; the forty children are extra)
 - `c7338d5a` 2026-12-17 18:30 IST: ZIA-APPROVED: board, claim Phase D (Book 2 to 4 SET rows in CROSS_BOOK_FACTS), grep only
 - `fa74c489` 2026-12-17 13:53 IST: Proofread log B2: stamp ch.37
 - `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d70b6133` 2026-12-17 13:48 IST: Book 2 PROOFREAD_LOG: stamp ch.28 READ
 - `b57ad0e7` 2026-12-17 13:48 IST: PROOFREAD_STATUS: takeover and claim Book 2 ch.28 to 40 on Zia's order
 - `51a49e43` 2026-12-17 12:44 IST: PROOFREAD_STATUS: Book 1 KDP interior DONE and released, what is left listed
-- `c9461460` 2026-12-17 12:44 IST: Book 1 HANDOFF: rewrite to live state (proofread done, KDP interior built, gates left before upload)
