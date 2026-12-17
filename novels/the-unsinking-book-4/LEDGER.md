@@ -64,5 +64,15 @@ The Speaker will receive Emrys at the Office, answer questions about the Well, t
 - Canon note (DELEGATED): the depth figure is Isaura's sounding; nobody has seen the Floor.
 - Stamps (live wc): ch.17 2332, ch.18 2400, ch.19 2322, ch.20 2241 (written and scanned 2026-12-13; no separate second-read).
 
+## Chapter stamps, 2026-12-15 (full read in order against ch.16 and CANON_LOCK; live wc)
+- Ch.17 2261: proofread 2026-12-15. Sorrel's gaps now five, five, three (matches ch.16); Linnea says "You're right" to Lowell's sum.
+- Ch.18 2365: proofread 2026-12-15. Headcount now 102 present of 103, four with the Warden.
+- Ch.19 2253: proofread 2026-12-15. "I passed the question over the wall."
+- Ch.20 2196: proofread 2026-12-15. "The man with the pen"; Lucan holds the candle at the frame.
+- Ch.21 2289: proofread 2026-12-15. No change needed.
+- Ch.22 2207: proofread 2026-12-15. Fitch names Cindra ("Cindra has put out the fire").
+- Ch.23 2169: proofread 2026-12-15. Rope was untied in the pipe, so Sorrel catches his ankle, not the scarf.
+
 ## Open for a sweep
-- Chapters 17 to 20 need a second read by fresh eyes.
+- Book 4 chapters 24 to 40 were read and stamped in PROOFREAD_LOG.md (2026-12-16). Do not read them again.
+- No proofread stamp in this ledger yet for chapters 2, 4 to 8 (the final-read pass started at chapter 17; see FINAL_READ.md).
