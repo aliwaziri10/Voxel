@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f8a2cac6` (2026-12-17 13:52 IST).
+Built from commit `fa74c489` (2026-12-17 13:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `fa74c489` 2026-12-17 13:53 IST: Proofread log B2: stamp ch.37
 - `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
 - `9f5b9647` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.35 (fixed)
 - `2339d4f6` 2026-12-17 13:52 IST: Proofread B2 ch35: the lantern sighting was a week ago (day 64), not last night
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `51a49e43` 2026-12-17 12:44 IST: PROOFREAD_STATUS: Book 1 KDP interior DONE and released, what is left listed
 - `c9461460` 2026-12-17 12:44 IST: Book 1 HANDOFF: rewrite to live state (proofread done, KDP interior built, gates left before upload)
 - `ebb30c7c` 2026-12-17 12:43 IST: Book 1: book_config.json (title, pen name Garrett Ridley, Voxel Publications, 6x9)
-- `d184fada` 2026-12-17 12:43 IST: Book 1: KDP interior builder (6x9 PDF to KDP_MANUSCRIPT_STANDARDS.md) and book_config.json
