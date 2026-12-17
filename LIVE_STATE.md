@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `71f7f481` (2026-12-17 11:45 IST).
+Built from commit `c87d663c` (2026-12-17 11:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,7 +26,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 11:44 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:44 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:45 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:45 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c87d663c` 2026-12-17 11:45 IST: Book 3 ch.22 to 26 read and stamped
 - `71f7f481` 2026-12-17 11:45 IST: Claim Book 3 ch.22 to 40
 - `5e3c7edf` 2026-12-17 11:44 IST: Book 3 ch.17 to 21 read and stamped; release ch.22 to 40
 - `f59eaa12` 2026-12-17 11:44 IST: Book 3 ch.12 to 16 read and stamped
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `392b588b` 2026-12-17 10:36 IST: Book 4 ch20: the sounding was taken from the north lip of the ridge (matches ch.28 and ch.39), not "the lowest ledge of the Crown"
 - `72ed57ec` 2026-12-17 10:36 IST: Book 4 ch04: Lucan's "Nobody has heard the whole of it yet" (the clerk already read out the woman who hauls to the cage platform in Book 3 ch.40)
 - `2f83cb88` 2026-12-17 10:34 IST: FINAL_READ: protocol pointer, claim Book 4 ch.2 and ch.4 to 8, point NEXT to the status board
-- `4f0a9c50` 2026-12-17 10:34 IST: Proofread master plan, status board and cross-book facts sheet (logging protocol first); claim Book 4 ch.2 and ch.4 to 8
