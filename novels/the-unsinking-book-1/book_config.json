@@ -1,0 +1,16 @@
+{
+  "book_id": "the-unsinking-book-1",
+  "title": "The Boy Who Would Not Sink",
+  "series": "The Unsinking",
+  "book_number": 1,
+  "author": "Garrett Ridley",
+  "publisher": "Voxel Publications",
+  "trim": "6x9",
+  "copyright_year": 2026,
+  "chapters_dir": "chapters",
+  "stage": "manuscript_build",
+  "title_lines": [
+    "The Boy Who",
+    "Would Not Sink"
+  ]
+}
