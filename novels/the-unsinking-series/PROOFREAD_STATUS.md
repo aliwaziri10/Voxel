@@ -10,7 +10,8 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 | 1 | 1 to 19 | STALE claim (re-read) | FINAL_READ.md claim only; nothing stamped | 2026-12-15 (only ch.06 changed) |
 | 1 | cross-check against Books 2 to 4 | STALE claim | FINAL_READ.md claim only | 2026-12-15 |
 | 2 | 1 to 40 | STALE claim | FINAL_READ.md claim only; the claimed PROOFREAD_LOG.md does not exist | 2026-12-15 |
-| 3 | 1 to 40 | STALE claim | PROOFREAD_LOG.md has a header and no stamps | 2026-12-16 11:58 IST |
+| 3 | 1 to 6 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
+| 3 | 7 to 40 | OPEN | nothing stamped | 2026-12-17 |
 | 4 | 1, 3, 9 to 16 | DONE (line-by-line read, before the facts sheet existed) | LEDGER.md stamps | 2026-12-13 |
 | 4 | 17 to 23 | DONE | LEDGER.md, HANDOFF.md, FINAL_READ.md | 2026-12-15 |
 | 4 | 24 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-16 |
@@ -19,6 +20,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2026-12-17 IST: RELEASE (Zia chat session) Book 3 ch.7 to 40 and the Book 4 ch.1, 3, 9 to 16 facts check. Book 3 ch.1 to 6 read and stamped. Free to claim.
 - 2026-12-17 11:00 IST: TAKEOVER (Zia chat session) Book 3 ch.1 to 40 (old claim logged no stamps), and CLAIM the Book 4 ch.1, 3, 9 to 16 facts check.
 - 2026-12-17 IST: CLAIM Book 4 ch.2 and ch.4 to 8 (read, stamp in Book 4 PROOFREAD_LOG.md), then the Book 4 ch.1 to 16 check against CROSS_BOOK_FACTS.md.
 - 2026-12-17 IST: the Book 1 ch.1 to 19, Book 2 and Book 3 claims above are STALE by the 12-hour rule. They are not taken over yet. Whoever takes one over writes a TAKEOVER line here first.

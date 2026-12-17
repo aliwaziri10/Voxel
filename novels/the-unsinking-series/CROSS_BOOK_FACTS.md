@@ -20,6 +20,8 @@ One row per fact that more than one chapter or book depends on. Seeded 2026-12-1
 | Emrys's birthday is day 50; term ends day 81 | B4 CANON_LOCK; CALENDAR.md | SET |
 | Book 1: ch.1 to 5 give three failures before the audit, so the ch.20 sitting is the fourth | B1 ch.1 to 5, 19 to 21 | SET |
 
+| Book 3: ch.4 is the seventh day of spring, ch.5 the tenth, ch.6 the thirteenth | B3 ch.4 to 6 | SET |
+
 ## Objects and places
 | Fact | Source | Status |
 |---|---|---|
