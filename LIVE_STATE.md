@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f8d62c4b` (2026-12-17 13:50 IST).
+Built from commit `a83918a6` (2026-12-17 13:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-17 12:44 IST | ok |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 13:49 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 13:51 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 12:33 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 13:48 IST | no chapters here |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a83918a6` 2026-12-17 13:51 IST: Proofread B2 ch32: unclear "He will be returning" made "The boy will be returning"
 - `f8d62c4b` 2026-12-17 13:50 IST: Proofread log B2: stamp ch.30 (fixed) and ch.31
 - `da195010` 2026-12-17 13:49 IST: Book 2 PROOFREAD_LOG: stamp ch.29 READ
 - `06f63195` 2026-12-17 13:49 IST: Proofread B2 ch30: "an honest bun"
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `81bc09bc` 2026-12-17 12:34 IST: ZIA-APPROVED: CROSS_BOOK_FACTS, Book 1 cross-check results (10 facts: 9 MATCHES, 1 CLASH fixed)
 - `bae7952c` 2026-12-17 12:34 IST: ZIA-APPROVED: Book 4 PROOFREAD_LOG, stamp the ch.35 cord-year fix found by the Book 1 cross-check
 - `d397de4f` 2026-12-17 12:33 IST: ZIA-APPROVED: Book 4 ch35, the cord lay against his skin "all that year" (he has worn it since Book 1), not eleven years
-- `0d7cffb8` 2026-12-17 12:32 IST: ZIA-APPROVED: board, Book 1 ch.1 to 19 DONE, claim Book 1 cross-check
