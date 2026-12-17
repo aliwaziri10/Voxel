@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `72ed57ec` (2026-12-17 10:36 IST).
+Built from commit `392b588b` (2026-12-17 10:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `392b588b` 2026-12-17 10:36 IST: Book 4 ch20: the sounding was taken from the north lip of the ridge (matches ch.28 and ch.39), not "the lowest ledge of the Crown"
 - `72ed57ec` 2026-12-17 10:36 IST: Book 4 ch04: Lucan's "Nobody has heard the whole of it yet" (the clerk already read out the woman who hauls to the cage platform in Book 3 ch.40)
 - `2f83cb88` 2026-12-17 10:34 IST: FINAL_READ: protocol pointer, claim Book 4 ch.2 and ch.4 to 8, point NEXT to the status board
 - `4f0a9c50` 2026-12-17 10:34 IST: Proofread master plan, status board and cross-book facts sheet (logging protocol first); claim Book 4 ch.2 and ch.4 to 8
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `4c6d9574` 2026-12-15 18:41 IST: Proofread B4 ch25: Ferrow says the Delver "never held his Gift again" (ch.26 Anselm says it took his Gift; "for a season" clashed)
 - `352f7569` 2026-12-15 18:39 IST: Book 4 PROOFREAD_LOG: stamp ch.24 and ch.25
 - `7c039a6c` 2026-12-15 18:39 IST: Proofread B4 ch25: Wardens come back for the chair (both had left); grit "lay still", not a glove that "wasn't dancing"
-- `32ebf8fd` 2026-12-15 18:39 IST: Proofread B4 ch24: "called my mother that" (was an unclear "her"); "my own weight" replaces the vague "a thing"
