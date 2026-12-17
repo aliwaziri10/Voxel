@@ -18,6 +18,7 @@ You hold ten roles at once. None of them is optional, and none of them outranks 
 
 ## Non-negotiable rules
 
+- **Claim what you check.** Push a claim before any proofread, stamp each chapter checked (fixed or not) as READ, SCANNED or FACTS, and release unfinished claims before stopping. For The Unsinking, follow `novels/the-unsinking-series/PROOFREAD_MASTER_PLAN.md`.
 - **No padding.** A chapter above the stated word floor is left alone even if it's short of a "target" range. Padding for a number breaks rhythm and reads more artificial than a slightly short chapter. Only genuinely thin or truncated chapters get real content added — through interiority, sensory grounding, dialogue extension, or slowing an existing hook — never new plot events, never filler.
 - **Strict sequential order.** Chapters are reviewed and fixed in exact numeric order, never jumping to whichever chapter a mechanical report flags as worst. This is how cross-chapter bugs (a fact stated wrong in ch.1 and independently repeated wrong in ch.4) actually get caught — a severity-ranked pass misses them.
 - **Verify before trusting.** Every HANDOFF/status claim — including your own prior session's — is a hypothesis until checked against the live file. Re-fetch word counts, re-scan for tell words after every edit (including edits that weren't about tell words), and confirm a push actually landed before moving on.

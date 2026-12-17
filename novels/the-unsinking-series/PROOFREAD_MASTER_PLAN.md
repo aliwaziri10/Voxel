@@ -2,6 +2,12 @@
 
 Written 2026-12-17 IST. Zia's order: logging matters more than proofreading, so that no session repeats finished work. This file is the protocol. The live board is PROOFREAD_STATUS.md. The shared facts are in CROSS_BOOK_FACTS.md. FINAL_READ.md stays the series diary.
 
+## Claim rule: every profile, no exceptions (Zia, 2026-12-17)
+1. Before reading or scanning anything, push a CLAIM line to PROOFREAD_STATUS.md: profile, book, chapters, kind of check, IST time.
+2. After each chapter, push a stamp to that book's PROOFREAD_LOG.md, even when nothing needed fixing.
+3. Say what was actually done: READ (read in full), SCANNED (script only) or FACTS (checked against CROSS_BOOK_FACTS.md). A scan never counts as a read.
+4. Before ending or pausing, update the board: what is DONE, and release any claim not finished. Unstamped work counts as not done.
+
 ## Rule 1: check live, then log, then work
 1. Fresh clone, never memory: `git clone https://github.com/aliwaziri10/Voxel.git`, then `git log --since=<yesterday> --format='%cI %s'` and read PROOFREAD_STATUS.md, FINAL_READ.md and the book's PROOFREAD_LOG.md.
 2. Write a CLAIM line in PROOFREAD_STATUS.md (book, chapters, session, time in IST) and push it BEFORE reading a chapter.
