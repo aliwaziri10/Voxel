@@ -10,3 +10,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.03 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.04 READ (2026-12-17 IST, Zia chat session). No change needed (earlier ch.04 scan fix stands).
 - ch.05 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.06 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.07 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.08 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.09 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.10 READ (2026-12-17 IST, Zia chat session). No change needed.
