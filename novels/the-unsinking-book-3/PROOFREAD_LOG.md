@@ -15,3 +15,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.09 READ (2026-12-17 IST, Zia chat session). FIXED: "six of us" to "all of us" (eight in the cage); "What's it?" to "What is it?".
 - ch.10 READ (2026-12-17 IST, Zia chat session). FIXED: exit-order sentence; Linnea's six-year column; Rib shell wording.
 - ch.11 READ (2026-12-17 IST, Zia chat session). FIXED: Dross now counts himself (six of seven); "What's it?".
+- ch.12 READ (2026-12-17 IST, Zia chat session). FIXED: "a old stone".
+- ch.13 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.14 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.15 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.16 READ (2026-12-17 IST, Zia chat session). No change needed.
