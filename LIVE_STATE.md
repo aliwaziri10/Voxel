@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `12b12642` (2026-12-16 11:58 IST).
+Built from commit `7bd1cd86` (2026-12-17 10:31 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `7bd1cd86` 2026-12-17 10:31 IST: Book 4 LEDGER: stamp ch.17 to 23 proofread (2026-12-15), point to PROOFREAD_LOG for ch.24 to 40
 - `12b12642` 2026-12-16 11:58 IST: ZIA-APPROVED: Book 4 ch27-34 read and fixed, Book 4 read complete, claim Book 3
 - `63153d7e` 2026-12-16 11:57 IST: ZIA-APPROVED: Book 4 ch35-40 read, two small fixes, log stamped
 - `d7b8a86b` 2026-12-15 18:54 IST: ZIA-APPROVED: FINAL_READ log ch38 fix and commit ids, claim Book 2 full read
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ceb453e3` 2026-12-15 18:37 IST: FINAL_READ: claim Book 4 ch.24 to 40 (earlier session's edits were never pushed; re-reading from live files)
 - `6df4753f` 2026-12-15 18:30 IST: Book 1 PROOFREAD_LOG: prepared fixes are all live (ch33, ch34 done), free hand rule, ch06 bell still open
 - `7e79872c` 2026-12-15 18:29 IST: FINAL_READ: free hand rule, Book 1 fixes live, Book 4 ch14-16 verified, CANON_LOCK Reserve rule, next list
-- `8070e363` 2026-12-15 18:29 IST: Series CANON_LOCK: Reserve page rule matches Books 2 and 3 (characters may count draws; no stat block)
