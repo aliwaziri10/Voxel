@@ -2,7 +2,7 @@
 
 "I want that rope on a bench," said the cage master, before his boots were properly on the stones. "I want the whole splice where I can put my hand on it. And I want whichever clerk in the Stores wrote that rope down as sound standing in front of me by the end of the hour."
 
-Nobody argued. Two cage hands in leather aprons unhooked the loop from the iron ring as if it were a live snake and carried it across the landing between them. The rest of us stood on the stones and let our legs remember what they were for. Linnea leaned on her pole with both hands. Sorrel had sat straight down where she stood. Fitch came out of the cage last of the three of us who weren't Wardens, and he walked wrong. Every step came down late, like a man crossing a bed of feathers, and a finger of daylight showed under his heel before it met the ground.
+Nobody argued. Two cage hands in leather aprons unhooked the loop from the iron ring as if it were a live snake and carried it across the landing between them. The rest of us stood on the stones and let our legs remember what they were for. Linnea leaned on her pole with both hands. Sorrel had sat straight down where she stood. Fitch came out of the cage after the rest of us, and he walked wrong. Every step came down late, like a man crossing a bed of feathers, and a finger of daylight showed under his heel before it met the ground.
 
 "Em," he whispered. "I'm still a little bit gone."
 
@@ -206,6 +206,6 @@ The carter slapped the canvas down. His hand was shaking.
 
 "I was told to keep it covered, sir," he said, to the road. "I was told by a man who was told. That's all I have."
 
-I didn't say a word. Behind me Linnea was already writing, in her ruled hand, in the ledger, in the column she had kept for six years of a tally that didn't change. She didn't need to look at the iron twice. I carried the broken Rib shell from the hauler's leg in a rag in my coat, and she had turned it over in her hands a dozen times. She knew what a clean seam looked like.
+I didn't say a word. Behind me Linnea was already writing, in her ruled hand, in the ledger, in the column for a tally that hadn't changed in six years. She didn't need to look at the iron twice. I carried the broken Rib shell that the hauler had given me in a rag in my coat, and she had turned it over in her hands a dozen times. She knew what a clean seam looked like.
 
 "Em," she said, and she was whispering. "It's going up. All of it. And nobody is counting."

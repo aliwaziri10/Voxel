@@ -110,7 +110,7 @@ She took them off slowly, one and then the other, and held them up in front of h
 
 A boy beside her woke. He looked at her. He looked at the wall. Then, one after another, down the whole line, forty pairs of hands came up off the stone, until all of the third rank were kneeling in the lane with their palms held up to the sky like people feeling for rain, and the wall stood behind them, and the Warden slept.
 
-"Thale!" Linnea called. "What's it? What do you see?"
+"Thale!" Linnea called. "What is it? What do you see?"
 
 I couldn't answer. I had no breath.
 

@@ -12,7 +12,7 @@ She didn't wobble. She didn't call out. She simply went still all at once, the w
 
 "Em," she said.
 
-I was already climbing up beside her. "What's it?"
+I was already climbing up beside her. "What is it?"
 
 "That's not the Well." Her face had no color in it. She was staring down the ramp, along the wall, at the next long bend below us, where a loaded cart was crawling up the grade with a brown mule leaning into the shafts. "It's not weather either. I don't know what it is. It has a wrong shape." She swallowed. "It's coming up the road, Em. It's coming up the road under the cart."
 
@@ -140,7 +140,7 @@ I looked at the road. It was strewn with sacks and torn canvas, and haulers were
 
 "That's six," said Dross.
 
-He had stopped counting to himself. His voice cut across the road clear and high, in the pedantic tone he uses when a thing has refused to add up. He had been looking along our line, pointing one long finger at each of us in turn. "Master Thale. Miss Drummond. Master Pennywhistle. The Weather Hand. Brindle." He didn't point at himself. "That's six. I counted seven at the top of the ramp."
+He had stopped counting to himself. His voice cut across the road clear and high, in the pedantic tone he uses when a thing has refused to add up. He had been looking along our line, pointing one long finger at each of us in turn. "Master Thale. Miss Drummond. Master Pennywhistle. The Weather Hand. Brindle." He didn't point at himself, but he counted himself in. "That's six. I counted seven at the top of the ramp."
 
 Nobody spoke.
 

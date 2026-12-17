@@ -54,7 +54,7 @@ We sat while the cold went out of me, and she timed it by the glass from the she
 
 "A fourth question," said Anselm, when the last of the cold had gone from my boots. "I didn't want to ask it while you looked so pleased with yourself."
 
-"What's it?"
+"What is it?"
 
 "What it is to go up on purpose." He picked up his broom and looked at the knot of it. "You'll meet the Float again, whether you choose or not. I'd sooner you learned what it is like to choose. There's a good deal of difference, and you'll want to know it before the day you can't."
 

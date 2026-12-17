@@ -148,7 +148,7 @@ I don't think she knew it had begun. The leg stopped being a leg. She toppled ba
 
 The candle didn't care. It burned on toward the third thread without her, and Sorrel watched it all the way and said nothing, which for Sorrel was a kindness.
 
-Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the grey lid of the sky. Her eyes were dry and furious, the way they're at a column that won't add.
+Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the grey lid of the sky. Her eyes were dry and furious, the way they are at a column that won't add.
 
 "I held the Gift the whole time," she said. "I want that in the ledger."
 

@@ -10,3 +10,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.04 READ (read in full, 2026-12-17 IST, Zia chat session). No change needed.
 - ch.05 READ (read in full, 2026-12-17 IST, Zia chat session). No change needed.
 - ch.06 READ (read in full, 2026-12-17 IST, Zia chat session). No change needed.
+- ch.07 READ (2026-12-17 IST, Zia chat session). FIXED: "they're at a column" to "they are at a column".
+- ch.08 READ (2026-12-17 IST, Zia chat session). FIXED: "asked me not to" to "asked me not to tell".
+- ch.09 READ (2026-12-17 IST, Zia chat session). FIXED: "six of us" to "all of us" (eight in the cage); "What's it?" to "What is it?".
+- ch.10 READ (2026-12-17 IST, Zia chat session). FIXED: exit-order sentence; Linnea's six-year column; Rib shell wording.
+- ch.11 READ (2026-12-17 IST, Zia chat session). FIXED: Dross now counts himself (six of seven); "What's it?".

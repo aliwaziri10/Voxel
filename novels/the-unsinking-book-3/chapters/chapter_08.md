@@ -156,7 +156,7 @@ Sorrel hadn't touched the coin. It had lain in her coat the whole evening, and I
 
 "It has a stamp on it," she said. "A little square, with a word." She didn't need to read it. It was on her coat. "TRUE."
 
-She looked once toward the door where Dross had stood and asked me not to. Then she put the coin between her side teeth, the way haulers do, and bit.
+She looked once toward the door where Dross had stood and asked me not to tell. Then she put the coin between her side teeth, the way haulers do, and bit.
 
 She took it out and held it up to the lamp. It had a dent in it, and in the dent the metal had gone grey and dull and soft as candle wax.
 

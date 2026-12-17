@@ -40,3 +40,4 @@ Do not redo these. Live commits: ch26 thirty sacks (34da3a8), ch27 "hadn't notic
 
 ## Found earlier, now fixed
 1. ch26 sack count: six sacks could not give five loads of six. Fixed (thirty sacks).
+- 2026-12-17 IST SCANNED: ch.25 "What's it?" to "What is it?" (one-line fix, not a re-read).

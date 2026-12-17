@@ -19,3 +19,4 @@ Method this session: each chapter is read in full from the live file, in strict 
 
 ## Still to read
 Book 4 ch.17 to 40 and ch.2, 4 to 8 are read. Ch.1, 3 and 9 to 16 carry 2026-12-13 stamps in LEDGER.md; they have not yet been checked against the facts in CROSS_BOOK_FACTS.md (Phase B, second half). Next: Book 3 ch.1 to 40 (claim stale), Book 2, Book 1 ch.1 to 19.
+- 2026-12-17 IST SCANNED: ch.16, ch.20 "What's it?" to "What is it?" (one-line fix, not a re-read).

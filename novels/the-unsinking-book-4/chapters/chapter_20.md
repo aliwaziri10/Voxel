@@ -58,7 +58,7 @@ They looked like ears.
 
 I put my hand flat against the wall beside the frame. I didn't float. I stayed exactly where I was, heavier than I had been all autumn, and looked at row after row of my own threes.
 
-"What's it?" said Lucan.
+"What is it?" said Lucan.
 
 "Nothing. It's how she wrote."
 
