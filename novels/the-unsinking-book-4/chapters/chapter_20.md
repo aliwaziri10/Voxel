@@ -64,7 +64,7 @@ I put my hand flat against the wall beside the frame. I didn't float. I stayed e
 
 He looked at the paper, and at me, and didn't ask anything else. He took the candle so that I shouldn't have to hold it.
 
-At the foot of the sheet, ruled off by itself, was a last entry. DEPTH OF THE WELL, it said, BY CORD AND ECHO, FROM THE LOWEST LEDGE OF THE CROWN. Under it were the lengths of cord let down, knot by knot, and the counts for the echo, and the sum of them, and a line under the sum. And she had written out the answer in words, as one does with a thing that mustn't be mistaken. THREE THOUSAND AND THIRTY FATHOMS TO THE FLOOR.
+At the foot of the sheet, ruled off by itself, was a last entry. DEPTH OF THE WELL, it said, BY CORD AND ECHO, FROM THE NORTH LIP OF THE RIDGE. Under it were the lengths of cord let down, knot by knot, and the counts for the echo, and the sum of them, and a line under the sum. And she had written out the answer in words, as one does with a thing that mustn't be mistaken. THREE THOUSAND AND THIRTY FATHOMS TO THE FLOOR.
 
 A line had been drawn through it.
 
@@ -118,7 +118,7 @@ Lucan laid his finger on the corner of the frame, and the Clay came, and the lit
 
 It was in her square small hand. Sounding witnessed, it said, and the cord held, by A. Brannoch.
 
-I read it three times. He had held the cord. The man who swept our yard, who had eaten the soup standing and nodded that the salt was right, had stood on the lowest ledge of the Crown with that line running out through his big hands, knot by knot, until it touched. He had known that there was a Floor for every one of the years that he had known me.
+I read it three times. He had held the cord. The man who swept our yard, who had eaten the soup standing and nodded that the salt was right, had stood on the north lip of the ridge with that line running out through his big hands, knot by knot, until it touched. He had known that there was a Floor for every one of the years that he had known me.
 
 "Wheels stopped," said Sorrel from below. "Door."
 
