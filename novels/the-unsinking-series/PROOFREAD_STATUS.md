@@ -7,8 +7,8 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 | Book | Chapters | State | Logged in | Last activity |
 |---|---|---|---|---|
 | 1 | 20 to 40 | DONE | PROOFREAD_LOG.md, FINAL_READ.md | 2026-12-15 |
-| 1 | 1 to 19 | CLAIMED 2026-12-17 (Zia chat session, takeover of the stale claim), full read | this file | 2026-12-17 |
-| 1 | cross-check against Books 2 to 4 | STALE claim, not taken over | FINAL_READ.md claim only | 2026-12-15 |
+| 1 | 1 to 19 | DONE (ch.1 to 18 read 2026-12-17; ch.19 read 2026-12-15; ch.14 fixed) | PROOFREAD_LOG.md (stamps per chapter) | 2026-12-17 |
+| 1 | cross-check against Books 2 to 4 | CLAIMED 2026-12-17 (Zia chat session, takeover of the stale claim) | this file | 2026-12-17 |
 | 2 | 1 to 27 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
 | 2 | 28 to 40 | CLAIMED 2026-12-17 (Zia chat session) | this file | 2026-12-17 |
 | 3 | 1 to 40 | DONE (read) | PROOFREAD_LOG.md | 2026-12-17 |
@@ -20,6 +20,7 @@ Board written 2026-12-17 IST from a fresh clone (HEAD 87a1fe7).
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2026-12-17 12:40 IST: DONE (Zia chat session, the one that took over Book 1) Book 1 ch.1 to 19: stamped per chapter in the Book 1 PROOFREAD_LOG.md (ch.14 fixed, commit 0df70e7). TAKEOVER and CLAIM the Book 1 cross-check against Books 2 to 4 (the old claim of 2026-12-15 logged nothing). Facts it checks: belt stones, Band colors, the Speaker as "she", Ferrow and the eleven crates, Linnea's leg and stick, the storekeeper, the wheel with eight spokes, dates. Results go into CROSS_BOOK_FACTS.md as MATCHES or CLASH. Reading only; no chapter of Book 2 ch.28 to 40 is touched.
 - 2026-12-17 12:15 IST: TAKEOVER and CLAIM (Zia chat session, a different one from the Book 2 and Book 3 session) Book 1 ch.1 to 19, full read. The old claim (2026-12-15) logged no stamps; the only change since is the ch.06 bell fix, which stays. Stamps go in novels/the-unsinking-book-1/PROOFREAD_LOG.md. Not touching Book 2 ch.28 to 40.
 - 2026-12-17 12:00 IST: TAKEOVER and CLAIM (Zia chat session) Book 2 ch.1 to 40, full read. Book 3 is fully read; its claim is closed.
 - 2026-12-17 11:50 IST: CLAIM (Zia chat session) Book 3 ch.22 to 40, full read.
