@@ -16,7 +16,7 @@ Nothing pressed on me at all. I only held a sack, and then I didn't.
 
 The gallery didn't make a sound. I'd have preferred a groan. Two rows of people had settled in to see a boy do a remarkable thing, and now they all, together, found other things to look at: their hands, their hats, the vines on the wall, the underside of the sky. The thirteen-year-olds on the bench stared hard at their knees. Fitch's mother looked at me with such plain pity that I had to turn away from it as though from a lamp.
 
-Lucan Valcourt didn't say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding chair's legs in his hand and looked at the spilled sand, and for a moment he looked, I'd swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
+Lucan Valcourt didn't say a word. That was the strangest part. I kept waiting for him to. He stood behind the Witness's stool with the folding stool's legs in his hand and looked at the spilled sand, and for a moment he looked, I'd swear, younger than sixteen. Then someone shifted, and he straightened, and the look was gone.
 
 "Mr. Thale," said Lowell. "A word."
 
