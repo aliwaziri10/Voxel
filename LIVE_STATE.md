@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `36526c3a` (2026-12-17 12:32 IST).
+Built from commit `0d7cffb8` (2026-12-17 12:32 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 12:03 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 12:29 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 12:32 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `0d7cffb8` 2026-12-17 12:32 IST: ZIA-APPROVED: board, Book 1 ch.1 to 19 DONE, claim Book 1 cross-check
 - `36526c3a` 2026-12-17 12:32 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, correct read dates (ch.1 to 18 on 12-17, ch.19 to 40 on 12-15)
 - `a91e382f` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 PROOFREAD_LOG, stamp ch.1 to 19 READ, log ch14 fix and earlier unlogged fixes
 - `0df70e7b` 2026-12-17 12:31 IST: ZIA-APPROVED: Book 1 ch14, Fitch has one Band, so not "his newest Band"
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6bb240fa` 2026-12-17 11:47 IST: Claim Book 2 full read
 - `8064f27c` 2026-12-17 11:47 IST: Book 3 ch.32 to 40 read, fixed, stamped. Book 3 full read done
 - `9d6ad64e` 2026-12-17 11:46 IST: Book 3 ch.27 to 31 read and stamped
-- `c87d663c` 2026-12-17 11:45 IST: Book 3 ch.22 to 26 read and stamped
