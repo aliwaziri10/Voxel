@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `88c7a454` (2026-12-17 11:52 IST).
+Built from commit `6f5d3155` (2026-12-17 12:03 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,15 +25,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 11:52 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 12:03 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-17 11:43 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 11:52 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-17 12:03 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6f5d3155` 2026-12-17 12:03 IST: Book 2 ch.23 to 27 read and stamped; ch.27 time slip fixed; claim ch.28 to 40
 - `88c7a454` 2026-12-17 11:52 IST: Book 2 ch.20 to 22 read and stamped; claim ch.23 to 40
 - `8df85e67` 2026-12-17 11:52 IST: Book 2 ch.16 to 19 read and stamped; ch.19 line fixed; claim ch.20 to 40
 - `97890d5a` 2026-12-17 11:50 IST: Book 2 ch.11 to 15 read and stamped; board updated
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5e3c7edf` 2026-12-17 11:44 IST: Book 3 ch.17 to 21 read and stamped; release ch.22 to 40
 - `f59eaa12` 2026-12-17 11:44 IST: Book 3 ch.12 to 16 read and stamped
 - `f46ea989` 2026-12-17 11:43 IST: Book 3 ch.7 to 11 read, fixed, stamped; 'What is it?' fixed in three books
-- `c319a990` 2026-12-17 11:43 IST: Claim Book 3 ch.7 to 40
