@@ -36,7 +36,7 @@ We walked the rail. It ran round the whole square of the shaft, four long sides,
 
 "It's a thing a person can be offered." He stopped. We were at the corner under the wheel house wall, in the lee of it, where the wind from the shaft was thinnest, and the lamp watch came round the angle of the arch with his staff and his slate and his lantern on a pole, and stopped, and counted us. "One man. One boy. One walk."
 
-"Two walks, I think," said Ferrow. "He will be returning."
+"Two walks, I think," said Ferrow. "The boy will be returning."
 
 The old man considered that. He wrote it on his slate, rubbed it out with his sleeve, and wrote another line. Then he went away.
 
