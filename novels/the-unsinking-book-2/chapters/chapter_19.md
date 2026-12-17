@@ -130,7 +130,7 @@ I laughed. It was an unsteady sound, and not a happy one, and it had a crack dow
 
 "Tomorrow you'll go into a room, and a man will weigh you, and it'll not take more than an hour, and then you'll come out. That's all it is. A weighing. Hauled loads are weighed every day of the year and nobody makes a speech." She picked her needle out of her lapel and looked at it. "You're not a load."
 
-"The watch said it was."
+"The watch counted me."
 
 "The watch hasn't met you."
 

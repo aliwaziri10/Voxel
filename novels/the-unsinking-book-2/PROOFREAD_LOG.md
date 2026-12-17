@@ -20,3 +20,7 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.13 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.14 READ FIXED VERIFIED (commit cd78794, 2026-12-17 IST). Fitch's head was "still" on his knees with no earlier mention. Checked and left: ledge stops "two hand-spans short" while Lucan says "a hand's breadth" (his general rule).
 - ch.15 READ FIXED VERIFIED (commit cd78794, 2026-12-17 IST). "First lie I had ever heard him tell" clashed with the pin denial in ch.12.
+- ch.16 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.17 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.18 READ (2026-12-17 IST, Zia chat session). No change needed.
+- ch.19 READ FIXED (2026-12-17 IST, Zia chat session). "The watch said it was." had no basis (watch never called Em a load): now "The watch counted me."
