@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8064f27c` (2026-12-17 11:47 IST).
+Built from commit `312b02e0` (2026-12-17 11:47 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `312b02e0` 2026-12-17 11:47 IST: Book 2 ch.1 to 5 read and stamped
+- `6bb240fa` 2026-12-17 11:47 IST: Claim Book 2 full read
 - `8064f27c` 2026-12-17 11:47 IST: Book 3 ch.32 to 40 read, fixed, stamped. Book 3 full read done
 - `9d6ad64e` 2026-12-17 11:46 IST: Book 3 ch.27 to 31 read and stamped
 - `c87d663c` 2026-12-17 11:45 IST: Book 3 ch.22 to 26 read and stamped
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f61f1433` 2026-12-17 10:46 IST: Book 1 ch3: "folding chair's legs" now "folding stool's legs" (ch2 calls it a folding stool)
 - `0cb33bef` 2026-12-17 10:44 IST: Book 4 PROOFREAD_LOG: record the 2026-12-17 ch.2, 4 to 8 stamp the paused session never pushed (fixes verified live)
 - `c5d41aa8` 2026-12-17 10:38 IST: Book 4 ch08: "longer than yesterday" (ch.6 and 7 already counted ninety and more); Linnea owns the line she is quoted on
-- `61cb0166` 2026-12-17 10:38 IST: Book 4 ch05: Linnea says "Gone the best part of a night" (the party left at dusk and it is nearly dawn; "four hours" did not fit)
-- `392b588b` 2026-12-17 10:36 IST: Book 4 ch20: the sounding was taken from the north lip of the ridge (matches ch.28 and ch.39), not "the lowest ledge of the Crown"
