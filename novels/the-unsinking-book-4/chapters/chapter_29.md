@@ -2,7 +2,7 @@
 
 "Read it from the bottom," said Linnea, and held out her elbow for the leaf.
 
-I had it in the sixth pocket, behind the pale stone, where I had put it so that nothing could happen to it. It hadn't occurred to me that the thing most likely to happen to it was me. I unfolded it. She wouldn't take it in her bandages. She made me lay it on the flat of Cindra's door and weigh the corners with two cores from my aunt's apron, and she knelt over it with her nose a finger from the paper.
+I had it folded small inside my shirt, flat against my ribs, where I had put it so that nothing could happen to it. It hadn't occurred to me that the thing most likely to happen to it was me. I unfolded it. She wouldn't take it in her bandages. She made me lay it on the flat of Cindra's door and weigh the corners with two cores from my aunt's apron, and she knelt over it with her nose a finger from the paper.
 
 "Signature," she said. "His. Signature, yours, which is very untidy. Nobody takes Anselm Brannoch from the Winding House. Belt. No Warden crosses the stile." Her chin moved up the page. "The House shall be supplied with barley every day as the Office is able." She stayed there. "The words *every day* are written above the line. Nothing is struck out."
 
