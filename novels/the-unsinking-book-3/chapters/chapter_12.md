@@ -1,16 +1,16 @@
 # Chapter 12: Clay Town
 
-"There's a pig behind you," said Linnea, "and I think it's made of the road."
+"There's a goat behind you," said Linnea, "and I think it's made of the road."
 
-I turned round. It was a pig, about the size of a loaf, standing on the lane with its snout lifted and its curly tail wagging, and it was made of the road. Its back was the color of wet brick and its eyes were two pale pebbles. It looked at Fitch. It looked at the bun in Fitch's hand. Then it trotted forward on four stumpy legs that left small prints in the stone and sat down on his boot.
+I turned round. It was a goat, a kid, about the size of a loaf, standing on the lane with its muzzle lifted and its small tail wagging, and it was made of the road. Its back was the color of wet brick and its eyes were two pale pebbles. It looked at Fitch. It looked at the bun in Fitch's hand. Then it trotted forward on four stumpy legs that left small split prints in the stone and sat down on his boot.
 
 "I haven't done anything," said Fitch.
 
 "It has chosen you."
 
-"I don't want to be chosen by a pig."
+"I don't want to be chosen by a goat."
 
-The pig gazed up at him with its pebbles. Fitch broke off the end of the bun, slowly, as one feeds a hungry dog of unknown temper, and held it out. The pig took it. The crust vanished into its snout and didn't come out again, and the pig made a sound like a pleased pot, and walked in a circle three times and lay down.
+The goat gazed up at him with its pebbles. Fitch broke off the end of the bun, slowly, as one feeds a hungry dog of unknown temper, and held it out. The goat took it. The crust vanished into its mouth and didn't come out again, and the goat made a sound like a pleased pot, and walked in a circle three times and lay down.
 
 We had come into Clay town in the middle of the afternoon, five hours down the cart ramp with the Wardens at our heels and a hauler's cheer still ringing in our ears. I had thought Loam town was strange. I had thought I knew what a town on a ledge looked like.
 
@@ -40,13 +40,13 @@ He was sitting on a low stool in the middle of a room that was only a room becau
 
 "Master Tarn," said Linnea.
 
-The hum went on. Under his hands the clay opened out into the lip of a bowl, a wide plain bowl, and his thumbs ran round it. He didn't look up. "Miss Drummond," he said. "I had hoped for a Loam girl with a stick, and I see a Loam girl with a stick. Come in, all of you. Mind the pig."
+The hum went on. Under his hands the clay opened out into the lip of a bowl, a wide plain bowl, and his thumbs ran round it. He didn't look up. "Miss Drummond," he said. "I had hoped for a Loam girl with a stick, and I see a Loam girl with a stick. Come in, all of you. Mind the goat."
 
-We looked down. The pig had followed us. It sat in the doorway with its chin on its trotters and looked pleased with itself.
+We looked down. The goat had followed us. It sat in the doorway with its chin on its hooves and looked pleased with itself.
 
 "It isn't mine," said Fitch.
 
-"It's nobody's," said Tarn. "That's the great merit of pigs." He pressed the bowl's rim flat and sat back. "The Rite is at dawn. I have spoken to the Examiner. I've cleaned the Stone, lit nothing, and said nothing, and I'm told I've done a very correct job." His hands began to shape the bowl again, though it was already finished. "I am now at your disposal. I should like to see you stand."
+"It's nobody's," said Tarn. "That's the great merit of goats." He pressed the bowl's rim flat and sat back. "The Rite is at dawn. I have spoken to the Examiner. I've cleaned the Stone, lit nothing, and said nothing, and I'm told I've done a very correct job." His hands began to shape the bowl again, though it was already finished. "I am now at your disposal. I should like to see you stand."
 
 Linnea blinked. "Stand, sir?"
 
@@ -144,7 +144,7 @@ None of us said a thing. Under the lamp Linnea had gone absolutely still, with h
 
 We went back to the keeper's house in the dark to say goodnight, because Tarn had asked it, and because none of us could have slept.
 
-He was waiting at the blue door with a lantern in his hand. He had washed the clay from his arms, and the white cap of his hair shone in the light, and when we came up the lane he held the lantern so that we could see his face. The pig lay asleep on his step with its tail curled round its snout.
+He was waiting at the blue door with a lantern in his hand. He had washed the clay from his arms, and the white cap of his hair shone in the light, and when we came up the lane he held the lantern so that we could see his face. The goat lay asleep on his step with its legs folded and its chin on its knees.
 
 "You'll want to sleep," he said, "and you'll not. I've never known a candidate who did." He looked at Linnea. "Has Miss Drummond chosen her Witness?"
 
