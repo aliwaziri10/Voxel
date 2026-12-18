@@ -1,6 +1,6 @@
 # Canon Lock: The Unsinking
 
-Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; Rite order and Deep Ache shelter fixed; see STATUS.md). Fourth review 2026-12-06: Rite defined, Emrys under Deep Ache, Floor line clarified, pillar name explained.
+Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. Names were audited against the whole Voxel repo on 2026-12-05 (no clash for any name below; Flint and Terrace were checked as ordinary words). Audit again before adding any name. Revised 2026-12-05 (second review) and 2026-12-06 (third review, all five canon files read; Rite order and Deep Ache shelter fixed; see STATUS.md). Fourth review 2026-12-06: Rite defined, Emrys under Deep Ache, Floor line clarified, pillar name explained. Revised 2026-12-19 (Zia-approved, ARC_TWO_DECISIONS.md): the Speaker has no Gift; Deep Ache recovery rule added.
 
 ## The rules in one minute (a 10-year-old must be able to say these back)
 1. Strength comes from Pressure. Pressure lives in the Well, a giant open pit.
@@ -27,9 +27,10 @@ Closed world. If a fact is not here or in BOOK_ARCS.md, it does not exist yet. N
 - Crush: using more than the Reserve. The Gift fails and the body aches for three days. A second Crush in the same moon locks the Terrace for a season.
 - Bends: weakness and aching from staying too far above your Terrace. See Debt.
 - Deep Ache (added 2026-12-06): going deeper than your own Terrace is allowed, but the Pressure there is too strong for you. One Terrace deeper than your own costs nothing. For each Terrace beyond that, your Reserve is halved (never below 1 draw a day). After three days at that depth the body aches as after a Crush, until you climb. This is why the Rim cannot follow in Books 5 to 7.
+- Deep Ache recovery (added 2026-12-19): once the ache has begun, it ends after one full night spent one Terrace shallower than where it began. A sheltered night counts. A Float does not clear it. While aching, a Delver's Reserve is halved again, and Emrys's Thinning fades at a quarter speed and he cannot end a Float by choice.
 - Emrys and Deep Ache (added 2026-12-06): Emrys has no Terrace and no Reserve, so for Deep Ache he counts as Terrace 0. The first Terrace of depth costs him nothing. For each Terrace beyond that, his Thinning fades at half the speed (never slower than a quarter). After three days at that depth he aches as after a Crush, until he climbs. Sheltered nights do not count toward the three days.
 - Thin shelter (added 2026-12-06): from Book 5, Emrys can hold his Thin field over his sleeping party. A night spent inside it does not count toward the three days. It does not restore a halved Reserve. Each sheltered night Thins him heavily, so he cannot do it many nights running without a Float. In sealed rock the field shrinks with the rest of Lift.
-- Band: a stone cuff of the Terrace's rock that every Delver wears. This is the on-page tier marker. Emrys wears none.
+- Band: a stone cuff of the Terrace's rock that every Delver wears. This is the on-page tier marker. Emrys wears none. The Band of the Speaker's office is the Adamant Band, worn by every Speaker whether or not she has a Gift.
 - Lift, Altitude, Thinning, Float, Ballast, Letting Go: see below.
 
 ## The eight Terraces
@@ -83,10 +84,10 @@ Mastery (added 2026-12-06): inside each Altitude he gets better by practice and 
 - Fitch Pennywhistle, 15, best friend. Huge, funny. Passes the Rite of Descent (Loam, T1) in Book 1, on the day Emrys fails. Passes Clay (T2) in Book 2.
 - Anselm Brannoch, about 70, retired Basalt (T6) Delver, groundskeeper at the Winding House. Mentor. Keeps a secret about the Crown.
 - Lucan Valcourt, 16, rival. Clay (T2), heir of a Delver house. Proud. Changes sides in Book 4.
-- Lady Oriel Harrowgate, 58, Speaker of the Terraces. Adamant (T8). Knows the truth and hides it.
+- Lady Oriel Harrowgate, 58, Speaker of the Terraces. She wears the Adamant Band of her office but has no Gift and never took a Rite (Book 4 chapter 40, published and final; Zia-approved 2026-12-19). Her power is law, seal, Ferrow and the Wardens. She knows the truth from the Speaker's sealed record, not from any Gift. Hides it.
 - Henrik Ferrow, 45, her enforcer. Flint (T7).
 - Idris Lowell, 50, headmaster of the Winding House.
-- Sorrel, 12, Rim orphan. She feels the weather turn minutes before it does, in open air only. This is a sense, not a Gift: it warns and never acts, it cannot be trained and it gives her no Terrace. It is a clue (CLUE_LEDGER.md, Book 3). Joins in Book 3.
+- Sorrel, 12 in Book 3 (13 from Book 5), Rim orphan. She feels the weather turn minutes before it does, in open air only. This is a sense, not a Gift: it warns and never acts, it cannot be trained and it gives her no Terrace. It is a clue (CLUE_LEDGER.md, Book 3). Joins in Book 3.
 - Cindra Thale, 40s, Emrys's aunt (his father's sister), runs a hauling cart. Loam (T1). Warm and blunt.
 
 ## Timeline
@@ -99,4 +100,5 @@ Book 1 is spring. Each book starts about six months after the last: odd books in
 - Isaura Thale was a Surveyor of the Crown, not a Delver.
 - Emrys's father died in a cage fall when Emrys was 3.
 - Sorrel's weather sense is a sense, not a Gift.
+- The Speaker has no Gift. Her Adamant Band is the Band of her office.
 - The name "Isaura" cut fresh into a Crown pillar at the end of Book 1 was cut two nights earlier on Henrik Ferrow's order, to see who climbs to the Crown. It is revealed in Book 4 (BOOK_ARCS.md). Isaura did not cut it.
