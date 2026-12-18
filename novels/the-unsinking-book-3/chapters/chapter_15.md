@@ -16,7 +16,7 @@ It was Tarn who said it. I hadn't expected that. He stood at the head of the Sto
 
 I couldn't breathe.
 
-I had one hand in my coat pocket and the other on my belt, and the leather was cutting a line across my palm. I had said it on a ledge in the dark, an oath on the stones I wear, and every part of me that wasn't an oath was shouting at the part that was. Sorrel's fingers were in my sleeve. The pig leaned against my boot. Fitch, on my other side, had stopped crying into the bun, and I could hear his breath going in and out of his great chest like a saw.
+I had one hand in my coat pocket and the other on my belt, and the leather was cutting a line across my palm. I had said it on a ledge in the dark, an oath on the stones I wear, and every part of me that wasn't an oath was shouting at the part that was. Sorrel's fingers were in my sleeve. The goat leaned against my boot. Fitch, on my other side, had stopped crying into the bun, and I could hear his breath going in and out of his great chest like a saw.
 
 Linnea shut her eyes.
 
@@ -38,7 +38,7 @@ The flame went down.
 
 I've never known time to pass so slowly or so fast.
 
-The candle burned. That was all it did, and it was the only thing in the world that moved. The Well breathed under the shelf of rock in long slow draughts, and the draughts shook the flame and it stood up again. A child began to cry and was hushed. The grave mud goat sat down. Dross's lips went on moving, and under my feet the pig snored, one small helpless snore, and I could have wept at it.
+The candle burned. That was all it did, and it was the only thing in the world that moved. The Well breathed under the shelf of rock in long slow draughts, and the draughts shook the flame and it stood up again. A child began to cry and was hushed. The grave mud goat sat down. Dross's lips went on moving, and under my feet the small goat snored, one small helpless snore, and I could have wept at it.
 
 Linnea's face had gone the color of tallow.
 
@@ -174,7 +174,7 @@ Fitch crouched beside her. He took her wrist in his two huge hands, with enormou
 
 "I don't know." He frowned. "I've only just noticed. They're all the same."
 
-I looked at the Band. I looked at the pig, which had waddled out into the middle of the lane and was eating a dropped bun with great seriousness. I didn't say anything. Behind me Dross had gone quiet, and I felt, and couldn't prove, that Ferrow's eyes had gone to the Band and rested on it, a moment, as on a figure that didn't add up.
+I looked at the Band. I looked at the goat, which had wandered out into the middle of the lane and was eating a dropped bun with great seriousness. I didn't say anything. Behind me Dross had gone quiet, and I felt, and couldn't prove, that Ferrow's eyes had gone to the Band and rested on it, a moment, as on a figure that didn't add up.
 
 "Miss Drummond," said Linnea softly, to nobody. "Clay. Terrace Two." She turned her wrist. "It's not heavy at all."
 
