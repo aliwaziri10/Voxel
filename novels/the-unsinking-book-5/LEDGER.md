@@ -2,40 +2,50 @@
 
 Continuity only. No number goes on the page. Created 2026-12-19 from the live Book 4 ledger and chapter 40. Updated after every chapter.
 
-## Emrys (end of chapter 2, March 2, Year 3)
+## Emrys (end of chapter 3, March 4, Year 3)
 - Altitude 4 (Unseat). Letting Go for Altitude 4: "She did not leave me" (Book 4 chapter 35). Cold has a wide setting (breaks holds nearby) and a narrow ring (drops a Gift being held). He can shut it. In chapter 1 it rose on its own at the Speaker's line about the price and cracked Brindle's wall before he shut it.
-- Thinning: none. In chapter 2 the long breath lifted him a hand's width to two; he caught the window bars; Dross held his belt. Last Float: Book 4 chapter 22.
+- Thinning: none. In chapter 2 the long breath lifted him a hand's width to two; he caught the window bars; Dross held his belt. Last Float: Book 4 chapter 22. No Gift used in chapter 3.
 - Ballast: belt of river stones, four marks. Pale stone in the sixth pocket, Sorrel's pebble in the seventh. All fall into the Open Shaft in chapter 36.
-- Carries: Isaura's cord above the elbow; the second cord; the leaf from Ferrow's grey book; Delver Valcourt's pen; Fitch's half bun (Fitch pushed it back through the bars in chapter 2: "the only one I ever baked that I couldn't stand to see eaten").
+- Carries: Isaura's cord above the elbow; the second cord (in his shirt, against his ribs, with the leaf from Ferrow's grey book); Delver Valcourt's pen; Fitch's half bun (Fitch pushed it back through the bars in chapter 2: "the only one I ever baked that I couldn't stand to see eaten").
+- Chapter 3: scraped his knuckles on the oven brick (minor, no effect later). He had hoped the second cord would say his name; Linnea shows it is a way, not a letter.
 - Thin shelter nights in a row: 0 (first is chapter 16, March 25). Deep Ache counted dawns: 0 (first is March 23).
 
 ## Party
-- Linnea Drummond: Clay (T2); four-column ledger; flour bin lid; pole with iron cap (used in chapter 2 to hook a candidate's belt loop over the drop; she had practiced on barrel lids since autumn); knee brace. Reserve full.
-- Fitch Pennywhistle: Clay (T2). Reserve full, no draw used in chapter 2. Crush count this moon: 0. Gave the Speaker a cured bun (chapter 1).
-- Lucan Valcourt: Clay (T2), green scarf (hooked round the rail twice in chapter 2, held Linnea). Reserve full.
-- Sorrel: weather sense, open air only. Warned of the long breath at the rail ("Hold something! It's coming out!") and counted the breaths a breath ahead of Dross.
+- Linnea Drummond: Clay (T2); four-column ledger (the Warden in chapter 3 read the fourth column: "What isn't recorded yet", "Nothing, by definition"); flour bin lid (scorched corner, see below); pole with iron cap (used in chapter 2 to hook a candidate's belt loop over the drop; she had practiced on barrel lids since autumn); knee brace. Reserve full. In chapter 3 she holds the first three words of the cord in her head (Cindra burned the paper).
+- Fitch Pennywhistle: Clay (T2). Reserve full, no draw used in chapters 2 or 3. Crush count this moon: 0. Gave the Speaker a cured bun (chapter 1). Makes bad tea ("brown and ashamed of itself"). The Office took the House's bun recipe book ("It's all in my head").
+- Lucan Valcourt: Clay (T2), green scarf (hooked round the rail twice in chapter 2, held Linnea). Reserve full. In chapter 3 he guards the kitchen door and helps carry the lid.
+- Sorrel: weather sense, open air only. Warned of the long breath at the rail ("Hold something! It's coming out!") and counted the breaths a breath ahead of Dross. In chapter 3 she is on the roof as lookout ("Four. One's got a list!"); not a weather call.
 
 ## Others
-- The Speaker (Lady Oriel Harrowgate, unnamed on the page): small, grey hair pinned flat, spectacles on a cord, ink on her right cuff, a stick. Left-wrist Band described as stone the color of nothing, pale grey like a pebble weathered a hundred years; Emrys cannot tell what Terrace. She turned the Band once with two fingers before the line about the price (chapter 1, clue P3 first placement; second due chapter 8). Carries Fitch's bun in her sleeve. Said her Order to Emrys's face in chapter 1 (locked once).
+- The Speaker (Lady Oriel Harrowgate, unnamed on the page): small, grey hair pinned flat, spectacles on a cord, ink on her right cuff, a stick. Left-wrist Band described as stone the color of nothing, pale grey like a pebble weathered a hundred years; Emrys cannot tell what Terrace. She turned the Band once with two fingers before the line about the price (chapter 1, clue P3 first placement; second due chapter 8). Carries Fitch's bun in her sleeve. Said her Order to Emrys's face in chapter 1 (locked once). Not in chapters 2 or 3.
 - The Order of the Second Day (chapter 1): Emrys Thale shall not go down the Well below the First Terrace by cage, ramp, stair or any road; Standing Gates at the cage platform and the head of the cart ramp until the first day of summer; the House's audit under page eleven of the House Book suspended for the spring.
-- Ferrow: plain brown coat, bare hands, no book. Bowed slightly at the postern.
-- Brindle (Granite T5): held the arch wall in chapter 1; in chapter 2 sits at the end of the row at the cage platform Gate on his bucket, took a shortcut through three kitchens; his apple fell on his head after the long breath. His "very interesting" line is said here ("Very interesting hole"); the title uses it.
-- Dross (Slate T4): Warden at the cage platform Gate under the Order. Counts aloud. His arm healed at a slight angle. Counted the long breath as three, "always three", every time since autumn. Wrote Gate slips in his book in the first month and took the page to his superior; the superior said Gates do not slip. Counted five looks of Emrys at the Gate and told him at the end.
-- Lowell, Vey, the cook, the third rank: on the apron. The cage master (unnamed): list with two lines under Emrys's name, the second in red, "the Speaker's own ink".
+- The paper collection (chapter 3, DELEGATED detail of the beat map): the Office collects all writing in the House not entered in the House Book or already seen by a clerk, at noon, by the Order. Four Wardens (two Slate, two Granite, one of the Granite men carries the list) came with a cart and mule at noon (the hoist-house shadow touching the pump). They took the grocery bills, a third-rank child's drawing of a goose and Fitch's bun recipe book; they gave the cook's grandmother's recipe book back after a ladle and the goose. They did not find the lid, the cords, Linnea's ledger (entered) or Cindra's paper (burned). The Warden with the list looked in the oven and accepted "mostly dark".
+- Ferrow: plain brown coat, bare hands, no book. Bowed slightly at the postern. Not in chapters 2 or 3.
+- Brindle (Granite T5): held the arch wall in chapter 1; in chapter 2 sits at the end of the row at the cage platform Gate on his bucket, took a shortcut through three kitchens; his apple fell on his head after the long breath. His "very interesting" line is said here ("Very interesting hole"); the title uses it. Not in chapter 3.
+- Dross (Slate T4): Warden at the cage platform Gate under the Order. Counts aloud. His arm healed at a slight angle. Counted the long breath as three, "always three", every time since autumn. Wrote Gate slips in his book in the first month and took the page to his superior; the superior said Gates do not slip. Counted five looks of Emrys at the Gate and told him at the end. Not in chapter 3.
+- Lowell, Vey, the cook, the third rank: on the apron in chapter 2. In chapter 3 Vey warned Linnea of the noon collection and stood with the Wardens in the kitchen ("I enter it myself"); the cook (unnamed, female) defended her grandmother's recipe book with a ladle. The cage master (unnamed): list with two lines under Emrys's name, the second in red, "the Speaker's own ink".
 - Twelve candidates: six went down in the first cage load; six in the second. The smallest, a boy of about thirteen with a big bundle, kicked off the rail in the breath and was hooked back by Linnea's pole before the weight returned. Nobody fell.
-- Anselm, Cindra: not in chapter 2.
+- Anselm: in chapter 3 sweeps the same cobble in the yard since dawn; has the Bends cough ("the dry, deep, tearing cough he's had since the autumn"); line: "They have collected paper. They have never once collected a goose." Cindra: in the kitchen, leg on a stool, stick; in chapter 3 she shows Linnea Isaura's household hand.
 
 ## The long breath (chapter 2)
 - Came at midmorning on March 2. Weight leaves the world for three breaths (Dross: always three). Flags hang still; Granite hands Standing a wall slip; the Standing Gate at the cage platform opened a black crack in the middle of the door, a finger, then a hand, then the width of a forearm, and closed when the weight returned. Linnea's second column: "The Gate fails in the breath. Three counts. All of it." She underlined it twice. Emrys looked at the gap and said nothing.
 - Distinct from the slack (Sorrel, chapter 5: on the nineteenth, in the night, about an hour).
 
+## The lid and the second cord (chapter 3, March 4)
+- The flour bin lid: a round of old oak the size of a tea tray, iron ring. Isaura's stall sums down the left in the private script (strokes, loops, long dash) in black pencil rubbed to silver; Cindra's answers beside them in ordinary figures (she checked them because the baker's boy cheated). That gives Linnea the digits; she can read any sum on it. Scorch (DELEGATED, chapter 3): the lid was hidden in Fitch's bread oven; the back corner is toast-brown and lost the last two rows of sums and the figures beside them. Nothing later depends on those rows.
+- The second cord: a plain knot is a stroke; a loop knot is a loop; a bare stretch about a hand long is the long dash. The cord is the lid's script "with the pencil taken out".
+- Cindra's ten words (DELEGATED, chapter 3): Isaura taught Cindra ten household words and a way to mark an ordinal (a tail on the figure: the fifth, not five) in case the carts did not run. Cindra forgot them but her hand remembers. Shown: wall (two short strokes and a loop), behind (a loop tucked under a long stroke), fifth (a figure with a little curled tail). Not shown: the other seven words; later chapters may use them but must not contradict these three or the count of ten.
+- First reading (the first run of the second cord): "Fifth. Behind. Wall." After those three, the cord is a count, a word, a count, a word again. Linnea: "Letters have people in them. This has distances. ... It isn't a song. It's a way. She was writing down where she went." R2c begins here.
+
 ## Where the party is
-- Highmarch, March 2, Year 3. Terrace 0 (the Rim).
+- Highmarch, March 4, Year 3. Terrace 0 (the Rim).
 
 ## Clues placed
 - P3 (Harrowgate's cuff): first placement chapter 1. Second due chapter 8.
-- 5a, 5b, 5c and R2c not yet placed (5b due 22 and 23, 5c due 25 and 26, R2c due 3, 15, 26, 39).
+- R2c begun in chapter 3 (the cord is a route, not a lament). Further R2c due 15, 26, 39.
+- 5a, 5b, 5c not yet placed (5b due 22 and 23, 5c due 25 and 26).
 
 ## Chapter stamps
 - Chapter 1, To My Face: drafted 2026-12-19; pushed in d96d8ab3. About 2,580 words, read from the live file. No em dashes, digits (except the heading), month or weekday names, bells, "particular", "kind of" or "sort of". Four uses of "very". Known small items: "some stupid part of me" (not an emotion hedge, the feeling is named); "something" used only as a plain pronoun.
-- Chapter 2, A Very Interesting Gate: drafted 2026-12-19. Word count and scan to be recorded after the push.
+- Chapter 2, A Very Interesting Gate: drafted and pushed 2026-12-19 in 96cadfec. 2,644 words from the live file (wc -w). Scan of the live file: no em dashes, digits (except the heading), month or weekday names, "particular", "kind of", "sort of" or bell-as-hour. Five uses of "very". Four uses of "something" as a plain pronoun ("Hold something!", "say something", "taken something from him"), no emotion hedge. "bellows" is an object. Uncontracted forms left on purpose: the cage master's formal "is not in the regulations", Dross quoting his superior ("Gates do not slip"), and one narration line ("were not quite mine").
+- Chapter 3, The Page on the Lid: drafted 2026-12-19; pushed in f62886c6. 2,570 words (wc -w on the pushed text). Scan: no em dashes, digits (except the heading), month or weekday names, "particular", "the specific", "the kind of", "kind of", "sort of", "some" or "something", bell-as-hour, or uncontracted "not" forms. Four uses of "very". Sub-beats: plot (read the lid against the cord before noon, hide the lid, first three words); relationship (Cindra's hand writes Isaura's words, Emrys receives the first word of his mother's he has ever been handed); world (the Office collects all unsorted writing; R2c begins); texture (Fitch's tea, the fourth column, Anselm's cough and the goose). Real laugh: the cook, the ladle and the goose. Physical: the lid into the oven, burned knuckles. Intensity 4. Hook: "Fifth. Behind. Wall." Voice test: read against chapters 1 and 2, same narrator register. Not yet independently proofread by a second reader; STAMP: SCANNED (mechanical), not READ.
