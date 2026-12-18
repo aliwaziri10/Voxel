@@ -1,5 +1,7 @@
 # Handoff: The Thin Place (The Unsinking, Book 3)
 
+**Current state (2026-12-18 IST):** the final read of all four books is COMPLETE and the KDP interior PDF of this book is BUILT (run `python3 -I tools/build_manuscript.py` from this folder; the PDF goes to build/ and is not stored in the repo). The live board (novels/the-unsinking-series/PROOFREAD_STATUS.md) and FINAL_READ.md are newer than everything below; where this file lists a proofread, a read or a KDP front-matter task as open, it is out of date. What is left is human: cover, blurb and KDP metadata, the AI-disclosure wording, author page, trademark, handles, and Zia's open decisions.
+
 Read first: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and WRITER_RULES.md, then this folder's CANON_LOCK.md and beat maps. Then LIVE_STATE.md at the repo root: it, the folder listing and the chapter files are the truth about what exists. This file explains why and what comes next; check anything it says against the live repo before repeating it to Zia.
 
 ## Status (2026-12-12, checked against the live repo at commit 18ab7322 on main)
