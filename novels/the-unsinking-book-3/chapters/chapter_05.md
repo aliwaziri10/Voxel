@@ -2,7 +2,7 @@
 
 "Hold his foot," said Cindra. "Not like that. As if you were fond of it."
 
-I took hold of the foot. It was large, and it was in a wool sock with the heel gone, and the man on the other end of it yelled. He lay on the flat of a hauling cart at the top of the cage platform with his face the color of lard. His leg was wrong between the knee and the ankle. My aunt had a splint in one hand and a roll of sacking strips in her teeth, and she had been on her way to deliver thirty jars of lamp oil when they swung him out of the cage and found nobody there who knew what to do.
+I took hold of the foot. It was large, and it was in a wool sock with the heel gone, and the man on the other end of it yelled. He lay on the flat of a hauling cart at the top of the cage platform with his face the color of tallow. His leg was wrong between the knee and the ankle. My aunt had a splint in one hand and a roll of sacking strips in her teeth, and she had been on her way to deliver thirty jars of lamp oil when they swung him out of the cage and found nobody there who knew what to do.
 
 She took the strips out of her mouth. "On three. Pull straight and don't stop because he swears at you. One."
 
@@ -132,6 +132,6 @@ I thought of the green table, and how I had been afraid of failing a boy with a 
 
 I wrote my name small at the foot of the leaf, under both columns and nearer to hers. She looked at it for a moment, blew on it and shut the book. By then Cindra was bringing the cart round empty, and the physician put her head out to say that the man was asking for the boy with the cold hands. I went up the steps again.
 
-He lay on a narrow cot by the door with the splint propped on a bolster. The lard color had begun to leave his face, and his eyes weren't quite steady from whatever the physician had given him. I put the shell down where he could see that I still had it. I was bending to ask him what he wanted when I was pulled up short. He had caught my sleeve. For a man with a broken leg he had a tremendous grip. He hauled me down until my ear was by his mouth, and I smelled the sweat on him and the oil from the jars.
+He lay on a narrow cot by the door with the splint propped on a bolster. The tallow color had begun to leave his face, and his eyes weren't quite steady from whatever the physician had given him. I put the shell down where he could see that I still had it. I was bending to ask him what he wanted when I was pulled up short. He had caught my sleeve. For a man with a broken leg he had a tremendous grip. He hauled me down until my ear was by his mouth, and I smelled the sweat on him and the oil from the jars.
 
 "Don't take the Stair, lad," he said. "If you must, take it down. Never up."
