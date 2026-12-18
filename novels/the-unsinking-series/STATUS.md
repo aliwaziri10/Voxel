@@ -16,8 +16,8 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensi
 
 ## Where each book stands
 - Books 1 to 4: all 40 chapters written, final and frozen (Zia, 2026-12-19). Never edit them to suit later books.
-- Book 5, The Open Shaft: folder, canon lock, 40-chapter beat map and ledger are in the-unsinking-book-5. Plan approved by delegation 2026-12-19. No chapter written yet.
-- Books 6 to 8: arc summaries in BOOK_ARCS.md. Beat maps to be built, one at a time, to the rules in ARC_TWO_DECISIONS.md.
+- Book 5, The Open Shaft: folder, canon lock, 40-chapter beat map and ledger are in the-unsinking-book-5. Plan approved by delegation 2026-12-19. CHAPTERS 1 TO 3 WRITTEN AND PUSHED (2026-12-19). Next: chapter 4, The Hearing. HANDOFF.md and LEDGER.md in the Book 5 folder hold the live state.
+- Books 6 to 8: arc summaries in BOOK_ARCS.md. Beat maps to be built, one at a time, to the rules in ARC_TWO_DECISIONS.md (Book 6 after Book 5 chapter 20).
 
 ## Gates
 - genre_contract_approved: SET.
@@ -27,7 +27,7 @@ Aged 10 to 18, for everyone (SERIES_BIBLE.md). Pace rules and the Rising Intensi
 - Kindle Unlimited or wide: not decided. Decide before posting any chapter free anywhere.
 
 ## Next steps, in order
-1. Draft Book 5 chapter 1, then in strict order (HANDOFF.md in the Book 5 folder).
+1. Write Book 5 chapters in strict order (HANDOFF.md in the Book 5 folder). Update that book's LEDGER.md and HANDOFF.md, and this file, after every push.
 2. Build the Book 6 beat map once Book 5 chapter 20 is done, to ARC_TWO_DECISIONS.md.
 3. Keep every LEDGER.md in step with the chapters.
 
