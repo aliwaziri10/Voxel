@@ -1,22 +1,22 @@
 # Chapter 16: Down the Stair
 
-The pig wouldn't stay.
+The goat wouldn't stay.
 
-Fitch had set it down at the head of the Stair three times. Three times it had looked up at him with its small wet eyes, turned a full circle and trotted after his boot. Now it sat on the top step with its curly back to Clay town and its snout pointed at the drop, and it made a noise like a kettle being argued with.
+Fitch had set it down at the head of the Stair three times. Three times it had looked up at him with its small wet eyes, turned a full circle and trotted after his boot. Now it sat on the top step with its small back to Clay town and its muzzle pointed at the drop, and it made a noise like a kettle being argued with.
 
-"It's a very loyal pig," said Fitch. His eyes were still pink from the morning. "It isn't my fault."
+"It's a very loyal goat," said Fitch. His eyes were still pink from the morning. "It isn't my fault."
 
-"It has followed you for two days," said Linnea. "You fed it half a bun and told it you'd never forget it. A promise made to a pig is still a promise."
+"It has followed you for two days," said Linnea. "You fed it half a bun and told it you'd never forget it. A promise made to a goat is still a promise."
 
 "I'd have said it to anyone."
 
-"You said it to a pig."
+"You said it to a goat."
 
 Sorrel was sitting on the parapet with her legs hanging over the Well, which turned my stomach and didn't trouble hers in the least. She kicked her heels against the stone. "It's a better soldier than you," she said. "It hasn't complained once."
 
-An old woman in a brown coat came up the lane with a basket on her arm. I had last seen her at the Rite, holding a mud goat. She didn't speak to us. She bent, scooped the pig into the basket as one scoops a loaf from an oven, and told it, "You're too fond of people. It'll be the death of you." The pig screamed all the way back through the gate. Fitch watched it go with one hand flat on his chest, like a man seeing off a ship.
+An old woman in a brown coat came up the lane with a basket on her arm. I had last seen her at the Rite, holding a mud goat. She didn't speak to us. She bent, scooped the goat into the basket as one scoops a loaf from an oven, and told it, "You're too fond of people. It'll be the death of you." The goat screamed all the way back through the gate. Fitch watched it go with one hand flat on his chest, like a man seeing off a ship.
 
-"We've lost a quarter of an hour to a pig, Mr. Pennywhistle," said Henrik Ferrow.
+"We've lost a quarter of an hour to a goat, Mr. Pennywhistle," said Henrik Ferrow.
 
 He stood a little apart in his clean grey coat, with his gloves on again and the small grey book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light isn't. Shall we?"
 
