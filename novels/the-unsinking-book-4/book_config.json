@@ -1,0 +1,13 @@
+{
+  "book_id": "the-unsinking-book-4",
+  "title": "The Speaker's Silence",
+  "series": "The Unsinking",
+  "book_number": 4,
+  "author": "Garrett Ridley",
+  "publisher": "Voxel Publications",
+  "trim": "6x9",
+  "copyright_year": 2026,
+  "chapters_dir": "chapters",
+  "stage": "manuscript_build",
+  "title_lines": ["The Speaker's", "Silence"]
+}

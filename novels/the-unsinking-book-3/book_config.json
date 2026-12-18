@@ -1,0 +1,13 @@
+{
+  "book_id": "the-unsinking-book-3",
+  "title": "The Thin Place",
+  "series": "The Unsinking",
+  "book_number": 3,
+  "author": "Garrett Ridley",
+  "publisher": "Voxel Publications",
+  "trim": "6x9",
+  "copyright_year": 2026,
+  "chapters_dir": "chapters",
+  "stage": "manuscript_build",
+  "title_lines": ["The Thin Place"]
+}
