@@ -1,6 +1,6 @@
 # Chapter 1: Third Time
 
-On the first day of spring I tried to lift a crate of salt pork that weighed more than I did, and I told everyone watching that it was part of my training.
+On the first day of spring I tried to lift a crate of salt beef that weighed more than I did, and I told everyone watching that it was part of my training.
 
 "Training for what?" my aunt asked. "Hernias?"
 
@@ -8,7 +8,7 @@ Cindra Thale didn't look up from the cart. She was roping down a stack of lamp o
 
 "Training for tomorrow," I said.
 
-"Tomorrow they put your hand on a rock and see what happens. Nobody asks you to carry pork."
+"Tomorrow they put your hand on a rock and see what happens. Nobody asks you to carry beef."
 
 "They might. It's my third time. They may want variety."
 
@@ -26,7 +26,7 @@ I should explain that, in case you grew up somewhere sensible. The Well is a hol
 
 Below the eighth Terrace there's the Floor. Nobody has seen it. When I was small I thought this was because it was shy.
 
-"Em. Pork."
+"Em. Beef."
 
 The cage bell clanged twice. That was the warning bell, and it meant the Terrace One cage would drop on the next stroke with or without whatever was supposed to be in it. Across the yard a man was hopping on one foot beside an upturned handbarrow, swearing at his ankle in the politest words I had ever heard used for the purpose. His partner stood next to him holding one end of a long bale of dyed wool. The other end of the bale lay on the stones.
 
@@ -112,7 +112,7 @@ A flock of starlings came over the roofs behind us then, hundreds of them, pouri
 
 It didn't slow down first. The front birds reached the edge and wheeled, hard, as though there were a pane of glass standing there, and the rest wheeled after them, and in a moment the flock was streaming back over the city the way it had come.
 
-Birds do that. Every child in Highmarch knows it. Nothing with wings of its own will cross the Well, not a gull, not a pigeon, not even the crows, who will go anywhere for half a sausage. My father's generation didn't wonder about it and neither did mine. I only noticed that day because I was sitting out past the edge, farther out than the birds would go, and for a moment I had the odd idea that they were all looking at me and thinking I was an idiot.
+Birds do that. Every child in Highmarch knows it. Nothing with wings of its own will cross the Well, not a gull, not a pigeon, not even the crows, who will go anywhere for half a crust. My father's generation didn't wonder about it and neither did mine. I only noticed that day because I was sitting out past the edge, farther out than the birds would go, and for a moment I had the odd idea that they were all looking at me and thinking I was an idiot.
 
 "Your dad used to sit here," Linnea said. She said it carefully. "Cindra told my mother."
 
