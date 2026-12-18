@@ -1,5 +1,7 @@
 # Handoff: The Unsinking, Book 4 (The Speaker's Silence)
 
+**Current state (2026-12-18 IST):** the final read of all four books is COMPLETE and the KDP interior PDF of this book is BUILT (run `python3 -I tools/build_manuscript.py` from this folder; the PDF goes to build/ and is not stored in the repo). The live board (novels/the-unsinking-series/PROOFREAD_STATUS.md) and FINAL_READ.md are newer than everything below; where this file lists a proofread, a read or a KDP front-matter task as open, it is out of date. What is left is human: cover, blurb and KDP metadata, the AI-disclosure wording, author page, trademark, handles, and Zia's open decisions.
+
 Read first: ../EDITORIAL_CHARTER.md, ../PACE_AND_VOICE_METHOD.md, ../the-unsinking-series/CANON_GUARD.md, ../the-unsinking-series/WRITER_RULES.md, then CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and LEDGER_PART2.md in this folder. Verify every claim here against the live files before trusting it (LIVE_STATE.md first). Re-verify against live data; do not trust this doc at face value.
 
 ## State (2026-12-14, verified live from a fresh clone after the all-books run)
