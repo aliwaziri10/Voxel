@@ -1,0 +1,16 @@
+{
+  "book_id": "the-unsinking-book-5",
+  "title": "The Open Shaft",
+  "series": "The Unsinking",
+  "book_number": 5,
+  "author": "Garrett Ridley",
+  "publisher": "Voxel Publications",
+  "trim": "6x9",
+  "copyright_year": 2026,
+  "chapters_dir": "chapters",
+  "stage": "planning",
+  "title_lines": [
+    "The Open",
+    "Shaft"
+  ]
+}
