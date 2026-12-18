@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a6d9e313` (2026-12-18 16:39 IST).
+Built from commit `65fa7d0b` (2026-12-18 16:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `65fa7d0b` 2026-12-18 16:42 IST: Books 2, 3, 4: tools/build_manuscript.py wrapper that runs the Book 1 builder against this book's config
+- `a5fc5de4` 2026-12-18 16:42 IST: KDP manuscript builder and book_config.json for Books 2, 3, 4 (same tool as Book 1); PDFs built and checked, not stored in repo
 - `a6d9e313` 2026-12-18 16:39 IST: FINAL_READ: Phase E sign-off, final read marked COMPLETE (2026-12-18); Phase D and scan results, loose ends closed, next steps listed
 - `5f09c8d4` 2026-12-18 16:38 IST: Book 4 proofread log: stamp ch.25 (28ac94d) and ch.29 (131e055, fdd7285); replace the stale "Still to read" section with the live stamp map
 - `a5b3140e` 2026-12-18 16:38 IST: CROSS_BOOK_FACTS: Phase D done (all SET rows now MATCHES or CLASH), Phase E scan results, the 33 uncontracted forms listed; B2 ch.37 sixth-stone row c
@@ -47,5 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
 - `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
 - `0ca6583f` 2026-12-17 18:46 IST: Board: TAKEOVER and CLAIM Book 2 ch.38 to 40 (Zia order: Book 2, continue); ch.28 to 37 shown DONE
-- `28ac94d8` 2026-12-17 18:41 IST: Proofread B4 ch25 (Phase D): "a hundred and forty children" now "people" (103 in the House are mixed ages; the forty children are extra)
-- `c7338d5a` 2026-12-17 18:30 IST: ZIA-APPROVED: board, claim Phase D (Book 2 to 4 SET rows in CROSS_BOOK_FACTS), grep only
