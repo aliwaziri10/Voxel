@@ -2,7 +2,7 @@
 
 I was awake, which was my first mistake, and so was Linnea, which was hers.
 
-The room was round, because everything in Clay town is round, and four beds curled out of its wall like the petals of a flower. Fitch lay in one of them on his back with his mouth open, snoring in long falling notes that went down the scale and came up again, like a bear who has found a barrel to snore in. The pig lay across his feet. It had followed him from the lane, up the steps and through the door of the guest house, and nobody had found the courage to tell it to leave. Sorrel's bed was a knot of blanket with one thin hand hanging out of it. Mine stood by the window, and beyond the window the Well was black, and under the black a vast shape moved slowly in and out, like the chest of a sleeper.
+The room was round, because everything in Clay town is round, and four beds curled out of its wall like the petals of a flower. Fitch lay in one of them on his back with his mouth open, snoring in long falling notes that went down the scale and came up again, like a bear who has found a barrel to snore in. The goat lay across his feet. It had followed him from the lane, up the steps and through the door of the guest house, and nobody had found the courage to tell it to leave. Sorrel's bed was a knot of blanket with one thin hand hanging out of it. Mine stood by the window, and beyond the window the Well was black, and under the black a vast shape moved slowly in and out, like the chest of a sleeper.
 
 Across the passage a door latch clicked, softly, the way a latch clicks when a person has held it for a full minute first.
 
@@ -84,7 +84,7 @@ I breathed in. "Yes."
 
 "I know."
 
-"No, listen. You're going to listen to me, because I've been up since before the pig and I have a speech." She turned on the rock to face me, and her pole slid off her arm and she caught it without looking. "If you do it, I'll never know. I'll take the Band, and it'll be warm in my hand, and I'll think, I did that. And I'll carry it for the rest of my life, that small clean warm thing, and every time I lift a stone I'll wonder whether it was mine. I'd sooner fall on my back in front of Ferrow. I'd fall with the whole Terrace watching before I'd win by a favor I can't see."
+"No, listen. You're going to listen to me, because I've been up since before the goat and I have a speech." She turned on the rock to face me, and her pole slid off her arm and she caught it without looking. "If you do it, I'll never know. I'll take the Band, and it'll be warm in my hand, and I'll think, I did that. And I'll carry it for the rest of my life, that small clean warm thing, and every time I lift a stone I'll wonder whether it was mine. I'd sooner fall on my back in front of Ferrow. I'd fall with the whole Terrace watching before I'd win by a favor I can't see."
 
 "I don't want you to fall."
 
@@ -110,7 +110,7 @@ She nodded slowly. Her eyes were wet again, and she let them be. "That," said Li
 
 "Thank you."
 
-She leaned her head on my shoulder. We sat there, two people on a ledge, with the Well breathing in and out below us and the warm Stone at our backs, and we didn't decide anything at all, and I've thought since that it was the best hour of the whole descent. She didn't say I'd be fine. I didn't say she would. There was a pig, somewhere behind us on the lane, giving one small woof in its sleep. The lamps of Clay town hung on the dark behind us, round and yellow, like a string of lanterns for a festival nobody had told us about.
+She leaned her head on my shoulder. We sat there, two people on a ledge, with the Well breathing in and out below us and the warm Stone at our backs, and we didn't decide anything at all, and I've thought since that it was the best hour of the whole descent. She didn't say I'd be fine. I didn't say she would. There was a goat, somewhere behind us on the lane, giving one small bleat in its sleep. The lamps of Clay town hung on the dark behind us, round and yellow, like a string of lanterns for a festival nobody had told us about.
 
 "You know," said Linnea, into my coat, "I've written down what I'm afraid of. I made a table. There are three columns. In the first I put the thing that could happen, and in the second I put the chance, and in the third I put what I will do." She sniffed. "I want you to know that the third column is the same for all of them."
 
