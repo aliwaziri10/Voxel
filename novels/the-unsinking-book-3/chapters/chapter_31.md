@@ -124,7 +124,7 @@ I leaned my forehead against the cold wall. Above, a long way up, I heard Dross'
 
 I don't know how long we waited. I know that Sorrel counted breaths and kept the number to herself, and that the wind didn't turn. I know that somewhere above me Fitch spoke in a low voice and Linnea answered, and that he spoke again, and she laughed once, a short, cracked laugh. I know that I stood with my face against the stone and the cold running out of my fingers a little at a time.
 
-"I've done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I've finished the strap. It's the ugliest thing I've ever made, and I once made a pig."
+"I've done it," said Fitch at last, and his voice came down the wall in scraps, hoarse and astonished. "I've finished the strap. It's the ugliest thing I've ever made, and I once made a goat."
 
 "It's sound," said Dross, after a moment, in a strangled voice. "It's exceedingly ugly, and it's sound."
 
