@@ -1,5 +1,7 @@
 # HANDOFF: The Unsinking, Book 2, The Winding House (folder the-unsinking-book-2)
 
+**Current state (2026-12-18 IST):** the final read of all four books is COMPLETE and the KDP interior PDF of this book is BUILT (run `python3 -I tools/build_manuscript.py` from this folder; the PDF goes to build/ and is not stored in the repo). The live board (novels/the-unsinking-series/PROOFREAD_STATUS.md) and FINAL_READ.md are newer than everything below; where this file lists a proofread, a read or a KDP front-matter task as open, it is out of date. What is left is human: cover, blurb and KDP metadata, the AI-disclosure wording, author page, trademark, handles, and Zia's open decisions.
+
 Repo: aliwaziri10/Voxel. Updated 2026-12-11 (IST evening), after the ledger merge. Read in this order: LIVE_STATE.md at the repo root FIRST (a script rebuilds it after every push; it is right about files and chapter counts, and about what other sessions have pushed since this file was written), then novels/EDITORIAL_CHARTER.md, the-unsinking-series/CANON_GUARD.md, WRITER_RULES.md (with the Rising Intensity rule), the Book 2 section of BOOK_ARCS.md, this book's CANON_LOCK.md, END_STATE.md in this folder (the real end-of-book state), the end-of-book summary in the-unsinking-book-1/HANDOFF.md, then this file, then the last rows of LEDGER.md. Never trust memory of what is on the repo: fetch it live.
 
 ## Where we are
