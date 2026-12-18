@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `65fa7d0b` (2026-12-18 16:42 IST).
+Built from commit `ef79e560` (2026-12-18 16:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `ef79e560` 2026-12-18 16:43 IST: FINAL_READ: KDP interior manuscripts built for Books 2, 3 and 4 (2026-12-18); builder wrappers and book_config.json pushed; where to go next updated
 - `65fa7d0b` 2026-12-18 16:42 IST: Books 2, 3, 4: tools/build_manuscript.py wrapper that runs the Book 1 builder against this book's config
 - `a5fc5de4` 2026-12-18 16:42 IST: KDP manuscript builder and book_config.json for Books 2, 3, 4 (same tool as Book 1); PDFs built and checked, not stored in repo
 - `a6d9e313` 2026-12-18 16:39 IST: FINAL_READ: Phase E sign-off, final read marked COMPLETE (2026-12-18); Phase D and scan results, loose ends closed, next steps listed
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
 - `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
 - `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
-- `0ca6583f` 2026-12-17 18:46 IST: Board: TAKEOVER and CLAIM Book 2 ch.38 to 40 (Zia order: Book 2, continue); ch.28 to 37 shown DONE
