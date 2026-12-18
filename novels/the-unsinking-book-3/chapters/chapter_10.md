@@ -70,7 +70,7 @@ Sorrel walked it with her hand on my sleeve, on the outer rail, in the open wind
 
 We had been in the road a quarter of an hour when the trouble found Fitch.
 
-It found him at a stall with a sack on it. A big man in a Loam Band, with arms like two sides of bacon, was taking wagers from the crowd and handing out onions to the ones who lost. The sack was a House weight sack, grey leather with a square stamp, and the game was to lift it off the board with one hand, walk it twelve paces, and set it down without a groan.
+It found him at a stall with a sack on it. A big man in a Loam Band, with arms like two sides of beef, was taking wagers from the crowd and handing out onions to the ones who lost. The sack was a House weight sack, grey leather with a square stamp, and the game was to lift it off the board with one hand, walk it twelve paces, and set it down without a groan.
 
 "A Clay Band," said the big man, spotting Fitch's wrist, and the road went quiet around us. "What's a Clay boy doing in the Loam fair? Come to show us how it is done?"
 
