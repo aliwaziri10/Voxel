@@ -5,10 +5,11 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 ## Read first (in this order)
 1. novels/EDITORIAL_CHARTER.md
 2. novels/the-unsinking-series/ARC_TWO_DECISIONS.md (it wins over older files, except the published text of Books 1 to 4)
-3. novels/the-unsinking-series/CANON_GUARD.md, CANON_LOCK.md, BOOK_ARCS.md (Book 5), CLUE_LEDGER.md, CALENDAR.md, WRITER_RULES.md, CROSS_BOOK_FACTS.md
-4. This folder: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md
-5. novels/the-unsinking-book-4/LEDGER_PART2.md and chapters/chapter_40.md (state at the end of Book 4)
-6. novels/BEAT_MAP_PROTOCOL.md, LIVE_STATE.md
+3. novels/the-unsinking-series/ARC_TWO_SPINE.md (what Book 5 must plant for Books 6 to 8; tick each plant in LEDGER.md)
+4. novels/the-unsinking-series/CANON_GUARD.md, CANON_LOCK.md, BOOK_ARCS.md (Book 5), CLUE_LEDGER.md, CALENDAR.md, WRITER_RULES.md, CROSS_BOOK_FACTS.md
+5. This folder: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md
+6. novels/the-unsinking-book-4/LEDGER_PART2.md and chapters/chapter_40.md (state at the end of Book 4)
+7. novels/BEAT_MAP_PROTOCOL.md, LIVE_STATE.md
 
 ## What was decided (see ARC_TWO_DECISIONS.md for the full text)
 - Arc One gate SET. Book 5 beat map approved as revised.
@@ -28,4 +29,5 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 ## Progress log (newest last)
 - 2026-12-19 00:30 IST: folder created, planning started.
 - 2026-12-19: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and book_config.json written and pushed (commit fc2c5765).
-- 2026-12-19: Zia's review. Gate set, open questions answered, intensity raised, Speaker's Gift resolved, ARC_TWO_DECISIONS.md added, series STATUS.md and CANON_LOCK.md updated.
+- 2026-12-19: Zia's review. Gate set, open questions answered, intensity raised, Speaker's Gift resolved, ARC_TWO_DECISIONS.md added, series STATUS.md and CANON_LOCK.md updated (commits 73de198a, 92db50d4).
+- 2026-12-19: ARC_TWO_SPINE.md added (what Book 5 must plant, what Books 6 to 8 must pay). Full beat maps for Books 6 to 8 are deliberately deferred until the previous book reaches chapter 20.
