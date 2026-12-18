@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `ef79e560` (2026-12-18 16:43 IST).
+Built from commit `aef78d84` (2026-12-18 16:50 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `aef78d84` 2026-12-18 16:50 IST: Book 4 book_config.json: curly apostrophe in the title (half-title, title page and running heads were printing a straight one)
 - `ef79e560` 2026-12-18 16:43 IST: FINAL_READ: KDP interior manuscripts built for Books 2, 3 and 4 (2026-12-18); builder wrappers and book_config.json pushed; where to go next updated
 - `65fa7d0b` 2026-12-18 16:42 IST: Books 2, 3, 4: tools/build_manuscript.py wrapper that runs the Book 1 builder against this book's config
 - `a5fc5de4` 2026-12-18 16:42 IST: KDP manuscript builder and book_config.json for Books 2, 3, 4 (same tool as Book 1); PDFs built and checked, not stored in repo
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `35b34e56` 2026-12-17 18:50 IST: Proofread B2 ch40: Vey is not "a clerk" (now "a man"); "the first name on it" for the Shale girl on the list; "as an empty pocket waits for a stone" (
 - `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
 - `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
-- `8911d982` 2026-12-17 18:47 IST: Proofread log B2: stamp ch.38 (read in full, no change)
