@@ -1,6 +1,6 @@
 # Chapter 14: The Set Time
 
-The pig sat on my boot at dawn, and I didn't move it, because it was the only thing in Clay town that was keeping me on the ground.
+The goat sat on my boot at dawn, and I didn't move it, because it was the only thing in Clay town that was keeping me on the ground.
 
 The whole town had come. I hadn't expected that. I had pictured a quiet ledge, a keeper, a Witness, a girl and a stone, and instead the lane to the Clay Stone was packed from wall to wall with people in soft brown coats, all of them speaking in low voices, as people speak at the edge of a deep well. Mothers held babies on their hips. Old men sat on stools they had brought from home. Children had climbed onto each other's shoulders, and a few of the children had brought their mud animals, which stood about among the boots in a row of small obedient ducks and one extremely grave goat. Nobody was shaping anything. Every hand in the crowd was still, and I understood that this was the greatest honor Clay town knew how to pay. They had stopped their hands.
 
@@ -22,7 +22,7 @@ I looked up. By day I could see what the dark had hidden from me the night befor
 
 She considered that for the length of one breath, and then, without a word, she took hold of the edge of my coat.
 
-The pig made a small comfortable noise on my foot.
+The goat made a small comfortable noise on my foot.
 
 At the head of the lane the crowd had left a square of bare rock, and in the middle of the square stood the Stone, grey-brown and warm and shining faintly in the first light, as if it had been rained on from inside. Odell Tarn stood on the left of it. He had put on a white shirt, and his hands were folded in front of him, and I saw with a start that he wasn't humming. I hadn't known till then how much I had come to rely on the hum.
 
@@ -128,7 +128,7 @@ Behind me Dross, in a voice like a clerk's, said "That's twice," and Brindle too
 
 "Second third," said Tarn, and his voice cracked.
 
-The flame went down. I could hear it now, the tiny hiss of wax, and under it, from somewhere far below the rock, the long slow breathing of the Well. I felt the pig lean harder against my boot. Linnea stood and held. The iron hung from her hand, and her left hand lay flat and white on the Stone, and her left foot, with nothing to brace against, took the weight of it all. I counted. Fourteen. Fifteen. Sixteen. I counted a minute of it, and another, and I knew, by the third, what I was watching.
+The flame went down. I could hear it now, the tiny hiss of wax, and under it, from somewhere far below the rock, the long slow breathing of the Well. I felt the goat lean harder against my boot. Linnea stood and held. The iron hung from her hand, and her left hand lay flat and white on the Stone, and her left foot, with nothing to brace against, took the weight of it all. I counted. Fourteen. Fifteen. Sixteen. I counted a minute of it, and another, and I knew, by the third, what I was watching.
 
 She was holding the whole of the Pressure on one leg that didn't trust it.
 
