@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `131e0556` (2026-12-18 16:37 IST).
+Built from commit `fdd7285e` (2026-12-18 16:37 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `fdd7285e` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): Dross's arm healed by autumn (ch.1, CANON_LOCK); "his broken arm" now "his mended arm"
 - `131e0556` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): the signed leaf was kept in the sixth pocket, which is sewn shut around the pale stone (B2 ch40, B3 ch1 and 8); now "fold
 - `676c43aa` 2026-12-18 16:33 IST: Board: TAKEOVER and CLAIM Phase D, Phase E and loose ends (stale 2026-12-17 14:20 IST claim, 26 hours old)
 - `ce6173d0` 2026-12-17 18:58 IST: Board: Book 2 ch.38 to 40 DONE and claim released (ch.40 stamped, b5964d3)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fa74c489` 2026-12-17 13:53 IST: Proofread log B2: stamp ch.37
 - `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
 - `9f5b9647` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.35 (fixed)
-- `2339d4f6` 2026-12-17 13:52 IST: Proofread B2 ch35: the lantern sighting was a week ago (day 64), not last night
