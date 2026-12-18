@@ -66,7 +66,7 @@ Nobody said anything. The cage hand with the bar picked up a ring and turned it.
 
 "That's the cuff that split," said a thin voice. It was the porter from the market, past forty, pushing to the front with his bare wrist held out ahead of him as if he feared a person might take it. "That's what I paid a week of plate pay for. That's what I wore to carry a stove."
 
-I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, grey stone cuffs that each stood for a Rite held at the Stone. A Loam hauler with a face like a boiled ham held his up to the light, and turned it over, and turned it back.
+I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, grey stone cuffs that each stood for a Rite held at the Stone. A Loam hauler with a face like a boiled beetroot held his up to the light, and turned it over, and turned it back.
 
 "Mine is real," he said. Nobody had asked. "I held the Stone."
 
