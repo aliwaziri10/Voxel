@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a1829f2a` (2026-12-18 17:12 IST).
+Built from commit `267f3961` (2026-12-18 17:22 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-17 12:31 IST | 2026-12-17 12:44 IST | ok |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-18 17:22 IST | 2026-12-17 12:44 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 16:37 IST | 2026-12-18 16:51 IST | ok |
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `267f3961` 2026-12-18 17:22 IST: Book 1 ch01: pork words replaced (salt pork to salt beef, pork to beef, half a sausage to half a crust); nothing else changed
 - `a1829f2a` 2026-12-18 17:12 IST: KDP builder: fix swapped left/right margins on body pages (template chosen one page late); recto pages now get the 0.75 in inside margin as designed; 
 - `de3b98db` 2026-12-18 16:51 IST: Book 4 HANDOFF: current-state note (final read complete, KDP interior built; board and FINAL_READ.md are newer)
 - `cf638466` 2026-12-18 16:50 IST: Book 3 HANDOFF: current-state note (final read complete, KDP interior built; board and FINAL_READ.md are newer)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a5b3140e` 2026-12-18 16:38 IST: CROSS_BOOK_FACTS: Phase D done (all SET rows now MATCHES or CLASH), Phase E scan results, the 33 uncontracted forms listed; B2 ch.37 sixth-stone row c
 - `fdd7285e` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): Dross's arm healed by autumn (ch.1, CANON_LOCK); "his broken arm" now "his mended arm"
 - `131e0556` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): the signed leaf was kept in the sixth pocket, which is sewn shut around the pale stone (B2 ch40, B3 ch1 and 8); now "fold
-- `676c43aa` 2026-12-18 16:33 IST: Board: TAKEOVER and CLAIM Phase D, Phase E and loose ends (stale 2026-12-17 14:20 IST claim, 26 hours old)
