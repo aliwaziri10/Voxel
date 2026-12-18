@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `d9e99ebd` (2026-12-19 00:56 IST).
+Built from commit `d96d8ab3` (2026-12-19 01:01 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 0 | 0 | never | 2026-12-19 00:56 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 1 | 1 | 2026-12-19 01:01 IST | 2026-12-19 00:56 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 00:50 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d96d8ab3` 2026-12-19 01:01 IST: ZIA-APPROVED: Book 5 chapter 1 (To My Face) drafted; LEDGER updated. Also ZIA-APPROVED, retroactively (Zia chat 2026-12-19, decide Books 5 to 8 on his
 - `d9e99ebd` 2026-12-19 00:56 IST: Arc Two spine: what Book 5 must plant and Books 6 to 8 must pay; Book 5 HANDOFF read order updated
 - `92db50d4` 2026-12-19 00:51 IST: Series CANON_LOCK: Speaker has no Gift, Deep Ache recovery rule, Sorrel 13 (Zia-approved by delegation); Book 5 CANON_LOCK: decisions 10 to 13, open q
 - `73de198a` 2026-12-19 00:50 IST: Arc Two: gate set, Book 5 plan approved by delegation, open questions answered, intensity raised (no chapter below 3), Speaker has no Gift (Book 4 ch4
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `30eeaaff` 2026-12-18 17:24 IST: Book 3 ch15: pig to goat (waddled to wandered)
 - `cefe069e` 2026-12-18 17:24 IST: Book 3 ch14: pig to goat
 - `d3c2681e` 2026-12-18 17:23 IST: Book 3 ch13: pig to goat (woof to bleat)
-- `7348fd89` 2026-12-18 17:23 IST: Book 3 ch12: the road-made pig is now a road-made goat kid (same role, same lines)
