@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a5b3140e` (2026-12-18 16:38 IST).
+Built from commit `5f09c8d4` (2026-12-18 16:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `5f09c8d4` 2026-12-18 16:38 IST: Book 4 proofread log: stamp ch.25 (28ac94d) and ch.29 (131e055, fdd7285); replace the stale "Still to read" section with the live stamp map
 - `a5b3140e` 2026-12-18 16:38 IST: CROSS_BOOK_FACTS: Phase D done (all SET rows now MATCHES or CLASH), Phase E scan results, the 33 uncontracted forms listed; B2 ch.37 sixth-stone row c
 - `fdd7285e` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): Dross's arm healed by autumn (ch.1, CANON_LOCK); "his broken arm" now "his mended arm"
 - `131e0556` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): the signed leaf was kept in the sixth pocket, which is sewn shut around the pale stone (B2 ch40, B3 ch1 and 8); now "fold
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `28ac94d8` 2026-12-17 18:41 IST: Proofread B4 ch25 (Phase D): "a hundred and forty children" now "people" (103 in the House are mixed ages; the forty children are extra)
 - `c7338d5a` 2026-12-17 18:30 IST: ZIA-APPROVED: board, claim Phase D (Book 2 to 4 SET rows in CROSS_BOOK_FACTS), grep only
 - `fa74c489` 2026-12-17 13:53 IST: Proofread log B2: stamp ch.37
-- `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
