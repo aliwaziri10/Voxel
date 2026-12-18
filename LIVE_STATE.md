@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `73de198a` (2026-12-19 00:50 IST).
+Built from commit `92db50d4` (2026-12-19 00:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `92db50d4` 2026-12-19 00:51 IST: Series CANON_LOCK: Speaker has no Gift, Deep Ache recovery rule, Sorrel 13 (Zia-approved by delegation); Book 5 CANON_LOCK: decisions 10 to 13, open q
 - `73de198a` 2026-12-19 00:50 IST: Arc Two: gate set, Book 5 plan approved by delegation, open questions answered, intensity raised (no chapter below 3), Speaker has no Gift (Book 4 ch4
 - `fc2c5765` 2026-12-19 00:43 IST: Book 5 (The Open Shaft): canon lock, working beat map (40 chapters), start ledger, book config. Working plan only, not approved, no chapters written
 - `27a7dc08` 2026-12-19 00:34 IST: Book 5 (The Open Shaft): start folder and live handoff, planning in progress, no chapters written
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d3c2681e` 2026-12-18 17:23 IST: Book 3 ch13: pig to goat (woof to bleat)
 - `7348fd89` 2026-12-18 17:23 IST: Book 3 ch12: the road-made pig is now a road-made goat kid (same role, same lines)
 - `df99fbe4` 2026-12-18 17:23 IST: Book 3 ch10: two sides of bacon to two sides of beef (simile only)
-- `cbe11bd4` 2026-12-18 17:23 IST: Book 3 ch05: lard to tallow (simile only)
