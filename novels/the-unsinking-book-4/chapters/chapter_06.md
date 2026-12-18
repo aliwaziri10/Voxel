@@ -98,7 +98,7 @@ At ninety-one the relief came: four Wardens at a trot from the Hall side, and in
 
 A sack dropped over my head from behind. It smelled of dust and oats, and Fitch's voice said in my ear, very low, "I'm netting you like a goose. Please don't take it personally."
 
-I stood in the dark inside the sack, with the rope round my ankle and a hand like a ham on each of my shoulders, and I heard the clerk sneeze, and I heard the paper rustle. I heard boots stop.
+I stood in the dark inside the sack, with the rope round my ankle and a hand like a spade on each of my shoulders, and I heard the clerk sneeze, and I heard the paper rustle. I heard boots stop.
 
 "That's her," said a young man's voice, quietly, as if he didn't wish to be the one to say it. "That's Cindra Thale. She's on the paper."
 
