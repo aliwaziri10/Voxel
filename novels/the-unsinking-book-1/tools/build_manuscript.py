@@ -180,7 +180,9 @@ def build(cfg, chapters, out_dir):
             self.starts, self.openers, self.blanks = {}, set(), set()
 
         def handle_pageBegin(self):
-            self._handle_nextPageTemplate("odd" if (self.page + 1) % 2 == 1 else "even")
+            # reportlab applies the template chosen here to the NEXT page (page 1 uses the first
+            # template, "odd"), so choose for page + 1: recto pages get the wide inside margin.
+            self._handle_nextPageTemplate("even" if (self.page + 1) % 2 == 1 else "odd")
             super().handle_pageBegin()
 
         def afterFlowable(self, fl):
