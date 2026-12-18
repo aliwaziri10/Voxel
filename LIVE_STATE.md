@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `aef78d84` (2026-12-18 16:50 IST).
+Built from commit `f91d55e2` (2026-12-18 16:50 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,12 +28,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-14 04:06 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 16:37 IST | 2026-12-14 05:38 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-18 16:33 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-18 16:50 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f91d55e2` 2026-12-18 16:50 IST: PROOFREAD_STATUS: release the Phase D/E claim as DONE; add KDP interior rows for Books 2 to 4 and the Phase F claim and checks line
 - `aef78d84` 2026-12-18 16:50 IST: Book 4 book_config.json: curly apostrophe in the title (half-title, title page and running heads were printing a straight one)
 - `ef79e560` 2026-12-18 16:43 IST: FINAL_READ: KDP interior manuscripts built for Books 2, 3 and 4 (2026-12-18); builder wrappers and book_config.json pushed; where to go next updated
 - `65fa7d0b` 2026-12-18 16:42 IST: Books 2, 3, 4: tools/build_manuscript.py wrapper that runs the Book 1 builder against this book's config
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b5964d30` 2026-12-17 18:57 IST: Proofread log B2: stamp ch.40 (read in full, fix verified live); Book 2 ch.1-40 all stamped
 - `35b34e56` 2026-12-17 18:50 IST: Proofread B2 ch40: Vey is not "a clerk" (now "a man"); "the first name on it" for the Shale girl on the list; "as an empty pocket waits for a stone" (
 - `f5b729d5` 2026-12-17 18:48 IST: Proofread log B2: stamp ch.39 (fixed, verified)
-- `c22c814b` 2026-12-17 18:48 IST: Proofread B2 ch39: the goose is set on the third sheet (the three sheets are pinned inkpot, penknife, goose, in that order)
