@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `267f3961` (2026-12-18 17:22 IST).
+Built from commit `0a39875f` (2026-12-18 17:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,9 +24,9 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-18 17:22 IST | 2026-12-17 12:44 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-18 17:23 IST | 2026-12-17 12:44 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-17 11:47 IST | 2026-12-18 16:50 IST | ok |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 16:50 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 16:37 IST | 2026-12-18 16:51 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-18 16:50 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -34,18 +34,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0a39875f` 2026-12-18 17:24 IST: Book 3 ch16: pig to goat (snout to muzzle, curly back to small back)
+- `30eeaaff` 2026-12-18 17:24 IST: Book 3 ch15: pig to goat (waddled to wandered)
+- `cefe069e` 2026-12-18 17:24 IST: Book 3 ch14: pig to goat
+- `d3c2681e` 2026-12-18 17:23 IST: Book 3 ch13: pig to goat (woof to bleat)
+- `7348fd89` 2026-12-18 17:23 IST: Book 3 ch12: the road-made pig is now a road-made goat kid (same role, same lines)
+- `df99fbe4` 2026-12-18 17:23 IST: Book 3 ch10: two sides of bacon to two sides of beef (simile only)
+- `cbe11bd4` 2026-12-18 17:23 IST: Book 3 ch05: lard to tallow (simile only)
+- `50f6d3a5` 2026-12-18 17:23 IST: Book 1 ch36: boiled ham to boiled beetroot (simile only)
+- `6c20c6c8` 2026-12-18 17:23 IST: Book 1 ch31: lard to tallow (simile only)
 - `267f3961` 2026-12-18 17:22 IST: Book 1 ch01: pork words replaced (salt pork to salt beef, pork to beef, half a sausage to half a crust); nothing else changed
 - `a1829f2a` 2026-12-18 17:12 IST: KDP builder: fix swapped left/right margins on body pages (template chosen one page late); recto pages now get the 0.75 in inside margin as designed; 
 - `de3b98db` 2026-12-18 16:51 IST: Book 4 HANDOFF: current-state note (final read complete, KDP interior built; board and FINAL_READ.md are newer)
 - `cf638466` 2026-12-18 16:50 IST: Book 3 HANDOFF: current-state note (final read complete, KDP interior built; board and FINAL_READ.md are newer)
 - `799eaeea` 2026-12-18 16:50 IST: Book 2 HANDOFF: current-state note (final read complete, KDP interior built; board and FINAL_READ.md are newer)
 - `f91d55e2` 2026-12-18 16:50 IST: PROOFREAD_STATUS: release the Phase D/E claim as DONE; add KDP interior rows for Books 2 to 4 and the Phase F claim and checks line
-- `aef78d84` 2026-12-18 16:50 IST: Book 4 book_config.json: curly apostrophe in the title (half-title, title page and running heads were printing a straight one)
-- `ef79e560` 2026-12-18 16:43 IST: FINAL_READ: KDP interior manuscripts built for Books 2, 3 and 4 (2026-12-18); builder wrappers and book_config.json pushed; where to go next updated
-- `65fa7d0b` 2026-12-18 16:42 IST: Books 2, 3, 4: tools/build_manuscript.py wrapper that runs the Book 1 builder against this book's config
-- `a5fc5de4` 2026-12-18 16:42 IST: KDP manuscript builder and book_config.json for Books 2, 3, 4 (same tool as Book 1); PDFs built and checked, not stored in repo
-- `a6d9e313` 2026-12-18 16:39 IST: FINAL_READ: Phase E sign-off, final read marked COMPLETE (2026-12-18); Phase D and scan results, loose ends closed, next steps listed
-- `5f09c8d4` 2026-12-18 16:38 IST: Book 4 proofread log: stamp ch.25 (28ac94d) and ch.29 (131e055, fdd7285); replace the stale "Still to read" section with the live stamp map
-- `a5b3140e` 2026-12-18 16:38 IST: CROSS_BOOK_FACTS: Phase D done (all SET rows now MATCHES or CLASH), Phase E scan results, the 33 uncontracted forms listed; B2 ch.37 sixth-stone row c
-- `fdd7285e` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): Dross's arm healed by autumn (ch.1, CANON_LOCK); "his broken arm" now "his mended arm"
-- `131e0556` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): the signed leaf was kept in the sixth pocket, which is sewn shut around the pale stone (B2 ch40, B3 ch1 and 8); now "fold
