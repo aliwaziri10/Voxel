@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `96cadfec` (2026-12-19 01:05 IST).
+Built from commit `f62886c6` (2026-12-19 01:22 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 2 | 2 | 2026-12-19 01:05 IST | 2026-12-19 00:56 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-5` | 3 | 3 | 2026-12-19 01:22 IST | 2026-12-19 00:56 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 00:50 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f62886c6` 2026-12-19 01:22 IST: Book 5 chapter 3 (The Page on the Lid) drafted, scanned, 2570 words
 - `96cadfec` 2026-12-19 01:05 IST: ZIA-APPROVED: Book 5 chapter 2 (A Very Interesting Gate) drafted; LEDGER updated and chapter 1 stamped
 - `d96d8ab3` 2026-12-19 01:01 IST: ZIA-APPROVED: Book 5 chapter 1 (To My Face) drafted; LEDGER updated. Also ZIA-APPROVED, retroactively (Zia chat 2026-12-19, decide Books 5 to 8 on his
 - `d9e99ebd` 2026-12-19 00:56 IST: Arc Two spine: what Book 5 must plant and Books 6 to 8 must pay; Book 5 HANDOFF read order updated
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `bc09b9f5` 2026-12-18 17:24 IST: Book 3 ch31: "I once made a pig" to "I once made a goat"
 - `0a39875f` 2026-12-18 17:24 IST: Book 3 ch16: pig to goat (snout to muzzle, curly back to small back)
 - `30eeaaff` 2026-12-18 17:24 IST: Book 3 ch15: pig to goat (waddled to wandered)
-- `cefe069e` 2026-12-18 17:24 IST: Book 3 ch14: pig to goat
