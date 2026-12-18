@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `fdd7285e` (2026-12-18 16:37 IST).
+Built from commit `a5b3140e` (2026-12-18 16:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -34,6 +34,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a5b3140e` 2026-12-18 16:38 IST: CROSS_BOOK_FACTS: Phase D done (all SET rows now MATCHES or CLASH), Phase E scan results, the 33 uncontracted forms listed; B2 ch.37 sixth-stone row c
 - `fdd7285e` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): Dross's arm healed by autumn (ch.1, CANON_LOCK); "his broken arm" now "his mended arm"
 - `131e0556` 2026-12-18 16:37 IST: Proofread B4 ch29 (Phase D): the signed leaf was kept in the sixth pocket, which is sewn shut around the pale stone (B2 ch40, B3 ch1 and 8); now "fold
 - `676c43aa` 2026-12-18 16:33 IST: Board: TAKEOVER and CLAIM Phase D, Phase E and loose ends (stale 2026-12-17 14:20 IST claim, 26 hours old)
@@ -48,4 +49,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c7338d5a` 2026-12-17 18:30 IST: ZIA-APPROVED: board, claim Phase D (Book 2 to 4 SET rows in CROSS_BOOK_FACTS), grep only
 - `fa74c489` 2026-12-17 13:53 IST: Proofread log B2: stamp ch.37
 - `f8a2cac6` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.36
-- `9f5b9647` 2026-12-17 13:52 IST: Proofread log B2: stamp ch.35 (fixed)
