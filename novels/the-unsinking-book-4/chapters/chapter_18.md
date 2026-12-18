@@ -106,7 +106,7 @@ Fitch got up first. He had lost a stocking and most of the back of his shirt. He
 
 "Where I come from that is an invitation."
 
-The girl with the plait came as far as the line where the gate would close, and stopped with her toes on it. She looked past Fitch and past the rows of people picking themselves up, and she found me, hanging by the chimney like a ham.
+The girl with the plait came as far as the line where the gate would close, and stopped with her toes on it. She looked past Fitch and past the rows of people picking themselves up, and she found me, hanging by the chimney like a lantern.
 
 "Is it here?" she said. "The fever?"
 
