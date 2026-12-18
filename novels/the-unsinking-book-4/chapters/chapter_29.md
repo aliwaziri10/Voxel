@@ -120,7 +120,7 @@ None of us moved.
 
 "Dross," I said. "Will you say that to somebody else?"
 
-He looked at me, and then down the path where Ferrow's hat was still to be seen, and his broken arm seemed to hurt him very much.
+He looked at me, and then down the path where Ferrow's hat was still to be seen, and his mended arm seemed to hurt him very much.
 
 "I've said it to myself," said Dross. "That was one. I'm not certain that I can get as far as two."
 
