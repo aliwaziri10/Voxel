@@ -100,7 +100,7 @@ Linnea's eyes came round to me.
 
 "I'll be cold to the throat and no use to anyone."
 
-"That's true," said Linnea. She waited. She's good at waiting; she can do it with a broken leg and a face the color of lard.
+"That's true," said Linnea. She waited. She's good at waiting; she can do it with a broken leg and a face the color of tallow.
 
 I opened my mouth to say that we would find another way, and that Anselm could hide behind the grille, and that I'd manage the sling myself with one hand while I lifted with the other. I had the whole speech ready. It was a speech in which nobody was hurt but me. I shut my mouth on it, because I had heard it before, and the last time it had ended with a slab.
 
