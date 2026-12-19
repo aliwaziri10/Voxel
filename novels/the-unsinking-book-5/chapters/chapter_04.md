@@ -26,7 +26,7 @@ Lowell stood. He put the House Book on the bar and opened it to a page so soft w
 
 The room made a low noise. It wasn't unfriendly.
 
-"I have read the page," said the Speaker.
+"I've read the page," said the Speaker.
 
 "Then you'll know it's older than your office, madam."
 
@@ -68,7 +68,7 @@ It wasn't hard. That was the horror of it. It came on as a wall of ice comes on 
 
 And the cold came up.
 
-I felt it start under my ribs, as it had in the yard, like a hand pushing on a door that wants to be opened. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Standing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, while the stone pressed my ribs, and I stood there in the slot and shook with it and did nothing at all.
+I felt it start under my ribs, as it had in the yard, like a hand pushing on a door that wants to be opened. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Sealing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, while the stone pressed my ribs, and I stood there in the slot and shook with it and did nothing at all.
 
 "Thale!"
 
@@ -114,7 +114,7 @@ The corridor outside was full of people being sensible at the tops of their voic
 
 "Dross, what do you want?"
 
-"I want to tell you a fact, and I'm not going to stop walking while I do it, because I am not here." He lowered his voice, though nobody was near. "On the fifth, in the evening, the Band cage went down. It is the cage for people who wear a Band. I was at the platform, because of the Order. The master didn't like the passenger. He had no Examiner's coat. He had no book. He had no escort. He wore a plain brown coat, and carried a bag."
+"I want to tell you a fact, and I'm not going to stop walking while I do it, because I am not here." He lowered his voice, though nobody was near. "On the fifth day of spring, in the evening, the Band cage went down. It is the cage for people who wear a Band. I was at the platform, because of the Order. The master didn't like the passenger. He had no Examiner's coat. He had no book. He had no escort. He wore a plain brown coat, and carried a bag."
 
 I said, "A bag?"
 
@@ -122,7 +122,7 @@ I said, "A bag?"
 
 "Ferrow's gone down," said Linnea.
 
-"I didn't say that, Miss Drummond. The cage goes to the landing of the First Terrace. Past that I have no information. I said that he took the Band cage on the fifth, not as the Examiner, with a bag. That is one."
+"I didn't say that, Miss Drummond. The cage goes to the landing of the First Terrace. Past that I have no information. I said that he took the Band cage on the fifth day of spring, not as the Examiner, with a bag. That is one."
 
 "One what?"
 
