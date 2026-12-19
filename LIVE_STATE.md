@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `741a23d6` (2026-12-19 07:45 IST).
+Built from commit `9a790ec9` (2026-12-19 07:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `9a790ec9` 2026-12-19 07:45 IST: Book 5 LEDGER: ch.5 stamp, new continuity facts (raid, slack, Deep Ache as taught, Spiller, Anselm numbers), ch.4 stamp owed
 - `741a23d6` 2026-12-19 07:45 IST: Book 5 ch.5 Soup and a Raid: canon-checked vs Books 1-4 and Book 5 canon lock; 6 continuity fixes (2849 words)
 - `b57017fe` 2026-12-19 07:30 IST: Book 5: fix ch3 simile (pig removed from series) and ch4 continuity (Lucan 'since the autumn'; Ferrow's autumn talk was on the bench by the trough)
 - `de4f2ea2` 2026-12-19 01:28 IST: Book 5 chapter 4 (The Hearing) drafted, scanned, 2858 words
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fc2c5765` 2026-12-19 00:43 IST: Book 5 (The Open Shaft): canon lock, working beat map (40 chapters), start ledger, book config. Working plan only, not approved, no chapters written
 - `27a7dc08` 2026-12-19 00:34 IST: Book 5 (The Open Shaft): start folder and live handoff, planning in progress, no chapters written
 - `c38e5120` 2026-12-18 22:46 IST: Revert B4 ch25 to the text before 28ac94d ("children" restored), on Zia's order; manuscripts are final
-- `3ffcd585` 2026-12-18 17:24 IST: Book 3 HANDOFF: ch12 beat note now says goat kid (pig removed from the book)
