@@ -112,6 +112,8 @@ The seventy fathoms were where Vey had said, in four sacks stenciled BEDDING, DA
 
 "I was keeping watch." She heaved a sack onto his shoulder. "Seventy fathoms, damp, by order. Mind you bring the sacks back."
 
+The second cord was against my ribs again, under my shirt. Fitch had cut it out of its bun that afternoon with the bread knife, and had not spoken of the crust since.
+
 The lantern line was as Linnea had timed it. Six Wardens, a lantern to every ten paces, one pass in eighty counts. We lay in the shadow of the carters' stable with the sacks between us and watched them go by along the lip road, and Linnea counted under her breath with her thumb on the cover of her ledger, where the Speaker's tally lay folded inside. She had touched it twice on the way. The fifth lantern passed. The man under it was broad and slow, and he wasn't Dross, and Linnea's lips stopped for the length of a breath and started again.
 
 "We have a Witness we haven't told," she said, very low. "I'd like that entered somewhere, before it embarrasses me."
