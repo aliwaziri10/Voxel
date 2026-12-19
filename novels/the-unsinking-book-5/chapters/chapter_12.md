@@ -10,13 +10,13 @@ Linnea read it through a knothole in the loft wall, with her cheek against the b
 
 "It isn't good. Nobody spells Pennywhistle right. I've heard it spelled with two Ls and I've heard it spelled as a joke." She shut her eyes. "They've copied it from a list. *Thale, Emrys. Drummond, Linnea. Pennywhistle, Fitch. Valcourt, Lucan. Sorrel, of the House.* Every name in the order Lowell wrote it. He wrote us out so carefully that he wrote us down."
 
-It took me a moment. Then I saw it. *It says nothing whatever about the roll.* It had been the best thing Lowell ever said to me, and the Office reads every roll. The five of us were to be taken up and held on the First Terrace until the first day of summer, for our own safety, by order of the Speaker. The notice gave our ages and our heights. It said that Master Thale was a youth of seventeen with no Band and a belt of river stones. It said that a Slate officer with twelve Wardens would come down on the noon cage to search every mill, stable and loft in Loam.
+It took me a moment. Then I saw it. The only list in Highmarch with the five of us on it in that order was Lowell's House Book, and the Office reads every roll. The five of us were to be taken up and held on the First Terrace until the first day of summer, for our own safety, by order of the Speaker. The notice gave our ages and our heights. It said that Master Thale was a youth of seventeen with no Band and a belt of river stones. It said that a Slate officer with twenty Wardens would come down on the noon cage to search every mill, stable and loft in Loam.
 
-"Noon," said Lucan. "It's a long time to have been right."
+"Noon," said Lucan. "That gives us the morning."
 
 We had spent the whole of the day before in that loft. A woman had let us in at a side door the morning we came, a miller's wife with her arms white to the shoulder, who said that she had been expecting five and had been told to have the loft aired. She didn't say by whom. She brought up bread and a bucket and a blanket for Sorrel and went back to her stones without a word, and the whole of the long afternoon we had lain in the warm dust under the roof while the mill ground away beneath us, and I slept the sleep of a man who has been dropped from a height.
 
-I had been light for a day and a half. Thinning doesn't fade evenly. It hangs on, and hangs on, and at the end it lets go like a hand, and I had dropped the height of a table once already that spring because of it. My belt had stopped knocking at my hip and begun, instead, to pull a little at my ribs, like a dog that has made up its mind to go in a certain direction. When it let go of me altogether, I should drop, and I didn't know when.
+I had been light since the Spiller. Thinning doesn't fade evenly. It hangs on, and hangs on, and at the end it lets go like a hand, and I had dropped the height of a table once already that spring because of it. My belt had stopped knocking at my hip and begun, instead, to pull a little at my ribs, like a dog that has made up its mind to go in a certain direction. When it let go of me altogether, I should drop, and I didn't know when.
 
 "It's coming down," said Sorrel.
 
@@ -50,7 +50,7 @@ I have never heard a boot sound like that boot. It was a Slate boot, a heavy one
 
 "They're thirteen," said Fitch.
 
-There wasn't time to plan it. There was only time to be where we were, and I will say for the five of us that nobody argued. Lucan went down a sack chute like a letter into a post box. Linnea took her pole and dropped behind the wooden case of the first stone, with her knee brace folded up under her. Sorrel went up the nearest beam like a squirrel and flattened herself along it with her hair full of meal. And Fitch, being too large for any hiding place invented by man, stood in the middle of the floor and looked around him with a growing and horrible light in his face, and walked to the great open bin by the hopper, and climbed into the flour.
+There wasn't time to plan it. There was only time to be where we were, and I will say for the five of us that nobody argued. Lucan went down a sack chute like a letter into a post box. Linnea dropped behind the wooden case of the first stone with her knee brace folded up under her, and left her pole leaning against the post, because a pole doesn't fold. Sorrel went up the nearest beam like a squirrel and flattened herself along it with her hair full of meal. And Fitch, being too large for any hiding place invented by man, stood in the middle of the floor and looked around him with a growing and horrible light in his face, and walked to the great open bin by the hopper, and climbed into the flour.
 
 "What are you doing?" I whispered.
 
@@ -62,7 +62,7 @@ Then I looked up, for somewhere to put myself, and the hoist was hanging above m
 
 "Sack," she said.
 
-I understood her. I got into a flour sack. It was a very good sack, big enough for me and a sack's worth of meal, and the mouth of it was rolled over my head in one movement by two floury hands. She hooked it. She hauled on the rope. And I went up through the dark in a bag, smelling of bread, past the second floor and the third, swinging gently, a hundred and ten pounds of boy and the whole of a sleepless night, until the hoist drew up at the beam under the roof and the sack stopped, and I hung there, and listened.
+I understood her. I got into a flour sack. It was a very good sack, big enough for me and a sack's worth of meal, and the mouth of it was rolled over my head in one movement by two floury hands. She hooked it. She hauled on the rope. And I went up through the dark in a bag, smelling of bread, past the second floor and the third, swinging gently, with the whole of a sleepless night in my bones, until the hoist drew up at the beam under the roof and the sack stopped, and I hung there, and listened.
 
 The Wardens came in. They came in quickly, boots and staves and the creak of a coat, and the officer's voice was a flat one, with no color in it at all.
 
@@ -78,7 +78,7 @@ Somebody laughed and stopped. Boots went up the stairs. The long clapping thunde
 
 "Whose is this?"
 
-It was the officer. He had come back to the foot of the stair, and there, propped against the post of the first stone, where she had dropped it in her haste, was a pole with an iron cap. A hauler's pole, cut to the height of a girl with a bad knee.
+It was the officer. He had come back to the foot of the stair, and there, propped against the post of the first stone, where she had left it in her haste, was a pole with an iron cap. A hauler's pole, cut to the height of a girl with a bad knee.
 
 "It's a pole," said the miller's wife.
 
@@ -90,7 +90,7 @@ It was the officer. He had come back to the foot of the stair, and there, proppe
 
 My whole body went cold. It was warm because Linnea had been holding it. She had held it so hard that her hands had warmed the iron. And behind the stone case a girl with a bad knee was kneeling in flour with no pole, and the whole of the officer's attention was in his fingers, and the sack I was hanging in gave, very gently, a quarter of an inch.
 
-I had been waiting for it for a day and a half. I had told myself it would be at the end of a long slow slide, and that I should know it was coming. I didn't. Thinning isn't a tide, at the last. It's a hand that opens. One moment there was a pull at my ribs, and the next there was no pull at all, and the whole of me, belt and stones and flour, fell the height of a mill.
+I had been waiting for it since the landing. I had told myself it would be at the end of a long slow slide, and that I should know it was coming. I didn't. Thinning isn't a tide, at the last. It's a hand that opens. One moment there was a pull at my ribs, and the next there was no pull at all, and the whole of me, belt and stones and flour, fell the height of a mill.
 
 The hook tore out of the neck of the sack with a long soft ripping noise like a sheet torn down the middle, and I went down the hoist well with the sack round me and a hundred pounds of meal falling beside me. It took longer than it should have, because the last of the Thinning still had me by the collar. Then the bin by the hopper came up under my back like a feather bed, and the world went white.
 
@@ -106,7 +106,7 @@ Nobody has ever run faster. Three of the Wardens went out through the front door
 
 We went. Lucan came out of his chute white from head to heel, with the green scarf round his neck in two sewn halves. Sorrel dropped from her beam on to Fitch's shoulders, and sat there. Linnea came out from behind the stone case without her pole, and took it out of the astonished hand of the officer, who had stopped coughing to watch five ghosts go out through his back door, and said in the tone of a person correcting a clerk, "It's mine. It's a hauler's. Thank you," and went.
 
-I came last. I was whiter than any of them. I had fallen the height of a mill in the dark and landed in bread, and I was alive, and it was the best I had felt in three days. I stood in the mill door and looked back at the shining cloud, and the miller's wife looked back at me.
+I came last. I was whiter than any of them. I had fallen the height of a mill in the dark and landed in bread, and I was alive, and it was the best I had felt in two days. I stood in the mill door and looked back at the shining cloud, and the miller's wife looked back at me.
 
 "What's your name, mistress?" I said.
 
@@ -120,7 +120,7 @@ I knew her at once. She had slept across four sacks in a loft on the Rim, two ni
 
 "We need them," said Linnea.
 
-"I know you need them. Keep them." She gathered the reins. The mule, who had seen a good many things in its life, put its ears back. "I've been up and down that ramp every day since the Order, and I'll tell you what the Gate does. It lets through whatever it's told to let through. This morning it was told five names."
+"I know you need them. Keep them." She gathered the reins. The mule, who had seen a good many things in its life, put its ears back. "I've been to the head of that ramp twice since yesterday noon, and I'll tell you what the Gate does. It lets through whatever it's told to let through. This morning it was told five names."
 
 "Then how do we..."
 
