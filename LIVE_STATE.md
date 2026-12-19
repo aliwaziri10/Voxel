@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `72461727` (2026-12-19 14:24 IST).
+Built from commit `63182a82` (2026-12-19 14:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `63182a82` 2026-12-19 14:24 IST: Book 5 LEDGER_PART4: chapter 13 facts and stamp (READ, SCANNED, FACTS)
 - `72461727` 2026-12-19 14:24 IST: Book 5 chapter 13 (The Lower Spur) drafted, scanned, 2,542 words
 - `d39bcf8c` 2026-12-19 14:18 IST: Book 5 LEDGER_PART3: chapters 11 and 12 facts and stamps (READ, SCANNED, FACTS); new file so earlier ledgers need not be resent
 - `38849dfe` 2026-12-19 14:17 IST: Book 5 chapter 12 (Flour): proofread and fact-check fixes (muddled roll line, Warden count, Thin duration, pole staging, hauler's ramp line)
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0b29e694` 2026-12-19 08:36 IST: Book 5 ch.9: second cord leaves the bun and is back in Emrys's shirt (continuity gap found in ledger pass)
 - `6ad10036` 2026-12-19 08:35 IST: Book 5 ch.9 (The Slack): proofread and canon-checked, 9 fixes (fathom rod, Lowell headmaster and Order wording, Cindra hands Fitch the coil, similes, 
 - `bc4d8cfd` 2026-12-19 08:20 IST: Book 5 ch.9: staging fixes (wall shadow, Sorrel's hand on the parapet)
-- `485248c2` 2026-12-19 08:19 IST: Book 5 chapter 9 (The Slack) drafted, scanned, 2414 words
