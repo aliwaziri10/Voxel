@@ -1,6 +1,6 @@
 # Handoff: The Unsinking, Book 5 (The Open Shaft)
 
-STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 3 ARE WRITTEN AND PUSHED. Next step: draft chapter 4 (The Hearing, March 6), after a 2 to 4 sub-beat plan.
+STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 5 ARE WRITTEN AND PUSHED. Chapter 4 (The Hearing) is in the repo but has NO ledger entry and has not been READ or stamped: do that first (read it in full, add its facts to LEDGER.md). Next chapter to draft: chapter 6 (The Hauler's Track, March 12), after a 2 to 4 sub-beat plan.
 
 ## Read first (in this order)
 1. novels/EDITORIAL_CHARTER.md
@@ -28,6 +28,13 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - No new character, place or rule that later books must obey without a repo-wide name audit and a DELEGATED line in the beat map.
 - Locked series files (CANON_GUARD.md) are not edited without Zia's approval in chat. The approved edit of 2026-12-19: the Speaker line in the series CANON_LOCK.md.
 - Style bans: see this folder's CANON_LOCK.md.
+- A chapter drafted in one session and pushed in another must be canon-checked against the live repo before it is pushed (chapter 5 was; six fixes, see its stamp in LEDGER.md).
+
+## Facts chapter 5 fixed that later chapters must keep
+- The Office holds a copy of Linnea's script (on the backs of the grocery bills, taken in chapter 3) and a clerk's drawing of the lid. They do not have the lid or the cords.
+- The slack: Sorrel says the breath goes slack for about an hour on the nineteenth, in the night. Chapters 7 to 9 must keep that date.
+- Anselm has taught the Deep Ache sums by chalk and "sing the numbers" (chapter 9 repeats it, chapter 29 uses it). He says he is seventy, the plate took half his Gift and the Bends are taking the rest. His nine-hours-on-the-Sixth rope story is on the page; do not contradict it.
+- Linnea has asked five of eleven Delvers of the Fourth or deeper on the Hall roll for a Witness and been refused or avoided by all. Chapter 8 resolves it (the Speaker's tally in Dross's name).
 
 ## Progress log (newest last)
 - 2026-12-19 00:30 IST: folder created, planning started.
@@ -35,4 +42,6 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - 2026-12-19: Zia's review. Gate set, open questions answered, intensity raised, Speaker's Gift resolved, ARC_TWO_DECISIONS.md added, series STATUS.md and CANON_LOCK.md updated (commits 73de198a, 92db50d4).
 - 2026-12-19: ARC_TWO_SPINE.md added (what Book 5 must plant, what Books 6 to 8 must pay). Full beat maps for Books 6 to 8 are deliberately deferred until the previous book reaches chapter 20.
 - 2026-12-19: chapters 1 and 2 written and pushed (d96d8ab3, 96cadfec).
-- 2026-12-19: chapter 3 (The Page on the Lid, 2,570 words) written, scanned and pushed (f62886c6). R2c begun. Delegated small details recorded in LEDGER.md: Cindra's ten household words and the ordinal tail, the scorched corner of the lid, the noon paper collection. Next: chapter 4.
+- 2026-12-19: chapter 3 (The Page on the Lid, 2,570 words) written, scanned and pushed (f62886c6). R2c begun. Delegated small details recorded in LEDGER.md: Cindra's ten household words and the ordinal tail, the scorched corner of the lid, the noon paper collection.
+- 2026-12-19: chapter 4 (The Hearing) found in the repo without a ledger entry; stamp owed.
+- 2026-12-19: chapter 5 (Soup and a Raid, 2,849 words) drafted in an earlier session that could not push; canon-checked against the live repo by a later session, six continuity fixes, pushed (741a23d6). LEDGER.md updated (9a790ec9). Next: read and stamp chapter 4, then chapter 6.
