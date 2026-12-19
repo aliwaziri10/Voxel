@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2e9a55ab` (2026-12-19 16:37 IST).
+Built from commit `aeec08a9` (2026-12-19 16:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 19 | 19 | 2026-12-19 16:37 IST | 2026-12-19 16:28 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 16:28 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 19 | 19 | 2026-12-19 16:37 IST | 2026-12-19 16:38 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 16:38 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `aeec08a9` 2026-12-19 16:38 IST: Restore Book 5 HANDOFF (de0140ff) and series STATUS (36084302); revert my overwrite
 - `2e9a55ab` 2026-12-19 16:37 IST: Restore Book 5 chapter 6 to the proofread, canon-checked version (09a1bd53); revert my overwrite
 - `d3bdbd75` 2026-12-19 16:37 IST: Restore Book 5 chapter 5 to the canon-checked version (741a23d6); revert my overwrite
 - `94be86e2` 2026-12-19 16:28 IST: Book 5: LEDGER, HANDOFF and series STATUS updated for chapters 4 to 6
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a9886bc2` 2026-12-19 16:01 IST: Book 5 chapter 15: The Stair, Mended
 - `de0140ff` 2026-12-19 15:20 IST: Book 5: LEDGER_PART5 (chapter 14 stamp) and HANDOFF update
 - `30944969` 2026-12-19 15:19 IST: Book 5 chapter 14: Apprentice
-- `920de821` 2026-12-19 14:25 IST: Book 5 HANDOFF: chapters 1 to 13 written, stamps and ledger parts listed, next is chapter 14 (Apprentice)
