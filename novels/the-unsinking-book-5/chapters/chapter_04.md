@@ -80,7 +80,7 @@ I got Lowell's coat in my other hand. I don't remember how. The two of us came o
 
 I lay on my back looking at the ceiling. The plaster had a crack in it, shaped like a river.
 
-"That," said Lucan, from somewhere near my knee, "is twice this winter."
+"That," said Lucan, from somewhere near my knee, "is twice since the autumn."
 
 "Thank you."
 
@@ -128,7 +128,7 @@ I said, "A bag?"
 
 "I haven't decided." He drew himself up to his whole narrow length and looked, for a moment, almost fierce. "I am going back to my post. Good morning."
 
-He went. We stood in the corridor looking at the place where he'd been. Ferrow had told me at the gate in the autumn, quite pleasantly, with his bare hands at his sides, that he'd be hunting me when I went down. I hadn't thought he'd meant he'd go ahead of me.
+He went. We stood in the corridor looking at the place where he'd been. Ferrow had told me on the bench by the trough in the autumn, quite pleasantly, with his bare hands on his knees, that he'd be hunting me when I went down. I hadn't thought he'd meant he'd go ahead of me.
 
 "He's not waiting at the top any more," said Lucan slowly. "He's gone ahead to wait at the bottom."
 

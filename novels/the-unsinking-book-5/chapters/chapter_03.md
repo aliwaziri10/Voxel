@@ -66,7 +66,7 @@ Everyone looked at her. She had opened one eye.
 
 "She made me learn ten words, and the way she marked the fifth loaf from five loaves, in case the carts didn't run and she had to send for me in a hurry. I never needed them. I forgot them by the next winter." She held out her hand. "Give me that pencil."
 
-Linnea gave it to her, and the back of a porridge notice. Cindra didn't look at what she was doing. She looked at the stove. Her hand went down the paper by itself. Two short strokes and a loop. A loop tucked under a long stroke, like a cat under a chair. A plain stroke with a little curled tail on it, like a pig's.
+Linnea gave it to her, and the back of a porridge notice. Cindra didn't look at what she was doing. She looked at the stove. Her hand went down the paper by itself. Two short strokes and a loop. A loop tucked under a long stroke, like a cat under a chair. A plain stroke with a little curled tail on it, like a curl of apple peel.
 
 "Wall," she said slowly. "Behind. And that's the fifth, with the tail. The tail means the fifth, not five. She liked a thing to be exact."
 
