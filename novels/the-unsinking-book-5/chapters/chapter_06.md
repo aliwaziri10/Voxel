@@ -56,7 +56,7 @@ It was two grey ropes and a ladder of planks. A third of the planks were gone. T
 
 "Three planks gone," said Sorrel, who can see a long way. "The rest are thinking about it."
 
-Linnea had her thumb on the last knot she'd counted, and she was looking at the bridge with her mouth moving. "Seventy-one knots to the bridge head," she said. "Twelve fathoms across, if I'm any judge. Cindra's line is ninety. We want a handline on each side, and a lashing at each end, and a solid post to tie to on the far side that we haven't seen." She scratched a figure in the dust with the iron cap of her pole and looked at it. "We're short. By half."
+Linnea had her thumb on the last knot she'd counted, and she was looking at the bridge with her mouth moving. "Seventy-one knots to the bridge head," she said. "Twelve fathoms across, if I'm any judge. Cindra's line is ninety. We want a handline on each side, and a lashing at each end, and a solid post to tie to on the far side that we haven't seen." She scratched a figure in the dust with the iron cap of her pole and looked at it. "We're short. By sixty fathoms."
 
 "What do we do?"
 
@@ -80,7 +80,7 @@ He had already dug a coil of line out of his coat, along with a bun and a lot of
 
 "Fitch."
 
-"I'm the heaviest thing on the Rim, Em. You're the lightest thing in the Well when you're being stupid. Between us we'll average." He said it quite lightly. Then he stopped, and looked at his hands. "I held a boy and three people on a chain of hands, and I didn't drop him. I'm not going to drop you for a washing line."
+"I'm the heaviest thing on the Rim, Em. You're the lightest thing in the Well when you're being stupid. Between us we'll average." He said it quite lightly. Then he stopped, and looked at his hands. "I've never yet dropped a thing I was told to hold, Em. I'm not going to start with you, over a washing line."
 
 I'd have liked to say that I didn't need holding. I didn't say it. He lay down on his stomach on the ledge with one boot wedged against a knob of rock, and Linnea knotted the washing line three times round the ankle.
 
@@ -130,7 +130,7 @@ I did stop. It didn't help. The boot hung under me at the end of the line and th
 
 I hadn't been counting. Nobody had. Round the bend of the lip road came the first light.
 
-It's not the cold that I remember, or the height, or the weight of the boot dragging at my belt. It's how plain it was. I had a face. I had a belt of pale stones in a lantern's yellow light, and a boot that wasn't mine hanging off it. The Speaker had said she'd written a great many things about what I was. She hadn't yet written that I hung out over the Well on a washing line, at the end of Fitch's leg, like a kite.
+It's not the cold that I remember, or the height, or the weight of the boot dragging at my belt. It's how plain it was. I had a face. I had a belt of river stones in a lantern's yellow light, and a boot that wasn't mine hanging off it. The Speaker had said she'd written a great many things about what I was. She hadn't yet written that I hung out over the Well on a washing line, at the end of Fitch's leg, like a kite.
 
 Six Wardens came along the road. They walked in a line, the lanterns swinging, boots on cobbles, and the first of them went past close enough to touch and never looked at me. He was looking at the supper he wasn't having. The second looked at the first. The third was talking, in the low voice of a man who had been talking for three nights, about the way his wife cut bread.
 
