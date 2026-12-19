@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `796e97a8` (2026-12-19 08:07 IST).
+Built from commit `8d2023e1` (2026-12-19 08:09 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `8d2023e1` 2026-12-19 08:09 IST: Book 5 LEDGER: chapter 7 facts and stamp (READ, SCANNED, FACTS); party at March 15
 - `796e97a8` 2026-12-19 08:07 IST: Book 5 chapter 7 (A Note From Below) drafted, scanned, 2348 words
 - `9ce6e130` 2026-12-19 08:03 IST: Book 5 LEDGER: chapters 4 and 6 read, scanned, canon-checked and stamped; facts for both added; party now mid-Float on the Spiller
 - `09a1bd53` 2026-12-19 08:03 IST: Book 5 ch.6 proofread and canon-checked: river stones, rope short by sixty fathoms, Fitch line made safe
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ba76876d` 2026-12-19 01:22 IST: Book 5: LEDGER and HANDOFF updated for chapter 3; chapters 1 to 3 stamped
 - `f62886c6` 2026-12-19 01:22 IST: Book 5 chapter 3 (The Page on the Lid) drafted, scanned, 2570 words
 - `96cadfec` 2026-12-19 01:05 IST: ZIA-APPROVED: Book 5 chapter 2 (A Very Interesting Gate) drafted; LEDGER updated and chapter 1 stamped
-- `d96d8ab3` 2026-12-19 01:01 IST: ZIA-APPROVED: Book 5 chapter 1 (To My Face) drafted; LEDGER updated. Also ZIA-APPROVED, retroactively (Zia chat 2026-12-19, decide Books 5 to 8 on his
