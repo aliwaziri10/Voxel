@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `bc4d8cfd` (2026-12-19 08:20 IST).
+Built from commit `6ad10036` (2026-12-19 08:35 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 9 | 9 | 2026-12-19 08:20 IST | 2026-12-19 07:46 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-5` | 9 | 9 | 2026-12-19 08:35 IST | 2026-12-19 07:46 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 01:26 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6ad10036` 2026-12-19 08:35 IST: Book 5 ch.9 (The Slack): proofread and canon-checked, 9 fixes (fathom rod, Lowell headmaster and Order wording, Cindra hands Fitch the coil, similes, 
 - `bc4d8cfd` 2026-12-19 08:20 IST: Book 5 ch.9: staging fixes (wall shadow, Sorrel's hand on the parapet)
 - `485248c2` 2026-12-19 08:19 IST: Book 5 chapter 9 (The Slack) drafted, scanned, 2414 words
 - `4ee155de` 2026-12-19 08:11 IST: Book 5 LEDGER: chapter 8 facts and stamp (READ, SCANNED, FACTS); P3 second placement done
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9a790ec9` 2026-12-19 07:45 IST: Book 5 LEDGER: ch.5 stamp, new continuity facts (raid, slack, Deep Ache as taught, Spiller, Anselm numbers), ch.4 stamp owed
 - `741a23d6` 2026-12-19 07:45 IST: Book 5 ch.5 Soup and a Raid: canon-checked vs Books 1-4 and Book 5 canon lock; 6 continuity fixes (2849 words)
 - `b57017fe` 2026-12-19 07:30 IST: Book 5: fix ch3 simile (pig removed from series) and ch4 continuity (Lucan 'since the autumn'; Ferrow's autumn talk was on the bench by the trough)
-- `de4f2ea2` 2026-12-19 01:28 IST: Book 5 chapter 4 (The Hearing) drafted, scanned, 2858 words
