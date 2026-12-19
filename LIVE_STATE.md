@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e2df0134` (2026-12-19 14:07 IST).
+Built from commit `7f960953` (2026-12-19 14:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `7f960953` 2026-12-19 14:08 IST: Book 5 LEDGER_PART2: chapter 10 facts and stamp (READ, SCANNED, FACTS); new file so LEDGER.md need not be resent
 - `e2df0134` 2026-12-19 14:07 IST: Book 5 chapter 10 (The Spiller) drafted, scanned, 2,682 words
 - `d54756f4` 2026-12-19 08:38 IST: Book 5 HANDOFF: correct the verification time (IST)
 - `39c7b4b1` 2026-12-19 08:38 IST: Book 5 LEDGER: correct the chapter 9 stamp time (IST)
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8d2023e1` 2026-12-19 08:09 IST: Book 5 LEDGER: chapter 7 facts and stamp (READ, SCANNED, FACTS); party at March 15
 - `796e97a8` 2026-12-19 08:07 IST: Book 5 chapter 7 (A Note From Below) drafted, scanned, 2348 words
 - `9ce6e130` 2026-12-19 08:03 IST: Book 5 LEDGER: chapters 4 and 6 read, scanned, canon-checked and stamped; facts for both added; party now mid-Float on the Spiller
-- `09a1bd53` 2026-12-19 08:03 IST: Book 5 ch.6 proofread and canon-checked: river stones, rope short by sixty fathoms, Fitch line made safe
