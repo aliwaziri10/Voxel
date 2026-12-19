@@ -6,7 +6,7 @@ The Warden measured the washing line twice, and both times it came out a finger 
 
 "Hemp doesn't shrink a finger."
 
-"Wet hemp does. It's been a bad spring for wet." Vey stood in the middle of the yard with his ten inky fingers folded on his waistcoat. Around him, laid out in rows on the cobbles, lay every piece of line, cord, string and wire over a fathom that the Winding House had ever owned. There was a great deal of it. Every length stopped a finger short of the Warden's brass rod.
+"Wet hemp does. It's been a bad spring for wet." Vey stood in the middle of the yard with his ten inky fingers folded on his waistcoat. Around him, laid out in rows on the cobbles, lay every piece of line, cord, string and wire over a fathom that the Winding House had ever owned. There was a great deal of it. Every length stopped a finger short of the Warden's brass rod, which was a fathom to the hair.
 
 It was noon on the nineteenth day of spring, and I was holding a broom.
 
@@ -48,17 +48,17 @@ Vey bent over the washing line when the gate had shut and took a coil of tarred 
 
 "The rope went yesterday," he said, not looking up. "Seventy fathoms of bedding, ruined by the damp, on the hay cart to the carters' loft, with a hauler asleep on top. I entered it myself." He bit off the twine. "I've never lost so much bedding in my life. I shall write to the damp."
 
-Lowell sent for us one at a time in the afternoon, which was unlike him, and received each of us in the hall where the House Book lies on its stand. It was open. Down the right-hand side of every page ran a narrow column headed OUT, and I'd always taken it for the column for the dead.
+Lowell sent for us together in the afternoon, which was unlike him, and received us in the hall where the House Book lies on its stand. It was open. Down the right-hand side of every page ran a narrow column headed OUT, and I'd always taken it for the column for the dead.
 
-"It's for whoever leaves the roll," said Lowell. He had his pen. "It doesn't say where they went and it doesn't say why. A date, a name, and the master's hand. I've always thought that was the best thing about it." He dipped the nib. "The Order forbids you the Well, Master Thale. It says nothing whatever about the roll."
+"It's for whoever leaves the roll," said Lowell. He had his pen. "It doesn't say where they went and it doesn't say why. A date, a name, and the headmaster's hand. I've always thought that was the best thing about it." He dipped the nib. "The Order forbids you the Well below the First, Master Thale. It says nothing whatever about the roll."
 
-He wrote us in the same level hand that he writes everything, saying each name as he put it down. *Out. Thale, Emrys. Drummond, Linnea. Pennywhistle, Fitch. Valcourt, Lucan. Sorrel, of the House. The nineteenth day of spring. By leave of the master.* Then he blotted it and, with a small hard stroke, underlined it.
+He wrote us in the same level hand that he writes everything, saying each name as he put it down. *Out. Thale, Emrys. Drummond, Linnea. Pennywhistle, Fitch. Valcourt, Lucan. Sorrel, of the House. The nineteenth day of spring. By leave of the headmaster.* Then he blotted it and, with a small hard stroke, underlined it.
 
 "I've never underlined anything in this Book," he said.
 
 I looked at my name with the line under it. For three springs I had tried to get it onto a list that mattered, in somebody else's hand, and on the second day of this one my name had been struck off the Rite list. It hadn't occurred to me that a man could write me out of a book on purpose, with a stroke under it, and that it would feel like being let into a room.
 
-Linnea had come in behind me. She took a folded sheet from inside her ledger, her fair copy of the House's last column, and held it out. Lowell opened the binding behind page eleven with a thumb and slid the sheet in so neatly that the Book didn't seem to notice.
+Linnea stepped up beside me. She took a folded sheet from inside her ledger, her fair copy of the House's last column, and held it out. Lowell opened the binding behind page eleven with a thumb and slid the sheet in so neatly that the Book didn't seem to notice.
 
 "Nobody looks there," said Linnea.
 
@@ -78,7 +78,7 @@ We stood. Sorrel put her hands in her armpits and watched him with her whole fac
 
 Then he sang eight numbers. I won't write the tune down. It went up like a stair and came down like a man who had counted the stairs, flat and plain, and by the sixth number I found my shoulders had come down from round my ears. By the eighth his voice was going.
 
-He stopped and put a bandaged hand to his throat. For a long moment nothing came out of him but breath. Then the voice came back in pieces, like a man picking up dropped coins, and the cough that he had held back for the whole length of the song took him all at once, doubled over the broom, until Sorrel took the broom out of his hands.
+He stopped and put a bandaged hand to his throat. For a long moment nothing came out of him but breath. Then the voice came back in pieces, each one fetched from a long way off, and the cough that he had held back for the whole length of the song took him all at once, doubled over the broom, until Sorrel took the broom out of his hands.
 
 "That was eight," he said, when he could. "I did nine hours, once." His eyes found mine over his sleeve. "You remember both halves."
 
@@ -94,7 +94,7 @@ He stopped and put a bandaged hand to his throat. For a long moment nothing came
 
 Cindra saw us off at the coal-house door, because a hauler doesn't say goodbye at the gate. It's bad for the axle.
 
-She didn't hug anyone. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into, and gave Fitch a long look and told him he'd want the buns in the first hour. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
+She didn't hug anyone. She hung the grey coil of her own line over Fitch's head and settled it across his chest, as she would have settled a collar on a carthorse, and gave him a long look and told him he'd want the buns in the first hour. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
 
 "Mind the road," said Cindra, to me.
 
@@ -136,7 +136,7 @@ Brindle looked at the Well. He turned the apple in his hand. He took a bite of i
 
 He didn't look round.
 
-I was the fourth through, with the last sack on my back and the wet of the mortar in the soles of my boots, and I felt the lantern's heat go by my cheek and kept my eyes on the iron ring. Behind me Linnea knelt at it and tied the end of the line with four knots, her tongue between her teeth and her pole across her knees, two paces from Brindle's hip. She tested the last knot. She stood. And then the Well breathed in.
+I was the fourth through, with the last sack on my back and the wet of the mortar in the soles of my boots, and I felt the lantern's heat go by my cheek and kept my eyes on the iron ring. Behind me Linnea knelt at it and tied the end of the line with four knots, her tongue between her teeth and her pole across her knees, within reach of Brindle's hip. She tested the last knot. She stood. And then the Well breathed in.
 
 I'd felt it breathe in every night since the second day of spring. It's a long, slow pull on the air along the wall that you stop noticing after a week, the way you stop hearing a mill. That night it pulled longer than I'd ever felt it, and kept pulling, and at the top of the pull it stopped. The flags along the lantern line hung one by one as if somebody was walking down the road folding them. The lanterns stopped swaying. A moth that had been going round Brindle's light sat down on the glass as though it had been told to.
 
