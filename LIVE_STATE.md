@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `aeec08a9` (2026-12-19 16:38 IST).
+Built from commit `5f021026` (2026-12-19 16:40 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `5f021026` 2026-12-19 16:40 IST: Restore Book 5 LEDGER.md to the pre-overwrite version (39c7b4b1); revert my overwrite
 - `aeec08a9` 2026-12-19 16:38 IST: Restore Book 5 HANDOFF (de0140ff) and series STATUS (36084302); revert my overwrite
 - `2e9a55ab` 2026-12-19 16:37 IST: Restore Book 5 chapter 6 to the proofread, canon-checked version (09a1bd53); revert my overwrite
 - `d3bdbd75` 2026-12-19 16:37 IST: Restore Book 5 chapter 5 to the canon-checked version (741a23d6); revert my overwrite
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d0e05d02` 2026-12-19 16:01 IST: Book 5: LEDGER_PART6 (chapter 15 stamp and facts)
 - `a9886bc2` 2026-12-19 16:01 IST: Book 5 chapter 15: The Stair, Mended
 - `de0140ff` 2026-12-19 15:20 IST: Book 5: LEDGER_PART5 (chapter 14 stamp) and HANDOFF update
-- `30944969` 2026-12-19 15:19 IST: Book 5 chapter 14: Apprentice
