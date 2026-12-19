@@ -128,7 +128,7 @@ The masons had been at it since first light. Where the door-wide gap had been in
 
 The line went by. We counted eighty and the lanterns came back, and went by again, and in the next eighty Fitch got to his feet with a sack on each shoulder and the whole of Cindra's ninety fathoms across his chest, and I took his sleeve and told him that he looked like a hay cart in a hurry, and he said that he felt like one.
 
-We went in the gap between lanterns, one at a time, with the new wall between us and the road. Lucan first, a sack on his back and his scarf pulled up. Then Sorrel, who didn't touch the wall at all. Then Fitch, sideways, sacks and rope and all, with a long soft noise from his boots in the mortar. Brindle's boot was an arm's length from the ring, and Fitch went past it so close that the rope across his chest brushed the apple.
+We went in the gap between lanterns, one at a time, keeping low in the shadow of the new wall. Lucan first, a sack on his back and his scarf pulled up. Then Sorrel, who didn't touch the wall at all. Then Fitch, sideways, sacks and rope and all, with a long soft noise from his boots in the mortar. Brindle's boot was an arm's length from the ring, and Fitch went past it so close that the rope across his chest brushed the apple.
 
 Brindle looked at the Well. He turned the apple in his hand. He took a bite of it, chewed, and said, to nobody and to the hole, in the voice of a man giving his considered opinion of the weather:
 
@@ -140,7 +140,7 @@ I was the fourth through, with the last sack on my back and the wet of the morta
 
 I'd felt it breathe in every night since the second day of spring. It's a long, slow pull on the air along the wall that you stop noticing after a week, the way you stop hearing a mill. That night it pulled longer than I'd ever felt it, and kept pulling, and at the top of the pull it stopped. The flags along the lantern line hung one by one as if somebody was walking down the road folding them. The lanterns stopped swaying. A moth that had been going round Brindle's light sat down on the glass as though it had been told to.
 
-Sorrel had her hand flat on the cold lip of the trough, and her head up.
+Sorrel had her hand flat on the old stone of the parapet, and her head up.
 
 "It's slack," she said.
 
