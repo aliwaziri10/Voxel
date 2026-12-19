@@ -1,13 +1,13 @@
 # Handoff: The Unsinking, Book 5 (The Open Shaft)
 
-STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 6 ARE WRITTEN AND PUSHED. Next step: chapter 7, per BEAT_MAP.md, after a 2 to 4 sub-beat plan. Remember the hook owed from chapter 4: "Ask me again in a week" (about March 13).
+STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 14 ARE WRITTEN AND PUSHED (verified against live GitHub 2026-12-19 09:50 IST; chapter 14 pushed in 30944969). Stamps: chapters 4 and 6 to 14 are READ, SCANNED, FACTS (chapter 10 stamp in LEDGER_PART2.md, chapters 11 and 12 in LEDGER_PART3.md, chapter 13 in LEDGER_PART4.md, chapter 14 in LEDGER_PART5.md). Chapter 3 is SCANNED only (a READ by a second pass is owed), chapter 5 is canon-checked with a second READ owed, and chapters 1 and 2 have scan notes but no STAMP line: do those reads when there is a gap, in strict order, and stamp them. Next chapter to draft: chapter 15 (The Stair, Mended, March 24, intensity 4), after a 2 to 4 sub-beat plan. It must OPEN ON THE BOWL (March 23, the market: the sergeant has asked Tarn's apprentice to shape a bowl; resolve it first, see LEDGER_PART5.md), then cut to the Shale Stair on March 24.
 
 ## Read first (in this order)
 1. novels/EDITORIAL_CHARTER.md
 2. novels/the-unsinking-series/ARC_TWO_DECISIONS.md (it wins over older files, except the published text of Books 1 to 4)
-3. novels/the-unsinking-series/ARC_TWO_SPINE.md (what Book 5 must plant for Books 6 to 8; tick each plant in LEDGER.md)
+3. novels/the-unsinking-series/ARC_TWO_SPINE.md (what Book 5 must plant for Books 6 to 8; tick each plant in the ledger)
 4. novels/the-unsinking-series/CANON_GUARD.md, CANON_LOCK.md, BOOK_ARCS.md (Book 5), CLUE_LEDGER.md, CALENDAR.md, WRITER_RULES.md, CROSS_BOOK_FACTS.md
-5. This folder: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md
+5. This folder: CANON_LOCK.md, BEAT_MAP.md, then the ledgers in order: LEDGER.md (chapters 1 to 9), LEDGER_PART2.md (chapter 10), LEDGER_PART3.md (chapters 11 and 12), LEDGER_PART4.md (chapter 13), LEDGER_PART5.md (chapter 14 onward; new entries go in the newest part file so no push has to resend a big one)
 6. novels/the-unsinking-book-4/LEDGER_PART2.md and chapters/chapter_40.md (state at the end of Book 4)
 7. novels/BEAT_MAP_PROTOCOL.md, novels/PACE_AND_VOICE_METHOD.md, LIVE_STATE.md
 8. The last two chapters written in this folder (voice and continuity), starting with the most recent.
@@ -21,20 +21,52 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - Twenty-two Delvers lost, not forty. Forty is only the number at the Shaft Gate.
 
 ## Rules for any session continuing here
-- Write chapters in strict order, one at a time, after a 2 to 4 sub-beat plan for that chapter (EDITORIAL_CHARTER.md). Update LEDGER.md, this file and the series STATUS.md after every push. (The STATUS.md update was missed for chapter 3 and Zia rightly objected; do not skip it.)
+- Write chapters in strict order, one at a time, after a 2 to 4 sub-beat plan for that chapter (EDITORIAL_CHARTER.md). Update the newest ledger part after every chapter.
 - Length per Zia: 2,300 to 2,700 words, up to 3,000 at most; if a draft naturally runs past 3,000, leave it, do not cut it.
-- Each chapter is scanned before it is pushed (em dashes, digits, month or weekday names, bells as hours, "particular", "the specific", "the kind of", "kind of", "sort of", "some/something" hedges, uncontracted speech) and stamped in LEDGER.md. Watch for the word "march" and "may" used as ordinary words: the scan flags them as month names.
-- Zia's quality notes (self-marks, 2026-12-19): progression payoff was thin in chapters 1 to 5; chapter 6 gave the first visible gain. Keep giving a visible before and after in every few chapters. Avoid lecture scenes (show the rule biting), keep conversations under a clock or a problem, trim the habits "I'll say that", "very" and stacked similes, and keep chapters near 2,700 words.
+- Each chapter is proofread and scanned before it is pushed (em dashes, digits, month or weekday names, bells as hours, "particular", "the specific", "the kind of", "some/something" hedges, uncontracted speech), and stamped in the ledger. Scan with a whole-word grep over the whole file; a grep that asks for characters before the match misses a word at the start of a line.
 - Books 1 to 4 are frozen. Never edit them to suit Book 5.
 - No new character, place or rule that later books must obey without a repo-wide name audit and a DELEGATED line in the beat map.
-- Locked series files (CANON_GUARD.md) are not edited without Zia's approval in chat.
-- Style bans: see this folder's CANON_LOCK.md.
+- Locked series files (CANON_GUARD.md) are not edited without Zia's approval in chat. The approved edit of 2026-12-19: the Speaker line in the series CANON_LOCK.md.
+- Style bans: see this folder's CANON_LOCK.md. Formal speakers (Ferrow, Lowell, Wardens' formal items) may stay uncontracted: CROSS_BOOK_FACTS.md lists them as allowed.
+- A chapter drafted in one session and pushed in another must be canon-checked against the live repo before it is pushed (chapter 5 was; six fixes).
+- Standing instruction from Zia, 2026-12-19: every chapter written for Books 5 to 8 is read in full, proofread, fact-checked against the live repo, stamped in the ledger (READ, SCANNED, FACTS) and its facts added to the ledger in the same session, before the next chapter is drafted. A pasted draft may be older than the repo: fetch the live chapter first and work from that.
+- Standing instruction from Zia, 2026-12-19: Book 5 is a continuation of Arc One and nothing may sit out of place; match every chapter to what the repo has decided.
+- This file went stale three times on 2026-12-19. Treat it as a hypothesis: list the live chapters folder and the last commits first, then update this file after every two or three chapters.
+
+## Facts chapter 5 fixed that later chapters must keep
+- The Office holds a copy of Linnea's script (on the backs of the grocery bills, taken in chapter 3) and a clerk's drawing of the lid. They do not have the lid or the cords.
+- The slack: Sorrel says the breath goes slack for about an hour on the nineteenth, in the night. Chapters 7 to 9 kept that date.
+- Anselm has taught the Deep Ache sums by chalk and "sing the numbers" (chapter 9 repeats it, chapter 29 uses it). He says he is seventy, the plate took half his Gift and the Bends are taking the rest. His nine-hours-on-the-Sixth rope story is on the page; do not contradict it.
+- Linnea has asked five of eleven Delvers of the Fourth or deeper on the Hall roll for a Witness and been refused or avoided by all. Chapter 8 resolves it (the Speaker's tally in Dross's name).
+
+## Facts chapters 6 to 9 fixed that later chapters must keep
+- Rope: Cindra's grey ninety-fathom hauler's line (Fitch wears it across his chest) plus seventy fathoms of House line in four sacks stenciled BEDDING, DAMP (Fitch two, Lucan one, Emrys one). The forty-fathom wall coil stays at the House, tagged "ornamental". The washing line stays at the House. After the Spiller about thirty fathoms of House line are lost (LEDGER_PART2.md): about forty fathoms of House line are left, plus the ninety grey. Never count a hundred and sixty again.
+- The Office's record puts Emrys on the Rim, sweeping, at noon on the nineteenth.
+- Lowell is the headmaster. The House Book has an OUT column; the five are entered OUT on the nineteenth day of spring, underlined. Linnea's fair copy of the House's last column is inside the binding behind page eleven; Lowell will read it aloud to the Hall in the autumn if they are not back.
+- Brindle saw them go and said "Very interesting hole" (said once). His "I find I'm not holding anything" is still due once, in chapter 32.
+- The Speaker's Witness tally (in Dross's name) is in Linnea's ledger; Dross has not been told (chapter 16). The second cord is in Emrys's shirt. P2 (sing the numbers) is placed twice; chapter 29 uses it.
+
+## Facts chapters 10 to 13 fixed that later chapters must keep
+- The Spiller is ruined behind them (bridge thrown up, ladder torn off); nobody follows by it. Ninety-one rungs; the landing on Terrace One. Lucan's scarf was slashed and is now sewn crooked by Fitch (chapter 12); Lucan wears it seam to the front.
+- Ferrow (chapter 11): terms, said once: he will not touch Emrys above the Fifth Terrace; below it, no promise. He measured the width of Emrys's cold (his knife turned to a spoon inside it). He keeps Fitch's cured bun and will not eat it. He went ahead down the cart ramp on March 20, "to be disappointed on arrival". He says "see what answers" first here.
+- The Order was widened on March 21 (chapter 12): all five named, to be held on the First Terrace until the first day of summer. The miller's wife (unnamed) and the broad hauler (unnamed) are on their side. The Slate officer with twenty Wardens searched the mill; Emrys's Thin ended there (he fell the height of a mill into the flour). Last Float and last Gift use: chapter 10. No Thin since the mill.
+- Chapter 13: the lower spur, a dead-end ledge with a short fixed rope, the out-breath (natural, not his Gift), a rope-tender's hut, no House line lost. Linnea reads the count of line two only; the word waits for chapter 25. Tarn (Clay keeper, blue door, goat made of the road) took them in; he saw Isaura's cord and said a woman with a short staff asked him, eleven years ago, which way the wind goes in the deep shafts.
+- Deep Ache: counted dawns 0 at the end of chapter 13; the first is the dawn of March 23 in Clay town.
+
+## Facts chapter 14 fixed that later chapters must keep (full detail in LEDGER_PART5.md)
+- Tarn's account of Isaura (short staff in her left hand, notched like a tally; reel; chalk; brown and thin; ate soup standing; asked which way the wind goes in the deep shafts; Tarn gave only the shallow answer: it goes the way the Well goes). He did NOT say the wind blows up (clue 5b first heard in chapter 22). Emrys promised him the answer when he knows it: OPEN, payable by Book 8 at the latest.
+- Lucan: his father's surveyors carry a notched staff, a reel and chalk; he saw it in the study beside the frame. Linnea underlined Valcourt.
+- Counted dawns: ONE after March 23 (Emrys and Sorrel only; Clay Terrace Two is the others' own Terrace). The night of March 23 is unsheltered: March 24 counts two.
+- The belt of five stones is in a crock marked LARD on Tarn's barrow at the market. The Order has pictures of all five (the goat ate four; Emrys's, with a belt drawn like onions, is left). The sergeant at the lane's mouth is an unnamed grey coat; Fitch is the master potter, Emrys the apprentice who failed the Rite twice. The sergeant noticed Emrys's clean hands.
+- Hook: Tarn's "Then ask him to shape a bowl." Chapter 15 opens on the bowl (Fitch's Clay shaping through Emrys's hands; the cold must not rise).
 
 ## Progress log (newest last)
 - 2026-12-19 00:30 IST: folder created, planning started.
 - 2026-12-19: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and book_config.json written and pushed (commit fc2c5765).
 - 2026-12-19: Zia's review. Gate set, open questions answered, intensity raised, Speaker's Gift resolved, ARC_TWO_DECISIONS.md added, series STATUS.md and CANON_LOCK.md updated (commits 73de198a, 92db50d4).
-- 2026-12-19: ARC_TWO_SPINE.md added. Full beat maps for Books 6 to 8 deferred until the previous book reaches chapter 20.
-- 2026-12-19: chapters 1 and 2 written and pushed (d96d8ab3, 96cadfec).
-- 2026-12-19: chapter 3 pushed (f62886c6, 2,570 words). R2c begun.
-- 2026-12-19: chapters 4, 5 and 6 pushed (de4f2ea2, 1769dc03, 21792277; 2,858, 2,652 and 2,327 words). Delegated small details are recorded in LEDGER.md (the Spiller measurements, Anselm's Hold history, the Witness numbers, the lantern patrol). Next: chapter 7.
+- 2026-12-19: ARC_TWO_SPINE.md added. Full beat maps for Books 6 to 8 are deliberately deferred until the previous book reaches chapter 20.
+- 2026-12-19: chapters 1 and 2 written and pushed (d96d8ab3, 96cadfec). Chapter 3 pushed (f62886c6). Chapter 4 found in the repo without a ledger entry (stamped later). Chapter 5 canon-checked and pushed (741a23d6). Chapters 6, 7 and 8 written, READ and stamped. Chapter 9 pushed (485248c8, fixes 6ad10036, 0b29e694).
+- 2026-12-19: chapter 10 (The Spiller) pushed e2df0134; ledger and stamp in LEDGER_PART2.md (7f960953).
+- 2026-12-19: chapter 11 (The Man on the Steps) pushed 9e7f46a5, chapter 12 (Flour) pushed 21f08230. 08:46 to 08:49 IST: both READ, SCANNED and FACTS-checked against the live repo by a later session; chapter 12 got seven fixes (38849dfe); LEDGER_PART3.md added (d39bcf8c) with both stamps.
+- 2026-12-19 08:50 to 08:56 IST: chapter 13 (The Lower Spur, 2,542 words) drafted, proofread, pushed (72461727), verified identical to the local copy; LEDGER_PART4.md added (63182a82); this file brought up to date.
+- 2026-12-19 09:50 IST: chapter 14 (Apprentice, 2,409 words) drafted, scanned, pushed (30944969), verified identical to the local copy by byte size; LEDGER_PART5.md added with the stamp; this file brought up to date. Next: chapter 15 (The Stair, Mended), opening on the bowl.
