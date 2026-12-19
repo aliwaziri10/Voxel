@@ -1,13 +1,13 @@
 # Handoff: The Unsinking, Book 5 (The Open Shaft)
 
-STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 13 ARE WRITTEN AND PUSHED (verified against live GitHub 2026-12-19 08:56 IST; chapter 13 pushed in 72461727). Stamps: chapters 4 and 6 to 13 are READ, SCANNED, FACTS (chapter 10 stamp in LEDGER_PART2.md, chapters 11 and 12 in LEDGER_PART3.md, chapter 13 in LEDGER_PART4.md). Chapter 3 is SCANNED only (a READ by a second pass is owed), chapter 5 is canon-checked with a second READ owed, and chapters 1 and 2 have scan notes but no STAMP line: do those reads when there is a gap, in strict order, and stamp them. Next chapter to draft: chapter 14 (Apprentice, March 23, intensity 4), after a 2 to 4 sub-beat plan. It must open by picking up Tarn's last line at once (a woman with a short staff asked him which way the wind goes in the deep shafts, eleven years ago), then reach the market Band check on the first counted dawn.
+STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 14 ARE WRITTEN AND PUSHED (verified against live GitHub 2026-12-19 09:50 IST; chapter 14 pushed in 30944969). Stamps: chapters 4 and 6 to 14 are READ, SCANNED, FACTS (chapter 10 stamp in LEDGER_PART2.md, chapters 11 and 12 in LEDGER_PART3.md, chapter 13 in LEDGER_PART4.md, chapter 14 in LEDGER_PART5.md). Chapter 3 is SCANNED only (a READ by a second pass is owed), chapter 5 is canon-checked with a second READ owed, and chapters 1 and 2 have scan notes but no STAMP line: do those reads when there is a gap, in strict order, and stamp them. Next chapter to draft: chapter 15 (The Stair, Mended, March 24, intensity 4), after a 2 to 4 sub-beat plan. It must OPEN ON THE BOWL (March 23, the market: the sergeant has asked Tarn's apprentice to shape a bowl; resolve it first, see LEDGER_PART5.md), then cut to the Shale Stair on March 24.
 
 ## Read first (in this order)
 1. novels/EDITORIAL_CHARTER.md
 2. novels/the-unsinking-series/ARC_TWO_DECISIONS.md (it wins over older files, except the published text of Books 1 to 4)
 3. novels/the-unsinking-series/ARC_TWO_SPINE.md (what Book 5 must plant for Books 6 to 8; tick each plant in the ledger)
 4. novels/the-unsinking-series/CANON_GUARD.md, CANON_LOCK.md, BOOK_ARCS.md (Book 5), CLUE_LEDGER.md, CALENDAR.md, WRITER_RULES.md, CROSS_BOOK_FACTS.md
-5. This folder: CANON_LOCK.md, BEAT_MAP.md, then the ledgers in order: LEDGER.md (chapters 1 to 9), LEDGER_PART2.md (chapter 10), LEDGER_PART3.md (chapters 11 and 12), LEDGER_PART4.md (chapter 13 onward; new entries go in the newest part file so no push has to resend a big one)
+5. This folder: CANON_LOCK.md, BEAT_MAP.md, then the ledgers in order: LEDGER.md (chapters 1 to 9), LEDGER_PART2.md (chapter 10), LEDGER_PART3.md (chapters 11 and 12), LEDGER_PART4.md (chapter 13), LEDGER_PART5.md (chapter 14 onward; new entries go in the newest part file so no push has to resend a big one)
 6. novels/the-unsinking-book-4/LEDGER_PART2.md and chapters/chapter_40.md (state at the end of Book 4)
 7. novels/BEAT_MAP_PROTOCOL.md, novels/PACE_AND_VOICE_METHOD.md, LIVE_STATE.md
 8. The last two chapters written in this folder (voice and continuity), starting with the most recent.
@@ -30,6 +30,7 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - Style bans: see this folder's CANON_LOCK.md. Formal speakers (Ferrow, Lowell, Wardens' formal items) may stay uncontracted: CROSS_BOOK_FACTS.md lists them as allowed.
 - A chapter drafted in one session and pushed in another must be canon-checked against the live repo before it is pushed (chapter 5 was; six fixes).
 - Standing instruction from Zia, 2026-12-19: every chapter written for Books 5 to 8 is read in full, proofread, fact-checked against the live repo, stamped in the ledger (READ, SCANNED, FACTS) and its facts added to the ledger in the same session, before the next chapter is drafted. A pasted draft may be older than the repo: fetch the live chapter first and work from that.
+- Standing instruction from Zia, 2026-12-19: Book 5 is a continuation of Arc One and nothing may sit out of place; match every chapter to what the repo has decided.
 - This file went stale three times on 2026-12-19. Treat it as a hypothesis: list the live chapters folder and the last commits first, then update this file after every two or three chapters.
 
 ## Facts chapter 5 fixed that later chapters must keep
@@ -52,6 +53,13 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - Chapter 13: the lower spur, a dead-end ledge with a short fixed rope, the out-breath (natural, not his Gift), a rope-tender's hut, no House line lost. Linnea reads the count of line two only; the word waits for chapter 25. Tarn (Clay keeper, blue door, goat made of the road) took them in; he saw Isaura's cord and said a woman with a short staff asked him, eleven years ago, which way the wind goes in the deep shafts.
 - Deep Ache: counted dawns 0 at the end of chapter 13; the first is the dawn of March 23 in Clay town.
 
+## Facts chapter 14 fixed that later chapters must keep (full detail in LEDGER_PART5.md)
+- Tarn's account of Isaura (short staff in her left hand, notched like a tally; reel; chalk; brown and thin; ate soup standing; asked which way the wind goes in the deep shafts; Tarn gave only the shallow answer: it goes the way the Well goes). He did NOT say the wind blows up (clue 5b first heard in chapter 22). Emrys promised him the answer when he knows it: OPEN, payable by Book 8 at the latest.
+- Lucan: his father's surveyors carry a notched staff, a reel and chalk; he saw it in the study beside the frame. Linnea underlined Valcourt.
+- Counted dawns: ONE after March 23 (Emrys and Sorrel only; Clay Terrace Two is the others' own Terrace). The night of March 23 is unsheltered: March 24 counts two.
+- The belt of five stones is in a crock marked LARD on Tarn's barrow at the market. The Order has pictures of all five (the goat ate four; Emrys's, with a belt drawn like onions, is left). The sergeant at the lane's mouth is an unnamed grey coat; Fitch is the master potter, Emrys the apprentice who failed the Rite twice. The sergeant noticed Emrys's clean hands.
+- Hook: Tarn's "Then ask him to shape a bowl." Chapter 15 opens on the bowl (Fitch's Clay shaping through Emrys's hands; the cold must not rise).
+
 ## Progress log (newest last)
 - 2026-12-19 00:30 IST: folder created, planning started.
 - 2026-12-19: CANON_LOCK.md, BEAT_MAP.md, LEDGER.md and book_config.json written and pushed (commit fc2c5765).
@@ -60,4 +68,5 @@ STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; 
 - 2026-12-19: chapters 1 and 2 written and pushed (d96d8ab3, 96cadfec). Chapter 3 pushed (f62886c6). Chapter 4 found in the repo without a ledger entry (stamped later). Chapter 5 canon-checked and pushed (741a23d6). Chapters 6, 7 and 8 written, READ and stamped. Chapter 9 pushed (485248c8, fixes 6ad10036, 0b29e694).
 - 2026-12-19: chapter 10 (The Spiller) pushed e2df0134; ledger and stamp in LEDGER_PART2.md (7f960953).
 - 2026-12-19: chapter 11 (The Man on the Steps) pushed 9e7f46a5, chapter 12 (Flour) pushed 21f08230. 08:46 to 08:49 IST: both READ, SCANNED and FACTS-checked against the live repo by a later session; chapter 12 got seven fixes (38849dfe); LEDGER_PART3.md added (d39bcf8c) with both stamps.
-- 2026-12-19 08:50 to 08:56 IST: chapter 13 (The Lower Spur, 2,542 words) drafted, proofread, pushed (72461727), verified identical to the local copy; LEDGER_PART4.md added (63182a82); this file brought up to date. Next: chapter 14 (Apprentice).
+- 2026-12-19 08:50 to 08:56 IST: chapter 13 (The Lower Spur, 2,542 words) drafted, proofread, pushed (72461727), verified identical to the local copy; LEDGER_PART4.md added (63182a82); this file brought up to date.
+- 2026-12-19 09:50 IST: chapter 14 (Apprentice, 2,409 words) drafted, scanned, pushed (30944969), verified identical to the local copy by byte size; LEDGER_PART5.md added with the stamp; this file brought up to date. Next: chapter 15 (The Stair, Mended), opening on the bowl.
