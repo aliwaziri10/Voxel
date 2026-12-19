@@ -1,199 +1,191 @@
 # Chapter 5: Soup and a Raid
 
-Fitch had the second cord in one fist and a bread knife in the other when Sorrel's voice came down the stovepipe.
+The Wardens came for the lid at suppertime, which was thoughtful of them, because the soup was ready.
 
-"Four," it said, flat and hollow, like a pail that had learned to talk. "Same cart. Same mule. The man with the list has brought a bigger sack."
+I knew it before the knock. Sorrel came through the kitchen window headfirst from the yard, which she isn't supposed to do, and landed in a dishcloth basket. "Six," she said. "Granite and Slate. With a paper. They're at the arch."
 
-Nobody asked how she knew. She had lain along the kitchen ridge since noon with her chin on the tiles, because Cindra had said that men who are told what to say always come back to say it again, and Cindra is seldom wrong about men with orders.
+"Six is more than four," said Linnea.
 
-"Cellar," said Cindra, getting her stick under her. "Everyone who matters. A Warden can search a House. He can't search a boy who isn't in it."
+"They've brought a dog."
 
-"And the cord?" said Linnea.
+"Oh, that's unfair," said Lucan. "Nobody told us about a dog."
 
-"The cord," said Fitch, "is about to have its supper."
+Fitch was already moving. He was stirring a pot the size of a barrel with one hand, and with the other he had the second cord out of my shirt before I knew he'd taken it. He's quicker than a man his size has any right to be. He pulled a bun off the cooling tray, split it with his thumb, packed the cord into it in three neat coils, pinched it shut, and put it back in the row among thirty others exactly like it.
 
-He took a bun from the crock on the pantry shelf. They were the cured ones, baked in the winter, brown and glossy and hard as a mason's mallet, and he had been telling the House for months that they would keep the whole spring. He cored it from underneath with three turns of the knife point, dropped the cord in like a worm into an apple, and stopped the hole with the plug of crust. Then he put it back in the crock among its brothers, wiped the knife on his apron and looked at the crock with the face of a man who has done a clever thing and doesn't know yet what it will cost.
+"That's the ninth from the end," said Fitch. "Remember that. The ninth."
 
-"They'll look in the crock," said Lucan.
+"The lid?" I said.
 
-"They'll look at the crock. Nobody looks in a bun."
+"Where's the lid supposed to be?"
 
-The hatch lay in the pantry floor, under a rag rug and a sack of oats. Perrin Vey was already standing on the rug with his ten inky fingers folded, like a man who had been born standing on it. He gave us the smallest nod of his life. We went down the eight steps in a line, and Cindra came last, backward, on her seat, one step at a time, refusing every hand.
+"On the flour bin."
 
-"I came down this stair once with a cheese on my head," she said. "A leg is easier."
+"Then it's on the flour bin," said Linnea, with the voice of a woman who has had four days to think about it. "It's been on the flour bin since the day of the cart. Face down. In the cellar. Where it's always lived. Nobody looks for a thing where it's supposed to be."
 
-Anselm was already at the bottom. Nobody had seen him go down. He has been the House's furniture for so many years that nobody notices where he's been put, and he sat on an onion barrel with his bandaged hands on his knees as calmly as if he'd been issued to it.
+"The cellar," said Cindra, from the stove, "is where they'll look next."
 
-"Nobody asks where the furniture is," said Anselm. "I came down because I owe you a lesson, and this is the last quiet place in the House."
+"Then we'll be in it," said Anselm.
 
-The hatch dropped shut over our heads. The rug went down on top of it. The dark was cold and smelled of onions, coal and cheese, and a long way off, through the boards, the cook's soup began to steam, onion soup, which she makes when she's frightened. The rug didn't reach the far corner of the hatch, and in the last plank a knot had dropped out, leaving one hole the size of a button. A coin of lamplight lay on the flags. We all sat round it as if it were a fire.
+He had come in from the yard behind Sorrel with the broom still in his hand. He looked at the kitchen, and the pot, and the row of buns, and at the six shadows in the arch that were already coming across the cobbles, and he put the broom in a corner and lifted a corner of the rag rug by the dresser with the toe of his boot. Under it lay a trapdoor with an iron ring.
 
-Then the boots came in.
+"Down," said Anselm. "All who aren't cooking. Quietly. Not the goose."
 
-You hear Wardens the way you hear weather. First the mule, then the lane, then a door, then a weight that changes every board in the ceiling. Dust sifted down through the coin of light. Somebody above us unrolled a paper.
+The ladder was twelve rungs. I went last, behind Cindra, who came down it on her good leg and her stick and the strength of her temper, and I pulled the trap shut over my head and the rug fell across it with a soft sound. The dark was total. It smelled of flour, and apples, and cold stone. Somebody's elbow was in my ribs. Somebody else was breathing very carefully through her nose.
 
-"Item," said the voice of the Granite man with the list, the one who had accepted *mostly dark*. "A cipher, in pencil, on the backs of the House's grocery bills. Strokes, loops and a long dash. Originator to be found. Instrument to be found: any cord, tally, board or tablet bearing the same marks."
+"Is everyone here?" whispered Linnea.
 
-Beside me in the dark Linnea went entirely still.
+"Present," said Lucan.
 
-"The bills," she said, hardly louder than breath. "The first night I had the lid. I didn't want it in the ledger, because the ledger gets read. So I copied it onto the backs of the grocery bills in the drawer. I thought nobody reads the backs. I watched that sack go out of the door and never once thought of the drawer."
+"Present, and a bit of the flour bin," said Sorrel.
 
-"A Warden reads the backs," said Anselm. "It's the whole of the profession."
+"I'm here," said Cindra. "I'd like it noted that I'm a woman with a broken leg sitting on a sack of onions."
 
-"It's the first mistake I've ever made in a ledger."
+"Onions," said Anselm, "are the best company in a cellar."
 
-"It was pencil," I said.
+Above us the kitchen door slammed open.
 
-"It was worse. Pencil doesn't cross out neatly." Her hands had closed round her knees. "They haven't got the lid. They've got a drawing of it."
+I heard it all through the boards. You'd think an old floor would muffle a room, but it's a drum, and every boot that crossed it came down through the planks and into the bones of my head. There were a great many boots. A voice read from a paper. *Any knotted cord. Any board or lid bearing written marks, as sworn at the Crown by witnesses present.* A dog snuffled along the foot of the dresser. Somebody said, "Is the soup supposed to be on?" and Fitch's voice answered, in the tone of a man being reasonable under pressure, "It's supper. We've a hundred and three mouths. If it burns, they'll go hungry, and they'll remember who made them."
 
-Overhead the boots crossed the pantry and stopped. Stopped on the rug.
+"Sworn at the Crown," whispered Linnea, right beside my ear. "Forty people saw that cord, Thale. One of them wrote it down."
 
-"What's under this?" said the Granite man.
+"Who?"
 
-"The cellar," said Vey.
+"I'm working on it."
 
-"Open it."
+A line of lantern light slid across the trapdoor and showed through the cracks in thin gold stripes. By their glow I could see the cellar in bars: the flour bin with its lid, face down, humble as a doormat, the apple racks, Sorrel's white face, a corner of Cindra's skirt. And Anselm. He had sat down on an upturned bucket, in the middle of the floor, with his two great white bandaged hands on his knees, and he had a stub of chalk between two fingers that stuck out from the bandage like a snail's horn.
 
-"It's swollen. The thaw got in. It's shut in its frame like a drowned drawer, Warden, and it takes three men and an oath, and the three men are at the Hall." Vey's voice had gone small and tired and entirely honest, which is how he lies. "I'd be glad to enter it as inaccessible. I enter it myself."
+"While we wait," said Anselm, very softly, "I'll give you the lesson."
 
-The boot came down.
+"Now?" I whispered.
 
-Once, flat, directly over my head. The hatch jumped in its frame a finger's width, and a long soft sift of dust came down through the coin of light like flour through a sieve and settled on Anselm's face.
+"Now is when people listen."
 
-I saw him shut his mouth. I saw his shoulders begin to shake.
+He reached down and drew on the flagstone between his boots. The chalk made a faint white scratch. Over our heads somebody opened the dresser, and the stripes of light swung, and the chalk gleamed and went out and gleamed again.
 
-It was the Bends cough, the dry, tearing one he's had since the autumn, the one that folds him over a broom handle. It was waiting at the back of his chest, and if it came out it would come out under a Warden's boot. He caught my sleeve with his bandaged hand. And in a voice no louder than a moth, he began to count.
+"This is the sum," said Anselm. "A Delver can go one Terrace below his own and not feel it. Two, and he has a Reserve that is half what it was. But you and Sorrel are the Rim. You're Terrace nothing. For you the Second Terrace is two below, and the Third is three, and what I am going to tell you comes at the Second, and gets worse as you go down. Each dawn you wake at the Second Terrace or lower after a night in the open, the Well takes a little more. That's one." He drew a stroke. "Another dawn, two." Another. "Four, and the ache arrives."
 
-"One. Two. Three. Four."
+"What's the ache?" whispered Sorrel.
 
-He counted the way he does everything, flat and dry and in order. "Five. Six." His eyes were shut. "Seven." I could feel the cough in his arm, a thing that wanted to happen. "Eight. Nine." The numbers didn't want anything. They only came next. Somewhere around twenty I understood that he had given the cough a line to stand in, and that it was waiting there like a man at a door. At thirty the boot over our heads lifted. At thirty-six it walked away across the pantry.
+"It is a fever of the bones. You lose your strength and then your Reserve, and for Emrys, I can only guess. I never saw one like him. I think that the Thinning will hang on him, and that a Float won't end when he wants it to." The chalk stopped. "I've seen strong men carried up with it, and I've seen men who couldn't be carried."
 
-Anselm stopped. He was grey and wet to the hair, and his hand on my sleeve was shaking so that I could hear the bandage.
+"How do we stop it?"
 
-"Sing the numbers," he whispered. "Anything that comes in order. A cough is a thing that wants. A number is a thing that has to. It will hold a shelter longer than a man could on his own, and it will hold a cough, and it will hold you." He drew a breath that rattled. "It takes the voice. I held a rope nine hours once by it, with a man on the end, in a collapse on the Sixth. I couldn't say my own name for a week. Remember both halves."
+"A night's sleep under shelter doesn't count against you. That's all. A night in a house, or in rock with a roof, a night under your Thin, if you can spread it over the sleepers. And once it has begun, you must spend one whole night one Terrace shallower than where it began. Not a day. A night." He underlined the four strokes. "That is the whole of it, and it isn't much, and nine in ten of the men who died of it hadn't counted."
 
-"I'll remember," I said.
+"There's the Spiller," said Cindra, out of the dark.
 
-"You'll want the sums," said Anselm. "While they're upstairs."
+It was a whisper, and it went through me like a draft. "The what?" I breathed.
 
-He took a stub of chalk between two fingertips that poked out of the bandages, and in the coin of light he drew a long line down the flags, and cut it with a notch for every Terrace.
+"The hauler's track. It goes down the open wall beside the cage shaft, from the lip behind the hoist-house to the landing of the First. The old haulers used it when the cage was stopped for wind." The onions creaked under her. "I came up it once as a girl, in a storm, with a basket of eggs. I didn't break one. I've never forgiven the eggs."
 
-"For you and Sorrel, the Rim is nought. First Terrace, free. From the Second down, every dawn you wake there counts, unless the night before was sheltered. Three dawns you can carry. On the fourth morning you wake as if you'd Crushed, and you stay that way until you climb. One full night, one Terrace shallower than where it began." The chalk tapped. "While it's on you, a Float won't end when you tell it to. Think about that, Emrys, before you think about anything braver."
+"Is it still there?"
 
-"And the rest of us?" said Lucan, from the foot of the stair.
+"It was rotten then. There's a rope bridge at the middle that I wouldn't put a goose on." She paused. "The Office will have forgotten it. The Office forgets anything that hasn't a door in it."
 
-"You and Fitch and Linnea are Clay. The Third is free to you. After that every Terrace halves what you can draw on." He looked at the chalk. "Fitch will have a thimble by the Fifth. And a sheltered night is only a night when somebody holds the weight off the sleepers, and we have no Holder."
+Above, a boot came down on the trapdoor.
 
-"We have you."
+Nobody breathed. The dust of two hundred years ran down between the planks in a fine, quiet shower and settled on my hands. I counted the strokes of the chalk in my head. Four. Four, I said to myself. *Four dawns.* The boot moved away. A drawer was pulled out and pushed back.
 
-"I'm seventy, the plate took half my Gift, and the Bends are taking the rest. I'd be a shelter that coughs." He said it without any self-pity at all. "But you thin the Pressure around you, boy. I don't know whether you could thin it over sleepers. Nobody's asked it. I should like very much not to be the man who asks."
+And somewhere near me in the dark a very small sound began in Anselm's chest.
 
-I looked at the line with its notches and I didn't say anything. Lift, Thin, the cold that breaks a hold. I had done a great many things with the cold, and every one of them had cost me, and none of them had ever been to keep a person warm.
+I knew it. I'd heard it from the yard every day of the winter. It was the cough, the dry one, the deep one, and he had his bandaged fist at his mouth and his eyes shut, and the light striped his face. If it came, it would come loud. It would be heard by six Wardens and a dog.
 
-Cindra had been so quiet I had thought her asleep. She was sitting against the oat sacks with her leg out and her eyes on the coin of light.
+"Anselm," I breathed.
 
-"There's a way past the cage," she said.
+He lifted one finger. He didn't open his eyes. And he began to count, in his throat, so low that I felt it more than heard it, in a flat, steady, tuneless voice, as a man counts coins. *Three, and a rest. Three. One.* Then again, and again. I watched the cough rise in his chest like a tide against a wall. And the counting went on, over the top of it, steady as a pump, until it fell back.
 
-Everyone turned.
+It cost him. I saw it cost him. The sweat started on his forehead in the lantern light, and his lips were grey, and he held on to the bucket as if it were the edge of a cliff. But no sound came out.
 
-"It's called the Spiller. The haulers' track. It comes down the open wall beside the shaft, one body wide, from the lane behind the carters' stable to the landing on the First. Nobody walks it unless the chain's down. The Office never guards it, because the Office looks at the cage." She rubbed her knee. "I came up it once in a storm, with a sack of seed on my back and my teeth in my sleeve. There's a bridge in the middle, rope, rotten even then. I've still got the rope. Your mother said it was the only honest road in the Well, because nobody was ever paid to build it."
+"That," whispered Anselm, when the boots had gone to the far end of the kitchen, "is the second part of the lesson. A shelter holds longer if the holder counts aloud. I don't know why. I held a Hold over eight men in the Third for four nights, long ago, and I sang to them, and it held. Everyone who ever held one found it so." He wiped his face on his sleeve. "You count a thing that stays steady. It doesn't matter what. Your friend with the ledger will tell you that numbers are cheap. They're the cheapest thing there is. They hold."
 
-I hadn't thought I could be handed another word of my mother's in one week.
+"Sing the numbers," said Sorrel.
 
-"The First," said Linnea. "The Order says the First."
+"If you like."
 
-"The Order says you may arrive," said Cindra. "What happens next it has opinions about."
+"I will," said Sorrel. "I'll sing them very badly."
 
-Above us the boots had gone up the stairs and away down the dormitory. They were stamping floorboards. Cindra's head went back against the sacks. Lucan sat on the top step with the flat of his hand on the iron ring of the hatch, not speaking, which I had learned that week meant that he was thinking about his father and wouldn't thank me for noticing.
+"That is also permitted."
 
-Linnea moved a little closer to the light.
+It was then that I heard Fitch's voice.
 
-"I need a Witness," she said.
+It was so close that it must have been at the foot of the trapdoor, and it had gone high and small and careful, like a man walking on ice. "Sir, those are for the soup."
 
-I didn't ask what for. For the Shale Rite, on the Shelf, three Terraces down. A Delver of the Fourth at the least has to stand at the Stone, or the candle doesn't count.
+"They're evidence," said a deep voice.
 
-"I made a list. Every Delver of the Fourth or above on the Rim whose name is in the Hall roll. Eleven. I've asked five." She was looking at her knuckles. "Three said they'd be honored and by morning they were unavailable. One said he'd be honored and has been honored at the far end of the Rim ever since. One asked if I was the girl who goes about with the boy."
+"They're buns."
 
-"What did you say?"
+"Are they marked?"
 
-"I said I was a girl with a ledger. He said that was worse." She almost laughed, and then it went wrong halfway, and she stopped. "Anselm can't go down. Nobody who'd stand for me can get to the Shelf, and nobody who can get to the Shelf will stand for me. If I stay Clay, I'm halved at the Fourth and quartered at the Fifth, and I'm the weight on the rope. I've counted it. I'd rather have counted it wrong."
+"Only by the oven."
 
-"You're never the weight."
+"I'll take one," said the deep voice, "as a sample."
 
-"Don't." She said it quickly and quietly. "Don't reassure me. I keep that for the fourth column, with the things that aren't recorded yet. When it's recorded, say it again."
+I felt Linnea go rigid against me. Her fingers took my sleeve. In the dark I could hear her doing the sum, row by row, bun by bun, thirty-one on the tray, and the ninth from the end, and the sound that came down through the planks was the unmistakable, slow, appreciative crunch of a man biting into a bun.
 
-"Then we find a Delver," I said. "That's all. We find one."
+"Which one?" whispered Linnea.
 
-"That's a promise."
+"I couldn't see."
 
-"It's a column heading."
+"Which one, Thale?"
 
-She looked at me properly for the first time since the bills, and her shoulders let go a notch.
+Silence. The crunch went on. "Warm," said the deep voice, in surprise. "It's good, that. Is there any butter?"
 
-The boots came back.
+"Not this week," said Fitch. His voice cracked in the middle. "The Order."
 
-They came into the pantry together this time, two men and then a third, and the lamp swung and the coin of light went gold on the flags. I did what Lucan had told me not to. I went up the steps to the third from the top, put my eye to the hole where the knot had fallen out, and saw a slice of pantry the width of a button: the lamp, the shelf, the crock, and the chin of the Granite Warden.
+"Pity."
 
-He was looking at the crock. He had the look of a man whose supper had been interrupted by a cart.
+Cindra put her face down in her hands. I thought she was weeping. A moment later I realized that she was shaking from the stomach, silently, with her whole body, and I heard Lucan make a sound like a kettle that has been told to wait. I bit the inside of my cheek till it bled. It's one thing to be afraid. It's quite another to be afraid and to laugh at the same time. It feels like trying to hold two doors shut with one hand.
 
-"We've been going through this House since the afternoon," he said, to nobody. "They told us the cook was making soup."
+Then the boots went out. The kitchen door shut. The yard filled with the sound of a dog being persuaded.
 
-"She is," said Vey. "It's for the third rank. It's onion."
+We waited. Anselm counted us out, by his wrist, to the full hundred. Then the trapdoor lifted, and the lamplight fell in, and Fitch's face hung over the hole like a moon with a tray in its hands. It was the color of porridge.
 
-"It's always onion." The Warden's hand went out. "My superior wishes it entered that I eat nothing in the House. I'm going to have one of these."
+"Which," said Linnea.
 
-Fitch had come in behind him with the kettle. I could see the edge of his sleeve at the rim of my button of light, and he was standing, I now saw, like a man watching a child on a roof.
+"I counted," said Fitch hoarsely. "I counted them three times. He took the sixth from the end."
 
-"Those are cured," said Fitch faintly.
+"Good," said Lucan.
 
-The Warden took this as encouragement. He chose a bun from the middle of the crock, and I knew it before the brown crust turned to the lamp. There was a little plug in the bottom of it.
+"The ninth," said Fitch, "is the one with the cord. The sixth was only a bun." He sat down on the top rung. "He said it was good. He said it was a little dry. It wasn't dry. I've never baked a dry bun in my life, and he said it in front of the dog."
 
-He bit.
+"The dog," said Sorrel, "didn't want it."
 
-It sounded like a spade on a gravel path.
+"That," said Fitch, "is the worst thing that happened all night."
 
-For a long moment there was no sound in the pantry except a man using his whole face. The Warden's jaw worked. A single tear stood in his eye with great dignity. "It's a hard bun," he said, through it.
+We came up one by one into the kitchen. The soup had held. The Wardens had gone through the cupboards and had gone away with a hairbrush and a set of rusty fire tongs, and the cook was ladling the supper with great ceremony into a hundred and three bowls, and nobody was to be told how close it had been.
 
-"They keep," said Fitch. His voice was a thread. "The whole spring."
+I helped carry the pots. I helped carry the bowls. It was a long supper. When it was over and the hall had gone quiet and the lamps had been turned low, I found Linnea in the cellar, which she'd gone back down to, with her ledger on her knee and a single candle beside her on the flour bin.
 
-"So I'm told."
+She didn't look up. "He ate a bun that was in the way of a cord, and a dog turned its nose up at it. This isn't a good week for the Office."
 
-He tried again. The two Slate men studied the ceiling as if it had written to them. Behind me in the dark I heard Lucan make a small strangled noise, and then Linnea, and then, from the oat sacks, Cindra, who hadn't been asleep. They were all laughing into their sleeves, and Anselm was counting under his breath to hold it back.
+"No."
 
-The Warden put a thumb in his mouth and tested a tooth. He set the bun on the shelf with great care.
+"They were looking for a lid and a cord by description, Thale. By a sworn description. The next time, they'll take the House apart, floor by floor." She turned a page. "I put a question in the fourth column and I don't like the answer."
 
-"Shall I enter it?" said Vey.
+I sat down on the bottom rung. The cellar smelled of apples and flour and cold. "How's the Rite?" I said.
 
-"You may enter," said the Warden, "that it's cured."
+She was quiet for a long moment.
 
-"And the cellar?"
+"There's a rule," said Linnea. "You know the rule. To sit the Rite, a Delver needs a Witness. Someone of the Fourth Terrace or higher, who'll stand beside her at the Stone and put their name to it. There are three hundred people in Highmarch of the Fourth or higher. I've asked eleven." She wrote a number, and crossed it out. "Every one of them has found a reason. It's the spring. It's the Order. It's the wrong week. One of them said, to my face, that it would look like taking sides."
 
-"Is it dry?"
+"Linnea."
 
-"It's under a hand of water, Warden. We believe the onions are floating."
+"I'm not asking you to do anything about it." She shut the ledger. She looked at the candle. "I only want you to know. I didn't ask for the Rite so I could say I'd been through one. I asked for it because every time a wall comes down, or a floor goes, or a Warden has his hands out, there's one of us who's got to be the one who isn't Clay. And I'd rather it were me than Fitch, and I'd rather it were both than you."
 
-The Warden looked at the rug. He looked at the swollen hatch and at the bun and at his own bigger sack, which for all his trouble held the grocery bills and a clerk's drawing of a lid. "Enter it as closed," he said. "Enter that it's damp. We'll go through the dormitory again." He went out with a hand to his jaw, and the other two went after him, and I heard the mule outside the window drawing breath for the long walk home.
+"I've never asked you to carry me."
 
-It took a long time for the House to be quiet. When it was, the rug came off, the hatch went up, and Fitch's face was in the gap with the lamp behind it, enormous and pink.
+"You haven't asked me to carry the argument either. I've done that for nothing for two years." She put the ledger in her lap and her chin on her fist. "I should like to go down the Well on my own legs, Thale, and not on your belt."
 
-"There's soup," he said. He held up the bun. There was a clean half-moon of tooth marks in the crust, and the plug hadn't moved. "He bit it. He bit the exact one. I'll never bake another."
+I didn't know what to say. So I said the first thing that came, which was, "You have a very good pole."
 
-"You'll bake a hundred," said Lucan, "and he'll never forget you."
+"I have a very good pole," said Linnea.
 
-"The cord's all right. I felt it. It's in there like a stone in a peach."
+It was almost a laugh. The candle burned down a finger's width in the silence.
 
-He had barely finished when a figure came down the coal ladder in the corner of the cellar like a drop of oil, black to the elbows, with soot in her hair. Sorrel dropped the last four rungs and landed on her heels. She wasn't breathing hard. She had the face she wears when she has already checked a thing twice.
+We heard her on the ladder before we saw her. It was a small, quick step, and when it reached the bottom of the rungs there was a dishcloth over one shoulder and a face above it that I didn't know at first. Sorrel stood in the cellar light with her feet together. She was blunt. She was always blunt. But I had never seen her look so far away.
 
-"The Well's running down," said Sorrel.
+"I was on the roof again," said Sorrel. "I've been up there every night since the court."
 
-"Explain," said Linnea, who had her pencil out already, by habit, and was holding it like a candle.
+"What did you feel?"
 
-"It breathed out everything it had on the second. You heard me warn you. It's been breathing in since, a little slower every night, like a pump with nobody on the handle. I've counted every night from the roof." She wiped her nose and left a black line across it. "A pump runs out."
-
-"Show me the arithmetic."
-
-"It isn't arithmetic," said Sorrel. "It's a pump. Put it in your fourth column."
-
-Linnea put it in her fourth column.
-
-"On the nineteenth, in the night," said Sorrel, "the breath goes slack. About an hour."
+"The Well breathes in, and out. You know that. It's been long and slow all spring. But that's going to change." She wet her lips. "On the nineteenth, in the night, the breath goes slack for about an hour."
