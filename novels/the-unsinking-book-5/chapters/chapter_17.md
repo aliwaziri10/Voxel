@@ -40,7 +40,7 @@ Haskell came down the cellar stairs with her candle in her teeth and her bone st
 
 I believe I made a noise.
 
-"It's the long grey kind that the cutters carry aprons in," said Haskell. "Nobody looks into a cutter's sack. Fitch will carry you on a pole like a washing, with the others in front. You'll want to be dull. Can you be dull?"
+"It's the long grey sack that the cutters carry aprons in," said Haskell. "Nobody looks into a cutter's sack. Fitch will carry you on a pole like a washing, with the others in front. You'll want to be dull. Can you be dull?"
 
 "I've been told I can't."
 
@@ -78,7 +78,7 @@ The Warden said, "What?"
 
 "Three. Two."
 
-Then the Well breathed out. It was a small breath, only a sigh down the length of the lane, the kind a sleeper gives in the dark, and I felt it go over the sack like a hand. The washing lines along the lane all jumped together. The sack went up on its pole like a kite in a gust. Somewhere to my left a hat went off a Warden's head and rolled along the stones, and the Warden went after it at a run, saying a word the cook doesn't allow.
+Then the Well breathed out. It was a small breath, only the sigh a sleeper gives in the dark, and I felt it go over the sack like a hand. The washing lines along the lane all jumped together. The sack went up on its pole like a kite in a gust. Somewhere to my left a hat went off a Warden's head and rolled along the stones, and the Warden went after it at a run, saying a word the cook doesn't allow.
 
 "Huh," said the other Warden, after a moment, in the voice of a man who has just been shown a trick. "She's good."
 
@@ -108,9 +108,9 @@ Lucan looked at me for some time, with the green scarf in his fist.
 
 The door opened.
 
-It was only a sliver, a hand's width of grey light. It was a Warden. He was young, perhaps twenty, with a sunburned nose and a Shale Band the color of old slate on his wrist, and a lantern in one hand and a Warden's whistle on a cord round his neck. He had the thin, pale, careful look of a man who has been on night post for a week and has stopped finding anything funny. He saw Fitch first, and the bun knife, and Lucan, and Sorrel, and the rope. His eyes went along the rope, and up, and came to rest on me.
+It was only a sliver, a hand's width of grey light. It was a Warden. He was young, perhaps twenty, with a sunburned nose and a Shale Band, flat and dark, on his wrist, and a lantern in one hand and a Warden's whistle on a cord round his neck. He had the thin, pale, careful look of a man who has been on night post for a week and has stopped finding anything funny. He saw Fitch first, and the bun knife, and Lucan, and Sorrel, and the rope. His eyes went along the rope, and up, and came to rest on me.
 
-We looked at one another for the length of a very long breath.
+We looked at one another for the length of a long breath.
 
 "It was you," said the Warden.
 
@@ -142,7 +142,7 @@ The Warden stared at me.
 
 "The grey wax. A flat ring, with a window in it."
 
-He didn't say anything. His hand had come off the whistle. For the first time I saw that his fingers were shaking, and that his sunburned face was very white under the burn, and that he was not, after all, a man who had stopped finding things funny. He was a man who had stopped being allowed to.
+He didn't say anything. His hand had come off the whistle. For the first time I saw that his fingers were shaking, and that his sunburned face was white under the burn, and that he was not, after all, a man who had stopped finding things funny. He was a man who had stopped being allowed to.
 
 "I sat my own Rite at that Stone," he said at last. "Four years ago. It was a wet morning. Nobody came. The Witness brought his dog."
 
@@ -156,7 +156,7 @@ Fitch, without a word, took a bun out of his pocket and held it out to him.
 
 "A bun. It's cured. You'll want to be sitting down for it."
 
-The Warden took the bun. He looked at it, and he looked at Fitch, and for the first time that morning something very like a smile went across his face.
+The Warden took the bun. He looked at it, and he looked at Fitch, and a smile went across his face, the first I had seen on it.
 
 "The shutter's behind you," said Sorrel, to nobody. "It's starting."
 
