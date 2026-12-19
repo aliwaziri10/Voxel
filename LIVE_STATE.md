@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `de0140ff` (2026-12-19 15:20 IST).
+Built from commit `d0e05d02` (2026-12-19 16:01 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 14 | 14 | 2026-12-19 15:19 IST | 2026-12-19 15:20 IST | ok |
+| `novels/the-unsinking-book-5` | 15 | 15 | 2026-12-19 16:01 IST | 2026-12-19 15:20 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 01:26 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d0e05d02` 2026-12-19 16:01 IST: Book 5: LEDGER_PART6 (chapter 15 stamp and facts)
+- `a9886bc2` 2026-12-19 16:01 IST: Book 5 chapter 15: The Stair, Mended
 - `de0140ff` 2026-12-19 15:20 IST: Book 5: LEDGER_PART5 (chapter 14 stamp) and HANDOFF update
 - `30944969` 2026-12-19 15:19 IST: Book 5 chapter 14: Apprentice
 - `920de821` 2026-12-19 14:25 IST: Book 5 HANDOFF: chapters 1 to 13 written, stamps and ledger parts listed, next is chapter 14 (Apprentice)
@@ -48,5 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e2df0134` 2026-12-19 14:07 IST: Book 5 chapter 10 (The Spiller) drafted, scanned, 2,682 words
 - `d54756f4` 2026-12-19 08:38 IST: Book 5 HANDOFF: correct the verification time (IST)
 - `39c7b4b1` 2026-12-19 08:38 IST: Book 5 LEDGER: correct the chapter 9 stamp time (IST)
-- `5c1937ec` 2026-12-19 08:38 IST: Book 5 HANDOFF: bring up to date (chapters 1 to 9 exist, chapter 9 stamped, next is chapter 10, standing proofread-and-ledger rule)
-- `dad6f3ba` 2026-12-19 08:38 IST: Book 5 LEDGER: chapter 9 facts and stamp (READ, SCANNED, FACTS); P2 second placement done
