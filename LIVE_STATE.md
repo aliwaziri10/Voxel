@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `38849dfe` (2026-12-19 14:17 IST).
+Built from commit `d39bcf8c` (2026-12-19 14:18 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `d39bcf8c` 2026-12-19 14:18 IST: Book 5 LEDGER_PART3: chapters 11 and 12 facts and stamps (READ, SCANNED, FACTS); new file so earlier ledgers need not be resent
 - `38849dfe` 2026-12-19 14:17 IST: Book 5 chapter 12 (Flour): proofread and fact-check fixes (muddled roll line, Warden count, Thin duration, pole staging, hauler's ramp line)
 - `21f08230` 2026-12-19 14:13 IST: Book 5 chapter 12 (Flour) drafted, scanned, 2,380 words
 - `9e7f46a5` 2026-12-19 14:11 IST: Book 5 chapter 11 (The Man on the Steps) drafted, scanned, 2,560 words
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `bc4d8cfd` 2026-12-19 08:20 IST: Book 5 ch.9: staging fixes (wall shadow, Sorrel's hand on the parapet)
 - `485248c2` 2026-12-19 08:19 IST: Book 5 chapter 9 (The Slack) drafted, scanned, 2414 words
 - `4ee155de` 2026-12-19 08:11 IST: Book 5 LEDGER: chapter 8 facts and stamp (READ, SCANNED, FACTS); P3 second placement done
-- `05686bb2` 2026-12-19 08:11 IST: Book 5 chapter 8 (Said Again) drafted, scanned, 2371 words
