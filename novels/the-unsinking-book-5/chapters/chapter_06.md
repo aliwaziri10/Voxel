@@ -1,151 +1,141 @@
 # Chapter 6: The Hauler's Track
 
-The lantern line came along the lip road every eighty counts, and Fitch was stuck in a hay cart.
+The first thing the Spiller did was take Fitch's hat.
 
-"I'm not stuck," he whispered. "I'm arranged."
+It lifted off his head the moment he leaned out over the lip, went away down the dark on the evening wind in a slow spiral, and got smaller. Fitch watched it all the way. "That was my good hat," he said.
 
-"You're arranged on the rope," said Linnea. She lay flat in the dust beside the cart wheel with her ledger buttoned inside her coat and her pole along her side like a second spine. "Cindra tied that coil herself. If you pull on it, you'll hang the cart."
+"You have one hat," said Lucan.
 
-"I'm not pulling. The cart's holding on."
+"It was my good one."
 
-It was dusk, three days after the soup, and we were crouched in the shadow of the carters' stable with the whole Rim going dark around us. Cindra had put the rope into my hands at the kitchen table that afternoon without a word. It was a hauler's line, grey and hard as a wagon spring, with a knot tied at every fathom so that you could count it in the dark. "Hauler's knot," she'd said, tapping the first one. "It doesn't slip and it doesn't talk. Don't let the girl lose it." The girl had taken the coil as if it were a baby and hung it across Fitch's chest, because he's the only one of us who can wear ninety fathoms of rope and still look pleased.
+We stood at the back of the hoist-house, where the old haulers' stile had been before the brambles ate it. Lucan had cut a way through with Fitch's bread knife. Beyond the last bramble the ground simply stopped, and a line of iron pegs, each as thick as my wrist, went down the face of the rock into the dusk, like a stair built for a giant who didn't trust his knees. A hand's breadth away from them ran the great black slot of the cage shaft, and I could hear the chains in it humming to themselves.
 
-Above the stable wall the lanterns came. Six of them, one every ten paces, carried by six Wardens who walked like men who wanted their suppers. They had walked the lip road every night since the second day of spring, from the cage house to the Hall and back, and the Office called it a precaution. Linnea had timed them from the hayloft three nights running. She was timing them now, with her lips hardly moving.
+Sorrel had her arms out from her sides and her eyes shut. "Wind's steady," she said. "It's coming up the wall. A hundred breaths, maybe more. Then it turns. I'll tell you when we're at half."
 
-"Sixty-one. Sixty-two. The last lantern's past the trough." A pause. "When I say eighty, we go."
+"What does it do when it turns?"
 
-"What happens at eighty?" said Fitch.
+"Comes down."
 
-"The first lantern comes back round the bend."
+"Good to know," said Fitch.
 
-"And at seventy-nine?"
+Linnea had her ledger open on her knee and her pole under her arm, and she'd read the Order so many times in the last three days that she said it without looking. "*Below the First Terrace by cage, ramp, stair or any road.* The Spiller ends at the landing of the First. Not below it. I've read it nine times." She snapped the ledger shut. "It isn't permitted, Thale. It's merely not forbidden. The Office will say those are different, and they're right, and I'd like it recorded that I looked."
 
-"At seventy-nine you'd better be over the wall."
+"Recorded," I said.
 
-Behind the water trough the low parapet of the lip road had a gap in it the width of a door. Nobody had ever mended it. Nobody had needed to, because the gap led to nothing but air and an iron ring set in the stone, as big as a dinner plate and worn bright by a century of hands. Beside the ring, cut into the face of the Well, a track went down.
+Cindra had sent a coil of rope with us. It had hung under her bed since the egg year, and when Linnea took it in her hands, it came apart in a puff of grey fluff. We tied it to the first peg anyway. "A marker," said Linnea. "So we can say we were here, and so can she."
 
-That was the Spiller. I had lived on the Rim all my life and never once looked at it. It was a ledge a body wide, chipped out of the rock by haulers who had no money for anything better. On the left was the wall. On the right was nothing, and far down in the nothing the Well was breathing, slow and soft, like a person drawing a sheet up.
+We went down in a line. Fitch first with the good rope, then Linnea with her pole, then Sorrel, then Lucan, and me. It was thirty pegs to the bridge. I counted them. Linnea's knee brace rang on every iron one, a small bright clank that the whole wall threw back at us, and by the fifth she'd stopped, set her jaw, and begun to climb with that leg held stiff and her pole in her teeth. "If you say anything," she said, round the pole, "I'll enter it." Nobody said anything. Every tenth peg had a notch cut in its top, the old haulers' count, and by the notches I could tell that the landing of the First lay fifty pegs below the bridge. By the tenth the lip had gone out of sight above us, and the town's lamps had come up on the right like a spill of coals, and the wall under my hands was cold and wet and furred with a pale moss that gave under my fingers like skin.
 
-"Eighty," said Linnea.
+"That's half," said Sorrel, from behind me, as I reached the thirtieth peg.
 
-We went.
+The bridge was a lie.
 
-Sorrel went first. She went through the gap like water over a weir, barefoot, with her hand flat on the stone, and two paces down she stopped and tilted her head. "Breathing in," she said. "Slow. It doesn't mind us." Lucan went after her. I went after Lucan. Linnea tied the end of Cindra's line to the iron ring with four knots and a look, and Fitch came last, backward, with the hay still on his shoulders, and stuck in the gap for one terrible second. Lucan took one arm and I took the other. He came through like a cork and a great deal of straw.
+I'd been picturing a bridge, the way you do. What lay across the gap looked more like a thing that had been a bridge in a fever. A slab of the wall had slid away at one time in the last forty years and taken the ledge with it, and across the hole, a cart's width, two ropes had been strung, thick as a man's arm and grey and furred like old rats. Boards hung from them. Most of the boards were gone. The ones that were left stood apart at odd distances, like the teeth of a very old dog, and one rail hung loose and swung a little in the wind.
 
-"Seventy-eight," said Linnea, from the top, and dropped down beside us. We pressed our backs to the wall under the lip.
+Lucan put a boot on the nearest board. It went through with a small dry sound. We never heard it land.
 
-The light slid over the parapet like spilled oil. Boots went by above our heads at the pace of men thinking about soup. Nobody looked down. Nobody ever has. The Office looks at the cage.
+"Wouldn't put a goose on it," said Fitch, with respect.
 
-When the last boot had gone we went down in a line with the wall on our left hands, and I counted my own breaths because I couldn't bear to count anything else. Behind me Linnea counted the knots aloud as the rope ran out through her fist. She counts the way other people pray, fast and without looking up.
+"It goes on past the gap," said Linnea. She was crouched at the end of the last peg with her pole pointing across the dark. "You see? The pegs start again on the far side. The Spiller goes on to the First landing. If we can't cross here, it's a staircase to nowhere."
 
-"Eleven. Twelve. Thirteen."
+"I can cross," I said.
 
-The track turned back on itself at the third knot and again at the ninth, and the lip road kept sliding in and out above us like a lid.
+"On what?"
 
-"Thirty-one. Thirty-two. If anyone falls off, I'd like it noted that I'm still counting."
+"On the wind."
 
-"Noted," said Lucan, behind me, dry as flour.
+There was a short silence. The wind went on blowing up the wall, steady as a hand on a back.
 
-At the forty-third knot the track doubled back under the road itself and widened to the size of a kitchen table, and we all sat down on it without being told. The lip road ran about fifteen paces over our heads. Below us the wall folded inward in a long cleft, like a page creased down the middle, and far down in the last of the light, across the crease, hung the bridge.
+"You haven't done a Draft since the autumn," said Lucan.
 
-It was two grey ropes and a ladder of planks. A third of the planks were gone. The rest hung at angles like the teeth in an old comb, and one of the handropes had parted and trailed away down into the dark. The wind came up the cleft and played the bridge like a bad harp.
+"I haven't had anything to do one off."
 
-"It's worse than she said," said Lucan.
+"You've got a great deal to do one off now," said Linnea. She laid her pole across the gap and squinted along it. "Three poles and a bit. Call it nine fathoms. And the wind's using up its hundred breaths while we stand here arguing." She was already taking the loose end of the good rope from Fitch, and I saw that she'd made up her mind, and that she'd hate it for the rest of the night.
 
-"She said rotten," said Linnea. "She didn't say rude."
+Fitch tied the rope round my chest himself. He used a knot he said was a bowline and tested it three times. He took the other end round his own waist, hooked his right boot behind the last peg, and sat down on the ledge like a boulder with opinions. "I'm very good at being an anchor," said Fitch. "I've practiced on dinner."
 
-"Three planks gone," said Sorrel, who can see a long way. "The rest are thinking about it."
+"Fitch," I said, low, while he drew the knot tight. "If it goes wrong, let go of the rope."
 
-Linnea had her thumb on the last knot she'd counted, and she was looking at the bridge with her mouth moving. "Seventy-one knots to the bridge head," she said. "Twelve fathoms across, if I'm any judge. Cindra's line is ninety. We want a handline on each side, and a lashing at each end, and a solid post to tie to on the far side that we haven't seen." She scratched a figure in the dust with the iron cap of her pole and looked at it. "We're short. By sixty fathoms."
+"No."
 
-"What do we do?"
+"It's a long way down for a man who's holding the other end."
 
-"Somebody finds another sixty fathoms of rope in a House where Vey counts the string." She took out the ledger and wrote it in the second column, hard. "And then somebody explains it to a Warden."
+"Then I'll let go of the peg, and I'll go down with you, and we'll both be extremely surprised." He gave the knot a last pull. "I'm not letting go of you, Emrys. It's the one thing I've never been bad at."
 
-I wasn't listening properly. I was looking at the far end of the bridge, where the planks went into the dark, and thinking of a boy on it, and the planks going, and what would be left between that boy and the bottom. The answer was air. Air is the only thing I have ever been any good at.
+I unbuckled the stone belt. It's the oldest habit I have, and the hardest to break. Four marks of river stones in seven pockets, and I'd worn it since the day I came to the House. I held it out, and Linnea took it without a word and hung it round her neck like a yoke.
 
-"No," said Linnea.
+Then I stepped off.
 
-"I haven't said anything."
+For a heartbeat there was nothing. Then the wind found me. It came up the wall and under my coat and took my weight the way a hand takes a plate, and I leaned out into it, flat, with my arms wide, and the Draft closed round me like a held breath. In the autumn a Draft of mine had carried me the length of a hallway and dropped me on my knees. This one carried me across nine fathoms of nothing. I went across the gap in eleven strides of the air. Below me the dark was so deep that it seemed to be breathing. The rope paid out behind me with a long whisper. And on the far ledge my boots touched stone, and I stood there with my heart going like a drum, on the far side of a bridge nobody would ever walk again, and I thought *I did that.*
 
-"You've got the face. It's the one you had at the window in the cage house. The 'I only want to look' face."
+Then I started to rise.
 
-"I only want to know what it does," I said. "Here, in the cleft. If the bridge goes with one of us on it, I'd like to know what the air does before I need it to."
+It was a small rise at first. A finger's width off the stone, then two. The Thinning had been waiting under the Draft, as it does, like a tide behind a gate, and now it came on all at once. I felt it in my fingertips first, a bright, tingling thinness, and then in my knees, and then my feet came off the ledge altogether and I hung there with my coat lifting about me like a flag.
 
-Nobody answered. Below us the Well drew its long slow breath.
+For one breath I forgot to be afraid. Far down the wall, fifty pegs below the bridge, a single yellow lamp burned on a ledge no bigger than a doorstep, and beyond it the Well opened into a black so wide that the lights of the lower Terraces lay in it like dropped seeds. That was the landing of the First. I could have hit it with a stone. I thought, quite clearly, that nothing in the Order said a word about the wall.
 
-"Tie it to me," said Fitch.
+*End,* I told it.
 
-He had already dug a coil of line out of his coat, along with a bun and a lot of hay. It was the House's washing line. He'd been told to bring rope, he said, and nobody had said whose.
+It didn't.
 
-"Fitch."
+*End. Now.*
 
-"I'm the heaviest thing on the Rim, Em. You're the lightest thing in the Well when you're being stupid. Between us we'll average." He said it quite lightly. Then he stopped, and looked at his hands. "I've never yet dropped a thing I was told to hold, Em. I'm not going to start with you, over a washing line."
+It went on being thin. It had its own opinion. I hung over the lip of the ledge with the dark under my boots and the thought of Anselm's chalk in my head, four strokes and an underline. *A Float won't end when he wants it to.* I'd never believed him. I'd thought he meant a long Float, a hard Float, the kind a stronger boy would have. It hadn't crossed my mind that he meant this one. It was a small one.
 
-I'd have liked to say that I didn't need holding. I didn't say it. He lay down on his stomach on the ledge with one boot wedged against a knob of rock, and Linnea knotted the washing line three times round the ankle.
+"Thale!" Lucan's voice came across the gap, low and sharp. "You're going up!"
 
-"A knot round a boot never lets go," said Fitch. "I've never lost one."
+"I know!"
 
-"You've never had a boy on the other end," said Lucan.
+"Fitch!"
 
-I tied the far end to my belt, through the loop beside the clasp, where Anselm's stone hangs with its four marks. The stones are all the Ballast I've got. They knock against my hip when I walk, and their weight is how I know I'm still the ground's. I stood at the lip of the ledge and put one hand flat on the cold air above the cleft, the way I'd done all autumn with a feather.
+The rope came taut with a snap that went through my whole chest. I swung out over the dark like a fish on a line, and heard Fitch grunt, and heard the peg ring under his boot. "I've got you," said Fitch. "I've got you. I'm hauling. Don't help."
 
-Every Gift of mine costs the same coin. It takes a little of my weight and doesn't give it back, and that's Thinning, and the belt is what keeps the debt from carrying me off. The Speaker had said to ask her again in a week. The week was tomorrow. I had spent it asking the air.
+"I'm not helping!"
 
-I asked the air under the ledge to come up.
+"You're kicking."
 
-It came like a hand under a tray. The cleft's cold breath, which had been going down, stopped and thought about it and turned over. My hair stood up. The loose end of the washing line lifted and stood out beside my knee.
+He hauled. It was the strangest crossing I've ever made. I came back over the gap like a kite on a string, light as a leaf, with my coat blown out behind me and my boots trailing, and Fitch pulling in the rope hand over hand like a man landing a very reluctant carp. Sorrel was counting under her breath. Linnea had her pole across her knees and her lips moving. I saw her face over the ledge, pale and fixed, and I heard her say, "Eighty. Ninety. A hundred."
 
-I stepped off.
+I came down on the near ledge at about a hundred and sixty. It wasn't a landing. It was a hover, a foot above the stone, with Fitch holding my belt loop, and Lucan hooking me by the collar. I was still too thin to stand. My feet scrabbled at the rock and went through the air above it.
 
-I'll say this once, because it's true and nobody will believe how long it lasted. For about as long as it takes to say it, it was wonderful. The air held me under the ribs the way water holds a swimmer. I went out over the cleft, and the ledge slid away behind me with four white faces on it, and the broken bridge swung under my boots, and the whole Well was breathing, and I wasn't afraid of it. I was ahead of it.
+"Two hundred," said Linnea. "Two hundred and twenty."
 
-Then I tried to come down.
+"Linnea, the wind's turning," said Sorrel suddenly.
 
-A Draft ends when you tell it to. I told it. The updraft let go of me like a hand opening, and I stayed where I was. The weight I'd spent went on being spent. The stones on my belt hung against my hip with no more weight than a purse of pennies, and I understood, with all the interest of a man reading his own name on a list, that I wasn't gliding any more.
+I felt it before she said it. The steady hand under my back went still, and for a breath the whole wall was quiet, and then the air came down. It came down the face of the rock in a cold slow slide, and my coat flapped against my legs, and the first of the lights appeared on the lip above us.
 
-I was rising.
+They were lanterns. There were five of them, in a line, moving along the rim road at a Warden's pace. They'd come round the hoist-house in good order, and now they were slowly sweeping the edge, one by one, with their long yellow beams going down the wall.
 
-"Em!" said Fitch.
+"They walk it every night since the Order," whispered Linnea. "I counted it. I counted it on the second night and I forgot to tell you."
 
-The washing line came taut at fifteen paces and took me by the belt like a hand on a collar. I swung out and up on the end of it. Behind me on the ledge there was a long hollow sliding noise, such as a cork makes leaving a bottle.
+"You forgot?"
 
-"That's my boot," said Fitch, with great clarity.
+"I'm a person!" hissed Linnea. "Lucan, don't look at me like that." She lunged for the dark lamp at her belt and put it out with her palm. "Everyone, down. Flat on the ledge. Thale, can you get down?"
 
-It was. It came off his foot and went up the line after me, and Fitch went after it on his stomach, grabbing, and caught it by the heel with both hands as it left the ledge. He lay along the stone with his bare foot in the air, being pulled toward the cleft by a boot. Lucan threw himself on Fitch's legs. Linnea sat on Lucan. They made a heap, and at the top of the heap, fifteen paces up the face on a washing line, hung a boy who weighed less than a bird and a boot that weighed the rest.
+"I can't!"
 
-"Don't wave," said Linnea, in a voice like a drawn wire. "You'll look like a flag."
+"Three hundred. Three hundred and ten."
 
-"I'm not waving."
+I was the only pale thing on that wall. I knew it. I hung in the dark a foot off the ledge with a rope round my chest and the beams creeping toward me, and what I felt wasn't fear. It was worse. It was the feeling of being an enormous, obvious fool, slowly lit.
 
-"You're doing something with your hands."
+"Three hundred and eleven," said Linnea. "Oh."
 
-"I'm holding on to the air."
+The thinness went out of me like a held breath. It left me all at once, with a sigh, and my feet came down on the stone with a thump, and Fitch let go of my collar. I dropped to my knees. My legs were shaking. My hands were like paper. I felt like a coat on a hook with nobody in it, and the beam from the nearest lantern slid down the wall above my head and stopped.
 
-"Well, stop it."
+It stopped right on us.
 
-I did stop. It didn't help. The boot hung under me at the end of the line and the line ran straight up from Fitch's fists, and I rose in slow small jerks as his grip slipped and caught, a hand's width and another, until I was level with the lip of the road, and the line gave a last hard tug and held. I hung there with my face at the height of the road's edge. I could have read the cobbles. I could see a spilled bean, a bent nail, a crack in the stone.
+Nobody moved. I knelt on the ledge with my face against the wet rock. I could hear the chains in the shaft, and the wind, and my own blood. In the autumn a Float of mine had lasted forty counts and ended the moment I stopped wanting it. This one had lasted three hundred and eleven. It had ended when it pleased. I understood, in that long cold stillness, exactly what I'd got, and exactly what it was going to cost, and that the two sums were the same sum.
 
-"Lanterns," said Sorrel, below me, so quietly that I hardly heard it.
+The beam held. Then I heard a single pair of boots come to the edge of the lip, directly above us, and stop.
 
-I hadn't been counting. Nobody had. Round the bend of the lip road came the first light.
+I looked up.
 
-It's not the cold that I remember, or the height, or the weight of the boot dragging at my belt. It's how plain it was. I had a face. I had a belt of river stones in a lantern's yellow light, and a boot that wasn't mine hanging off it. The Speaker had said she'd written a great many things about what I was. She hadn't yet written that I hung out over the Well on a washing line, at the end of Fitch's leg, like a kite.
+A long grey figure stood at the rim of the world with a lantern in one thin hand. He leaned out. I saw his narrow face turn down along the wall, and pause, and go very still. It was Dross. He was looking straight at a boy on his knees on a wall where nobody was meant to be, with a rope round his chest, beside a very large baker holding the other end.
 
-Six Wardens came along the road. They walked in a line, the lanterns swinging, boots on cobbles, and the first of them went past close enough to touch and never looked at me. He was looking at the supper he wasn't having. The second looked at the first. The third was talking, in the low voice of a man who had been talking for three nights, about the way his wife cut bread.
+For about four counts, neither of us breathed.
 
-The fifth was Dross.
+"Nothing on the wall," said Dross, loudly, over his shoulder. "Move along."
 
-I knew him by his height, and by his hands, which he holds clasped behind him as if they might otherwise start counting. He walked at the same pace as the rest. His lantern was held a little high. I saw the light climb the stable wall and swing along the parapet and come down the edge of the road, and I saw it find my boots. It stopped on them. Then it went up my legs, and my belt, and my hands, and the washing line, and last of all my face.
+The beam lifted away. The boots went back from the edge. And then, in a voice so low that the wind carried it down the face of the rock to me as clear as a coin dropped in a bowl, I heard him say, to nobody at all:
 
-It stayed there. I counted seven of my own heartbeats.
-
-He didn't turn his head. He didn't stop. His feet went on over the cobbles at the pace of the line, and the lantern lifted a little higher, so that its light went over me and on up the wall of the stable, as though I were a thing that had wandered into the wrong place and wasn't his to put a name to. He spoke to the road in front of him, in his small cracked proud voice, not loud, and not to me.
-
-"I am not here," said Dross. "I should like that written."
-
-The sixth Warden went by. The light went round the bend of the lip road, and the dark came back all at once, with a hush in it like a door closing in a house. Below me, someone let out a breath that had been held for a long time.
-
-I tried, very carefully, to come down.
-
-The line sang in Fitch's fists. I didn't move.
+"I am not here. I should like that written."
