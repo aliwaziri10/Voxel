@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `0b29e694` (2026-12-19 08:36 IST).
+Built from commit `dad6f3ba` (2026-12-19 08:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `dad6f3ba` 2026-12-19 08:38 IST: Book 5 LEDGER: chapter 9 facts and stamp (READ, SCANNED, FACTS); P2 second placement done
 - `0b29e694` 2026-12-19 08:36 IST: Book 5 ch.9: second cord leaves the bun and is back in Emrys's shirt (continuity gap found in ledger pass)
 - `6ad10036` 2026-12-19 08:35 IST: Book 5 ch.9 (The Slack): proofread and canon-checked, 9 fixes (fathom rod, Lowell headmaster and Order wording, Cindra hands Fitch the coil, similes, 
 - `bc4d8cfd` 2026-12-19 08:20 IST: Book 5 ch.9: staging fixes (wall shadow, Sorrel's hand on the parapet)
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fb8ed22b` 2026-12-19 07:52 IST: Book 5 ch.6 The Hauler's Track (2,483 words): Spiller scouting, rotten bridge, rope short, first small Float on Fitch's washing line, Dross at the lip
 - `6c5ab937` 2026-12-19 07:46 IST: Book 5 HANDOFF: chapters 1-5 pushed, ch.4 stamp owed, facts ch.5 fixed, next is ch.6
 - `9a790ec9` 2026-12-19 07:45 IST: Book 5 LEDGER: ch.5 stamp, new continuity facts (raid, slack, Deep Ache as taught, Spiller, Anselm numbers), ch.4 stamp owed
-- `741a23d6` 2026-12-19 07:45 IST: Book 5 ch.5 Soup and a Raid: canon-checked vs Books 1-4 and Book 5 canon lock; 6 continuity fixes (2849 words)
