@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `75f8d004` (2026-12-19 16:13 IST).
+Built from commit `828ec7f5` (2026-12-19 16:13 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `828ec7f5` 2026-12-19 16:13 IST: ZIA-APPROVED: Book 5 LEDGER_PART7: chapters 17 and 18 facts and stamps (READ, SCANNED, FACTS); next is chapter 19
 - `75f8d004` 2026-12-19 16:13 IST: ZIA-APPROVED: Book 5 chapter 18 (The Shale Rite) drafted; chapter 17 small fixes (Shale Band wording, two hedges)
 - `d263e71d` 2026-12-19 16:11 IST: ZIA-APPROVED: Book 5 chapter 17 (A Hundred Paces) drafted; LEDGER_PART7 created with claim for chapters 17 and 18
 - `d52d7f29` 2026-12-19 16:04 IST: Book 5 chapter 16: The Reckoner's Tally
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `38849dfe` 2026-12-19 14:17 IST: Book 5 chapter 12 (Flour): proofread and fact-check fixes (muddled roll line, Warden count, Thin duration, pole staging, hauler's ramp line)
 - `21f08230` 2026-12-19 14:13 IST: Book 5 chapter 12 (Flour) drafted, scanned, 2,380 words
 - `9e7f46a5` 2026-12-19 14:11 IST: Book 5 chapter 11 (The Man on the Steps) drafted, scanned, 2,560 words
-- `7f960953` 2026-12-19 14:08 IST: Book 5 LEDGER_PART2: chapter 10 facts and stamp (READ, SCANNED, FACTS); new file so LEDGER.md need not be resent
