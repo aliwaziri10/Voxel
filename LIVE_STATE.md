@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `dad6f3ba` (2026-12-19 08:38 IST).
+Built from commit `d54756f4` (2026-12-19 08:38 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | ok |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | ok |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | STALE: chapters changed after the last handoff or status update |
-| `novels/the-unsinking-book-5` | 9 | 9 | 2026-12-19 08:36 IST | 2026-12-19 07:46 IST | STALE: chapters changed after the last handoff or status update |
+| `novels/the-unsinking-book-5` | 9 | 9 | 2026-12-19 08:36 IST | 2026-12-19 08:38 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-19 01:26 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d54756f4` 2026-12-19 08:38 IST: Book 5 HANDOFF: correct the verification time (IST)
+- `39c7b4b1` 2026-12-19 08:38 IST: Book 5 LEDGER: correct the chapter 9 stamp time (IST)
+- `5c1937ec` 2026-12-19 08:38 IST: Book 5 HANDOFF: bring up to date (chapters 1 to 9 exist, chapter 9 stamped, next is chapter 10, standing proofread-and-ledger rule)
 - `dad6f3ba` 2026-12-19 08:38 IST: Book 5 LEDGER: chapter 9 facts and stamp (READ, SCANNED, FACTS); P2 second placement done
 - `0b29e694` 2026-12-19 08:36 IST: Book 5 ch.9: second cord leaves the bun and is back in Emrys's shirt (continuity gap found in ledger pass)
 - `6ad10036` 2026-12-19 08:35 IST: Book 5 ch.9 (The Slack): proofread and canon-checked, 9 fixes (fathom rod, Lowell headmaster and Order wording, Cindra hands Fitch the coil, similes, 
@@ -47,6 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9ce6e130` 2026-12-19 08:03 IST: Book 5 LEDGER: chapters 4 and 6 read, scanned, canon-checked and stamped; facts for both added; party now mid-Float on the Spiller
 - `09a1bd53` 2026-12-19 08:03 IST: Book 5 ch.6 proofread and canon-checked: river stones, rope short by sixty fathoms, Fitch line made safe
 - `2852918f` 2026-12-19 08:03 IST: Book 5 ch.4 proofread and canon-checked: Sealing (not Standing) for the Slate Warden, "fifth day of spring", Speaker contracts
-- `fb8ed22b` 2026-12-19 07:52 IST: Book 5 ch.6 The Hauler's Track (2,483 words): Spiller scouting, rotten bridge, rope short, first small Float on Fitch's washing line, Dross at the lip
-- `6c5ab937` 2026-12-19 07:46 IST: Book 5 HANDOFF: chapters 1-5 pushed, ch.4 stamp owed, facts ch.5 fixed, next is ch.6
-- `9a790ec9` 2026-12-19 07:45 IST: Book 5 LEDGER: ch.5 stamp, new continuity facts (raid, slack, Deep Ache as taught, Spiller, Anselm numbers), ch.4 stamp owed
