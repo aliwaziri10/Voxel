@@ -10,8 +10,8 @@ this block about chapter counts or files, this block is right.
 - Chapters on main: **33** (highest: **33**), 83,683 words in all.
 - Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_33.md` (pushed 2026-12-20 20:16 IST).
 - Missing numbers below the highest: none.
-- Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
-- Ledger files: `LEDGER.md`, `LEDGER_PART10.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`, `LEDGER_PART8.md`, `LEDGER_PART9.md`. New entries go in the newest part file.
+- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger files: `LEDGER.md`, `LEDGER_PART10.md`, `LEDGER_PART11.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`, `LEDGER_PART8.md`, `LEDGER_PART9.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
