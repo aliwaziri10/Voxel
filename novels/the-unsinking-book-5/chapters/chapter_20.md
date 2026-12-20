@@ -128,7 +128,7 @@ I didn't know what Fitch's face did. I could hear it.
 
 We walked on. I'd like to tell you that it was brave. It was mostly a shuffle. We had no rope, or rather we had two ends of one, and so we took one another by whatever we could find, Lucan's fist in my belt, Linnea's hand on his shoulder, Fitch with Sorrel pressed against his side and her small cold fingers in his, and we went down the Dark Mile in a clump, like frightened sheep, with the wall under my left palm and my own weight coming and going at my hip like a tide. Dross counted. I'd never heard that thin voice so welcome. A thousand and ten. A thousand and eleven. Behind us, fourteen paces and a hair back, where the cold ended in the dark like the edge of a pond, I heard Ferrow's quiet feet keep our pace, and I understood that for the rest of the mile he intended to stay exactly there.
 
-I don't know how long it was. Linnea said afterward that it was about the length of a church service. I think it was longer. My teeth ached. My ears sang. The stones on my belt weighed no more than a purse of seeds, and Lucan, who has never once complained of anything, said at one point through his teeth, "You're lifting me, Thale," and I said, "Sorry," and he said, "I'll put it in the minutes."
+I don't know how long it was. Linnea said afterward that it was about the length of a hearing. I think it was longer. My teeth ached. My ears sang. The stones on my belt weighed no more than a purse of seeds, and Lucan, who has never once complained of anything, said at one point through his teeth, "You're lifting me, Thale," and I said, "Sorry," and he said, "I'll put it in the minutes."
 
 "A thousand and ninety-nine," said Dross. "A thousand and a hundred. Master Thale."
 
