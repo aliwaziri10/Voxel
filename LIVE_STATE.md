@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3a21d34f` (2026-12-20 13:02 IST).
+Built from commit `9ad6b18f` (2026-12-20 13:05 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 20 | 20 | 2026-12-20 13:02 IST | 2026-12-20 11:54 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 11:53 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 21 | 21 | 2026-12-20 13:05 IST | 2026-12-20 13:03 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 13:03 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `9ad6b18f` 2026-12-20 13:05 IST: Book 5 chapter 21: The Fourth Terrace
+- `1cb4b4f4` 2026-12-20 13:03 IST: Book 5 chapter 20: "church service" replaced with "hearing" (no churches in the canon)
+- `768af7bf` 2026-12-20 13:02 IST: Book 5 chapter 19: Thinning timing matches chapter 17 (down tomorrow evening); no balloons or churches; two narration lines contracted
+- `c5693a07` 2026-12-20 13:02 IST: Book 5 chapter 18: remove unverified "since she was eight" (now "since we were small"); Stair line no longer says "in the dark"
+- `f1699fc5` 2026-12-20 13:02 IST: Book 5 chapter 17: shelter timing matches chapter 16 (held through the night, fell at the fourth watch); hedge removed
 - `3a21d34f` 2026-12-20 13:02 IST: Book 5 chapter 16: Dross's crooked arm is the right (Book 3); the ring is held through the night so chapter 17 matches
 - `8092c037` 2026-12-20 13:00 IST: Book 5: LEDGER_PART6 (chapter 16 stamp and facts)
 - `7fa954b2` 2026-12-20 11:54 IST: ZIA-APPROVED: Book 5 LEDGER_PART7: chapters 19 and 20 facts, canon fixes and stamps (READ, SCANNED, FACTS); next is chapter 21
@@ -45,8 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2e9a55ab` 2026-12-19 16:37 IST: Restore Book 5 chapter 6 to the proofread, canon-checked version (09a1bd53); revert my overwrite
 - `d3bdbd75` 2026-12-19 16:37 IST: Restore Book 5 chapter 5 to the canon-checked version (741a23d6); revert my overwrite
 - `94be86e2` 2026-12-19 16:28 IST: Book 5: LEDGER, HANDOFF and series STATUS updated for chapters 4 to 6
-- `21792277` 2026-12-19 16:27 IST: Book 5 chapter 6 (The Hauler's Track) drafted, scanned, 2327 words
-- `1769dc03` 2026-12-19 16:25 IST: Book 5 chapter 5 (Soup and a Raid) drafted, scanned, 2652 words
-- `ccffc806` 2026-12-19 16:21 IST: ZIA-APPROVED: Book 5 chapter 19 (The Gallery Mouth) drafted
-- `828ec7f5` 2026-12-19 16:13 IST: ZIA-APPROVED: Book 5 LEDGER_PART7: chapters 17 and 18 facts and stamps (READ, SCANNED, FACTS); next is chapter 19
-- `75f8d004` 2026-12-19 16:13 IST: ZIA-APPROVED: Book 5 chapter 18 (The Shale Rite) drafted; chapter 17 small fixes (Shale Band wording, two hedges)
