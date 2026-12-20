@@ -7,10 +7,10 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **20** (highest: **20**), 51,497 words in all.
+- Chapters on main: **20** (highest: **20**), 51,510 words in all.
 - Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_20.md` (pushed 2026-12-20 11:53 IST).
 - Missing numbers below the highest: none.
-- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
@@ -30,7 +30,7 @@ this block about chapter counts or files, this block is right.
 | 13 | 2,542 | 2026-12-19 14:24 IST |
 | 14 | 2,409 | 2026-12-19 15:19 IST |
 | 15 | 2,598 | 2026-12-19 16:01 IST |
-| 16 | 2,743 | 2026-12-19 16:04 IST |
+| 16 | 2,756 | 2026-12-20 13:02 IST |
 | 17 | 2,415 | 2026-12-19 16:13 IST |
 | 18 | 2,493 | 2026-12-19 16:13 IST |
 | 19 | 2,794 | 2026-12-20 11:53 IST |
