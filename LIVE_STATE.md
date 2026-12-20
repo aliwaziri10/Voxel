@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `cce93940` (2026-12-20 17:23 IST).
+Built from commit `8847a721` (2026-12-20 17:24 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 28 | 28 | 2026-12-20 17:23 IST | 2026-12-20 17:23 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 17:23 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 28 | 28 | 2026-12-20 17:24 IST | 2026-12-20 17:24 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 17:24 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8847a721` 2026-12-20 17:24 IST: Book 5 chapter 28 proofread: Ferrow's voice back to his contracted baseline, US spelling (apologize), cup line fixed (Loam steps, not the Spiller), re
 - `cce93940` 2026-12-20 17:23 IST: Book 5 chapter 27: plant "the bridge" between the two holders so chapter 28's hook lands
 - `7e4f1b1b` 2026-12-20 17:23 IST: Book 5 chapter 26 proofread: US spelling (color), one awkward reel line fixed
 - `211e95d7` 2026-12-20 13:51 IST: Book 5 chapters 26 to 28 (The Hollow, Tull's Question, What Ferrow Brought)
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1cb4b4f4` 2026-12-20 13:03 IST: Book 5 chapter 20: "church service" replaced with "hearing" (no churches in the canon)
 - `768af7bf` 2026-12-20 13:02 IST: Book 5 chapter 19: Thinning timing matches chapter 17 (down tomorrow evening); no balloons or churches; two narration lines contracted
 - `c5693a07` 2026-12-20 13:02 IST: Book 5 chapter 18: remove unverified "since she was eight" (now "since we were small"); Stair line no longer says "in the dark"
-- `f1699fc5` 2026-12-20 13:02 IST: Book 5 chapter 17: shelter timing matches chapter 16 (held through the night, fell at the fourth watch); hedge removed
