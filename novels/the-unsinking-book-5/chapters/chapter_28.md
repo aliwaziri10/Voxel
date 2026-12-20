@@ -66,19 +66,19 @@ He had come up without a sound, as he always did, with his hands open at his sid
 
 Tull looked at him for some time. "At the rail," he said. "Ten paces. The cord stays on."
 
-"I should not dream of removing it."
+"I shouldn't dream of removing it."
 
 The rail ran along the Well side of the shelf, a waist-high bar of black iron on stone posts, and beyond it was nothing at all. I had walked beside the Well for nine days. I had never got used to it. The wall went down in grey ledges into grey air and then into blue, and a long breath of colder air came up the face and moved my hair. I was a hand off the ground and tied to a boy twenty paces away, with my cold in a ring round my ribs, and the only living person within arm's reach was a Flint with bare hands.
 
-"You will forgive me for choosing the rail," said Ferrow. "I find that I like to see what I am standing next to."
+"You'll forgive me for choosing the rail," said Ferrow. "I find that I like to see what I'm standing next to."
 
 "You said you wouldn't touch me above the Fifth. This is the Fifth."
 
-"And I have not." He looked at the cord that ran from my wrist, across the stone, to Fitch's boot. "I observe that you are standing within reach of an unfenced drop on three paces of cord that I could cut with a thumbnail, and that I have not. I mention it only because you were counting."
+"And I haven't." He looked at the cord that ran from my wrist, across the stone, to Fitch's boot. "I observe that you're standing within reach of an unfenced drop on three paces of cord that I could cut with a thumbnail, and that I haven't. I mention it only because you were counting."
 
 "I was."
 
-"Do go on. It is the most reasonable thing anyone has done in this town."
+"Do go on. It's the most reasonable thing anyone has done in this town."
 
 I waited. A courteous man is dreadful to wait for. He turned his face a little into the wind, and for a moment he looked not like an enemy at all but like a clerk at the end of a long day.
 
@@ -86,19 +86,19 @@ I waited. A courteous man is dreadful to wait for. He turned his face a little i
 
 I had known it for months, and it still went through me like cold water.
 
-"On a pillar of the Crown, on the order of a man who wished to see who would climb. You climbed. You and your friends. And nothing at all answered, which I took at the time for a failure, and have since come to think was merely a delay." He spoke without heat. "I regret it, Master Thale. I regret it for exactly as long as it is useful to do so, and a little longer. I thought you should hear that said by the man who did it."
+"On a pillar of the Crown, on the order of a man who wished to see who would climb. You climbed. You and your friends. And nothing at all answered, which I took at the time for a failure, and have since come to think was merely a delay." He spoke without heat. "I regret it, Master Thale. I regret it for exactly as long as it's useful to do so, and a little longer. I thought you should hear that said by the man who did it."
 
 "Is that what you brought me? An apology?"
 
-"No. I do not apologise. I observe." He opened his bag, and I braced for a blade, and he took out a tin cup. It was the little cup he had set before each of us on the Loam steps, and it was empty. He set it on the rail between us. "That is what I brought. I brought five of them down the Spiller, and I have one left, and I find I cannot put it to its use. I mention it because I do not intend to help you, and I should not like you to think the cup was a kindness."
+"No. I don't apologize. I observe." He opened his bag, and I braced for a blade, and he took out a tin cup. It was the little cup he had set before each of us on the Loam steps, and it was empty. He set it on the rail between us. "That's what I brought. I set five of them out on the Loam steps, and I find I can't put this one to its use. I mention it because I don't intend to help you, and I shouldn't like you to think the cup was a kindness."
 
 "I never thought it was."
 
-"Good." He looked at it. "I have been to every one of her stations, a day ahead of you. I do not mean I know what they are. I mean that I arrive, and I find a door, and the door is shut, and I do not know how to be let in. I am a man who has spent his life being let in, Master Thale. I find it disagreeable to be refused by a woman who is not there."
+"Good." He looked at it. "I've been to every one of her stations, a day ahead of you. I don't mean I know what they are. I mean that I arrive, and I find a door, and the door is shut, and I don't know how to be let in. I'm a man who has spent his life being let in, Master Thale. I find it disagreeable to be refused by a woman who isn't there."
 
 "She didn't stop at three," I said.
 
-"No." He turned his head, and for the first time I saw that he was frightened. It was a small thing, a stillness. "She did not stop at three. I do not think she stopped at the Fifth. And the Captain is correct, whatever else he is, that there is a thing at the bottom, and that it counts."
+"No." He turned his head, and for the first time I saw that he was frightened. It was a small thing, a stillness. "She didn't stop at three. I don't think she stopped at the Fifth. And the Captain is right, whatever else he is, that there's a thing at the bottom, and that it counts."
 
 I said what I'd been wanting to say since the Dark Mile. "You told us you'd only ever followed her. In the dark. You said someone has to."
 
@@ -110,7 +110,7 @@ Ferrow looked at me with his pale courteous eyes. "Yes," he said.
 
 There is nothing to say to that. I didn't say it.
 
-"I shall not help you," he said again, as if repeating a rule. "I shall be nearby when it is done, which is a different thing, and a worse one. Whatever the Captain decides at dusk, I shall be wherever you are, fourteen paces and a hair behind. I thought you should know that someone has to." He picked up the tin cup, and turned it once in his fingers, and put it in his bag. "Thank you for the conversation. It was very much what I hoped."
+"I shall not help you," he said again, as if repeating a rule. "I shall be nearby when it's done, which is a different thing, and a worse one. Whatever the Captain decides at dusk, I shall be wherever you are, fourteen paces and a hair behind. I thought you should know." He picked up the tin cup, and turned it once in his fingers, and put it in his bag. "Thank you for the conversation. It was very much what I hoped."
 
 He walked away. He went back to his two guards and gave them a small bow, and they looked at each other.
 
