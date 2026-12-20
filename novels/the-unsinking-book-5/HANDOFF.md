@@ -1,5 +1,41 @@
 # Handoff: The Unsinking, Book 5 (The Open Shaft)
 
+<!-- AUTO:CHAPTERS:START -->
+## Live chapter count (written by a script, never edit by hand)
+
+Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
+session or profile pushed. If a hand-written line in this file disagrees with
+this block about chapter counts or files, this block is right.
+
+- Chapters on main: **19** (highest: **19**), 48,798 words in all.
+- Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_19.md` (pushed 2026-12-19 16:21 IST).
+- Missing numbers below the highest: none.
+- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger files: `LEDGER.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`. New entries go in the newest part file.
+
+| Chapter | Words | Last pushed |
+|---|---|---|
+| 1 | 2,580 | 2026-12-19 01:01 IST |
+| 2 | 2,644 | 2026-12-19 01:05 IST |
+| 3 | 2,573 | 2026-12-19 07:30 IST |
+| 4 | 2,867 | 2026-12-19 08:03 IST |
+| 5 | 2,849 | 2026-12-19 16:37 IST |
+| 6 | 2,480 | 2026-12-19 16:37 IST |
+| 7 | 2,348 | 2026-12-19 08:07 IST |
+| 8 | 2,371 | 2026-12-19 08:11 IST |
+| 9 | 2,485 | 2026-12-19 08:36 IST |
+| 10 | 2,692 | 2026-12-19 14:07 IST |
+| 11 | 2,546 | 2026-12-19 14:11 IST |
+| 12 | 2,369 | 2026-12-19 14:17 IST |
+| 13 | 2,542 | 2026-12-19 14:24 IST |
+| 14 | 2,409 | 2026-12-19 15:19 IST |
+| 15 | 2,598 | 2026-12-19 16:01 IST |
+| 16 | 2,743 | 2026-12-19 16:04 IST |
+| 17 | 2,415 | 2026-12-19 16:13 IST |
+| 18 | 2,493 | 2026-12-19 16:13 IST |
+| 19 | 2,794 | 2026-12-19 16:21 IST |
+<!-- AUTO:CHAPTERS:END -->
+
 STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 14 ARE WRITTEN AND PUSHED (verified against live GitHub 2026-12-19 09:50 IST; chapter 14 pushed in 30944969). Stamps: chapters 4 and 6 to 14 are READ, SCANNED, FACTS (chapter 10 stamp in LEDGER_PART2.md, chapters 11 and 12 in LEDGER_PART3.md, chapter 13 in LEDGER_PART4.md, chapter 14 in LEDGER_PART5.md). Chapter 3 is SCANNED only (a READ by a second pass is owed), chapter 5 is canon-checked with a second READ owed, and chapters 1 and 2 have scan notes but no STAMP line: do those reads when there is a gap, in strict order, and stamp them. Next chapter to draft: chapter 15 (The Stair, Mended, March 24, intensity 4), after a 2 to 4 sub-beat plan. It must OPEN ON THE BOWL (March 23, the market: the sergeant has asked Tarn's apprentice to shape a bowl; resolve it first, see LEDGER_PART5.md), then cut to the Shale Stair on March 24.
 
 ## Read first (in this order)

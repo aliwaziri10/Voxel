@@ -1,5 +1,20 @@
 # Status: The Unsinking (folder: the-unsinking-series)
 
+<!-- AUTO:CHAPTERS:START -->
+## Live chapter counts (written by a script, never edit by hand)
+
+Rebuilt from the repo after every push by scripts/make_live_state.py. If a
+hand-written line in this file disagrees with this table, this table is right.
+
+| Book folder | Chapters on main | Highest | Words | Newest chapter pushed |
+|---|---|---|---|---|
+| `the-unsinking-book-1` | 40 | 40 | 96,960 | 2026-12-14 04:06 IST |
+| `the-unsinking-book-2` | 40 | 40 | 94,748 | 2026-12-17 18:50 IST |
+| `the-unsinking-book-3` | 40 | 40 | 98,209 | 2026-12-17 11:47 IST |
+| `the-unsinking-book-4` | 40 | 40 | 92,513 | 2026-12-14 04:06 IST |
+| `the-unsinking-book-5` | 19 | 19 | 48,798 | 2026-12-19 16:21 IST |
+<!-- AUTO:CHAPTERS:END -->
+
 Updated 2026-12-19. Read CANON_GUARD.md first, then ARC_TWO_DECISIONS.md. LIVE_STATE.md in the repo root is the live count.
 
 ## Names
