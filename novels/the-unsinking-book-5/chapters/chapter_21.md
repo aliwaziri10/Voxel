@@ -124,11 +124,11 @@ She was thin and straight and grey, in a Slate Keeper's long coat with the Band,
 
 "I am obliged," said Dross.
 
-"Don't be. You're about to lose your prisoners." She turned to the rest of us. "A Slate Warden can take up any person on any Terrace, and hold them. But he holds them by the Fourth's custody, and the Fourth ends where the Granite Ramp starts. At the foot of it there's a post and a boundary stone. After that it's Tull's. He's not a Warden, and he's not mine, and no foot of page six has ever run on his ground."
+"Don't be. You're about to lose your prisoners." She turned to the rest of us. "A Slate Warden can take up any person on any Terrace, and hold them. But he holds them by the Fourth's custody, and the Fourth ends where the Granite Ramp starts. At the head of it there's a post and a boundary stone. After that it's Tull's. He's not a Warden, and he's not mine, and no foot of page six has ever run on his ground."
 
 "Then they are no longer in custody," said Dross.
 
-"They're no longer in *yours.* They're in whatever Tull decides." She tapped her chalk against her palm. "And the Order says to hold them on the First Terrace. I can't have them held on the First Terrace if I let them go. So I'll tell you what I can do. I can send you to the foot of the Ramp, under my own seal, with the street walls laid down all the way, so that nobody on the Fourth lays a hand on you between here and there. I can't do more. The post at the foot's my last word."
+"They're no longer in *yours.* They're in whatever Tull decides." She tapped her chalk against her palm. "And the Order says to hold them on the First Terrace. I can't have them held on the First Terrace if I let them go. So I'll tell you what I can do. I can send you to the head of the Ramp, under my own seal, with the street walls laid down all the way, so that nobody on the Fourth lays a hand on you between here and there. I can't do more. The post at the head's my last word."
 
 "And after?" said Linnea.
 
