@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `41eb08b2` (2026-12-20 17:49 IST).
+Built from commit `5a71ca1b` (2026-12-20 17:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 29 | 29 | 2026-12-20 17:45 IST | 2026-12-20 17:47 IST | ok |
+| `novels/the-unsinking-book-5` | 29 | 29 | 2026-12-20 17:52 IST | 2026-12-20 17:49 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 17:47 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `5a71ca1b` 2026-12-20 17:52 IST: Book 5 ch29: fact-check fixes (bun song, circle holds Emrys and Sorrel only, similes varied, belt years removed, one added beat)
 - `41eb08b2` 2026-12-20 17:49 IST: Book 5 ledger part 10: CLAIM chapter 29 (read, fix, stamp) and chapters 30 to 32 (17:50 IST)
 - `33831eef` 2026-12-20 17:45 IST: Book 5 chapter 29 proofread: Fitch's skipped numbers now fifteen and sixteen, two lines contracted, do-something hedge removed
 - `ca912e92` 2026-12-20 17:44 IST: Book 5 chapter 29: The Last Shelter
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `675b7af9` 2026-12-20 13:18 IST: Book 5 chapter 24: Standing Law
 - `7fc63259` 2026-12-20 13:09 IST: Book 5: LEDGER_PART8 (chapters 21 to 23 facts and stamps; second-read fixes to chapters 15 to 20)
 - `c5e0281c` 2026-12-20 13:09 IST: Book 5 chapter 23: The Granite Ramp
-- `88b87e63` 2026-12-20 13:07 IST: Book 5 chapter 22: Eight Draws
