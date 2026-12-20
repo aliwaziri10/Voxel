@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3a223f1c` (2026-12-20 20:12 IST).
+Built from commit `e35ca54e` (2026-12-20 20:16 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 32 | 32 | 2026-12-20 20:12 IST | 2026-12-20 20:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 20:12 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 33 | 33 | 2026-12-20 20:16 IST | 2026-12-20 20:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 20:13 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `e35ca54e` 2026-12-20 20:16 IST: Book 5 ch.33 The Shaft (2,920 words): the open shaft, Emrys crosses first on Draft and the updraft, anchored by Fitch; Ferrow: "I should like to go fi
 - `3a223f1c` 2026-12-20 20:12 IST: Book 5 ch.32: pole is a spear on a rack (no rifles in this world); Hesper explains why the relief gap runs longer than four counts
 - `7eb8c728` 2026-12-20 20:12 IST: Book 5 ch.12: replace the gun simile (no guns in Books 1-4) with a slammed trapdoor
 - `90b662a8` 2026-12-20 18:24 IST: Book 5 ledger part 10: stamp chapter 32 (READ, SCANNED, FACTS), facts, flags, where the party is
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `33831eef` 2026-12-20 17:45 IST: Book 5 chapter 29 proofread: Fitch's skipped numbers now fifteen and sixteen, two lines contracted, do-something hedge removed
 - `ca912e92` 2026-12-20 17:44 IST: Book 5 chapter 29: The Last Shelter
 - `1feeaa8e` 2026-12-20 17:43 IST: Book 5 ledger part 10: stamp chapters 26 to 28 (READ, SCANNED, FACTS), claim chapters 29 to 31
-- `d816b1ec` 2026-12-20 17:42 IST: Book 5 chapter 28 second read: eleven days beside the Well (not nine), tether is Fitch's boot (not twenty paces), two lines contracted
