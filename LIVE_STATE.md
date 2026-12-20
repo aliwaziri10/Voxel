@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2575b25c` (2026-12-20 20:17 IST).
+Built from commit `3e075052` (2026-12-20 20:17 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 33 | 33 | 2026-12-20 20:16 IST | 2026-12-20 20:16 IST | ok |
+| `novels/the-unsinking-book-5` | 33 | 33 | 2026-12-20 20:16 IST | 2026-12-20 20:17 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 20:16 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `3e075052` 2026-12-20 20:17 IST: Book 5 LEDGER_PART11: correct the ch.1-5 second-read line (done this session, not earlier) and Ferrow's Flint citation
 - `2575b25c` 2026-12-20 20:17 IST: Book 5 LEDGER_PART11: Hesper provenance, all earlier flags closed, second READ of ch.21-32, ch.12/32 fixes, ch.33 stamp and facts
 - `e35ca54e` 2026-12-20 20:16 IST: Book 5 ch.33 The Shaft (2,920 words): the open shaft, Emrys crosses first on Draft and the updraft, anchored by Fitch; Ferrow: "I should like to go fi
 - `3a223f1c` 2026-12-20 20:12 IST: Book 5 ch.32: pole is a spear on a rack (no rifles in this world); Hesper explains why the relief gap runs longer than four counts
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5a71ca1b` 2026-12-20 17:52 IST: Book 5 ch29: fact-check fixes (bun song, circle holds Emrys and Sorrel only, similes varied, belt years removed, one added beat)
 - `41eb08b2` 2026-12-20 17:49 IST: Book 5 ledger part 10: CLAIM chapter 29 (read, fix, stamp) and chapters 30 to 32 (17:50 IST)
 - `33831eef` 2026-12-20 17:45 IST: Book 5 chapter 29 proofread: Fitch's skipped numbers now fifteen and sixteen, two lines contracted, do-something hedge removed
-- `ca912e92` 2026-12-20 17:44 IST: Book 5 chapter 29: The Last Shelter
