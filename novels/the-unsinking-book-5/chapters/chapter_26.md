@@ -54,7 +54,7 @@ He did it without hurry, a quarter turn, so that he faced the long left-hand wal
 
 Across the hall Ferrow lifted his cup, found it empty, and set it down with a little click, like a man applauding very politely with one finger.
 
-The sixth call came through the oak doors, one flat shout, "Watch!", and the lamp-boys came in on bare feet with brass snuffers. They went down the hall and put out every grey lamp that was left, one after another, and each one went out with a small wet tick. I counted thirty-one. The boys went out again. The hall turned the colour of the inside of a slate, and under the oak doors a thread of paler grey appeared that hadn't been there before.
+The sixth call came through the oak doors, one flat shout, "Watch!", and the lamp-boys came in on bare feet with brass snuffers. They went down the hall and put out every grey lamp that was left, one after another, and each one went out with a small wet tick. I counted thirty-one. The boys went out again. The hall turned the color of the inside of a slate, and under the oak doors a thread of paler grey appeared that hadn't been there before.
 
 "First light," whispered Hesper. "One."
 
@@ -90,7 +90,7 @@ The cell was five paces long and three wide, cut square in the rock behind the h
 
 Cut into the left wall was a ledge, and on the ledge somebody had set out three things in a row, as neatly as a grocer.
 
-A reel. It was an old reel, wound with a measuring cord, half of it paid out and the rest wound tight, with a knot in the line every fathom. She had gone out of Highmarch with a measuring cord and no word to anyone. Here was one. A lamp, small and hooded, with the wick trimmed and a cap of wax over the oil, as if she had meant to come back and find it ready. A little clay pot with a lid, and in the pot, when Linnea lifted the lid, a handful of chalk stubs worn down to the width of a thumbnail. And leaning in the corner against the rock, short enough to have been cut for a child, with a grip worn smooth and dark as old harness, a staff.
+A reel. It was an old reel, wound with a measuring cord, half of it paid out and the rest wound tight, with a knot in the line every fathom. She had gone out of Highmarch with a measuring cord and no word to anyone, and here was the cord. A lamp, small and hooded, with the wick trimmed and a cap of wax over the oil, as if she had meant to come back and find it ready. A little clay pot with a lid, and in the pot, when Linnea lifted the lid, a handful of chalk stubs worn down to the width of a thumbnail. And leaning in the corner against the rock, short enough to have been cut for a child, with a grip worn smooth and dark as old harness, a staff.
 
 I didn't touch it. I stood and looked, and the cold in me hadn't moved, and nobody said anything.
 
