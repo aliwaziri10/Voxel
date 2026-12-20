@@ -94,7 +94,7 @@ I had been waiting for it since the landing. I had told myself it would be at th
 
 The hook tore out of the neck of the sack with a long soft ripping noise like a sheet torn down the middle, and I went down the hoist well with the sack round me and a hundred pounds of meal falling beside me. It took longer than it should have, because the last of the Thinning still had me by the collar. Then the bin by the hopper came up under my back like a feather bed, and the world went white.
 
-It went off like a gun. There is no other way to say it. A hundred pounds of meal from the top of the mill, and a boy on top of it, landing in a bin already full. It came up through the floors in one great hollow cough, a soft white column that filled the whole mill in the time it takes to say so. A Warden shouted. Another began to sneeze. The officer said, quite loudly, in his flat voice, "What was *that*?" and then began to cough, and couldn't stop.
+It went off like a slammed trapdoor. There is no other way to say it. A hundred pounds of meal from the top of the mill, and a boy on top of it, landing in a bin already full. It came up through the floors in one great hollow cough, a soft white column that filled the whole mill in the time it takes to say so. A Warden shouted. Another began to sneeze. The officer said, quite loudly, in his flat voice, "What was *that*?" and then began to cough, and couldn't stop.
 
 "Statue!" a Warden cried, through the white. "Sir, the statue! It's moving!"
 
