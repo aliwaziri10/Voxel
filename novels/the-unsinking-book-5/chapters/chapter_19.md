@@ -34,7 +34,7 @@ I believe my mouth fell open.
 
 "I'm not a child," said Sorrel.
 
-"The Order says *Sorrel, of the House.* I shall use that." He was not smiling. I don't believe he has ever smiled in his life. "I take up five persons. I shall hold them. I regret to say that the Order requires me to hold them on the First Terrace, and the First Terrace lies above us, and I shall begin by holding them in the direction of the Fourth. It is a matter of routing. The Order is silent on routing."
+"The Order says *Sorrel, of the House.* I shall use that." He wasn't smiling. I don't believe he has ever smiled in his life. "I take up five persons. I shall hold them. I regret to say that the Order requires me to hold them on the First Terrace, and the First Terrace lies above us, and I shall begin by holding them in the direction of the Fourth. It is a matter of routing. The Order is silent on routing."
 
 "And your sister's bees?" said Lucan faintly.
 
@@ -78,7 +78,7 @@ Linnea had gone to the foot of the wall and begun to pace. She did it as I'd see
 
 "Reckoner," I said.
 
-Haskell looked at me. It was the long, level, unillusioned look that she had given me across the cellar, and I knew that she'd decided something about my neck.
+Haskell looked at me. It was the long, level, unillusioned look that she had given me across the cellar, and I knew that she had made up her mind about my neck.
 
 "Count yourselves," said Haskell. "Every night. It's all that the stick has ever been for." She struck it once on the ground. "Go on. They're coming off the lip."
 
@@ -88,7 +88,7 @@ The post at the arch was a Shale sergeant and a Shale boy. The sergeant was a bi
 
 "Hold there," said the sergeant.
 
-"Sergeant," said Dross. He took a paper out of his coat. It was the packet from the Speaker, with the flat ring in grey wax, and he held it up in front of him the way he'd held the candle. "Warden Dross, Fourth Terrace, Slate. I am taking up five persons named in the Order of the Twelfth Day, under Standing Order eleven. They are in my custody. That is five."
+"Sergeant," said Dross. He took a paper out of his coat. It was the packet from the Speaker, with the flat ring in grey wax, and he held it up in front of him the way he'd held the candle. "Warden Dross, Fourth Terrace, Slate. I am taking up five persons named in the Order of the Second Day, as widened at the mill. They are in my custody. That is five."
 
 "A Slate Warden can't take up on the Third."
 
@@ -102,11 +102,11 @@ The post at the arch was a Shale sergeant and a Shale boy. The sergeant was a bi
 
 "He is unwell," said Dross.
 
-The sergeant looked at me. I did my best to look unwell. I have never needed to try less.
+The sergeant looked at me. I did my best to look unwell. I've never needed to try less.
 
 "Sergeant!" It was the young Warden. He had come up behind us at a trot with his cap crooked and his whistle out of sight. "I'm to report a cold place, Sergeant. I've found it. It was at the tally-store. It's now in the custody of Warden Dross, and I saw him do it."
 
-The sergeant looked at the young Warden. He looked at the six grey coats coming down the lip. He looked at the paper with the grey ring, which he could not read from where he stood but knew by its color, and which came from a hand that nobody in the Terraces wished to cross, and I watched him do the sum that a man does when he's been on duty since midnight.
+The sergeant looked at the young Warden. He looked at the six grey coats coming down the lip. He looked at the paper with the grey ring, which he couldn't read from where he stood but knew by its color, and which came from a hand that nobody in the Terraces wished to cross, and I watched him do the sum that a man does when he's been on duty since midnight.
 
 "Through," said the sergeant. "Take your prisoners through, Warden. Put it in your book."
 
@@ -150,7 +150,7 @@ Dross had started before me.
 
 "That is the twenty-ninth," said Dross.
 
-I turned my head. He was sitting bolt upright on the end of the bench with his eyes on the black road we had come by, and his lips were moving, and I saw that he was not counting numbers. He was counting something that was getting nearer.
+I turned my head. He was sitting bolt upright on the end of the bench with his eyes on the black road we had come by, and his lips were moving, and I saw that he wasn't counting numbers. He was counting something that was getting nearer.
 
 Behind us, far down the Gallery, in the direction of the daylight we'd left, a little golden point in the long string had gone out.
 
