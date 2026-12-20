@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c5e0281c` (2026-12-20 13:09 IST).
+Built from commit `7fc63259` (2026-12-20 13:09 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 23 | 23 | 2026-12-20 13:09 IST | 2026-12-20 13:07 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 13:07 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 23 | 23 | 2026-12-20 13:09 IST | 2026-12-20 13:09 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-20 13:09 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `7fc63259` 2026-12-20 13:09 IST: Book 5: LEDGER_PART8 (chapters 21 to 23 facts and stamps; second-read fixes to chapters 15 to 20)
 - `c5e0281c` 2026-12-20 13:09 IST: Book 5 chapter 23: The Granite Ramp
 - `88b87e63` 2026-12-20 13:07 IST: Book 5 chapter 22: Eight Draws
 - `7a6259c2` 2026-12-20 13:07 IST: Book 5 chapter 21: the Ramp post is at the head of the Ramp (Terrace 4 end), not the foot
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ecd9677c` 2026-12-20 11:53 IST: ZIA-APPROVED: Book 5 chapter 20 (The Dark Mile) pushed from Zia's pasted draft after canon fixes; chapter 19 proofread (Order named correctly, narrati
 - `7db39386` 2026-12-20 11:40 IST: make_live_state.py: also keep an auto chapter-count block in the active Unsinking HANDOFF.md and series STATUS.md (no AI, no cost)
 - `5f021026` 2026-12-19 16:40 IST: Restore Book 5 LEDGER.md to the pre-overwrite version (39c7b4b1); revert my overwrite
-- `aeec08a9` 2026-12-19 16:38 IST: Restore Book 5 HANDOFF (de0140ff) and series STATUS (36084302); revert my overwrite
