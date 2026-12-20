@@ -74,7 +74,7 @@ The knock came in the afternoon. It was one knock, and then a gap, and then two:
 
 Linnea shut her eyes.
 
-Dross came down the stairs in the grey Warden coat of the Slate Terrace, with his left arm held slightly crooked, as it had healed, and a sealed paper in his right hand. His face was the same face: narrow, unhappy, tidy, the face of a man who has spent his whole service counting things that other people wished not counted. He stopped on the bottom step and looked at us. He looked at us for a long time.
+Dross came down the stairs in the grey Warden coat of the Slate Terrace, with his right arm held slightly crooked, as it had healed, and a sealed paper in his left hand. His face was the same face: narrow, unhappy, tidy, the face of a man who has spent his whole service counting things that other people wished not counted. He stopped on the bottom step and looked at us. He looked at us for a long time.
 
 "I am not here," said Dross.
 
@@ -142,7 +142,7 @@ Nobody in the alcove breathed. I felt the ring round us tighten as I tightened, 
 
 "Walk."
 
-They walked. I counted their boots to the end of the lane, and past it, and I held the ring until the lantern had gone, and then I held it a hundred counts longer because I didn't dare to stop. When I stopped, I found that I couldn't.
+They walked. I counted their boots to the end of the lane, and past it, and I held the ring until the lantern had gone, and then I held it on through the long dark, because I didn't dare to stop, while the others slept. Somewhere in the fourth watch I tried to let it go, and found that I couldn't.
 
 That was the cost. The Thinning wasn't a pain. It was a loosening, as if a hundred little threads that tied me to the floor of the world were being cut one at a time with fine scissors, and I'd been so occupied with the Warden that I hadn't noticed how many were gone. I lay on the stone with the belt round my knuckles and my knuckles were not lying on anything. I opened my eyes. The candle stood on its ledge below me. The tally-boards were turned the wrong way up. Dross, who had been counting, had stopped, and was looking straight up at me with his mouth open.
 
