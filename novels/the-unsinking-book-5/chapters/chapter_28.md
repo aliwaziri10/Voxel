@@ -2,7 +2,7 @@
 
 The Fifth's stew stood up on the spoon.
 
-It wasn't a figure of speech. Fitch lifted a ladle of it out of the tureen at the long table, and it came up in the shape of the ladle and stayed there, a grey, steaming, perfect dome, and did not drip.
+It wasn't a figure of speech. Fitch lifted a ladle of it out of the tureen at the long table, and it came up in the shape of the ladle and stayed there, a grey, steaming, perfect dome, and didn't drip.
 
 "It doesn't spill," he said, in a hushed voice. "Em. I've never loved a food so much."
 
@@ -68,7 +68,7 @@ Tull looked at him for some time. "At the rail," he said. "Ten paces. The cord s
 
 "I shouldn't dream of removing it."
 
-The rail ran along the Well side of the shelf, a waist-high bar of black iron on stone posts, and beyond it was nothing at all. I had walked beside the Well for nine days. I had never got used to it. The wall went down in grey ledges into grey air and then into blue, and a long breath of colder air came up the face and moved my hair. I was a hand off the ground and tied to a boy twenty paces away, with my cold in a ring round my ribs, and the only living person within arm's reach was a Flint with bare hands.
+The rail ran along the Well side of the shelf, a waist-high bar of black iron on stone posts, and beyond it was nothing at all. I had walked beside the Well for eleven days. I had never got used to it. The wall went down in grey ledges into grey air and then into blue, and a long breath of colder air came up the face and moved my hair. I was a hand off the ground and tied to Fitch's boot, with my cold in a ring round my ribs, and the only living person within arm's reach was a Flint with bare hands.
 
 "You'll forgive me for choosing the rail," said Ferrow. "I find that I like to see what I'm standing next to."
 
@@ -120,4 +120,4 @@ We walked back to the hall in the thin white light, in a line, with Tull's men b
 
 Hesper had fallen in beside me. She had her hands in her jerkin and her eyes on the road, counting. She didn't turn her head. She spoke so low that I felt it more than I heard it.
 
-"At dusk the holders change," said Hesper. "For one breath the bridge is not held."
+"At dusk the holders change," said Hesper. "For one breath the bridge isn't held."
