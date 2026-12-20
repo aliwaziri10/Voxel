@@ -76,7 +76,7 @@ It shook, and it shook. A sliver of the rim slid down the side of it like a wet 
 
 "She's going to."
 
-"I know her," said Fitch hoarsely. "I've known her since she was eight. She's the most stubborn person that was ever born. She had a splinter once in her heel for a week because she said it had to learn its place."
+"I know her," said Fitch hoarsely. "I've known her since we were small. She's the most stubborn person that was ever born. She had a splinter once in her heel for a week because she said it had to learn its place."
 
 I wanted to say something. I wanted to go. I could feel it in the whole of me, like a rope pulled tight round my chest, the Float that would take me down the lip in a straight line, whatever my belt weighed or my friends did. I had come within a stone's throw of the middle of a Rite once before, and I had failed it. I had stood at the Loam Stone at thirteen and again at fourteen and a third time at fifteen with my hand flat on the rock, and every time the weight had come down on me and every time it had found nothing to hold, and I had been sent away. I had always been the one at the Stone. I had never in my life been the one in the hut.
 
@@ -90,11 +90,11 @@ Then I remembered what Linnea had said to me in the kiln room in Clay town, in t
 
 *None of them. Do all three anyway.*
 
-So I did nothing. It was the hardest thing I have ever done in front of a wall. I hung in the rafters with my fingers locked round the cord and my cold lying flat as a plate under my ribs, and I watched a girl I had known since I was eight hold a cup of wet clay against the weight of a Terrace, and I didn't lift, and I didn't float, and I tried very hard not to be frightened, and failed at the last, and did the other two anyway.
+So I did nothing. It was the hardest thing I have ever done in front of a wall. I hung in the rafters with my fingers locked round the cord and my cold lying flat as a plate under my ribs, and I watched a girl I had known since we were small hold a cup of wet clay against the weight of a Terrace, and I didn't lift, and I didn't float, and I tried very hard not to be frightened, and failed at the last, and did the other two anyway.
 
 "Third third," said the Warden, so softly that I barely heard.
 
-The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the grey morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the Stair had leaned in the dark the night I let go of Linnea's hand.
+The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the grey morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the Stair had leaned the day I let go of Linnea's hand.
 
 "Come on," said Sorrel, to the shutter, in a voice I'd never heard from her. "Come on, you stupid cup."
 
