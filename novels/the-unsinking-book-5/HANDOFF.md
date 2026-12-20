@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **32** (highest: **32**), 80,729 words in all.
-- Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_32.md` (pushed 2026-12-20 18:24 IST).
+- Chapters on main: **32** (highest: **32**), 80,763 words in all.
+- Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_32.md` (pushed 2026-12-20 20:12 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_PART10.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`, `LEDGER_PART8.md`, `LEDGER_PART9.md`. New entries go in the newest part file.
@@ -46,7 +46,7 @@ this block about chapter counts or files, this block is right.
 | 29 | 2,307 | 2026-12-20 17:52 IST |
 | 30 | 2,265 | 2026-12-20 18:07 IST |
 | 31 | 2,324 | 2026-12-20 18:18 IST |
-| 32 | 2,522 | 2026-12-20 18:24 IST |
+| 32 | 2,556 | 2026-12-20 20:12 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). CHAPTERS 1 TO 14 ARE WRITTEN AND PUSHED (verified against live GitHub 2026-12-19 09:50 IST; chapter 14 pushed in 30944969). Stamps: chapters 4 and 6 to 14 are READ, SCANNED, FACTS (chapter 10 stamp in LEDGER_PART2.md, chapters 11 and 12 in LEDGER_PART3.md, chapter 13 in LEDGER_PART4.md, chapter 14 in LEDGER_PART5.md). Chapter 3 is SCANNED only (a READ by a second pass is owed), chapter 5 is canon-checked with a second READ owed, and chapters 1 and 2 have scan notes but no STAMP line: do those reads when there is a gap, in strict order, and stamp them. Next chapter to draft: chapter 15 (The Stair, Mended, March 24, intensity 4), after a 2 to 4 sub-beat plan. It must OPEN ON THE BOWL (March 23, the market: the sergeant has asked Tarn's apprentice to shape a bowl; resolve it first, see LEDGER_PART5.md), then cut to the Shale Stair on March 24.
