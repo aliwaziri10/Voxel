@@ -22,7 +22,7 @@ Nobody said anything. In the dusty gloom of the hut a long, thin voice began to 
 
 "Eight hundred and forty-one," said Dross. "Eight hundred and forty-two."
 
-He had not moved from his place at Linnea's shoulder. His narrow face was set, and his lips moved over the numbers as they came, and he was looking at nothing at all. "The candle was pinched out at the sixtieth count of the Reckoner's stick after first light. It goes cold at the nine hundredth. We have fifty-eight counts, Delver Drummond. Fifty-seven. I should like to propose something."
+He hadn't moved from his place at Linnea's shoulder. His narrow face was set, and his lips moved over the numbers as they came, and he was looking at nothing at all. "The candle was pinched out at the sixtieth count of the Reckoner's stick after first light. It goes cold at the nine hundredth. We have fifty-eight counts, Delver Drummond. Fifty-seven. I should like to propose something."
 
 "Please," said Linnea.
 
@@ -54,7 +54,7 @@ The young Warden had risen from his chalk sack. He had put away the last of the 
 
 "I should be obliged," said Dross, with great dignity, and began, very carefully, to tie me up.
 
-It was a regulation cord. Dross said so. Every prisoner of the Wardens is tethered at the wrist, he said, with a Warden's knot, on a cord of three fathoms, and I was no exception. He tied it to my left wrist and the other end to his own belt. I rose from the rafters at the end of it like a balloon on a string, a hand's width above the floor of the hut, and Dross towed me out through the door behind him, very upright and very pale, saying under his breath, "Fifty. Forty-nine."
+It was a regulation cord. Dross said so. Every prisoner of the Wardens is tethered at the wrist, he said, with a Warden's knot, on a cord of three fathoms, and I was no exception. He tied it to my left wrist and the other end to his own belt. I rose from the rafters at the end of it like a kite on a string, a hand's width above the floor of the hut, and Dross towed me out through the door behind him, very upright and very pale, saying under his breath, "Fifty. Forty-nine."
 
 Haskell was waiting outside.
 
@@ -62,7 +62,7 @@ She had come down the lip at a stiff run with her bone stick in her fist and the
 
 "I said tomorrow," said Haskell. "You've not died. Look."
 
-She pointed with the stick. The hut stood against the shoulder of the east wall, and at its foot, fifty paces off, a dark arch opened into the rock, with two Wardens standing at it. Above the arch the wall rose bare. It was the Old Wall. I had heard about it for a day and a half, and I'd made a promise to myself that I would not look until she told me, and now I looked.
+She pointed with the stick. The hut stood against the shoulder of the east wall, and at its foot, fifty paces off, a dark arch opened into the rock, with two Wardens standing at it. Above the arch the wall rose bare. It was the Old Wall. I had heard about it for a day and a half, and I'd made a promise to myself that I wouldn't look until she told me, and now I looked.
 
 It went up like the inside of a bowl. It was very smooth and very pale, the color of old bone, curving gently away from us in a great cup of stone, and from the height of a man's reach to higher than I could see it was covered with scoops. They were shallow and rounded and about the width of a hand, and they ran across the stone in rows as straight as the lines of a page. I couldn't see an end to them. I thought of a thumb in dough. I thought, weather doesn't keep its rows.
 
@@ -114,7 +114,7 @@ The sergeant looked at the young Warden. He looked at the six grey coats coming 
 
 The Slate Gallery opened in front of us like a throat.
 
-It was a road, cut straight into the heart of the wall, two men wide and as high as a church, with a floor of flat grey slabs worn to a shine down the middle. The roof curved overhead in a long smooth arch. On the walls, on iron brackets every twelve paces, hung lamps, and every one was burning, small and yellow, as far down the Gallery as I could see. They had been lit that morning, Dross said. It was the regulation that they burned until the oil was done.
+It was a road, cut straight into the heart of the wall, two men wide and as high as the Hall's great court, with a floor of flat grey slabs worn to a shine down the middle. The roof curved overhead in a long smooth arch. On the walls, on iron brackets every twelve paces, hung lamps, and every one was burning, small and yellow, as far down the Gallery as I could see. They had been lit that morning, Dross said. It was the regulation that they burned until the oil was done.
 
 The door of daylight shrank behind us. I felt the rock close round us like a hand.
 
@@ -122,7 +122,7 @@ I came down.
 
 It was quick, and it was strange. All the way from the alcove I had been hanging on my cord like a thing on a hook, with a hand's width of nothing under my boots, and in the first twenty paces of the Gallery the nothing went. I felt the weight come back into my legs like blood into a numbed foot. My heels touched the slabs. Then my whole sole. Then I was standing on my own feet, on a floor, in a tunnel, and I'd have wept if there'd been the room.
 
-"It's the rock," said Linnea. "Lift's a quarter in here. So is the Thinning." She had her pencil out. "I'm sorry. It was going to be a quarter of a hand's width tomorrow, and we'd have had to carry you out of here like a balloon."
+"It's the rock," said Linnea. "Lift's a quarter in here. So is the Thinning." She had her pencil out. "I'm sorry. You wouldn't have come down until tomorrow evening, and we'd have towed you through here like a kite."
 
 Sorrel had stopped dead. She stood in the middle of the road with her bare feet planted and both her hands pressed to her ears, and her face had gone the color of dough.
 
