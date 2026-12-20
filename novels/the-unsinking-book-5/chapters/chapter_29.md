@@ -36,7 +36,7 @@ We sat against the long left-hand wall in our row, and I put my shoulder to the 
 
 I drew the circle in until it was no wider than the end of the table, and I set about being dull.
 
-Anselm had shown me how in the yard, with his hands bandaged and his cough held down by main force: a hauler's count, up a fathom at a time and back down again for the knot, low and level, on a tune that wasn't one. It sounds like a man pricing turnips. It's meant to. When I was tired I would want to be brave, he'd said, and a brave man gets clever, and a clever man lets go of a number to go and do something about the door. So I kept the numbers and did nothing about the door.
+Anselm had shown me how in the yard, with his hands bandaged and his cough held down by main force: a hauler's count, up a fathom at a time and back down again for the knot, low and level, on a tune that wasn't one. It sounds like a man pricing turnips. It's meant to. When I was tired I'd want to be brave, he'd said, and a brave man gets clever, and a clever man lets go of a number to go and see to the door. So I kept the numbers and did nothing about the door.
 
 I laid them down one after another, one, two, three, up to the knot and back, and each was a thing I didn't have to be frightened about. The hall settled into the sound of itself, the hiss of the grey lamps, the tick of the snuffers, Ferrow's tea going cold in its cup, and my own voice ran along under all of it like a mouse in a wall. The cord on my wrist leaned gently toward Fitch's boot. Fitch, who was in it, didn't complain.
 
@@ -66,19 +66,19 @@ She had come along the bench without a sound. "You don't let go and let the next
 
 After that we passed the count along the row like a lantern. Each of us said the last number with the one before and the first with the one after, and the posts stayed quiet for a long while.
 
-Lucan had it next. He counted as he does everything, as though the numbers owed him money. Four. Five. Six. He gave them to the dark in front of him with the exactness of a man reading out a verdict, and once, between a seven and an eight, he said in a lower voice, "I'd like it minuted that I have never been so bored on purpose," and went on at eight.
+Lucan had it next. He counted as he does everything, as though the numbers owed him money. Four. Five. Six. He gave them to the dark in front of him with the exactness of a man reading out a verdict, and once, between a seven and an eight, he said in a lower voice, "I'd like it minuted that I've never been so bored on purpose," and went on at eight.
 
 Then Fitch.
 
-Fitch sang. There was no preventing it. He took the hauler's count and put it to the tune of the dough song he'd sung Sorrel through the Dark Mile, and he did it at a volume that turned the head of every guard in the hall. Hesper hissed. Linnea put a hand on his wrist. He brought it down to what he believed was a whisper and anyone else would have called a speech. It went well for fourteen fathoms. Then he came to the number after fourteen and went cheerfully round it, the way a man puts his coat on the wrong peg, and said, "Seventeen."
+Fitch sang. There was no preventing it. He took the hauler's count and put it to the tune of the dough song he'd sung Sorrel through the Dark Mile, and he did it at a volume that turned the head of every guard in the hall. Hesper hissed. Linnea put a hand on his wrist. He brought it down to what he believed was a whisper and anyone else would have called a speech. It went well for fourteen fathoms. Then he came to the number after fourteen and went cheerfully round it, the way a man puts his coat on the wrong peg, and said, "Sixteen."
 
 The door-posts groaned down their whole length. A guard said "Here." The circle in me wobbled and bulged toward the boards.
 
-"Sixteen," said Ferrow.
+"Fifteen," said Ferrow.
 
 He said it quite mildly, from the far end of the hall, as one says it to a child who has dropped a stitch.
 
-"Sixteen!" said Fitch, instantly. "Seventeen!" The posts settled, and the guard took his hands off the oak.
+"Fifteen!" said Fitch, instantly. "Sixteen!" The posts settled, and the guard took his hands off the oak.
 
 Nobody moved. Ferrow poured himself a fresh cup from the small black kettle. "That wasn't help," he said, to the cup. "That was arithmetic. I can't bear a count with a hole in it."
 
