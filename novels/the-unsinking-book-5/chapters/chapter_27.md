@@ -102,7 +102,7 @@ He rocked back on his heels, once, and forward.
 
 He was silent. Behind him the small grey bun sat on its plate.
 
-"The holders change at dusk," said Tull. "Eight at the shaft, and eight to take their place, and for a breath between them it's the one time the Gate has no one but me. I decide at dusk. Until then you're my guests, and nobody's harmed on my road. You'll walk when I say, and you'll sit when I say, and when the light goes I'll have either a reason or a paper." He turned to Ferrow. "And you'll walk where I can see your hands."
+"The holders change at dusk," said Tull. "Eight at the shaft, and eight to take their place, and the Standing goes from one eight to the next like a rope passed hand to hand. For a breath between them the bridge from one pair of hands to the other isn't held, and it's the one time the Gate has no one but me. I decide at dusk. Until then you're my guests, and nobody's harmed on my road. You'll walk when I say, and you'll sit when I say, and when the light goes I'll have either a reason or a paper." He turned to Ferrow. "And you'll walk where I can see your hands."
 
 "Thank you, Captain," said Ferrow, and sat, and folded his napkin on his knee, and I thought of a man who has laid down a card and is content to wait.
 
