@@ -6,7 +6,7 @@ The alcove had gone grey with the first thinning of the dark. A yard below my no
 
 "It came down at the fourth watch," said Dross.
 
-He was sitting against the wall with his coat buttoned to the chin and his eyes wide open. I don't believe he had slept. "The shelter, Master Thale. I counted. The ring fell forty counts after the patrol had gone. You were asleep and did not notice, and nothing in the lane did either." He looked up at me with his narrow tidy face. "You were a hand's width off the floor when it fell. You are a hand's width off the floor now. I have measured it against the shelf at intervals. It has not altered."
+He was sitting against the wall with his coat buttoned to the chin and his eyes wide open. I don't believe he had slept. "The shelter, Master Thale. I counted. The ring held through the patrol and through the dark after it, and it fell when you tried to let it go. Nothing in the lane noticed." He looked up at me with his narrow tidy face. "You were a hand's width off the floor when it fell. You are a hand's width off the floor now. I have measured it against the shelf at intervals. It has not altered."
 
 "It won't," said Linnea. "Not for a while."
 
@@ -102,7 +102,7 @@ Haskell had gone, and Linnea had gone with her, and Dross, down the lip toward t
 
 "If it does, I want you to hold me down by the belt, and I want you not to let me go anywhere near her." My voice had a tremor in it that I disliked. "I mean it. I don't want to be a Float that goes and fixes things. Hold me down."
 
-Lucan looked at me for some time, with the green scarf in his fist.
+Lucan looked at me for a long while, with the green scarf in his fist.
 
 "Understood," he said. "I'll put it in the minutes."
 
