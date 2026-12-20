@@ -50,13 +50,13 @@ Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thi
 
 He had got down on his belly beside me, grey to the lips, with his chin on the flagstone and his mouth at the crack. I put a hand out and he caught it. He was shaking. The Crush had left him with nothing, and he had come down two hundred and fifty steps of rock in the dark on a rope to do the one thing he had left.
 
-"Brindle," said Fitch, again, so low that I could hardly hear it. "It's Fitch. From the Fifth. You gave me an apple once."
+"Brindle," said Fitch, again, so low that I could hardly hear it. "Bread given. You owe me one."
 
 The room went quiet. In the cell, Lucan stopped in the middle of a word.
 
 Brindle did not turn his head. He didn't speak for as long as it takes to wring a cloth. Then he said, to the door, in his hinge voice, "I'd noticed."
 
-"I recall the apple." The palm didn't move. "I'm told to hold it. I'm not told to like it."
+"I recall the bun." The palm didn't move. "I'm told to hold it. I'm not told to like it."
 
 Far above us, a boy's voice went across a yard like a bird. "Lamps!"
 
