@@ -38,7 +38,7 @@ I drew the circle in until it was no wider than the end of the table, and I set 
 
 Anselm had shown me how in the yard, with his hands bandaged and his cough held down by main force: a hauler's count, up a fathom at a time and back down again for the knot, low and level, on a tune that wasn't one. It sounds like a man pricing turnips. It's meant to. When I was tired I'd want to be brave, he'd said, and a brave man gets clever, and a clever man lets go of a number to go and see to the door. So I kept the numbers and did nothing about the door.
 
-I laid them down one after another, one, two, three, up to the knot and back, and each was a thing I didn't have to be frightened about. The hall settled into the sound of itself, the hiss of the grey lamps, the tick of the snuffers, Ferrow's tea going cold in its cup, and my own voice ran along under all of it like a mouse in a wall. The cord on my wrist leaned gently toward Fitch's boot. Fitch, who was in it, didn't complain.
+I laid them down one after another, one, two, three, up to the knot and back, and each was a thing I didn't have to be frightened about. The hall settled into the sound of itself, the hiss of the grey lamps, the tick of the snuffers, Ferrow's tea going cold in its cup, and my own voice ran along under all of it like a mouse in a wall. The cord on my wrist leaned gently toward Fitch's boot. Fitch, who was on the other end of it, didn't complain.
 
 In the second watch my voice cracked.
 
@@ -48,7 +48,7 @@ For the length of one breath, nobody in that hall was counting.
 
 The doors shook. A guard inside the oak said "Here," and my seat left the bench as if the bench had been pulled out from under me. The cord snapped taut. I felt Lucan's fist close in my belt and Fitch's weight come onto the boot.
 
-"Nine," said Sorrel, in the flat low voice she keeps for the weather.
+"Nine," said Sorrel, flatly, as if reading it off a gatepost.
 
 The oak groaned and settled.
 
@@ -66,11 +66,11 @@ She had come along the bench without a sound. "You don't let go and let the next
 
 After that we passed the count along the row like a lantern. Each of us said the last number with the one before and the first with the one after, and the posts stayed quiet for a long while.
 
-Lucan had it next. He counted as he does everything, as though the numbers owed him money. Four. Five. Six. He gave them to the dark in front of him with the exactness of a man reading out a verdict, and once, between a seven and an eight, he said in a lower voice, "I'd like it minuted that I've never been so bored on purpose," and went on at eight.
+Lucan had it next. He counted as he does everything, as though the numbers owed him money. Four. Five. Six. He gave them to the dark in front of him with the exactness of a bailiff reading out a verdict, and once, between a seven and an eight, he said in a lower voice, "I'd like it minuted that I've never been so bored on purpose," and went on at eight.
 
 Then Fitch.
 
-Fitch sang. There was no preventing it. He took the hauler's count and put it to the tune of the dough song he'd sung Sorrel through the Dark Mile, and he did it at a volume that turned the head of every guard in the hall. Hesper hissed. Linnea put a hand on his wrist. He brought it down to what he believed was a whisper and anyone else would have called a speech. It went well for fourteen fathoms. Then he came to the number after fourteen and went cheerfully round it, the way a man puts his coat on the wrong peg, and said, "Sixteen."
+Fitch sang. There was no preventing it. He took the hauler's count and put it to the tune of the bun song he'd sung Sorrel through the Dark Mile, and he did it at a volume that turned the head of every guard in the hall. Hesper hissed. Linnea put a hand on his wrist. He brought it down to what he believed was a whisper and anyone else would have called a speech. It went well for fourteen fathoms. Then he came to the number after fourteen and went cheerfully round it, as round a puddle in a lane, and said, "Sixteen."
 
 The door-posts groaned down their whole length. A guard said "Here." The circle in me wobbled and bulged toward the boards.
 
@@ -87,6 +87,8 @@ Nobody moved. Ferrow poured himself a fresh cup from the small black kettle. "Th
 "Minuted," said Lucan.
 
 "I'd rather you didn't," said Ferrow, "but I won't stop you."
+
+Between Lucan and the second round of the lamp-boys I learned what the shelter was for. The cold I knew by then. I had held it six nights and could have drawn its outline blind. It was the floor that had begun to feel like an opinion of mine, and not a settled one. Every few counts my heels would lift, and the whole hall would lean a degree toward me, as if it had heard a rumor of me and was deciding whether to mind. Then Sorrel's number would come, and the floor would remember itself. I told no one. There was nobody I could have told who wasn't already doing something harder.
 
 The worst hour came after Fitch, when the lamps had burned low and the count had gone thin and tired in every mouth. I had lost the bench altogether by then. Fitch and Lucan had been letting out the cord a length at a time, hand over hand, so quietly that I never felt it go. I hung with my knees drawn up, and Linnea sat below me on the bench with the second cord across her lap and talked up to me under Sorrel's numbers, so that nobody else could hear.
 
@@ -108,13 +110,13 @@ I laughed, once, and it hurt in my teeth, and Sorrel said "Eleven" quite sternly
 
 "The one with the marks."
 
-"It's the one he was holding when he couldn't hold anything else." I didn't add that I had worn a belt of river stones for years to keep me on the floor, and that this week, for the first time, I couldn't have told you what it was for. She wrote nothing. I think she heard it anyway.
+"It's the one he was holding when he couldn't hold anything else." I didn't add that I had worn a belt of river stones to keep me on the floor, and that this week, for the first time, I couldn't have told you what it was for. She wrote nothing. I think she heard it anyway.
 
 Hesper took the last watch.
 
 She did it the way the Fifth does it, in sixties, because sixty was all she had ever counted to: one to sixty, and then "and a bun," and again from the beginning. Fitch put his face in his sleeve. The oak never so much as creaked. A girl of the Fifth was counting in the Fifth's own way over a boy who, by every law in that hall, was the thing the Gate had been built against, and the doors held. I thought of Tull on the far side of them, awake as well, standing on his heels in the cold with his arms folded, hearing it. I'd have given a good deal to see his face.
 
-The lamp-boys had been round twice since Fitch. I noticed, as you notice that a clock has stopped, that I was looking down at the top of Hesper's head, and that the bench was a long way under it. Lucan had both hands on the cord now, and Fitch had both hands on Lucan. Sorrel sat on the bench with her fist in my sleeve and her eyes shut, no longer counting, and I was by my own reckoning an arm's length off the floor in a hall with no windows. The circle round the six of us was the size of the table's end. I couldn't have told you whether it was still mine.
+The lamp-boys had been round twice since Fitch. I noticed, as you notice that a clock has stopped, that I was looking down at the top of Hesper's head, and that the bench was a long way under it. Lucan had both hands on the cord now, and Fitch had both hands on Lucan. Sorrel sat on the bench with her fist in my sleeve and her eyes shut, no longer counting, and I was by my own reckoning an arm's length off the floor in a hall with no windows. The circle round Sorrel and me was the size of the table's end. I couldn't have told you whether it was still mine.
 
 Linnea hadn't slept. She'd had the second cord across her knees the whole night with her thumb on one place. She waited until Hesper had said sixty and a bun again, and then she stood up on the bench, so that her face was level with mine.
 
