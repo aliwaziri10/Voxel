@@ -38,7 +38,7 @@ The room was a long stone cellar with a low arched roof and a lamp on a hook. At
 
 I had seen him stand a gate and a wall and a bridge. I had never seen him stand like that. He had turned himself into a post, with his feet planted and his head bent a little, and the whole room felt held. A pressure came off him that I felt in my ears. His right hand held an apple. It was a good one, and he hadn't touched it for a long time.
 
-Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thing a guest had been relieved of. A coat. A pair of boots tied by the laces. A coil of grey rope. Linnea's lamp. Fitch's blanket, which he swears is a tablecloth. Four packs. Linnea's pole hung on two pegs like a rifle, with its iron cap towards me. And on the last peg, by itself, a green scarf.
+Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thing a guest had been relieved of. A coat. A pair of boots tied by the laces. A coil of grey rope. Linnea's lamp. Fitch's blanket, which he swears is a tablecloth. Four packs. Linnea's pole hung on two pegs like a spear on a rack, with its iron cap towards me. And on the last peg, by itself, a green scarf.
 
 "Eleven steps," said Hesper, in my ear, hardly breathing. "At the first lamp the lamp-boys call it from the yard. Then the new man comes down. He puts his hand over the old man's hand. There's a gap. It's four counts."
 
@@ -71,6 +71,8 @@ I made the cold small. I did it the way I'd practiced, a narrow ring and then a 
 "Go on, then," said Brindle, to nobody, and bit his apple. "Boots on the stair."
 
 They were. They came down from the yard in a flat heavy tread, and Hesper counted them with her lips and her one raised hand. "One. Two. Three. Four." Linnea's elbow found my ribs. "Five. Now."
+
+"He let go on the call," breathed Hesper, "and the new man has eleven steps to walk. It isn't four counts tonight. It's as long as he takes on the stair."
 
 I had never seen Fitch move so fast with so little in him. He put his shoulder to the iron plate and it flew inward, and he was through it on his hands and knees, and Hesper after him, and then Linnea, her pole being the first thing she went for, and she snatched it off its two pegs without a sound. Then the packs. Then the rope. Fitch took the bar of the cell door in both fists. It was thick as my wrist and bedded in iron brackets, and he raised it with a long grey grunt, without a Gift, with the strength of a large man, and set it down on the flags like a man laying a child in a cot.
 
