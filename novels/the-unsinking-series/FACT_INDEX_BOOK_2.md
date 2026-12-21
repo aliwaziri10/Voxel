@@ -27,7 +27,7 @@
 - **Crown** (2): 27:133, 29:51
   - canon and ledger: 2/LEDGER.md:165, series/CANON_LOCK.md:18, series/CANON_LOCK.md:65, series/CANON_LOCK.md:82, series/CANON_LOCK.md:85, series/CANON_LOCK.md:100, series/CANON_LOCK.md:104
 - **Delver** (13): 3:137, 6:67, 11:145, 21:7, 21:57, 32:53, 33:35, 39:69, 40:71, 40:75, 40:103, 40:113, 40:115
-  - canon and ledger: 2/LEDGER.md:162, 2/LEDGER.md:233, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85, series/CANON_LOCK.md:86, series/CANON_LOCK.md:100
+  - canon and ledger: 2/LEDGER.md:162, 2/LEDGER.md:233, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:51, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85, series/CANON_LOCK.md:86, series/CANON_LOCK.md:100
 - **Delvers** (2): 21:57, 40:91
   - canon and ledger: 2/LEDGER.md:60, 2/LEDGER.md:233, series/CANON_LOCK.md:7, series/CANON_LOCK.md:22
 - **Draft** (1): 37:141
@@ -117,7 +117,7 @@
 - **Speaker** (2): 1:23, 1:71
   - canon and ledger: 2/CANON_LOCK.md:22, 2/CANON_LOCK.md:24, 2/CANON_LOCK.md:71, series/CANON_LOCK.md:3, series/CANON_LOCK.md:33, series/CANON_LOCK.md:87, series/CANON_LOCK.md:103
 - **Stone** (35): 1:61, 1:65, 5:55, 23:25, 23:93, 23:107, 23:121, 24:21, 24:23, 24:27, 24:35, 24:37, 24:51, 24:53, 24:69, 24:73, 24:87, 24:107, 24:111, 24:119, 24:121, 24:127, 25:5, 25:7, 25:37, 25:85, 25:109, 33:133, 33:153, 38:115, 38:133, 39:31, 39:35, 39:45, 39:49
-  - canon and ledger: 2/CANON_LOCK.md:39, 2/LEDGER.md:32, 2/LEDGER.md:157, 2/LEDGER.md:158, 2/LEDGER.md:160, 2/LEDGER.md:227, 2/LEDGER.md:230, series/CANON_LOCK.md:24, series/CANON_LOCK.md:51
+  - canon and ledger: 2/CANON_LOCK.md:39, 2/LEDGER.md:32, 2/LEDGER.md:157, 2/LEDGER.md:158, 2/LEDGER.md:160, 2/LEDGER.md:227, 2/LEDGER.md:230, series/CANON_LOCK.md:24
 - **Stones** (2): 33:133, 39:49
   - canon and ledger: 2/CANON_LOCK.md:53, 2/CANON_LOCK.md:55, 2/LEDGER.md:10, 2/LEDGER.md:76, 2/LEDGER.md:207, 2/LEDGER.md:230, series/CANON_LOCK.md:15
 - **Storekeeper** (1): 13:67

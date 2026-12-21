@@ -33,7 +33,7 @@
   - canon and ledger: 3/CANON_LOCK.md:40, 3/CANON_LOCK.md:73, 3/LEDGER.md:3, series/CANON_LOCK.md:10, series/CANON_LOCK.md:27, series/CANON_LOCK.md:29, series/CANON_LOCK.md:31
 - **Crushed** (1): 4:49
 - **Delver** (8): 1:43, 1:101, 2:89, 4:43, 5:81, 11:105, 22:39, 23:17
-  - canon and ledger: 3/CANON_LOCK.md:9, 3/CANON_LOCK.md:19, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85, series/CANON_LOCK.md:86, series/CANON_LOCK.md:100
+  - canon and ledger: 3/CANON_LOCK.md:9, 3/CANON_LOCK.md:19, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:51, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85, series/CANON_LOCK.md:86, series/CANON_LOCK.md:100
 - **Descent** (1): 1:5
   - canon and ledger: 3/CANON_LOCK.md:31, 3/CANON_LOCK.md:52, 3/CANON_LOCK.md:70, 3/CANON_LOCK.md:87, series/CANON_LOCK.md:24, series/CANON_LOCK.md:81, series/CANON_LOCK.md:84
 - **Draft** (1): 36:117
@@ -149,7 +149,7 @@
 - **Stands** (1): 28:95
   - canon and ledger: 3/CANON_LOCK.md:19
 - **Stone** (61): 1:5, 1:25, 1:35, 1:39, 1:41, 1:49, 1:77, 1:119, 6:9, 6:11, 6:21, 6:33, 6:59, 7:15, 7:125, 10:125, 12:31, 12:49, 12:53, 12:79, 12:97, 12:109, 12:157, 12:159, 13:21, 13:25, 13:33, 13:39, 13:47, 13:57, 13:73, 13:113, 13:125, 13:127, 13:129, 14:5, 14:13, 14:27, 14:29, 14:51, 14:55, 14:61, 14:67, 14:105, 14:113, 14:131, 15:13, 15:45, 15:55, 15:75, 15:125, 15:129, 15:133, 15:145, 15:147, 15:155, 15:199, 15:205, 15:225, 38:63 ...
-  - canon and ledger: 3/CANON_LOCK.md:11, 3/CANON_LOCK.md:31, 3/CANON_LOCK.md:34, 3/CANON_LOCK.md:42, 3/LEDGER.md:16, 3/LEDGER.md:17, 3/LEDGER.md:18, 3/LEDGER.md:19, 3/LEDGER.md:35, series/CANON_LOCK.md:24, series/CANON_LOCK.md:51
+  - canon and ledger: 3/CANON_LOCK.md:11, 3/CANON_LOCK.md:31, 3/CANON_LOCK.md:34, 3/CANON_LOCK.md:42, 3/LEDGER.md:16, 3/LEDGER.md:17, 3/LEDGER.md:18, 3/LEDGER.md:19, 3/LEDGER.md:35, series/CANON_LOCK.md:24
 - **Stones** (1): 21:93
   - canon and ledger: 3/CANON_LOCK.md:31, series/CANON_LOCK.md:15
 - **Stores** (24): 6:91, 6:93, 6:107, 6:111, 6:121, 6:125, 8:19, 8:23, 10:3, 10:31, 10:35, 10:179, 22:51, 25:69, 25:71, 25:117, 25:119, 26:35, 26:37, 27:51, 39:53, 39:79, 39:101, 39:163

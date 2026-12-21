@@ -24,7 +24,7 @@
 - **Crown** (27): 4:23, 4:65, 4:67, 4:99, 4:101, 5:137, 7:65, 10:135, 13:51, 13:113, 14:131, 16:61, 22:75, 23:81, 26:57, 27:23, 27:27, 27:91, 28:7, 28:63, 33:109, 36:71, 36:105, 39:95, 40:17, 40:125, 40:145
   - canon and ledger: 4/CANON_LOCK.md:17, 4/LEDGER.md:17, 4/LEDGER.md:18, 4/LEDGER_PART2.md:12, 4/LEDGER_PART2.md:25, 4/LEDGER_PART2.md:37, series/CANON_LOCK.md:18, series/CANON_LOCK.md:65, series/CANON_LOCK.md:82, series/CANON_LOCK.md:85, series/CANON_LOCK.md:100, series/CANON_LOCK.md:104
 - **Delver** (16): 1:47, 2:97, 9:9, 21:5, 21:35, 21:63, 21:75, 21:85, 25:149, 26:153, 27:63, 27:67, 27:93, 33:89, 33:133, 36:155
-  - canon and ledger: 4/CANON_LOCK.md:13, 4/LEDGER.md:61, 4/LEDGER_PART2.md:10, 4/LEDGER_PART2.md:18, 4/LEDGER_PART2.md:24, 4/LEDGER_PART2.md:28, 4/LEDGER_PART2.md:32, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85, series/CANON_LOCK.md:86 ...
+  - canon and ledger: 4/CANON_LOCK.md:13, 4/LEDGER.md:61, 4/LEDGER_PART2.md:10, 4/LEDGER_PART2.md:18, 4/LEDGER_PART2.md:24, 4/LEDGER_PART2.md:28, 4/LEDGER_PART2.md:32, series/CANON_LOCK.md:23, series/CANON_LOCK.md:26, series/CANON_LOCK.md:30, series/CANON_LOCK.md:33, series/CANON_LOCK.md:50, series/CANON_LOCK.md:51, series/CANON_LOCK.md:78, series/CANON_LOCK.md:85 ...
 - **Delvers** (2): 27:27, 39:105
   - canon and ledger: 4/LEDGER_PART2.md:12, series/CANON_LOCK.md:7, series/CANON_LOCK.md:22
 - **Draft** (1): 35:15
