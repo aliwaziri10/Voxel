@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `6b802f6c` (2026-12-21 09:53 IST).
+Built from commit `09c4cee0` (2026-12-21 09:56 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `09c4cee0` 2026-12-21 09:56 IST: Unsinking canon: falling stone cut by a Gift can hurt or kill (matches Book 3); decided for Zia 2026-12-21
+- `87f8d01e` 2026-12-21 09:54 IST: Unsinking: rebuild fact indexes
 - `6b802f6c` 2026-12-21 09:53 IST: Create unsinking-index.yml
 - `85d8d566` 2026-12-21 09:47 IST: Unsinking: approved-name check (replaces weak name test), Book 5 index builder, writing process
 - `4c020194` 2026-12-21 09:41 IST: Unsinking: LESSONS.tsv rules + --check gate for new drafts; Book 5 ch.31 'honour' to 'honor' (one word)
@@ -48,5 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fe7b86fc` 2026-12-21 09:18 IST: Book 5 chapter 39 (What a Page Is For): finished from the pasted partial, scanned, 2989 words; not yet stamped or second-read
 - `3b6950b3` 2026-12-21 09:15 IST: Book 5 ledger part 17: claim chapters 39 and 40, draft-in-repo rule
 - `e20442e2` 2026-12-21 08:50 IST: Book 5 ledger part 16: stamp chapter 38 (READ, SCANNED, FACTS), facts, where the party is
-- `ff164758` 2026-12-21 08:49 IST: Book 5 ch.38 Down From Up (2,511 words): the fourth counted dawn, the ache, tied to Fitch's boot, Tull's message "Not forgiven. Not followed.", Ferrow
-- `f3ad87d1` 2026-12-21 08:47 IST: Book 5 ledger part 15: claim chapters 38 to 40, second stamp of chapter 36 (expanded), stamp of chapter 37, where the party is
