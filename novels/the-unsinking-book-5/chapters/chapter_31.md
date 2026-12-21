@@ -88,7 +88,7 @@ She held up a finger. She had decided that this was a day on which she would be 
 
 "I'm not a thing we have."
 
-"You're a thing we're carrying. It's different. It's an honour."
+"You're a thing we're carrying. It's different. It's an honor."
 
 He looked at her. A tear went down his cheek, and he said, "I've never been in an inventory," in a voice that wasn't quite steady, and she put her hand on his and left it there.
 

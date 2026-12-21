@@ -1,0 +1,4 @@
+# One line per mistake, so it is never missed again: regex<TAB>what is wrong
+\bsort of\b	banned phrase 'sort of'
+\bkind of\b	banned phrase 'kind of'
+\bhonour	British spelling, use 'honor'
