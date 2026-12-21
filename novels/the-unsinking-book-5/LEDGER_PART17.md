@@ -9,3 +9,8 @@ Also done earlier today by this session (so nobody has to re-find it): chapter 3
 
 ## Chapter 39: draft status
 (See below once drafted.)
+
+## Chapter 39, What a Page Is For (April 2): STAMP
+Pushed fe7b86f9 (2,989 words), fact-checked and fixed 2026-12-21 09:25 IST in a5ced860 (2,990 words). Stamp: READ (pasted copy and live file compared, identical; read in full) | SCANNED (no dashes, no digits, no month names, no hedge words; "may" only as a verb) | FACTS (PART14 for Anselm's four marks; PART16 for the tether, Tull's message and the packs; ch27 for the white cloth).
+Fixes: the fourth mark was "my birthday and a lid of grey wood"; PART14 says the fourth mark is HIS MOTHER, now fixed; the folded "grey blanket" is now the white tablecloth (ch27: the cloth was white); "took till the Stair" (unverified) is now "took a while".
+Still owed: a second READ by fresh eyes.
