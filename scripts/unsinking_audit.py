@@ -10,7 +10,7 @@ It never edits a chapter. It reports, per chapter:
   REPEATS     long phrases (12 words) that occur in two or more chapters of the same book
   NAMES       capitalised names that occur only once in a whole book (possible typos
               or invented names, to be checked against the canon lock)
---check also lists capitalised words that no existing Unsinking file has.
+--check also lists names that are not in APPROVED_NAMES.txt.
 Every finding is a pointer for a human or a Claude session to check, not a verdict.
 Add a line to novels/the-unsinking-series/LESSONS.tsv whenever a mistake is found.
 """
@@ -18,6 +18,8 @@ import argparse
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+import unsinking_names
 
 ROOT = Path(__file__).resolve().parent.parent / "novels"
 MONTHS = r"january|february|march|april|june|july|august|september|october|november|december"
@@ -93,25 +95,14 @@ def lesson_hits(text, already):
     return [why for pat, why in lessons() if why not in already and re.search(pat, body(text), re.I)]
 
 
-def new_names(path):
-    """Capitalised words in a draft that no Unsinking chapter or canon file has."""
-    target = Path(path).resolve()
-    known = set()
-    for f in ROOT.glob("the-unsinking*/**/*.md"):
-        if f.resolve() != target and "AUDIT_REPORT" not in f.name:
-            known |= set(re.findall(r"[A-Za-z]+", f.read_text().lower()))
-    found = re.findall(r"\b[A-Z][a-z]{2,}\b", body(target.read_text()))
-    return sorted({w for w in found if w.lower() not in known})
-
-
 def check_draft(path):
     p = Path(path)
     text = p.read_text()
     issues = mechanical(0, p, text)
     issues += lesson_hits(text, issues)
-    fresh = new_names(p)
+    fresh = unsinking_names.check(p)
     if fresh:
-        issues.append("new names not in Books 1 to 5: " + ", ".join(fresh))
+        issues.append("unapproved names: " + ", ".join(fresh))
     return issues
 
 
