@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `be5995f9` (2026-12-21 10:37 IST).
+Built from commit `02ee5deb` (2026-12-21 10:43 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,12 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-21 09:41 IST | 2026-12-21 09:41 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 0 | 0 | never | never | no chapters here |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 09:57 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 10:37 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `02ee5deb` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 1 (unchecked, from the earlier profile's session)
+- `b5a3ba23` 2026-12-21 10:37 IST: Unsinking: rebuild fact indexes
 - `be5995f9` 2026-12-21 10:37 IST: Book 6: claim chapters 1 to 3, add pitch and beat map
 - `19c6002e` 2026-12-21 10:08 IST: Create unsinking-checks.yml
 - `e83c8a4c` 2026-12-21 10:05 IST: Unsinking: cross-chapter checks (canon, pronouns, dates, names) with a planted-error self-test
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ada69973` 2026-12-21 09:31 IST: Unsinking audit report 2026-12-21 (first run of scripts/unsinking_audit.py)
 - `be021092` 2026-12-21 09:31 IST: Add read-only audit script for Unsinking Books 1 to 5 (mechanical rules, repeated runs, stock similes, one-off names)
 - `781f3b32` 2026-12-21 09:26 IST: Book 5 ledger part 18: chapter 40 stamp
-- `e2a4bc15` 2026-12-21 09:26 IST: Book 5 ledger part 17: chapter 39 stamp
-- `3bcf204a` 2026-12-21 09:25 IST: Book 5 ch40 The Map (2,433 words): sky map, warm wall, three and one, fresh bootprint; fact-checked against the ledger
