@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `fe7b86fc` (2026-12-21 09:18 IST).
+Built from commit `a5ced860` (2026-12-21 09:25 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,13 +28,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 39 | 39 | 2026-12-21 09:18 IST | 2026-12-21 09:16 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 08:49 IST | no chapters here |
+| `novels/the-unsinking-book-5` | 39 | 39 | 2026-12-21 09:25 IST | 2026-12-21 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 09:19 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a5ced860` 2026-12-21 09:25 IST: Book 5 ch39: fact fixes (fourth mark is his mother, white tablecloth, unverified Stair line removed)
 - `fe7b86fc` 2026-12-21 09:18 IST: Book 5 chapter 39 (What a Page Is For): finished from the pasted partial, scanned, 2989 words; not yet stamped or second-read
 - `3b6950b3` 2026-12-21 09:15 IST: Book 5 ledger part 17: claim chapters 39 and 40, draft-in-repo rule
 - `e20442e2` 2026-12-21 08:50 IST: Book 5 ledger part 16: stamp chapter 38 (READ, SCANNED, FACTS), facts, where the party is
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `56e50d3f` 2026-12-21 06:48 IST: Book 5 ch.35 Edge (2,177 words): Fitch ties off and crosses, second push, Ferrow cuts the line, Fitch falls, Emrys is let go and dives, Fitch is too h
 - `9fcdc47b` 2026-12-21 06:39 IST: Book 5 LEDGER_PART12: stamp chapter 34 (READ, SCANNED, FACTS), facts, flags for chapter 35, live-state check note
 - `6905b002` 2026-12-21 06:38 IST: Book 5 ch.34 The Line (2,826 words): Ferrow's request answered, Sorrel, Linnea and Lucan cross, Tull arrives with forty and the ring rises, Ferrow dra
-- `7584bf0a` 2026-12-21 06:33 IST: Book 5 LEDGER_PART12: correct chapter 33 word count to 2,917 and add chapter 25 count
