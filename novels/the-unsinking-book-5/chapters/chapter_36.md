@@ -24,6 +24,8 @@ I held on harder. He took the first finger off and I put it back.
 
 We fell. The wind roared up past us and the great round wall of the shaft went by in layers of grey, and I leaned the air under my ribs until I tasted metal. Every hand's weight I had left went out of me into that slope of wind, and it bent, and it held us a little, and it was like trying to stop a cart by pushing against the back of the horse. We didn't slow. The lamps came up.
 
+From a long way above us, thin as a thread of wool, a voice was counting. I knew it before I could make out the numbers. "Twelve," it said, and a long time after, "Thirteen." Hesper hadn't stopped. She had counted Fitch off the line and she was counting him on down the wall, and it came to me that she would go on until somebody told her to stop, because she had said that nobody else was to say a number. It was a small, flat, stubborn sound, and it was the only thing in that whole round throat of stone that wasn't falling.
+
 I tried everything else first. I put my palm flat on his chest and asked him to be lighter, and Lightness took what it always takes, a third of a boy and no more, because it will never take more than I weigh myself. Fitch's coat stopped streaming and began to droop. His boots lifted a little. The lamps went on rising. A boy with a third of him gone is still a great deal of boy, and I felt the Thinning go through my bones like cold water and knew that I had spent the last of my Float on a sum that didn't come out.
 
 "Tell Cindra the knot held," said Fitch. "She'll want to know. She says it never slips, and I want it down that it didn't."
@@ -37,6 +39,16 @@ I tried everything else first. I put my palm flat on his chest and asked him to 
 "Yes," said Fitch, with dignity. "I know. It never works."
 
 The lamps were close now. I could see the little iron brackets they hung on, and a ladder going down beside them, and a yard of pale rock with a ring in it where somebody had once tied off a bucket.
+
+Fitch began to go through his own pockets with his free hand, with the air of a man looking for a key. "There's weight in here somewhere," he said. "I'd like to be of use." He found a spoon and a bent nail and a hank of string, and he held each out into the wind in turn and opened his fingers. We heard none of them land. "That's the spoon gone," said Fitch, with real regret. "I was fond of that spoon."
+
+"It weighed nothing."
+
+"They all weigh nothing. That's the trouble with being the heaviest thing on the Rim." He looked at the ladder sliding up beside us. "Could you put us against that? If you tipped the wind at the wall?"
+
+It was the first sensible thing anybody had said since the ledge, and I tried it. I tipped the slope of the air toward the rock, as I'd tipped it down the wall to come after him, and we slid sideways across the dusk with the iron brackets swinging toward us. For a breath I thought it would answer. The ladder came up beside us rung by rung, and Fitch flung out his great free arm and shut his hand, and shut it on the air a hand's width from the nearest rung. The wall was going past like a river. A boy that size dropping beside a ladder doesn't catch it. He's a thing the ladder is dropped on. We went by, and I felt what the try had cost, a hand's weight more going out of the top of my head like water out of a cracked jug.
+
+"Never mind," said Fitch. "It was a good idea. Somebody ought to say so."
 
 And I knew what was wrong. I'd known it since I took his collar. I hadn't let myself know it, because it was a stupid thing to know about a belt.
 
@@ -54,7 +66,7 @@ I couldn't lift Fitch. I'd been Lifting everything else.
 
 "Oh, good. I was worried it'd be sensible."
 
-A man was standing on the ladder beside the lamps with a bucket in his hand. He had been told, I suppose, every day of his working life, that nothing ever came down the shaft but the dark, and he looked up, and he saw a boy and a very large friend coming down it together, and he opened his hand. The bucket went past us, turning over and over, with a long thin clang that went on for a surprisingly long time.
+A man was standing on the ladder beside the lamps with a bucket in his hand. He had been told, I suppose, every day of his working life, that nothing ever came down the shaft but the dark, and he looked up, and he saw a boy and a large friend coming down it together, and he opened his hand. The bucket went past us, turning over and over, with a long thin clang that went on for a surprisingly long time.
 
 "Mind the bucket," said Fitch, politely, to the dusk.
 
@@ -72,7 +84,7 @@ And nearest the clasp, Anselm's. The one with the four marks.
 
 "I don't like it."
 
-"It's a very good plan."
+"It's a good plan."
 
 "I know it is. I can tell from your hand."
 
@@ -80,7 +92,7 @@ I'd scratched those marks myself, one at a time, after every Letting Go, and nob
 
 That was what I was holding. It had never been the stones. I'd kept every price I'd ever paid in a row against my hip, as if paying were the same as being safe, and as if I could carry the receipt over a shaft with a boy in my arms.
 
-"You're very quiet," said Fitch.
+"You're quiet," said Fitch.
 
 "I'm counting."
 
@@ -108,19 +120,31 @@ It didn't fall at once. A thing that weighs nothing takes its time. It lay on th
 
 My chest let go like a held breath.
 
+"Em," said Fitch, and there was a break in the word. "I've never seen you without it."
+
+"Without what?"
+
+"That look. As if you were holding your breath and somebody had asked you to hold it longer." He was staring at my face from a hand's breadth away, with the dusk behind him, and he didn't look like a boy falling. He looked like a boy who has been shown a room in his own house that he didn't know was there. "It's gone. It's just a face."
+
+"It's always been a face."
+
+"It's a better one," said Fitch, with great firmness, and then, because he is Fitch, "Don't tell Linnea I said so. She'll put it in a column."
+
 I'll say it as plainly as I can. For years I had been a boy who was kept down. Stones, rope, a friend's fist in his belt. I'd thought of it as shame, and then as sense, and then as cleverness that I'd got used to, until it was only what I was. And it went down the shaft with a buckle and its stones, and what was left was a boy hanging in the air with his fists in a friend's coat and nothing in him to say no to the sky.
 
 The wind stopped being a wind.
 
 I don't know a better way to say it. It had been a thing I leaned on, a slope, a shoulder, a hand under a tray. Now it was only the air, wide and open and perfectly still in the middle of its own roaring, and I was in it as I'd have been in water, if I had ever learned to swim. I felt it hold me. It wasn't holding me up. It was holding me as a person holds a thing he's decided to keep.
 
-"Em," said Fitch, very small. "You've gone warm."
+"Em," said Fitch, small. "You've gone warm."
 
 I had. There was a warmth under my ribs that I hadn't felt since the plate, and it wasn't the cold. It was the other thing. It was the thing the cold had always been the other side of, a long slow lifting, as if the whole shaft had drawn breath and I was the breath.
 
 The lamps stopped coming up.
 
 They hung where they were, a yard of pale rock and an iron ring and a ladder, and Fitch's boots, which had been pointing at them, stopped pointing and began, very slowly, to trail. His weight was in my fists, all of it, a great sack of a boy with his coat flapping, and it wasn't dragging. It wasn't a wall. It was a weight, and I could hold it. It sat in my hands the way a full cup sits.
+
+I looked about me, because for the first time I could. From the middle of the shaft the whole of it stood round us like the inside of a bell, wet slate going to no color, and below us the little lamps of the last works stepped away down the wall in a stair that led into a sleeping animal. Overhead, the round of the sky was a coin of dark blue with the first lamps of the rim pricked along its edge. And the long low note that the updraft had been holding all evening, the one like a wet finger on a glass, came in through my chest instead of my ears. I was part of its pitch. I reached for the cold out of habit, to see whether it had heard any of this. It lay where it always lay, a ring under my ribs with its back turned to me, and for the first time it felt like a neighbor and not a guard. I didn't trust it. I didn't have to, just then.
 
 "I'm not falling," said Fitch.
 
@@ -136,4 +160,6 @@ I didn't answer. I couldn't have said it. I was looking down at my own boots, wh
 
 "I let it go," I said.
 
-And above us, a long way up, thin and high and cracked right across, Linnea screamed my name.
+Far above us the thin counting, which had gone on for as long as we had been falling, stopped in the middle of a number.
+
+And then, a long way up, thin and high and cracked right across, Linnea screamed my name.
