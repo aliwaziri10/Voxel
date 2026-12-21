@@ -18,7 +18,7 @@ At dusk the ring changed. I felt it before I saw it, a quickening in the wide hu
 
 Then it did.
 
-A line of air went out from the rim across the shaft. I can't say it better than that. It was a pale road, a plank's width and no thicker, flat as a table and faintly bright, like the shimmer over a cart road in a dry summer, and it ran straight from the rim wall to the lip of our ledge. At the rim end of it stood a small figure in a jerkin cut off at the knee. She had four packs on her back, one over another like a peddler's, and a coil of rope slung across her chest, and a hooded lamp swinging from one hand. A folded grey blanket stuck out of the top pack, and I knew it for a tablecloth. She was looking at her own feet.
+A line of air went out from the rim across the shaft. I can't say it better than that. It was a pale road, a plank's width and no thicker, flat as a table and faintly bright, like the shimmer over a cart road in a dry summer, and it ran straight from the rim wall to the lip of our ledge. At the rim end of it stood a small figure in a jerkin cut off at the knee. She had four packs on her back, one over another like a peddler's, and a coil of rope slung across her chest, and a hooded lamp swinging from one hand. A folded white cloth stuck out of the top pack, and I knew it for the tablecloth. She was looking at her own feet.
 
 "No," said Linnea, in a whisper. "She isn't."
 
@@ -104,7 +104,7 @@ It was a plain grey one, flat and about the size of a thumb. It had been in the 
 
 "It's cold," I said. I held it in my fist for a minute, and then a minute longer. It stayed cold, and I found that I was more disappointed than I'd have thought possible. I had carried the other one for so long that I had stopped noticing that it was warm. I'd only noticed when it went.
 
-"The other one took till the Stair," said Sorrel. "Give it time."
+"The other one took a while," said Sorrel. "Give it time."
 
 "I haven't got a stone to put it in. I haven't got a belt."
 
@@ -124,7 +124,7 @@ She had turned the ledger to a clean page. Across the top, in a hand that had go
 
 I took it. I held the pebble in my left hand, flat, with the cold of the stone against my palm, and I set the point to it.
 
-I cut the first. It was a short line, white in the grey, and I said nothing. I cut the second under it, and the third. I'll not set down what those were for. They were never anybody's business but the stones'. When I cut the fourth, which was for my birthday and a lid of grey wood, Lucan turned his head away, quite politely, to look at the wall.
+I cut the first. It was a short line, white in the grey, and I said nothing. I cut the second under it, and the third. I'll not set down what those were for. They were never anybody's business but the stones'. When I cut the fourth, which was for my mother, Lucan turned his head away, quite politely, to look at the wall.
 
 Then I held the nail still over the stone.
 
