@@ -7,11 +7,11 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **37** (highest: **37**), 93,650 words in all.
-- Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_37.md` (pushed 2026-12-21 06:56 IST).
+- Chapters on main: **37** (highest: **37**), 93,715 words in all.
+- Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_37.md` (pushed 2026-12-21 08:45 IST).
 - Missing numbers below the highest: none.
-- Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
-- Ledger files: `LEDGER.md`, `LEDGER_PART10.md`, `LEDGER_PART11.md`, `LEDGER_PART12.md`, `LEDGER_PART13.md`, `LEDGER_PART14.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`, `LEDGER_PART8.md`, `LEDGER_PART9.md`. New entries go in the newest part file.
+- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger files: `LEDGER.md`, `LEDGER_PART10.md`, `LEDGER_PART11.md`, `LEDGER_PART12.md`, `LEDGER_PART13.md`, `LEDGER_PART14.md`, `LEDGER_PART15.md`, `LEDGER_PART2.md`, `LEDGER_PART3.md`, `LEDGER_PART4.md`, `LEDGER_PART5.md`, `LEDGER_PART6.md`, `LEDGER_PART7.md`, `LEDGER_PART8.md`, `LEDGER_PART9.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
@@ -51,7 +51,7 @@ this block about chapter counts or files, this block is right.
 | 34 | 2,826 | 2026-12-21 06:38 IST |
 | 35 | 2,177 | 2026-12-21 06:48 IST |
 | 36 | 2,717 | 2026-12-21 08:45 IST |
-| 37 | 2,249 | 2026-12-21 06:56 IST |
+| 37 | 2,314 | 2026-12-21 08:45 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 STATUS: PLAN APPROVED BY DELEGATION on 2026-12-19 (Zia: Books 1 to 4 are final; decide everything for Books 5 to 8; raise the intensity). For which chapters exist, their word counts and whether the ledger is current, read the live block above; it is rebuilt by a script and is always right. For stamps, facts and where the party is, read the NEWEST ledger part (LEDGER_PART11.md at the time of writing; the live block lists every ledger file). This paragraph carries no chapter numbers on purpose so it cannot go stale. As of 2026-12-20 every chapter written so far has been READ and fact-checked, the second reads of chapters 1 to 5 and 21 to 32 are done, and no flag is open (LEDGER_PART11.md). The next chapter to draft is the one after the highest in the live block, after a 2 to 4 sub-beat plan.
