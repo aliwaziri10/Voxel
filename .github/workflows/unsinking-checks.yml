@@ -1,0 +1,30 @@
+name: Unsinking checks
+
+# Click Run workflow. Runs the two read-only checkers on Books 1 to 5 and saves report files.
+# It never edits a chapter.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/unsinking_audit.py --out novels/the-unsinking-series/AUDIT_REPORT_LATEST.md
+      - run: python3 scripts/unsinking_facts.py --out novels/the-unsinking-series/FACTS_REPORT_LATEST.md
+      - run: python3 scripts/unsinking_facts.py --selftest | tee novels/the-unsinking-series/FACTS_SELFTEST_LATEST.txt
+      - run: |
+          git config user.name voxel-bot
+          git config user.email actions@github.com
+          git add novels/the-unsinking-series/AUDIT_REPORT_LATEST.md novels/the-unsinking-series/FACTS_REPORT_LATEST.md novels/the-unsinking-series/FACTS_SELFTEST_LATEST.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Unsinking: checks report"
+          git pull --rebase
+          git push
