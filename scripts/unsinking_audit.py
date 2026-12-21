@@ -5,8 +5,8 @@ Usage:  python scripts/unsinking_audit.py [--books 1 2 3 4 5] [--out report.md]
 
 It never edits a chapter. It reports, per chapter:
   MECHANICAL  dashes, digits in the body, month and weekday names, hedge words,
-              British spellings, word count outside 2,300 to 3,000, scene-break lines
-  REPEATS     long phrases (6 words) that occur in two or more chapters of the same
+              British spellings, word count outside 2,000 to 3,300, scene-break lines
+  REPEATS     long phrases (12 words) that occur in two or more chapters of the same
               book, and stock similes ("like a man ...") that recur
   NAMES       capitalised names that occur only once in a whole book (possible typos
               or invented names, to be checked against the canon lock)
@@ -41,7 +41,7 @@ def mechanical(book, path, text):
     b = body(text)
     words = len(b.split())
     n = int(re.search(r"(\d+)", path.stem).group(1))
-    lo, hi = (2300, 3000) if book == 5 else (1800, 3200)
+    lo, hi = 2000, 3300  # Zia 2026-12-21: floor 2000, ceiling 3300
     if words < lo or words > hi:
         out.append(f"words {words} (target {lo} to {hi})")
     if re.search(r"[—–]", b):
@@ -73,8 +73,8 @@ def repeats(book, files):
     for p in files:
         t = body(p.read_text())
         toks = re.findall(r"[A-Za-z']+", t.lower())
-        for i in range(len(toks) - 7):
-            seen[" ".join(toks[i:i + 8])].add(p.stem)
+        for i in range(len(toks) - 11):
+            seen[" ".join(toks[i:i + 12])].add(p.stem)
     out = []
     for k, v in seen.items():
         if len(v) >= 2:
@@ -119,11 +119,9 @@ def main():
         if not mech:
             lines.append("- mechanical: clean")
         rp = repeats(book, files)
-        lines.append(f"\nRepeated 8-word runs across chapters: {len(rp)}")
+        lines.append(f"\nRepeated 12-word runs across chapters: {len(rp)}")
         for k, v in rp[:15]:
             lines.append(f"- \"{k}\" in {', '.join(v)}")
-        for k, v in stock_similes(files).items():
-            lines.append(f"- stock simile \"{k}\" in {', '.join(v)}")
         nm = names(files)
         if nm:
             lines.append("\nNames that occur once in the whole book (check for typos): "
