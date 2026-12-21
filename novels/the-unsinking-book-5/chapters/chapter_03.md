@@ -74,7 +74,7 @@ She looked at her own hand as if it had gone off on its own behind her back. The
 
 "She had a lovely hand," said Cindra, to the stove. "She wrote like she cooked. All at once and nothing wasted."
 
-Nobody spoke. I looked at the three small marks on the porridge notice. I had waited seventeen years for someone to hand me a word of my mother's, and it had come out of my aunt's fingers, absently, between one breath and the next, while she looked at a stove.
+Nobody spoke. I looked at the three small marks on the porridge notice. I had waited eleven years for someone to hand me a word of my mother's, and it had come out of my aunt's fingers, absently, between one breath and the next, while she looked at a stove.
 
 Linnea was already moving. She laid the notice beside the cord, put her thumbnail on the first knot and ran it along, lips moving, with her head so low that her hair fell on the lid. She went to the end of the first bare stretch. She went back to the start. She did it again.
 

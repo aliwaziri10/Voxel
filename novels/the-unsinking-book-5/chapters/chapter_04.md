@@ -62,13 +62,13 @@ The second wall came up in front of me.
 
 It rose out of the floor to the left of the first, slantwise, with the sound of a tooth being drawn. It shut off the aisle to the bar. It shut off the way back to the third bench. Between the two walls there was a slot the width of a coat rack, and I was in it with Lowell, and the slot was getting narrower. The young Warden was crying. I could see his face over the top of the new wall, white and wet, with his palms still out. He hadn't known how to stop. A man holding a new wall in a panic doesn't hold it. It holds him.
 
-The stone touched my shoulder.
+The slot closed to the width of two men, and then a hand's width more than that, and stopped, a finger from my shoulder on one side and a finger from my back on the other.
 
-It wasn't hard. That was the horror of it. It came on as a wall of ice comes on in a thaw, slowly and entirely, with no effort at all. My elbow went into the plaster behind me. Lowell made a small sound in his chest.
+A Gift won't close on a body. Every child in the Terraces is taught it, and it was the only thing in that room I trusted. It comforted me less than it should have. A wall that stops short of a man is still a wall, and this one stood between two hundred frightened people and anyone who could have told them what had happened. Lowell made a small sound in his chest.
 
 And the cold came up.
 
-I felt it start under my ribs, as it had in the yard, like a hand pushing on a door that wants to be opened. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Sealing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, while the stone pressed my ribs, and I stood there in the slot and shook with it and did nothing at all.
+I felt it start under my ribs, as it had in the yard, like a hand pushing on a door that wants to be opened. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Sealing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, with a finger of air between me and the stone, and I stood there in the slot and shook with it and did nothing at all.
 
 "Thale!"
 
