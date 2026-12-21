@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a04832b4` (2026-12-21 09:57 IST).
+Built from commit `e83c8a4c` (2026-12-21 10:05 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `e83c8a4c` 2026-12-21 10:05 IST: Unsinking: cross-chapter checks (canon, pronouns, dates, names) with a planted-error self-test
 - `a04832b4` 2026-12-21 09:57 IST: Unsinking: session handoff 2026-12-21
 - `09c4cee0` 2026-12-21 09:56 IST: Unsinking canon: falling stone cut by a Gift can hurt or kill (matches Book 3); decided for Zia 2026-12-21
 - `87f8d01e` 2026-12-21 09:54 IST: Unsinking: rebuild fact indexes
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3bcf204a` 2026-12-21 09:25 IST: Book 5 ch40 The Map (2,433 words): sky map, warm wall, three and one, fresh bootprint; fact-checked against the ledger
 - `a5ced860` 2026-12-21 09:25 IST: Book 5 ch39: fact fixes (fourth mark is his mother, white tablecloth, unverified Stair line removed)
 - `fe7b86fc` 2026-12-21 09:18 IST: Book 5 chapter 39 (What a Page Is For): finished from the pasted partial, scanned, 2989 words; not yet stamped or second-read
-- `3b6950b3` 2026-12-21 09:15 IST: Book 5 ledger part 17: claim chapters 39 and 40, draft-in-repo rule
