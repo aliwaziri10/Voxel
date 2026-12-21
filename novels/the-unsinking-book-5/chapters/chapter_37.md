@@ -38,7 +38,7 @@ It was close. I was so close that I could see the knot that Cindra's line had le
 
 That was the moment the cold came up.
 
-I'd known it would. I'd known it since I opened my hand and felt the belt go, and I had told myself that I'd deal with it when it came, and not before. I'd had a plan. It was the stones. For six months I had met every rising of the cold with five names, and the names had worked, and I'd got so used to them that I'd never once considered what I'd do on the day I hadn't any.
+I'd known it would. I'd known it since I opened my hand and felt the belt go, and I had told myself that I'd deal with it when it came, and not before. I'd had a plan. It was the stones. Ever since the plate I had met every rising of the cold with five names, and the names had worked, and I'd got so used to them that I'd never once considered what I'd do on the day I hadn't any.
 
 It came up the way it does in a hall full of people, from under the ribs, like a fist opening. It wasn't a ring. It was wide, as wide as it had ever been, and it didn't wait to be asked. I felt it go out across the shaft to the far wall and the near wall and all the way up, rolling out across the dusk with nothing to say no to it, and I couldn't have shut it for the life of me.
 
@@ -62,7 +62,7 @@ He was hanging from my fists with his face turned up, big and grey and absurd, a
 
 I said them.
 
-I said them after him, in a croak, the first time since the Spiller that I'd said them to a person and not to the air. I said the flat grey one and the white ring and the black one that I'd kept because it was mine. I said Anselm's. I said the last, which is only a stone. They weren't on my hip any more. They were lying at the bottom of the dark with a buckle. And I found that they were still in the world, if two of us said them, because I'd said them so often to somebody who was listening that they'd stopped being mine alone.
+I said them after him, in a croak, and it was the first time anybody had said them to me instead of me saying them to the air. I said the flat grey one and the white ring and the black one that I'd kept because it was mine. I said Anselm's. I said the last, which is only a stone. They weren't on my hip any more. They were lying at the bottom of the dark with a buckle. And I found that they were still in the world, if two of us said them, because I'd said them so often to somebody who was listening that they'd stopped being mine alone.
 
 The cold turned over.
 
@@ -70,7 +70,9 @@ It lay back down, slowly, as a sleeper does that has been trodden on. It took a 
 
 Across the shaft, on the near shelf, a man in a plain brown coat had his hand out at the end of his arm with a short bone-handled knife in it. He was looking at the knife. The edge that had gone through a hauler's line as if through thread was a dull dead grey, the color of a spoon, and he turned it slowly in the last of the light, and I saw his face change. It wasn't anger. I think it was the first time I ever saw Henrik Ferrow have nothing to say. He looked up at me across the drop, and I saw him understand that I hadn't done it on purpose, and that it didn't matter.
 
-He put the knife down. He set it on the stone beside the little black kettle, very carefully, like a man laying a dead bird on a wall.
+He put the knife down. He set it on the stone beside the little black kettle, carefully, like a man laying a dead bird on a wall.
+
+Beside him, on the near shelf, Hesper had turned her whole small body away from the knife and toward me, and her lips were still moving. I watched her reach a number and, for the first time since I had known her, not say it. It seemed to me that she had decided, at last, that this was a number she could keep.
 
 And along the rim, in the front rank of the forty, a short man in a Granite coat looked at his own palm.
 
