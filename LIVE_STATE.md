@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `09c4cee0` (2026-12-21 09:56 IST).
+Built from commit `a04832b4` (2026-12-21 09:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,12 +29,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-21 09:41 IST | 2026-12-21 09:41 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 09:27 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 09:57 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a04832b4` 2026-12-21 09:57 IST: Unsinking: session handoff 2026-12-21
 - `09c4cee0` 2026-12-21 09:56 IST: Unsinking canon: falling stone cut by a Gift can hurt or kill (matches Book 3); decided for Zia 2026-12-21
 - `87f8d01e` 2026-12-21 09:54 IST: Unsinking: rebuild fact indexes
 - `6b802f6c` 2026-12-21 09:53 IST: Create unsinking-index.yml
@@ -49,4 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a5ced860` 2026-12-21 09:25 IST: Book 5 ch39: fact fixes (fourth mark is his mother, white tablecloth, unverified Stair line removed)
 - `fe7b86fc` 2026-12-21 09:18 IST: Book 5 chapter 39 (What a Page Is For): finished from the pasted partial, scanned, 2989 words; not yet stamped or second-read
 - `3b6950b3` 2026-12-21 09:15 IST: Book 5 ledger part 17: claim chapters 39 and 40, draft-in-repo rule
-- `e20442e2` 2026-12-21 08:50 IST: Book 5 ledger part 16: stamp chapter 38 (READ, SCANNED, FACTS), facts, where the party is
