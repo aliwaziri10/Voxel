@@ -13,7 +13,7 @@ hand-written line in this file disagrees with this table, this table is right.
 | `the-unsinking-book-3` | 40 | 40 | 98,209 | 2026-12-17 11:47 IST |
 | `the-unsinking-book-4` | 40 | 40 | 92,513 | 2026-12-14 04:06 IST |
 | `the-unsinking-book-5` | 40 | 40 | 101,649 | 2026-12-21 09:25 IST |
-| `the-unsinking-book-6` | 0 | 0 | 0 | never |
+| `the-unsinking-book-6` | 1 | 1 | 2,274 | 2026-12-21 10:51 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Updated 2026-12-19. Read CANON_GUARD.md first, then ARC_TWO_DECISIONS.md. LIVE_STATE.md in the repo root is the live count.

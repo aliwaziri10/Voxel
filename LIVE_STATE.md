@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `02ee5deb` (2026-12-21 10:43 IST).
+Built from commit `f6ac3bd9` (2026-12-21 10:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-21 09:41 IST | 2026-12-21 09:41 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 0 | 0 | never | never | no chapters here |
+| `novels/the-unsinking-book-6` | 1 | 1 | 2026-12-21 10:51 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 10:37 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f6ac3bd9` 2026-12-21 10:51 IST: Book 6: chapter 1, The Print (checked against live repo, 2,274 words)
+- `4c15ccea` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 3 (cut off before its hook, unchecked)
+- `decce2c3` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 2 (unchecked, from the earlier profile's session)
 - `02ee5deb` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 1 (unchecked, from the earlier profile's session)
 - `b5a3ba23` 2026-12-21 10:37 IST: Unsinking: rebuild fact indexes
 - `be5995f9` 2026-12-21 10:37 IST: Book 6: claim chapters 1 to 3, add pitch and beat map
@@ -48,6 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `85d8d566` 2026-12-21 09:47 IST: Unsinking: approved-name check (replaces weak name test), Book 5 index builder, writing process
 - `4c020194` 2026-12-21 09:41 IST: Unsinking: LESSONS.tsv rules + --check gate for new drafts; Book 5 ch.31 'honour' to 'honor' (one word)
 - `86db125c` 2026-12-21 09:37 IST: Audit: word range 2000 to 3300 for all books, repeated runs only at 12 words, drop stock-simile flag (Zia 2026-12-21)
-- `ada69973` 2026-12-21 09:31 IST: Unsinking audit report 2026-12-21 (first run of scripts/unsinking_audit.py)
-- `be021092` 2026-12-21 09:31 IST: Add read-only audit script for Unsinking Books 1 to 5 (mechanical rules, repeated runs, stock similes, one-off names)
-- `781f3b32` 2026-12-21 09:26 IST: Book 5 ledger part 18: chapter 40 stamp
