@@ -2,7 +2,7 @@
 
 The wind took me by the collar the moment the plate swung wide.
 
-It didn't push. It lifted, the way a hand lifts a kitten, and my boots came off the stone and my knees came up and Linnea's fists in my belt went tight as two knots. "Down," said Hesper, "flat, all of you," and went down herself with her cheek on the rock and her coil across her shoulder. Fitch fell on my boot. Lucan fell on Fitch. Sorrel had already thrown herself along the stone with both arms round a notch cut in it, and her bare toes pointed at the dark like a bather's. For the length of a breath I hung a foot above the shelf, a flag on three pairs of hands, with my face turned up to the underside of a wall of fitted blocks, and above the wall a strip of dusk, and somewhere along the top of it eight men not looking.
+It didn't push. It lifted, the way a hand lifts a kitten, and my boots came off the stone and my knees came up and Linnea's fists in my belt went tight as two knots. "Down," said Hesper, "flat, all of you," and went down herself with her cheek on the rock and her coil across her shoulder. Fitch fell on my boot. Lucan fell on Fitch. Sorrel had already thrown herself along the stone with both arms round a notch cut in it, and her bare toes pointing at the dark. For the length of a breath I hung a foot above the shelf, a flag on three pairs of hands, with my face turned up to the underside of a wall of fitted blocks, and above the wall a strip of dusk, and somewhere along the top of it eight men not looking.
 
 "Stay down," breathed Hesper. "They look at their hands. They don't look under their feet. Don't make them learn."
 
@@ -134,7 +134,7 @@ It cost me. I'll say that plainly, because I'd begun to think that I could lean 
 
 But the wind leaned. It slanted under me, and I slid down across the last ten paces like a boy on a bannister, with the grey line singing out behind me and the far shelf coming up in the dusk, and then my hands were on the stone.
 
-I hit it on my knees and my chest. The rock was cold and rough and wonderfully solid, and I clung to it like a limpet. For a moment I thought it had worked. Then the wind took my heels, and I felt myself begin, gently and without any fuss, to rise.
+I hit it on my knees and my chest. The rock was cold and rough and wonderfully solid, and I clung to it like a burr. For a moment I thought it had worked. Then the wind took my heels, and I felt myself begin, gently and without any fuss, to rise.
 
 I got an arm round the post.
 
