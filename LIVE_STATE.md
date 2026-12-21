@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `be021092` (2026-12-21 09:31 IST).
+Built from commit `86db125c` (2026-12-21 09:37 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -35,6 +35,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `86db125c` 2026-12-21 09:37 IST: Audit: word range 2000 to 3300 for all books, repeated runs only at 12 words, drop stock-simile flag (Zia 2026-12-21)
+- `ada69973` 2026-12-21 09:31 IST: Unsinking audit report 2026-12-21 (first run of scripts/unsinking_audit.py)
 - `be021092` 2026-12-21 09:31 IST: Add read-only audit script for Unsinking Books 1 to 5 (mechanical rules, repeated runs, stock similes, one-off names)
 - `781f3b32` 2026-12-21 09:26 IST: Book 5 ledger part 18: chapter 40 stamp
 - `e2a4bc15` 2026-12-21 09:26 IST: Book 5 ledger part 17: chapter 39 stamp
@@ -48,5 +50,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0c370666` 2026-12-21 08:45 IST: Book 5 ch.37 Rise: two continuity fixes (stones named "since the Spiller", "six months"), Hesper beat added, 2,314 words
 - `3930cacd` 2026-12-21 08:45 IST: Book 5 ch.36 The Belt: expanded to 2,717 words (Hesper's count, Fitch's pockets, the ladder try, the view, Fitch on Emrys's face), fewer "very"
 - `e69216ad` 2026-12-21 06:56 IST: Book 5 ch.37 Rise (2,249 words): Emrys carries Fitch up, Fitch names the stones for him, Ferrow's edge dies, Brindle's hand goes slack, Tull sees, Emr
-- `ee2db502` 2026-12-21 06:55 IST: Book 5 LEDGER_PART14: stamp chapter 36 (READ, SCANNED, FACTS)
-- `dabacaf2` 2026-12-21 06:55 IST: Book 5 ch.36 The Belt (2,002 words): Lightness is not enough, Fitch tries to let go, Emrys unbuckles the belt and lets every stone fall, Rise opens
