@@ -96,7 +96,7 @@ I was laughing. I didn't know it until I heard it.
 
 "Slate," said Linnea, and the wind came.
 
-It came up out of the Well all at once, like a hand under the chin. I felt it take my coat, and then it took me, and I swung out across the yard on the end of Fitch's rope in a long flat curve toward the rail, with the edge of the drop opening beyond it, white and enormous. The rope snapped taut. Fitch went forward onto his knees and skidded, and I saw two long lines drawn through the grit behind his boots, and heard him say a word I had never heard him use. Anselm threw himself at the second rope and got both hands round it. The iron ring in the wall groaned. For one moment I hung at the end of two lines over the open Well with the wind in my teeth, and the strangest part, the part I haven't told anyone until now, was that for that moment I wanted very much to go on.
+It came up out of the Well all at once, from directly underneath. I felt it take my coat, and then it took me, and I swung out across the yard on the end of Fitch's rope in a long flat curve toward the rail, with the edge of the drop opening beyond it, white and enormous. The rope snapped taut. Fitch went forward onto his knees and skidded, and I saw two long lines drawn through the grit behind his boots, and heard him say a word I had never heard him use. Anselm threw himself at the second rope and got both hands round it. The iron ring in the wall groaned. For one moment I hung at the end of two lines over the open Well with the wind in my teeth, and the strangest part, the part I haven't told anyone until now, was that for that moment I wanted very much to go on.
 
 "Granite," said Linnea, in a voice that was almost steady.
 

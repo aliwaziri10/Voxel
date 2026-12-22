@@ -82,7 +82,7 @@ The line came up out of the grey with a crack. I felt the whole length of it sin
 
 Hands came down the wall. Linnea's pole hooked my belt, and the line went up hand over hand, Fitch's and another pair that wasn't Fitch's, quick and hard and shaking, and the lip came down to meet us. I was dragged over it on my face. The hands on the rope beside Fitch's were Lucan's. He had hauled bare-handed on the hemp, and when he let go the skin came away from his palms in two red strips. He saw me looking and shut his fists. I held on to Wyn the whole way, and when I let him go the cold went out of his coat all at once and his weight came back. He sat down on the stone with a thump and a squeak.
 
-I tried to stand. My boots left the stones by the thickness of a thumb, and the belt dragged them down again with a tug like a hand on my collar.
+I tried to stand. My boots left the stones by the thickness of a thumb, and the belt dragged them down again with a jerk.
 
 "Sit," said Linnea. "Em. Sit. Your boots."
 

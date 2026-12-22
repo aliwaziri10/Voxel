@@ -118,7 +118,7 @@ I couldn't answer. I had no breath.
 
 It went.
 
-The weight came back all at once, like a hand pressing down a lid. I felt it in my knees and then in my whole body, a great cold clap of it, and the stones in my belt were suddenly stones. The air let go of me. I fell.
+The weight came back all at once. I felt it in my knees and then in my whole body, a great cold clap of it, and the stones in my belt were suddenly stones. The air let go of me. I fell.
 
 I fell forty paces with the rope paying out behind me, and the city came up at me like a table, and I heard Dross, a long way above, say in a high squeak, "That's forty!" and then the rope came taut.
 

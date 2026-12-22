@@ -146,7 +146,7 @@ The first thing that came was the silence. The wind, which had been blowing stea
 
 Then it let go.
 
-I've never heard a sound like it, and I don't hope to. It came up the Well wall like a hand. It wasn't wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of grey line behind it.
+I've never heard a sound like it, and I don't hope to. It came up the Well wall. It was bigger than wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of grey line behind it.
 
 "Stand!" shouted Ferrow. It was the first time I ever heard him use his voice. "Stand, you dogs, *stand!*"
 

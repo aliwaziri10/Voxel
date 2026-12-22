@@ -114,7 +114,7 @@ I opened my eyes.
 
 I was standing up.
 
-I was standing in the middle of the plate with my boots on and the cold stone under them, and the whole ring was singing. The note was in my teeth, in my ribs, in the long bone of my arm where Isaura's cord lay under the cloth and burned. The dust ran in rings about my ankles. The pebble in the seventh pocket was as hot as a coal, and I could feel it through the leather like a hand laid flat on my hip. And I was walking.
+I was standing in the middle of the plate with my boots on and the cold stone under them, and the whole ring was singing. The note was in my teeth, in my ribs, in the long bone of my arm where Isaura's cord lay under the cloth and burned. The dust ran in rings about my ankles. The pebble in the seventh pocket was as hot as a coal, and I could feel it through the leather against my hip. And I was walking.
 
 I want to be clear about this. I wasn't dreaming. I felt every stone under my soles. I could have told you what each one was. I simply couldn't find the part of me that decided to take the next step, and that part of me, whoever he was, was taking it, and then another, and I was going along behind like a man following his own hat.
 

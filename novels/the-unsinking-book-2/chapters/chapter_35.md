@@ -84,7 +84,7 @@ I went on. My own boot crossed the scrape without trouble, and I felt nothing, a
 
 Two paces after it the iron gave.
 
-It was what he had told me, exactly. A hair, a lowness no eye would find, a plank that has been stepped on at the end and thought better of it. It gave to the left. Every bone I own began its small conversation about gravity, and I didn't correct it. I kept my weight on the right, from the heel up, and let the left side of me fall as far as it liked and no farther, and the sack hung true in Cindra's hitch, and the beam came back under my sole like a hand returning to a table.
+It was what he had told me, exactly. A hair, a lowness no eye would find, a plank that has been stepped on at the end and thought better of it. It gave to the left. Every bone I own began its small conversation about gravity, and I didn't correct it. I kept my weight on the right, from the heel up, and let the left side of me fall as far as it liked and no farther, and the sack hung true in Cindra's hitch, and the beam came back under my sole.
 
 "Good," breathed Linnea, twenty paces away, and I couldn't possibly have heard it.
 

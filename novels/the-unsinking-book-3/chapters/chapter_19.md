@@ -32,7 +32,7 @@ She had stopped beside me with both hands flat against her ears, as she had in t
 
 Sorrel took hold of my sleeve and didn't let go for the rest of the day.
 
-I tried the lift once more, because I couldn't help it. I picked a chip of stone off the floor and asked it to be lighter. It rose a finger's breadth and hung there like a tired moth, and then it gave up and dropped. A quarter of a pebble. Above me lay forty fathoms of mountain, and I could feel every one of them, like a hand over my mouth. I had never noticed how much of my own quiet came from knowing that I could leave the ground. Take the choice away and the quiet went with it.
+I tried the lift once more, because I couldn't help it. I picked a chip of stone off the floor and asked it to be lighter. It rose a finger's breadth and hung there like a tired moth, and then it gave up and dropped. A quarter of a pebble. Above me lay forty fathoms of mountain, and I could feel every one of them. I had never noticed how much of my own quiet came from knowing that I could leave the ground. Take the choice away and the quiet went with it.
 
 "That's forty-one," said Dross, behind us.
 

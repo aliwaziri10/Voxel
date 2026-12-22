@@ -54,7 +54,7 @@ Nobody heard me. Sorrel's face turned toward me, and I saw that she had seen the
 
 It came up the road.
 
-I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a hand along a table, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
+I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a broom, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
 
 It didn't tip. It slid. The mule was gone from the shafts, and the long cart rolled backward under the push of the wind with its wheels screaming on the stone, and the child on the tailboard went with it, still sitting, still holding her bundle, with her mouth wide open and no sound coming out.
 

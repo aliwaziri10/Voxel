@@ -134,7 +134,7 @@ I felt it before it came. The air in the shaft changed. It went still and then i
 
 The Well breathed out.
 
-I've never heard anything like it, and I hope to hear it again from a long way off. It came up the shaft wall in a single roar, a wet black wind with the cold of a cellar in it, and it hit us side-on like a hand thrown against a door. The cage didn't move. The vines tore sideways from the lip and streamed out past us. My hair went flat. Linnea's pole went rattling out of her armpit and hung in the air by its cap and fell, and the whole of the wind pushed on the brass and on all of us and on the rope above, and the cage didn't move, and the two strands sang like wires.
+I've never heard anything like it, and I hope to hear it again from a long way off. It came up the shaft wall in a single roar, a wet black wind with the cold of a cellar in it, and it hit us side-on and boomed in the planks. The cage didn't move. The vines tore sideways from the lip and streamed out past us. My hair went flat. Linnea's pole went rattling out of her armpit and hung in the air by its cap and fell, and the whole of the wind pushed on the brass and on all of us and on the rope above, and the cage didn't move, and the two strands sang like wires.
 
 "Six," said Dross. "Seven." He was shouting. "Eight."
 

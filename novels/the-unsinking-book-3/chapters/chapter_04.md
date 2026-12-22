@@ -14,7 +14,7 @@ For the length of a long breath it was the best thing in the world. The air fill
 
 Then the gust hit me from the side.
 
-It wasn't under me, where I was ready for it. It came flat along the wall and caught the open coat like a hand catching a plate, and I went over. Sky, vines, wall, sky. I couldn't find up. I tried to make an updraft and made it sideways. The wall came at me very large, and I had time to think that Cindra would be extremely angry, and I dropped fifteen feet into the vine curtain and it caught me.
+It wasn't under me, where I was ready for it. It came flat along the wall and caught the open coat like a sail, and I went over. Sky, vines, wall, sky. I couldn't find up. I tried to make an updraft and made it sideways. The wall came at me very large, and I had time to think that Cindra would be extremely angry, and I dropped fifteen feet into the vine curtain and it caught me.
 
 I got my arms through it. The old stems creaked. Leaves went on falling past me into the grey for a long time afterwards. When I dared to look, I found that I wasn't hanging at all. I was lying an inch above the leaves with the vine knotted in my fists, and my legs were drifting up behind me like washing.
 

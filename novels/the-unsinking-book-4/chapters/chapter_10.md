@@ -66,7 +66,7 @@ It was warm. It was humming under my hand, and I let the cold go into it, a hand
 
 "Down," I said. "All of you. Stay inside the ring. Touch me and stay touching me. A hand's width. No farther."
 
-We crawled. I won't forget it. We went under the first seal on our bellies in a line, with Sorrel's hand on my ankle and Lucan's on hers and Cindra's, huge and calloused, on the back of Lucan's coat, and I lay in the wet with my cheek against the cold stone and held the ring over all of us like a hand over a candle. Under the second one I was shaking. Under the third my boots had begun to lift, and Cindra took them in both fists, without a word, and held them down.
+We crawled. I won't forget it. We went under the first seal on our bellies in a line, with Sorrel's hand on my ankle and Lucan's on hers and Cindra's, huge and calloused, on the back of Lucan's coat, and I lay in the wet with my cheek against the cold stone and held the ring over all of us. Under the second one I was shaking. Under the third my boots had begun to lift, and Cindra took them in both fists, without a word, and held them down.
 
 "Feel it," she said, in my ear. "Is it the count?"
 
