@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b446756a` (2026-12-22 10:11 IST).
+Built from commit `c7db3bb3` (2026-12-22 10:12 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `c7db3bb3` 2026-12-22 10:12 IST: Remove finished one-shot workflow: rename-the-unsinking (folders already renamed)
 - `b446756a` 2026-12-22 10:11 IST: Proofread board: split the Book 5 40-chapter claim into batches (claim ch.36-40 for this session), archive closed claim lines to git history
 - `eef3f6ad` 2026-12-22 10:09 IST: Proofread master plan: Rule 4, claims capped at five chapters, stamp per chapter, check the stamp first (stops the repeated ch.1-40 claims)
 - `9f5b6574` 2026-12-22 10:02 IST: Book 5 proofread ch.3 and ch.4: dragon simile replaced (no precedent in Books 1 to 4); 'waiting for a train' to 'waiting for the cage' (no trains in t
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `decce2c3` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 2 (unchecked, from the earlier profile's session)
 - `02ee5deb` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 1 (unchecked, from the earlier profile's session)
 - `b5a3ba23` 2026-12-21 10:37 IST: Unsinking: rebuild fact indexes
-- `be5995f9` 2026-12-21 10:37 IST: Book 6: claim chapters 1 to 3, add pitch and beat map
