@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c7db3bb3` (2026-12-22 10:12 IST).
+Built from commit `550cd21c` (2026-12-22 10:12 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,12 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `550cd21c` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass4.py (used by no workflow or doc)
+- `68b7ad7e` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass3_mother_ward.py (used by no workflow or doc)
+- `13019183` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass2.py (used by no workflow or doc)
+- `d0154060` 2026-12-22 10:12 IST: Remove finished one-off workflow: fix-proof-of-home-spelling (no "grey" left in the chapters)
+- `fe615c9d` 2026-12-22 10:12 IST: Remove finished one-shot workflow: merge-ledger-book1 (LEDGER_ADD_36_40.md no longer exists)
+- `542f0c9d` 2026-12-22 10:12 IST: Remove finished one-shot workflow: rename-unsinking (would misname the series folders if run)
 - `c7db3bb3` 2026-12-22 10:12 IST: Remove finished one-shot workflow: rename-the-unsinking (folders already renamed)
 - `b446756a` 2026-12-22 10:11 IST: Proofread board: split the Book 5 40-chapter claim into batches (claim ch.36-40 for this session), archive closed claim lines to git history
 - `eef3f6ad` 2026-12-22 10:09 IST: Proofread master plan: Rule 4, claims capped at five chapters, stamp per chapter, check the stamp first (stops the repeated ch.1-40 claims)
@@ -45,9 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `217d30c3` 2026-12-21 11:43 IST: Book 5 proofread: ch.3 mother's word waited eleven years (not seventeen); ch.4 the Slate wall stops a finger short of the body (stone will not close o
 - `0daf609c` 2026-12-21 11:40 IST: Book 5 proofread: CLAIM on the status board (ch.1 to 40, full read) and new PROOFREAD_LOG.md with the start state and the fixes already made (Zia chat
 - `2f7c32c4` 2026-12-21 10:52 IST: Book 6: chapter 3, Four Dawns (rewritten from cut-off draft, 2,316 words)
-- `5b1be456` 2026-12-21 10:51 IST: Book 6: chapter 2, The Keeper (checked against live repo, 2,290 words)
-- `f6ac3bd9` 2026-12-21 10:51 IST: Book 6: chapter 1, The Print (checked against live repo, 2,274 words)
-- `4c15ccea` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 3 (cut off before its hook, unchecked)
-- `decce2c3` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 2 (unchecked, from the earlier profile's session)
-- `02ee5deb` 2026-12-21 10:43 IST: Book 6: save pasted draft of chapter 1 (unchecked, from the earlier profile's session)
-- `b5a3ba23` 2026-12-21 10:37 IST: Unsinking: rebuild fact indexes
