@@ -10,9 +10,9 @@ Perrin Vey told the Warden that the House owned no rope, and the Warden, who cou
 
 "That is ornamental."
 
-I lay along a rafter in the loft above the rope store with my chin on the beam and my coat sewn full of iron. Linnea lay beside me with her pole across her knees and one fist knotted in the back of my belt. Neither of us was breathing much. It was harder for me than for her, because the only things keeping me on that rafter were a flat iron in each pocket and a third in the lining, and Cindra had sewn them in with the stitch she uses on mattresses.
+I lay along a rafter in the loft above the rope store with my chin on the beam and my coat sewn full of iron. Linnea lay beside me with her pole across her knees and one fist knotted in the back of my belt. Neither of us was breathing much. It was harder for me than for her, because the only things keeping me on that rafter were a flat iron in each pocket and a third in the lining, and Cindra had sewn them in with the stitch she uses on sacks.
 
-I had come down from the lip road in a hay cart, tied to Fitch's ankle at one end and a sack of onions at the other. It was the second time in my life I'd gone home in a sack. The Float had held me a day and a half. Then it had let go all at once, at dawn, and I had dropped the height of a table onto the dormitory floor and lain there with my cheek on the boards, loving them. But the Thinning stayed. A hard sneeze would still have put me on the ceiling, so Cindra had dressed me like a pot roast.
+I had come down from the lip road in a hay cart, tied to Fitch's ankle at one end and a sack of onions at the other. It was the second time in my life I'd been walked home on a string. The Float had held me a day and a half. Then it had let go all at once, at dawn, and I had dropped the height of a table onto the dormitory floor and lain there with my cheek on the boards, loving them. But the Thinning stayed. A hard sneeze would still have put me on the ceiling, so Cindra had dressed me like a parcel.
 
 The Warden below us was the Granite man with the list. He had a cloth tied round his jaw, and I took the cloth to be the bun's doing.
 
@@ -68,7 +68,7 @@ She was a broad woman in a leather apron with her boots up on the fender and a s
 
 Everyone in the kitchen pointed at me. Fitch pointed with a ladle.
 
-"I was told he'd be lighter," said the hauler. "Well. I've a thing to put into his hand, and then there's threepence due on delivery, sender didn't pay."
+"I was told he'd be lighter," said the hauler. "Well. I've a thing to put into his hand, and then there's three coppers due on delivery, sender didn't pay."
 
 "The sender didn't pay?" said Linnea.
 
@@ -78,7 +78,7 @@ The paper had a thumb on it, or rather four: three leathery ones, and a smudge o
 
 "Three haulers and a cage master. He paid all four, or it'd have stopped." She turned it over by one corner with her pencil. "It's the back of a receipt. Two cups of tea. It's stamped with a little cup, and it's stamped the day before yesterday." She stopped. "The Shelf's tea stall has a cup."
 
-Fitch paid the threepence out of his apron, in coppers and a half bun. The hauler eyed the bun.
+Fitch paid it out of his apron, in coppers and a half bun. The hauler eyed the bun.
 
 "I've heard about those," she said, and took the coppers.
 
@@ -156,4 +156,4 @@ Nobody said anything for a while.
 
 Cindra hadn't moved. She stood in the lamplight with her head back and her stick planted, looking up at five faces and a jar of candle.
 
-"It has to be the nineteenth," she said again. "After that there is no Spiller."
+"It has to be the nineteenth," she said again. "After that there's no Spiller."
