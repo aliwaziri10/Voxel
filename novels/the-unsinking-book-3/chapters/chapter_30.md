@@ -26,7 +26,7 @@ I said nothing. My boots had come a finger's breadth off the landing, and Sorrel
 
 "Why would you?" It came out of me as a croak, like Sorrel's.
 
-"Because of what you are." He said it very gently, the way one tells a man the name of his illness. "Forgive me. I should like to explain, and I should like you to be calm while I do it. I know that's a great deal to ask."
+"Because of what you are." He said it very gently, the way one tells a man the name of his illness. "Forgive me. let me explain, and please be calm while I do it. I know that's a great deal to ask."
 
 There was a small sound at the crack. It was thin and clean, a tearing, like a page turned slowly along a ruler. The slit was growing as he spoke, a hair at a time, so that he might see out as well as hear.
 
@@ -66,7 +66,7 @@ I took my hand off the slab. It cost more than the first flight had. The slit wa
 
 There was a long pause. Then the crack gave a small, tired laugh.
 
-"You're very quick, Master Thale. Yes. While you stand where you are, I couldn't cut a hair on a loaf. Ten paces, I believe, when you're afraid, and you're a good deal afraid. It's the most remarkable thing." He drew a breath. "That's why I should like you in the wall. You see, a door can be shut. A frightened boy on a stair is a lamp I can't put out. A frightened boy in a room with a lock is only a boy in a room, and I should have the rest of the morning to myself."
+"You're very quick, Master Thale. Yes. While you stand where you are, I couldn't cut a hair on a loaf. Ten paces, I believe, when you're afraid, and you're a good deal afraid. It's the most remarkable thing." He drew a breath. "That's why I want you in the wall. You see, a door can be shut. A frightened boy on a stair is a lamp I can't put out. A frightened boy in a room with a lock is only a boy in a room, and I should have the rest of the morning to myself."
 
 "Then you won't hold the Stair," said Sorrel.
 

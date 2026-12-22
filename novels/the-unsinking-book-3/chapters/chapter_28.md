@@ -8,7 +8,7 @@ It's hard to refuse a man a staircase. I stood at the foot of the Shale Stair wi
 
 She had come up on my other side with her pole in one hand and her ledger under her arm. There was still ink on her chin. She looked at Ferrow as a girl looks at a stair she has measured and a man she hasn't.
 
-"The Auditor's clerk would like a quarter of an hour," she said. "I should like to write down who stands where."
+"The Auditor's clerk would like a quarter of an hour," she said. "I want to write down who stands where."
 
 "A clerk who writes down who stands where is a great comfort afterward," said Ferrow. He let his hand fall, quite without offence, and took the lantern from between his Wardens. "Take the quarter hour, Miss Drummond. Take the half, if the page needs it. I shall go on and have a look at the head. My knees are old, and I find I like a long start." He turned his kind, tired face to the two men beside him. "Warden Dross. Warden Brindle. The Auditor has a clerk, and the clerk has a plan. They're the most useful people on any stair. You'll go where she puts you."
 
@@ -96,7 +96,7 @@ I stood with my hands pushed into my armpits and listened to her put us in order
 
 "And if it fails?" I said.
 
-"It'll fail somewhere. I should like it to fail on a landing, and not on a flight." She rubbed out the dust ladder with the side of her boot, all seven rungs, and stood. "Eat. All of you. Ferrow has a long start and I mean to let him keep it."
+"It'll fail somewhere. Let it fail on a landing, and not on a flight." She rubbed out the dust ladder with the side of her boot, all seven rungs, and stood. "Eat. All of you. Ferrow has a long start and I mean to let him keep it."
 
 Fitch broke the loaf in four and gave the first quarter to Sorrel with the grave air of a man conferring a medal. "For courage," he said.
 

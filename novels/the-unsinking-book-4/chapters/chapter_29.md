@@ -104,7 +104,7 @@ I felt it go through me then, colder than any Lift. Linnea had said it on the ga
 
 "You never wanted him here," I said. "You wanted him between."
 
-"I want a number of things." Ferrow drew off one glove. "I should like, for instance, to ask him how long a line he spliced. The Office has had it in a cupboard for eleven years, and nobody there can find the end."
+"I want a number of things." Ferrow drew off one glove. "I want, for instance, to ask him how long a line he spliced. The Office has had it in a cupboard for eleven years, and nobody there can find the end."
 
 Anselm's hand closed on the brim of his hat until the straw cracked.
 

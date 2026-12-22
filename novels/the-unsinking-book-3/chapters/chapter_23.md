@@ -6,7 +6,7 @@ Fitch put his whole arm into the scoop and said it would hold a goose.
 
 "I'm only measuring."
 
-"You're measuring with your elbow. That's how things get lost." She had her pole out and her book open on her knee, and she was frowning at the rock as if it had spoken out of turn. "Take your arm out. Slowly. Master Haskell has told us that nobody has laid a hand on this wall since her grandmother, and I should like to keep it that way for at least another hour."
+"You're measuring with your elbow. That's how things get lost." She had her pole out and her book open on her knee, and she was frowning at the rock as if it had spoken out of turn. "Take your arm out. Slowly. Master Haskell has told us that nobody has laid a hand on this wall since her grandmother, and I'd love to keep it that way for at least another hour."
 
 Fitch withdrew his arm. It came out with a faint grey dust on the sleeve, and he looked at it with respect.
 

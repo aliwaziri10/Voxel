@@ -74,7 +74,7 @@ For a long time nobody moved. Then Vey wrote a line in his ledger, in a small ha
 
 "Then we should refuse," said Fitch.
 
-"We shouldn't do anything yet," said Linnea. "We have three days, and we have a great deal of paper." She looked up, and I saw that her face was grey with a tiredness I had never seen on it, and that her hand on the ledger was shaking. "And I should like, if nobody objects, to be allowed to be afraid for a moment first. I've put it under COSTS."
+"We shouldn't do anything yet," said Linnea. "We have three days, and we have a great deal of paper." She looked up, and I saw that her face was grey with a tiredness I had never seen on it, and that her hand on the ledger was shaking. "And I'd like, if nobody objects, to be allowed to be afraid for a moment first. I've put it under COSTS."
 
 Nobody objected. Then Lowell, who had been standing all this while with the goose, set it down on the table with a decisive clunk.
 

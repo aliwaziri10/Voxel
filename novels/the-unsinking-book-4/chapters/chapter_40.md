@@ -76,7 +76,7 @@ We made a ring on the grass at the edge of the plate, the forty of us, with the 
 
 "I don't expect to need it," I said.
 
-"I don't expect to need it either." She didn't look at me. "I should like to have it."
+"I don't expect to need it either." She didn't look at me. "I want to have it."
 
 Fitch sat down on the ground with his hands on the cord. Lucan sat behind him, and took hold behind his fists. Sorrel took the end. She said nothing, and I heard her begin, under her breath, to say the price of barley, in the town where it was cheapest.
 

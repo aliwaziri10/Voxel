@@ -100,7 +100,7 @@ I didn't answer. There wasn't any answer I could think of. Eleven years was exac
 
 "Is the Well pulling?" I said. "Or is the Crown pushing?"
 
-"Now that," said Anselm, "is a question I should like to ask someone else."
+"Now that," said Anselm, "is a question for someone else."
 
 A stone moved behind the dry wall.
 

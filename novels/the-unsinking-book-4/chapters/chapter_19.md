@@ -10,7 +10,7 @@ Linnea had the rope. She hadn't got it in her hands, which were no use. She had 
 
 "He has Lowell."
 
-"He has Lowell standing in a street in his nightshirt. He hasn't got you. I should like to keep one of those facts as it is." She settled her weight. "Fitch, sit on me."
+"He has Lowell standing in a street in his nightshirt. He hasn't got you. Let's keep one of those facts as it is." She settled her weight. "Fitch, sit on me."
 
 "I couldn't possibly," said Fitch, shocked, and sat on the rope beside her instead.
 

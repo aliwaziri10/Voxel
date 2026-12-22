@@ -80,7 +80,7 @@ Linnea was in the long room at the end of the table, with the lamp turned down a
 
 "You never think you're wrong."
 
-"I'm wrong rarely. I record it when I am." She tapped the page. "The shaft had three Standing holds, two near and one far. You told me so through a sack, which I'll remember for the rest of my life. The far one was tired. Sorrel says the Well is slowing and coming harder. If those are the same fact, Thale, then the thing holding the shaft shut is going to fail on a count we can predict, and I should like to know the count before somebody else does."
+"I'm wrong rarely. I record it when I am." She tapped the page. "The shaft had three Standing holds, two near and one far. You told me so through a sack, which I'll remember for the rest of my life. The far one was tired. Sorrel says the Well is slowing and coming harder. If those are the same fact, Thale, then the thing holding the shaft shut is going to fail on a count we can predict, and I want the count before somebody else has it."
 
 "Sorrel says to write it twice."
 

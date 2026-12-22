@@ -168,7 +168,7 @@ At length he took out the grey book, found the stub of the torn leaf, and looked
 
 *I did not keep it. H. Ferrow.*
 
-"You're released," he said. "You may sleep where you please. You owe the Office nothing for your birthday or any other day." His voice was as soft as ever. "I should like it to be understood that I don't forgive you for this, Master Thale."
+"You're released," he said. "You may sleep where you please. You owe the Office nothing for your birthday or any other day." His voice was as soft as ever. "Please understand that I don't forgive you for this, Master Thale."
 
 Fitch let out a great breath. The girl looked from face to face to find out whether we had won. I had begun to think that we had. I was free of the ring. I could go down.
 

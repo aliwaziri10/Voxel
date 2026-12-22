@@ -34,7 +34,7 @@ I held it. The last line was no longer than my hand. It was a row of little stro
 
 I hadn't heard her come in. She had the ledger under one arm. She bent over the lid with her head on one side, and I saw her lips begin to move.
 
-"No," she said. "It's not. There are no figures. It's a *page.*" She straightened up. "I should like to borrow this, Thale. I should like to borrow it for the rest of the winter."
+"No," she said. "It's not. There are no figures. It's a *page.*" She straightened up. "Lend me this, Thale. I should like to borrow it for the rest of the winter."
 
 "It's yours."
 
@@ -98,7 +98,7 @@ It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that
 
 I looked up.
 
-"I was twenty-eight," said the Speaker. "I didn't understand it. I've written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I didn't understand, and I tell you that in the whole of them there aren't twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. I should like you to. I've never shown them to anyone."
+"I was twenty-eight," said the Speaker. "I didn't understand it. I've written in those books every day since. I wrote that, and then I wrote eleven thousand pages of what I didn't understand, and I tell you that in the whole of them there aren't twenty lines that I should be proud for you to read." She turned to the window. "You may read all of it. Please do. I've never shown them to anyone."
 
 I read it for three hours.
 
@@ -122,7 +122,7 @@ Nobody in the room moved. Linnea's pencil stopped.
 
 "It'll not take me."
 
-"That's what I should like to be told." She came and stood in front of me. She wasn't tall. I could see the grey in her parting. "I'm asking you to prove it, Master Thale. I'm not able to stop you, and I've stopped trying. I only ask that you show me, with your own feet, that the thing under that stone doesn't want you. If it does, I'll seal it, and I'll do it over your body if I must, and I'll weep. And if it doesn't, I shall not."
+"That's what I want to be told." She came and stood in front of me. She wasn't tall. I could see the grey in her parting. "I'm asking you to prove it, Master Thale. I'm not able to stop you, and I've stopped trying. I only ask that you show me, with your own feet, that the thing under that stone doesn't want you. If it does, I'll seal it, and I'll do it over your body if I must, and I'll weep. And if it doesn't, I shall not."
 
 "Then you'll hold your hand."
 
@@ -134,4 +134,4 @@ I stood up. I put the little grey book on the desk, carefully, in the exact plac
 
 "Yes. I thought that you would." She drew a long breath. She looked past me at Lowell, and at Linnea with her ledger, and at the great grey window with the Well behind it. Her mouth did a thing that I shouldn't have expected from it. It wasn't a smile. It was very nearly the opposite.
 
-"In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I should like to see what it is that I've been guarding."
+"In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I mean to see what it is that I've been guarding."

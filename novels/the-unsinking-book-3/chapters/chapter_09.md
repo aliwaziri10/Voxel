@@ -166,4 +166,4 @@ The landing came up under us at last, wide and grey and full of people with thei
 
 Ferrow was the first out. He stepped onto the stones, and stopped, and brushed a leaf from the shoulder of his coat. It was a vine leaf, torn and green, and he held it a moment between two gloved fingers, and let it drop. Then he turned at last and looked at all of us, at Fitch afloat on the floor and Brindle with his core of apple and Dross with his head between his knees. He didn't look at my belt. He smiled.
 
-"A very close thing, Master Thale," said Ferrow. "Next time I should like to watch it from the beginning."
+"A very close thing, Master Thale," said Ferrow. "Next time I mean to watch it from the beginning."

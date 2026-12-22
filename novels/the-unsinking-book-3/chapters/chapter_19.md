@@ -84,7 +84,7 @@ I've said that I felt each Rib knock as a weight. I didn't need to knock this on
 
 One stroke. I knew it. I had carried a piece of it in a rag for thirteen days.
 
-"Don't touch it," said Linnea. She didn't whisper. She didn't need to. "Master Dross. Master Brindle. I should like you to see this, and to note that you saw it."
+"Don't touch it," said Linnea. She didn't whisper. She didn't need to. "Master Dross. Master Brindle. Please look at this, and note that you saw it."
 
 Dross looked at the line. He looked at it for the length of a long slow breath. "That's a cleave," he said. "I should know. I have a Slate hand. I've watched a good many of them, and I've never seen one so clean." He turned his head. "Master Vask, where is the core of this Rib?"
 
@@ -112,7 +112,7 @@ Sorrel's fingers tightened on my sleeve. "Em," she said, flat. "I can't hear him
 
 We didn't stop there. Linnea wouldn't let us. She closed the plate with great care, as one closes the eyes of the dead, and walked on counting, and at the eleventh hatch the lamp was lit, and the plate was shut, and the dust was swept in a neat half circle on the floor. She put her hand flat on the plate. She didn't open it.
 
-"A Rib that rings wrong has had its core taken," she said quietly, to me, to nobody. "A Rib that rings true has had it left. I knew two. I should like to know the third."
+"A Rib that rings wrong has had its core taken," she said quietly, to me, to nobody. "A Rib that rings true has had it left. I knew two. Who's the third?"
 
 "The third what?" said Fitch.
 

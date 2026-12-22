@@ -48,7 +48,7 @@ I hadn't known she had seen it. I had thought she was writing. I looked at her, 
 
 "That's all you have to say?"
 
-"I was watching your face," she said. "I know the look. I have it in the mirror every morning when I read the Stores' price list." She put her hand flat on the ledger. "I wanted it for you. I should like you to know that. I was standing there thinking, let him. And then you pulled it back. I watched you do it. It took you three breaths."
+"I was watching your face," she said. "I know the look. I have it in the mirror every morning when I read the Stores' price list." She put her hand flat on the ledger. "I wanted it for you. You ought to know that. I was standing there thinking, let him. And then you pulled it back. I watched you do it. It took you three breaths."
 
 "I barely did."
 

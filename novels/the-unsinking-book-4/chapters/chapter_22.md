@@ -30,7 +30,7 @@ I let it drop. It didn't drop; it came down to her like a leaf, turning, and she
 
 "She found it," I said.
 
-"She measured it. I should like us to be exact from the beginning. A cord went down, and an echo came back, and a sum was done." She touched the edge of the paper with the back of her wrist. "Brannoch. Was the sum right?"
+"She measured it. Let's be exact from the beginning. A cord went down, and an echo came back, and a sum was done." She touched the edge of the paper with the back of her wrist. "Brannoch. Was the sum right?"
 
 It was a question that hadn't occurred to me. I had swallowed the whole sheet, threes and all. Anselm looked at her for a long moment, and I thought that I saw him nearly smile.
 

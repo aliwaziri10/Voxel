@@ -46,11 +46,11 @@ We looked down. The goat had followed us. It sat in the doorway with its chin on
 
 "It isn't mine," said Fitch.
 
-"It's nobody's," said Tarn. "That's the great merit of goats." He pressed the bowl's rim flat and sat back. "The Rite is at dawn. I have spoken to the Examiner. I've cleaned the Stone, lit nothing, and said nothing, and I'm told I've done a very correct job." His hands began to shape the bowl again, though it was already finished. "I am now at your disposal. I should like to see you stand."
+"It's nobody's," said Tarn. "That's the great merit of goats." He pressed the bowl's rim flat and sat back. "The Rite is at dawn. I have spoken to the Examiner. I've cleaned the Stone, lit nothing, and said nothing, and I'm told I've done a very correct job." His hands began to shape the bowl again, though it was already finished. "I am now at your disposal. Let me see you stand."
 
 Linnea blinked. "Stand, sir?"
 
-"A candle for the Rite burns in thirds. A Loam hand holds its weight under the Clay Pressure for the first, and finds out in the second what it has been lying to itself about, and by the third it has either remembered how to be stubborn or it hasn't." His eyes came up at last, and they were pale and gentle, and I thought for a moment I was being looked at by an old stone. "I'd like to see how you do it. Not for the House. For me. I've kept this Stone forty years. I should like to know what I'm handing a thing to."
+"A candle for the Rite burns in thirds. A Loam hand holds its weight under the Clay Pressure for the first, and finds out in the second what it has been lying to itself about, and by the third it has either remembered how to be stubborn or it hasn't." His eyes came up at last, and they were pale and gentle, and I thought for a moment I was being looked at by an old stone. "I'd like to see how you do it. Not for the House. For me. I've kept this Stone forty years. I want to know what I'm handing a thing to."
 
 She didn't answer for a moment. Then she set her pole against the wall.
 

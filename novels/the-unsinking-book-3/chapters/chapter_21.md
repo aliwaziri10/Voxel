@@ -50,7 +50,7 @@ I didn't want to look at what Dross had said. He had come to the door of the gue
 
 Then he had put on his hat and gone away, and I had sat on this bench for an hour, listening to that sentence turn over.
 
-"How far," said Linnea now, to her page. She wrote it down. She underlined it. "That's the only question I should have asked, if I wished to build a thing around you. How far, and how much, and for how long." She looked up. "I should like to know it before he does. Em, I need you to be afraid."
+"How far," said Linnea now, to her page. She wrote it down. She underlined it. "That's the only question I should have asked, if I wished to build a thing around you. How far, and how much, and for how long." She looked up. "I want to know it before he does. Em, I need you to be afraid."
 
 "I'm afraid."
 
@@ -90,7 +90,7 @@ She didn't underline either. She laid her pencil across the page like a bar acro
 
 "Is it a thing you know?"
 
-"It's a thing I wrote down," said Linnea. "I don't know what it is. I know what it is next to." She turned the book so that the lamp fell on the three sheets pinned above the bench, the Bands and the Stones and the coat that weighed nothing, and the new line sat under them like a small black stone. "We said in the autumn that somebody made it. I didn't say what a made thing is. I find that I should like to. A thing that has been made has been measured. A thing that has been measured can be turned up and turned down."
+"It's a thing I wrote down," said Linnea. "I don't know what it is. I know what it is next to." She turned the book so that the lamp fell on the three sheets pinned above the bench, the Bands and the Stones and the coat that weighed nothing, and the new line sat under them like a small black stone. "We said in the autumn that somebody made it. I didn't say what a made thing is. I find that I want to. A thing that has been made has been measured. A thing that has been measured can be turned up and turned down."
 
 "Linnea," I said.
 

@@ -8,7 +8,7 @@ He didn't sound angry. He held up his left hand, without its glove, so that all 
 
 Sorrel stood behind my legs. I could feel her fists in the back of my coat. She had been right about the weather. It had turned a little before first light, when two Wardens opened the shed door while Anselm was at the pump, and I had arrived with one boot on, in time to see her go up the rafters like smoke. Getting her down had taken Fitch, a bun and a promise. The promise was mine. I had said that nobody would take her anywhere without taking me first, and I had no idea how I was going to keep it.
 
-"The child is a Rim orphan," said Ferrow. He settled into the good chair. "No house, no parish, no one to sign for her. The Examiner's Office has a duty to such children. I should like to register her. For her own safety."
+"The child is a Rim orphan," said Ferrow. He settled into the good chair. "No house, no parish, no one to sign for her. The Examiner's Office has a duty to such children. Let me register her. For her own safety."
 
 "What isn't she safe from?" I said.
 

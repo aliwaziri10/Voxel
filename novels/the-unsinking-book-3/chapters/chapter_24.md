@@ -30,7 +30,7 @@ I was ready for a great many questions. I hadn't thought of that one.
 
 I said nothing.
 
-"And young Brindle. He keeps a small grey book, and I understand that it's mostly about birds, which can't be the whole of it. I'm told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I should like to have seen his face. I'm fond of a man who takes one side and eats his apple on it."
+"And young Brindle. He keeps a small grey book, and I understand that it's mostly about birds, which can't be the whole of it. I'm told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I'd have paid to see his face. I'm fond of a man who takes one side and eats his apple on it."
 
 "He isn't often wrong," I said, before I could stop myself.
 
@@ -50,7 +50,7 @@ The wind lifted. I put my hands in my sleeves, and found that the cold I had car
 
 "For the audit."
 
-"For the result." He gave me a glance, bright and mild. "I'll go up first, on the day of the climb. I think that's only right. I should like to see the head of the Stair before anyone else is on it, and my knees are old, so I shall take it slowly, and there will be time for the young to catch me up. You'll not mind if I go ahead."
+"For the result." He gave me a glance, bright and mild. "I'll go up first, on the day of the climb. I think that's only right. I want to see the head of the Stair before anyone else is on it, and my knees are old, so I shall take it slowly, and there will be time for the young to catch me up. You'll not mind if I go ahead."
 
 "No," I said. "I wouldn't mind."
 
