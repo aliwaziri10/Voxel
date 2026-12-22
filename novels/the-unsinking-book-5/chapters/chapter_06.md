@@ -8,7 +8,7 @@ The lantern line came along the lip road every eighty counts, and Fitch was stuc
 
 "I'm not pulling. The cart's holding on."
 
-It was dusk, three days after the soup, and we were crouched in the shadow of the carters' stable with the whole Rim going dark around us. Cindra had put the rope into my hands at the kitchen table that afternoon without a word. It was a hauler's line, grey and hard as a wagon spring, with a knot tied at every fathom so that you could count it in the dark. "Hauler's knot," she'd said, tapping the first one. "It doesn't slip and it doesn't talk. Don't let the girl lose it." The girl had taken the coil as if it were a baby and hung it across Fitch's chest, because he's the only one of us who can wear ninety fathoms of rope and still look pleased.
+It was dusk, three days after the soup, and we were crouched in the shadow of the carters' stable with the whole Rim going dark around us. Cindra had put the rope into my hands at the kitchen table that afternoon without a word. It was a hauler's line, grey and hard as a cart spring, with a knot tied at every fathom so that you could count it in the dark. "Hauler's knot," she'd said, tapping the first one. "It doesn't slip and it doesn't talk. Don't let the girl lose it." The girl had taken the coil as if it were a baby and hung it across Fitch's chest, because he's the only one of us who can wear ninety fathoms of rope and still look pleased.
 
 Above the stable wall the lanterns came. Six of them, one every ten paces, carried by six Wardens who walked like men who wanted their suppers. They had walked the lip road every night since the second day of spring, from the cage house to the Hall and back, and the Office called it a precaution. Linnea had timed them from the hayloft three nights running. She was timing them now, with her lips hardly moving.
 
@@ -30,7 +30,7 @@ That was the Spiller. I had lived on the Rim all my life and never once looked a
 
 We went.
 
-Sorrel went first. She went through the gap like water over a weir, barefoot, with her hand flat on the stone, and two paces down she stopped and tilted her head. "Breathing in," she said. "Slow. It doesn't mind us." Lucan went after her. I went after Lucan. Linnea tied the end of Cindra's line to the iron ring with four knots and a look, and Fitch came last, backward, with the hay still on his shoulders, and stuck in the gap for one terrible second. Lucan took one arm and I took the other. He came through like a cork and a great deal of straw.
+Sorrel went first. She went through the gap like water through a drain, barefoot, with her hand flat on the stone, and two paces down she stopped and tilted her head. "Breathing in," she said. "Slow. It doesn't mind us." Lucan went after her. I went after Lucan. Linnea tied the end of Cindra's line to the iron ring with four knots and a look, and Fitch came last, backward, with the hay still on his shoulders, and stuck in the gap for one terrible second. Lucan took one arm and I took the other. He came through like a cork and a great deal of straw.
 
 "Seventy-eight," said Linnea, from the top, and dropped down beside us. We pressed our backs to the wall under the lip.
 
@@ -48,7 +48,7 @@ The track turned back on itself at the third knot and again at the ninth, and th
 
 At the forty-third knot the track doubled back under the road itself and widened to the size of a kitchen table, and we all sat down on it without being told. The lip road ran about fifteen paces over our heads. Below us the wall folded inward in a long cleft, like a page creased down the middle, and far down in the last of the light, across the crease, hung the bridge.
 
-It was two grey ropes and a ladder of planks. A third of the planks were gone. The rest hung at angles like the teeth in an old comb, and one of the handropes had parted and trailed away down into the dark. The wind came up the cleft and played the bridge like a bad harp.
+It was two grey ropes and a ladder of planks. A third of the planks were gone. The rest hung at angles like the teeth in an old comb, and one of the handropes had parted and trailed away down into the dark. The wind came up the cleft and set the bridge humming like a wire.
 
 "It's worse than she said," said Lucan.
 
@@ -62,7 +62,7 @@ Linnea had her thumb on the last knot she'd counted, and she was looking at the 
 
 "Somebody finds another sixty fathoms of rope in a House where Vey counts the string." She took out the ledger and wrote it in the second column, hard. "And then somebody explains it to a Warden."
 
-I wasn't listening properly. I was looking at the far end of the bridge, where the planks went into the dark, and thinking of a boy on it, and the planks going, and what would be left between that boy and the bottom. The answer was air. Air is the only thing I have ever been any good at.
+I wasn't listening properly. I was looking at the far end of the bridge, where the planks went into the dark, and thinking of a boy on it, and the planks going, and what would be left between that boy and the bottom. The answer was air. Air is the only thing I've ever been any good at.
 
 "No," said Linnea.
 
