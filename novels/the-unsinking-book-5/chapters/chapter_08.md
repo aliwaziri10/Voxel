@@ -14,7 +14,7 @@ We stood at the foot of the chute in a ring, looking up. It was the middle of th
 
 "I'm saying."
 
-Fitch got hold of one hand and Lucan the other, and between them, with a noise like a boot leaving a bog, they drew the Speaker of the Terraces down the chute and set her on her feet in the coal. She was smaller than I remembered. She had black to the elbows and a smear on her spectacles, and her stick had landed on the heap in front of her, upright, as if it had been waiting. She picked it up. She took her spectacles off and cleaned them on her sleeve, which made them worse.
+Fitch got hold of one hand and Lucan the other, and between them, with a noise like a boot leaving mud, they drew the Speaker of the Terraces down the chute and set her on her feet in the coal. She was smaller than I remembered. She had black to the elbows and a smear on her spectacles, and her stick had landed on the heap in front of her, upright, as if it had been waiting. She picked it up. She took her spectacles off and cleaned them on her sleeve, which made them worse.
 
 "Good evening, Master Pennywhistle," she said. "Master Valcourt. Miss Drummond. I'm told it's the one door nobody watches."
 
