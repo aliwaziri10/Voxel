@@ -21,6 +21,14 @@ Written 2026-12-17 IST. Zia's order: logging matters more than proofreading, so 
 ## Rule 2: stale claims
 A claim with no stamp for 12 hours (IST) is STALE. Any session may take it over by pushing a TAKEOVER line in PROOFREAD_STATUS.md first (who, when, what the old claim had logged). Take over only the chapters with no stamp. Do not undo a stamped chapter.
 
+## Rule 4: claim size, stamp per chapter, no repeats (Zia, 2026-12-22)
+Why: two claims of "Book 5 ch.1 to 40, full read" (2026-12-21 11:45 IST and 2026-12-22 10:00 IST) logged no stamp, so the second session started the same read again. A claim that big is never finished in one session.
+1. A claim covers at most five chapters of one book. A larger claim counts only for its first five chapters that have no stamp; every other chapter in it is OPEN for any session.
+2. Stamp each chapter in its own push the moment it is read: read, fix, push, verify, stamp, then the next chapter. Never keep stamps for the end of a batch.
+3. Before claiming or reading a chapter, grep the book's PROOFREAD_LOG.md for "ch.NN" and read the board for a live claim (under 12 hours). A chapter with a stamp is never read again. A chapter inside another session's live claim is never claimed.
+4. Take the first OPEN batch of five in order. If another session is working at the front of the book, take the first OPEN batch from the back. Two sessions never work the same batch.
+5. A session that cannot finish its batch releases the unstamped chapters on the board before it ends.
+
 ## Rule 3: what a read checks
 For each chapter: unclear he/she/it, numbers that disagree with the neighbouring chapters, who is where, who holds what, days and counts, names, Gift and Reserve rules, and the style bans in WRITER_RULES.md. Anything that sets a fact goes into CROSS_BOOK_FACTS.md with the chapter number. Do not pad short chapters; do not hunt filler words for their own sake.
 
