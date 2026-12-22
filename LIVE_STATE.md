@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `aea88ec9` (2026-12-22 23:57 IST).
+Built from commit `43a9b78b` (2026-12-22 23:58 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,10 +24,10 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-17 12:44 IST | frozen, final |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-18 16:50 IST | frozen, final |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-17 12:44 IST | frozen, final |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:50 IST | frozen, final |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 3 | 3 | 2026-12-21 10:52 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-22 23:57 IST | no chapters here |
@@ -36,6 +36,11 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `43a9b78b` 2026-12-22 23:58 IST: Unsinking ratings: update progress
+- `74766bc3` 2026-12-22 23:58 IST: Unsinking Books 1 to 4: thin repeated 'like a hand' similes
+- `0b426736` 2026-12-22 23:57 IST: Unsinking ratings: record progress and open items
+- `352fdd51` 2026-12-22 23:57 IST: Unsinking Books 3 and 4: vary the shared 'I should like' catchphrase (Fitch gag, Dross and the childhood letter kept)
+- `14778595` 2026-12-22 23:57 IST: Unsinking: rebuild fact indexes
 - `aea88ec9` 2026-12-22 23:57 IST: Unsinking Books 1 and 2: vary the shared 'I should like' catchphrase
 - `52e8b5fe` 2026-12-22 23:57 IST: Unsinking Book 5: thin repeated 'like a hand' and 'the way a' similes
 - `77d0d6ad` 2026-12-22 23:56 IST: Unsinking Book 5: cut the shared 'I should like' catchphrase (kept for Dross, Linnea and Ferrow's 'go first' callback)
@@ -46,8 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d37b3d10` 2026-12-22 10:52 IST: Book 5 proofread ch.8: "boot leaving a bog" (no bogs in Books 1 to 4) now mud
 - `a4d295d7` 2026-12-22 10:52 IST: Book 5 proofread log: stamp ch.07 (READ, FIXED, VERIFIED)
 - `4846df74` 2026-12-22 10:52 IST: Book 5 proofread ch.7: "fender" (no precedent in Books 1 to 4) now stove rail
-- `8e05e916` 2026-12-22 10:51 IST: Book 5 proofread ch.7: words with no precedent in Books 1 to 4 replaced (mattresses, pot roast, threepence); "second time walked home on a string" now
-- `70a9311b` 2026-12-22 10:50 IST: Book 5 proofread log: stamp ch.06 (READ, FIXED, VERIFIED)
-- `3f711390` 2026-12-22 10:50 IST: Book 5 proofread ch.6: three similes with no precedent in Books 1 to 4 replaced (wagon spring, weir, harp), one contraction
-- `7598aa13` 2026-12-22 10:49 IST: Board: CLAIM Book 5 ch.6 to 10 (first OPEN batch, Rule 4), repo cleanup audit, then cross-book check and KDP build (Zia chat session, order 2026-12-22
-- `920465e9` 2026-12-22 10:13 IST: Restore scripts/fix_pass3_mother_ward.py (fix_book1.py imports it; removed by mistake)
