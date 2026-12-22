@@ -12,7 +12,7 @@ She said it from the threshold, with one hand on the doorframe and the new Band 
 
 "That isn't help," said Linnea.
 
-"No. I've no standing to take anyone up. I regret it." He looked past her, up into the rafters, at me. "Master Thale. I should like to say one thing more, so that nobody can say afterward that I was courteous and it was a trap. The Gallery is sealed rock. I've measured your cold in the open, and I know its width. I've also stood in the Gallery on duty, and I know what sealed rock does to a thing like Lift. It takes three parts of it. I should think the cold goes the same way." He turned the cup of his bare hands over. "A quarter of sixty is fifteen. That's all."
+"No. I've no standing to take anyone up. I regret it." He looked past her, up into the rafters, at me. "Master Thale. Let me say one thing more, so that nobody can say afterward that I was courteous and it was a trap. The Gallery is sealed rock. I've measured your cold in the open, and I know its width. I've also stood in the Gallery on duty, and I know what sealed rock does to a thing like Lift. It takes three parts of it. I should think the cold goes the same way." He turned the cup of his bare hands over. "A quarter of sixty is fifteen. That's all."
 
 "Why are you telling me?"
 
@@ -22,7 +22,7 @@ Nobody said anything. In the dusty gloom of the hut a long, thin voice began to 
 
 "Eight hundred and forty-one," said Dross. "Eight hundred and forty-two."
 
-He hadn't moved from his place at Linnea's shoulder. His narrow face was set, and his lips moved over the numbers as they came, and he was looking at nothing at all. "The candle was pinched out at the sixtieth count of the Reckoner's stick after first light. It goes cold at the nine hundredth. We have fifty-eight counts, Delver Drummond. Fifty-seven. I should like to propose something."
+He hadn't moved from his place at Linnea's shoulder. His narrow face was set, and his lips moved over the numbers as they came, and he was looking at nothing at all. "The candle was pinched out at the sixtieth count of the Reckoner's stick after first light. It goes cold at the nine hundredth. We have fifty-eight counts, Delver Drummond. Fifty-seven. May I propose something?"
 
 "Please," said Linnea.
 

@@ -66,7 +66,7 @@ He took it out of his coat, a single sheet folded in four, with a seal of grey w
 
 "Whose business are you on, Flint?" said Tull.
 
-"That is the question the paper asks, Captain. I should like to answer it at the shaft, in your company."
+"That is the question the paper asks, Captain. I'd prefer to answer it at the shaft, in your company."
 
 "That's why I asked mine." Tull didn't look at him. He looked at me. "I'll have a reason, boy. A good one. It's a wall I keep, and I can't keep it against the law on a bad one."
 

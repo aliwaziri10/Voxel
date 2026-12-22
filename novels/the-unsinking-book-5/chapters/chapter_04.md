@@ -110,7 +110,7 @@ The corridor outside was full of people being sensible at the tops of their voic
 
 "Dross."
 
-"I have been lent to the Hall for the day as an usher. I should like that understood. I counted the aisle." He walked with his eyes fixed straight ahead and his thin hands clasped behind him. "There were two hundred and eleven people on the floor and in the gallery. The Warden's walls reached the bar in eight counts. That is a long time for a wall. I think it will be written up as a fault of the building."
+"I have been lent to the Hall for the day as an usher. Please understand that. I counted the aisle." He walked with his eyes fixed straight ahead and his thin hands clasped behind him. "There were two hundred and eleven people on the floor and in the gallery. The Warden's walls reached the bar in eight counts. That is a long time for a wall. I think it will be written up as a fault of the building."
 
 "Dross, what do you want?"
 

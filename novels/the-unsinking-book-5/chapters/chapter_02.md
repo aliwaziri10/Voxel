@@ -30,7 +30,7 @@ He was the same Dross. Slate, long and grey and young, with a wrist like a broom
 
 "Warden Dross."
 
-"Master Thale." He didn't look at me. He looked at the wall. "I am here under the Order. I should like that to be understood. I am not here under any preference."
+"Master Thale." He didn't look at me. He looked at the wall. "I am here under the Order. Please understand that. I am not here under any preference."
 
 "Understood."
 

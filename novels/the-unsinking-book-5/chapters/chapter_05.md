@@ -86,7 +86,7 @@ He took a stub of chalk between two fingertips that poked out of the bandages, a
 
 "We have you."
 
-"I'm seventy, the plate took half my Gift, and the Bends are taking the rest. I'd be a shelter that coughs." He said it without any self-pity at all. "But you thin the Pressure around you, boy. I don't know whether you could thin it over sleepers. Nobody's asked it. I should like very much not to be the man who asks."
+"I'm seventy, the plate took half my Gift, and the Bends are taking the rest. I'd be a shelter that coughs." He said it without any self-pity at all. "But you thin the Pressure around you, boy. I don't know whether you could thin it over sleepers. Nobody's asked it. I'd very much prefer not to be the man who asks."
 
 I looked at the line with its notches and I didn't say anything. Lift, Thin, the cold that breaks a hold. I had done a great many things with the cold, and every one of them had cost me, and none of them had ever been to keep a person warm.
 

@@ -116,7 +116,7 @@ He walked away. He went back to his two guards and gave them a small bow, and th
 
 I stood at the rail with the Well breathing against my face and my pulse knocking, and I understood why the cup had been put down and picked up again. It was the one thing he'd brought that he'd had the choice of leaving.
 
-We walked back to the hall in the thin white light, in a line, with Tull's men behind us and the grey lamps burning in their niches though it was day. Nobody spoke. Linnea had her ledger open on her pole, and was writing as she walked, which I had never seen anyone manage. Lucan said, "I should like it minuted that he was polite," and Fitch said, "I should like it minuted that he's frightened," and neither of them was joking.
+We walked back to the hall in the thin white light, in a line, with Tull's men behind us and the grey lamps burning in their niches though it was day. Nobody spoke. Linnea had her ledger open on her pole, and was writing as she walked, which I had never seen anyone manage. Lucan said, "Minute that he was polite," and Fitch said, "Minute that he's frightened," and neither of them was joking.
 
 Hesper had fallen in beside me. She had her hands in her jerkin and her eyes on the road, counting. She didn't turn her head. She spoke so low that I felt it more than I heard it.
 

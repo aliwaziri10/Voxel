@@ -106,7 +106,7 @@ It was a plain, dull, ordinary noise, nothing like the first, the noise of an or
 
 Fitch made a sound I'd never heard from him. It wasn't a word.
 
-"I haven't touched her, Master Pennywhistle," said Ferrow. "I should like that understood. I've touched a rope. She's at your left hand, three paces off, unharmed, and not at all pleased with me. I thought it important that you should know how easily it was done." A pause. "Every one of you has been depending, this week, on my not wishing to hurt a child. I don't. But in the dark nobody can know that, and I wished you to feel what it is not to be able to."
+"I haven't touched her, Master Pennywhistle," said Ferrow. "Please be clear on that. I've touched a rope. She's at your left hand, three paces off, unharmed, and not at all pleased with me. I thought it important that you should know how easily it was done." A pause. "Every one of you has been depending, this week, on my not wishing to hurt a child. I don't. But in the dark nobody can know that, and I wished you to feel what it is not to be able to."
 
 I'd like to say that I had a clever answer. I hadn't. I had my teeth shut and my fists in my belt and the cold standing wide open round me in the black like a held breath, and I couldn't shut it. I tried. I thought of the five stones and the hatch down on the gale and every trick that Linnea had taught me, and it stayed up, because there was a man in the dark with a plain knife and a girl who couldn't feel him coming. It was the first time in my life that I had kept it open on purpose.
 
@@ -120,7 +120,7 @@ It cost. It took my weight a bit at a time, like a purse being emptied. My boots
 
 I didn't know what Fitch's face did. I could hear it.
 
-"It's perfectly dry," said Ferrow. "I keep it beside the kettle. I have never been paid in kind before and I find I don't know the form. I should like you to know that it's looked after."
+"It's perfectly dry," said Ferrow. "I keep it beside the kettle. I have never been paid in kind before and I find I don't know the form. You needn't worry. It's looked after."
 
 "Eat it," said Fitch hoarsely.
 

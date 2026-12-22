@@ -42,7 +42,7 @@ Lowell stood at the foot of the hoist-house steps with the House Book open on hi
 
 "I know."
 
-"I should like it noted that I've never in my life struck out a boy for being good at something."
+"For the record, I've never in my life struck out a boy for being good at something."
 
 Behind me Brindle took the apple out of his teeth. "She's here," he said.
 

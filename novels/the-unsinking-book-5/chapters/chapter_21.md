@@ -102,7 +102,7 @@ He had stood up. All the pleasure had gone out of his face, and the tidiness had
 
 "You've been very brave," said Linnea.
 
-"I have not been brave. I have been counting." He looked at the paper in her hand. "I should like it entered that I was asked. It was not done in advance. But I was asked, and I came, and I do not regret it. I have never before been in a thing that I did not regret in advance."
+"I have not been brave. I have been counting." He looked at the paper in her hand. "Please enter that I was asked. It was not done in advance. But I was asked, and I came, and I do not regret it. I have never before been in a thing that I did not regret in advance."
 
 Linnea wrote it. She wrote it on a fresh page, with the date left off, in her smallest hand, and then she held the page out to him, and Dross took it, and read it, and folded it into his coat without a word.
 

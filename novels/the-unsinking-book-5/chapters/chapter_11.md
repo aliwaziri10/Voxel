@@ -38,7 +38,7 @@ I laughed. I couldn't stop it, and it came out cracked and shaky, and it was the
 
 "You sent a note," she said. "You said the Stair was mended."
 
-"It was mended on the thirteenth day of spring. A single lane, braced in Clay and Loam. It will take four abreast if they're polite." He turned the cup in his fingers. "You'll have found by now that it was true. I should like you to go on finding that. I find that it is the only way I've ever been able to make a person listen."
+"It was mended on the thirteenth day of spring. A single lane, braced in Clay and Loam. It will take four abreast if they're polite." He turned the cup in his fingers. "You'll have found by now that it was true. Do go on finding that. I find that it is the only way I've ever been able to make a person listen."
 
 "Why would you tell us?"
 
@@ -58,7 +58,7 @@ I had never been so afraid of a man being polite. It came off him like the cold 
 
 "And below?"
 
-"Below the Fifth I make no promise. I should like you to hear that plainly, so that no one afterward can say that I was courteous and that it was a trap." He paused. "I don't wish to harm your friends, on any Terrace. I should rather not. But I have never been able to see a clear line between a thing I wish and a thing I shall do, and I'd like you to know it."
+"Below the Fifth I make no promise. Hear that plainly, please, so that no one afterward can say that I was courteous and that it was a trap." He paused. "I don't wish to harm your friends, on any Terrace. I should rather not. But I have never been able to see a clear line between a thing I wish and a thing I shall do, and I'd like you to know it."
 
 "Why the Fifth?" said Lucan.
 
