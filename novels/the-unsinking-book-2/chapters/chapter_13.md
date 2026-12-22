@@ -32,7 +32,7 @@ Linnea came down the line on her pole with the ledger open along her forearm and
 
 "Four and a quarter what?"
 
-"Minutes to a load. I've timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who isn't already angry will be." She looked at the scale with her head on one side. "It's the House's own. I weighed a sack of oats on it at first light, and it agreed with our oat scale to the grain. I should like it noted that I couldn't find a fault. I should like it noted that I looked."
+"Minutes to a load. I've timed seven. At that rate the last cart reaches the plinth after the cage has gone home, and everyone in this road who isn't already angry will be." She looked at the scale with her head on one side. "It's the House's own. I weighed a sack of oats on it at first light, and it agreed with our oat scale to the grain. Note that I couldn't find a fault. I should like it noted that I looked."
 
 "Then it's a true scale."
 

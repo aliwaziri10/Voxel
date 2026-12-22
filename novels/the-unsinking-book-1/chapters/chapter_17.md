@@ -74,7 +74,7 @@ Nobody had to lean. A single knock came at the door, and it opened before anyone
 
 I kept my face still. Linnea had spent years training it without ever telling me, and I made it as blank as Fitch's bucket. I thought of the tally with the smooth smear in the corner of every line and the countersign column empty. I thought of the man who would be asked to hand it over, and I thought of his thumb.
 
-"Then there's the matter of the wood," said Ferrow. "A piece of House property, taken from a House crate. I should like to have it."
+"Then there's the matter of the wood," said Ferrow. "A piece of House property, taken from a House crate. I'll have it back."
 
 Lowell said, "Master Ferrow," in a voice that meant a great deal. Ferrow waited with his palm up, and he waited pleasantly, which is the worst way to wait.
 

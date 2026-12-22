@@ -44,7 +44,7 @@ I decided much too quickly. I didn't weigh it, which is a habit of mine.
 
 The storekeeper looked at me for a long time. Behind him the lamp ticked. I've never been looked at so closely, or with so little in the look.
 
-"Before we speak of nights," he said at last, "I should like to see for myself. The court was in the open air. Here the walls are thick."
+"Before we speak of nights," he said at last, "I'll see for myself. The court was in the open air. Here the walls are thick."
 
 He opened the half-door and walked me down the racks and pulled the straw off a crate with the wheel stamped on its end, and stood back. I took hold of the corner. I said the words in my head, because I didn't want to give him a sentence he could repeat. Not you. Not heavy. Not now.
 

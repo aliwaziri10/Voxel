@@ -68,7 +68,7 @@ Fitch came down the line at a run with flour to both elbows and a streak of it a
 
 "Which column?"
 
-"I have a column for this morning." She tapped the pole on the cobbles, once, toward the table. "Anything the Speaker orders weighed is a thing the Speaker wants the weight of. I should like to know why."
+"I have a column for this morning." She tapped the pole on the cobbles, once, toward the table. "Anything the Speaker orders weighed is a thing the Speaker wants the weight of. Why does she?"
 
 Three places ahead of us stood Lucan Valcourt, in a coat that someone had pressed for him with love and a very hot iron, his Clay Band worn outside the sleeve like a medal. He half turned, saw me, and nodded. It was the second nod I had ever had from him. He looked annoyed with his own neck.
 

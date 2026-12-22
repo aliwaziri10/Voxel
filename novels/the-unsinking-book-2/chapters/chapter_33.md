@@ -108,7 +108,7 @@ Fitch laughed so suddenly that the oats shook.
 
 He wiped his eyes. Then the laugh went out of him, and he sat with his hands open on his knees, and the shed was quiet except for the broom.
 
-"I'm in the first heat," he said. "I should like to come anywhere that's not last. Fifth is a respectable number. Nobody has ever been sorry about fifth."
+"I'm in the first heat," he said. "Anywhere that's not last will do. Fifth is a respectable number. Nobody has ever been sorry about fifth."
 
 "Fourth is better," said Linnea.
 

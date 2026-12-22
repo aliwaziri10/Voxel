@@ -56,7 +56,7 @@ He read in a pleasant, level voice, the way a man reads out a laundry list.
 
 I kept my hands where they were.
 
-"The fifth. Before light. The grounds shed. Eight river stones, a needle, and an old man with opinions about both. The belt is under your coat now, and it clinks when you climb." He didn't look at my waist. He didn't need to. "The ninth. The weigh-house. The keeper was paid in blue dye, which I admire. It's the first honest bribe I've heard of this year. An hour on the cart scale. A girl with a ledger and a large boy with another. I should like to know why a boy is weighed so many times in one day."
+"The fifth. Before light. The grounds shed. Eight river stones, a needle, and an old man with opinions about both. The belt is under your coat now, and it clinks when you climb." He didn't look at my waist. He didn't need to. "The ninth. The weigh-house. The keeper was paid in blue dye, which I admire. It's the first honest bribe I've heard of this year. An hour on the cart scale. A girl with a ledger and a large boy with another. Why is a boy weighed so many times in one day?"
 
 A cold finger slid down my back. If he knew about the leak, I was finished, and so was everything else. But he had said weighed, and not why. He had said it the way a man pushes on a door when he isn't sure it's the right one.
 
@@ -92,11 +92,11 @@ The boots went. They went a great deal faster than they had come. Far below a do
 
 Today. He let the word lie on the desk between us like another knife.
 
-"A broken rule is a rope, Master Thale. I prefer to keep rope on the shelf, where it is useful, rather than use it where it will only be cut. I forget small things for my friends. I forget them gladly." He took up the penknife and the stone again. "I should like a friend in the grounds shed."
+"A broken rule is a rope, Master Thale. I prefer to keep rope on the shelf, where it is useful, rather than use it where it will only be cut. I forget small things for my friends. I forget them gladly." He took up the penknife and the stone again. "I could use a friend in the grounds shed."
 
 "Henrik," said Lowell, to the floor.
 
-"Idris, you'll have your turn." He said it pleasantly. "Brannoch is an old man and I'm fond of him. I should like to hear what he says to you before light. What he shows you. Whom he looks at in the yard. And what he doesn't say, which in his case is most of it. Master Lowell need never know, and Brannoch certainly wouldn't." The blade went along the stone. "A word, now and then. Nothing a boy could be ashamed of."
+"Idris, you'll have your turn." He said it pleasantly. "Brannoch is an old man and I'm fond of him. Tell me what he says to you before light. What he shows you. Whom he looks at in the yard. And what he doesn't say, which in his case is most of it. Master Lowell need never know, and Brannoch certainly wouldn't." The blade went along the stone. "A word, now and then. Nothing a boy could be ashamed of."
 
 I understood then why he had put me in the chair that was too far from the desk. It wasn't to frighten me. It was to make me choose, in the middle of the floor, with nothing to hold.
 

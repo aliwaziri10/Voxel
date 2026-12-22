@@ -46,7 +46,7 @@ Lowell shut his hand on the pen. "Henrik, you're very helpful."
 
 "I try to be."
 
-"Then let me be helpful in return, and finish the business I sent for these people to hear." He turned the House Book round on the desk. "Master Thale. Master Ferrow tells me he has fixed the day of your weighing for the thirty-sixth day of autumn. He told me before he told you, which I gather is his habit with days. I asked what a formality wants with so long a notice, and he said courtesy. I've been a headmaster a long while, and I've never been warned of a courtesy so far ahead." He tapped the pen once on the desk. "But first. I watched the roof from this window, Master Thale. You went up that wall on a rope and your own two hands, and I should like to know how hard that was."
+"Then let me be helpful in return, and finish the business I sent for these people to hear." He turned the House Book round on the desk. "Master Thale. Master Ferrow tells me he has fixed the day of your weighing for the thirty-sixth day of autumn. He told me before he told you, which I gather is his habit with days. I asked what a formality wants with so long a notice, and he said courtesy. I've been a headmaster a long while, and I've never been warned of a courtesy so far ahead." He tapped the pen once on the desk. "But first. I watched the roof from this window, Master Thale. You went up that wall on a rope and your own two hands, and How hard was that?"
 
 "I had nothing else to do it with," I said.
 

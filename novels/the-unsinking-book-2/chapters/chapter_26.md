@@ -74,7 +74,7 @@ I stepped back out of the doorway. It was the wrong thing to do, and I've learne
 
 Lowell hesitated. It was no longer than a breath, but I had never before seen him hesitate over a fact. "At this hour he keeps grounds hours with Brannoch. At the shed."
 
-"Then I shall walk," said Lucan's father. "I should like to see what an auditor looks like at work."
+"Then I shall walk," said Lucan's father. "I've never seen an auditor at work. I'm curious."
 
 "I'll show you the way," said Ferrow.
 

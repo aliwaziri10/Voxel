@@ -62,7 +62,7 @@ Nobody said anything.
 
 "I'm lying on your sums?"
 
-"You're lying on my sums." She drew one out, shook off the oats, and smoothed it on her knee. "It was true at the first shove, true at the second, a hair heavy at the shout, a hair short at the kindness. I have it. I have all of it. I should like it very much if nobody fell on anything else."
+"You're lying on my sums." She drew one out, shook off the oats, and smoothed it on her knee. "It was true at the first shove, true at the second, a hair heavy at the shout, a hair short at the kindness. I have it. I have all of it. Please, nobody fall on anything else."
 
 She had a gift for saying the one thing a room didn't need to be told. I laughed, and Anselm didn't, and then I saw the corner of his mouth do what Lowell's had done in the study, a small reluctant movement, and the broom handle shook.
 

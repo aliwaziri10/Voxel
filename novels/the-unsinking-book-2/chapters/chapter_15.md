@@ -128,7 +128,7 @@ I tried to find the answer honestly, as you look for a coin in a coat. The boy h
 
 "Good. Then I need not write that down either."
 
-Fitch hadn't said anything for some time, which in Fitch is a sound of its own. He sat on the bin with the bun in both hands and looked at it. "On the rope," he said. "I couldn't feel the boy. I felt you, and there was a good deal less of you than there ought to be. Like lifting a coat with nobody in it." He turned the bun over. "Don't do that to me again without warning me. I should like to be ready to be that frightened."
+Fitch hadn't said anything for some time, which in Fitch is a sound of its own. He sat on the bin with the bun in both hands and looked at it. "On the rope," he said. "I couldn't feel the boy. I felt you, and there was a good deal less of you than there ought to be. Like lifting a coat with nobody in it." He turned the bun over. "Don't do that to me again without warning me. I'll need time to get ready to be that frightened."
 
 "I shall give notice," I said.
 

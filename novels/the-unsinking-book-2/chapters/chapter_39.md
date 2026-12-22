@@ -2,7 +2,7 @@
 
 Linnea wouldn't touch the Book until her sheets were pinned, and the only things in Lowell's study to pin them with were an inkpot, a penknife and a brass goose.
 
-"It's a doorstop," said Lowell, from beside the door. He had come no farther in than that. He stood with his shoulder against the wall and his eyes on the window, which looked out over the east gate, and he said it without turning. "It was a gift. It has never been used for anything else, and I should like it to stay that way."
+"It's a doorstop," said Lowell, from beside the door. He had come no farther in than that. He stood with his shoulder against the wall and his eyes on the window, which looked out over the east gate, and he said it without turning. "It was a gift. It has never been used for anything else, and it had better stay that way."
 
 "I shall return it in the state in which I found it," said Linnea, and set the goose on the corner of the third sheet.
 

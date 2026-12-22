@@ -22,7 +22,7 @@ Lowell was already standing at the low table to the left, with the House Book un
 
 "By what right," said the Slate elder, tasting it.
 
-"He has no right," said the Shale woman. "He has no Terrace. A Gift on a person is against the Law, and I have split stone for forty years and never made a pebble lighter than it was. If he did it, he did it by no Gift at all, and I should like to be told what that is."
+"He has no right," said the Shale woman. "He has no Terrace. A Gift on a person is against the Law, and I have split stone for forty years and never made a pebble lighter than it was. If he did it, he did it by no Gift at all, and will somebody tell me what that is."
 
 "Then there's nothing to hear," said the Granite elder, without opening his eyes.
 
@@ -32,7 +32,7 @@ Lowell was already standing at the low table to the left, with the House Book un
 
 He didn't raise his voice, which he never does. One hand rested on the grey book, and he surveyed the benches as a landlord surveys a room he has already furnished.
 
-"I don't say the boy is a villain," he said. "I say there are two things that can't both be true. The Law holds, or the seeing was false. I've lived by the Law a long time and I should like to see it kept. So I ask what could have been arranged." He turned a page. "A candidate who has failed three times, and who is, by every account, a clever and stubborn boy, loses his one sitting at the last grain of the glass, before every family in Highmarch, in a manner that nobody in the court will ever forget. A child is on the ledge path that no parent allows, and a rope hangs ready. And a girl is carried up on the end of an arm, and honest people find themselves unable to say what they saw."
+"I don't say the boy is a villain," he said. "I say there are two things that can't both be true. The Law holds, or the seeing was false. I've lived by the Law a long time and I mean to see it kept. So I ask what could have been arranged." He turned a page. "A candidate who has failed three times, and who is, by every account, a clever and stubborn boy, loses his one sitting at the last grain of the glass, before every family in Highmarch, in a manner that nobody in the court will ever forget. A child is on the ledge path that no parent allows, and a rope hangs ready. And a girl is carried up on the end of an arm, and honest people find themselves unable to say what they saw."
 
 "Arranged," said Lowell, very quietly.
 

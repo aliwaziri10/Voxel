@@ -68,7 +68,7 @@ By the fourth I understood what I was doing. Every crate I made light went down 
 
 Between the third and the fourth the storekeeper squatted down beside me. He did it with a little groan, like any man of his age, and set the lamp between us where it wouldn't trouble his eyes.
 
-"You're very good at this," he said. "I should like you to know that I mean it. I've handled loads all my life and I've never seen one go so sweetly."
+"You're very good at this," he said. "Believe me, I mean it. I've handled loads all my life and I've never seen one go so sweetly."
 
 I didn't answer. My jaw wasn't working well.
 

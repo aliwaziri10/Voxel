@@ -140,7 +140,7 @@ Behind the lamps came the squeak of a barrow, and I knew without looking that a 
 
 "The gate," said Lowell, and didn't look at him.
 
-"The gate. Naturally." Ferrow tucked the grey book inside his coat. He looked up at me last, over the rim of all those lamps, and in the face that had been sorry a moment before there was an expression I couldn't read, and have gone on being unable to read for a long time. "See that he's fed. He will be a while coming down, and I should like him in good health when we speak."
+"The gate. Naturally." Ferrow tucked the grey book inside his coat. He looked up at me last, over the rim of all those lamps, and in the face that had been sorry a moment before there was an expression I couldn't read, and have gone on being unable to read for a long time. "See that he's fed. He will be a while coming down, and I want him in good health when we speak."
 
 He walked off into the dark with his hands behind him. He didn't hurry. Nobody stopped him, and the road let him through as if he were a lamp post that happened to be going home.
 

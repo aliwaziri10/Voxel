@@ -10,11 +10,11 @@ Now the poles lay across my arms like a drowned man's, and Ferrow stood against 
 
 "Master Ferrow," said Anselm, to the floor.
 
-"I'll not keep you. I've come about the oat scale." He held up the sack. It was small and brown and sealed at the neck with a lump of grey wax, and he held it as a man holds a bird he doesn't mean to hurt. "Cast to the House weight in the stores, and sealed with my own hand this morning. It weighs what a Band weighs, to the grain. I should like to try your scale with it, if you'll allow me."
+"I'll not keep you. I've come about the oat scale." He held up the sack. It was small and brown and sealed at the neck with a lump of grey wax, and he held it as a man holds a bird he doesn't mean to hurt. "Cast to the House weight in the stores, and sealed with my own hand this morning. It weighs what a Band weighs, to the grain. Let me try your scale with it, if you'll allow me."
 
 "It's mine," said Anselm.
 
-"It's the House's, Master Brannoch, as the grounds are the House's. But I shouldn't dream of touching it without you." He smiled. It reached nowhere near the book. "I'm told it was borrowed, and brought home, and set a little right. I should like to be sure that it's right."
+"It's the House's, Master Brannoch, as the grounds are the House's. But I shouldn't dream of touching it without you." He smiled. It reached nowhere near the book. "I'm told it was borrowed, and brought home, and set a little right. Indulge me."
 
 The broom stopped. In the quiet I heard a small sound from under the bench in the corner, the sound of a satchel being held still, and I thought: the sins boy. I hadn't known he was there. I don't think Ferrow did either. Wyn had been sent to carry a bucket and had been, as usual, found by his own conscience before anyone else could find him.
 
@@ -66,7 +66,7 @@ It crept the last of the way. It settled, as a bird settles on a wire. The needl
 
 He lifted the sack out of the pan. The needle sprang up, and the arm rocked, and I held the hook while it rocked, and I thought: that's all, that's the whole of it, he's satisfied. Then Ferrow set the sack back in the pan.
 
-"Once is an accident," he said. "I should like to be sure it's not a habit."
+"Once is an accident," he said. "Let's be sure it isn't a habit."
 
 The arm went down again. This time I knew what to do with the hook, and what to do with my breath, and what to do with the cold, which was to stand in front of it as one stands in front of a child near a fire. The needle came to the notch in two swings, and stopped, and didn't tremble. It was as still as a stone in a field.
 

@@ -170,7 +170,7 @@ Lucan stood beside me with his two grey coats waiting at the gate. He didn't loo
 
 My mouth dried. "Where did you get that?"
 
-"Does it matter?" He asked it honestly, and waited as if the answer might interest him. "A boy with no Band keeps a list of crates. I should like to know why." He squared his shoulders. "I'll not hurry you."
+"Does it matter?" He asked it honestly, and waited as if the answer might interest him. "A boy with no Band keeps a list of crates. I wonder why." He squared his shoulders. "I'll not hurry you."
 
 He walked to the gate. The two grey coats fell in on either side, and none of the three looked back.
 

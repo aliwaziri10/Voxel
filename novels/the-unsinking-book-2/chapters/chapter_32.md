@@ -20,7 +20,7 @@ Perrin Vey came to the near stanchion on his hands and knees. He had paint on hi
 
 I hadn't heard him come. Ferrow was at my elbow in his clean grey coat with the small grey book shut in both gloves, and the smile that arrives before the face. He studied the beam. He studied the plumb line, and the white bar on the board, and Perrin Vey on his knees at the stanchion, and he gave one small nod, the way you nod at a pudding that has set.
 
-"A very tidy piece of work. Master Vey has a steady hand." He turned the smile on me. "Walk with me a little. I should like a word, and the rail is the only place in the House where nobody can come up behind."
+"A very tidy piece of work. Master Vey has a steady hand." He turned the smile on me. "Walk with me a little. I want a word, and the rail is the only place in the House where nobody can come up behind."
 
 "Master Ferrow," said Linnea, "I should be glad to tally the walk."
 

@@ -134,7 +134,7 @@ Linnea gave it back. She didn't say anything clever. I think that was the kindes
 
 Fitch picked up his own cuff and weighed it in his palm, frowning at it as if it had told him a lie. "Mine feels heavy," he said. "It has always felt heavy. I thought that was how a Gift felt."
 
-"It feels heavy because you're carrying it," said Linnea. "It weighs what the brass loaf weighs, to a hair, and so does his, and so does every Band in the yard." She shut the ledger on her pencil. "Somebody went to a great deal of trouble to make every Delver in Highmarch the same weight on one wrist. I should like to know what they hoped we wouldn't notice."
+"It feels heavy because you're carrying it," said Linnea. "It weighs what the brass loaf weighs, to a hair, and so does his, and so does every Band in the yard." She shut the ledger on her pencil. "Somebody went to a great deal of trouble to make every Delver in Highmarch the same weight on one wrist. What did they hope we wouldn't notice?"
 
 "Perhaps they like things tidy," said Fitch.
 
