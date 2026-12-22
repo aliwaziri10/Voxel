@@ -16,7 +16,7 @@ The Hall of the Terraces has a court in its east wing, a long room of black wood
 
 We got to the bar with Lowell in front, like a ship with a very small tug. The House had the third bench. There were six of us: Lowell, Linnea, Lucan, Fitch, me, and a girl of the third rank to carry ink. At the head of the room, on a chair raised three steps, sat the Speaker of the Terraces.
 
-I hadn't seen her in court before. She looked smaller in it. Her spectacles were on, and she had a long paper in her lap, and she had put her stick across her knees like a woman waiting for a train. She didn't look at me. She looked at Lowell for about as long as it takes to read a name.
+I hadn't seen her in court before. She looked smaller in it. Her spectacles were on, and she had a long paper in her lap, and she had put her stick across her knees like a woman waiting for the cage. She didn't look at me. She looked at Lowell for about as long as it takes to read a name.
 
 "The petitioner is heard," said the Speaker. "Headmaster."
 
@@ -62,7 +62,7 @@ The second wall came up in front of me.
 
 It rose out of the floor to the left of the first, slantwise, with the sound of a tooth being drawn. It shut off the aisle to the bar. It shut off the way back to the third bench. Between the two walls there was a slot the width of a coat rack, and I was in it with Lowell, and the slot was getting narrower. The young Warden was crying. I could see his face over the top of the new wall, white and wet, with his palms still out. He hadn't known how to stop. A man holding a new wall in a panic doesn't hold it. It holds him.
 
-The slot closed to the width of two men, and then a hand's width more than that, and stopped, a finger from my shoulder on one side and a finger from my back on the other.
+The slot closed on the two of us until the stone stood a finger from my shoulder on one side and a finger from my back on the other, and stopped.
 
 A Gift won't close on a body. Every child in the Terraces is taught it, and it was the only thing in that room I trusted. It comforted me less than it should have. A wall that stops short of a man is still a wall, and this one stood between two hundred frightened people and anyone who could have told them what had happened. Lowell made a small sound in his chest.
 

@@ -142,7 +142,7 @@ I won't describe the next part in full, because I don't think I could. I'll say 
 
 He had been looking at it since he came in. Fitch put down his cup.
 
-"Buns," said Fitch. He took the cloth from his belt and opened the iron door a hand's width. The heat came out like a dragon clearing its throat. The Warden took half a step back with his eyebrows pink. Two trays of buns stood in the glow, steaming, and behind them there was only dark.
+"Buns," said Fitch. He took the cloth from his belt and opened the iron door a hand's width. The heat came out like a great animal clearing its throat. The Warden took half a step back with his eyebrows pink. Two trays of buns stood in the glow, steaming, and behind them there was only dark.
 
 "How many trays?"
 
