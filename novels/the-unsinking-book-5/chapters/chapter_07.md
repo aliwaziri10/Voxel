@@ -62,7 +62,7 @@ The Warden wrote. I watched the top of his head as he did it, and I saw his lips
 
 We went down the loft ladder and through the pantry, and in the kitchen a hauler was eating the cook's soup.
 
-She was a broad woman in a leather apron with her boots up on the fender and a sack of onions at her feet. When we came in she took one look at me and put down her spoon.
+She was a broad woman in a leather apron with her boots up on the stove rail and a sack of onions at her feet. When we came in she took one look at me and put down her spoon.
 
 "That him?" she said. "The one that floats?"
 
