@@ -25,7 +25,7 @@ Batches of five chapters, in order. Each chapter: read in full from the live fil
 
 ## Stamps
 
-(none yet; the first batch starts with ch.01)
+ch.06 READ FIXED VERIFIED (commit 3f711390, 2026-12-22 IST, third Zia chat session). Read in full from the live file against ch.1 to 5 and Books 1 to 4. Fixed: three similes with no precedent in Books 1 to 4 (a "wagon spring" now a cart spring, "water over a weir" now through a drain, a "bad harp" now a humming wire) and one narration contraction. Checked and left: the Speaker's "Ask me again in a week" (ch.4), the four white faces on the ledge, Cindra's ninety-fathom line against seventy-one knots and the sixty-fathom shortfall, Dross's formal "I should like that written" (formal speaker, Book 3), the Draft that will not end (Thin heavy), Anselm's stone with four marks, the Spiller first named here.
 
 ## Open items (nothing is closed until it is stamped)
 (none yet)
