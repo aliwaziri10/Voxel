@@ -16,7 +16,7 @@ It took me a moment. Then I saw it. The only list in Highmarch with the five of 
 
 We had spent the whole of the day before in that loft. A woman had let us in at a side door the morning we came, a miller's wife with her arms white to the shoulder, who said that she had been expecting five and had been told to have the loft aired. She didn't say by whom. She brought up bread and a bucket and a blanket for Sorrel and went back to her stones without a word, and the whole of the long afternoon we had lain in the warm dust under the roof while the mill ground away beneath us, and I slept the sleep of a man who has been dropped from a height.
 
-I had been light since the Spiller. Thinning doesn't fade evenly. It hangs on, and hangs on, and at the end it lets go like a hand, and I had dropped the height of a table once already that spring because of it. My belt had stopped knocking at my hip and begun, instead, to pull a little at my ribs, like a dog that has made up its mind to go in a certain direction. When it let go of me altogether, I should drop, and I didn't know when.
+I had been light since the Spiller. Thinning doesn't fade evenly. It hangs on, and hangs on, and at the end it simply lets go, and I had dropped the height of a table once already that spring because of it. My belt had stopped knocking at my hip and begun, instead, to pull a little at my ribs, like a dog that has made up its mind to go in a certain direction. When it let go of me altogether, I should drop, and I didn't know when.
 
 "It's coming down," said Sorrel.
 

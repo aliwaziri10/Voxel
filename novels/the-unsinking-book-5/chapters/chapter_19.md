@@ -116,7 +116,7 @@ The Slate Gallery opened in front of us like a throat.
 
 It was a road, cut straight into the heart of the wall, two men wide and as high as the Hall's great court, with a floor of flat grey slabs worn to a shine down the middle. The roof curved overhead in a long smooth arch. On the walls, on iron brackets every twelve paces, hung lamps, and every one was burning, small and yellow, as far down the Gallery as I could see. They had been lit that morning, Dross said. It was the regulation that they burned until the oil was done.
 
-The door of daylight shrank behind us. I felt the rock close round us like a hand.
+The door of daylight shrank behind us. I felt the rock close round us.
 
 I came down.
 

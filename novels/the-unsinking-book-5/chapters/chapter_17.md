@@ -78,7 +78,7 @@ The Warden said, "What?"
 
 "Three. Two."
 
-Then the Well breathed out. It was a small breath, only the sigh a sleeper gives in the dark, and I felt it go over the sack like a hand. The washing lines along the lane all jumped together. The sack went up on its pole like a kite in a gust. Somewhere to my left a hat went off a Warden's head and rolled along the stones, and the Warden went after it at a run, saying a word the cook doesn't allow.
+Then the Well breathed out. It was a small breath, only the sigh a sleeper gives in the dark, and I felt it pass over the sack. The washing lines along the lane all jumped together. The sack went up on its pole like a kite in a gust. Somewhere to my left a hat went off a Warden's head and rolled along the stones, and the Warden went after it at a run, saying a word the cook doesn't allow.
 
 "Huh," said the other Warden, after a moment, in the voice of a man who has just been shown a trick. "She's good."
 

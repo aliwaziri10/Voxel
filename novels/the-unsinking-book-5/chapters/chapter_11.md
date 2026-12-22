@@ -86,7 +86,7 @@ He had set down the loaf. He held the knife up to the light, and turned it, and 
 
 "I'm measuring, Miss Drummond. It's my trade." He let the cold sit on him for a long breath. Then he said, "Thank you. That's what I wished to see. You may shut it now."
 
-I shut it. I did it badly. I felt it go back down inside me like a hand drawn off a hot plate, and the whole square was suddenly a little louder, and a pigeon walked across the steps.
+I shut it. I did it badly. I felt it snatch itself back down inside me, and the whole square was suddenly a little louder, and a pigeon walked across the steps.
 
 "Why?" I said. My voice came out smaller than I meant. "Why do you want to see what it does?"
 

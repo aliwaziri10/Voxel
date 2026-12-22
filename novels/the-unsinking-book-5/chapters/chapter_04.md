@@ -68,7 +68,7 @@ A Gift won't close on a body. Every child in the Terraces is taught it, and it w
 
 And the cold came up.
 
-I felt it start under my ribs, as it had in the yard, like a hand pushing on a door that wants to be opened. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Sealing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, with a finger of air between me and the stone, and I stood there in the slot and shook with it and did nothing at all.
+I felt it start under my ribs, as it had in the yard, and shove, wanting out. I knew exactly what it would do. A wide cold would break the walls in one breath, both, and the Warden's Sealing with them. But there were two hundred people crowded against the foot of those walls, and above them the whole gallery was leaning over the rail, and the one thing that the cold knows how to do with stone is to drop it. I shut my teeth. I shut the cold. I thought of the way you pull a hatch down on a gale, and I did it with both hands and my whole back, with a finger of air between me and the stone, and I stood there in the slot and shook with it and did nothing at all.
 
 "Thale!"
 

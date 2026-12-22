@@ -108,7 +108,7 @@ The weight came back.
 
 It came all at once, with a slam like a door in a high wind. My boots hit the lane so hard that my knees folded and I sat down. Dross sat down on top of me. The bucket fell on Brindle, and the apple followed it and hit him on the top of the head with a small round sound, and I will say that it was the only part of the morning anyone laughed at, and that they laughed for a long time.
 
-On the apron, the boy came in off the end of Linnea's pole as a fish comes in on a line. He dropped the last foot onto Fitch. Fitch said "Oof." Then the five Granite men took in a long breath all together, as one, and I felt the wall come back under the window like a hand shutting. The black line closed with a grind. The Gate was a Gate.
+On the apron, the boy came in off the end of Linnea's pole as a fish comes in on a line. He dropped the last foot onto Fitch. Fitch said "Oof." Then the five Granite men took in a long breath all together, as one, and I felt the wall come back under the window and shut. The black line closed with a grind. The Gate was a Gate.
 
 Nobody had fallen.
 

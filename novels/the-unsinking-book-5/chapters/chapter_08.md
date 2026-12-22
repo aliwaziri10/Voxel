@@ -80,7 +80,7 @@ I shut my mouth.
 
 "I'd like to see the escort," said Sorrel. "But no."
 
-The Speaker looked round the kitchen at us, one after another, the way a person counts the contents of a drawer. I saw nothing in her face I could have named.
+The Speaker looked round the kitchen at us, one after another, as though she were counting the spoons in a drawer. I saw nothing in her face I could have named.
 
 "No," she said at last. "I rather thought not. I had to ask."
 

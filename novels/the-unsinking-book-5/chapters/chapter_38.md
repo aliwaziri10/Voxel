@@ -82,7 +82,7 @@ It was ridiculous. It took four of us a quarter of an hour. They had to unpick t
 
 "That was a chair." He looked at me. "Em. I'd like to say that you're no bother. You're no weight at all. It's odd, being the heavy one and finding it's useful." He patted the stone beside him, and the pat came out slow and soft, because he was two days from the end of his ache and three from a Gift. "I've been told to sit, you know, for three days. It's what you do after a Crush. I never thought I'd be glad."
 
-I tried to laugh and it went into my ribs like a hand.
+I tried to laugh and my ribs stopped it halfway.
 
 It was then that the voice came across the shaft.
 

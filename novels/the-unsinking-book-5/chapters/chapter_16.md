@@ -1,6 +1,6 @@
 # Chapter 16: The Reckoner's Tally
 
-Maud Haskell counted us into her cellar the way a woman counts a bad delivery of flour.
+Maud Haskell counted us into her cellar like sacks of bad flour she meant to send back.
 
 "One," she said, and tapped a stick of yellow bone against Linnea's shoulder. "Two. Three, and he's too tall for my ceiling. Four. Five, and that one's a child." She had come down the stair with a candle in her teeth and the stick in her fist, and she was not far off seventy by the look of her, brown and square, with grey hair cut off at the jaw as if she'd done it herself in a hurry. "Five. I was told five. I don't trust being told. Sit."
 

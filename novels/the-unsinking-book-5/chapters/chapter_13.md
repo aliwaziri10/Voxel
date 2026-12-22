@@ -50,7 +50,7 @@ She went down it like a cat down a curtain and let go at the end without being t
 
 And that left me, and the notice, and the drop.
 
-I had been waiting two days for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long grey slope, the old habit came up in me like a hand under the arm: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
+I had been waiting two days for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long grey slope, the old habit came up in me: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
 
 And there were the five names on the mill door, which I had read through Linnea's knothole and hadn't answered, because there was nothing to say that wasn't *I'm sorry*, and Linnea would have written it down.
 

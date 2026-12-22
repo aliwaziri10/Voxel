@@ -152,7 +152,7 @@ We went on in the dark in a string, Lucan on the line in front of me and Linnea 
 
 "It's recorded," said Linnea. "I've written it twice."
 
-The air grew stronger. It came up the passage in a steady cold column that smelled of nothing at all, of stone and a long way down, and it took me under the arms like a hand and lifted me till Linnea's fists in my belt were the only thing I had on the ground. The line sang. Sorrel was breathing in short gasps beside Hesper. "I can hear it," she whispered. "I can feel it before I hear it. It's going out. It's going out harder."
+The air grew stronger. It came up the passage in a steady cold column that smelled of nothing at all, of stone and a long way down, and it took me under the arms and lifted me till Linnea's fists in my belt were the only thing I had on the ground. The line sang. Sorrel was breathing in short gasps beside Hesper. "I can hear it," she whispered. "I can feel it before I hear it. It's going out. It's going out harder."
 
 "Nobody's to touch the walls," said Hesper. She had stopped. I heard her find another plate, like the first, and put her palm against it. "At the change they hold hand to hand and look in. That's the breath we get. You'll cross when I say and not before." She breathed in. "And you won't look down."
 

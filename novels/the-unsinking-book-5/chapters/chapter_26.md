@@ -60,7 +60,7 @@ The sixth call came through the oak doors, one flat shout, "Watch!", and the lam
 
 I let the cold in.
 
-I drew it hand over hand like a rope, until it was no wider than the two of us, and Sorrel took hold of my sleeve without being asked. Across the hall the door-posts didn't groan. Nobody said "Here." The Standing in the oak lay on the doors like a hand and stayed there.
+I drew it hand over hand like a rope, until it was no wider than the two of us, and Sorrel took hold of my sleeve without being asked. Across the hall the door-posts didn't groan. Nobody said "Here." The Standing in the oak lay on the doors and stayed there.
 
 "There," said Fitch, very softly. "Oh, there it is."
 

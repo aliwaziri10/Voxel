@@ -96,13 +96,13 @@ Nobody in the yard made a sound. I heard a candidate swallow.
 
 "Why?"
 
-She turned the Band on her wrist with two fingers, once, the way a person tests a lock. It was a small movement, and I don't think she knew she'd made it.
+She turned the Band on her wrist with two fingers, once, as if testing a lock. It was a small movement, and I don't think she knew she'd made it.
 
 "Because what answers has a price," said the Speaker, "and I have counted it."
 
 The cold stirred.
 
-I hadn't called it. It had lain quiet in me all winter, shut, as I'd learned to shut it. But it knew that tone, as a dog knows the sound of its own gate, and it came up under my breastbone like a hand pushing at the underside of a door. I felt it go out along my arms. In the corner of my eye the wall shivered.
+I hadn't called it. It had lain quiet in me all winter, shut, as I'd learned to shut it. But it knew that tone, as a dog knows the sound of its own gate, and it came up under my breastbone like a draught shoving at a shut door. I felt it go out along my arms. In the corner of my eye the wall shivered.
 
 "Thale," said Brindle sharply. His palms had gone white on the cobbles. "Thale, I am holding this."
 
@@ -112,7 +112,7 @@ A fine crack ran across the middle of the slab, from the keystone to the ground,
 
 I shut it. It's like closing a shutter against a gale, and my hands shook with it. The crack stopped growing. Brindle breathed out and put the apple back in his teeth with a hand that wasn't steady either.
 
-"Thank you," said the Speaker, quietly. She hadn't moved. She was looking at me the way a clerk looks at a column of figures. "I counted that as well."
+"Thank you," said the Speaker, quietly. She hadn't moved. She was looking at me as if I were a column of figures. "I counted that as well."
 
 "Have you got a total?"
 
