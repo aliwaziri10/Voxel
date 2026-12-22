@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4846df74` (2026-12-22 10:52 IST).
+Built from commit `d37b3d10` (2026-12-22 10:52 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,14 +28,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 10:52 IST | 2026-12-22 10:51 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 10:52 IST | 2026-12-22 10:52 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 3 | 3 | 2026-12-21 10:52 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-22 10:51 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-22 10:52 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d37b3d10` 2026-12-22 10:52 IST: Book 5 proofread ch.8: "boot leaving a bog" (no bogs in Books 1 to 4) now mud
+- `a4d295d7` 2026-12-22 10:52 IST: Book 5 proofread log: stamp ch.07 (READ, FIXED, VERIFIED)
 - `4846df74` 2026-12-22 10:52 IST: Book 5 proofread ch.7: "fender" (no precedent in Books 1 to 4) now stove rail
 - `8e05e916` 2026-12-22 10:51 IST: Book 5 proofread ch.7: words with no precedent in Books 1 to 4 replaced (mattresses, pot roast, threepence); "second time walked home on a string" now
 - `70a9311b` 2026-12-22 10:50 IST: Book 5 proofread log: stamp ch.06 (READ, FIXED, VERIFIED)
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fe615c9d` 2026-12-22 10:12 IST: Remove finished one-shot workflow: merge-ledger-book1 (LEDGER_ADD_36_40.md no longer exists)
 - `542f0c9d` 2026-12-22 10:12 IST: Remove finished one-shot workflow: rename-unsinking (would misname the series folders if run)
 - `c7db3bb3` 2026-12-22 10:12 IST: Remove finished one-shot workflow: rename-the-unsinking (folders already renamed)
-- `b446756a` 2026-12-22 10:11 IST: Proofread board: split the Book 5 40-chapter claim into batches (claim ch.36-40 for this session), archive closed claim lines to git history
-- `eef3f6ad` 2026-12-22 10:09 IST: Proofread master plan: Rule 4, claims capped at five chapters, stamp per chapter, check the stamp first (stops the repeated ch.1-40 claims)
