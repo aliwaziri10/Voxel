@@ -22,7 +22,7 @@ He tagged the coil on the wall *ornamental*. He tagged the iron cat. Then he cam
 
 "It's a very old fixture."
 
-He tagged it. It took the kitchen tongs and two Slate men, and when it was over a brass tag hung from the goose's leg, stamped FIXTURE, and the goose looked down at it and then up at him with the face of a creature that has been given a title and means to use it.
+He tagged it. It took the kitchen poker and two Slate men, and when it was over a brass tag hung from the goose's leg, stamped FIXTURE, and the goose looked down at it and then up at him with the face of a creature that has been given a title and means to use it.
 
 The Warden reached the end of the line and stopped in front of me. I swept the same stone.
 
@@ -94,7 +94,7 @@ He stopped and put a bandaged hand to his throat. For a long moment nothing came
 
 Cindra saw us off at the coal-house door, because a hauler doesn't say goodbye at the gate. It's bad for the axle.
 
-She didn't hug anyone. She hung the grey coil of her own line over Fitch's head and settled it across his chest, as she would have settled a collar on a carthorse, and gave him a long look and told him he'd want the buns in the first hour. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
+She didn't hug anyone. She hung the grey coil of her own line over Fitch's head and settled it across his chest, as she would have settled a collar on a horse, and gave him a long look and told him he'd want the buns in the first hour. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
 
 "Mind the road," said Cindra, to me.
 
@@ -104,7 +104,7 @@ She didn't hug anyone. She hung the grey coil of her own line over Fitch's head 
 
 We went out by the lane. The goose came with us. It had made up its mind at the coal-house door, and it walked at Fitch's heel with its brass tag clinking, and when Fitch gave it half a bun to send it home, it ate the bun and kept walking. It was Cindra, at the far end of the yard, who whistled once through her teeth. The goose stopped. It looked back at the yard, and forward at the lane, and at Fitch. Then it turned and went home across the cobbles with the dignity of a fixture, and Cindra stood in the lamplight with her stick planted and didn't wave. Haulers don't.
 
-The seventy fathoms were where Vey had said, in four sacks stenciled BEDDING, DAMP, in the carters' loft, with the broad hauler in the leather apron asleep across them. She woke the way a hauler wakes, all at once and already annoyed.
+The seventy fathoms were where Vey had said, in four sacks painted BEDDING, DAMP, in the carters' loft, with the broad hauler in the leather apron asleep across them. She woke the way a hauler wakes, all at once and already annoyed.
 
 "Forty buns," she said to Fitch, sitting up. "I counted thirty-nine on the way in. I'll say no more."
 
@@ -116,7 +116,7 @@ The second cord was against my ribs again, under my shirt. Fitch had cut it out 
 
 The lantern line was as Linnea had timed it. Six Wardens, a lantern to every ten paces, one pass in eighty counts. We lay in the shadow of the carters' stable with the sacks between us and watched them go by along the lip road, and Linnea counted under her breath with her thumb on the cover of her ledger, where the Speaker's tally lay folded inside. She had touched it twice on the way. The fifth lantern passed. The man under it was broad and slow, and he wasn't Dross, and Linnea's lips stopped for the length of a breath and started again.
 
-"We have a Witness we haven't told," she said, very low. "I'd like that entered somewhere, before it embarrasses me."
+"We've a Witness we haven't told," she said, very low. "I'd like that entered somewhere, before it embarrasses me."
 
 The masons had been at it since first light. Where the door-wide gap had been in the low parapet behind the water trough, there was now a wall of new red brick to the height of my hip, bonded into the old stone at both ends, the mortar still dark and wet. They had left one gap, a body wide, at the end by the iron ring, where they'd lost the light. A lantern stood on the ground beside it. Beside the lantern was a bucket, and on the bucket, in a Granite coat buttoned to the chin and with his back to the whole of Highmarch, sat Brindle, eating an apple.
 
@@ -148,4 +148,4 @@ Sorrel had her hand flat on the old stone of the parapet, and her head up.
 
 "How long?" said Linnea.
 
-"We have an hour."
+"We've got an hour."
