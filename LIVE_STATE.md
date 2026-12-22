@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `550cd21c` (2026-12-22 10:12 IST).
+Built from commit `920465e9` (2026-12-22 10:13 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `920465e9` 2026-12-22 10:13 IST: Restore scripts/fix_pass3_mother_ward.py (fix_book1.py imports it; removed by mistake)
 - `550cd21c` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass4.py (used by no workflow or doc)
 - `68b7ad7e` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass3_mother_ward.py (used by no workflow or doc)
 - `13019183` 2026-12-22 10:12 IST: Remove unreferenced one-shot script fix_pass2.py (used by no workflow or doc)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5b3df4f4` 2026-12-21 11:43 IST: Unsinking: rebuild fact indexes
 - `217d30c3` 2026-12-21 11:43 IST: Book 5 proofread: ch.3 mother's word waited eleven years (not seventeen); ch.4 the Slate wall stops a finger short of the body (stone will not close o
 - `0daf609c` 2026-12-21 11:40 IST: Book 5 proofread: CLAIM on the status board (ch.1 to 40, full read) and new PROOFREAD_LOG.md with the start state and the fixes already made (Zia chat
-- `2f7c32c4` 2026-12-21 10:52 IST: Book 6: chapter 3, Four Dawns (rewritten from cut-off draft, 2,316 words)
