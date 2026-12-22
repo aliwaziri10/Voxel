@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `217d30c3` (2026-12-21 11:43 IST).
+Built from commit `328722b4` (2026-12-22 09:59 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,14 +28,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-17 18:50 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-18 17:24 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-18 22:46 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-21 11:43 IST | 2026-12-21 09:41 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-21 11:43 IST | 2026-12-21 11:43 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 3 | 3 | 2026-12-21 10:52 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-21 11:40 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-22 09:59 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `328722b4` 2026-12-22 09:59 IST: Board: TAKEOVER and CLAIM Book 5 ch.1 to 40 (stale 2026-12-21 11:45 IST claim, 22 hours, no stamp) and Book 6 ch.1 to 3, full read (Zia chat session, 
+- `5b3df4f4` 2026-12-21 11:43 IST: Unsinking: rebuild fact indexes
 - `217d30c3` 2026-12-21 11:43 IST: Book 5 proofread: ch.3 mother's word waited eleven years (not seventeen); ch.4 the Slate wall stops a finger short of the body (stone will not close o
 - `0daf609c` 2026-12-21 11:40 IST: Book 5 proofread: CLAIM on the status board (ch.1 to 40, full read) and new PROOFREAD_LOG.md with the start state and the fixes already made (Zia chat
 - `2f7c32c4` 2026-12-21 10:52 IST: Book 6: chapter 3, Four Dawns (rewritten from cut-off draft, 2,316 words)
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `19c6002e` 2026-12-21 10:08 IST: Create unsinking-checks.yml
 - `e83c8a4c` 2026-12-21 10:05 IST: Unsinking: cross-chapter checks (canon, pronouns, dates, names) with a planted-error self-test
 - `a04832b4` 2026-12-21 09:57 IST: Unsinking: session handoff 2026-12-21
-- `09c4cee0` 2026-12-21 09:56 IST: Unsinking canon: falling stone cut by a Gift can hurt or kill (matches Book 3); decided for Zia 2026-12-21
-- `87f8d01e` 2026-12-21 09:54 IST: Unsinking: rebuild fact indexes
