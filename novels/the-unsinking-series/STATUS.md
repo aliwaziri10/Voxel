@@ -12,7 +12,7 @@ hand-written line in this file disagrees with this table, this table is right.
 | `the-unsinking-book-2` | 40 | 40 | 94,748 | 2026-12-17 18:50 IST |
 | `the-unsinking-book-3` | 40 | 40 | 98,209 | 2026-12-17 11:47 IST |
 | `the-unsinking-book-4` | 40 | 40 | 92,513 | 2026-12-14 04:06 IST |
-| `the-unsinking-book-5` | 40 | 40 | 101,705 | 2026-12-21 09:25 IST |
+| `the-unsinking-book-5` | 40 | 40 | 101,706 | 2026-12-21 09:25 IST |
 | `the-unsinking-book-6` | 3 | 3 | 6,880 | 2026-12-21 10:52 IST |
 <!-- AUTO:CHAPTERS:END -->
 
