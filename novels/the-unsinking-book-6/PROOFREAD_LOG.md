@@ -1,0 +1,15 @@
+# Book 6 proofread log
+
+Started 2026-12-23 IST by the Zia chat session (Claude Sonnet 5.5) that claimed Book 6 ch.1 to 5 on the board (PROOFREAD_STATUS.md, commit 9384c897). Protocol and stamp format: novels/the-unsinking-series/PROOFREAD_MASTER_PLAN.md. One stamp per chapter, each in its own push, after the chapter was read in full from the live file, every change was pushed and verified, and the facts were checked.
+
+## State at the start (checked, not assumed)
+- Book 6 on main: chapters 1 to 9 (the live count is in HANDOFF.md). Chapters 1 to 3 were pushed on 2026-12-21, chapters 4 to 9 on 2026-12-23. Each was READ once by its writing session and fixed once after the audit (Book 6 LEDGER.md, Chapter log). No fresh session had read any of them and no stamp existed before this file.
+- Baseline: scripts/unsinking_audit.py --books 6 reported "mechanical: clean", 0 findings, 0 repeated twelve-word runs.
+- Book 6 has no CANON_LOCK.md; new canon is listed in LEDGER.md ("New canon placed"). The series CANON_LOCK.md, CROSS_BOOK_FACTS.md and the Book 5 ledgers are the checks.
+
+## How this proofread works
+Read each chapter in full from the live file, against the chapters before it, the Book 6 LEDGER.md, the end of Book 5 (ch.36 to 40) and Books 1 to 5 for any noun or simile with no precedent. Fix, push, verify byte for byte, then stamp.
+
+## Stamps
+
+ch.01 READ FIXED VERIFIED (commit 83ac6f6f, 2026-12-23 IST, Zia chat session). Read in full from the live file against Book 5 ch.36 to 40, the Book 6 ledger and Books 1 to 5. Fixed: "like a sign outside an inn" had no precedent (the word "inn" occurs nowhere in Books 1 to 5), now "like a lantern on a hook" (both words are established). Checked and left: three mornings of ache (the counted dawns of April 1, 2 and 3 after the fourth counted dawn of Book 5, and Linnea's count "this morning was the third"); Linnea, Lucan and Fitch begin to ache at the dawn after (ch.3); "Emrys sheltered us every night up to the shaft" (six nights, S1 of March 25 to S6 of March 30, Book 5 ledger); "the wall with forty Granite men on it who had turned their backs" (Book 5 ch.40) and "Tull had raised one for Hesper" (Book 5 ch.39); four packs (Book 5 ch.39); Fitch's two draws, "it's like the end of a jar"; the pebble with five white lines; Lucan's rules six and seven (Book 6 ledger); the knock three and one; "forty" used for the count of dust and for the Gate men only. No dash, digit, month, weekday, "some" or uncontracted speech.
