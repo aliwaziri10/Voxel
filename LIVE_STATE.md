@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `09ecdf7c` (2026-12-23 18:08 IST).
+Built from commit `fc1d14c5` (2026-12-23 20:30 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `fc1d14c5` 2026-12-23 20:30 IST: Book 6 proofread log: stamp ch.02 (READ)
 - `09ecdf7c` 2026-12-23 18:08 IST: Book 6 proofread log: new file, stamp ch.01 (READ FIXED VERIFIED)
 - `83ac6f6f` 2026-12-23 18:08 IST: Book 6 proofread ch.1: 'like a sign outside an inn' replaced by 'like a lantern on a hook' (no inns in Books 1 to 5; lantern and hook are both establi
 - `9384c897` 2026-12-23 18:05 IST: Board: RELEASE Book 5 ch.1 to 5 (own claim, 32 h, no stamp); CLAIM Book 6 ch.1 to 5 (read and stamp) and Book 6 ch.10 to 12 (writing); Zia chat sessio
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0b426736` 2026-12-22 23:57 IST: Unsinking ratings: record progress and open items
 - `352fdd51` 2026-12-22 23:57 IST: Unsinking Books 3 and 4: vary the shared 'I should like' catchphrase (Fitch gag, Dross and the childhood letter kept)
 - `14778595` 2026-12-22 23:57 IST: Unsinking: rebuild fact indexes
-- `aea88ec9` 2026-12-22 23:57 IST: Unsinking Books 1 and 2: vary the shared 'I should like' catchphrase
