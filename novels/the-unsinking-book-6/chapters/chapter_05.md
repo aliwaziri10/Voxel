@@ -32,7 +32,7 @@ The room was round and as wide as the Winding House yard, and roofed in dark. Li
 
 "It's carved over the door. Look up."
 
-I couldn't, being as high as I could go already, but Fitch tipped my rope and I turned. Over the lintel, cut deep, ran a single line of letters older than the foundation stone of the Winding House. THE WEIGHT MUST BE KEPT.
+I couldn't, hanging on my front as I was, but Fitch tipped my rope and I turned. Over the lintel, cut deep, ran a single line of letters older than the foundation stone of the Winding House. THE WEIGHT MUST BE KEPT.
 
 "The hall weighs itself," said the Keeper. "The floor knows what stands on it, the people and the slabs and the packs on their backs, and it knows what was in here when the door shut behind you. If you leave lighter than you came, if so much as one slab goes out over that ring and doesn't come back, the floor lifts. A finger's breadth. And the door closes, and it stays closed for as long as the hall is short. In four hundred years it has opened for no one who tried." She looked at me. "And it can't weigh you."
 
@@ -82,7 +82,7 @@ The hole didn't close. It stopped, a hand's breadth narrower than it had been, l
 
 "I had a plan," said Fitch, in a hurt voice. "It involved sitting down."
 
-"It would have been heavy," said Linnea, from the floor, clutching a slab as long as her arm.
+"It would have been heavy," said Linnea, from the floor, clutching a slab as long as her forearm.
 
 "I'm very good at heavy."
 
