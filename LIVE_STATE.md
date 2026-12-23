@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f4d6e24e` (2026-12-23 21:36 IST).
+Built from commit `3d073d9c` (2026-12-23 21:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 10 | 10 | 2026-12-23 21:36 IST | 2026-12-23 20:32 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 20:32 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 13 | 13 | 2026-12-23 21:42 IST | 2026-12-23 21:37 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 21:37 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `3d073d9c` 2026-12-23 21:42 IST: Book 6 ch.11 to 13 (Three Draws, Fill the Hall, Baker's Scales) with ledger part 2
 - `f4d6e24e` 2026-12-23 21:36 IST: Book 6 ch.10 (While I Sit Here), drafted for Zia 2026-12-23
 - `76463aaf` 2026-12-23 20:32 IST: Book 6 proofread ch.5: slab is forearm length (cradles are tea-tray long); clearer line at the lintel
 - `7f3285f9` 2026-12-23 20:31 IST: Book 6 proofread log: stamp ch.03 (READ)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9f70b537` 2026-12-23 10:45 IST: Book 6 ch.4 to 6: fix word floor, Sorrel's age not on the page, hedge words, British spelling
 - `d5e0b7fc` 2026-12-23 10:43 IST: Book 6 chapters 4 to 6 (The Upper Door, Shelves of Stone, The Sixth Mark Not Yet), drafted for Zia 2026-12-23
 - `43a9b78b` 2026-12-22 23:58 IST: Unsinking ratings: update progress
-- `74766bc3` 2026-12-22 23:58 IST: Unsinking Books 1 to 4: thin repeated 'like a hand' similes
