@@ -22,7 +22,7 @@ Hesper didn't answer at once. She lay down on her front with her chin an inch of
 
 "You very nearly did."
 
-I was in a poor position to argue either way. I floated a hand's breadth off the floor at the end of a short rope, which ran down to Fitch's belt, and whenever Fitch leaned in for a better look I swung gently round him like a sign outside an inn. The ache was in my hips and the long bones of my legs, heavy and hot. It had been there for three mornings, and it hadn't grown any better for being looked at.
+I was in a poor position to argue either way. I floated a hand's breadth off the floor at the end of a short rope, which ran down to Fitch's belt, and whenever Fitch leaned in for a better look I swung gently round him like a lantern on a hook. The ache was in my hips and the long bones of my legs, heavy and hot. It had been there for three mornings, and it hadn't grown any better for being looked at.
 
 "Turn me," I said. Fitch turned me, with great care, so that I could see.
 
