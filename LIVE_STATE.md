@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7adfbf9a` (2026-12-23 15:53 IST).
+Built from commit `998fb713` (2026-12-23 15:55 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 9 | 9 | 2026-12-23 15:53 IST | 2026-12-23 10:46 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 10:46 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 9 | 9 | 2026-12-23 15:55 IST | 2026-12-23 15:53 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 15:53 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `998fb713` 2026-12-23 15:55 IST: Book 6 ch.7 to 9: word floor, hedge words, banned phrases fixed; small additions (Fitch pats down Ferrow, Keeper's promised answer)
 - `7adfbf9a` 2026-12-23 15:53 IST: Book 6 chapters 7 to 9 (The Hook Marks, Terms, Flint in the Hall), drafted for Zia 2026-12-23
 - `8bd02792` 2026-12-23 10:46 IST: Book 6 ch.6 word floor fix; Book 6 ledger, Book 6 handoff, series handoff updated (2026-12-23)
 - `9f70b537` 2026-12-23 10:45 IST: Book 6 ch.4 to 6: fix word floor, Sorrel's age not on the page, hedge words, British spelling
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `77d0d6ad` 2026-12-22 23:56 IST: Unsinking Book 5: cut the shared 'I should like' catchphrase (kept for Dross, Linnea and Ferrow's 'go first' callback)
 - `a48b7a13` 2026-12-22 23:56 IST: Unsinking: ratings for Books 1 and 5
 - `6b02e6d3` 2026-12-22 10:55 IST: Book 5 proofread log: stamp ch.09
-- `57cb2b6c` 2026-12-22 10:55 IST: Book 5 proofread ch.9: kitchen poker, horse, painted sacks; two uncontracted lines
