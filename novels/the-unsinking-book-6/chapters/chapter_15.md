@@ -90,7 +90,7 @@ For a while there was only the noise of people breathing, and one voice counting
 
 The first wall was bare from end to end. Its cradles gaped, row over row, pale at the bottoms. The Keeper had crawled to it while my back was turned. She knelt with one hand in an empty hollow about the level of her eyes and didn't move it.
 
-"Eight hundred and nineteen," she said, to the hollow. "I knew every one."
+"Ninety-one," she said, to the hollow. "I knew every one."
 
 "I'm sorry," I said.
 

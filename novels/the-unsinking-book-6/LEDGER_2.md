@@ -29,7 +29,6 @@ What turns the plate, and who has a lamp under it (do not settle without Zia or 
 - No Founder listed with a Rite or Band: placed, ch.16. Who stood Witness for the first Rite is asked, not answered.
 - Dug entry (R3): not yet read. The unread text under the names is the opening for it.
 
-## Open checks before stamping
-- Ch.15: the Keeper says "Eight hundred and nineteen" at an empty hollow in the first wall. 819 is all nine walls (91 each). Zia to decide.
-- Ch.14: Linnea says the first notch went at a hundred; ch.13 shows it turned before Anselm reached ninety-nine.
-
+## Fixes to ch.14 and 15 (Zia: "fix both", 2026-12-23)
+- Ch.15: the Keeper's count at the emptied first wall now reads ninety-one (one wall), not eight hundred and nineteen (all nine).
+- Ch.14: the first notch now went just short of a hundred, to agree with ch.13.

@@ -2,7 +2,7 @@
 
 The second notch went by with a click that I felt in my teeth.
 
-"Two hundred," said Linnea. She had her finger up, and she didn't look at anybody. "On the very number. The first one went at a hundred, and that one went at two." She drew two short lines on the stone with her chalk, and then, after thinking about it, seven more, fainter. "It isn't turning because it's cross. It's turning because he's counting."
+"Two hundred," said Linnea. She had her finger up, and she didn't look at anybody. "On the very number. The first one went just short of a hundred, and that one went at two." She drew two short lines on the stone with her chalk, and then, after thinking about it, seven more, fainter. "It isn't turning because it's cross. It's turning because he's counting."
 
 "So he can stop," said Lucan.
 
