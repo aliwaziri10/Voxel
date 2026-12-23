@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **16** (highest: **16**), 33,445 words in all.
-- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_16.md` (pushed 2026-12-23 23:02 IST).
+- Chapters on main: **16** (highest: **16**), 33,444 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_16.md` (pushed 2026-12-23 23:21 IST).
 - Missing numbers below the highest: none.
 - Ledger check: ok (the newest ledger file is not older than the newest chapter).
 - Ledger files: `LEDGER.md`, `LEDGER_2.md`. New entries go in the newest part file.
@@ -28,9 +28,9 @@ this block about chapter counts or files, this block is right.
 | 11 | 2,083 | 2026-12-23 21:42 IST |
 | 12 | 2,013 | 2026-12-23 21:42 IST |
 | 13 | 2,019 | 2026-12-23 21:42 IST |
-| 14 | 2,048 | 2026-12-23 23:02 IST |
-| 15 | 2,017 | 2026-12-23 23:02 IST |
-| 16 | 2,044 | 2026-12-23 23:02 IST |
+| 14 | 2,050 | 2026-12-23 23:21 IST |
+| 15 | 2,014 | 2026-12-23 23:21 IST |
+| 16 | 2,044 | 2026-12-23 23:21 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Read novels/the-unsinking-series/HANDOFF.md first, then LEDGER.md in this folder, then the last chapter.
