@@ -38,7 +38,7 @@ So we set to it, like people putting out a fire with cups. Fitch read in a low s
 
 "One," said Sorrel, from the floor, where she sat with her eyes shut against the lamp. "Two. Three. Four."
 
-That was how the first hour went. It was slow and dull, and I'd have given a good deal for it to stay that way. Each slab ended in the middle of a sentence, as the Keeper had said, and the next began in the middle of the same one, and after a while I stopped hearing the sentences and heard only the rhythm, like a mill in the next valley. Oats. Salt. Iron. Lamp oil. A very great deal of rope.
+That was how the first hour went. It was slow and dull, and I'd have given a good deal for it to stay that way. Each slab ended in the middle of a sentence, as the Keeper had said, and the next began in the middle of the same one, and after a while I stopped hearing the sentences and heard only the rhythm, like a mill in the next valley. Oats. Salt. Iron. Lamp oil. A very great deal of rope. Somebody in the Founders' day had been extremely fond of rope.
 
 It was Fitch who stopped.
 
@@ -58,7 +58,7 @@ We all crowded in. I had seen the corner of every slab, because every slab had o
 
 "No. The next slab is only the next slab. This one doesn't go to the next slab. It goes somewhere else."
 
-I will say for Linnea that she did not wait to be told twice. She had the chalk in her hand and the ledger under her wrist before Fitch had finished his sentence. "Count it again. Slowly."
+I will say for Linnea that she did not wait to be told twice. The chalk was in her hand and the ledger under her wrist before Fitch had finished his sentence. "Count it again. Slowly."
 
 "Two strokes, a cross, two crosses." He gave a little gasp. "Two strokes, three crosses. It's seventeen."
 
@@ -83,6 +83,8 @@ He brought it back as if it were hot. It began with the same small hook, and it 
 "I'm a baker," said Fitch, who had gone from pink to scarlet. "It's the same thing, only with more flour."
 
 "Rule twelve," said Lucan to his wrist. "Listen to the baker."
+
+"Don't encourage him," said Linnea, but she was smiling at the iron.
 
 After that we went faster, though it didn't feel it. A trail has to be walked, and every cradle was a few paces from the last, and the pale path was no wider than a boot. We went along it in a line, Fitch with me bobbing at his shoulder like a kite, Sorrel behind us counting aloud, and Lucan trotting back and forth with slabs like a servant at a banquet. Nine slabs. Eleven. At the twelfth Lucan's knee gave again. Linnea said nothing at all. She dragged the Keeper's stool to the Table with her foot, and he sat, and for once he was let to read, which he did with the face of a boy at a recitation. He got one word wrong. Fitch corrected him. He took it as if it had been a medal.
 
@@ -110,9 +112,9 @@ Nobody said anything. The lamp ticked as it cooled.
 
 "I don't know," said Linnea. "But a Surveyor who takes a slab out of a room that has killed everyone else who tried it has made up her mind about what it says."
 
-I hung there with my hand closed on the cord, and I thought of my mother in the dark with her fingers on a cold slab, reading, putting it back, reading the next. I thought of her coming to the end of fourteen and finding what was written on the fifteenth. And I thought, quite clearly, in the plain way you think things when you are very tired and very afraid: she knew. She knew when she left. She knew the whole of it, and she didn't tell me, and she took the slab so that I couldn't find it.
+I hung there with my hand closed on the cord, and I pictured my mother in the dark with her fingers on a cold slab, reading, putting it back, reading the next. I pictured her coming to the end of fourteen and finding what was written on the fifteenth. And I thought, quite clearly, in the plain way you think things when you are very tired and very afraid: she knew. She knew when she left. She knew the whole of it, and she didn't tell me, and she took the slab so that I couldn't find it.
 
-It wasn't a fair thought. I had it anyway.
+It wasn't a fair thought. I had it anyway. I knew that when I was calmer I would be ashamed of it, and I wasn't calmer yet.
 
 Sorrel had stopped counting. She came and stood under me and, without a word, put her hand on the rope.
 
