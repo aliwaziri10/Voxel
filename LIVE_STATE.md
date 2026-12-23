@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `9f70b537` (2026-12-23 10:45 IST).
+Built from commit `8bd02792` (2026-12-23 10:46 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 6 | 6 | 2026-12-23 10:45 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 10:43 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 6 | 6 | 2026-12-23 10:46 IST | 2026-12-23 10:46 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-23 10:46 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8bd02792` 2026-12-23 10:46 IST: Book 6 ch.6 word floor fix; Book 6 ledger, Book 6 handoff, series handoff updated (2026-12-23)
 - `9f70b537` 2026-12-23 10:45 IST: Book 6 ch.4 to 6: fix word floor, Sorrel's age not on the page, hedge words, British spelling
 - `d5e0b7fc` 2026-12-23 10:43 IST: Book 6 chapters 4 to 6 (The Upper Door, Shelves of Stone, The Sixth Mark Not Yet), drafted for Zia 2026-12-23
 - `43a9b78b` 2026-12-22 23:58 IST: Unsinking ratings: update progress
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6b02e6d3` 2026-12-22 10:55 IST: Book 5 proofread log: stamp ch.09
 - `57cb2b6c` 2026-12-22 10:55 IST: Book 5 proofread ch.9: kitchen poker, horse, painted sacks; two uncontracted lines
 - `7c0863b8` 2026-12-22 10:54 IST: Book 5 proofread log: stamp ch.08, clean ch.07 stamp quoting
-- `d37b3d10` 2026-12-22 10:52 IST: Book 5 proofread ch.8: "boot leaving a bog" (no bogs in Books 1 to 4) now mud
