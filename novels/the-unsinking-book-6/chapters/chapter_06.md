@@ -118,7 +118,17 @@ Linnea had stopped writing.
 
 "It says first season."
 
-"The Winding House eats four thousand measures in a whole year," said Linnea slowly. "I've seen the bills. With two hundred mouths, that's five measures a season to a mouth, and a hard winter's six." She didn't look up. She had the chalk in her hand, and she was setting figures on the iron in a small tight column. "Eleven thousand in one season is more than two thousand people. All eating oats. All fed by the Work."
+"Does it end?" said Lucan. "The Keeper said they all end in the middle of a sentence."
+
+Fitch turned the slab over, and back. "It stops halfway down the last line. And the weight of those who." He frowned. "That's all. There's a gap where the next word ought to be, and then the stone just ends."
+
+Lucan fetched the next slab from its cradle, carrying it toward the dark, with the care of a man carrying a full bath. It began with a small mark like a hook, and then it went on where the last had stopped. *Came to the Work shall be kept as the oats are kept.*
+
+"They keep both," said Fitch. "I approve."
+
+"The weight of those who came to the Work," said Linnea slowly. She wrote it down. She underlined *those*, and then, after a moment, she underlined *kept*. "Not the weight of the Work. The weight of the people."
+
+"The Winding House eats four thousand measures in a whole year," she said then, in a different voice. "I've seen the bills. With two hundred mouths, that's five measures a season to a mouth, and a hard winter's six." She didn't look up. She had the chalk in her hand, and she was setting figures on the iron in a small tight column. "Eleven thousand in one season is more than two thousand people. All eating oats. All fed by the Work."
 
 "It's the first season," said Lucan. "That might be the biggest."
 
