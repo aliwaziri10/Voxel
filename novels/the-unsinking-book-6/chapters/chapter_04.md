@@ -72,6 +72,10 @@ For a moment nobody breathed. Then Fitch said, in a voice cracked with feeling, 
 
 "I shall mention it."
 
+"Tell her they need a week to cure. She mustn't hurry them."
+
+"I shall pass that on with the greatest care."
+
 I think it was the first time anyone had laughed since the stair. Lucan laughed into his scarf, and Sorrel, who had been white for a day, snorted out loud, and even Linnea's pencil skipped on the page. At the horn I felt my own face do it. Then I thought of the slot, and the hand that had made it, and stopped.
 
 "That's the bun," I said. "What's the third thing?"
@@ -94,13 +98,19 @@ The Keeper had come up behind us without a sound. She put one finger on the lip 
 
 "I can't keep out the Speaker herself. Nobody can. But she walks, Miss Drummond, and she walks slowly, and the road is long. It's a bargain for all of us. I hold off her people. You have your time."
 
+"It's a good bargain," Linnea muttered in my other ear, "and that's what's wrong with it."
+
 I thought about it, and I hated how good it sounded. "I can't promise you anything," I said. "I don't know what's in it myself."
 
 "Then promise nothing. Think." A pause, and then, in a different voice, almost idly, "Your mother was a Surveyor of the Crown, I believe. I've a long memory for people who kept better figures than the Office."
 
 My hand tightened on the horn. "Did you know her?"
 
-"I knew of her. It isn't the same, though in my trade it is often as good." The brass rang faintly. "I shall knock on the hour, so you know I'm still here. Don't answer unless you have decided."
+"I knew of her. It isn't the same, though in my trade it is often as good."
+
+"Everyone I ask knew of her," I said. "Nobody knew her."
+
+"That, Master Thale, is the usual trouble with the Office." The brass rang faintly. "I shall knock on the hour, so you know I'm still here. Don't answer unless you have decided."
 
 And that was all. The slot went quiet, and the brass was only brass, and I found I had held my breath so long that the rope was cutting into my belt.
 

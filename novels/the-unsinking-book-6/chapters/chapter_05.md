@@ -24,7 +24,7 @@ The Keeper let her hand fall. She was grey to the lips.
 
 "Three draws," she said. "That's the cheap part. Stand on the pale stones and listen, because I shall say the rules once and then I shall be sick."
 
-The room was round and as wide as the Winding House yard, and roofed in dark. Linnea held the lamp out at arm's length and it showed us the nearest part and gave up. Nine low walls ran round the hall, one inside the next, each as high as my chest, with a path of pale stone between them no wider than a boot. At the very centre sat an iron plate as big as a cartwheel, with a notched edge, the only metal in the place. Cut into the faces of the walls, side by side and row on row, were cradles, each as long as a tea tray, and in every cradle lay a slab of black stone with writing on it so fine that by lamplight it looked like frost. There were more than I could count. They lay level and still and heavy, like sleepers.
+The room was round and as wide as the Winding House yard, and roofed in dark. Linnea held the lamp out at arm's length and it showed us the nearest part and gave up. Nine low walls ran round the hall, one inside the next, each as high as my chest, with a path of pale stone between them no wider than a boot. At the very center sat an iron plate as big as a cartwheel, with a notched edge, the only metal in the place. Cut into the faces of the walls, side by side and row on row, were cradles, each as long as a tea tray, and in every cradle lay a slab of black stone with writing on it so fine that by lamplight it looked like frost. There were more than I could count. They lay level and still and heavy, like sleepers.
 
 "One," said the Keeper. "You walk the pale stone and you don't step on the black. Two. A slab goes from its cradle to the Table, and no farther." She nodded at the iron plate. "Three. The weight must be kept."
 
@@ -112,7 +112,7 @@ I had never seen my mother's hand cut in stone. I had seen it on a map, in a not
 
 "Did not close. The floor did not lift. I stood where you are standing and watched it weigh her going out exactly as it had weighed her coming in."
 
-"She left something in its place," said Linnea quickly. "Weight for weight. A pack, a stone."
+"She left a weight in its place," said Linnea quickly. "Weight for weight. A pack, a stone."
 
 "I looked. There was nothing in that cradle but dust, and there has been nothing since." The old woman's voice was very dry. "I've never understood it. In four hundred years it has weighed everyone else."
 
