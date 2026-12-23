@@ -32,7 +32,7 @@ this block about chapter counts or files, this block is right.
 
 Read novels/the-unsinking-series/HANDOFF.md first, then LEDGER.md in this folder, then the last chapter.
 
-On main: chapters 1 to 9. Next: chapter 10.
+On main: chapters 1 to 16. Next: chapter 17. Chapters 14 to 16 are not yet stamped (see LEDGER_2.md).
 
 Files: BEAT_MAP.md (plan; block 21 to 28 needs rethinking because Anselm is now down), LEDGER.md (state, canon placed, clues), PITCH.md, chapters/, drafts/ (older first drafts of 1 to 3; chapters/ is the live text).
 

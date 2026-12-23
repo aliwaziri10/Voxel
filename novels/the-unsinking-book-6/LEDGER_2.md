@@ -1,4 +1,4 @@
-# Book 6 Ledger, part 2 (chapters 10 to 13)
+# Book 6 Ledger, part 2 (chapters 10 to 16)
 
 Added 2026-12-23 (Zia chat, Claude). Part 1 is LEDGER.md.
 
@@ -19,3 +19,17 @@ Added 2026-12-23 (Zia chat, Claude). Part 1 is LEDGER.md.
 
 ## Open for ch.14 on
 What turns the plate, and who has a lamp under it (do not settle without Zia or the Book 7 canon: R4 is Book 7). The dug entry (R3) due about ch.20. Founders with no Rite or Band not yet placed. How long Anselm can count; his death is the Trial, not before. Beat map block 21 to 28 still needs a redo.
+
+## Chapters 14 to 16 (text supplied by Zia, pushed unchanged 2026-12-23; not yet stamped)
+- Ch.14, Eight to Go: notches two to six. The lamp dies; Maud passes lantern oil and Hesper's bread down the crack. Linnea, Fitch and Lucan take turns reminding Anselm of the count. Perrin, Ferrow's second pupil, has been sent for. The Sergeant is on his way down.
+- Ch.15, One In: the Sergeant gets in; the Keeper lets the first wall's slabs be thrown out to keep the weight. Seventh and eighth notches. The Sergeant takes over the count (the Speaker's own writing said unharmed). Ferrow's coat is on the Keeper. Anselm's hand starts to slip.
+- Ch.16, The Ninth Notch: ninth notch at nine hundred; Emrys lifts the lid on its pin. Below: oil jars, a stone seat with two worn hollows, a muster of twenty Founders with trades and no Rite, Terrace or Band (Ketta Ash, cooper; Orrin Tibbet, mason; Hild Marren, cook). A longer text under them, not yet read. Anselm stops; the lid begins to swing back.
+
+## Clues
+- No Founder listed with a Rite or Band: placed, ch.16. Who stood Witness for the first Rite is asked, not answered.
+- Dug entry (R3): not yet read. The unread text under the names is the opening for it.
+
+## Open checks before stamping
+- Ch.15: the Keeper says "Eight hundred and nineteen" at an empty hollow in the first wall. 819 is all nine walls (91 each). Zia to decide.
+- Ch.14: Linnea says the first notch went at a hundred; ch.13 shows it turned before Anselm reached ninety-nine.
+
