@@ -48,15 +48,15 @@ He had been reading the fifth slab with his finger moving along, and he reached 
 
 "The corner."
 
-We all crowded in. I'd seen the corner of every slab, because every slab had one: a little mark cut below the last line, on the right, like the tail of a fishing hook with a few short straight notches along it. On the first four there'd been a single notch. On this one there were two strokes and a cross, and the tail didn't hook. It looped back on itself, like the string on a parcel.
+We all crowded in. I had seen the corner of every slab, because every slab had one: a little mark cut below the last line, on the right, like the tail of a fishing hook with a few short straight notches along it. On the first four there had been a single notch. On this one there were two strokes and a cross, and the tail didn't hook. It looped back on itself, like the string on a parcel.
 
 "It's a different mark," said Linnea. "So?"
 
-"It's not a different mark. It's a carry." Fitch had gone pink. "My father cut them on the oven door. When a tally ran too long for one door, you cut a hook on the end of it, and a loop means the next bit's on a different door, and the notches say which. Strokes are ones and the cross is a five, like a gate." He touched it. "Four strokes and a cross is nine. That one's two strokes and a cross, and then it's all in a row. It's a number. It's a number, and it's where the story goes next."
+"It's not a different mark. It's a carry." Fitch had gone pink. "My father cut them on the oven door. When a tally ran too long for one door, you cut a hook on the end of it, and a loop means the next bit's on a different door, and the notches say which. Strokes are ones and the cross is a five, like a gate." He touched it. "It's a number. It's a number, and it's where the story goes next."
 
 "The next slab," said Lucan.
 
-"No. The next slab is just the next slab. This one doesn't go to the next slab. It goes somewhere else."
+"No. The next slab is only the next slab. This one doesn't go to the next slab. It goes somewhere else."
 
 I will say for Linnea that she did not wait to be told twice. She had the chalk in her hand and the ledger under her wrist before Fitch had finished his sentence. "Count it again. Slowly."
 
@@ -84,7 +84,9 @@ He brought it back as if it were hot. It began with the same small hook, and it 
 
 "Rule twelve," said Lucan to his wrist. "Listen to the baker."
 
-After that we went faster, though it didn't feel it. A trail has to be walked, and every cradle was a few paces from the last, and the pale path was no wider than a boot. We went along it in a line, Fitch with me bobbing at his shoulder like a kite, Sorrel behind us counting aloud, and Lucan trotting back and forth with slabs like a servant at a banquet. Nine slabs. Eleven. Linnea read some of them herself, by the lamp, at the cost of her sight and her temper. The oil in the glass dropped a hair at a time toward the Keeper's scratch.
+After that we went faster, though it didn't feel it. A trail has to be walked, and every cradle was a few paces from the last, and the pale path was no wider than a boot. We went along it in a line, Fitch with me bobbing at his shoulder like a kite, Sorrel behind us counting aloud, and Lucan trotting back and forth with slabs like a servant at a banquet. Nine slabs. Eleven. At the twelfth Lucan's knee gave again. Linnea said nothing at all. She dragged the Keeper's stool to the Table with her foot, and he sat, and for once he was let to read, which he did with the face of a boy at a recitation. He got one word wrong. Fitch corrected him. He took it as if it had been a medal.
+
+Linnea read a few of them herself, by the lamp, at the cost of her sight and her temper. The oil in the glass dropped a hair at a time toward the Keeper's scratch.
 
 "Fourteen," said Sorrel.
 
@@ -106,11 +108,13 @@ Nobody said anything. The lamp ticked as it cooled.
 
 "Why would she?" said Fitch.
 
-"I don't know," said Linnea. "But a Surveyor who takes a slab out of a room that killed everyone else who tried it has made up her mind about what it says."
+"I don't know," said Linnea. "But a Surveyor who takes a slab out of a room that has killed everyone else who tried it has made up her mind about what it says."
 
-I hung there with my hand closed on the cord, and I thought of my mother in the dark with her fingers on a cold slab, reading, putting it back, reading the next. I thought of her coming to the end of fourteen and finding what was written on the fifteenth. And I thought, quite clearly, in the plain way you think things when you are very tired and very afraid: she knew. She knew when she left. She knew the whole thing, and she didn't tell me, and she took the slab so that I couldn't find it.
+I hung there with my hand closed on the cord, and I thought of my mother in the dark with her fingers on a cold slab, reading, putting it back, reading the next. I thought of her coming to the end of fourteen and finding what was written on the fifteenth. And I thought, quite clearly, in the plain way you think things when you are very tired and very afraid: she knew. She knew when she left. She knew the whole of it, and she didn't tell me, and she took the slab so that I couldn't find it.
 
 It wasn't a fair thought. I had it anyway.
+
+Sorrel had stopped counting. She came and stood under me and, without a word, put her hand on the rope.
 
 Behind us, in the glass, the oil touched the scratch.
 
@@ -128,10 +132,10 @@ We were quiet. She bent her head to the horn. In the stone above us, thin and dr
 
 There was a long silence. Then, far away and tiny, from the bottom of a teapot, there came a cough.
 
-It was a long, wet, rattling cough, the kind that goes on after you think it has finished. At the end of it, humming under the breath, as a man hums when he is trying to steady himself, three notes, each a different height, which I had heard on a cellar stair and in a yard at dusk and in a kitchen in the dark.
+It was a long, wet, rattling cough, the sort that goes on after you think it has finished. At the end of it, humming under the breath, as a man hums when he is trying to steady himself, came three notes, each a different height, which I had heard on a cellar stair and in a yard at dusk and in a kitchen in the dark.
 
 *Eight. Eleven. Nineteen.*
 
-I'd have known it anywhere. I'd have known it at the bottom of the Well.
+I would have known it anywhere. I would have known it at the bottom of the Well.
 
 "Anselm," I said.

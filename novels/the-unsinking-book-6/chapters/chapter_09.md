@@ -1,6 +1,6 @@
 # Chapter 9: Flint in the Hall
 
-Ferrow read the way some men eat soup, steadily and without once looking up.
+Ferrow read the way a clerk eats soup, steadily and without once looking up.
 
 He sat at the Table on a stool that the Keeper had fetched from her room, with his tied hands in his lap and the slab before him, and he read it aloud in a low, even voice while Linnea wrote. He didn't touch the stone. Lucan stood behind him at the length of a short pole, with the green scarf wound twice round his fist, and watched Ferrow's hands as a cat watches a mousehole. Anselm sat on the nearest pale stone with his back to the wall and his eyes closed, and breathed, and every so often, quite gently, hummed. It had been a bad hour for him. The first thing he'd said on reaching the hall was "Oh, that's better," and sat down, and for the first time in months he had stopped coughing. Basalt, I understood, had missed him, as a place does that has been without a lodger.
 
@@ -24,7 +24,7 @@ It was on the ninth slab, in the middle of a line about carts, that his voice al
 
 "What do you want a pick for?" said Fitch, who was sitting under the Table with a biscuit, out of the way. "If you've got a Gift?"
 
-Nobody answered. It was the kind of question that is only silly until somebody says it aloud. I looked at Linnea, and she was already looking at me. We'd both seen it, and neither of us wanted it to be ours.
+Nobody answered. It was a question that is only silly until somebody says it aloud. I looked at Linnea, and she was already looking at me. We'd both seen it, and neither of us wanted it to be ours.
 
 "They had no Gifts," said Anselm, without opening his eyes.
 
@@ -60,13 +60,13 @@ I don't think any of us understood it. I think we only felt it, as you feel a st
 
 "Then permit me this." He went round the Table with his hands before him and bent, neatly, from the waist, until his eye was level with the rim of the plate. It was a heavy disc of dull iron as wide as a cartwheel, and I had thought, in the hours I had hung beside it, that it was only a table. It wasn't a thing you looked at. It was a thing you put your elbows on. But Ferrow ran his eye along the edge of it, slowly, as a man runs a thumb along a blade, and I saw what he was looking at. Round the whole of the rim, as evenly spaced as the teeth of a gear, ran nine deep notches.
 
-"There are nine walls," said Ferrow, "and nine rings in the door, and nine notches in this. I don't think that's a coincidence. I think it's the sort of arithmetic that men do when they mean a thing to be opened." He straightened. "Miss Drummond, I'd be much obliged if you'd tell the room whether this looks to you like a table."
+"There are nine walls," said Ferrow, "and nine rings in the door, and nine notches in this. I don't think that's a coincidence. I think it's the arithmetic that men do when they mean a thing to be opened." He straightened. "Miss Drummond, I'd be much obliged if you'd tell the room whether this looks to you like a table."
 
 Linnea didn't want to look. I saw her not want to. Then she did, and she went still.
 
 "No," she said. "It looks like a lid."
 
-"A lid," said Ferrow, "on a hall that weighs itself. And a room beneath, I should think, in which something is kept." He turned to the Keeper, and for the first time that day he didn't smile. "You knew."
+"A lid," said Ferrow, "on a hall that weighs itself. And a room beneath, I should think, in which a thing is kept." He turned to the Keeper, and for the first time that day he didn't smile. "You knew."
 
 The Keeper had come into the hall without a word. She stood between the pale stones with her hands hanging, and she looked at the plate, and at the Flint man, and at Anselm, who had opened his eyes. She looked a hundred years old.
 
