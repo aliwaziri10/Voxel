@@ -1,5 +1,31 @@
 # Book 6 handoff (2026-12-23)
 
+<!-- AUTO:CHAPTERS:START -->
+## Live chapter count (written by a script, never edit by hand)
+
+Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
+session or profile pushed. If a hand-written line in this file disagrees with
+this block about chapter counts or files, this block is right.
+
+- Chapters on main: **9** (highest: **9**), 19,186 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_09.md` (pushed 2026-12-23 15:55 IST).
+- Missing numbers below the highest: none.
+- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger files: `LEDGER.md`. New entries go in the newest part file.
+
+| Chapter | Words | Last pushed |
+|---|---|---|
+| 1 | 2,274 | 2026-12-21 10:51 IST |
+| 2 | 2,290 | 2026-12-21 10:51 IST |
+| 3 | 2,316 | 2026-12-21 10:52 IST |
+| 4 | 2,029 | 2026-12-23 10:45 IST |
+| 5 | 2,144 | 2026-12-23 10:45 IST |
+| 6 | 2,048 | 2026-12-23 10:46 IST |
+| 7 | 2,027 | 2026-12-23 15:56 IST |
+| 8 | 2,039 | 2026-12-23 15:55 IST |
+| 9 | 2,019 | 2026-12-23 15:55 IST |
+<!-- AUTO:CHAPTERS:END -->
+
 Read novels/the-unsinking-series/HANDOFF.md first, then LEDGER.md in this folder, then the last chapter.
 
 On main: chapters 1 to 9. Next: chapter 10.
