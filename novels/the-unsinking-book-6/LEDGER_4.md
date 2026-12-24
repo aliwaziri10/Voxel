@@ -2,6 +2,7 @@
 
 ## Claim
 - CLAIM 2026-12-24 (Zia chat session, Claude): WRITING ch.23 only. No other session should draft it. DONE: ch.23 written and pushed.
+- CLAIM 2026-12-24 (Zia chat session, Claude): WRITING ch.24 only. No other session should draft it.
 
 ## Ch.23, Under Her Feet (April 7, morning)
 - The party passes the Keeper's wall (a man-sized hole cut where the slot was) and hides down the irons in the dry cistern over the hall. Maud stays on the ledge and covers Anselm's cough with her own.
