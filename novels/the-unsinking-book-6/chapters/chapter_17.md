@@ -54,7 +54,7 @@ I let out a breath I'd been saving since the thump, and it blew the flame flat, 
 
 The letters were plain at the top. I'd read twenty names without any trouble, being a person who can read his letters as long as nobody has been clever with them. Below the line it was different. The hand was the same, but the words were packed close, with no gaps to rest in, and the shapes of them were old. I knew one here and there, the way you know a face in a market and can't think whose.
 
-"Ketta Ash, cooper," I said, for no reason except that my mouth wanted work. I said it again, and it was no help whatever, except that a cooper is an easy sort of person to have in the dark with you.
+"Ketta Ash, cooper," I said, for no reason except that my mouth wanted work. I said it again, and it was no help whatever, except that a cooper is an easy person to have in the dark with you.
 
 "Five. Read the new bit or come up."
 
@@ -124,6 +124,26 @@ I heard him consider it. The sill was six paces off, and six paces was six paces
 
 "Well, that's handy," said the Sergeant, and settled his boots where they were. "I'd have had to pretend I didn't want to."
 
+While they argued about it, a small face came over the rim, upside down to me, or right way up, I could no longer be sure. Sorrel had lain down on the Table on her front with her chin on her fists.
+
+"You're frightened," she said, very low.
+
+"Of the lid."
+
+"No. The lid's ordinary frightened. This is the other." She shut her eyes. "You think it's going to say she was wrong."
+
+I hung there with my mouth open. I hadn't thought it in words, and now that it was in words I couldn't get rid of it. My mother had left a boy of five to go and look for this. If the wall said nothing much, oats and names and who was owed a blanket, then she had gone for nothing, and I had been left for nothing, and every single year of it was a mistake that nobody could give back.
+
+"What if it does?" I said.
+
+Sorrel thought about it. She never hurries over the hard ones. "Then she was wrong," she said. "People are. You'd still have to know."
+
+"That isn't very comforting."
+
+"No." She put one finger on the cord on my arm, barely, and took it away. "You said you'd tell me things properly. So tell me what it says, even if it's bad. Don't say it's only oats."
+
+"I will," I said, and she nodded and wriggled backward out of sight.
+
 "Hand me your lamp arm," said Lucan to me, "while it's holding."
 
 "I've got till it gives."
@@ -139,6 +159,10 @@ I heard him consider it. The sill was six paces off, and six paces was six paces
 "Fitch is being a chair."
 
 "I can be a chair and a post," said Fitch. "Sling it round my ankle. I'm not using it."
+
+"And don't wriggle," Fitch added. "I'm ticklish from the ankle down, and if I laugh the old man laughs, and then where are we?"
+
+Lucan made the knot, tried it, and tried it again. He didn't say a word about how much rope he was trusting to a foot.
 
 So I was tied off to a baker's ankle, and left to read.
 
