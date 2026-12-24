@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `66d4919e` (2026-12-24 08:43 IST).
+Built from commit `71192d68` (2026-12-24 08:44 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `71192d68` 2026-12-24 08:44 IST: Book 6 proofread log: stamp ch.05 (READ FIXED VERIFIED)
 - `66d4919e` 2026-12-24 08:43 IST: Book 6: claim ch.04 to 08 read, stamp ch.04 (READ)
 - `ebdc2008` 2026-12-24 08:17 IST: Book 6 proofread ch.14: Ferrow's second pupil Perrin renamed Tobin (Perrin Vey is the Master of Stores in 16 earlier files); "gray" to "grey" (grey in
 - `fed39dc7` 2026-12-24 08:15 IST: Board: RELEASE stale Book 6 claims (ch.4 to 5 open, ch.10 to 12 writing claim withdrawn); CLAIM Book 6 ch.14 to 16 (read and stamp) and ch.17 to 20 (w
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `83ac6f6f` 2026-12-23 18:08 IST: Book 6 proofread ch.1: 'like a sign outside an inn' replaced by 'like a lantern on a hook' (no inns in Books 1 to 5; lantern and hook are both establi
 - `9384c897` 2026-12-23 18:05 IST: Board: RELEASE Book 5 ch.1 to 5 (own claim, 32 h, no stamp); CLAIM Book 6 ch.1 to 5 (read and stamp) and Book 6 ch.10 to 12 (writing); Zia chat sessio
 - `9361c83a` 2026-12-23 15:56 IST: Book 6 ch.7 word floor and repeat fix; Book 6 ledger and handoffs updated through ch.9 (2026-12-23)
-- `998fb713` 2026-12-23 15:55 IST: Book 6 ch.7 to 9: word floor, hedge words, banned phrases fixed; small additions (Fitch pats down Ferrow, Keeper's promised answer)
