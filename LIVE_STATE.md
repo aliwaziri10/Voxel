@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `740f0436` (2026-12-24 09:54 IST).
+Built from commit `2039a754` (2026-12-24 09:54 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `2039a754` 2026-12-24 09:54 IST: Book 6 ch.20: lengthened with new scenes; hedge words fixed
 - `740f0436` 2026-12-24 09:54 IST: Book 6 ch.19: lengthened with new scenes; hedge words fixed
 - `f7b5400d` 2026-12-24 09:53 IST: Book 6 ch.18: lengthened with new scenes; hedge words fixed
 - `651382fb` 2026-12-24 09:53 IST: Book 6 ch.17: lengthened with new scenes (Sorrel, the ankle knot)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `71192d68` 2026-12-24 08:44 IST: Book 6 proofread log: stamp ch.05 (READ FIXED VERIFIED)
 - `66d4919e` 2026-12-24 08:43 IST: Book 6: claim ch.04 to 08 read, stamp ch.04 (READ)
 - `ebdc2008` 2026-12-24 08:17 IST: Book 6 proofread ch.14: Ferrow's second pupil Perrin renamed Tobin (Perrin Vey is the Master of Stores in 16 earlier files); "gray" to "grey" (grey in
-- `fed39dc7` 2026-12-24 08:15 IST: Board: RELEASE stale Book 6 claims (ch.4 to 5 open, ch.10 to 12 writing claim withdrawn); CLAIM Book 6 ch.14 to 16 (read and stamp) and ch.17 to 20 (w
