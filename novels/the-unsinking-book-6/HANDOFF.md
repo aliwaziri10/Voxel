@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **23** (highest: **23**), 50,041 words in all.
-- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_23.md` (pushed 2026-12-24 11:27 IST).
+- Chapters on main: **24** (highest: **24**), 52,457 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_24.md` (pushed 2026-12-24 12:16 IST).
 - Missing numbers below the highest: none.
 - Ledger check: ok (the newest ledger file is not older than the newest chapter).
 - Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`. New entries go in the newest part file.
@@ -38,6 +38,7 @@ this block about chapter counts or files, this block is right.
 | 21 | 2,358 | 2026-12-24 10:52 IST |
 | 22 | 2,337 | 2026-12-24 11:20 IST |
 | 23 | 2,131 | 2026-12-24 11:27 IST |
+| 24 | 2,416 | 2026-12-24 12:16 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 ## NEXT: chapter 23 (handoff 2026-12-24, Zia chat session)
