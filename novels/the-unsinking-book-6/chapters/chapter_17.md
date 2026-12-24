@@ -202,7 +202,7 @@ The first letter stood up like a fence post. I knew it. It was on the lintel. So
 
 "Linn," I said. My voice came out odd. "Have you got a pencil?"
 
-There was a silence, and then the sound of pages. "Entered what? Nothing's to be written and carried off. I shook hands on it."
+There was a silence, and then the sound of pages. "Enter what? Nothing's to be written and carried off. I shook hands on it."
 
 "Nothing that's said on her road," said Lucan. "He's not saying it. He's reading it. It was said a long while ago."
 

@@ -10,7 +10,7 @@ It didn't break all at once. A sliver came off it and rang on the step beside my
 
 "I've got the light right. I'll never get it that way twice."
 
-The rope stopped. I hung halfway up the shaft, turning, and the next voice wasn't Linnea's. It was the Sergeant's, and it was close, and I looked up and saw his moustache.
+The rope stopped. I hung halfway up the shaft, turning, and the next voice wasn't Linnea's. It was the Sergeant's, and it was close, and I looked up and saw his mustache.
 
 He had not moved his boots. I'll say that first. He'd bent from the middle, which for a man of his shape was a considerable feat, and got both hands under the edge of the lid, one on each side of what was left of his wedge, and set his back to it.
 

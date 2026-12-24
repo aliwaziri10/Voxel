@@ -8,7 +8,7 @@ The thumb stopped. There was already a crack across the lump, and a crumb of it 
 
 "So it has. When she writes to a man twice in a week it's because the first letter is no longer true." Ferrow hadn't stirred from the floor. "I've carried a number of her second letters. I should think carefully about who is to hear it."
 
-The Sergeant looked round at the company: the baker, the two who had carried stone with him, the girl with the chalk, the old woman, the old man, and me. Then he looked up at the hole, where there was still a clean chin.
+The Sergeant looked round at the company: the baker, the boy with the bad leg, the girl with the ledger, the girl with the chalk, the Flint man, the old woman, the old man, and me. Then he looked up at the hole, where there was still a clean chin.
 
 "I can't very well go outside," he said, and opened it.
 
@@ -72,7 +72,7 @@ That was the part that got me. I'd have been less frightened if she had left it 
 
 "I mean it kindly. It means it's true."
 
-I hadn't thought of that. I'd had the words off the wall with my own lip, and believed them, but I had believed them as one believes a very old thing, which might be a mistake, or a tale the masons told to make themselves grand. Here was a living woman who knew what was on the wall before I did and was prepared to be sorry about six people and two others.
+I hadn't thought of that. I'd had the words off the wall with my own lip, and believed them, but I had believed them as one believes a very old thing, which might be a mistake, or a tale the masons told to make themselves grand. Here was a living woman who knew what was on the wall before I did and was prepared to be sorry about every one of us.
 
 "She must have read it," I said.
 
@@ -100,7 +100,7 @@ Everyone looked at him.
 
 "I'll sit next to you," said Fitch, with dignity. "If you get up to do a wicked thing you'll have to step over."
 
-The Sergeant very nearly laughed. It got as far as his moustache and died there.
+The Sergeant very nearly laughed. It got as far as his mustache and died there.
 
 He sat with the letter. The door stood open the width of a cat. All he had to do was take off his coat, ease himself through on the outgoing breath, and throw one heavy stone in from the passage. The floor would sink. The rings would rise. He had the whole of it in her own writing, so that it wouldn't be him.
 
@@ -116,7 +116,7 @@ I could see him see it. I watched his eyes go to the door, and to the rubble, an
 
 "I only mean, whoever writes the letters gets to say what happened," said Fitch. "I'd want to have been there myself."
 
-"Read below the names," he said heavily. He turned his big head toward me. "I'll tell you what. I had my back to an iron lid and the blood going in my ears. I couldn't have told you if you were reading or singing." He fixed me with a look. "I never heard him."
+"Read below the names," said the Sergeant heavily. He turned his big head toward me. "I'll tell you what. I had my back to an iron lid and the blood going in my ears. I couldn't have told you if you were reading or singing." He fixed me with a look. "I never heard him."
 
 "You asked him to go on," said Lucan. "You said you wanted it off the..."
 
@@ -196,7 +196,7 @@ I shut my mouth. It was the only thing I could think of that he might want.
 
 "I had the blood going in my ears," I said.
 
-He breathed out hard through the moustache, and left his big hand lying on the Table beside my useless one.
+He breathed out hard through the mustache, and left his big hand lying on the Table beside my useless one.
 
 "I could have held him," said Ferrow, to no one. "A year ago. He'd have stood there all night if I'd used the right voice."
 

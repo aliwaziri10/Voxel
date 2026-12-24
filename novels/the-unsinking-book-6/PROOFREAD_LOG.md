@@ -25,3 +25,13 @@ ch.04 READ (2026-12-24 IST, Zia chat session). Read in full; no change. Checked:
 ch.05 READ FIXED VERIFIED (commit 76463aaf, fix 2026-12-23, stamped 2026-12-24 IST, Zia chat session). Fixed: slab "as long as her arm" now forearm (cradles are tea-tray long); the line at the lintel made clear. Live diff checked: those two lines only.
 
 ch.06 READ FIXED VERIFIED (commit ceba4066, 2026-12-24 IST, Zia chat session). Fixed: "a pale pillar" (the hall has none) now the pale path; "eleven more slabs" now eighty-nine (ninety-one to a wall, two read). Checked and left: the oats sum, five pebble lines, three days of oil.
+
+ch.17 READ FIXED VERIFIED (2026-12-24 IST, Zia chat session, Claude Sonnet 5.6). "Entered what?" now "Enter what?".
+
+ch.18 READ FIXED VERIFIED (2026-12-24 IST, same session). "moustache" now "mustache", as in ch.15 and 16.
+
+ch.19 READ (2026-12-24 IST, same session). No change.
+
+ch.20 READ FIXED VERIFIED (2026-12-24 IST, same session). "moustache" twice; the company list now includes Lucan, Linnea and Ferrow; "six people and two others" now "every one of us"; an unclear "he said" now names the Sergeant.
+
+Limits of the ch.17 to 20 read: this session had added one scene to each chapter, so it is not a fresh read of that text. Checked against ch.16 and the Book 6 ledgers, not against Books 1 to 5 in full. Pushed together, not one stamp per push. Left for elsewhere: "gray" and "grey" are both used in other chapters of the book.
