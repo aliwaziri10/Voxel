@@ -2,7 +2,7 @@
 
 Started 2026-12-23 IST by the Zia chat session (Claude Sonnet 5.5) that claimed Book 6 ch.1 to 5 on the board (PROOFREAD_STATUS.md, commit 9384c897). Protocol and stamp format: novels/the-unsinking-series/PROOFREAD_MASTER_PLAN.md. One stamp per chapter, each in its own push, after the chapter was read in full from the live file, every change was pushed and verified, and the facts were checked.
 
-🔒 ch.04 to 08 claimed for READ by a Zia chat session, 2026-12-24 08:45 IST (these were OPEN on the board). Ch.09 to 13 are still open.
+🔒 ch.07 and 08 claimed for READ by a Zia chat session, 2026-12-24 08:45 IST (ch.04 to 06 of that claim are stamped). Ch.09 to 13 are open.
 
 ## State at the start (checked, not assumed)
 - Book 6 on main: chapters 1 to 9 (the live count is in HANDOFF.md). Chapters 1 to 3 were pushed on 2026-12-21, chapters 4 to 9 on 2026-12-23. Each was READ once by its writing session and fixed once after the audit (Book 6 LEDGER.md, Chapter log). No fresh session had read any of them and no stamp existed before this file.
@@ -23,3 +23,5 @@ ch.03 READ (2026-12-23 IST, Zia chat session). Read in full; no change. Checked:
 ch.04 READ (2026-12-24 IST, Zia chat session). Read in full; no change. Checked: ten draws, three for the door, leaves two closings; the slot, the bun, the two breathers and the end of the knock agree with ch.3 and 5.
 
 ch.05 READ FIXED VERIFIED (commit 76463aaf, fix 2026-12-23, stamped 2026-12-24 IST, Zia chat session). Fixed: slab "as long as her arm" now forearm (cradles are tea-tray long); the line at the lintel made clear. Live diff checked: those two lines only.
+
+ch.06 READ FIXED VERIFIED (commit ceba4066, 2026-12-24 IST, Zia chat session). Fixed: "a pale pillar" (the hall has none) now the pale path; "eleven more slabs" now eighty-nine (ninety-one to a wall, two read). Checked and left: the oats sum, five pebble lines, three days of oil.
