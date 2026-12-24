@@ -40,3 +40,12 @@ The Gaffer is looking up. Then: the Keeper and Ferrow need food (Hesper and the 
 - Criers and pasted notices. A scrap: Bread goes down, signed with a hook (Hesper). Cindra warns it is a trap; gives Emrys a bun for his birthday.
 - Anselm chose to come down. The Gaffer carried him part way. Arrived forty-seventh day. Sorrel saw stick rings at the post in loose dust (clue: recent). Cough stopped at the seventy-third step of the new stair.
 - Anselm opened the door a second time; he says that was the twice and cannot shut it. Ferrow (bearded) has tied himself to the Keeper with Fitch's string. Ferrow: the Speaker posted the day so that they would open the door for her. Her stick is heard above.
+
+## Ch.29, In Form (fiftieth day of autumn)
+- All enter the hall; the door stays open (Anselm cannot shut it). Hesper's loaf has come down every second night; Ferrow tied himself to the Keeper after she stopped breathing once; she has slept a whole night.
+- Form (Ferrow): roll read, each name three times, then the seal; a named person who answers must be heard before the seal. NEW.
+- Dross (Slate) reads: the keeper, Ferrow, Brannoch, then lost and believed within: Lucan, Linnea, a girl, Fitch. Fitch answers "Here!" from habit. Emrys is NOT in the roll, on purpose.
+- The Speaker sends Dross and his man to the head of the stair, sits on the sill, admits she left a name off because what is written must be acted on, asks "Has the boy eaten?". Emrys holds Cindra's bun. Anselm warned him he would want to answer.
+
+## Status of ch.26 to 29
+- WRITTEN and pushed 2026-12-24, claim closed. Self-checked by the writer (audit script, canon points, one continuity pass: fixed an invented reward, the Speaker's surname on the page, a Warden title). NOT stamped by a fresh reader.

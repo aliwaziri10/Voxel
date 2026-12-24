@@ -68,9 +68,9 @@ The Gaffer's mouth worked. "What's it to you?"
 
 It was true, and she hadn't had to act it. My left wrist had slid half out of the lacing. The chair felt it and lurched, and one man gave a little scream.
 
-The Gaffer watched me put my chin through the loop to save it. He watched for a long while. "You're the Thale boy," he said. "There's a paper says a reward."
+The Gaffer watched me put my chin through the loop to save it. He watched for a long while. "You're the Thale boy," he said. "There's a paper says you're not to be below the First, not by cage nor ramp nor any road. She'd think well of the man who fetched you to her."
 
-"Is it more than the chair?"
+"Would she think well enough to forgive him a chair?" said Linnea.
 
 He did that sum as well. I saw it come out.
 

@@ -45,29 +45,16 @@ this block about chapter counts or files, this block is right.
 | 28 | 2,143 | 2026-12-24 12:29 IST |
 <!-- AUTO:CHAPTERS:END -->
 
-## NEXT: chapter 23 (handoff 2026-12-24, Zia chat session)
+## NEXT: chapter 30 (handoff 2026-12-24, Zia chat session)
 
-Read: series HANDOFF.md, BEAT_MAP.md, LEDGER_3.md (latest sections), then chapters 21 and 22. Claim in LEDGER_3.md before drafting.
+Read: series HANDOFF.md, BEAT_MAP.md, LEDGER_5.md (ch.25 to 29), then chapters 28 and 29. Claim in LEDGER_5.md before drafting.
 
-Zia's standing order: when told to write, write. Do not change facts, canon, the beat map or earlier decisions without asking first. Tell Zia what will change before changing a file. Proofread, push and log each chapter.
+Where ch.29 ends (October, Emrys's birthday): everyone is inside the hall with the door half open. The Speaker sits on the sill alone, the Wardens sent to the head of the stair, and asks "Has the boy eaten?". Fitch answered the roll, so she must hear him before she can seal. Emrys is not written in the roll.
 
-Zia chose (2026-12-24): the party HIDES in the dry cistern and the Speaker goes by. She is heard, never met. She finds the door shut, cannot get in, goes back off the page, and returns in ch.29 to 34 to seal by law.
+Zia's standing order: when told to write, write. Do not change facts, canon, the beat map or earlier decisions without asking first. Proofread, push and log each chapter. Chapters about 2,300 words, give or take 100 to 200.
 
-Suggested for ch.23 (suggestions, not canon):
-- Anselm's cough has just come back; one cough gives them away.
-- Tobin knows the cistern way (he went up by those irons) and may look down.
-- The Sergeant could still climb out and give himself up.
-- They hear her go down toward the Keeper and Ferrow and cannot help.
+Open: what Emrys answers; what Fitch says when heard; getting the Ledger out before she closes it (beat map 29 to 34 and 35 to 40); Hesper's bread; the rest of the wall.
 
-Keep: beat map 21 to 28 is driven up (summer to autumn) and return with Anselm. Anselm goes up and comes back down (Zia). Chapters about 2,300 words, give or take 100 to 200.
+New in ch.26 to 29, for Zia to confirm or change: hoist irons above the post; the posted notice with a season's crying; the form of closing (roll read three times, an answerer must be heard); Ferrow's warning that an unnamed person can be shut in unrecorded.
 
-Not stamped by a fresh reader: ch.21 and 22 (and ch.14 to 16). The old notes below this line that say "On main: chapters 1 to 16" are out of date.
-
-
-Read novels/the-unsinking-series/HANDOFF.md first, then LEDGER.md in this folder, then the last chapter.
-
-On main: chapters 1 to 16. Next: chapter 17. Chapters 14 to 16 are not yet stamped (see LEDGER_2.md).
-
-Files: BEAT_MAP.md (plan; block 21 to 28 needs rethinking because Anselm is now down), LEDGER.md (state, canon placed, clues), PITCH.md, chapters/, drafts/ (older first drafts of 1 to 3; chapters/ is the live text).
-
-Open hooks to keep alive: the iron plate is a lid, and it rang for Emrys; Isaura took slab three-seven and the floor did not weigh her; the Keeper owes Isaura's question to whoever came with the end of the knock; Ferrow and Anselm are both in the hall; the Speaker eats buns and says the weight must be kept every morning; who ate the oats and what the Founders were digging; the sixth mark on the pebble; the ache and the lamp oil.
+Not stamped by a fresh reader: ch.14 to 16 and 21 to 29.
