@@ -37,3 +37,5 @@ ch.20 READ FIXED VERIFIED (2026-12-24 IST, same session). "moustache" twice; the
 Limits of the ch.17 to 20 read: this session had added one scene to each chapter, so it is not a fresh read of that text. Checked against ch.16 and the Book 6 ledgers, not against Books 1 to 5 in full. Pushed together, not one stamp per push. Left for elsewhere: "gray" and "grey" are both used in other chapters of the book.
 
 ch.21 READ (2026-12-24 IST, Zia chat session, Claude Sonnet 5.6, the writing session, not a fresh read). New text replacing the withdrawn ch.21. Checker: unapproved-name flags only (Tobin, Table).
+
+ch.22 READ (2026-12-24 IST, Zia chat session, Claude Sonnet 5.6, the writing session, not a fresh read). Replaces the withdrawn ch.22. Checker: unapproved-name flags only (Oh, Treads).

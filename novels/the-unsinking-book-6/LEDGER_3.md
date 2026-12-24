@@ -35,3 +35,11 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - Anselm opens the door (his "once"), holds it while they pass, and lives. Condition: if he goes up, he comes down again.
 - The door folds shut behind them. Fitch left Ferrow the flour-sack string. The Keeper told Sorrel a short thing about going up; not yet revealed.
 - Sorrel points up the stair: the stick, far above.
+
+## Ch.22, A Hundred and Thirty-Seven (April 7)
+- The climb up the tipping stair without the Keeper. Her words to Sorrel: the teacher went up singing; the stair takes the ones who look for it.
+- The Sergeant carries Anselm and sings a bedtime song about a duck that lost its hat (it was on its head).
+- Anselm's cough comes back about the seventieth tread; a dark fleck on the bandage. He counts the Sergeant up with his numbers. He wants to get back down that far.
+- Lucan's knee locks; Linnea takes him up on her shoulder, on the drop side.
+- The ache eases a little near the top. Lamp nearly out. At the head of the stair Sorrel hears the stick, still above and much nearer.
+- OPEN, Zia to decide before ch.23: how the party and the Speaker pass, given she comes down to seal in 29 to 34.
