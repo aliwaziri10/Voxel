@@ -30,3 +30,10 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - Ch.21 (April 7): no water; Fitch's Clay after a night's rest finds a wet seam; Sorrel sits the dawn with the Keeper (Sit two); the stick is heard.
 - Ch.22: preparing while she comes down; the ledger page, the letter, the one meal; she arrives and asks if the boy has eaten.
 - Ch.23: the Speaker in the hall; Emrys answers truthfully; she begins closing the archive by law.
+
+## Ch.21, Sit Two (April 7, dawn)
+- The plate gives one tick when the Keeper lays her hand on it: it knows someone is there. Sorrel sits with her; the Keeper makes room.
+- Fitch's Clay partly back after sleep (half); he finds a wet seam behind the ninth wall and opens a thread of water.
+- Anselm wakes, sees the two sitting: "About time." Ferrow sends water up to Maud on a rag.
+- The Keeper brought Isaura water every dawn for her four days; on the fourth Isaura thanked her and asked about her feet.
+- Sorrel hears the stick on the stair; the Speaker is not stopping to rest.

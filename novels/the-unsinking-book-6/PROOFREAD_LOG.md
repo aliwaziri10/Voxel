@@ -35,3 +35,5 @@ ch.19 READ (2026-12-24 IST, same session). No change.
 ch.20 READ FIXED VERIFIED (2026-12-24 IST, same session). "moustache" twice; the company list now includes Lucan, Linnea and Ferrow; "six people and two others" now "every one of us"; an unclear "he said" now names the Sergeant.
 
 Limits of the ch.17 to 20 read: this session had added one scene to each chapter, so it is not a fresh read of that text. Checked against ch.16 and the Book 6 ledgers, not against Books 1 to 5 in full. Pushed together, not one stamp per push. Left for elsewhere: "gray" and "grey" are both used in other chapters of the book.
+
+ch.21 READ (2026-12-24 IST, Zia chat session, Claude Sonnet 5.6, the writing session, not a fresh read). Checker: unapproved-name flags only (Table, Sit, Shh).
