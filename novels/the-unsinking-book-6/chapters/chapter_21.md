@@ -1,217 +1,209 @@
-# Chapter 21: Sit Two
+# Chapter 21: Eleven Breaths
 
-Sorrel woke me by pinching my ear, which was one of the few parts of me that could still be pinched.
+"Up," said Linnea. "All of us. Today."
 
-"It's dawn," she said. "She can't get up."
+She said it before I had my eyes properly open. She was sitting against the third wall with her book on her knees, and the page in front of her was ruled into two columns. One was long. The other had nothing in it but her own thumbprint.
 
-I was floating a yard above the path at the end of Fitch's rope, with my face to the roof. A thin gray light came down the crack. Under me the Keeper lay on her side with one hand stretched out toward the Table, and she was moving herself toward it along the floor by the strength of her elbow. She had got about the length of a spoon.
+"Good morning," I said.
 
-"What's she doing?"
+"Is it? There's a little gray in the crack, so I'll grant you morning." She turned the book round so that I could see it, which did no good, as I was upside down. "Left side, reasons to go. No water. No bread, unless you count what's inside Fitch. The ache, which we can't end down here. Tobin, who has had all night to reach her and tell it his own way. Her, walking."
 
-"Going to sit," said Sorrel. "It's dawn. She goes and sits."
+"And the right?"
 
-I hauled myself down the rope, hand over hand, which is slow work when the hands don't report for duty. By the time I arrived the Keeper had stopped for breath with her cheek on the stone.
+"Reasons to stay." She looked at it. "I had one. It was that the door's too narrow. But that isn't a reason to stay, it's only a thing that's wrong."
 
-"It's quiet," I told her. "You said yourself. It lies quiet."
+"There's the wall," I said.
 
-"I've said a number of things."
+Linnea did not answer at once. I knew she had been looking at the iron lid for a good part of the night, because she had that pinched look round the nose.
 
-"You can't get there."
+"Yes," she said. "There's the wall. There's the rest of it, behind the jars, and whatever goes in the gap after *come to*." She shut the book. "It'll still be there. We shan't be, if we sit here reading it with our tongues stuck to our teeth."
 
-"Forty years," said the Keeper into the floor, "I've not missed one. I sat with a fever. I sat with a broken foot. I will not miss one because a greedy young man has knocked holes in my roof."
+"She'll be on the stair."
 
-"Let me carry you."
+"High on it. It's a very long stair and her legs are old. Every hour we lie about, there's less of it between us."
 
-"With what?"
+Fitch had woken up to the word *bread*. He sat blinking, with the sock in his lap. "Are we going home?" he said.
 
-It was a fair question. I put my wrists under her shoulders and thought *light*, and she came up off the path as easily as a shawl, and I hadn't anything to hold her with. She drifted. I got an elbow round her middle. We went slowly sideways together over the second wall, both of us off the ground, while she said things about my upbringing.
+"We're going up."
 
-Sorrel caught her by the hem and towed us in.
+"That's what I said." He looked round the hall, at the roof with its black crack, the nine walls, the old man, and last of all the Keeper. His face fell. "All of us? How?"
 
-We put her down beside the Table. She reached up and laid her hand on the iron, and shut her eyes, and waited. I waited too. The lid did nothing. After a little it did a very small thing: it gave one tick, as a pan does when the stove has gone out, and the Keeper let out her breath.
+It was the question. The Sergeant could walk. Sorrel could walk. Lucan could walk on one leg and a half. Fitch could walk but couldn't fit. I couldn't walk at all, though I could be towed. And two people in the hall couldn't have got to the sill if it had been on fire.
 
-"There," she said. "Now it knows someone's here." She opened one eye. "Don't ask me how it knows. I never found out, and after what you read last night I've stopped wishing to."
+"I shall not be going," said the Keeper.
 
-Her hand began to shake almost at once. She propped it with the other one, and then the other one shook. Sorrel watched this for some time with her head on one side, and then she sat down cross-legged on the path and put her own small hand on the iron next to it.
+She hadn't opened her eyes. She lay under Ferrow's brown coat with one hand stretched out to the foot of the Table.
 
-"Take that off," said the Keeper.
+"You can't stay," said Fitch. "There's nothing to eat."
 
-"No."
+"There are biscuits in my tin, and that sniveling child on the ledge can let a wet rag down a hole as well as anybody."
 
-"You don't know what it is."
+"Is that all?" said the Sergeant.
 
-"It said two," said Sorrel. "Emrys read it. Sit two."
+"It's more than the cook got."
 
-"It didn't say a child."
+She moved her fingers on the stone. "I've had forty years of dawns, young man. This lid's had its oats from me every one of them. Now it's been up, and been turned, and shut again, and I don't know what it wants. I'm not walking off to find out from the top of a stair."
 
-"It didn't say not."
+"We could carry you," I said. "You weigh hardly anything. I could make it nothing."
 
-The Keeper turned her head, which cost her, and looked at the girl for a long time. I thought of the eager one who talked too much. I don't know whether the old woman thought of her. She moved her own hand an inch to the side, so that there was more room on the rim.
+"Could you make me wish to go?"
 
-"You'll get cold," she said.
+I couldn't. I hung there trying to think of the argument that would do it, and every one I found was an argument I wouldn't have listened to myself. *You'll die down here.* People had said that to me on the lip of the shaft. It hadn't turned me round.
 
-"I've got a scarf."
+"It was on the wall," said Sorrel. "Sit two."
 
-"You'll have to stop talking."
+"I can count."
 
-"I hardly ever start," said Sorrel, with some surprise.
+"There's one of you."
 
-So they sat. I hung above them and had the odd feeling of being in the way, as if I'd walked into the back room while my aunt was saying a thing to the neighbor that wasn't meant for me.
+The Keeper opened one eye at that, and Sorrel looked back at it without any expression at all, and it was Sorrel who turned first. She turned to Ferrow.
 
-By the time the others woke we had discovered that there was no water.
+He had been sitting a little apart in his shirt. I saw him understand where the look had landed. He glanced over his shoulder, as though there might be a better man behind him, and found the wall.
 
-Fitch discovered it, by upending the tin bottle over his mouth and receiving nothing, not even oil. Then everybody discovered that they had been thirsty for hours. We had been breathing grit since the plate first turned. My tongue felt like the heel of a sock. Lucan's lips had split, and when he tried to swear about it he split them further.
+"No," said Ferrow. "Surely not."
 
-"There's oil," said the Sergeant. "Jars of it, under there."
+"You've nowhere to be," said Sorrel.
 
-"You can't drink lamp oil."
+It was a dreadful thing to say to anyone, and she said it kindly, as one tells a person that his lace is undone. Ferrow opened his mouth. I waited for the clever answer. He had a great stock of them, and I had never seen him at a loss for more than the length of a breath. This time it was nearer ten.
 
-"I wasn't going to. I was remarking."
+"She will come down here," he said at last, to me and not to Sorrel. "I should be what she found."
 
-"There's the cistern," said Linnea, and then, before anyone could be pleased, "which is dry. That's why Maud could work in it." She had her own book open on her knee and was not writing in it. "Maud!"
+"Would you rather she found her by herself?"
 
-"Miss?" The voice came from a long way off.
+He looked at the old woman's hand on the floor. He looked at it for a long while, and then he got up, brushed the knees of his trousers to no purpose, and went and sat down beside the Table with his back very straight.
 
-"Is there water on the ledge?"
+"I am exceedingly bad at waiting on people," he informed the Keeper.
 
-"There's frost, miss. I've been licking the irons."
+"You'll improve. Give me your hand."
 
-"Can you bring any down?"
+She took it and slapped it down on the iron, and he sat there with the look of a cat that has been put in a basket.
 
-"I've got nothing to bring it in," said Maud, "and it'd be on my tongue."
+That left Anselm.
 
-Ferrow sat against the third wall in his shirt. He hadn't slept, as far as I could tell. He had folded his good trousers under him with care, and there was a tide mark of dust all round each knee. "The stair runs past a spring at the Fifth," he said. "A very pleasant one. It's a matter of four hundred steps up."
+I let myself down the rope until my chin was by his ear. His breath came short and dry. His bandaged hands lay on his chest, and the black Band hung loose on his wrist, looser than it had been.
 
-"Thank you," said Lucan. "That's a great help. Would you like to tell us about dinner?"
+"We're going up," I said. "Linnea's done a sum."
 
-"I should be delighted, when there is any."
+"Good."
 
-The floor wouldn't let the Sergeant go, or Lucan, or anyone with legs, unless the same weight stayed behind. The door was too narrow for most of us in any case. And I was the one person who could have gone without the hall noticing, and I couldn't have got a cup back down the stair without hands.
+"You're coming."
 
-Fitch had been quiet. He was kneeling by the Table with his jar in his lap, the little Clay jar that had been empty since he baked the last of the loaves. He took out the stopper. He put his nose in, and then his thumb, and a look came over him that I'd only seen at the opening of an oven.
+The fingers stopped moving. "No."
 
-"There's some back," he said.
+"You can't stay. You've had Bends from living above your Terrace, and you stopped coughing when you got down here, and I know that. You'll start again."
 
-"You slept," said the Keeper, without opening her eyes. "It comes with sleep, even down here. You'll have half what you're used to. Don't waste it."
+"So. Leave me."
 
-"Half of mine isn't much to start with."
+"I won't."
 
-"Then you'll be careful with it, for once."
+"Boy." One breath. "Who gave you." Another. "The choosing?"
 
-"Loaves," said the Sergeant, with feeling.
+He had me there for a moment. I had hated it when people arranged things for my own good. I had hated it in him.
 
-"Loaves are dry," said Linnea. "If you eat a dry loaf now you'll die of it." She was looking at Fitch, and the pencil had begun to tap against her teeth. "What did you do at the Keeper's wall, that first day? You asked what was soft behind it."
+"You did," I said. "You came down here without asking me."
 
-"I didn't ask much. It was only stone."
+He lay a long while with his eyes shut. I thought he'd gone off again, and then his chest jumped, and I understood that he was laughing and that it hurt him.
 
-"Ask here."
+"If I go up," said Anselm, "I come down again."
 
-He looked round the hall: nine walls of cut slabs, a roof with a crack in it, a floor that took offense. "Water's not soft," he said doubtfully. "Water's water. It isn't any kind of Clay."
+"You can't even stand."
 
-"Wet clay is."
+"I come. Or I don't go."
 
-Fitch stared at her with his mouth a little open. Then he got up.
+"We're all coming down again," said Linnea from behind me. She had it written already. I saw the line under the two columns, and it had been ruled twice. "It isn't finished. There's the rest of the wall."
 
-He went round the whole hall with his palm on the wall, as far round as the rope and the floor would let him, and he went as I've seen him go along his mother's shelves in the dark, feeling for the crock with the dripping in it. He stopped at two places and moved on. Behind the ninth wall he stopped a third time, and stood there, and did not move for so long that Lucan asked if he had dozed off.
+"Then yes," said Anselm. "But the door."
 
-"It's cold," said Fitch. "Back in there. It's cold and it gives."
+The door would still have passed a cat. Anselm had said that he could open it once. I had hoped, without looking at the hope very hard, that we'd find a way that didn't need him.
 
-"How far back?"
+"Fitch can't dig it out?"
 
-"An arm. Two of my arms." He leaned his forehead on the stone. "If I've got it wrong there's nothing left in the jar, and no loaves neither."
+"It's cut stone," said Fitch miserably. He had been to look. He'd put his arm through up to the shoulder and nothing else would follow. "I could leave off eating for a month."
 
-"What do you want to do?" I asked.
+"We haven't a month," said Linnea. "And there's the other thing. When weight goes out, the floor lifts and the door folds. You remember. About eleven breaths. There are seven of us going, and Fitch is three of them."
 
-It wasn't the sort of thing we usually asked him. Linnea told him, or Lucan did, or he followed me. He thought about it with his forehead still on the wall, and I saw him work out that nobody was going to take it off him.
+"So it has to open," said Lucan, "and stay open while the floor's trying to shut it."
 
-"I want a drink," said Fitch, "and I want the old stick to have one." And he put his hand flat and pushed.
+Nobody looked at Anselm. We all managed it very carefully.
 
-Clay is a slow Gift to watch. Nothing cracks and nothing flies. The stone round his palm stayed as it was, and he stood with his shoulders going down and down, and the sweat that he couldn't afford stood out on his neck. Then there came a noise from inside the wall, like a boot drawn out of a bog.
+"Carry me," said Anselm, "to the door."
 
-A worm of brown mud as thick as my thumb came out of a joint between two stones. It hung there. It fell on the floor with a slap.
+I put my wrists under his back and thought *light*. It came more easily than it had the night before. Sleep had put a little back in me, though my fingers were still no news to anyone. He rose off the path as long and thin as a ladder, and the Sergeant got his arms under him before he could drift.
 
-We all looked at it.
+"I've carried drunks," said the Sergeant. "Never one you had to hold down."
 
-"Well," said Lucan, "if that's dinner..."
+The Sergeant had listened to all this with his hand inside his shirt. "You've thought what's up there, have you?" he said. "For me, I mean."
 
-Behind the worm came a bead, and behind the bead a thread, and the thread was clear. It ran down the face of the wall as thin as a harp string and began to make a dark patch on the path.
+"You could stay," said Linnea. "Nobody would blame you."
 
-I have never seen people move so fast while being careful about their weight. Linnea got the tin bottle under it, oil and all. The Sergeant took off his hat. Lucan lay down on his front and put his mouth to the floor and didn't care who saw. Fitch slid down the wall and sat with his jar in his lap, and laughed in a feeble way, with no breath in it.
+"And sit on my backside till she comes, with him counting my sins? No." He brought the hand out empty. "I told that lad with the chisel I'd heard nothing. He told me he'd heard me hearing it. So there's a woman climbing about on those stairs who's asked me to do a thing, and I've not done it." He chewed his mustache. "I never not did one before. I don't know what comes after."
 
-"It tastes of oil," said Linnea, from the bottle.
+"Are you frightened of her?" said Sorrel.
 
-"Mine tastes of head," said the Sergeant, and drank it off, and held the hat out again.
+"I'm frightened of my pension," said the Sergeant. Then he looked at the child, who was still looking at him, and his big shoulders came down. "I'm frightened of going home and telling my lad what I do all day," he said. "Now get on with your plan."
 
-We took it in turns. It was slow. A hatful needed the time it takes to read a page aloud. The first went to the Keeper, who wouldn't take her hand off the iron, so Sorrel held the brim to her mouth with the other. The second went to Anselm. Fitch carried it himself, shuffling, and got down on his knees, and lifted the old man's head.
+We made the order of it on the floor, with grit for people. Linnea moved the pieces. Sorrel would go first, being small, to tell us what was on the stair. Then Lucan, who was slow, and needed the start. Then Linnea with the book. Then Fitch, who would fill the whole door while he did it, and couldn't be hurried. The Sergeant and Anselm came last. I was tied to Fitch's belt, and would go where the belt went.
 
-Anselm swallowed. Most of it ran into his ear. He swallowed again, and opened his eyes, and looked past Fitch at the girl with her hand on the rim.
+"And who calls the breaths?" said Lucan.
 
-"Who sits?" he said.
+"I do," said the Sergeant. "I've had practice."
 
-"The Keeper," said Fitch, "and Sorrel."
+Before we went, the Keeper beckoned to Sorrel with the hand that wasn't holding Ferrow down. I didn't hear what was said. It was short. Sorrel listened with her head on one side, nodded, and nodded again, and came back pulling up her collar, and wouldn't tell me.
 
-The old man watched them for a long time. His bandaged fingers moved four times on his chest. "About time," said Anselm, and I didn't know which of the two he meant, and he asked for more water before I could find out.
+"Is it about the water?"
 
-Ferrow had not asked for any. When the hat came to the Sergeant for the third time, he held it, looked into it, and carried it across to the third wall and put it in Ferrow's hands without a word. Ferrow looked nearly as surprised as he had the night before. He drank exactly half. Then he twisted round toward the roof.
+"It's about going up," said Sorrel. "It's mine."
 
-"Maud," he said. "Have you a rag?"
+I had Fitch tow me round by the Table. I didn't like to go without saying a thing, and I couldn't think which thing.
 
-"I've my apron, sir."
+"I'll come back and read the rest," I said.
 
-"Let it down the hole. The corner of it." He got up, stiff in the knees, and waited under the crack until a gray rag came dangling, and he dipped it in what was left in the hat and stood holding it while it soaked. He didn't say anything about it. It was a long rag, and he had to hold his arms up the whole time.
+The Keeper's eyes stayed shut. "You'll read it sitting down, then," she said, "like a person with manners, and you won't put your lip on it."
 
-"It tastes of hat," said Maud from above, a little after. Then she sniffed, and we heard the apron go over her face again.
+Ferrow did not look round as we passed. He had his palm on the iron and his face to the empty cradle in the third wall. It was Fitch who stopped. He stood over him, breathing, and then he unwound the flour sack string from his wrist, the one that had held Ferrow's hands to his belt, and laid it on the man's knee.
 
-I let myself down to the path beside Sorrel. Her hand on the iron had turned a mottled color with the cold.
+"In case you want to tie yourself to her," said Fitch. "If you nod off."
 
-"Can you hear anything through it?"
+Ferrow regarded the string. "You're very good," he said. He sounded as if it gave him a pain.
 
-"No." She considered. "It's like a person holding their breath."
+The Sergeant set Anselm's two hands against the jamb, one on either side. I hung by the old man's shoulder. The stone was smooth and dark, and the nine rings lay round the sill at our feet as innocent as the rims of saucers.
 
-"Do you want me to take a turn?"
+Anselm didn't move for so long that the Sergeant shifted his grip. Then the Band on his wrist jerked. A sound came out of him, very low, four notes falling, and on the last note the left side of the door began to run. It didn't break. It sagged like the side of a candle and drew back into itself, a finger, a hand, an arm, and stopped where a baker might just get through if he thought thin.
 
-"You'd float off."
+"Go," said the Sergeant. "One."
 
-"I'd hook my knees round the Keeper."
+Sorrel was gone like a fish. Lucan swung through after her on his good leg, swearing on the bad one. The floor felt him leave. All nine rings twitched.
 
-"You will not," said the Keeper.
+"Three."
 
-I stayed where I was. The thread ran down the wall, and I watched it, and a thought that had been waiting for me to be less thirsty came forward.
+Linnea went, hugging the book. The rings lifted their edges. The path tipped under us, only a little, and the door gave a groan and tried to come together, and the running stone stood where it was. Anselm's arms shook from the shoulder.
 
-"My mother was four days in here," I said. "What did she drink?"
+"Five. In you go, baker."
 
-The Keeper was quiet so long that I thought she'd gone to sleep at her post.
+Fitch got his head through, and an arm, and one side of his chest, and there he stuck.
 
-"What I brought her," she said. "A can, every dawn, after I'd sat."
+"I'm thinking thin," said Fitch. "It isn't working."
 
-"Did she talk to you?"
+"Seven!"
 
-"She said put it there. She had her hands on a slab and she didn't turn her head. Three days of that." The old mouth moved. "On the fourth she thanked me. She asked had I climbed all that way with it, on those feet."
+I couldn't push him. I'd nothing to push with and nothing to push against. I did the other thing. I put my chin on his back and thought *light*, all of him, coat and sock and supper, and he came up off the sill, and a thing with no weight that is jammed in a door can be pulled by a girl and a boy with one knee. They pulled. There was a ripping noise. He went through like a cork, and the rope went after him, and I went after the rope.
 
-I looked at her feet, long and narrow, with the heels worn hard as horn. It was a very small thing to be told. I had no slab of hers, and no letter, and hardly a face, and now I had that she could forget to say thank you for three days together, and then notice a person's feet. I put it away carefully. I didn't tell the Keeper it was the best thing I'd been given since the cord, because she'd only have asked me to stop dripping on her path.
+"Nine," said the Sergeant behind me.
 
-It was very nearly peaceful. Fitch was asleep sitting up. Linnea was drying the pages of her book one at a time against her coat. The thread of water ran into the hat with a small round sound, and Lucan lay with his bad leg propped on a slab, telling the Sergeant that the Winding House had never in its history served a drink as good. The Sergeant said it had never served a worse.
+I twisted round at the end of my tether. He had Anselm over his shoulder, but the old man's hands were still flat on the jamb, trailing back, and he would not take them off until the Sergeant was through. The stone was creeping in on both sides. I saw it catch the back of the Sergeant's coat.
 
-Sorrel stiffened.
+"Ten. Let go of it, you stubborn article!"
 
-"Shh," she said.
+Anselm let go. The Sergeant came out on his knees in the passage with the old man on top of him, and the door folded shut behind them with a small, neat clap, and took a piece of the coat.
 
-She hadn't taken her hand off the iron. Her other one came up, with the fingers spread. We stopped, all of us, one after another, until there was only the water.
+We lay in a heap in the dark. I listened for Anselm and couldn't hear him over Fitch.
 
-"What is it?" I whispered. "The lid?"
+"Is he breathing? Sorrel, is he?"
 
-"Upstairs." She shut her eyes tight. "Far. It's wood on stone."
+"Yes," said Sorrel. "Be quiet."
 
-Ferrow had gone rigid under the hole, with the wet rag still in his hand. I watched him listen, and I watched him stop needing to.
+"I am being quiet, I'm only asking if..."
 
-"Knock," said Sorrel, very low, and tapped her finger on the rim. "Then two feet. Then knock."
+"Be *quiet*."
 
-"How many people?"
-
-"I can't tell. Boots. But the knock's in front." She opened her eyes and looked at me. "Em, it doesn't stop to rest."
-
-"She always stops to rest," said Ferrow. "She can't manage a flight of stairs without it."
-
-The knock came again. This time I heard it myself, small and clean, dropping down the long shaft through the crack in the roof, and after it the scrape of feet, and then the knock.
-
-"She isn't stopping now," said Sorrel.
+We were quiet. Behind the stone there was nothing to be heard at all, neither the Keeper nor the man who was bad at waiting. Sorrel had her face turned up the stair. Far above us, so far that I might have taken it for my own blood if she hadn't been looking straight at it, wood struck once on a step. After a long moment it struck again.

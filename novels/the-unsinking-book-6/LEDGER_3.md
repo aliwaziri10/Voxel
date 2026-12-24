@@ -24,33 +24,14 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - Ch.19: the Sergeant binds Lucan's knee with his neckcloth; his boy once hid a hurt ankle for two days.
 - Ch.20: Emrys apologises for the letter; the Sergeant refuses to let him take the blame.
 
-## Claim and plan, ch.21 to 23
-- CLAIM 2026-12-24 10:12 IST (Zia chat session, Claude Sonnet 5.6; Zia's order: write one, push, then two, then three, each proofread and claimed). Writing and read of ch.21, 22, 23. No other session should draft these.
-- Beat map block 21 to 28 replanned (reversible by Zia): Anselm is already down, so the party is not driven up. 21 to 23 are the wait and the Speaker's arrival.
-- Ch.21 (April 7): no water; Fitch's Clay after a night's rest finds a wet seam; Sorrel sits the dawn with the Keeper (Sit two); the stick is heard.
-- Ch.22: preparing while she comes down; the ledger page, the letter, the one meal; she arrives and asks if the boy has eaten.
-- Ch.23: the Speaker in the hall; Emrys answers truthfully; she begins closing the archive by law.
+## Plan kept (Zia, 2026-12-24)
+- Follow BEAT_MAP.md. 21 to 28: driven up (summer to autumn), return with Anselm. 29 to 34: Harrowgate comes down and seals by law. Do not move her arrival.
+- Zia's standing order: when given permission to write, write; do not change facts, canon or the plan without asking.
+- Zia settled: Anselm goes up with the party and comes back down with them.
+- The earlier ch.21 to 23 (commits 14e36c2f, 5c0ff11f, 8ec308d2) broke the plan and were withdrawn.
 
-## Ch.21, Sit Two (April 7, dawn)
-- The plate gives one tick when the Keeper lays her hand on it: it knows someone is there. Sorrel sits with her; the Keeper makes room.
-- Fitch's Clay partly back after sleep (half); he finds a wet seam behind the ninth wall and opens a thread of water.
-- Anselm wakes, sees the two sitting: "About time." Ferrow sends water up to Maud on a rag.
-- The Keeper brought Isaura water every dawn for her four days; on the fourth Isaura thanked her and asked about her feet.
-- Sorrel hears the stick on the stair; the Speaker is not stopping to rest.
-
-## Ch.22, One Page (April 7)
-- The Sergeant asks Linnea to tear out the page; Emrys again says keep it.
-- Maud stays on the ledge: two Wardens, Tobin, and Perrin carrying the Speaker's ledger.
-- Ferrow faces her in shirt sleeves. Lucan's rule sixteen: don't be the first to talk (at about ten he told her about a broken glass and a maid was sent away).
-- NEW, reversible by Zia: the Speaker once came as far as the Keeper's slot, alone, and asked if she had had the lid up; the Keeper shut the slot.
-- Anselm: keep the anger in your pocket; she does not know what to do with soup.
-- The Speaker enters on split shoes, passes out stick, ledger, cloak and shoes to keep the weight, and asks: Has the boy eaten?
-
-## Ch.23, Soup (April 7)
-- Food in: one real loaf, a flat cheese, a can; roof rubble goes out to match. Emrys eats Fitch's hat soup first.
-- The Speaker's count: eighteen hundred and ninety-four steps from the Fourth gate. She breaks the loaf for everyone, Maud included, and leaves Ferrow's piece halfway.
-- The Sergeant admits he heard. She keeps the letter; she came "to see whether I could".
-- She wants Maud's Band, then lets it drop.
-- She has had the line from the sealed record. Her argument: what was dug can be dug further.
-- SEAL: notice from that hour until the dawn after next (dawn of April 9). Nothing cut, written or copied within may pass the door. People may leave before the seal if they leave what they wrote. Her seal does not stop what is carried in a head. She will sit in the doorway.
-- Next (ch.24): the two dawns; what can leave in a head; the Keeper's draws; Anselm's once.
+## Ch.21, Eleven Breaths (April 7)
+- Seven leave: Sorrel, Lucan, Linnea, Fitch, the Sergeant, Anselm, Emrys. The Keeper stays; Ferrow stays with her, a hand on the iron.
+- Anselm opens the door (his "once"), holds it while they pass, and lives. Condition: if he goes up, he comes down again.
+- The door folds shut behind them. Fitch left Ferrow the flour-sack string. The Keeper told Sorrel a short thing about going up; not yet revealed.
+- Sorrel points up the stair: the stick, far above.
