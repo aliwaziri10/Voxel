@@ -37,3 +37,11 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - Anselm wakes, sees the two sitting: "About time." Ferrow sends water up to Maud on a rag.
 - The Keeper brought Isaura water every dawn for her four days; on the fourth Isaura thanked her and asked about her feet.
 - Sorrel hears the stick on the stair; the Speaker is not stopping to rest.
+
+## Ch.22, One Page (April 7)
+- The Sergeant asks Linnea to tear out the page; Emrys again says keep it.
+- Maud stays on the ledge: two Wardens, Tobin, and Perrin carrying the Speaker's ledger.
+- Ferrow faces her in shirt sleeves. Lucan's rule sixteen: don't be the first to talk (at about ten he told her about a broken glass and a maid was sent away).
+- NEW, reversible by Zia: the Speaker once came as far as the Keeper's slot, alone, and asked if she had had the lid up; the Keeper shut the slot.
+- Anselm: keep the anger in your pocket; she does not know what to do with soup.
+- The Speaker enters on split shoes, passes out stick, ledger, cloak and shoes to keep the weight, and asks: Has the boy eaten?
