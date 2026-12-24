@@ -45,3 +45,12 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - NEW, reversible by Zia: the Speaker once came as far as the Keeper's slot, alone, and asked if she had had the lid up; the Keeper shut the slot.
 - Anselm: keep the anger in your pocket; she does not know what to do with soup.
 - The Speaker enters on split shoes, passes out stick, ledger, cloak and shoes to keep the weight, and asks: Has the boy eaten?
+
+## Ch.23, Soup (April 7)
+- Food in: one real loaf, a flat cheese, a can; roof rubble goes out to match. Emrys eats Fitch's hat soup first.
+- The Speaker's count: eighteen hundred and ninety-four steps from the Fourth gate. She breaks the loaf for everyone, Maud included, and leaves Ferrow's piece halfway.
+- The Sergeant admits he heard. She keeps the letter; she came "to see whether I could".
+- She wants Maud's Band, then lets it drop.
+- She has had the line from the sealed record. Her argument: what was dug can be dug further.
+- SEAL: notice from that hour until the dawn after next (dawn of April 9). Nothing cut, written or copied within may pass the door. People may leave before the seal if they leave what they wrote. Her seal does not stop what is carried in a head. She will sit in the doorway.
+- Next (ch.24): the two dawns; what can leave in a head; the Keeper's draws; Anselm's once.
