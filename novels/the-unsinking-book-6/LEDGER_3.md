@@ -23,3 +23,10 @@ Chapters are about 2,300 words, give or take 100 to 200. This is above the check
 - Ch.18: Sorrel holds Emrys to his promise; he tells her it is bad and that his mother was not wrong.
 - Ch.19: the Sergeant binds Lucan's knee with his neckcloth; his boy once hid a hurt ankle for two days.
 - Ch.20: Emrys apologises for the letter; the Sergeant refuses to let him take the blame.
+
+## Claim and plan, ch.21 to 23
+- CLAIM 2026-12-24 10:12 IST (Zia chat session, Claude Sonnet 5.6; Zia's order: write one, push, then two, then three, each proofread and claimed). Writing and read of ch.21, 22, 23. No other session should draft these.
+- Beat map block 21 to 28 replanned (reversible by Zia): Anselm is already down, so the party is not driven up. 21 to 23 are the wait and the Speaker's arrival.
+- Ch.21 (April 7): no water; Fitch's Clay after a night's rest finds a wet seam; Sorrel sits the dawn with the Keeper (Sit two); the stick is heard.
+- Ch.22: preparing while she comes down; the ledger page, the letter, the one meal; she arrives and asks if the boy has eaten.
+- Ch.23: the Speaker in the hall; Emrys answers truthfully; she begins closing the archive by law.
