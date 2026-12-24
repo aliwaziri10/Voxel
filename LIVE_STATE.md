@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `fed39dc7` (2026-12-24 08:15 IST).
+Built from commit `ebdc2008` (2026-12-24 08:17 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 16 | 16 | 2026-12-23 23:21 IST | 2026-12-23 23:21 IST | ok |
+| `novels/the-unsinking-book-6` | 16 | 16 | 2026-12-24 08:17 IST | 2026-12-23 23:21 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 08:15 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ebdc2008` 2026-12-24 08:17 IST: Book 6 proofread ch.14: Ferrow's second pupil Perrin renamed Tobin (Perrin Vey is the Master of Stores in 16 earlier files); "gray" to "grey" (grey in
 - `fed39dc7` 2026-12-24 08:15 IST: Board: RELEASE stale Book 6 claims (ch.4 to 5 open, ch.10 to 12 writing claim withdrawn); CLAIM Book 6 ch.14 to 16 (read and stamp) and ch.17 to 20 (w
 - `974de1ec` 2026-12-23 23:21 IST: Book 6 ch.14 and 15: first-notch timing and first-wall slab count fixed (Zia); ch.14 to 16 line endings to LF
 - `341f50fe` 2026-12-23 23:02 IST: Book 6 ch.14 to 16 (Eight to Go, One In, The Ninth Notch), ledger and handoff
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9361c83a` 2026-12-23 15:56 IST: Book 6 ch.7 word floor and repeat fix; Book 6 ledger and handoffs updated through ch.9 (2026-12-23)
 - `998fb713` 2026-12-23 15:55 IST: Book 6 ch.7 to 9: word floor, hedge words, banned phrases fixed; small additions (Fitch pats down Ferrow, Keeper's promised answer)
 - `7adfbf9a` 2026-12-23 15:53 IST: Book 6 chapters 7 to 9 (The Hook Marks, Terms, Flint in the Hall), drafted for Zia 2026-12-23
-- `8bd02792` 2026-12-23 10:46 IST: Book 6 ch.6 word floor fix; Book 6 ledger, Book 6 handoff, series handoff updated (2026-12-23)
