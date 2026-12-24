@@ -21,3 +21,5 @@ ch.02 READ (2026-12-23 IST, Zia chat session). Read in full; no change. Checked:
 ch.03 READ (2026-12-23 IST, Zia chat session). Read in full; no change. Checked: five people aching; the knock heard first without its end; a hundred and thirty-seven steps; sixteen draws, a wall three.
 
 ch.04 READ (2026-12-24 IST, Zia chat session). Read in full; no change. Checked: ten draws, three for the door, leaves two closings; the slot, the bun, the two breathers and the end of the knock agree with ch.3 and 5.
+
+ch.05 READ FIXED VERIFIED (commit 76463aaf, fix 2026-12-23, stamped 2026-12-24 IST, Zia chat session). Fixed: slab "as long as her arm" now forearm (cradles are tea-tray long); the line at the lintel made clear. Live diff checked: those two lines only.
