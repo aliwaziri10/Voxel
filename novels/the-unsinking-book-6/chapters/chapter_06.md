@@ -50,7 +50,7 @@ Linnea looked at him for a long moment. Then she moved a slab six inches across 
 
 "Entered," said Lucan, and for once she didn't hit him.
 
-Sorrel was the one who found me. I had drifted to the end of my rope, as I do when I stop paying attention, and Fitch was bent over the first wall with his nose an inch from a slab, so I hung unnoticed by a pale pillar in the tail of the lamplight. She came and stood under me with her arms crossed against the cold.
+Sorrel was the one who found me. I had drifted to the end of my rope, as I do when I stop paying attention, and Fitch was bent over the first wall with his nose an inch from a slab, so I hung unnoticed over the pale path, in the tail of the lamplight. She came and stood under me with her arms crossed against the cold.
 
 "You've got the pebble out," she said.
 
@@ -132,7 +132,7 @@ Lucan fetched the next slab from its cradle, carrying it toward the dark, with t
 
 "It's the first season," said Lucan. "That might be the biggest."
 
-"There are eleven more slabs in this wall of tallies," said Fitch. "Cheerful ones. They all say oats."
+"There are eighty-nine more slabs in this wall," said Fitch. "Cheerful ones. I expect they all say oats."
 
 I had been taught the story before I could read, as everyone on the Rim is. Twenty Founders came to the Well and made the Terraces, and the rest is history. Nobody ever said where the oats came from. Nobody ever said who carried them.
 
