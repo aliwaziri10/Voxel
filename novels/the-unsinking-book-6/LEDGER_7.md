@@ -17,3 +17,6 @@ Drafts only. Not READ by a fresh reader, not SCANNED, not FACTS-checked. Do not 
 
 ## ch.32 expanded (2026-12-24)
 `drafts/chapter_32_DRAFT_v2.md`, 2,789 words; original draft kept. Added: Fitch's knock drill (sets up ch.33), Linnea's hands, Lucan on his father, the hat and bread. Ch.31 to 34 contradictions above still open.
+
+## CLAIM (2026-12-24 20:19 IST, Zia chat session, Claude Sonnet 5.6)
+Zia's order: proofread the drafts, push, claim, stamp. Claimed: `drafts/chapter_31_DRAFT.md` to `chapter_34_DRAFT.md`, read in order. Not `chapter_32_DRAFT_v2.md`.
