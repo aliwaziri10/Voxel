@@ -6,12 +6,20 @@
 ## Length rule (Zia, 2026-12-24)
 Chapters are about 2,300 words, give or take 100 to 200. This is above the checker's 2,000 floor.
 
-## Status (rewritten longer and pushed, NOT stamped)
-- Words: ch.17 2,303; ch.18 2,259; ch.19 2,256; ch.20 2,240. Checker: no hedge words or banned phrases.
+## Status (lengthened a second time, NOT stamped)
+- Words below the title line (wc): ch.17 2,468; ch.18 2,434; ch.19 2,405; ch.20 2,434.
+- Checker: only unapproved-name flags. No dashes.
 - Not yet proofread by a fresh read.
+- 2026-12-24, later Zia chat session: the earlier drafts were under 2,300; Zia asked for them to reach it. One new exchange added to each.
 
 ## Chapter facts
 - Ch.17: the Sergeant's wedge (keened by Maud) holds the lid; Anselm asleep, alive; Sorrel asks Emrys to tell her what the wall says; Emrys reads "We dug."
 - Ch.18: R3 placed. "We dug the Well"; hired for seven seasons; "what we have opened must be held"; "the weight must be kept"; "Sit two, that one may sleep." One gap after "We had come to" (oil stain); more text behind the jars, unread. Lid shut and lies quiet. Tobin has arrived and heard the reading.
 - Ch.19: Tobin drops roof stone; Lucan's knee gives; the Keeper had one teacher for three shared years and later turned a Basalt girl away; Linnea keeps the page; Maud blunts Tobin's chisel; Tobin hands down the Speaker's letter.
 - Ch.20: the letter: if the boy read below the names, bring up no one. The Sergeant will say he heard nothing. Anselm can open the door once. Tobin heard and goes to tell her. The Speaker is walking down from the Fourth.
+
+## Added in the second lengthening
+- Ch.17: Linnea says she did not make Lucan pull because she wants the wall read too; it goes in the ledger with both their names.
+- Ch.18: Sorrel holds Emrys to his promise; he tells her it is bad and that his mother was not wrong.
+- Ch.19: the Sergeant binds Lucan's knee with his neckcloth; his boy once hid a hurt ankle for two days.
+- Ch.20: Emrys apologises for the letter; the Sergeant refuses to let him take the blame.

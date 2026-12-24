@@ -144,6 +144,24 @@ Sorrel thought about it. She never hurries over the hard ones. "Then she was wro
 
 "I will," I said, and she nodded and wriggled backward out of sight.
 
+Linnea's face took its place. She did not lie down. She knelt very upright at the edge, with the ledger shut on her knees and her thumb in it.
+
+"If it comes down on you," she said, "I shall have to write how."
+
+"Write that I was stubborn."
+
+"I'll write that I gave you ten and let you have the rest."
+
+"That's not what happened. You told me to come up."
+
+"I told you. I didn't make Lucan pull." She looked along the rope. "I could have. He'd have done it if I'd said it in my other voice, and I didn't say it in my other voice, because I want to know what's on that wall nearly as badly as you do." Her mouth went small. "That's a disgusting thing to find out about oneself."
+
+"You could say it now."
+
+She thought about it. I watched her try the voice on, and I think she had it ready.
+
+"No," said Linnea. "But it goes in with both our names on it."
+
 "Hand me your lamp arm," said Lucan to me, "while it's holding."
 
 "I've got till it gives."

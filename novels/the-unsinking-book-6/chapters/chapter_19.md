@@ -168,6 +168,20 @@ She thought about that. I think if he'd said the other thing she would have give
 
 "I'm not putting cows on my wrist."
 
+The Sergeant let himself down beside him, unwound the cloth from his own neck, and began binding the knee without asking whose it was. Lucan watched the big skinned fingers go round.
+
+"Mine did his ankle on the Rim steps," said the Sergeant. He didn't look up. "Walked on it two days. Never said a word to me. His mother got it out of him."
+
+"Why didn't he tell you?"
+
+"I've been asking myself that." He pulled the cloth tight, and Lucan hissed. "I expect I'd told him once too often what a man can carry."
+
+Lucan had nothing ready for this. He picked at the grit beside him. "Perhaps he wanted you to think he was all right," he said at last. "They do. One does."
+
+The Sergeant's hands stopped. He looked at Lucan for longer than a knot needs.
+
+"Well, it's a daft thing to want," he said gruffly, and tied it off.
+
 We lay about among the grit. Fitch found the last of Hesper's bread in his shirt, where it had been sharing with his armpit, and offered it round, and had no takers, and ate it sorrowfully alone. The Keeper counted the pieces of her roof. I let myself hang, and shut my eyes, and saw the two hollows in the seat, and the black stain, and the line that stopped in the middle.
 
 *We had come to.* Come to what? They'd meant to stop. You don't say you would have stopped unless you didn't.

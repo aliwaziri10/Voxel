@@ -104,6 +104,30 @@ The floor did nothing whatever. It sat there under us, level and dull. There was
 
 "It lies quiet," said the Keeper. She had shut her eyes. Water ran out of the corner of one of them and into her ear, and she let it.
 
+Sorrel had not let go of the rope, though there was nothing left on the end of it that needed hauling. She waited until I had rolled on to my back.
+
+"You said," she told me.
+
+"You heard it. I read it out."
+
+"I heard the words. You said you'd tell me."
+
+I lay looking up at the hole in the dark where the roof was. The Keeper's eyes were shut, and Linnea's pencil was busy. I could have told Sorrel it was a very old wall and we'd know more later, and she'd have heard me doing it.
+
+"It's bad," I said. "They made the Well, and they couldn't unmake it, and somebody has to sit down there or else... I don't know what else. It didn't say."
+
+"Was she wrong? Your mother?"
+
+"No." My voice did not do what I wanted with that one. "There was a thing to find."
+
+Sorrel considered me for a long while.
+
+"You're glad," she said. "And you're more frightened than before."
+
+"Yes."
+
+"All right," said Sorrel, and began to coil the rope.
+
 The Sergeant sat down on the sill. His arms hung. "Three hundred breaths, I said."
 
 "It was about sixty," said Linnea.

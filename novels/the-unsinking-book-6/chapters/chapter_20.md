@@ -176,6 +176,28 @@ The light went. We heard the roll of tools snap shut, and boots on iron rungs, g
 
 Nobody spoke for a while. The boots rang on the irons, smaller and smaller.
 
+I hitched myself along the Table on my elbows until I was near enough to speak to the Sergeant without the others having to take part.
+
+"I'm sorry," I said. "If I'd come up when the wedge ticked, you'd have had nothing but names to hear."
+
+"If you'd come up." He did not turn his head. "Who had his back under it?"
+
+"You did."
+
+"And who said get on with your reading?"
+
+"You did. But I wanted to stay."
+
+"Course you wanted to. You're a nosy article." He pressed his palm over the place where the paper was. "I wanted it as well. Twenty-eight years I've been told things by men with clean cuffs, and I thought, for once I'll have it from the bottom. I had it. Don't you go taking it off me and calling it your fault."
+
+I shut my mouth. It was the only thing I could think of that he might want.
+
+"If my lad asks," he said, much lower, "you never heard me say that."
+
+"I had the blood going in my ears," I said.
+
+He breathed out hard through the moustache, and left his big hand lying on the Table beside my useless one.
+
 "I could have held him," said Ferrow, to no one. "A year ago. He'd have stood there all night if I'd used the right voice."
 
 "Why didn't you use it?" said Sorrel.
