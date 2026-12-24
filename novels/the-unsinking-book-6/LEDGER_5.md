@@ -15,3 +15,14 @@ Who the eighth is (Maud, Ferrow and the Keeper are candidates to check against w
 
 ## Claim for ch.26 to 29
 - CLAIM 2026-12-24 (Zia chat session, Claude Sonnet 5.6): WRITING ch.26, 27, 28 and 29. No other session should draft them.
+
+## Ch.26, Eight (April 7)
+- The eight are the chair bearers (ch.10: eight bearers in turns). Fitch works it out. The chair came on behind the Speaker and she sent it down to look and to wait.
+- A cloud rises up the shaft (Sorrel, open air; wind blows up). Old hoist irons and sockets stick out of the rock above the post: the Founders hauled the stone up. NEW.
+- The party hides on the iron over the post. Emrys steers in the cloud by the hang of Isaura's cord. Anselm places his coughs inside the bearers' song.
+- Overheard: nothing goes down to those behind the door until the roll is read; bearers stay three nights (Deep Ache). Leader is called Gaffer (a title).
+- Fitch's sock biscuit is lost: it fell into the chair. A drop of Anselm's blood hits the Gaffer, who looks up.
+
+## Open for ch.27
+The Gaffer is looking up. Then: the Keeper and Ferrow need food (Hesper and the cistern crack is one route, not yet decided), the party's ache ends after a night on the Fifth, the climb. Beat map: 26 to 28 driven up and return with Anselm; 29 on, the Speaker seals by law. NOT stamped by a fresh reader.
+- RELEASED 2026-12-24: claim on ch.27 to 29. Not written. Only ch.26 was written and pushed.
