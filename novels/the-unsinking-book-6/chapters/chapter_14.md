@@ -46,9 +46,9 @@ I looked up. The crack was still there, narrowed to a black hair by the last of 
 
 Ferrow was quiet for a moment. "Which?"
 
-"Perrin."
+"Tobin."
 
-I saw Ferrow's shoulders move. "Perrin won't cry about it," he said to us, without turning round. "I trained him second. I've always regretted how well it took."
+I saw Ferrow's shoulders move. "Tobin won't cry about it," he said to us, without turning round. "I trained him second. I've always regretted how well it took."
 
 "Couldn't she open it for us?" said Lucan, low. "Now, while he's eating? Drop a rope down the thing and have us all up."
 
@@ -74,7 +74,7 @@ I felt him fumble at his middle.
 
 "You can't see to find anything."
 
-"I can find a door. I'm not daft. Hold on to the Table."
+"I can find a door. I'm not a fool. Hold on to the Table."
 
 I grabbed for the Table. It wasn't where I thought. My hand passed through the place where it should have been, and my boot touched Lucan, who yelled, and I kicked off him without meaning to, and went up.
 
@@ -114,7 +114,7 @@ Hesper's bread. She'd run the whole ledge with it, and left it for when we were 
 
 "He taught me," said Maud. She didn't say who, and she didn't need to. "He used to make me do a blade over again if it was only nearly. He was horrible about it." She wiped her nose on her wrist. "He never once said I couldn't."
 
-Fitch got the lamp lit with Maud's oil, talking the whole time. The first thing it showed him was me, on the ceiling, and the second was his own empty belt. He looked from one to the other. Without a word he climbed up on the third wall, which he was not supposed to tread on, caught me by the ankle, hauled me down and tied me on again.
+Fitch got the lamp lit with Maud's oil, talking the whole time. The first thing it showed him was me, on the ceiling, and the second was his own empty belt. He looked from one to the other. Without a word he climbed up on the third wall, which he wasn't supposed to tread on, caught me by the ankle, hauled me down and tied me on again.
 
 "Lamp's lit," he said.
 
@@ -132,7 +132,7 @@ Ferrow regarded it. I think he'd have found a chisel in the face easier. "I'm no
 
 "You're a liar, and it's stale."
 
-"On those terms," said Ferrow, and took it. He didn't eat it where we could see. He carried it back under the hole and stood there holding it, a man in a good brown coat gone gray with grit, looking up at where his pupil had been.
+"On those terms," said Ferrow, and took it. He didn't eat it where we could see. He carried it back under the hole and stood there holding it, a man in a good brown coat gone grey with grit, looking up at where his pupil had been.
 
 Sorrel chewed hers lying down. "He's sorry," she said to me, when I drifted by.
 
@@ -152,11 +152,11 @@ We watched it. It didn't jerk.
 
 "As long as he's got a hand."
 
-The Keeper gazed up into the dark for a while. "It never crossed my mind," she said, "that there'd be more than one of you in the room." I don't think she meant it to be heard. She had sat by that iron alone every dawn for forty years, and before that her teacher had, and I suppose that when either of them thought about the day it sounded, they'd only ever seen one woman there. So we took it by turns, Linnea for a hundred and then Fitch, who sang it flat and cheerful as though he were measuring out a bag of meal, and then Lucan, who said he didn't sing and then turned out to have a perfectly good voice, which he clearly hadn't wanted known. Ferrow was not asked. He stood under the hole with his back to us.
+The Keeper gazed up into the dark for a while. "It never crossed my mind," she said, "that there'd be more than one of you in the room." I don't think she meant it to be heard. She had sat by that iron alone every dawn for forty years, and before that her teacher had, and I suppose that when either of them thought about the day it sounded, they'd only ever seen one woman there. So we took it by turns, Linnea for a hundred and then Fitch, who sang it flat and cheerful as though he were measuring out a bag of meal, and then Lucan, who said he didn't sing and then turned out to have a perfectly good voice, which he clearly hadn't wanted known. Ferrow wasn't asked. He stood under the hole with his back to us.
 
 The fifth notch went. The sixth.
 
-Anselm's right hand lay on the iron with the black Band against it. The skin had gone gray to the wrist. I put my cheek close to his, to hear whether he was still making the notes himself, and he was, barely, a breath behind Lucan. His eyes slid round and found me. Between one number and the next there is a space about as long as a blink. He used it.
+Anselm's right hand lay on the iron with the black Band against it. The skin had gone grey to the wrist. I put my cheek close to his, to hear whether he was still making the notes himself, and he was, barely, a breath behind Lucan. His eyes slid round and found me. Between one number and the next there is a space about as long as a blink. He used it.
 
 "Legs," said Anselm.
 
