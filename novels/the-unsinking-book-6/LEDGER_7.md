@@ -14,3 +14,6 @@ Saved verbatim, unedited, at `drafts/chapter_31_DRAFT.md` to `drafts/chapter_34_
 
 ## Status
 Drafts only. Not READ by a fresh reader, not SCANNED, not FACTS-checked. Do not copy them into `chapters/` until Zia decides whether to rewrite them to follow ch.30 or replace them.
+
+## ch.32 expanded (2026-12-24)
+`drafts/chapter_32_DRAFT_v2.md`, 2,789 words; original draft kept. Added: Fitch's knock drill (sets up ch.33), Linnea's hands, Lucan on his father, the hat and bread. Ch.31 to 34 contradictions above still open.
