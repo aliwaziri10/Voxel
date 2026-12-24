@@ -26,3 +26,4 @@ Who the eighth is (Maud, Ferrow and the Keeper are candidates to check against w
 ## Open for ch.27
 The Gaffer is looking up. Then: the Keeper and Ferrow need food (Hesper and the cistern crack is one route, not yet decided), the party's ache ends after a night on the Fifth, the climb. Beat map: 26 to 28 driven up and return with Anselm; 29 on, the Speaker seals by law. NOT stamped by a fresh reader.
 - RELEASED 2026-12-24: claim on ch.27 to 29. Not written. Only ch.26 was written and pushed.
+- RECLAIMED 2026-12-24 (Zia: keep going; same session, Claude Sonnet 5.6): WRITING ch.27, 28 and 29. No other session should draft them.
