@@ -30,7 +30,7 @@ I found the place with my cheek and then with the lamp. It was easier the second
 
 "*We dug,*" I said. "*We dug this.* No. *We dug the Well.*"
 
-I waited for something to happen. I think I expected the hall to ring, or the floor to move, or the jars to crack. Nothing did. A drop of oil went on creeping across the floor under my nose. Somewhere over me a pencil scratched.
+I waited for a great event. I think I expected the hall to ring, or the floor to move, or the jars to crack. Nothing did. A drop of oil went on creeping across the floor under my nose. Somewhere over me a pencil scratched.
 
 "Again," said Linnea. Her voice had gone very small.
 
@@ -86,6 +86,8 @@ There it was. I'd seen it over the door with the rope round me, and I had heard 
 
 It was the only thing she said, and I didn't understand the way she said it until I looked at the seat again. Forty years she'd had. Every dawn of them, alone.
 
+I looked at the two hollows, the deep one and the shallow one, and tried to think who had sat in them first. It might have been the cooper. It might have been the cook, with her knees aching, saying count, go on, I'm only resting my eyes. Somebody had to be first to stay when the others went up to the light. I don't suppose she was thanked.
+
 "Lad," said the Sergeant, in a squeezed voice, "that's your bit."
 
 This time I didn't argue. Lucan and Sorrel got the rope, both of them, and Linnea stuck her pencil in her teeth and got hold of my belt as I came over the edge, and they skidded me out flat across the Table just as the Sergeant's knees began to go.
@@ -118,6 +120,30 @@ She was too busy to put anything about him at all. She had the ledger on her kne
 
 Nobody helped him. Sorrel looked at him for a long time and then moved along, about the width of one person, to make room on the floor. He saw it. After a moment he sat.
 
+Fitch couldn't leave it alone. He sat rubbing the feeling back into his arm and frowning at the iron, and at last he said, "Cooks."
+
+"What about them?" said Lucan.
+
+"There's a cook on it. Hild Marren. And there's the one in the upstairs slabs that died on the sixth day, and his broth was missed." He looked troubled. "She'd have been the one that came after. She'd have had to do his broth with everybody telling her it wasn't the same."
+
+I don't know why that was the thing that got to Linnea, but it was. She had been holding up very well. She put her pencil down and pressed the back of her wrist to her eyes.
+
+"We were made to stand under that plaque," she said. "Gilt letters. I was eight. I had chilblains and I stood under it for an hour being told these were persons of such greatness that stone obeyed them." She sniffed angrily. "It was twenty people with picks."
+
+"I think that's better," said Fitch.
+
+"Better than what?"
+
+"If they were great, there's nothing to be done about anything, is there? You'd have to wait for more great ones. If it was a cooper..." He shrugged. "You can get a cooper."
+
+Linnea stared at him. Then she picked up her pencil and wrote it down, and when he asked anxiously what she'd put, she wouldn't say.
+
+I lay on the Table and thought about the crane posts. My father's hands had been on ropes all his short life, hauling loads up and down a hole that he believed had always been there, as my aunt believed it, and as I had. A hole that had always been there is nobody's fault. You hang your cage over it and you're careful, and if the rope goes, that's the Well for you. It was very different to think of a person standing at the lip with a spade, and deciding.
+
+"Keeper," I said. "Did your teacher know?"
+
+It was a long while before she answered. "She knew there was a thing she didn't want to know," said the old woman. "She was careful never to get any closer to it. I took that for wisdom." Her chest rose and fell. "I was careful too."
+
 Linnea unpicked the sock from round what was left of the biscuit and held it under Anselm's nose, for want of anything better. It's a strong biscuit. His nostrils moved. His eyes came open a crack, and wandered, and found me lying on the Table beside him with oil on my face.
 
 "Did you," said Anselm, "shut it."
@@ -126,9 +152,9 @@ Linnea unpicked the sock from round what was left of the biscuit and held it und
 
 "Good." He breathed a while. "Did you read."
 
-I could have said no. He wouldn't have known. There was something in how he looked at me that made me think he'd be easier if I did. But I've had enough of people deciding what I'd be easier not knowing, and I didn't think I ought to start doing it to him.
+I could have said no. He wouldn't have known. The way he looked at me made me think he'd be easier if I did. But I've had enough of people deciding what I'd be easier not knowing, and I didn't think I ought to start doing it to him.
 
-"Some," I said. "We dug it."
+"Part of it," I said. "We dug it."
 
 He didn't look surprised. That was what I noticed, and what I've gone on noticing. He looked like a man who is told that the rain he has been hearing is, in fact, rain.
 
