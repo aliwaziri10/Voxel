@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f9ba3a93` (2026-12-24 11:22 IST).
+Built from commit `f3fe2a2d` (2026-12-24 11:26 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f3fe2a2d` 2026-12-24 11:26 IST: Book 6: claim ch.23 (writing)
 - `f9ba3a93` 2026-12-24 11:22 IST: Book 6 handoff: ch.23 next, the party hides in the cistern
 - `41b0dd98` 2026-12-24 11:20 IST: Book 6 ch.22: A Hundred and Thirty-Seven, with ledger and read stamp
 - `0e4afee8` 2026-12-24 10:53 IST: Book 6: withdraw ch.23 (broke the beat map)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0b437cb1` 2026-12-24 09:54 IST: Book 6: ledger part 3 updated (ch.17 to 20 at full length, 2,300 word rule)
 - `2039a754` 2026-12-24 09:54 IST: Book 6 ch.20: lengthened with new scenes; hedge words fixed
 - `740f0436` 2026-12-24 09:54 IST: Book 6 ch.19: lengthened with new scenes; hedge words fixed
-- `f7b5400d` 2026-12-24 09:53 IST: Book 6 ch.18: lengthened with new scenes; hedge words fixed

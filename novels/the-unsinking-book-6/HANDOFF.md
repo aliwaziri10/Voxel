@@ -11,7 +11,7 @@ this block about chapter counts or files, this block is right.
 - Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_22.md` (pushed 2026-12-24 11:20 IST).
 - Missing numbers below the highest: none.
 - Ledger check: ok (the newest ledger file is not older than the newest chapter).
-- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`. New entries go in the newest part file.
+- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
