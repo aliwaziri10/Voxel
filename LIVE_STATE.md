@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `5c0ff11f` (2026-12-24 10:12 IST).
+Built from commit `8ec308d2` (2026-12-24 10:13 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 22 | 22 | 2026-12-24 10:12 IST | 2026-12-24 10:11 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 10:11 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 23 | 23 | 2026-12-24 10:13 IST | 2026-12-24 10:12 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 10:12 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8ec308d2` 2026-12-24 10:13 IST: Book 6 ch.23: Soup, with ledger and read stamp
 - `5c0ff11f` 2026-12-24 10:12 IST: Book 6 ch.22: One Page, with ledger and read stamp
 - `14e36c2f` 2026-12-24 10:11 IST: Book 6 ch.21: Sit Two, with ledger and read stamp
 - `5b3b99f2` 2026-12-24 10:10 IST: Book 6: claim and plan ch.21 to 23
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d4cc2273` 2026-12-24 09:20 IST: Book 6 ch.20: In Her Own Hand
 - `18dff192` 2026-12-24 09:20 IST: Book 6 ch.19: Stand Clear Below
 - `f7be1777` 2026-12-24 09:19 IST: Book 6 ch.18: We Dug
-- `8a1b8c97` 2026-12-24 09:19 IST: Book 6 ch.17: The Lid Comes Back
