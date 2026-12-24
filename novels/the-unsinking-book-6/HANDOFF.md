@@ -11,7 +11,7 @@ this block about chapter counts or files, this block is right.
 - Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_29.md` (pushed 2026-12-24 18:37 IST).
 - Missing numbers below the highest: none.
 - Ledger check: ok (the newest ledger file is not older than the newest chapter).
-- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`. New entries go in the newest part file.
+- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
@@ -46,16 +46,16 @@ this block about chapter counts or files, this block is right.
 | 29 | 2,126 | 2026-12-24 18:37 IST |
 <!-- AUTO:CHAPTERS:END -->
 
-## NEXT: chapter 30 (handoff 2026-12-24, Zia chat session)
+## NEXT: chapter 31 (handoff 2026-12-24, Zia chat session)
 
-Read: series HANDOFF.md, BEAT_MAP.md, LEDGER_5.md (ch.25 to 29), then chapters 28 and 29. Claim in LEDGER_5.md before drafting.
+Read: series HANDOFF.md, BEAT_MAP.md, LEDGER_5.md and LEDGER_6.md, then chapters 29 and 30. Claim in LEDGER_6.md before drafting.
 
-Where ch.29 ends (October, Emrys's birthday): everyone is inside the hall with the door half open. The Speaker sits on the sill alone, the Wardens sent to the head of the stair, and asks "Has the boy eaten?". Fitch answered the roll, so she must hear him before she can seal. Emrys is not written in the roll.
+Where ch.30 ends: Emrys is written in the roll and has answered on the third reading. Fitch's hearing is paused, not finished. The Speaker sits on the sill with pen ready, says every person he names will be written and acted on, and asks "Who carried you down?". The seal is not set.
 
 Zia's standing order: when told to write, write. Do not change facts, canon, the beat map or earlier decisions without asking first. Proofread, push and log each chapter. Chapters about 2,300 words, give or take 100 to 200.
 
-Open: what Emrys answers; what Fitch says when heard; getting the Ledger out before she closes it (beat map 29 to 34 and 35 to 40); Hesper's bread; the rest of the wall.
+Open: what Emrys says without naming the Gaffer or other helpers; getting the Ledger out before she closes it (beat map 29 to 34 and 35 to 40); Hesper's bread; the rest of the wall.
 
-New in ch.26 to 29, for Zia to confirm or change: hoist irons above the post; the posted notice with a season's crying; the form of closing (roll read three times, an answerer must be heard); Ferrow's warning that an unnamed person can be shut in unrecorded.
+New in ch.26 to 30, for Zia to confirm or change: hoist irons above the post; the posted notice with a season's crying; the form of closing (roll read three times, an answerer must be heard); Ferrow's warning that an unnamed person can be shut in unrecorded; the Speaker kept Cindra unwritten to on purpose; she offered Emrys a way out and he chose to be written; she writes down the hearing and acts on every name.
 
-Not stamped by a fresh reader: ch.14 to 16 and 21 to 29.
+Not stamped by a fresh reader: ch.14 to 16 and 21 to 30.
