@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f7be1777` (2026-12-24 09:19 IST).
+Built from commit `18dff192` (2026-12-24 09:20 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 18 | 18 | 2026-12-24 09:19 IST | 2026-12-24 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 09:19 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 19 | 19 | 2026-12-24 09:20 IST | 2026-12-24 09:20 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 09:20 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `18dff192` 2026-12-24 09:20 IST: Book 6 ch.19: Stand Clear Below
 - `f7be1777` 2026-12-24 09:19 IST: Book 6 ch.18: We Dug
 - `8a1b8c97` 2026-12-24 09:19 IST: Book 6 ch.17: The Lid Comes Back
 - `f45423c3` 2026-12-24 09:17 IST: Book 6: take over the writing claim on ch.17 to 20 (Zia's order)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3d073d9c` 2026-12-23 21:42 IST: Book 6 ch.11 to 13 (Three Draws, Fill the Hall, Baker's Scales) with ledger part 2
 - `f4d6e24e` 2026-12-23 21:36 IST: Book 6 ch.10 (While I Sit Here), drafted for Zia 2026-12-23
 - `76463aaf` 2026-12-23 20:32 IST: Book 6 proofread ch.5: slab is forearm length (cradles are tea-tray long); clearer line at the lintel
-- `7f3285f9` 2026-12-23 20:31 IST: Book 6 proofread log: stamp ch.03 (READ)
