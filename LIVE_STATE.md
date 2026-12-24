@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f3fe2a2d` (2026-12-24 11:26 IST).
+Built from commit `dad717a3` (2026-12-24 11:27 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 22 | 22 | 2026-12-24 11:20 IST | 2026-12-24 11:22 IST | ok |
+| `novels/the-unsinking-book-6` | 23 | 23 | 2026-12-24 11:27 IST | 2026-12-24 11:26 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-24 11:20 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `dad717a3` 2026-12-24 11:27 IST: Book 6 ch.23 (Under Her Feet) with ledger part 4
 - `f3fe2a2d` 2026-12-24 11:26 IST: Book 6: claim ch.23 (writing)
 - `f9ba3a93` 2026-12-24 11:22 IST: Book 6 handoff: ch.23 next, the party hides in the cistern
 - `41b0dd98` 2026-12-24 11:20 IST: Book 6 ch.22: A Hundred and Thirty-Seven, with ledger and read stamp
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `931b6015` 2026-12-24 10:03 IST: Book 6 ch.17 to 20: one added scene each to clear 2,300 words; ledger part 3 updated
 - `0b437cb1` 2026-12-24 09:54 IST: Book 6: ledger part 3 updated (ch.17 to 20 at full length, 2,300 word rule)
 - `2039a754` 2026-12-24 09:54 IST: Book 6 ch.20: lengthened with new scenes; hedge words fixed
-- `740f0436` 2026-12-24 09:54 IST: Book 6 ch.19: lengthened with new scenes; hedge words fixed
