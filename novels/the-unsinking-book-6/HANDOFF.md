@@ -39,6 +39,25 @@ this block about chapter counts or files, this block is right.
 | 22 | 2,337 | 2026-12-24 11:20 IST |
 <!-- AUTO:CHAPTERS:END -->
 
+## NEXT: chapter 23 (handoff 2026-12-24, Zia chat session)
+
+Read: series HANDOFF.md, BEAT_MAP.md, LEDGER_3.md (latest sections), then chapters 21 and 22. Claim in LEDGER_3.md before drafting.
+
+Zia's standing order: when told to write, write. Do not change facts, canon, the beat map or earlier decisions without asking first. Tell Zia what will change before changing a file. Proofread, push and log each chapter.
+
+Zia chose (2026-12-24): the party HIDES in the dry cistern and the Speaker goes by. She is heard, never met. She finds the door shut, cannot get in, goes back off the page, and returns in ch.29 to 34 to seal by law.
+
+Suggested for ch.23 (suggestions, not canon):
+- Anselm's cough has just come back; one cough gives them away.
+- Tobin knows the cistern way (he went up by those irons) and may look down.
+- The Sergeant could still climb out and give himself up.
+- They hear her go down toward the Keeper and Ferrow and cannot help.
+
+Keep: beat map 21 to 28 is driven up (summer to autumn) and return with Anselm. Anselm goes up and comes back down (Zia). Chapters about 2,300 words, give or take 100 to 200.
+
+Not stamped by a fresh reader: ch.21 and 22 (and ch.14 to 16). The old notes below this line that say "On main: chapters 1 to 16" are out of date.
+
+
 Read novels/the-unsinking-series/HANDOFF.md first, then LEDGER.md in this folder, then the last chapter.
 
 On main: chapters 1 to 16. Next: chapter 17. Chapters 14 to 16 are not yet stamped (see LEDGER_2.md).
