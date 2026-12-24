@@ -27,3 +27,9 @@ Who the eighth is (Maud, Ferrow and the Keeper are candidates to check against w
 The Gaffer is looking up. Then: the Keeper and Ferrow need food (Hesper and the cistern crack is one route, not yet decided), the party's ache ends after a night on the Fifth, the climb. Beat map: 26 to 28 driven up and return with Anselm; 29 on, the Speaker seals by law. NOT stamped by a fresh reader.
 - RELEASED 2026-12-24: claim on ch.27 to 29. Not written. Only ch.26 was written and pushed.
 - RECLAIMED 2026-12-24 (Zia: keep going; same session, Claude Sonnet 5.6): WRITING ch.27, 28 and 29. No other session should draft them.
+
+## Ch.27, Damage to the Chair (April 7 to 8)
+- The Gaffer (bearers' leader; hauled twenty years for the carters; unpaid since the First) sees the party. Emrys floats the Office chair out over the drop. Terms: the bearers saw nothing and get the chair back unmarked; he makes his mark in Linnea's book. Fitch gets sock and biscuit back.
+- Linnea tears her first page: a note to Hesper headed Own business (bread and water on a line through the cistern to the crack, after the third night), left behind the Office sheets.
+- Night on the Fifth ends everyone's ache. Emrys stands and walks, badly, with Lucan's stick. Fitch's Clay is back. Anselm worse (Bends).
+- NEW: road post notice. The hall below the Fifth and whoever is within will be closed in form on the fiftieth day of autumn (Emrys's birthday), the Speaker attending; claimants may hear the roll read. A season's crying on the Rim makes it law.
