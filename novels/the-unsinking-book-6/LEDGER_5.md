@@ -12,3 +12,6 @@
 
 ## Open for ch.26
 Who the eighth is (Maud, Ferrow and the Keeper are candidates to check against where each was last seen; Ferrow and the Keeper are behind the shut door). Get out of sight: stair throws, cistern has no top irons, new stair leads to the shut door. NOT stamped by a fresh reader.
+
+## Claim for ch.26 to 29
+- CLAIM 2026-12-24 (Zia chat session, Claude Sonnet 5.6): WRITING ch.26, 27, 28 and 29. No other session should draft them.
