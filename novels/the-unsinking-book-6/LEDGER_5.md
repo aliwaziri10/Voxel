@@ -33,3 +33,10 @@ The Gaffer is looking up. Then: the Keeper and Ferrow need food (Hesper and the 
 - Linnea tears her first page: a note to Hesper headed Own business (bread and water on a line through the cistern to the crack, after the third night), left behind the Office sheets.
 - Night on the Fifth ends everyone's ache. Emrys stands and walks, badly, with Lucan's stick. Fitch's Clay is back. Anselm worse (Bends).
 - NEW: road post notice. The hall below the Fifth and whoever is within will be closed in form on the fiftieth day of autumn (Emrys's birthday), the Speaker attending; claimants may hear the roll read. A season's crying on the Rim makes it law.
+
+## Ch.28, Blue Shutter (summer to the forty-seventh day of autumn)
+- Home by haulers' hands. Hidden in Cindra's cellar (no letter ever came). Anselm failed all summer (Bends); Linnea, Lucan, Fitch had mild Bends. Lucan saw his father through the window giving a dinner.
+- Emrys gave the duck message at the blue shutter; the boy knew the line. The Sergeant is alive, held at the Office, counting at the clerks, unpaid. Linnea wrote his name; it is NOT stated on the page.
+- Criers and pasted notices. A scrap: Bread goes down, signed with a hook (Hesper). Cindra warns it is a trap; gives Emrys a bun for his birthday.
+- Anselm chose to come down. The Gaffer carried him part way. Arrived forty-seventh day. Sorrel saw stick rings at the post in loose dust (clue: recent). Cough stopped at the seventy-third step of the new stair.
+- Anselm opened the door a second time; he says that was the twice and cannot shut it. Ferrow (bearded) has tied himself to the Keeper with Fitch's string. Ferrow: the Speaker posted the day so that they would open the door for her. Her stick is heard above.
