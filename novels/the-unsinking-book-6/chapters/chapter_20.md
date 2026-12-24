@@ -18,6 +18,28 @@ He read the way my aunt reads a bill, holding it well away, with his lips going 
 
 "Shut up, you."
 
+"While he's at it," Linnea said to me out of the side of her mouth, "what have we got?"
+
+She didn't mean the letter. She meant the sum, and she did it on her fingers while the Sergeant's lips moved. The Keeper had no draws and couldn't stand. Fitch had no jar. Lucan had no knee. She had a little Shale left, about enough to crack one stone. Anselm had not opened his eyes since he told me to lower my voice. Sorrel could hear everything and lift nothing.
+
+"And me," I said.
+
+"You've got no hands."
+
+"I've got elbows."
+
+"Entered," said Linnea, without smiling. "Water is Maud's tin bottle, half full of oil, so we haven't any. Bread is inside Fitch. The ache is where it was, and we can't end it without going up, and up is that way." She looked at the door. "If nothing at all happens to us, Em, we're in serious trouble by tomorrow night."
+
+Sorrel had got to her feet. She stood with her bare neck drawn down into her collar and looked at the paper, and then at the man.
+
+"You're loud," she told him.
+
+"I'm not saying anything."
+
+"No," said Sorrel. "It's about your boy."
+
+The Sergeant's face did a thing I didn't care to watch, and I looked at the lamp until it had finished. "He thinks I keep the peace," he said, very gruff. "Tells the other lads. His dad keeps the peace." He smoothed the paper on his knee. "Well, it'd be peaceful enough down here, after."
+
 He folded it along its crease and held it between his two hands. They were big hands, skinned across the backs from the iron, and they weren't steady, though that may have been from holding up the lid.
 
 "Twenty-eight years," said the Sergeant. "I've had one order off a clerk to move a widow's bed into the street in sleet, and I moved it. I had it in writing."
@@ -32,7 +54,7 @@ Fitch had been watching the man's face as he watches an oven. He got up, without
 
 "A sock."
 
-He chewed it all the same. It gave him something to do for a long while, which I think was the idea, though you can never prove that with Fitch.
+He chewed it all the same. It gave him work for a long while, which I think was the idea, though you can never prove that with Fitch.
 
 When it was down he unfolded the paper again.
 
@@ -68,9 +90,31 @@ The Keeper didn't answer, and her eyes went to the third wall and the empty crad
 
 "I know what I've got," said the Sergeant.
 
-He sat with it. The door stood open the width of a cat. All he had to do was take off his coat, ease himself through on the outgoing breath, and throw one heavy stone in from the passage. The floor would sink. The rings would rise. He had the whole of it in her own writing, so that it wouldn't be him.
+"Well, sit two," said Fitch suddenly.
+
+Everyone looked at him.
+
+"It was on the wall. That one may sleep. You've been up all night, Sergeant, and you've had a lid on your head, and you've got a letter. I wouldn't decide what to have for breakfast, in your state. Sleep on it. I'll sit."
+
+"Sit on me, you mean."
+
+"I'll sit next to you," said Fitch, with dignity. "If you get up to do a wicked thing you'll have to step over."
+
+The Sergeant very nearly laughed. It got as far as his moustache and died there.
+
+He sat with the letter. The door stood open the width of a cat. All he had to do was take off his coat, ease himself through on the outgoing breath, and throw one heavy stone in from the passage. The floor would sink. The rings would rise. He had the whole of it in her own writing, so that it wouldn't be him.
 
 I could see him see it. I watched his eyes go to the door, and to the rubble, and last of all to the Keeper's arm, where it lay outside Ferrow's brown coat, thin as a kindling stick.
+
+"She'd write to him," said Fitch. "Your boy. If you stopped out in the passage and we didn't. My mum got a letter from the Winding House once, about my uncle. Very nice paper. It said he'd met with an unevenness."
+
+"A what?"
+
+"A hole," said Fitch. "He fell down one."
+
+"You shut up and all."
+
+"I only mean, whoever writes the letters gets to say what happened," said Fitch. "I'd want to have been there myself."
 
 "Read below the names," he said heavily. He turned his big head toward me. "I'll tell you what. I had my back to an iron lid and the blood going in my ears. I couldn't have told you if you were reading or singing." He fixed me with a look. "I never heard him."
 
@@ -82,13 +126,39 @@ Lucan shut his mouth so fast that his teeth clicked.
 
 "I never heard him," said the Sergeant again, louder, and upward. "You hear that? Man gets a lid on his head, he hears nothing. That's what I'll say, and she can look at my hands."
 
-It was the best thing I'd heard since *nine hundred*. Fitch beamed. Even Sorrel opened her eyes. I felt myself go a little lighter at the end of the rope, the way I do when I've been braced for a long while and am let off.
+The old man on the floor stirred. I had thought he was past hearing anything, but Anselm has always been able to wake for bad news.
+
+"She'll be tired," said Anselm, with his eyes shut. The words came one to a breath. "When she gets here. Be ready."
+
+"Ready for her to be tired?" said Lucan.
+
+"Kind." He lay gathering the next part. "She'll not shout. Sit down on the floor. Ask. Has the boy eaten." His fingers moved on his chest. "Mean it, too. That is the dangerous part."
+
+"You know her very well," said Ferrow.
+
+Anselm got one eye open and turned it on him. "Longer than you."
+
+Ferrow inclined his head. It's an odd thing to see two men who have both been thrown over by the same woman agree about her manners. Neither of them looked as if he'd enjoyed it.
+
+"Can you open the door?" I asked. I didn't like asking. "You're Basalt. If you had a night's rest..."
+
+The eye came round to me. He thought about it honestly, and I watched him count what he had and what the door would take for it.
+
+"Once," said Anselm.
+
+He didn't say what came after once, and I didn't ask him to. I put my cheek down on the Table so that he wouldn't see my face.
+
+"Then we don't," I said.
+
+"Boy. It's mine." He shut the eye. "Not yet," he said, in the Keeper's words, and went back to sleep.
+
+It was the best thing I'd heard since *nine hundred*, what the Sergeant had said, and I made myself think about that and not the other. Fitch beamed. Even Sorrel opened her eyes. I felt myself go a little lighter at the end of the rope, the way I do when I've been braced for a long while and am let off.
 
 "That's very handsome, Sergeant," said Tobin. "I heard him."
 
 I had let myself forget the chin. It was still there.
 
-"I heard him beautifully. *We dug the Well.* He said it three times over, for the young lady." His voice was as soft as before. There was no spite in it that I could hear, only a sort of tidiness. "I've written it down exactly. I'm very careful. I was taught."
+"I heard him beautifully. *We dug the Well.* He said it three times over, for the young lady." His voice was as soft as before. There was no spite in it that I could hear, only tidiness. "I've written it down exactly. I'm very careful. I was taught."
 
 Ferrow shut his eyes.
 
@@ -103,6 +173,22 @@ For the first time the mouth at the hole had nothing in it, neither food nor wor
 "Then I'd better be the one who tells her," said Tobin, "and not one of the ones she's told about."
 
 The light went. We heard the roll of tools snap shut, and boots on iron rungs, going up, and going up fast.
+
+Nobody spoke for a while. The boots rang on the irons, smaller and smaller.
+
+"I could have held him," said Ferrow, to no one. "A year ago. He'd have stood there all night if I'd used the right voice."
+
+"Why didn't you use it?" said Sorrel.
+
+He gave the question his full attention. "I find I didn't care to," he said, and seemed surprised, and went on seeming surprised for a long moment.
+
+"And if she asks him who else heard?" said Linnea. She had got there before me. "He won't stop at us. He's careful. He'll say the Sergeant, and he'll say Maud."
+
+The Sergeant looked at his letter. He had been lying, so to speak, for the space of about a hundred breaths, and it was already no use to him. I thought he might take it back. Instead he folded the paper very small and tucked it inside his shirt, against the skin, where a man puts his pay.
+
+"He's got to get there first," he said, "with them stairs."
+
+"Her stairs are our stairs," said the Keeper. "He'll meet her on them."
 
 "Maud!" said Ferrow. There was no answer. "Maud, is she with him?"
 
