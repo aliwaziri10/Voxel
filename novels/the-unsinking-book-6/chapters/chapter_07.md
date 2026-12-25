@@ -48,7 +48,7 @@ He had been reading the fifth slab with his finger moving along, and he reached 
 
 "The corner."
 
-We all crowded in. I had seen the corner of every slab, because every slab had one: a little mark cut below the last line, on the right, like the tail of a fishing hook with a few short straight notches along it. On the first four there had been a single notch. On this one there were two strokes and a cross, and the tail didn't hook. It looped back on itself, like the string on a parcel.
+We all crowded in. I had seen the corner of every slab, because every slab had one: a little mark cut below the last line, on the right, like the tail of a fishing hook with a few short straight notches along it. On the first four there had been a single notch. On this one there were two strokes and three crosses, and the tail didn't hook. It looped back on itself, like the string on a parcel.
 
 "It's a different mark," said Linnea. "So?"
 
@@ -92,9 +92,9 @@ Linnea read a few of them herself, by the lamp, at the cost of her sight and her
 
 "Fourteen," said Sorrel.
 
-"The fourteenth is the last on the first wall," said Linnea. "The hook on the fourteenth goes to the third wall."
+"The fourteenth is the last link on the first wall," said Linnea. "The hook on the fourteenth goes to the third wall."
 
-She didn't say it as if she were glad. She stood at the Table with her pencil poised, and the slab in front of her, and she read out the number from the corner with her finger on each notch. A stroke. Two crosses. A loop. Then a short line before it all, like a gate, and I saw her lips move over it, and I knew that she knew before she said it.
+She didn't say it as if she were glad. She stood at the Table with her pencil poised, and the slab in front of her, and she read out the number from the corner with her finger on each notch. Two strokes. A cross. A loop. Then a short line before it all, like a gate, and I saw her lips move over it, and I knew that she knew before she said it.
 
 "Wall three," she said. "Cradle seven."
 
