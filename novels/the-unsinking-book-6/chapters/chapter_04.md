@@ -16,9 +16,9 @@ She was right. I hung a hand's breadth up in the air, and Fitch had to haul me d
 
 "Can't you shut it again?" said Fitch. "Like you did behind us?"
 
-"Every closing costs me three draws. Every cut costs him one, to keep the blade keen, and he has all the day." She counted on her fingers, like a person reading her own bill. "I have ten left. Three belong to your door. That leaves seven, and two closings, and then I'm an old woman with sore hands."
+"A closing costs me three draws. A cut costs him one." She held up all her fingers. "I've ten. Three belong to your door. Shut him out twice and I'm an old woman with sore hands, and he's still got his chisel."
 
-"So it isn't a fight," said Linnea. "It's an account. And he wins it."
+"So he wins," said Linnea.
 
 "Rule eight," said Lucan, to his wrist. "Don't let anyone cut the wall."
 
@@ -34,7 +34,7 @@ The Keeper got up and went along the passage to a place halfway between the stai
 
 "The Mouth," she said. "It runs up inside the rock to my round room. They used it to speak to whoever stood at the gate. Nobody has spoken down it in my time." She laid her hand over the horn, and her shoulders went tight. "He's stopped."
 
-We held still. The fingernail on the slate had gone. In its place was a silence so complete that I heard Fitch swallow his biscuit.
+The fingernail on the slate had gone. Fitch took the biscuit out of his mouth and didn't put it back. Linnea held her pencil to the page and wrote nothing at all.
 
 "He's cut a line," said the Keeper slowly, "and he hasn't cut the line across. That isn't a door. It's a slot no wider than my finger." She took her hand away. "A man who wanted in would have cut a door. This one has made a mouth."
 

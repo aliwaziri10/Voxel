@@ -2,11 +2,11 @@
 
 "We have oil for three days," said Linnea, "and nine walls."
 
-She said it over the lamp, with the ledger open on the Table before her and one hand flat on the iron beside it, as if she were holding the plate down. We had been in the hall since the second knock after the door. It was impossible to say how long that was. Ferrow's knock came down on the hour, as promised, and each time the Keeper, who sat with her back against the door and her eyes shut, said "Not yet" to nobody, and each time I felt the weight of it go through the room.
+She said it with one hand flat on the iron, as if she were holding the plate down. Ferrow's knock came on the hour, as promised, and each time the Keeper, sitting with her back against the door and her eyes shut, said "Not yet" to nobody. The first time she said it like a woman turning away a peddler. She didn't keep that up.
 
 "Three days," said Lucan. He was reading with one finger, bent over a slab on the Table with his scarf wound twice round his wrist so that he wouldn't touch the black. "And the ache."
 
-"And the ache. I've done all three sums and they're friends. They end in the same place at the same time."
+"And the ache. They run out together."
 
 I was no use to anyone, and I had better say so. I couldn't lift a slab, being unable to put my feet on a floor, and I couldn't be left, being tied. So I had become a piece of furniture. Fitch stood by the Table with the lamp in one hand and the rope in the other, and I hung at his shoulder like a bracket, and whenever Linnea wanted the light moved she said "Em," and I swung.
 
@@ -128,7 +128,7 @@ Lucan fetched the next slab from its cradle, carrying it toward the dark, with t
 
 "The weight of those who came to the Work," said Linnea slowly. She wrote it down. She underlined *those*, and then, after a moment, she underlined *kept*. "Not the weight of the Work. The weight of the people."
 
-"The Winding House eats four thousand measures in a whole year," she said then, in a different voice. "I've seen the bills. With two hundred mouths, that's five measures a season to a mouth, and a hard winter's six." She didn't look up. She had the chalk in her hand, and she was setting figures on the iron in a small tight column. "Eleven thousand in one season is more than two thousand people. All eating oats. All fed by the Work."
+"I've seen the Winding House bills," she said then, in a different voice. She didn't look up. "Two hundred mouths, and it doesn't get through this in two years. To eat it in a season you'd need more than two thousand. All fed by the Work."
 
 "It's the first season," said Lucan. "That might be the biggest."
 
@@ -148,7 +148,11 @@ I had been taught the story before I could read, as everyone on the Rim is. Twen
 
 "I'm only saying, I would."
 
-Nobody laughed. The lamp burned steadily in his hand. Above us, past a hundred and thirty-seven steps and a stone door and the slot a man had cut for the pleasure of a conversation, the knock came again, patient as a clock. The Keeper, with her eyes shut, said "Not yet." She said it more quietly than before.
+Nobody laughed. The lamp burned steadily in his hand. Above us, past a hundred and thirty-seven steps and a stone door and the slot a man had cut for the pleasure of a conversation, the knock came again, patient as a clock. The Keeper's lips moved, and nothing came out of them. She tried again. Sorrel watched her through two tries, and then she turned her face up to the dark and said it for her.
+
+"Not yet," said Sorrel.
+
+The old woman didn't open her eyes. She only laid her hand, for a moment, on the girl's shoe.
 
 Linnea picked up her pencil and wrote in the fourth column, the one she keeps for what hasn't been recorded yet. She wrote it small, and I read it over her shoulder, which she allows on days when she's frightened.
 

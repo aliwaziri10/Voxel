@@ -10,7 +10,7 @@ She did it with the edge of her black cuff, one scratch round the glass, a finge
 
 "With whatever you've read by then." She said it to the whole hall. "Somebody up there has the end of your mother's knock, boy. I've waited eleven years to hear it. I won't wait for it past a lamp."
 
-"That's five hours," said Linnea, looking at the glass. She had done the sum already. I saw her lips finish it. "Five hours, and ninety-one slabs in the wall we're meant to begin with, and eight walls after."
+"Five hours," said Linnea, looking at the glass. "For nine walls."
 
 "Then I'd read quickly," said the Keeper, and shut her eyes.
 
@@ -26,7 +26,7 @@ Nobody spoke. Then everybody did.
 
 "Slabs. Everything. I'd like to know how many we've read at the moment I find out I'm wrong."
 
-So we set to it, like people putting out a fire with cups. Fitch read in a low steady mumble with a finger under every word, and his lips moved over the long ones as if he were tasting them. Lucan lifted each slab from its cradle with both arms and carried it to the Table, toward the dark and away from the door, with the care of a man who had once been wrong and meant to be wrong in no new way. Linnea wrote. I swung. The iron rang softly under every slab, and each time the hall sighed, and each time nothing else happened, which was the whole of what we wanted.
+So we set to it, like people putting out a fire with cups. Fitch read in a low steady mumble with a finger under every word. Lucan lifted each slab from its cradle with both arms and carried it to the Table, toward the dark and away from the door, with the care of a man who had once been wrong and meant to be wrong in no new way. Linnea wrote. I swung. The iron rang softly under every slab, and each time the hall sighed, and each time nothing else happened, which was the whole of what we wanted.
 
 "Salt," said Fitch. "Salt, and the carting of salt. Oh, this one's good, they've got a donkey. Two donkeys. A donkey died."
 
@@ -38,7 +38,7 @@ So we set to it, like people putting out a fire with cups. Fitch read in a low s
 
 "One," said Sorrel, from the floor, where she sat with her eyes shut against the lamp. "Two. Three. Four."
 
-That was how the first hour went. It was slow and dull, and I'd have given a good deal for it to stay that way. Each slab ended in the middle of a sentence, as the Keeper had said, and the next began in the middle of the same one, and after a while I stopped hearing the sentences and heard only the rhythm, like a mill in the next valley. Oats. Salt. Iron. Lamp oil. A very great deal of rope. Somebody in the Founders' day had been extremely fond of rope.
+That was how the first hour went. It was slow and dull, and I'd have given a good deal for it to stay that way. Each slab ended in the middle of a sentence, as the Keeper had said, and the next began in the middle of the same one, and after a while I stopped hearing the sentences and heard only the rhythm, like a mill in the next valley. Oats. Salt. Iron. Lamp oil. A very great deal of rope. Somebody in the Founders' day had been extremely fond of rope. The knock came, and the Keeper didn't try to answer it. She only looked at the glass.
 
 It was Fitch who stopped.
 
@@ -58,9 +58,9 @@ We all crowded in. I had seen the corner of every slab, because every slab had o
 
 "No. The next slab is only the next slab. This one doesn't go to the next slab. It goes somewhere else."
 
-I will say for Linnea that she did not wait to be told twice. The chalk was in her hand and the ledger under her wrist before Fitch had finished his sentence. "Count it again. Slowly."
+I will say for Linnea that she did not wait to be told twice. The chalk was in her hand and the ledger under her wrist before Fitch had finished his sentence. "Count it."
 
-"Two strokes, a cross, two crosses." He gave a little gasp. "Two strokes, three crosses. It's seventeen."
+"Two strokes, three crosses." He gave a little gasp. "It's seventeen."
 
 "Seventeen what?"
 

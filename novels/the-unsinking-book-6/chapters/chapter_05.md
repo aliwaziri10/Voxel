@@ -10,7 +10,7 @@ Ferrow knocked eleven times in the night, and by the seventh Fitch had begun to 
 
 "You're teaching him that it works."
 
-Nobody had slept. We lay in a heap against the black door with the lamp turned down to a bead, aching in five separate places, and every hour on the hour the knock came down through the stone. Three, a gap, one, and nothing after. He had promised it, and he kept it, and I hadn't known until then that a promise could be so tiresome.
+Nobody had slept. At the first knock we had all sat up with our hearts going. By the fourth we only opened our eyes. By the eleventh I found I was lying awake for it, stiff as a plank, waiting to be let down again. He had promised a knock on the hour, and I hadn't known until then that a kept promise could be so cruel.
 
 By the time the Keeper came back along the passage, Lucan had written rule nine on his wrist, *Don't thank the man with the chisel*, and rubbed it out again, and Sorrel had counted the ache in her head to the end of her fingers and started over.
 
@@ -92,7 +92,7 @@ The hole didn't close. It stopped, a hand's breadth narrower than it had been, l
 
 The Keeper sat down on the nearest pale stone, which she hadn't been going to do. For a while no one spoke. It is a strange thing to be told, in the plainest words, how a room will kill you, and then to watch it nearly do so at once.
 
-After that, Linnea went round the walls. She did it with the lamp held low and her pencil behind her ear, the way a clerk goes round a store, and she touched each cradle as she passed, because every cradle had its number cut into its lower lip, small and square and deep. Ninety-one to a wall, from the outer one inward. She counted them in a whisper, and I watched her lips go, and I knew the sum would be wrong if she lost her place, and I didn't speak.
+After that, Linnea went round the walls. She did it with the lamp held low and her pencil behind her ear, the way a clerk goes round a store, and she touched each cradle as she passed, because every cradle had its number cut into its lower lip, small and square and deep. Ninety-one to a wall, from the outer one inward.
 
 It was on the third wall that she stopped.
 
