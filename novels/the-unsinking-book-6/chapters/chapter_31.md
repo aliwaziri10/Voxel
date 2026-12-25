@@ -28,7 +28,7 @@ It was true. I'd like that understood, because I've been called a liar since, an
 
 "I did not ask about your infancy."
 
-"You asked who carried me down. She did the first part." I held up my left arm. The cord was still wound round it, gray and greasy, with all its knots. "I didn't know there was a stair. I didn't know there was anything under the Fifth except rock and stories. She put it on a map and she left me her line, and I followed it. If she hadn't gone down first I'd be at home now, annoying a goose."
+"You asked who carried me down. She did the first part." I held up my left arm. The cord was still wound round it, grey and greasy, with all its knots. "I didn't know there was a stair. I didn't know there was anything under the Fifth except rock and stories. She put it on a map and she left me her line, and I followed it. If she hadn't gone down first I'd be at home now, annoying a goose."
 
 "A map is not a person."
 
@@ -68,7 +68,7 @@ I thought about it. I thought about it honestly, because she'd meant it as a blo
 
 "Nobody's ever looked. My aunt asked. She went to your Office four times that I know of, in her best hat, and the last time a man told her that weather wasn't a department." My voice had gone high and I couldn't get it down. "If you've got to look for her, look. Send a lot of people. Send ones with good knees."
 
-Ferrow made the small sound again. This time he didn't cover his eyes. He was gazing at the roof with great attention, and his new gray beard was moving.
+Ferrow made the small sound again. This time he didn't cover his eyes. He was gazing at the roof with great attention, and his new grey beard was moving.
 
 The Speaker didn't look at him. "Weather," she said, "is not a department." She said it slowly, as if she were testing it for cracks, and then she turned the pen over in her fingers and wrote something in the margin. It was very small. I was nearer than anyone and I could only see that it had a question mark.
 

@@ -150,7 +150,7 @@ For a very long time no one said anything.
 
 "There is a copy of mine. In pencil." She put her hand flat on it. "It's the only one that's not hers. And it's down here."
 
-I looked at it. It was a small gray book with a worn spine, and it had in it twenty-one names and a mule and a last line in a shaky hand, and I thought of the tally woman who had counted them all out and all back, and said that she would say so.
+I looked at it. It was a small grey book with a worn spine, and it had in it twenty-one names and a mule and a last line in a shaky hand, and I thought of the tally woman who had counted them all out and all back, and said that she would say so.
 
 *Go up by it. Tell them what it cost.*
 

@@ -124,7 +124,7 @@ I woke because there was a stone in my back.
 
 I lay wondering who had put it there. It was a small sharp stone, under my left shoulder blade, and it was very unpleasant, and I hadn't been unpleasantly touched by the ground for longer than I could work out. I shifted. It dug into me somewhere else. I was *weighing* on it.
 
-The ache was gone. My shins were my own shins, and empty. My hips had nothing in them but hips. The ends of my fingers stung and prickled as though I'd had them in snow, and I held them up in the gray light and bent them one at a time.
+The ache was gone. My shins were my own shins, and empty. My hips had nothing in them but hips. The ends of my fingers stung and prickled as though I'd had them in snow, and I held them up in the grey light and bent them one at a time.
 
 I didn't call anyone. I got my knees under me, and after them one foot, and I stood up.
 

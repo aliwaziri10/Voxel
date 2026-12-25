@@ -6,7 +6,7 @@ She said it before I had my eyes properly open. She was sitting against the thir
 
 "Good morning," I said.
 
-"Is it? There's a little gray in the crack, so I'll grant you morning." She turned the book round so that I could see it, which did no good, as I was upside down. "Left side, reasons to go. No water. No bread, unless you count what's inside Fitch. The ache, which we can't end down here. Tobin, who has had all night to reach her and tell it his own way. Her, walking."
+"Is it? There's a little grey in the crack, so I'll grant you morning." She turned the book round so that I could see it, which did no good, as I was upside down. "Left side, reasons to go. No water. No bread, unless you count what's inside Fitch. The ache, which we can't end down here. Tobin, who has had all night to reach her and tell it his own way. Her, walking."
 
 "And the right?"
 

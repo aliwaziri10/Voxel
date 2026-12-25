@@ -132,7 +132,7 @@ So I gave him one. I didn't put a tune to it. He did. It was hardly a tune, thre
 
 The stone under his hands turned dark.
 
-It was like watching butter near a stove. The joint that I couldn't find showed itself as a shining line, and then it was not a line, and a gray lip of Granite rolled slowly down over his knuckles and hung there, thick as porridge. Water moves faster than that. I have never seen anything I wanted so much to hurry.
+It was like watching butter near a stove. The joint that I couldn't find showed itself as a shining line, and then it was not a line, and a grey lip of Granite rolled slowly down over his knuckles and hung there, thick as porridge. Water moves faster than that. I have never seen anything I wanted so much to hurry.
 
 "Here!" said a mason. "Here, it's going! Hold it, you great ox!"
 

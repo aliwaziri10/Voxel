@@ -20,7 +20,7 @@ She said it at once, and without any pleasure at all. I suppose she could have t
 
 "Where you please."
 
-It was the worst thing that anyone could have said to Fitch. He settled his back against the wall, folded his hands on what was left of his stomach, and started at breakfast. He meant the first one he could remember. It was an egg. He thought he'd been about three, and he wished it understood that the egg was not his fault. From the egg he went on to porridge at the Winding House, which was gray, and to the porridge on feast days, which was also gray but had hopes. He gave her the price of dripping. He described a pie he had once seen through a window and never met.
+It was the worst thing that anyone could have said to Fitch. He settled his back against the wall, folded his hands on what was left of his stomach, and started at breakfast. He meant the first one he could remember. It was an egg. He thought he'd been about three, and he wished it understood that the egg was not his fault. From the egg he went on to porridge at the Winding House, which was grey, and to the porridge on feast days, which was also grey but had hopes. He gave her the price of dripping. He described a pie he had once seen through a window and never met.
 
 The Speaker put her spectacles back on. I think it was from habit. A person was giving evidence.
 
