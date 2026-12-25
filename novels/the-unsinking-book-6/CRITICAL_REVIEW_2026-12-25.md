@@ -14,3 +14,15 @@ Problems
 - MINOR: the numbered "Rule" joke and "Entered" wear thin; "patient as a clock" and "three separate opinions" recur.
 - MINOR, ch.8: the "Forty more. Less salt" note is funny but softens the Speaker just before ch.10 makes her frightening.
 Threads to check later: the mother's question (ch.2, ch.10); why Isaura took slab seven and Emrys's anger at her (ch.7); why the floor cannot weigh Emrys or Isaura (ch.5); why Flint are barred (ch.4); "fill the hall" (ch.10).
+
+## Ch.11 to 20
+Works
+- Ch.11 Keeper on the stair: the best character chapter so far.
+- Ch.15 (the oats thrown out, the Sergeant counting) and ch.16 (counting is undoing the lid) are strong turns.
+- Ch.17 ends superbly on "We dug." Ch.18 adds real news (hired, pay, "Sit two"). Ch.19 Maud's crooked edge; ch.20 the letter. The Sergeant and Maud are excellent.
+Problems
+- MAJOR: one set piece repeats. Weight in or out, floor moves, door rings close: ch.5, 12, 13, 15 and 19. WRITER_RULES forbids repeating a set-piece shape in one book. Ch.19 feels most like a rerun.
+- MEDIUM: ch.11 to 20 is one unbroken night in one hall. Danger is constant, so it stops rising. It needs a real lull or cuts.
+- MEDIUM, logic: the hall weighs everything, yet Emrys lightens rocks and people (ch.13, 15) and the lid (ch.16) without the floor reading it as weight leaving. The rule should be stated once.
+- MINOR: ch.9 weakens the ch.17 and 18 reveal less than ch.18's new details suggest, but still takes the first surprise.
+- MINOR: ch.15 destroys the first wall (91 slabs). Check the cost is felt again later.
