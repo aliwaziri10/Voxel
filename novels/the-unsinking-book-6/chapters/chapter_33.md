@@ -1,147 +1,161 @@
-# Chapter 33: Full Stops
+# Chapter 33: Under the Iron
 
-I was in the air before anybody could take hold of me.
+"Not from the beginning," said Linnea. "He can't read it from the beginning."
 
-I did not decide it. I saw his foot go over the wall and the next thing that I saw was the gatehouse chimney passing downward. I had come off the leads like a cork. There was nothing under me but the yard and nothing over me but all the sky there is, and I was going up it toward the ridge, or toward where the ridge would be if a person could steer.
+"I did not ask what he cannot do," said the Speaker. "I asked what he will."
 
-A person cannot. The wind had me. It was carrying me very nicely in the wrong direction when the scarf hit me in the face.
+"The lid's shut, madam. Nobody's lifting it. The top part's in my book, every word, in my hand. He can read that from the leaves. It's only the lines behind the jars that he has to read from the stone, and they're under the iron, on the floor, where the oil went."
 
-"Catch it!" said Sorrel.
+Ferrow shifted his weight. The string went tight between his wrist and the Keeper's and she muttered at it.
 
-I did not want to catch it. I want to be honest about that. I knocked it away with my arm. It came again, and Lucan was leaning out over the edge of the roof with the other end wound round his fist, and Linnea had him by the back of the belt with her bandaged hands, and her pole jammed under the coping, and her face was white with what it was doing to her.
+"Then he shall do it in the order that suits Miss Drummond," said the Speaker. "I do not mind the order. I am only going to hear it."
 
-"Thale," she said. She did not shout. "I cannot hold him long."
+So that was how I came to read the Founders' own words to the woman who had come to shut them in, from a notebook, with Linnea's best handwriting a foot from my face, sitting cross-legged on a pale floor.
 
-I caught it.
+I did not like it. It is a strange thing to give a person a gift that you have been guarding. It lay in my throat. Linnea stood close beside me with the ledger open on her palms like a tray, and she turned the leaves, and I looked at what she had taken down that night in the dark with a pencil and a crying fit, and I began.
 
-They hauled me down and I came fighting, and when I was on the leads I took Lucan by the front of the coat. I had never done that to anybody. He let me.
+"*We dug the Well.*"
 
-"Let go of me," I said.
+"Louder," said the Speaker. "For the clerk."
 
-"I have let go of you. It is you that has hold."
+"*We dug the Well, we whose names are written over this. We began at the lip and went down round under round. No man found it. No god made it. Let no child be told that it was found.*"
 
-"She has a broken leg. She has a fever. He has six men."
+Dross's pen was going. I could hear it, a very small quick scratch, and I could hear the young Warden breathing behind him through his mouth. The Speaker's pen had stopped.
 
-"And a mile of open hill between you and him, with the wind against you, and he will have her in the chair before you are halfway." His voice was as dry as his father's. "He wishes you to come up that path crying. He has brought enough men for it."
+It had stopped at *no god made it*. She was looking at the leaf on her knee, not at me. Her thumb was against the edge of it, and it was white.
 
-I hit the chimney with my fist. It hurt a great deal and did not help, and I stood holding my hand against my chest while the little figures on the hill moved about inside the ring, too small to tell which was which. I saw the chair set down. I saw a very large pale shape, which had no coat, get up in front of it.
+"Again," she said.
 
-Then the pipe rang.
+"*No man found it. No god made it.*"
 
-The sound came up the old lead spout from the cellar, faint and hollow, and every one of us turned our heads. Three. A long wait. One.
+"Master Dross, you have that?"
 
-It came again. Three and one. The third time the last knock was so hard that the spout buzzed.
+"I have it, madam."
 
-I knew what she had said. If it is not three and one you do not come. She had never said that if it was three and one I should. All is well. Stay where you are.
+"Say it back."
 
-"That may be Fitch," said Linnea.
+He said it back. His voice shook a little on *god*, and I thought that he had been told many times what the Office was to say about the Well, and that it had not been this.
 
-"It is Fitch's arm," said Sorrel. She had her eyes shut. "It is not Fitch's count. Fitch hurries the last one, because he is always afraid that he has lost his place. Somebody is holding his wrist and telling him when."
+"I was taught," said the Speaker, slowly, "that the first Speaker was given it. As one is given a charge. By whom, it did not say." She turned her head. "Henrik, was that what you were taught?"
 
-I sat down on the leads. I cannot say that I believed it. A woman who would tell the House she had soup fever when she had not would certainly knock that all was well with six men round her and the poker gone. But she had told me to get along, and she had bent her forehead to mine to do it, and if I went back up that hill she would never forgive me for wasting it.
+"Yes, madam."
 
-"Put it in your column," I said to Linnea. My voice was very bad. "Put that I did not go."
+"Well." She took up her pen again. "Go on, boy."
 
-"I will put that she asked you not to."
+I went on. I read the seven seasons and the oats and the salt. I read *our pay at the end*, and heard Fitch say, under his breath, "Don't you believe it," and heard the Speaker not tell him to be quiet. I read the part about the seventh season, *we would have stopped*, and I came to the stain and said, "There's a gap," and she said, "How wide?" and Linnea said, "One word, perhaps two," and the Speaker said, "I should like to know that word more than I have liked to know anything in my life," and wrote the gap down, with the oil blot drawn in as a round black dot.
 
-"Put both."
+I hadn't expected that. I don't know what I had expected. A person who would take the whole of it and run off with it, I suppose. She wrote what was missing, and she marked it missing, and she didn't guess.
 
-She looked at me for a long moment, and nodded.
+"Next," she said.
 
-We left Slate with the five children and the goose's feather, and the girl with them, who was furious. At dusk Lucan, Linnea, Sorrel and I went up the Terraces.
+The Keeper's lamp had been burning a long while. I did not see it get lower, but when I looked up from the leaf there was a ring of dark round the flame that had not been there, and the oil had a way of ticking. Fitch's stomach spoke. It did so with great clearness, in the quiet after *oats and salt*, and everybody looked at him.
 
-"We cannot walk into the Hall," said Linnea, when we had lain down behind a parapet two streets short of it. "We do not know what room. We do not know how many stairs. I will not go into a house of a hundred doors to open them in order."
+"I'm sorry," said Fitch. "It's the word *oats*. I can't help it."
 
-"My father knows," said Lucan.
+"Master Pennywhistle."
 
-None of us had liked to say it.
+"Yes, madam?"
 
-"He wrote the list of the mothers. He writes all the lists. If there is an old man in a dry room, then somebody has signed for his blanket." He unwound one turn of the scarf and wound it up again. "I will go alone."
+"Is that your loaf?"
 
-"You will not," I said.
+"No, it's the Keeper's."
 
-The Valcourt house was dark but for one window on the ground floor. We came in over the garden wall by the gravel. The boot room shutter was shut. Lucan put out his hand toward it and stopped with his fingers a little way from the wood, and I saw that he did not know whether he could bear to find it fastened.
+"I am aware." The Speaker sounded a very little tired. "I am asking whether you are going to distribute it. I find that I cannot attend to a hearing with a noise like that going on."
 
-It swung open at a touch. The latch was still broken. Inside, the stove was lit.
+It was the strangest meal that I have ever had. The Keeper woke enough to break the loaf with her own hands, in eight, and in nine when Linnea pointed out that the Warden at Dross's elbow had eaten nothing since the cistern, and the heel she held out to the Speaker herself without a word. The Speaker looked at it for a long time. Then she shook her head, once, with great dignity, and Dross, who had been staring at the bread with such longing that his eyes watered, took her piece and ate it in three bites.
 
-Beside the stove stood a chair, and on the chair lay a plate with bread and cold meat under a cloth, and on the cloth a sheet of paper folded once. Over the back of the chair, washed and dried and most carefully paired, hung two large stockings of House grey.
+"It's very good," said Dross, to the leaf.
 
-Lucan looked at the stockings for a long while. He did not say anything about them. He took up the paper.
+"It is the best bread in the Fifth," said the Keeper, "and you will not write that."
 
-"You may read it to me," said a voice, "or you may ask."
+"I shall not."
 
-It came through the iron grating in the wall beside the stove, where the warm air goes up to the rest of the house. It was dry and quiet, with every letter finished. I could see nothing behind the bars. There was only the dark, and a smell of ink.
+"Write it," said the Speaker.
 
-Sorrel had Linnea's pole raised like a spear. Lucan did not turn round.
+Dross wrote it, and went pink, and I read on.
 
-"You wrote out the mothers," said Lucan.
+Behind the jars was where it got hard. Fitch and Lucan had gone in on their knees and brought them out one at a time, nine great pots with the oil gone to jelly in the bottoms, and set them in a row along the pale path where they looked like a very bad congregation. The wall behind them was black with years, and it was a good deal worse than I had remembered. I lay down on my back under the iron plate, with the lamp on my chest and Linnea's pencil in my hand, and slid myself in until the stone was a hand's breadth over my nose. I could smell the oil. I could smell the old brown smell of the Founders' soap.
 
-"Yes."
+"There," said Sorrel, from behind my boots. "Your left. The lines start there."
 
-"All night?"
+They did. I found them with my fingertips first, as I had done in the dark, and the cuts were as deep as a thumbnail and as clean as the day they were made. I took a long breath and read them slowly, one word at a time, and said them out loud over my own chin.
 
-"Until a little after three by my own glass. There were two names that I could not spell from the report, and I sent to have them confirmed."
+"*What we have opened must be held.*"
 
-"You sent to have them confirmed." Lucan's voice went up and cracked. "So that the right women should be frightened."
+My voice sounded very odd under there. The stone gave it back to me.
 
-The grating was silent for so long that I thought the man had gone.
+"*It must be held by two at a time, in turns, for one cannot hold it and sleep. The weight must be kept.*"
 
-"If I had not written it," said Delver Valcourt, "it would have been written by a person who takes the whole street when he is unsure of the house."
+"The weight," said the Speaker, from somewhere to my left. "Yes. I have had that one by heart for thirty years. Henrik had it for twenty before me. We have both of us put it above a door." She did not sound as though she was talking to me. "I took it to mean the weight of the Office."
 
-"Is that what you tell yourself?"
+"What does it say now?"
 
-"It is what I tell myself. I did not say that I find it sufficient."
+"I'm coming to that."
 
-I watched Lucan want to kick the wall. I watched him want it with his whole thin body, and then I watched him sit down on the floor with his back to the stove, under the stockings, as I think he must have sat a great many nights when he was small and came in cold.
+"*We have set a seat in the hall. Sit two, that one may sleep. When the seat is empty the hall is not held.*"
 
-"Where is Brannoch?" he said.
+Nobody spoke. I heard the Keeper breathe in, a long dry breath, as if she had been handed a weight, and I did not like to think how heavy.
 
-"The third floor of the Hall, on the Well side, in the linen store. It has no window. One Granite hand on the door, relieved every two hours. He asked for a broom and was given one."
+"Go on," said Linnea. Her voice had a ring in it. "Go on, there's more. I can see the next line from here, it's cut deeper."
 
-"How many stairs?" said Linnea, who had her pencil out.
+I wriggled in another finger's breadth. The back of my head rang on the floor. And there, as plain as a row of teeth, was a list.
 
-"Miss Drummond. You will not need the stairs. He will not be there." The voice stopped, and when it went on it was slower. "He is to be taken at first light to the long window on the upper floor. A drum has been set up in it. The Office has had the line brought out of its cupboard. He is to pay it out."
+I had been expecting names. Linnea had said, at the beginning, that there were names, and I had seen the Keeper's face go odd when she heard it, and I had expected a roll of honor, with the grand ones at the top. What I read was a thing I had not looked for at all. It said who they were.
 
-I felt the back of my neck go cold.
+"*Hild Marren, cook. A cooper. A cooper's son. A rope maker. A rope maker's wife, who spliced. Two carters and their mule. A smith, who left in the fourth season. A woman who kept the tally.*" I kept reading. It went on and on, line after line, each in a different hand, because each had cut their own. "*A boy, who carried water. A girl who carried it after him.*"
 
-"He will not," I said.
+"Is that all?" said Lucan, quietly.
 
-"Master Thale." I had not known that he knew I was there, which was foolish of me. "A woman was brought down from the Crown this evening in a chair."
+"There's a lot."
 
-There was no air in the room.
+I read them all. There were twenty-one by the end, and one of them was a mule. Not one said what you'd expect. It was cook and cooper and carter, and the tally woman had written, very small, *and I counted them all out and counted them all back, and I will say so*. I got to the end and stopped, because my voice had gone, and lay under the iron with my eyes shut.
 
-"She hit two of my colleague's men with a kettle. The large boy sat upon a third. It took until the light was failing." A sheet of paper turned over in the dark. "I signed for her. Cindra Thale, one, with splint. She will be at the window in the morning. I do not think that he will be asked twice."
+"Wait," said Linnea.
 
-The knocking. Somebody holding Fitch's wrist. She had made him knock all is well with her own hand on his arm while they came over the stile at her, so that I should be where I was now and not where Ferrow wanted me.
+She had been writing. She had sunk to her knees beside my head and was putting a note in the margin of her ledger with a very firm hand, and I saw her lips move over it twice before she looked up at the Speaker.
 
-I had to hold on to the stove rail. My feet were lifting and the rail was hot and I held it regardless, and it was Sorrel who took my other hand and began, under her breath, on the barley.
+"I don't know what it means," she said. "But I'd like it on the leaf. Would you write that there are twenty-one names on the iron? And that none of them says Granite, or Slate, or Basalt? Not one gives a Terrace. I read it down twice. There's no Band. There's no Rite."
 
-"Why tell us?" said Linnea. Her own voice was not quite steady. "You signed for her. You will sign for us. Why?"
+"They were not Delvers," said Ferrow slowly.
 
-"Because three times she asked me about my paper, and never about my son."
+"Or they didn't say."
 
-"That is a reason to be hurt," said Linnea. "It is not a plan. What does she want with the line?"
+"Or it was before there were such things to say." The Speaker's pen scratched, and stopped. "I do not know. I will write that you asked."
 
-"She wishes to know what is on the end of it."
+"That's all I want," said Linnea, rather wildly. "That's *all* I want, somebody to write it down."
 
-"She knows. Brannoch told the measurer, and the measurer told her."
+I should say here that nobody on that floor knew why it mattered. I didn't know. I had the cold feeling that you get on a stair in the dark when you have counted a step and it hasn't been there, and I could see that the Keeper had it too, with her one eye wide open, and that was all.
 
-"She knows that there was a floor, and that the line was pulled. She had one paper and one man's silence. She has waited eleven years for the man to leave his yard." The voice was very low now. "I believe that she is afraid, Miss Drummond. I have worked under her for twenty years. I have never before believed it."
+"There is a last line," said Sorrel.
 
-He would say no more. We heard the small click of a lamp glass, and a step going away, and then the step stopped.
+She said it very gently, as she says things to a person who is going to be upset. She had crouched down and put her hand flat on the stone at the foot of the wall, and I saw her fingers move along it.
 
-"There is meat under the cloth," said Delver Valcourt, from farther off. "You have not been eating."
+"It's at the very bottom. It's a different hand. It's smaller. I can't read, Emrys, but it's the shape of a thing that ends."
 
-Lucan sat very still on the floor. When the step had quite gone he reached up without looking and took the plate, and held it on his knees, and at last he began to eat, with the tears running into the bread.
+I put the lamp on my chest again and turned my head. It was down near the floor, so low that I had to shift on my back, and it was cut with an edge that had a bit of a wobble in it, like the writing of somebody sitting in the dark with the hand going numb.
 
-"He checks the spellings," said Lucan, with his mouth full. "I hate him."
+I read it twice to myself before I said it.
 
-"Yes," I said.
+"*Whoever has read this has come down by our stair,*" I said. "*Go up by it. Tell them what it cost.*"
 
-"I want that written down."
+I don't know how long we all sat there. The lamp ticked. A bit of oil jelly slid off a jar. Somewhere, very high up, I think that someone coughed, though it may have been a stone.
 
-Linnea wrote it. Then she turned the paper that had lain on the cloth, which none of us had yet read, and held it to the stove. It was a plan of the upper floor of the Hall, drawn with a ruler. The long window was marked, and the drum, and the doors. Round the whole of the floor, on every side but the one that looked upon the Well, ran a thick double line, and beside it in the same careful writing were four words and a full stop.
+I was the first to move. I rolled out from under the iron and sat up, and my face was wet, and nobody said a thing about it. Fitch had his hand on my shoulder. The Speaker had taken off her spectacles again. She sat on the sill with the leaf upon her knee, and the pen, and the lamp, and I saw her look from one of us to the next, slowly, like a woman counting the people in a room to be sure that all of them have come in.
 
-*Granite, eight, no rotation.*
+"Twenty-one," said the Speaker.
 
-Linnea read it twice. "No rotation," she said. "She has put eight of them on at once, and she does not mean to change them. They will stand until they drop. There is no dark count. There is no hole." She looked at me across the stove. "The only side of that room that is open is the side with nothing under it."
+"Twenty," said Dross, "and a mule, madam."
+
+"Twenty and a mule." She put her hand over her mouth. When she took it away, she was quite steady. "Thank you, Master Thale. That was very well read. I am more obliged to you than I can say, and I want you to remember that I said so, whatever comes."
+
+I was not an idiot. I knew that voice. It was the voice a person uses just before she does a thing.
+
+"I have heard what I came to hear," said the Speaker. She gathered her stick. She was getting up, with Ferrow's hand under her elbow, and he had taken it as he always had, without a word, and then looked at his own fingers as if they belonged to somebody else. "I came afraid that a god had made it, and could not be argued with. I find that people made it, and may be argued with, and may be mended, and may be made worse. That is a good deal more frightening. Master Dross."
+
+"Madam."
+
+"How long on the glass?"
+
+"One hour, madam. Then the day is done."
+
+"Then I have one hour to close a hall in form." She said it very mildly. She put her hand into her coat and took out the roll, and she shook it open, all the way down. "You will read the names for the third time. Begin with the Keeper."
