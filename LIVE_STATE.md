@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `9dfbe6f7` (2026-12-25 10:06 IST).
+Built from commit `08314049` (2026-12-25 10:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 34 | 34 | 2026-12-25 10:06 IST | 2026-12-25 10:03 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:03 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 34 | 34 | 2026-12-25 10:08 IST | 2026-12-25 10:06 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:06 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `08314049` 2026-12-25 10:08 IST: Book 6: chapter 33 (Under the Iron); ledger part 11 updated
 - `9dfbe6f7` 2026-12-25 10:06 IST: Book 6: chapter 32 rewritten to follow ch.31 (Whose Mark); claim and ledger part 11
 - `9f26defc` 2026-12-25 10:02 IST: Book 6: chapters 32 to 34 as pasted (Zia order, unproofread); ledger part 10 with known clashes
 - `bba4adec` 2026-12-25 09:26 IST: Book 6: proofread ch.31 (hedge words, one fact fix), ledger part 9 stamp
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `710339a0` 2026-12-24 18:41 IST: Book 6: claim ch.30
 - `dbde22c4` 2026-12-24 18:37 IST: Book 6 ch.29 (In Form), ch.27 reward fix, handoff and ledger
 - `ce1a3171` 2026-12-24 12:29 IST: Book 6 ch.28 (Blue Shutter) with ledger
-- `43c07eff` 2026-12-24 12:28 IST: Book 6 ch.27 (Damage to the Chair) with ledger
