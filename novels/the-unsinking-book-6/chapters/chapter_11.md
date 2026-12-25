@@ -28,7 +28,7 @@ So we climbed like that, she walking on her heels and I drifting at her shoulder
 
 "He ties a good knot. I watched him."
 
-On the thirtieth tread the stair tried her again. It leaned the other way this time, into the rock, which was politer, and she rode it out with her shoulder to the wall and her eyes shut.
+On the ninetieth tread the stair tried her again. It leaned the other way this time, into the rock, which was politer, and she rode it out with her shoulder to the wall and her eyes shut.
 
 "Does it ever do you a favor?" I said.
 

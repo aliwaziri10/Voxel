@@ -90,3 +90,50 @@ ch.17 READ, ch.18 READ, ch.19 READ (2026-12-25 IST, fresh read by a helper of th
 ch.20 READ FIXED (2026-12-25 IST). "the girl with the chalk" was Linnea twice over; now "the child" (Sorrel).
 ch.21 READ, ch.22 READ (2026-12-25 IST, fresh). No change.
 ch.39 READ, ch.40 READ (2026-12-25 IST, fresh). No change.
+
+## Line by line read, ch.1 to 40, 2026-12-25 IST (Zia chat session, Claude Sonnet 5.6)
+
+ch.09, 12 and 16 were revised by another session after or during this read; their revised text is NOT covered by these stamps.
+
+ch.01 READ (2026-12-25 IST). No change.
+ch.02 READ (2026-12-25 IST). No change.
+ch.03 READ (2026-12-25 IST). No change.
+ch.04 READ (2026-12-25 IST). No change.
+ch.05 READ (2026-12-25 IST). No change.
+ch.06 READ (2026-12-25 IST). No change.
+ch.07 READ (2026-12-25 IST). No change.
+ch.08 READ (2026-12-25 IST). No change.
+ch.09 READ (2026-12-25 IST). No change.
+ch.10 READ (2026-12-25 IST). No change.
+ch.11 READ FIXED VERIFIED (2026-12-25 IST). "thirtieth tread" after the sixtieth is now "ninetieth"; a remembered line italicised.
+ch.12 READ FIXED VERIFIED (2026-12-25 IST). a split speech by Lucan joined.
+ch.13 READ (2026-12-25 IST). No change.
+ch.14 READ (2026-12-25 IST). No change.
+ch.15 READ (2026-12-25 IST). No change.
+ch.16 READ (2026-12-25 IST). No change.
+ch.17 READ (2026-12-25 IST). No change.
+ch.18 READ (2026-12-25 IST). No change.
+ch.19 READ (2026-12-25 IST). No change.
+ch.20 READ FIXED VERIFIED (2026-12-25 IST). the Anselm passage moved back after Tobin leaves, so Tobin answers the Sergeant directly again (restores the d4cc2273 order). The company-list slip was fixed first by another session ("the child").
+ch.21 READ FIXED VERIFIED (2026-12-25 IST). the lifting of Anselm moved to the door, so the Sergeant's hand-in-shirt talk no longer happens while his arms are full.
+ch.22 READ (2026-12-25 IST). No change.
+ch.23 READ (2026-12-25 IST). No change.
+ch.24 READ (2026-12-25 IST). No change.
+ch.25 READ (2026-12-25 IST). No change.
+ch.26 READ (2026-12-25 IST). No change.
+ch.27 READ (2026-12-25 IST). No change.
+ch.28 READ (2026-12-25 IST). No change.
+ch.29 READ (2026-12-25 IST). No change.
+ch.30 READ (2026-12-25 IST). No change.
+ch.31 READ (2026-12-25 IST). No change.
+ch.32 READ (2026-12-25 IST). No change.
+ch.33 READ (2026-12-25 IST). No change.
+ch.34 READ FIXED VERIFIED (2026-12-25 IST). "twenty-one names and a mule" is now "twenty names and a mule" (ch.33 counts the mule in the twenty-one).
+ch.35 READ (2026-12-25 IST). No change.
+ch.36 READ FIXED VERIFIED (2026-12-25 IST). "warden" capitalised.
+ch.37 READ (2026-12-25 IST). No change.
+ch.38 READ (2026-12-25 IST). No change.
+ch.39 READ (2026-12-25 IST). No change.
+ch.40 READ FIXED VERIFIED (2026-12-25 IST). "wardens" capitalised.
+
+Checked and left: ch.39 Anselm asks for "fat one last but one" and Fitch goes through earlier (reads as banter); ch.40 "three nights after" (the day count allows it).

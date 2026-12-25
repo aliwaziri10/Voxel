@@ -92,7 +92,7 @@ She went very still.
 
 "Does the form say a room?" That was Linnea, with her teeth chattering. "I've heard it through twice. It says before the Speaker, and claimants may hear the roll. It doesn't say *indoors*."
 
-The Speaker turned her head toward the lanterns. There were the masons, and two wardens, and a carter who had followed them down to see what the lights were for, and the carter's boy, and Dross. I watched her count those too. Then she looked at me and waited, and I think she believed that I wouldn't do it. It's one thing to read a wall upside down to your friends. It's another to say it to a man with a horse.
+The Speaker turned her head toward the lanterns. There were the masons, and two Wardens, and a carter who had followed them down to see what the lights were for, and the carter's boy, and Dross. I watched her count those too. Then she looked at me and waited, and I think she believed that I wouldn't do it. It's one thing to read a wall upside down to your friends. It's another to say it to a man with a horse.
 
 "Ask," I said.
 

@@ -60,7 +60,7 @@ She was silent for the space of a breath. She can't make it do anything. She onl
 
 I didn't throw it. A person with my fingers doesn't throw. I turned my wrist over so that the leaf lay flat on my knuckles, the way you'd offer a crumb to a sparrow, and I let go of it with all of me at once.
 
-The Speaker lunged. It was a good lunge for a woman with that hip. Her fingers came up through the place where the page had been and closed on air, and the sling swung her round, and the page stood on its end in the lamplight just above her hat. It was small and white and very silly. It turned over. I could see Linnea's writing on it, the neat lines and then the hurried ones. Then the wind got properly underneath, and it went up the shaft like a startled bird, past the warden on the irons, who snatched and missed, and on into the dark toward the post and the road and the ledge and I didn't know what.
+The Speaker lunged. It was a good lunge for a woman with that hip. Her fingers came up through the place where the page had been and closed on air, and the sling swung her round, and the page stood on its end in the lamplight just above her hat. It was small and white and very silly. It turned over. I could see Linnea's writing on it, the neat lines and then the hurried ones. Then the wind got properly underneath, and it went up the shaft like a startled bird, past the Warden on the irons, who snatched and missed, and on into the dark toward the post and the road and the ledge and I didn't know what.
 
 No one spoke until there was nothing left to look at.
 

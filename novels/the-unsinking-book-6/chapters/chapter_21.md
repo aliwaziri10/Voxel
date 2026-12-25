@@ -128,10 +128,6 @@ Nobody looked at Anselm. We all managed it very carefully.
 
 "Carry me," said Anselm, "to the door."
 
-I put my wrists under his back and thought *light*. It came more easily than it had the night before. Sleep had put a little back in me, though my fingers were still no news to anyone. He rose off the path as long and thin as a ladder, and the Sergeant got his arms under him before he could drift.
-
-"I've carried drunks," said the Sergeant. "Never one you had to hold down."
-
 The Sergeant had listened to all this with his hand inside his shirt. "You've thought what's up there, have you?" he said. "For me, I mean."
 
 "You could stay," said Linnea. "Nobody would blame you."
@@ -165,6 +161,10 @@ Ferrow did not look round as we passed. He had his palm on the iron and his face
 "In case you want to tie yourself to her," said Fitch. "If you nod off."
 
 Ferrow regarded the string. "You're very good," he said. He sounded as if it gave him a pain.
+
+I put my wrists under Anselm's back and thought *light*. It came more easily than it had the night before. Sleep had put a little back in me, though my fingers were still no news to anyone. He rose off the path as long and thin as a ladder, and the Sergeant got his arms under him before he could drift.
+
+"I've carried drunks," said the Sergeant. "Never one you had to hold down."
 
 The Sergeant set Anselm's two hands against the jamb, one on either side. I hung by the old man's shoulder. The stone was smooth and dark, and the nine rings lay round the sill at our feet as innocent as the rims of saucers.
 

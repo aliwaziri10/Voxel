@@ -126,6 +126,30 @@ Lucan shut his mouth so fast that his teeth clicked.
 
 "I never heard him," said the Sergeant again, louder, and upward. "You hear that? Man gets a lid on his head, he hears nothing. That's what I'll say, and she can look at my hands."
 
+It was the best thing I'd heard since *nine hundred*, and I made myself think about that and not the other. Fitch beamed. Even Sorrel opened her eyes. I felt myself go a little lighter at the end of the rope, the way I do when I've been braced for a long while and am let off.
+
+"That's very handsome, Sergeant," said Tobin. "I heard him."
+
+I had let myself forget the chin. It was still there.
+
+"I heard him beautifully. *We dug the Well.* He said it three times over, for the young lady." His voice was as soft as before. There was no spite in it that I could hear, only tidiness. "I've written it down exactly. I'm very careful. I was taught."
+
+Ferrow shut his eyes.
+
+"Tobin," he said. "Listen to me. Read that letter again as I've told it you, or ask him to. No one. Close the hall upon them. Who do you suppose she counts as having heard?"
+
+"Those below, sir."
+
+"You're two fathoms off."
+
+For the first time the mouth at the hole had nothing in it, neither food nor words. I watched it work that out. It was a quick one. Ferrow had trained him second.
+
+"Then I'd better be the one who tells her," said Tobin, "and not one of the ones she's told about."
+
+The light went. We heard the roll of tools snap shut, and boots on iron rungs, going up, and going up fast.
+
+Nobody spoke for a while. The boots rang on the irons, smaller and smaller.
+
 The old man on the floor stirred. I had thought he was past hearing anything, but Anselm has always been able to wake for bad news.
 
 "She'll be tired," said Anselm, with his eyes shut. The words came one to a breath. "When she gets here. Be ready."
@@ -151,30 +175,6 @@ He didn't say what came after once, and I didn't ask him to. I put my cheek down
 "Then we don't," I said.
 
 "Boy. It's mine." He shut the eye. "Not yet," he said, in the Keeper's words, and went back to sleep.
-
-It was the best thing I'd heard since *nine hundred*, what the Sergeant had said, and I made myself think about that and not the other. Fitch beamed. Even Sorrel opened her eyes. I felt myself go a little lighter at the end of the rope, the way I do when I've been braced for a long while and am let off.
-
-"That's very handsome, Sergeant," said Tobin. "I heard him."
-
-I had let myself forget the chin. It was still there.
-
-"I heard him beautifully. *We dug the Well.* He said it three times over, for the young lady." His voice was as soft as before. There was no spite in it that I could hear, only tidiness. "I've written it down exactly. I'm very careful. I was taught."
-
-Ferrow shut his eyes.
-
-"Tobin," he said. "Listen to me. Read that letter again as I've told it you, or ask him to. No one. Close the hall upon them. Who do you suppose she counts as having heard?"
-
-"Those below, sir."
-
-"You're two fathoms off."
-
-For the first time the mouth at the hole had nothing in it, neither food nor words. I watched it work that out. It was a quick one. Ferrow had trained him second.
-
-"Then I'd better be the one who tells her," said Tobin, "and not one of the ones she's told about."
-
-The light went. We heard the roll of tools snap shut, and boots on iron rungs, going up, and going up fast.
-
-Nobody spoke for a while. The boots rang on the irons, smaller and smaller.
 
 I hitched myself along the Table on my elbows until I was near enough to speak to the Sergeant without the others having to take part.
 

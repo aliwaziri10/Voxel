@@ -132,9 +132,7 @@ He didn't quite sing it. He put a tune under it, four falling notes and then the
 
 "Lucan? Fitch?"
 
-"Clay," said Lucan. He knocked his heel on the pale stone. "Show me a bit of soft ground."
-
-"If it's as soft as Fitch's head, I'll manage."
+"Clay," said Lucan. He knocked his heel on the pale stone. "Show me a bit of soft ground. If it's as soft as Fitch's head, I'll manage."
 
 "Oi," said Fitch, without any real interest.
 
