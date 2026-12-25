@@ -24,7 +24,7 @@ I tried very gently, the way you'd try a sore tooth. A sheet of rain that had be
 
 "Oh," said Sorrel. She sat very still in the streaming road. "Both."
 
-The first lantern was a mason's. He was the big slow one with the chalk, only the chalk had all washed off. He held the light up and looked at us, and at the post, and then for a long while at the bare road where his three hands of Granite had gone down to meet the shaft and where there was now a shallow dish full of rainwater.
+The first lantern was a mason's. He was the big slow one with the chalk, only the chalk had all washed off. He looked at us, and then for a long while at the place where his three hands of Granite had gone down to meet the shaft and where there was now a shallow dish full of rainwater.
 
 "That was good work," he said.
 
@@ -34,15 +34,15 @@ The first lantern was a mason's. He was the big slow one with the chalk, only th
 
 "Master Anselm Brannoch. Basalt."
 
-"On his own?" The mason looked from the dish to me. "Where is he?"
+"On his own? Where is he?"
 
-I couldn't answer. I hung on my ring, and my chin went, and the rain was very useful. The mason waited, and then he took off his cap, in that downpour, and held it against his chest, and water ran off the end of his nose.
+I couldn't answer. The mason waited, and then he took off his cap, in that downpour, and held it against his chest.
 
 Dross came next, talking. We heard him before we saw him, because Dross when he's cold reads whatever is in his hand, and Dross had something in his hand.
 
 "*...and went down round under round,*" said Dross, in his loud flat crying voice. "*No man found it. No god made it.*" He came into the mason's light with a small limp square of paper held in his fingertips, and saw us, and stopped. "Excuse me," said Dross. "I've got into the way of it."
 
-Linnea stood up. She stood so fast that Lucan's coat went over her head, and she fought it off. "That's my leaf."
+Linnea stood up so fast that Lucan's coat went over her head, and she fought it off. "That's my leaf."
 
 "It was stuck to a milestone, miss. Writing side out."
 
@@ -50,7 +50,7 @@ Linnea stood up. She stood so fast that Lucan's coat went over her head, and she
 
 "Very clear it is, too. I've had no trouble with it."
 
-"How often?" said Ferrow's question in my head, but Ferrow wasn't there to ask it, so I did. "Dross. How often have you read it?"
+Ferrow would have asked how often. Ferrow wasn't there, so I did. "Dross. How often have you read it?"
 
 He considered. "Aloud? There was the carters at the bend, that was the first morning. There was the carters again, because a fresh lot came. The woman at the toll had me do it twice and then send for her husband. Two tinkers. A wedding." He wiped his face. "I didn't mean to do the wedding. They asked was there any news."
 
@@ -64,7 +64,7 @@ The other lanterns drew up and parted. She came between them on foot, very slowl
 
 "Yes."
 
-"All of you. That child has no scarf." She peered round the little group, and counted us, and counted again, and her lips stopped on the second five. She stood a moment leaning on the stick. "Master Brannoch?" she said.
+"All of you. That child has no scarf." She peered round the little group, and counted us, and counted again. She stood a moment leaning on the stick. "Master Brannoch?" she said.
 
 I shook my head.
 
@@ -92,10 +92,6 @@ She went very still.
 
 "Does the form say a room?" That was Linnea, with her teeth chattering. "I've heard it through twice. It says before the Speaker, and claimants may hear the roll. It doesn't say *indoors*."
 
-"It doesn't say a hillside at night."
-
-"It doesn't say not," said Linnea, and hugged the book, and looked extremely pleased for the first time since summer.
-
 The Speaker turned her head toward the lanterns. There were the masons, and two wardens, and a carter who had followed them down to see what the lights were for, and the carter's boy, and Dross. I watched her count those too. Then she looked at me and waited, and I think she believed that I wouldn't do it. It's one thing to read a wall upside down to your friends. It's another to say it to a man with a horse.
 
 "Ask," I said.
@@ -106,7 +102,7 @@ I had meant to give it to them fine. I had had three days of oats in which to ge
 
 "We dug the Well," I said. "Twenty people and a great many more, for pay. They meant to stop and they couldn't fill it in again. So somebody has to sit at the bottom every day and keep the weight, and there ought to be two, so one can sleep. There's been one. She's been on her own forty years."
 
-Nobody cried out. The horse blew. The mason still had his cap against his chest.
+Nobody cried out. The horse blew.
 
 "Dug," said the carter at length. "What, with spades?"
 
@@ -158,9 +154,9 @@ The front took us. It came over the lip of the road with a long roar, and the la
 
 After that there was no seeing. There was Linnea being sick, and Lucan swearing without a pause in a high unfamiliar voice, and Fitch singing, of all things, the three notes, very badly, over and over, because he couldn't think of anything else to do with his mouth. None of us asked him to stop. The cold got into my teeth. Twice I lost the edge of the updraft and we fell like washing, and twice I found it again, a long way below where I'd left it. The second time Sorrel was the one who told me where. She said *left* in my ear, and left it was.
 
-We passed the Fourth by its one window. We passed the Third, and a dog barked at us, or at the weather. Somewhere above the Second the rain stopped all at once, and we came up out of the top of it into a clear cold night with stars.
+Somewhere high up the rain stopped all at once, and we came up out of the top of it into a clear cold night with stars.
 
-I had not seen a star since spring. Neither had they. Linnea wiped her mouth on her sleeve and looked, and for once in her life she didn't count them.
+I had not seen a star since we went below. Neither had they. Linnea wiped her mouth on her sleeve and looked, and for once in her life she didn't count them.
 
 I set us down badly in a bean field a mile back from the Rim. Fitch landed first and the rest of us landed on Fitch. We lay there in the mud among the dead stalks, not able to move, while the ache drained out of my shins for the first time in longer than I could work out. It went so completely that I felt for it, as you feel with your tongue for a tooth.
 
