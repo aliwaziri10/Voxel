@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `57104e40` (2026-12-25 22:34 IST).
+Built from commit `e8afc5fc` (2026-12-25 22:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `e8afc5fc` 2026-12-25 22:51 IST: Book 6: one proofreading plan with claimable batches of ten (LEDGER_17)
+- `f1253852` 2026-12-25 22:34 IST: Book 6 critical review notes ch.11 to 20
 - `57104e40` 2026-12-25 22:34 IST: Book 6 critical review notes ch.1 to 10
 - `5dc8d131` 2026-12-25 22:19 IST: Book 6: two line fixes (ch.11, ch.20), stamps, ledger and handoff
 - `c5ebba1f` 2026-12-25 13:57 IST: Claim: Book 6 ch.1 to 40 line by line read (Zia order)
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `99248930` 2026-12-25 12:09 IST: Book 6: stamp ch.23 to 28
 - `168c718e` 2026-12-25 12:09 IST: Book 6: stamp ch.35 to 38
 - `8905dbf4` 2026-12-25 12:08 IST: Book 6: claim unstamped chapters from the back (38 downward)
-- `320b0422` 2026-12-25 11:07 IST: Claim Book 6 ch.1 to 40 full read (Zia's order)
-- `e153230e` 2026-12-25 11:07 IST: Merge Book 6 mechanical fixes (gray to grey)
