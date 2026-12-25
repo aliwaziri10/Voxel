@@ -7,10 +7,10 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **39** (highest: **39**), 84,286 words in all.
-- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_39.md` (pushed 2026-12-25 10:36 IST).
+- Chapters on main: **39** (highest: **39**), 84,795 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_39.md` (pushed 2026-12-25 10:51 IST).
 - Missing numbers below the highest: none.
-- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_10.md`, `LEDGER_11.md`, `LEDGER_12.md`, `LEDGER_13.md`, `LEDGER_14.md`, `LEDGER_15.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`, `LEDGER_9.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
@@ -53,7 +53,7 @@ this block about chapter counts or files, this block is right.
 | 36 | 2,111 | 2026-12-25 10:28 IST |
 | 37 | 2,163 | 2026-12-25 10:32 IST |
 | 38 | 1,427 | 2026-12-25 10:35 IST |
-| 39 | 1,561 | 2026-12-25 10:36 IST |
+| 39 | 2,070 | 2026-12-25 10:51 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 ## NEXT: chapter 37
