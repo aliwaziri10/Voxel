@@ -9,7 +9,7 @@ Claim a row here and push before working. One row at a time. A claim with no pus
 | Row | Change | Chapters | State |
 |---|---|---|---|
 | A | Stop giving away the dig early | 9 | DONE, commit 6e37081b; fresh read in stamps/READ_2026-12-25_ch09_12_16.md |
-| B | Tighten the waiting and sums | 4 to 7 | CLAIMED, 2026-12-25 23:48 IST (Claude chat session, Zia: take the decision) |
+| B | Tighten the waiting and sums | 4 to 7 | DONE, commit 4d47a02; wants a fresh read |
 | C | Emrys chooses to open the lid, against advice, for his mother's answer; trouble that follows is his | 9 to 16 | DONE, commits 31ba7697 and b48f9b69 |
 | D | The Speaker takes something from them before she arrives (ch.10 already has her written order, so another paper is not enough) | 10 to 20 | CLAIMED, 2026-12-25 night IST (Claude chat session, Zia said go) |
 | E | One quiet scene and tighter turns in the long night. Keep the Sergeant's entrance in ch.15 | 11 to 18 | OPEN |

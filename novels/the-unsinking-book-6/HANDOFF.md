@@ -59,7 +59,7 @@ this block about chapter counts or files, this block is right.
 
 ## NEXT (2026-12-25 night)
 
-Book 6 is written (40 chapters) and proofread. Revision plan (LEDGER_18.md): rows A and C are DONE; B, D, E, F, G are OPEN. Next is row D.
+Book 6 is written (40 chapters) and proofread. Revision plan (LEDGER_18.md): rows A, B and C are DONE; D is CLAIMED; E, F, G are OPEN (E and F overlap D, so wait for D). Check LEDGER_18.md for the live state.
 
 After the revision: Zia's answers to the open questions at the end of LEDGER_16.md, then the Book 7 beat map (ARC_TWO_SPINE.md), for Zia's approval before any drafting.
 
