@@ -62,7 +62,7 @@ The lamp chose that moment to begin dying.
 
 It had been small and blue for hours. Now it gave a tick, and a spit, and shrank to a bead on the end of the wick. Linnea snatched up her ledger. She wrote very fast, bent double over the page, getting down I don't know what while there was still light to get it down by, and she was in the middle of a word when the bead went out.
 
-I've been in the dark before. I spent the better part of an autumn learning that it's never as black as it first seems. This was. There was no sky anywhere above it, and no slot, and no crack of day. There was only Anselm's voice going round on its four notes, *two hundred and sixty, two hundred and sixty-one*, and the sound of five people holding their breath.
+I've been in the dark before. I spent the better part of an autumn learning that it's never as black as it first seems. This was. There was no sky anywhere above it, and no slot, and no crack of day. There was only Anselm's voice going round on its four notes, *two hundred and sixty, two hundred and sixty-one*, and the sound of six people holding their breath.
 
 "Well," said Fitch. "That's that."
 
