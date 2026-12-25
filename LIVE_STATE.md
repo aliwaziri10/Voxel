@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `06291925` (2026-12-25 10:53 IST).
+Built from commit `9291334a` (2026-12-25 10:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `9291334a` 2026-12-25 10:53 IST: Book 6 proofread ch.40: two slips fixed (Ferrow line, stars); trimmed
 - `06291925` 2026-12-25 10:53 IST: Book 6 proofread ch.39: full length; one unverified memory replaced
 - `78942ec9` 2026-12-25 10:52 IST: Book 6 ch.40: Open Sky (end of book)
 - `b73c8d43` 2026-12-25 10:51 IST: Book 6 ch.39: lengthened (farewells, the leeks, why he lets go); banned word removed
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3fc8589a` 2026-12-25 10:29 IST: Book 6: late claim and stamps for ch.29 to 36 (helper files for Merge ledger workflow)
 - `b128374a` 2026-12-25 10:28 IST: Book 6: fix ch.33 (Ferrow years, bread count); refresh handoff to ch.37
 - `1e2890b1` 2026-12-25 10:28 IST: Book 6: chapter 36 (Palm Up); ledger part 13
-- `fbefda38` 2026-12-25 10:25 IST: Book 6: chapter 35 (The Gap); ch.33 roll line fix; ledger part 12
