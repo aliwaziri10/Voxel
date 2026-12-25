@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `168c718e` (2026-12-25 12:09 IST).
+Built from commit `99248930` (2026-12-25 12:09 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `99248930` 2026-12-25 12:09 IST: Book 6: stamp ch.23 to 28
 - `168c718e` 2026-12-25 12:09 IST: Book 6: stamp ch.35 to 38
 - `8905dbf4` 2026-12-25 12:08 IST: Book 6: claim unstamped chapters from the back (38 downward)
 - `320b0422` 2026-12-25 11:07 IST: Claim Book 6 ch.1 to 40 full read (Zia's order)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b73c8d43` 2026-12-25 10:51 IST: Book 6 ch.39: lengthened (farewells, the leeks, why he lets go); banned word removed
 - `3691257a` 2026-12-25 10:51 IST: Book 6: take over ch.39 and 40 (Zia's order)
 - `c463999a` 2026-12-25 10:36 IST: Book 6: chapter 39 (Three Notes)
-- `c42f17d9` 2026-12-25 10:35 IST: Book 6: chapter 38 (Hungry)
