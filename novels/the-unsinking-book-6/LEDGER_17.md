@@ -17,6 +17,9 @@ Written 2026-12-25 night IST on Zia's order, so that no session or profile start
 | Critical review notes | 21 to 30 | Left to the session that wrote 1 to 20; OPEN if nothing is pushed by 2026-12-26 11:00 IST |
 | Critical review notes | 31 to 40 | Same |
 
+## Fresh reader score
+CLAIMED, 2026-12-25 23:58 IST (Claude chat session, Zia: take charge, target 9.5): independent scored read of ch.1 to 40. Covers the review notes for ch.21 to 40.
+
 ## Rules
 1. Pull first. Take the first OPEN row. Change its state to CLAIMED with session and IST time, and push that before reading.
 2. One row at a time. A claim with no push for 12 hours is OPEN again.
