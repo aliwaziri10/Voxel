@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `93a5d4e8` (2026-12-25 12:11 IST).
+Built from commit `0f003c0f` (2026-12-25 13:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0f003c0f` 2026-12-25 13:45 IST: Create book6-checks.yml
 - `93a5d4e8` 2026-12-25 12:11 IST: Book 6: stamp ch.7 to 16, 23 to 28, 35 to 38 in PROOFREAD_LOG
 - `bb7c93d8` 2026-12-25 12:11 IST: Book 6 ch.14: six people, not five, holding their breath
 - `9c785e4b` 2026-12-25 12:10 IST: Book 6 ch.7: fix hook-mark notches to match cradle 17 and cradle 7
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `135c7ddf` 2026-12-25 10:54 IST: Book 6: stamp ch.39 and 40, close claim
 - `9291334a` 2026-12-25 10:53 IST: Book 6 proofread ch.40: two slips fixed (Ferrow line, stars); trimmed
 - `06291925` 2026-12-25 10:53 IST: Book 6 proofread ch.39: full length; one unverified memory replaced
-- `78942ec9` 2026-12-25 10:52 IST: Book 6 ch.40: Open Sky (end of book)
