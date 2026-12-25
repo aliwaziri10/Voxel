@@ -1,0 +1,54 @@
+name: Book 6 checks (read only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run the Book 6 checks
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, "scripts")
+          import unsinking_audit as audit
+          import unsinking_facts as facts
+
+          files = audit.chapters(6)
+          if len(files) != 40:
+              sys.exit(f"Expected 40 chapters, found {len(files)}")
+
+          out = ["# Book 6 checks", "", "Pointers for a reader, not verdicts. Nothing was edited.", "", "## Surface rules"]
+          surface = 0
+          for p in files:
+              text = p.read_text(encoding="utf-8")
+              found = audit.mechanical(6, p, text)
+              found += audit.lesson_hits(text, found)
+              if found:
+                  surface += 1
+                  out.append(f"- {p.stem}: " + "; ".join(found))
+
+          six = facts.load((6,))
+          context = facts.load((1, 2, 3, 4, 5, 6))
+          hits = (facts.canon(six) + facts.pronouns(six) + facts.dates(six)
+                  + facts.near_names(six, context) + facts.attributes(six))
+          out += ["", "## Fact rules"]
+          out += [f"- {kind} {where}: {detail}" for kind, where, detail in hits]
+          out += ["", f"Chapters with surface flags: {surface}. Fact flags: {len(hits)}.",
+                  "Not checked: story logic, counting, who knows what, and CROSS_BOOK_FACTS.md as a whole."]
+
+          report = "\n".join(out)
+          print(report)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(report + "\n")
+          PY
