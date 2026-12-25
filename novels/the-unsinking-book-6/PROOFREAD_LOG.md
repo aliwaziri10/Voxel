@@ -57,3 +57,5 @@ ch.34 READ (commit a29a69f1, 2026-12-25 IST). No change.
 ch.35 SCANNED (commit fbefda38, 2026-12-25 IST). Written by this session; no fresh read.
 
 ch.36 SCANNED (commit 1e2890b1, 2026-12-25 IST). Written by this session; no fresh read.
+
+ch.37 SCANNED (2026-12-25 IST, Zia chat session, the writing session). Script check only; needs a fresh read.
