@@ -62,7 +62,7 @@ The Keeper's lamp had been burning a long while. I did not see it get lower, but
 
 "I am aware." The Speaker sounded a very little tired. "I am asking whether you are going to distribute it. I find that I cannot attend to a hearing with a noise like that going on."
 
-It was the strangest meal that I have ever had. The Keeper woke enough to break the loaf with her own hands, in eight, and in nine when Linnea pointed out that the Warden at Dross's elbow had eaten nothing since the cistern, and the heel she held out to the Speaker herself without a word. The Speaker looked at it for a long time. Then she shook her head, once, with great dignity, and Dross, who had been staring at the bread with such longing that his eyes watered, took her piece and ate it in three bites.
+It was the strangest meal that I have ever had. The Keeper woke enough to break the loaf with her own hands. She made eight pieces for us, and then two more when Linnea pointed out that Dross and the young Warden had eaten nothing since the cistern, and the heel she held out to the Speaker herself without a word. The Speaker looked at it for a long time. Then she shook her head, once, with great dignity, and Dross, who had been staring at the bread with such longing that his eyes watered, took her piece and ate it in three bites.
 
 "It's very good," said Dross, to the leaf.
 
@@ -86,7 +86,7 @@ My voice sounded very odd under there. The stone gave it back to me.
 
 "*It must be held by two at a time, in turns, for one cannot hold it and sleep. The weight must be kept.*"
 
-"The weight," said the Speaker, from somewhere to my left. "Yes. I have had that one by heart for thirty years. Henrik had it for twenty before me. We have both of us put it above a door." She did not sound as though she was talking to me. "I took it to mean the weight of the Office."
+"The weight," said the Speaker, from somewhere to my left. "Yes. I have had that one by heart for thirty years. Henrik has had it for twenty. We have both of us put it above a door." She did not sound as though she was talking to me. "I took it to mean the weight of the Office."
 
 "What does it say now?"
 
