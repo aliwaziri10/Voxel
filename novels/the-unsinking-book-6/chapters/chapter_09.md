@@ -22,29 +22,29 @@ It was on the ninth slab, in the middle of a line about carts, that his voice al
 
 "'Picks, nine thousand,'" he read. "'Wedges, as many. Hafts, as the smiths and the joiners can make them. Wedges worn through, three hundred and ten, to be remade.'" He stopped. "That's a great many picks."
 
-"What do you want a pick for?" said Fitch, who was sitting under the Table with a biscuit, out of the way. "If you've got a Gift?"
+"It's a great many steps," said Linnea, without looking up. "They built the Terraces, didn't they? Somebody had to dress all that stone." She ruled a neat line under the figure. "Nine thousand is about what I'd expect."
 
-Nobody answered. It was a question that is only silly until somebody says it aloud. I looked at Linnea, and she was already looking at me. We'd both seen it, and neither of us wanted it to be ours.
+"Would you?" said Ferrow.
 
-"They had no Gifts," said Anselm, without opening his eyes.
+"If I'd thought about it."
 
-"You don't know that," said Lucan.
+"And three hundred and ten wedges worn through."
 
-"I know what a Gift costs. I've spent thirty years paying for mine." He coughed. "The Terraces make the Gifts. You walk down to a Terrace and it gives you one, and I'd say that was the whole of the arrangement. A person who wanted nine thousand picks wasn't standing at the bottom of a hole with Gifts to spare. He'd have used them. He'd have saved the iron."
+"Hard steps," said Linnea.
 
-"Then what were they digging?" said Fitch.
-
-He said it without thinking, with his mouth full. He heard it a moment late, and his chewing slowed, and stopped.
-
-"Fitch," said Linnea, in the gentlest voice I had ever heard from her.
-
-"I didn't mean..." He swallowed. "I only meant it's a lot of picks. Maybe there was a lot of wood."
-
-"Read on," said Linnea to Ferrow.
+It sounded so sensible that I stopped listening. Fitch, who was sitting under the Table with a biscuit, out of the way, said that his mum had got through one bread knife in seven years, and nobody paid that any attention either.
 
 He read on. He read of wedges and of hafts and of a great many mules. He read the tenth slab and the eleventh, and the twelfth, in which the writer, for no reason I could see, stopped to record that on the sixth day of the season the cook had died, and that his broth was missed. I noticed that Linnea's pencil lingered on that. The thirteenth slab was oats, again, and the fourteenth, which was the last of the trail, was nothing but a list, in neat columns, of numbers. Each number was a count of hands. They rose, season by season, and then at the bottom, where I'd have expected them to fall, they stopped dead at the seventh season and did not begin again.
 
 I don't think any of us understood it. I think we only felt it, as you feel a stair that isn't there.
+
+Sorrel had pushed the scarf up off one eye. "Somebody stopped," she said.
+
+"The tally stopped," said Linnea.
+
+"No. Somebody was doing it." Sorrel lay looking at the slab. "You don't leave off in the middle of a column because you've run out of things to count. You leave off because you can't stand to put down the next one."
+
+Linnea opened her mouth, and looked at the figures, and shut it. She made a small mark in her margin, the one she uses for things she means to come back to, and after a moment she made it again.
 
 "That's all," said Ferrow. He folded his tied hands. "The fourteenth ends in the middle of a line. It says *and of those who.* And then there's the hook, and the loop, and the number, which is your mother's cradle." He looked up at last. "I confess I've read duller books. I don't find that I mind. But I can tell you what I have no taste for, and that is being kept out of a thing. I am not a man who's ever been shown in."
 
