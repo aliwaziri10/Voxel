@@ -1,125 +1,155 @@
-# Chapter 32: The Afternoon
+# Chapter 32: Whose Mark
 
-Ferrow had not reached the first bend before I had one leg over the stile.
+"It's a hook," I said.
 
-"Stop," said Linnea.
+"I can see that it is a hook, Master Thale." The Speaker held the scrap between two fingers, a little away from her, as one holds a mouse by the tail. "I did not ask what it is. I asked whose."
 
-"He said the afternoon."
+"Everybody's."
 
-"I heard him. I also heard him wish you to hear it." She had the ledger open against her hip and was not looking at it. "A man who has a whole afternoon to do a wicked thing does not stop to tell you about it unless he wishes you to run. Where will you run?"
+"That will not do."
 
-"To the Hall. To Anselm."
+"It's true, though. You've got to see it from the top of the Fifth." I kept my voice flat and slow, the way Linnea had made me practice on Sorrel in stockings. "There are hooks all along the wall there, and a line on every one, and if you want to say which line is yours without writing, you draw a hook. It's what the Fifth does instead of a cross. They've done it for thirty years. Ask any of them."
 
-"Yes. So would anybody." She shut the book. "Run, by all means. Only run knowing that he has thought of it."
+"I have asked the Fifth," said the Speaker. "For thirty years. They tell me about the weather."
 
-I stood astride the wall. My two halves were very different. The leg on the hill side was an ordinary leg, heavy and tired, with a bare heel where a boot ought to be. The leg on the other side was already trying to leave me. The cold came up it from the toes, into the knee and the hip, and I had not felt it for days, and it was so sweet that for a moment I could think of nothing else.
+Behind me, very quietly, Linnea breathed out.
 
-Dross had not gone down with his master. He stood on the path below the stile with the look of a person who has burned his own house and is wondering where he will sleep.
+It was the best I had. It was also true, and I could feel her weighing it, and I could feel her find that it weighed exactly what I had said and not a grain more. She turned the scrap over. The back was blank. She turned it again.
 
-"I have not been dismissed," said Dross. "I was looked at."
+"Then it is a Fifth hand," she said. "A Fifth hand has been letting down bread, on a line, into a place that has been posted closed, and has told the people inside that it is being watched." She laid the scrap on the clean leaf and smoothed it flat with her thumb. "That is a crime with a name. I did not think that I should have to learn it today."
 
-"Come with us," I said.
+"What's it called?" said Fitch, with great interest.
 
-"I have said a thing twice. I do not think that I could run as well." He unlaced his boots. He did it slowly, the left and then the right, and set them on top of the wall side by side. "I counted your boots. There is one. I find that it troubles me more than anything else that has happened."
+"Feeding a closing."
 
-They were far too big. I stuffed the toes with sacking and tied them round the ankles with string, and Dross stood in his grey stockings on the sharp path and regarded them on my feet with deep satisfaction.
+"What's the punishment?"
 
-"Two," said Dross.
+"Fitch," said Linnea.
 
-Then there was my aunt. We could not carry her down. The surgeon had said that the leg was to bear no weight, and a leg on a floating door bears none, but a floating door going down a hill at speed bears whatever it hits. She saw me look at her and she saw me work it out.
+"I only want to know what to say if somebody asks."
 
-"No," said Cindra.
+"Master Dross," said the Speaker.
 
-"I cannot leave you. There is nothing in the paper now. They can come over."
+She did not raise her voice. She had a way of calling that went up the stair like a thin wire and arrived at the other end unbent, and in the long wait afterward I heard the two pairs of boots start down. I had been so careful all day to keep her away from that leaf. Now she wanted the two men who read what was written, and she was sitting on the leaf with her whole weight, and there was nothing in the world I could do about it.
 
-"They can come over as what?" She pointed her poker at the plate. "In here a Warden is a man in a coat. So is that great soft lump, but he is a much larger man in no coat at all, and I have a poker, and I am in a very poor temper." She looked at Fitch. "Can you hit anybody?"
+"I can't hold it," said Linnea, in my ear. "Tell me you can hold it."
 
-Fitch considered it honestly.
+"I'm held myself."
 
-"I could sit on them," said Fitch.
+"That's not an answer."
 
-"Then you will sit." She caught my sleeve and pulled me down till our foreheads touched. She smelled of fever and barley and smoke. "I have kept you alive for eleven years by keeping you next to me. It was the only way that I knew. It is a bad way now. Get along."
+They came down the pale path in the light of Dross's lamp. He had his bad arm folded against his coat and the roll under it, and behind him came the young Warden who carried the poles, who had never in the whole of the autumn said a word that was not *yes*. He said it now to the Speaker, and she had barely finished her sentence.
 
-"The knock," I said.
+"Haul it," she said. "Gently. I wish to see what is on the other end."
 
-"Three and one. If it is not three and one you do not come, you hear? Not for any noise that I make."
+The line still ran from the dishcloth, through Fitch's fist and up over the second wall into the dark. The young Warden took it from him, quite politely, and Fitch let go of it, and then did the one thing none of us could have planned.
 
-"That is backward."
+He sat down on it.
 
-"I am a sick woman," said my aunt, and let go.
+He did it very slowly, as if he had not made up his mind. He folded his legs. He took the loop of line in both hands and put it under himself and spread out his coat, and he beamed at the Warden across the width of a good deal of baker.
 
-We were four on the path: Sorrel, Lucan, Linnea and I. The girl with the plait made five, for she would not be left, and when Linnea began to explain why she must be she had already gone on ahead.
+"I'm very sorry," said Fitch. "I don't think that I can get up."
 
-We could not take the path to the bottom, for the lanterns were on it. Lucan led us off at the second bend onto a shoulder of bare rock that dropped to the highest roofs of the quarter. From there it was a drop of a cage and a half to the tiles. I had Linnea's pole through my belt and the girl on my back and Sorrel by the hand, and I looked at Lucan.
+"Sir," said the young Warden.
 
-"Do not ask me if I am sure," said Lucan.
+"It's my knees."
 
-"I was going to ask you to take your scarf out of my mouth."
+The Warden took hold of the line and pulled. Everyone watched it come up out of the dust, taut, and reach the place where Fitch was sitting, and not go any farther. He pulled harder. He got his foot up on a stone. Fitch sighed and moved six inches, and the line went six inches with him.
 
-We jumped. It was not like the night at his father's house. I had been a week without the cold, and it came back to me as water comes back into a pipe, all at once and knocking. I did not have to coax it. I let out what I thought was enough and we hung over the roofs like four leaves and a small thistle, scarcely sinking at all. I had to take some of it back. That was new. I had never before had so much that I needed to take any of it back.
+Lucan stared at the roof like a man counting spiders so that he would not laugh.
 
-Linnea noticed. Her face was very close to mine. "You have rested," she said.
+Ferrow had been watching with his head on one side. "Madam," he said. "The form treats a line laid before a hearing as an exhibit. An exhibit stays where it lies until the hearing is closed. It is not to be moved by any person."
 
-"On a dead rock."
+"Henrik, I wrote that clause."
 
-"Hm," said Linnea, and did not write it, since she had no hand free, and I could see that it cost her.
+"I know that you did, madam. I have read it very often, and it says *any person*."
 
-From the third roof we had a view straight down the ridge road, and there was Ferrow. He was a very long way below us, walking with his neat short steps, and the two chair poles bobbed behind him, and he was going toward the first door in the first wall. He did not look up. He did not hurry. The door opened for him while he was still twenty paces from it.
+"Master Pennywhistle," said the Speaker. She didn't sound angry. She sounded a little like my aunt, on the Rim, when a goose got in the house. "You are impeding the hearing."
 
-"He has to go by the streets," said Lucan. "Door by door. We do not."
+"Yes."
 
-It was the first good thing that had occurred to any of us since the carts. We went over the walls. A Slate wall is made to shut a street, and it shuts it very well, but it does not shut the air above it. I carried them over one at a time or two at a time, according to how they would agree to be held. At the third wall a grey Warden in the street saw us and opened his mouth, and Sorrel gave him a look of such mild surprise that he shut it again and seemed to think that the mistake was his.
+"That will be written."
 
-We came down on the gatehouse roof of the House a little after noon.
+"I thought it might."
 
-I had never heard it quiet. It is not a quiet house. There is always a pot, or a quarrel, or somebody on the stair who has lost a sock. The gate stood open with the bar on the flags. Ladles lay in the yard. A child's shoe stood in the trough, full of water, very upright, like a little boat. The great soup copper was on its side, and somebody had trodden in what was in it and walked away across the stones, and I followed the prints with my eye to the gate, where they stopped.
+"It will be written that Master Pennywhistle sat on the line and was held for it."
 
-"Do not look at the small ones," said Linnea. She meant the prints. She was looking at them.
+"Is that on the same page as the egg?"
 
-"Six," said the girl with the plait. "Or seven. You said."
+For one moment I thought that she would laugh. Her mouth moved. It stopped, and she took up her pen and wrote, and Fitch got a very small, very pleased look on his large face and did not budge an inch.
 
-She put two fingers in her mouth and gave a whistle in three falling notes. It was not a thing that I had ever heard. I think that it was what the third rank did at the wall when the grey Warden was coming, or when he had gone. For a long moment there was nothing. Then, from under my feet, very small, came the same three notes backward.
+"It's moving," said Sorrel.
 
-They were in the coal cellar. There were five children, the smallest with a ring of black round each eye where she had rubbed them, and with them, sitting on Anselm's bucket with a goose's feather in his hair, was the young Warden who had peeled the onions.
+She had said nothing for a long time. She sat at the end of the row with her palms flat on the floor, as she does, and her eyes were open and fixed on the black above the second wall. I knew that look. She was listening to a place that was not the room.
 
-He stood up so fast that he struck his head on the vault.
+"What is?" said the Speaker.
 
-"I did not go," said Slate. He had never given any of us his name, and Fitch had never stopped calling him by his Gift, and by now he answered to it. "They read my mother's name. I did not go. I shut them in here and I put the lid on." He showed me what he meant. Where the steps came down there was a slab of new stone leaning against the wall, with his two hands printed in it. "It was the only wall I ever made that I wanted."
+"The line." Sorrel did not turn her head. "Not because he's pulling. Up there. Somebody's got it in both hands and they're thinking."
 
-"Did they take her? Your mother?"
+"Then she has cause to be afraid," said the Speaker, with great satisfaction, "and we shall see her. Master Dross, a second man to the line."
 
-"I do not know." He rubbed his head. "I do not know, I do not know. There is a knocking."
+"Madam," said Dross.
 
-We all stopped breathing. The old iron pipe came out of the cellar wall at the height of my knee and went in again. It was quite silent.
+"Is there difficulty?"
 
-"Before," said Slate. "Before you came. I did not know what it was. It went on and on."
+"I have counted what is on the line." His eyes had gone a little round. "I have counted it twice. It is not going up."
 
-"Three and one?"
+"It is going down."
 
-"It was not three and anything. It was long." He drew his hand through the air, slowly, from one side to the other.
+All of us looked.
 
-A long scrape is danger.
+The line was moving through the Warden's hands, but the wrong way. It was coming. It lay in the dust in loops, and in front of the loops the end was running out over the wall in a long smooth whisper like a snake being poured, and as we stared the whole of it came in a rush. Dust jumped off the path. It poured in a gray stream over the second wall and across the floor of the hall, fathom upon fathom, a flour-sack line, three strands and a knot, and it went on coming. I had not known that there was so much line in the world. The loaf was a bead on it. It struck the floor and lay quiet. Then the very last of the line came down out of the dark and fell across Fitch's shoulder with a small tap, as a hand might.
 
-I was on my knees with my ear to the iron before I knew that I had moved. It was cold and it hummed with nothing. I knocked three and one with the handle of a ladle. I waited. I knocked it again.
+It had no other end. The end was cut. I could see the pale edge of it, as clean as bread.
 
-Somebody at the far end of a mile and a half of rock struck the pipe one great blow, which rang in my skull like a pan, and after it came nothing at all.
+"Well," said the Keeper, who had not opened her eyes, "that's a girl who has been told that a thing is a trap."
 
-"That was not Cindra," said Sorrel, very low. "She has not the arm for it today."
+Nobody said anything. The young Warden held a heap of line in his arms and looked down at it, and then at Dross, and Dross looked at nothing at all.
 
-"It is Fitch."
+I had been waiting for the feeling that you get when a thing is saved, and it did not come. What came was colder. There was no one at the other end of that line now. There was no cistern crack with a girl in it, no loaf, no every second night. She was up there on a ledge with a knife in her hand and all of it behind her, and she had done it so that nobody could haul her out by the hair. And I knew what it had cost her. Nobody cuts the last line to a friend without sitting afterward with her hands in her armpits.
 
-"It may be Fitch," said Linnea. "It may be anybody who has found a poker."
+"That's the bread," said Linnea, so low that only I heard it. She had taken her pencil from behind her ear, and she was not writing. "Emrys. That is the last of the bread."
 
-I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and very clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the grey lid of the hut, and above it the stile, which was too small to see and which I saw.
+"We've a loaf."
 
-On the goat path there was a chair. It was going up.
+"We've a loaf and eight mouths. That is a day's food for three, if nobody is greedy, and I include Fitch in that, heaven help us." She wet her lip. "She's not coming back down. If she did it to be safe, then it's the only thing she could have done, and it has taken our dinner with it."
 
-Two men carried it, and four more walked behind, and in front of them all, taking his time, went a small upright figure in a new grey coat. We had watched him go in at the door of the first wall. He had gone in at the door, and waited while we bounded over his head toward the city, very pleased with ourselves, and come out again.
+Fitch was holding the end of the line in his lap like a pet. He had stopped looking pleased.
 
-"He did not want the old man," said Lucan, beside me. "He has the old man. You do not fetch a thing that is in your cupboard."
+"I'll eat the bit with the scrap," he said, in a very small voice. "I'll eat the crust. She'd want it eaten."
 
-Linnea came up the ladder a rung at a time. She looked at the hill until she had it, and her mouth became very small.
+"You will do no such thing," said the Keeper. "It's my loaf."
 
-"He wanted you off the plate," she said, "and her on it."
+The Speaker had watched all of this without a word. I do not know what she had expected to see at the other end of that line. I think that she had wanted a thing to be afraid of, a conspirator, an Office man, a Slate hand with a hammer. What she had got was a baker sitting on a heap of string, and an old woman asleep on the floor, and a cut end. She looked at it for a long time.
 
-By then the chair had reached the stile. It stopped there. The small grey figure put one glove on the top stone, as I had seen him do so often, and stood for a moment, and then he lifted his foot and stepped over.
+"You see," she said, not to any of us, "I am obliged to be quicker than a child with a knife."
+
+"Madam?" said Ferrow.
+
+"It is nothing, Henrik." She folded the scrap, and then folded it again, and put it away in the inside of her coat, where she kept the other papers. When she took her hand out she was holding nothing. "There is a person above us who can cut a line quickly and who will, I think, be very hungry. She is not to be hurt. Master Dross, you will make a note that she is not to be hurt. Is that understood?"
+
+"Yes, madam."
+
+"Say it to the leaf."
+
+"The person is not to be hurt," said Dross, to the leaf, with such relief that it was all I could do not to like him.
+
+I have thought since about that. She wrote *Feeding a closing* and she wrote *a Fifth hand* and she wrote nothing at all about a name. Perhaps the Speaker knew exactly who. Perhaps she was a woman who did not want to know. I do not think that I shall ever find out, and I have stopped minding which.
+
+"Now," said the Speaker.
+
+She put her pen down. She took off her spectacles, which I had never seen her do, and held them in her lap, and without them her face was much older and much less certain of where it was.
+
+"I have sat on this sill for a good while," she said. "I have heard about an egg, and porridge, and a mother, and a baker's knees. I have heard a boy who will not say who carried an old man, and I have heard that he will not, and I have written it down. I find that I have not yet heard one word about the thing for which I came."
+
+Her hand moved on her knee. It did not point. It indicated, I think, the whole length of the hall, the nine walls and the shelves and the floor that weighed you. And under the Table, a little to my left, the lid.
+
+"Let us have it plainly," said the Speaker. "I was told that the room has a Ledger. I was told that my predecessors have, for four hundred years, been satisfied to shut a door on it. I have never been told what it says."
+
+I felt Sorrel's hand close on my sleeve.
+
+"Master Thale. You are the one who can read the old script. I am told that you read it first. Master Dross, you will light the second lamp." She put the spectacles on again. The old woman came back into her face, all at once, like a door shutting. "You will go to the iron, Emrys, and read to me everything that is under it, aloud and in order, and I will write what you read. And Master Dross will hear it. And Master Ferrow, since he has been so careful of the form, may stand at my elbow and see that I do not make a mistake."
+
+I looked back at Linnea. She shut her eyes once and opened them, which in her means *do it*, and also means *I am sorry*. Behind her Lucan had stopped smiling, and the Keeper, who I had thought was asleep, had her one eye open and fixed on the iron.
+
+It was the one thing that I had been afraid she would ask.
