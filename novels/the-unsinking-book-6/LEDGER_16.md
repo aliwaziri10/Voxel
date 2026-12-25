@@ -6,6 +6,12 @@ Another session claimed ch.1 to 40 at 11:15 IST and has pushed no stamp yet. To 
 Front session: skip any chapter stamped below.
 
 ## Stamps
+ch.23 READ (2026-12-25 IST). No change.
+ch.24 READ (2026-12-25 IST). No change.
+ch.25 READ (2026-12-25 IST). No change.
+ch.26 READ (2026-12-25 IST). No change.
+ch.27 READ (2026-12-25 IST). No change.
+ch.28 READ (2026-12-25 IST). No change.
 ch.35 READ (2026-12-25 IST). No change. Checked: who holds the leaf, the line, Sorrel's ache, the wall gap.
 ch.36 READ (2026-12-25 IST). No change. Checked: autumn timeline, Emrys's age, Anselm's Terrace, two masons.
 ch.37 READ (2026-12-25 IST). No change. Checked: eight people, three hands of stone, Anselm's limit of depth.
