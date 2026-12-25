@@ -58,7 +58,7 @@ I had no answer to that. I hunted for one, because walking up into that coat had
 
 Fitch had not let out an inch. "Law of the hall," he said. "You don't untie while the lamp's lit." He thought about it. "I wasn't going to anyway."
 
-The frost was real. It lay on the iron in a gray fur, thickest round the notches, and it was still spreading inward toward the middle while we watched. The Keeper dragged herself along the pale path on her knees and put out her hand, and snatched it back.
+The frost was real. It lay on the iron in a grey fur, thickest round the notches, and it was still spreading inward toward the middle while we watched. The Keeper dragged herself along the pale path on her knees and put out her hand, and snatched it back.
 
 "It stung," she said. She sounded offended. She tried again, set her palm down, held it for five breaths, and took it away with the skin white. "I can't. I've nothing left to stand it with."
 
@@ -172,7 +172,7 @@ Ferrow stood with his face turned up. He didn't move for so long that Fitch look
 
 *Ring.*
 
-A crack as long as my leg opened in the dark. A stone the size of a loaf dropped out of it, turned once in the lamplight, and struck the top of the third wall. It was followed by a rush of others, and a gray rope of dust, and a single block as big as Fitch's chest that landed flat on the pale path between us and the door.
+A crack as long as my leg opened in the dark. A stone the size of a loaf dropped out of it, turned once in the lamplight, and struck the top of the third wall. It was followed by a rush of others, and a grey rope of dust, and a single block as big as Fitch's chest that landed flat on the pale path between us and the door.
 
 Nobody was hit. I'd started to say so when the floor went down.
 

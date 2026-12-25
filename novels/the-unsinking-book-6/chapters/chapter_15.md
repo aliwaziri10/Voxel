@@ -8,7 +8,7 @@ We heard him long before we saw him. There was a thump, and a long skid, and a w
 
 "Don't you dare," said Linnea. "Keep on. Look at the iron."
 
-Lucan kept on. He fixed his eyes on Anselm's hand and didn't take them away again, even when the lantern came bobbing round the last turn and showed him who it belonged to. The Sergeant was a short, thick man with a gray mustache and a coat buttoned wrong. He had a wedge in one fist, keen as a razor. He landed at the bottom of the stair, got up, dusted himself, and came straight to the door.
+Lucan kept on. He fixed his eyes on Anselm's hand and didn't take them away again, even when the lantern came bobbing round the last turn and showed him who it belonged to. The Sergeant was a short, thick man with a grey mustache and a coat buttoned wrong. He had a wedge in one fist, keen as a razor. He landed at the bottom of the stair, got up, dusted himself, and came straight to the door.
 
 "Right," he said. "Which one of you's the boy?"
 
@@ -66,7 +66,7 @@ I looked at the floor. It had been swept nearly bare. There was Lucan, who was n
 
 "No," said the Keeper.
 
-She'd rolled onto her elbow. Her face was as gray as the grit. She pointed, not at Ferrow, at the first wall.
+She'd rolled onto her elbow. Her face was as grey as the grit. She pointed, not at Ferrow, at the first wall.
 
 "Take the oats," she said.
 

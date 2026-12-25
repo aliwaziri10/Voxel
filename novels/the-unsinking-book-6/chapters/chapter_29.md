@@ -160,7 +160,7 @@ The lamplight didn't move for a long while. Outside I could hear her get her bre
 
 "I wrote out the form this summer. Wait at the head of the stair."
 
-The boots went. We listened to them all the way to the end of the passage and up, until there was nothing left to hear. Then the lamp was set down on the stone. Her shadow came across the floor, very small. It bent, and stuck, and bent again, and I heard the stick clatter and roll. When I put my eye back to the gap she was sitting on the black sill with her shoulder to the jamb, like a woman on her own doorstep. Her gray hair was pinned flat, and her spectacles hung on their cord, and she had ink on her right cuff. Her ankles were swollen over the tops of her shoes. She didn't look into the hall. She took off the spectacles and held them in her lap.
+The boots went. We listened to them all the way to the end of the passage and up, until there was nothing left to hear. Then the lamp was set down on the stone. Her shadow came across the floor, very small. It bent, and stuck, and bent again, and I heard the stick clatter and roll. When I put my eye back to the gap she was sitting on the black sill with her shoulder to the jamb, like a woman on her own doorstep. Her grey hair was pinned flat, and her spectacles hung on their cord, and she had ink on her right cuff. Her ankles were swollen over the tops of her shoes. She didn't look into the hall. She took off the spectacles and held them in her lap.
 
 "I am very tired," said the Speaker, to no one that she could see. "I have been a long way on bad legs. I'm not going to shout."
 

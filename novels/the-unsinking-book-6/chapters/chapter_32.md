@@ -98,7 +98,7 @@ She had said nothing for a long time. She sat at the end of the row with her pal
 
 All of us looked.
 
-The line was moving through the Warden's hands, but the wrong way. It was coming. It lay in the dust in loops, and in front of the loops the end was running out over the wall in a long smooth whisper like a snake being poured, and as we stared the whole of it came in a rush. Dust jumped off the path. It poured in a gray stream over the second wall and across the floor of the hall, fathom upon fathom, a flour-sack line, three strands and a knot, and it went on coming. I had not known that there was so much line in the world. The loaf was a bead on it. It struck the floor and lay quiet. Then the very last of the line came down out of the dark and fell across Fitch's shoulder with a small tap, as a hand might.
+The line was moving through the Warden's hands, but the wrong way. It was coming. It lay in the dust in loops, and in front of the loops the end was running out over the wall in a long smooth whisper like a snake being poured, and as we stared the whole of it came in a rush. Dust jumped off the path. It poured in a grey stream over the second wall and across the floor of the hall, fathom upon fathom, a flour-sack line, three strands and a knot, and it went on coming. I had not known that there was so much line in the world. The loaf was a bead on it. It struck the floor and lay quiet. Then the very last of the line came down out of the dark and fell across Fitch's shoulder with a small tap, as a hand might.
 
 It had no other end. The end was cut. I could see the pale edge of it, as clean as bread.
 

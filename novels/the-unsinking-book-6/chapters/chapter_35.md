@@ -26,7 +26,7 @@ Ferrow sat in the shallow hollow with his knees together and the Keeper's should
 
 Fitch considered this and let it pass, which shows how upset he was.
 
-I held out my hand to Linnea. She looked at it, and at me, and then she hugged the little gray book to the front of her jacket with both arms.
+I held out my hand to Linnea. She looked at it, and at me, and then she hugged the little grey book to the front of her jacket with both arms.
 
 "No," she said.
 

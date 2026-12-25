@@ -76,7 +76,7 @@ So I did. It was less than before. I couldn't feel the end of my own thumb.
 
 Then they struck the cistern's old drain.
 
-I knew because the noise changed from a rattle to a long hiss. It wasn't water. It was grit, four hundred years of it, fine and dry, and it came down in one unbroken gray cord, thick as my leg, straight into the third ring of the hall. You can't pick that up by the lump. Sorrel dug and it filled in behind her hands.
+I knew because the noise changed from a rattle to a long hiss. It wasn't water. It was grit, four hundred years of it, fine and dry, and it came down in one unbroken grey cord, thick as my leg, straight into the third ring of the hall. You can't pick that up by the lump. Sorrel dug and it filled in behind her hands.
 
 "Down," said Linnea. "Down, down, *faster*, you're two knuckles low!"
 
@@ -98,7 +98,7 @@ A third. We could nearly keep pace with a third.
 
 "Sorrel!" said Linnea. "Is she breathing?"
 
-Sorrel didn't stop to look. She was on her knees in the grit to the wrists, gray from hair to chin. "I can hear her," she said. "She's cross. She's all right." She filled another pack. "He isn't."
+Sorrel didn't stop to look. She was on her knees in the grit to the wrists, grey from hair to chin. "I can hear her," she said. "She's cross. She's all right." She filled another pack. "He isn't."
 
 She didn't have to say who. Anselm sat with the dust settling on his head and shoulders, so that he looked like an old statue in a yard, and he had not shifted by a finger. The numbers came out of him on the same four notes. But he was taking a breath now in the middle of them, where before he'd taken it at the end, and each breath had its catch at the top. The biscuit was still by his knee.
 

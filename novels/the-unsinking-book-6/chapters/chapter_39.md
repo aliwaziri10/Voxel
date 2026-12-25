@@ -60,17 +60,17 @@ Anselm laid his hands on the stone. He didn't need us to lift them. He had saved
 
 "One," I said, as if I meant it.
 
-He took the next on the second note. The three notes went round, cracked and wet and enormous in that narrow place, and the stone turned dark under his palms. This time no voices came from the far side. The masons had taken it that the wall was made and gone to their beds, and there was nothing over us to tell it to stand. It ran. It came down round his wrists in gray folds and crept off sideways into the sides of the shaft, obliging as batter, and before he had reached twenty there was a hole with rain coming through it.
+He took the next on the second note. The three notes went round, cracked and wet and enormous in that narrow place, and the stone turned dark under his palms. This time no voices came from the far side. The masons had taken it that the wall was made and gone to their beds, and there was nothing over us to tell it to stand. It ran. It came down round his wrists in grey folds and crept off sideways into the sides of the shaft, obliging as batter, and before he had reached twenty there was a hole with rain coming through it.
 
 Rain. I had forgotten that it was wet.
 
-At thirty the hole would take Linnea. She came up past me on the irons, very close in the tight place, and stopped beside the old man with her mouth open to say a thing. He shook his head without breaking the count. She shut her mouth. She touched his shoulder with two fingers and went up into the gray.
+At thirty the hole would take Linnea. She came up past me on the irons, very close in the tight place, and stopped beside the old man with her mouth open to say a thing. He shook his head without breaking the count. She shut her mouth. She touched his shoulder with two fingers and went up into the grey.
 
 Lucan followed. He didn't stop, and I thought badly of him for it until I saw, from underneath, that he was crying too hard to find the irons and was doing it all by feel. His bad knee banged every rung. At the lip he hung for a moment with his legs kicking, and said, down the hole and to nobody who could answer, "I'll do the leeks." Then Linnea got him by the collar.
 
 Anselm's eyebrows went up. He sang forty-one a shade louder than he had sung forty.
 
-Fitch needed more. At fifty the hole wasn't wide enough, and at sixty it still wasn't, and I could see the trouble, which was that the stone at the edges had begun to remember what it was. Anselm saw it too. His count slowed. Each number had to be hauled up from a long way down. He lifted on the sixty as though he had come to a landing, and pushed, and there was blood at the corner of his mouth, and the gray folds drew back another finger. Another.
+Fitch needed more. At fifty the hole wasn't wide enough, and at sixty it still wasn't, and I could see the trouble, which was that the stone at the edges had begun to remember what it was. Anselm saw it too. His count slowed. Each number had to be hauled up from a long way down. He lifted on the sixty as though he had come to a landing, and pushed, and there was blood at the corner of his mouth, and the grey folds drew back another finger. Another.
 
 "I can't," said Fitch. His shoulders were in it and no more. "I'm too much. Leave me, Em. I'll go back and see to the oats."
 
