@@ -12,7 +12,7 @@ Her pen stopped above the leaf.
 
 "You told Fitch he could."
 
-Something that might have been a cough came from behind me. It might also have been Linnea dying. The Speaker looked at me over her spectacles for a long moment, and I thought she was going to tell me that I wasn't Fitch.
+A noise that might have been a cough came from behind me. It might also have been Linnea dying. The Speaker looked at me over her spectacles for a long moment, and I thought she was going to tell me that I wasn't Fitch.
 
 "Yes," she said instead. "I did say that. Where do you please?"
 
@@ -34,7 +34,7 @@ It was true. I'd like that understood, because I've been called a liar since, an
 
 "No. But she made it."
 
-The Speaker didn't move. I watched her decide whether this was the sort of thing that went on a leaf. She had a small crease between her eyes, and it got deeper, and then she dipped the pen again.
+The Speaker didn't move. I watched her decide whether this belonged on a leaf. She had a small crease between her eyes, and it got deeper, and then she dipped the pen again.
 
 "Her name," she said.
 
@@ -78,15 +78,15 @@ The Speaker didn't look at him. "Weather," she said, "is not a department." She 
 
 "Then we have disposed of you, and we may go on. Who carried them?"
 
-"I did, some of the way."
+"I did, part of the way."
 
-This was also true. I'd had Linnea over the worst of the broken steps in spring, and she'd complained the whole time about where I was holding her. The Speaker wrote *himself*, and looked faintly disgusted at having to.
+This was also true. I'd had Fitch down the wall road in autumn, held light on a rope, and he'd complained the whole way about where I was holding him. The Speaker wrote *himself*, and looked faintly disgusted at having to.
 
-"Some of the way," she said. "Let us be exact. You went home. Don't trouble to tell me that you did not, for Miss Drummond has some color in her face and there is chalk on the other one's sleeve which is Rim chalk. You went home and you came back. That old man did not walk down those stairs." She didn't point. She didn't have to. Anselm lay where all of us could see him, with his mouth open, dragging in air that nobody else was having any trouble with. "Who carried him? This autumn. Whose hands?"
+"Part of the way," she said. "Let us be exact. You went home. Don't trouble to tell me that you did not, for Miss Drummond has color in her face and there is chalk on the other one's sleeve which is Rim chalk. You went home and you came back. That old man did not walk down those stairs." She didn't point. She didn't have to. Anselm lay where all of us could see him, with his mouth open, dragging in air that nobody else was having any trouble with. "Who carried him? This autumn. Whose hands?"
 
 There it was. She hadn't been a long while finding it. She'd let me ramble as far as my mother, the way you let a calf run to the end of its rope, and then she'd simply picked up the rope.
 
-I might have said that he walked. He had walked, some of it, stopping every few steps with his forehead against the wall. But that wasn't what she'd asked, and I had a notion that if I once handed her something crooked she'd have the right to throw out all the rest, my mother along with it.
+I might have said that he walked. He had walked, part of it, stopping every few steps with his forehead against the wall. But that wasn't what she'd asked, and I had a notion that if I once handed her a crooked answer she'd have the right to throw out all the rest, my mother along with it.
 
 "I won't tell you," I said.
 
@@ -136,7 +136,7 @@ That stopped her. I hadn't thought of it until it was out. Dross would come down
 
 She didn't call. She sat with the pen in the air and breathed, and the ink gathered at the point in a fat bead, and we all watched it.
 
-The bead never fell. Something else did.
+The bead never fell. Another thing did.
 
 It came out of the dark over the second wall, turning on the end of a line. It descended in little jerks, the way a thing does when the person letting it down has tired arms. It was round. It was wrapped in a dishcloth with a blue stripe.
 
