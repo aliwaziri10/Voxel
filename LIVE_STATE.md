@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `eaf8aba5` (2026-12-24 20:19 IST).
+Built from commit `f2d66f78` (2026-12-25 09:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -36,6 +36,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f2d66f78` 2026-12-25 09:19 IST: Book 6 drafts: ch.34 boots fix (proofread)
 - `eaf8aba5` 2026-12-24 20:19 IST: Book 6: claim proofread of drafts 31 to 34
 - `7341a9d9` 2026-12-24 20:13 IST: Book 6: expanded draft of chapter 32 (original kept), ledger note
 - `134171dc` 2026-12-24 20:08 IST: Book 6: save pasted chapters 31 to 34 as drafts (verbatim, not yet in chapters; contradictions logged in LEDGER_7)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `dd316acf` 2026-12-24 12:18 IST: Book 6 ch.25 (Counting Men) with ledger part 5
 - `1f502432` 2026-12-24 12:17 IST: Book 6: claim ch.25 (writing)
 - `2e420dcc` 2026-12-24 12:16 IST: Book 6 ch.24 (Regret to Inform) with ledger part 4
-- `8727e7a3` 2026-12-24 12:15 IST: Book 6: claim ch.24 (writing)
