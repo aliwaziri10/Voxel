@@ -30,7 +30,7 @@ Nobody answered. It was a question that is only silly until somebody says it alo
 
 "You don't know that," said Lucan.
 
-"I know what a Gift costs. I've spent forty years paying for mine." He coughed. "The Terraces make the Gifts. You walk down to a Terrace and it gives you one, and I'd say that was the whole of the arrangement. A person who wanted nine thousand picks wasn't standing at the bottom of a hole with Gifts to spare. He'd have used them. He'd have saved the iron."
+"I know what a Gift costs. I've spent thirty years paying for mine." He coughed. "The Terraces make the Gifts. You walk down to a Terrace and it gives you one, and I'd say that was the whole of the arrangement. A person who wanted nine thousand picks wasn't standing at the bottom of a hole with Gifts to spare. He'd have used them. He'd have saved the iron."
 
 "Then what were they digging?" said Fitch.
 
