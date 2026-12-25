@@ -1,0 +1,3 @@
+##TARGET novels/the-unsinking-series/PROOFREAD_STATUS.md
+##ENTRIES
+- 2026-12-25 10:35 IST: LATE CLAIM, Book 6 ch.29 to 36 (Zia chat session). Filed after the work, against the claim rule. Ch.29 to 34: read in full, stamped READ in the Book 6 PROOFREAD_LOG.md; not checked against CROSS_BOOK_FACTS.md, so not DONE. Ch.33 fixed (roll line, Ferrow years, bread count). Ch.35 and 36: written by this session, script check only, stamped SCANNED; they still need a fresh read. No claim held after this line. Note: the LEDGER_8 writing claim on ch.31 to 40 (same date, another session) was under 12 hours old when ch.35 and 36 were written; no TAKEOVER line was filed.
