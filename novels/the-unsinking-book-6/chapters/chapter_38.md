@@ -12,6 +12,38 @@ I didn't say it to the baker. I went and picked up the spoon.
 
 We had tried other things. Linnea made a list of them and struck each one out with a ruled line. Lucan and Sorrel climbed to the wall and hit it with the best jar lid, and it rang, and nobody answered. I floated up and felt round its edge for a long while and found no edge. Fitch had two draws of Clay and nothing made of clay to spend them on. We looked for another stair. The Keeper said there wasn't one, and let us look, and when we came back she said it again in exactly the same voice.
 
+The second night we tried sleeping, to save ourselves, and it did no good, because Lucan talked. He lay on his back with his bad leg up on a cradle's edge and told us about dinners. He didn't mean food. He meant who sat where.
+
+"My father puts the dull ones by the door," he said to the dark. "So they can be let out. There's a chair there with one short leg. I sat in it from the age of eight."
+
+"Were you dull?" said Sorrel.
+
+"I was honest at a party. It comes to the same." He moved his foot. "I keep thinking he'll have filled it. Somebody else wobbling in it, being polite."
+
+"You can have a level one when we get out," said Fitch, with his eyes shut. "My mum's got four. They're all level. She does them with a bit of crust."
+
+Lucan didn't answer for a long while. "She wouldn't want me," he said at last. "I'm excitable."
+
+"She's got seven children," said Fitch. "She won't notice."
+
+There was a noise from Lucan that might have been a laugh, and then he turned over with his face to the wall, and I didn't hear him again until morning.
+
+I got what sleep I could tied to the leg of the Table. When I woke the lamp was down to a blue bead and the Keeper was talking, very low, in the chair.
+
+"No," she was saying. "You're counting it. Don't count it. If you count it you'll hear how long it is."
+
+"What am I to do instead?" said Ferrow.
+
+"Think about your feet."
+
+"I have thought about them exhaustively."
+
+"Think about somebody else's." There was a silence. "You've put a number of people in cold rooms. Start at the first one."
+
+The silence after that was much longer. I heard him breathe. "That will take some time, madam," said Ferrow, and there was nothing smooth in it at all.
+
+"Good," said the Keeper. "We've plenty." And presently she was asleep, with her head against his shoulder, and he sat without moving a muscle till the lamp was trimmed, going, I suppose, from room to room.
+
 Anselm looked at none of it. He was saving his breath. He lay with his eyes shut and his fingers going on his chest, and when I asked him what he was counting he said, "Holes in your plan."
 
 That night he asked to be taken down to the cistern, where the air suited him. I carried him on my own. He weighed about what my coat does.
@@ -62,6 +94,28 @@ I said nothing. There wasn't anything to say that was true.
 
 He was asleep soon after, truly asleep, with his mouth open. I sat beside him with the pebble in my palm. Five white lines. I could feel each of them with my thumb, or I could feel that my thumb was on them, which was as much as it managed now. I didn't want there to be a sixth. I put it away.
 
+While he slept Sorrel came down the irons to us. She came without a lamp. She never needs one for finding people.
+
+"You're loud," she said. She sat down on the wet stone and tucked her hands into her armpits. "I could hear you from the Table."
+
+"He wants me to let him do it."
+
+"I know."
+
+"You could tell me he's wrong."
+
+She looked at the old man for a long while, and at the way his chest went. "I could tell you he's frightened," she said. "He is. He's so frightened it's hard to sit this close."
+
+I hadn't thought of it. He had spoken of holes in my plan and pensions and leeks, and sworn at me, and I had taken it that a man who could be so rude about a thing didn't much mind it.
+
+"Then why's he asking?"
+
+"He's more frightened of the other." She picked at her sleeve. "Of watching us go thin, and being the one who could have, and didn't. He's had that once." Then she added, without looking round, "You want him to stay alive so you don't have to be the one who said yes."
+
+That went in a long way. The water dripped several times. "Is that properly?" I said.
+
+"That's properly. You can do it back." She got up, stiff with cold, and waited while I got my arms under him.
+
 When I brought him back to the hall they were all awake. Linnea had the book on her knees. She had been waiting, and she had it ready.
 
 "We've talked," she said. "Sit."
@@ -80,7 +134,7 @@ I sat. The chair was behind her, and the Keeper's one eye, and Ferrow's two.
 
 "Then he opens it for four," said Lucan, "and you sit here being noble, and we go up and get arrested by the first person with a hat." He leaned forward. "I can't say what you read, Em. I didn't read it. She'll have me in a back room for a week and my father will come and explain that I'm excitable."
 
-Sorrel had not spoken. She was sitting against the second wall with her arms round her knees. I looked to her, because I thought she'd be with me. She usually is, when I'm being stupid.
+Sorrel had not spoken. She was sitting against the second wall with her arms round her knees. I looked to her, because I thought that even after the cistern she might be with me. She usually is, when I'm being stupid.
 
 "He's asked," said Sorrel. "You don't get to say no to being asked just because you don't like the answer he wants." She put her chin down. "You told me I could have it to my face. He's had it to his face. He's the only one of us who has."
 
