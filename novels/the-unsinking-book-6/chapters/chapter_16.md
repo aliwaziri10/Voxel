@@ -50,9 +50,29 @@ Linnea was on her feet. She'd stood up too fast and had to catch hold of the air
 
 "I was going to suggest it."
 
-I looked at Anselm, lying back on the baker with his mouth open. He'd said *not today, not him*. He'd said it on his feet, which he could hardly get on to. But that was before he'd sat down here for me and counted until there was nothing left of him, and it seemed a poor way to thank him, to let it grind.
+"Then let it grind," said Linnea at once. "It's a noise. It isn't falling on anybody. We let it sit there on its teeth, and we get Master Brannoch off it, and when somebody has slept we find out what it does."
 
-Besides, it was mine. I had asked him for it. I had gone round by the back to get it, and there he lay, and it wasn't going to be Fitch or Linnea or the Sergeant who paid for the rest.
+"Yes," said the Keeper. "I said it lies quiet once it's open. I didn't say I wanted to meet what's quiet in there. My teacher told me to keep my hands in my sleeves." Her eye came round to me. "Keep yours, boy."
+
+"Listen to the old girl," said the Sergeant, between two numbers.
+
+It was good advice. I could see that it was. There wasn't a person in the hall with more than half their wits who thought otherwise, and Anselm would have said the same. He had said it already. *Not today, not him.* He'd said it on his feet, which he could hardly get on to.
+
+But my mother had followed this thing through fourteen slabs, and asked about it on a cold stair with no sleep in her, and gone away without the answer. Or with half of it. It was under my hand. If we let it sit until everybody had slept, there'd be Wardens down the stair, or Tobin through the roof, and it would be somebody else who looked, or nobody.
+
+I'd like to say I was thinking of Anselm, and how he mustn't have sat there for nothing. I did think of it. I thought of it second.
+
+"I'm going to lift it," I said.
+
+"Emrys, no."
+
+"You needn't help."
+
+"Of course I needn't help. That isn't the point. The point is that you don't know what happens."
+
+"No," I said. "She didn't either."
+
+Linnea looked at me for two whole numbers. She didn't say that my mother had gone off and not come back. I saw her think of it, and put it away, and I was grateful and a little sorry, because I should've liked something to be angry with.
 
 "If I lighten it," I said, "what happens to me?"
 
@@ -64,7 +84,7 @@ She thought about it honestly, with her eyes shut. "No. Don't think so. You'll j
 
 "Eight hundred and seventy," said the Sergeant.
 
-"Tie him short," said Linnea. "Two knots. Lucan, take the slack. Sorrel, come here and hold his boot. If he says he's all right and he isn't, you tell us."
+"If you're going to be a fool," said Linnea, "you'll be a tied one. Two knots. Lucan, take the slack. Sorrel, come here and hold his boot. If he says he's all right and he isn't, you tell us."
 
 "I will," said Sorrel. "He always says it."
 
@@ -78,7 +98,7 @@ I put both palms on the plate beside the bandaged hand and the big one. The cold
 
 *Light*, I thought.
 
-Nothing happened. It was like trying to lift a house by its doorstep. I had a quarter of myself, and a thinned, ached, hungry quarter at that, and the lid was as wide as a cartwheel and as thick as I didn't know what. I shut my eyes. I thought of the Keeper's collar, and of the Sergeant's neck. Those had gone easily because I'd wanted them to. What did I want this for? I didn't want to see what was under it. I was frightened of what was under it.
+Nothing happened. It was like trying to lift a house by its doorstep. I had a quarter of myself, and a thinned, ached, hungry quarter at that, and the lid was as wide as a cartwheel and as thick as I didn't know what. I shut my eyes. I thought of the Keeper's collar, and of the Sergeant's neck. Those had gone easily because I'd wanted them to. I wanted this. I'd wanted it badly enough to be told no by everyone I trusted, and here it wouldn't come, because under the wanting I was frightened of what was under the iron.
 
 My mother hadn't been. Or she had, and sat down anyway on that stair, too tired to stand, and asked.
 
@@ -162,6 +182,6 @@ Above me there was a soft, heavy thump.
 
 "Nine hundred and one," said the Sergeant at once, at the top of his lungs. "Nine hundred and two. Is that doing anything? Nine hundred and three."
 
-It wasn't doing anything. The count had gone all the way round to the last notch, and there was nothing left in it to turn.
+It wasn't doing anything. The count had gone all the way round to the last notch, and there was nothing left in it to turn. I had been told to leave the thing where it sat. Now it was up, and I was under it, and there wasn't anybody else I could say had done it.
 
 The iron groaned on its pin. I looked up the shaft in time to see the round patch of yellow light turn into a half, as the lid began, without any hurry at all, to swing back.
