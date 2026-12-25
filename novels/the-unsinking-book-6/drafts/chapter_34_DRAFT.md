@@ -14,7 +14,7 @@ We lay on the roof of the Terrace counting house with the Hall in front of us an
 
 It was longer by then. Sorrel had spent the night tying things to it. There was the cord from a flag, and two bell pulls out of the counting house, and Lucan's belt, and at the far end the strap of Linnea's satchel. She lay on her front testing every knot with her teeth.
 
-I had taken off my boots. Dross's boots were no use for climbing. I had Isaura's cord down off my arm and across my knees, and while they argued I shut my eyes and ran it through my fingers. A single knot. A single knot. A fat one. I had got as far as two hundred and ten fathoms when I came to the soft place, where she had stood thinking, and I did not go past it.
+I had taken off Dross's boots, which were no use for climbing. I had Isaura's cord down off my arm and across my knees, and while they argued I shut my eyes and ran it through my fingers. A single knot. A single knot. A fat one. I had got as far as two hundred and ten fathoms when I came to the soft place, where she had stood thinking, and I did not go past it.
 
 "Can you hear anything?" said Lucan to Sorrel.
 
