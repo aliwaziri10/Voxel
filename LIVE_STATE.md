@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e8afc5fc` (2026-12-25 22:51 IST).
+Built from commit `6e37081b` (2026-12-25 22:55 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 22:19 IST | 2026-12-25 22:20 IST | ok |
+| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 22:55 IST | 2026-12-25 22:51 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 22:20 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6e37081b` 2026-12-25 22:55 IST: Book 6 ch.9 revision: the dig is no longer given away; Linnea misreads the picks; Sorrel on the stopped tally
 - `e8afc5fc` 2026-12-25 22:51 IST: Book 6: one proofreading plan with claimable batches of ten (LEDGER_17)
 - `f1253852` 2026-12-25 22:34 IST: Book 6 critical review notes ch.11 to 20
 - `57104e40` 2026-12-25 22:34 IST: Book 6 critical review notes ch.1 to 10
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9c785e4b` 2026-12-25 12:10 IST: Book 6 ch.7: fix hook-mark notches to match cradle 17 and cradle 7
 - `99248930` 2026-12-25 12:09 IST: Book 6: stamp ch.23 to 28
 - `168c718e` 2026-12-25 12:09 IST: Book 6: stamp ch.35 to 38
-- `8905dbf4` 2026-12-25 12:08 IST: Book 6: claim unstamped chapters from the back (38 downward)
