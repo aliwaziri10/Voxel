@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `320b0422` (2026-12-25 11:07 IST).
+Built from commit `8905dbf4` (2026-12-25 12:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 11:03 IST | 2026-12-25 11:07 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 11:03 IST | 2026-12-25 11:07 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 11:07 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8905dbf4` 2026-12-25 12:08 IST: Book 6: claim unstamped chapters from the back (38 downward)
 - `320b0422` 2026-12-25 11:07 IST: Claim Book 6 ch.1 to 40 full read (Zia's order)
 - `e153230e` 2026-12-25 11:07 IST: Merge Book 6 mechanical fixes (gray to grey)
 - `36314418` 2026-12-25 11:03 IST: Warm Enough: mechanical fixes only (gray to grey, invisible chars, double spaces)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c463999a` 2026-12-25 10:36 IST: Book 6: chapter 39 (Three Notes)
 - `c42f17d9` 2026-12-25 10:35 IST: Book 6: chapter 38 (Hungry)
 - `b3a48664` 2026-12-25 10:35 IST: Book 6: claim chapters 38 to 40
-- `77708c4e` 2026-12-25 10:33 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
