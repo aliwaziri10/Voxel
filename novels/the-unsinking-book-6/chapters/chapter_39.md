@@ -12,7 +12,7 @@ We had said our goodbyes below, where he could breathe. The Keeper had called hi
 
 "I'd have driven you mad."
 
-"You'd have driven me to something," said the Keeper. She didn't say to what. She turned his hand over and looked at the palm a long while, at the old white seams in it, and then she laid it back on his chest and patted it flat, as if it were a cloth she had finished folding.
+"You'd have driven me to something better than him," said the Keeper. She turned his hand over and looked at the palm a long while, at the old white seams in it, and then she laid it back on his chest and patted it flat, as if it were a cloth she had finished folding.
 
 Ferrow had shaken the hand next, very formally, and then not known how to stop. "I had you written down as a broken man," he said. "In a file."
 
@@ -27,6 +27,14 @@ Linnea asked if there was anything he wanted written. He thought about it. "Leek
 "Who's to have them? The garden."
 
 He was a long time over that. "Whoever goes and weeds it," he said. "Put that. No names. Whoever kneels down."
+
+Fitch had been waiting his turn with both hands behind him. When it came he knelt and brought them round, and in them was a twist of cloth with a spoonful of dry oats in it, which he had been putting by out of his own share for longer than I like to think.
+
+"For after," said Fitch. "In case you're peckish." Then he heard what he had said, and his whole face began to go, and he didn't know how to take it back.
+
+Anselm looked at the oats. He took the twist with great care and tucked it into his shirt. "Very sensible," he said. "I shall want it." He gripped the boy's wrist above the bandage. "Feed them," he said. "Up there. They'll forget."
+
+Fitch nodded. He couldn't manage anything else, and he went and stood with his forehead against the wall.
 
 He saved me till the last, down at the foot of the irons, while the others were tying up their boots. He had me put my ear close.
 
@@ -94,7 +102,7 @@ The pebble was digging into my hip.
 
 I had been holding on to things since I could remember. A cord. A belt of river stones. My aunt's apron, a long while after I was too big for it. I held this harder than any of them. I could feel every bone in his side. My fingers, that couldn't feel a button, could feel that.
 
-He had smelled of earth the first time I ever stood close to him, and of pipe ash, and he had told me I had feet like a duck. He smelled of earth still, under the oats and the wet. I thought that if I let him go there would be nobody left anywhere who would tell me that I was doing it wrong and stay to see me do it again.
+He smelled of earth, under the oats and the wet, as he had on the best mornings of my life, though I hadn't known that they were the best and had chiefly wanted my breakfast. I thought that if I let him go there would be nobody left anywhere who would tell me that I was doing it wrong and stay to see me do it again.
 
 "You told me you let go of one," I said. My voice had nearly gone. "Is this you doing different?"
 
