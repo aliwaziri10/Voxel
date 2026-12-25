@@ -7,11 +7,11 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **36** (highest: **36**), 79,135 words in all.
-- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_36.md` (pushed 2026-12-25 10:28 IST).
+- Chapters on main: **37** (highest: **37**), 81,298 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_37.md` (pushed 2026-12-25 10:32 IST).
 - Missing numbers below the highest: none.
 - Ledger check: ok (the newest ledger file is not older than the newest chapter).
-- Ledger files: `LEDGER.md`, `LEDGER_10.md`, `LEDGER_11.md`, `LEDGER_12.md`, `LEDGER_13.md`, `LEDGER_14.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`, `LEDGER_9.md`. New entries go in the newest part file.
+- Ledger files: `LEDGER.md`, `LEDGER_10.md`, `LEDGER_11.md`, `LEDGER_12.md`, `LEDGER_13.md`, `LEDGER_14.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`, `LEDGER_9.md`, `LEDGER_ADD_b6_ch37.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
@@ -51,6 +51,7 @@ this block about chapter counts or files, this block is right.
 | 34 | 2,301 | 2026-12-25 10:11 IST |
 | 35 | 2,135 | 2026-12-25 10:25 IST |
 | 36 | 2,111 | 2026-12-25 10:28 IST |
+| 37 | 2,163 | 2026-12-25 10:32 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 ## NEXT: chapter 37
