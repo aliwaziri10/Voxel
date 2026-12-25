@@ -6,7 +6,37 @@
 
 He was wedged in the top of the shaft with the wall a hand above his head. We had built him a seat there out of the three best jar lids, the supper line and the Keeper's blanket, lashed from iron to iron, and he sat in it like an old man on a swing. Sorrel had made the knots. Fitch had tried each of them with all his weight and then tried them again. Anselm's chest was already going like a bad bellows, up there above his line. He had perhaps as long as he could sing, and no longer, and every breath we spent on talk came out of the end of it.
 
-We had said our goodbyes below, where he could breathe. The Keeper had called him an old fool twice and held his hand the whole time she was doing it. Ferrow had shaken it, very formally, and then not known how to stop. Linnea asked if there was anything he wanted written. He thought about it. "Leeks want planting early," said Anselm, and she wrote it down without a smile and underlined it.
+We had said our goodbyes below, where he could breathe. The Keeper had called him an old fool twice and held his hand the whole time she was doing it.
+
+"I've had one man stop with me in forty years," she said, "and it had to be that one." She meant Ferrow, who was standing beside her. "You might have been company."
+
+"I'd have driven you mad."
+
+"You'd have driven me to something," said the Keeper. She didn't say to what. She turned his hand over and looked at the palm a long while, at the old white seams in it, and then she laid it back on his chest and patted it flat, as if it were a cloth she had finished folding.
+
+Ferrow had shaken the hand next, very formally, and then not known how to stop. "I had you written down as a broken man," he said. "In a file."
+
+"Was it a good file?"
+
+"It was very thin." Ferrow went on holding on. "I should like to correct it, and I find that I've nowhere to send the correction."
+
+"Tell the baker," said Anselm. "He'll spread it about."
+
+Linnea asked if there was anything he wanted written. He thought about it. "Leeks want planting early," said Anselm, and she wrote it down without a smile and underlined it.
+
+"Who's to have them? The garden."
+
+He was a long time over that. "Whoever goes and weeds it," he said. "Put that. No names. Whoever kneels down."
+
+He saved me till the last, down at the foot of the irons, while the others were tying up their boots. He had me put my ear close.
+
+"Your mother asked me to teach you," he said. "If you came to it. I told her no."
+
+I drew back to look at him. He had never said a word of it, not in all the mornings on the Winding House stair, not when I was bad at it, which was often.
+
+"I told her I'd had enough of teaching people to fall off things." He breathed. "She said you'd fall off anyway. Might as well have somebody underneath." His eyes shut. "Irritating woman. Usually right. Where's my blanket?"
+
+It was round him already. I tucked it in just the same, with my elbows, and he let me.
 
 Now there was the shaft. Linnea hung below me with the book buttoned inside her jacket and the jacket buttoned inside another. Lucan was under her, and Fitch under Lucan, filling the place from side to side, and Sorrel was last, because she was narrowest and could get by anybody who stuck.
 
@@ -28,7 +58,9 @@ Rain. I had forgotten that it was wet.
 
 At thirty the hole would take Linnea. She came up past me on the irons, very close in the tight place, and stopped beside the old man with her mouth open to say a thing. He shook his head without breaking the count. She shut her mouth. She touched his shoulder with two fingers and went up into the gray.
 
-Lucan followed. He didn't stop, and I thought badly of him for it until I saw, from underneath, that he was crying too hard to find the irons and was doing it all by feel.
+Lucan followed. He didn't stop, and I thought badly of him for it until I saw, from underneath, that he was crying too hard to find the irons and was doing it all by feel. His bad knee banged every rung. At the lip he hung for a moment with his legs kicking, and said, down the hole and to nobody who could answer, "I'll do the leeks." Then Linnea got him by the collar.
+
+Anselm's eyebrows went up. He sang forty-one a shade louder than he had sung forty.
 
 Fitch needed more. At fifty the hole wasn't wide enough, and at sixty it still wasn't, and I could see the trouble, which was that the stone at the edges had begun to remember what it was. Anselm saw it too. His count slowed. Each number had to be hauled up from a long way down. He lifted on the sixty as though he had come to a landing, and pushed, and there was blood at the corner of his mouth, and the gray folds drew back another finger. Another.
 
@@ -62,15 +94,19 @@ The pebble was digging into my hip.
 
 I had been holding on to things since I could remember. A cord. A belt of river stones. My aunt's apron, a long while after I was too big for it. I held this harder than any of them. I could feel every bone in his side. My fingers, that couldn't feel a button, could feel that.
 
+He had smelled of earth the first time I ever stood close to him, and of pipe ash, and he had told me I had feet like a duck. He smelled of earth still, under the oats and the wet. I thought that if I let him go there would be nobody left anywhere who would tell me that I was doing it wrong and stay to see me do it again.
+
 "You told me you let go of one," I said. My voice had nearly gone. "Is this you doing different?"
 
 He couldn't nod. He lifted on the ninety.
+
+And I understood it, hanging there. He had let go of a cord because he couldn't bear any more, and left the people on it to manage. He wasn't asking me to do that. He was holding. His two hands were on the stone and he wasn't taking them off for anything, not for air. All he wanted of me was that I shouldn't pull him off it.
 
 So I opened my arm.
 
 It was the hardest thing that I have ever done with any part of me, and it was only an elbow. I took it away from him an inch at a time. His weight came back to him as my hand left, all of it that there was, and the seat creaked and took it, and he settled into the ropes with his two palms on the stone, exactly where he meant to be.
 
-And something in me stood up.
+And a thing in me stood up.
 
 I can't put it better. It was not like Rise. Rise had been a shove from under. This was as if a shutter had come off, and I could feel the whole shaft above me and the air over the shaft, miles of it, turning, heavy with water, and every one of the four of them up there as plainly as stones in my own pocket. It had cost what he said it would cost. I'd have given it back that instant.
 
