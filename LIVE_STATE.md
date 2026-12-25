@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3fc8589a` (2026-12-25 10:29 IST).
+Built from commit `dc89b392` (2026-12-25 10:31 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,12 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 36 | 36 | 2026-12-25 10:28 IST | 2026-12-25 10:29 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:29 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:30 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `dc89b392` 2026-12-25 10:31 IST: Book 6: claim chapter 37
+- `883a6e61` 2026-12-25 10:30 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
 - `3fc8589a` 2026-12-25 10:29 IST: Book 6: late claim and stamps for ch.29 to 36 (helper files for Merge ledger workflow)
 - `b128374a` 2026-12-25 10:28 IST: Book 6: fix ch.33 (Ferrow years, bread count); refresh handoff to ch.37
 - `1e2890b1` 2026-12-25 10:28 IST: Book 6: chapter 36 (Palm Up); ledger part 13
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d40ec75b` 2026-12-25 09:21 IST: Book 6: ledger for chapter 31
 - `63103b24` 2026-12-25 09:21 IST: Book 6: chapter 31, Who Carried You
 - `4b229831` 2026-12-25 09:19 IST: Book 6: stamp drafts 31 to 34
-- `f2d66f78` 2026-12-25 09:19 IST: Book 6 drafts: ch.34 boots fix (proofread)
-- `eaf8aba5` 2026-12-24 20:19 IST: Book 6: claim proofread of drafts 31 to 34
