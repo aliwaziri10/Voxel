@@ -158,4 +158,4 @@ I was not an idiot. I knew that voice. It was the voice a person uses just befor
 
 "One hour, madam. Then the day is done."
 
-"Then I have one hour to close a hall in form." She said it very mildly. She put her hand into her coat and took out the roll, and she shook it open, all the way down. "You will read the names for the third time. Begin with the Keeper."
+"Then I have one hour to close a hall in form." She said it very mildly. She put her hand into her coat and took out the roll, and she shook it open, all the way down. "You will read the names. Three times each. Begin with the Keeper."
