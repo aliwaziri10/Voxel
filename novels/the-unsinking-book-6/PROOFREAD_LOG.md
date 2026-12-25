@@ -59,3 +59,27 @@ ch.35 SCANNED (commit fbefda38, 2026-12-25 IST). Written by this session; no fre
 ch.36 SCANNED (commit 1e2890b1, 2026-12-25 IST). Written by this session; no fresh read.
 
 ch.37 SCANNED (2026-12-25 IST, Zia chat session, the writing session). Script check only; needs a fresh read.
+
+## Fresh read, 2026-12-25 IST (Zia chat session, back-to-front; claim in LEDGER_16.md)
+Checked against earlier Book 6 chapters and, for particular facts, by search of Books 1 to 5. Books 1 to 5 were not reread in full.
+
+ch.07 READ FIXED VERIFIED (commit 9c785e4b). Hook notches now match cradle seventeen and cradle seven; "last link".
+ch.08 READ. No change.
+ch.09 READ. No change.
+ch.10 READ. No change.
+ch.11 READ. No change. Left: a remembered line ("It has been one warmth...") has no italics.
+ch.12 READ. No change. Left: Lucan's reply about soft ground is split over two paragraphs.
+ch.13 READ. No change.
+ch.14 READ FIXED VERIFIED (commit bb7c93d8). "five people holding their breath" now six.
+ch.15 READ. No change.
+ch.16 READ. No change.
+ch.23 READ. No change.
+ch.24 READ. No change.
+ch.25 READ. No change.
+ch.26 READ. No change.
+ch.27 READ. No change.
+ch.28 READ. No change.
+ch.35 READ. No change.
+ch.36 READ. No change.
+ch.37 READ. No change.
+ch.38 READ. No change.
