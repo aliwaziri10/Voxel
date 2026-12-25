@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1e2890b1` (2026-12-25 10:28 IST).
+Built from commit `b128374a` (2026-12-25 10:28 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 36 | 36 | 2026-12-25 10:28 IST | 2026-12-25 10:26 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:26 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 36 | 36 | 2026-12-25 10:28 IST | 2026-12-25 10:28 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:28 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `b128374a` 2026-12-25 10:28 IST: Book 6: fix ch.33 (Ferrow years, bread count); refresh handoff to ch.37
 - `1e2890b1` 2026-12-25 10:28 IST: Book 6: chapter 36 (Palm Up); ledger part 13
 - `fbefda38` 2026-12-25 10:25 IST: Book 6: chapter 35 (The Gap); ch.33 roll line fix; ledger part 12
 - `9696a019` 2026-12-25 10:24 IST: Book 6: claim chapter 35
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f2d66f78` 2026-12-25 09:19 IST: Book 6 drafts: ch.34 boots fix (proofread)
 - `eaf8aba5` 2026-12-24 20:19 IST: Book 6: claim proofread of drafts 31 to 34
 - `7341a9d9` 2026-12-24 20:13 IST: Book 6: expanded draft of chapter 32 (original kept), ledger note
-- `134171dc` 2026-12-24 20:08 IST: Book 6: save pasted chapters 31 to 34 as drafts (verbatim, not yet in chapters; contradictions logged in LEDGER_7)
