@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c42f17d9` (2026-12-25 10:35 IST).
+Built from commit `c463999a` (2026-12-25 10:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 38 | 38 | 2026-12-25 10:35 IST | 2026-12-25 10:35 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:33 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 39 | 39 | 2026-12-25 10:36 IST | 2026-12-25 10:36 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 10:36 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `c463999a` 2026-12-25 10:36 IST: Book 6: chapter 39 (Three Notes)
 - `c42f17d9` 2026-12-25 10:35 IST: Book 6: chapter 38 (Hungry)
 - `b3a48664` 2026-12-25 10:35 IST: Book 6: claim chapters 38 to 40
 - `77708c4e` 2026-12-25 10:33 IST: Ledger: merge LEDGER_ADD helper files (rows and entries)
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `a29a69f1` 2026-12-25 10:11 IST: Book 6: chapter 34 (Held); ledger part 11 closes claim, logs ch.32 to 34
 - `08314049` 2026-12-25 10:08 IST: Book 6: chapter 33 (Under the Iron); ledger part 11 updated
 - `9dfbe6f7` 2026-12-25 10:06 IST: Book 6: chapter 32 rewritten to follow ch.31 (Whose Mark); claim and ledger part 11
-- `9f26defc` 2026-12-25 10:02 IST: Book 6: chapters 32 to 34 as pasted (Zia order, unproofread); ledger part 10 with known clashes
