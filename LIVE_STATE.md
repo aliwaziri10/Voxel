@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4d47a027` (2026-12-25 23:47 IST).
+Built from commit `16122642` (2026-12-25 23:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:41 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 23:38 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:47 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 23:47 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `16122642` 2026-12-25 23:57 IST: Book 6: claim fresh reader score of ch.1-40
+- `6d4202f6` 2026-12-25 23:47 IST: Book 6: revision row B done; ledger, stamp, handoff
 - `4d47a027` 2026-12-25 23:47 IST: Book 6 ch.4-7: tighten waiting and sums, let the knock and Not yet grow (revision row B)
 - `9ab86852` 2026-12-25 23:46 IST: Book 6: claim revision row B (ch.4-7)
 - `1e5be5bf` 2026-12-25 23:44 IST: Book 6: claim revision row D (ch.10-20)
@@ -49,5 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6e37081b` 2026-12-25 22:55 IST: Book 6 ch.9 revision: the dig is no longer given away; Linnea misreads the picks; Sorrel on the stopped tally
 - `e8afc5fc` 2026-12-25 22:51 IST: Book 6: one proofreading plan with claimable batches of ten (LEDGER_17)
 - `f1253852` 2026-12-25 22:34 IST: Book 6 critical review notes ch.11 to 20
-- `57104e40` 2026-12-25 22:34 IST: Book 6 critical review notes ch.1 to 10
-- `5dc8d131` 2026-12-25 22:19 IST: Book 6: two line fixes (ch.11, ch.20), stamps, ledger and handoff
