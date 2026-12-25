@@ -52,6 +52,8 @@ Linnea was on her feet. She'd stood up too fast and had to catch hold of the air
 
 I looked at Anselm, lying back on the baker with his mouth open. He'd said *not today, not him*. He'd said it on his feet, which he could hardly get on to. But that was before he'd sat down here for me and counted until there was nothing left of him, and it seemed a poor way to thank him, to let it grind.
 
+Besides, it was mine. I had asked him for it. I had gone round by the back to get it, and there he lay, and it wasn't going to be Fitch or Linnea or the Sergeant who paid for the rest.
+
 "If I lighten it," I said, "what happens to me?"
 
 "You go out like that lamp," said Sorrel.

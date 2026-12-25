@@ -62,33 +62,51 @@ The frost was real. It lay on the iron in a grey fur, thickest round the notches
 
 "It stung," she said. She sounded offended. She tried again, set her palm down, held it for five breaths, and took it away with the skin white. "I can't. I've nothing left to stand it with."
 
-"Stand what?" said Anselm.
+The others were watching the roof. I was watching the frost.
 
-She looked at me. I looked hard at Sorrel's scarf.
+There was a thing under that iron which my mother had followed through fourteen slabs and then carried the last link away from. I didn't know what it was. I knew that in an hour or two there'd be two fathoms of broken rock lying on top of it, and that nobody would ever lift that off again. Walking out wouldn't save it. Nothing would, except a person sitting down with his hand on the lid, and there was one person in the hall who had nothing to do with his hands.
 
-"Boy," said Anselm, "you've a face like a shop window. Stand *what*?"
+I didn't stop to think whether I ought. I've tried since to say that I did.
 
-I could've lied. I was working out how when Sorrel said, without lifting her head, "He doesn't want you to know because it's you." She turned over. "Sorry. It's loud."
+"Anselm," I said. "Are you feeling well?"
 
-Anselm waited. He could wait longer than anybody I've met, having had the practice with boys, and he did it with his eyebrows up and his mouth a little open. I lasted about three breaths.
+"Never better. Why?"
 
-"It was my mother's question," I said, "and it was given to me, and I don't want it used."
+"There's a thing that wants doing, and it's done sitting down." I let Fitch's rope bring me round until my face was near his. "It only wants counting. Somebody puts his hand on the iron, and leans a bit, and counts till it's warm again. You're better at it than anyone living."
 
-"Then don't use it. Lend it."
+All of that was true. I'd been careful that it should be.
 
-So the Keeper told him. She told it in half the words she'd used with me, and Anselm listened with his chin on his chest, and when she'd finished he didn't say anything wise. He said, "Is that all? Counting?"
+"Till it's warm," said Anselm. "Is that all?"
 
-"And your weight."
+"That's all."
 
-"I've weight. I've had three of Master Pennywhistle's apples."
+Sorrel lifted her head off the floor. She didn't say anything. She looked at me, with the scarf in her hand, and went on looking, and I wouldn't look back.
 
-"Two," said Fitch. "Don't," he added, in a different voice. "Master Brannoch. Don't. She said you don't stop."
+"Tell him the rest," said the Keeper.
 
-"She said you don't stop. I'm seventy, lad. I've been looking for a job that's done sitting down." He was already lowering himself beside the Table, joint by joint. "It was my friend's question, and it's frosting. Give me room."
+She hadn't moved. She lay on the pale stone with her white palm turned up, and she had one eye on me.
 
-"You've only just stopped coughing."
+"There isn't any..."
 
-"I have. Isn't it a nuisance? Months I've been waiting for a whole breath, and the first job I find for it is this." He looked up at the dark, where the ringing came from, and then round at the nine walls, the pale stone, the rows of sleeping slabs. "I used to think about this hall, you know. Up in the yard, raking. I'd wonder if I'd ever see it, and I supposed I wouldn't, and I raked."
+"You don't stop," said the Keeper to Anselm. "Not to eat. Not to sleep. My teacher meant to sit by it till it lay quiet, and she never said that it would, and she was a stronger woman than you are a man. The boy has that from me. He had it on the stair."
+
+No one in the hall said a word. The stroke came overhead, and a little grit ran down after it. I'd have given my legs, such as they were, to be on the roof.
+
+Anselm didn't look angry. I could have borne angry. He looked at me for a long moment with his eyebrows where they were, and then he nodded, as he used to nod in the yard when a boy had got a sum wrong in a way that interested him.
+
+"You want what's under it," he said.
+
+"I want to know what she read."
+
+"Yes. You would." He began to let himself down beside the Table, joint by joint. "You'd only to ask, you know. You needn't have gone round by the back."
+
+"Don't," said Fitch. "Master Brannoch. Don't. She said you don't stop."
+
+"I heard her. I'm seventy, lad. I've been looking for a job that's done sitting down."
+
+"Then don't," I said. It came out very high. "I take it back. I don't want it."
+
+"You do want it. You wanted it a minute ago with all your heart, and a minute ago you were telling the truth." He settled his shoulders against the leg of the Table. "Can't be took back, boy. Once a man's been asked. Give me room." He looked up at the dark, where the ringing came from, and then round at the nine walls, the pale stone, the rows of sleeping slabs. "I used to think about this hall, you know. Up in the yard, raking. I'd wonder if I'd ever see it, and I supposed I wouldn't, and I raked."
 
 He caught my sleeve and drew me close, so that the rope creaked. "Listen. I'm not doing this because you can't. I'm doing it because you've got legs to find the rest of us a way out, when you get the use of them. Understand?"
 
