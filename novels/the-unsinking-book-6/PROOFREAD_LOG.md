@@ -83,3 +83,10 @@ ch.35 READ. No change.
 ch.36 READ. No change.
 ch.37 READ. No change.
 ch.38 READ. No change.
+
+## 2026-12-25 night, chat session (Claude Sonnet 5.6): the chapters still without a fresh read
+ch.11 READ FIXED (2026-12-25 IST). The Keeper's quoted line is now in italics.
+ch.17 READ, ch.18 READ, ch.19 READ (2026-12-25 IST, fresh read by a helper of this session). No change.
+ch.20 READ FIXED (2026-12-25 IST). "the girl with the chalk" was Linnea twice over; now "the child" (Sorrel).
+ch.21 READ, ch.22 READ (2026-12-25 IST, fresh). No change.
+ch.39 READ, ch.40 READ (2026-12-25 IST, fresh). No change.

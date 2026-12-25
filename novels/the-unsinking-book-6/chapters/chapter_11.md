@@ -154,7 +154,7 @@ I had my mother's cord round my arm. I found that I'd got hold of it. All the ye
 
 "She didn't say it ever would."
 
-I thought of the plate cooling under that same old hand, an hour ago. It has been one warmth every morning since I was a girl. And I thought of an old man who could count on a stair with his lungs full of gravel, and had taught the rest of us that a thing holds longer while you sing to it.
+I thought of the plate cooling under that same old hand, an hour ago. *It has been one warmth every morning since I was a girl.* And I thought of an old man who could count on a stair with his lungs full of gravel, and had taught the rest of us that a thing holds longer while you sing to it.
 
 "Don't tell Anselm," I said.
 

@@ -8,7 +8,7 @@ The thumb stopped. There was already a crack across the lump, and a crumb of it 
 
 "So it has. When she writes to a man twice in a week it's because the first letter is no longer true." Ferrow hadn't stirred from the floor. "I've carried a number of her second letters. I should think carefully about who is to hear it."
 
-The Sergeant looked round at the company: the baker, the boy with the bad leg, the girl with the ledger, the girl with the chalk, the Flint man, the old woman, the old man, and me. Then he looked up at the hole, where there was still a clean chin.
+The Sergeant looked round at the company: the baker, the boy with the bad leg, the girl with the ledger, the child, the Flint man, the old woman, the old man, and me. Then he looked up at the hole, where there was still a clean chin.
 
 "I can't very well go outside," he said, and opened it.
 
