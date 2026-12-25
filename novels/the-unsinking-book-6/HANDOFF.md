@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **40** (highest: **40**), 88,381 words in all.
-- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_40.md` (pushed 2026-12-25 10:53 IST).
+- Chapters on main: **40** (highest: **40**), 88,376 words in all.
+- Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_40.md` (pushed 2026-12-25 23:00 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_10.md`, `LEDGER_11.md`, `LEDGER_12.md`, `LEDGER_13.md`, `LEDGER_14.md`, `LEDGER_15.md`, `LEDGER_16.md`, `LEDGER_17.md`, `LEDGER_18.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`, `LEDGER_9.md`. New entries go in the newest part file.
@@ -25,8 +25,8 @@ this block about chapter counts or files, this block is right.
 | 8 | 2,039 | 2026-12-23 15:55 IST |
 | 9 | 2,002 | 2026-12-25 22:55 IST |
 | 10 | 2,036 | 2026-12-23 21:36 IST |
-| 11 | 2,083 | 2026-12-25 22:19 IST |
-| 12 | 2,294 | 2026-12-25 22:57 IST |
+| 11 | 2,083 | 2026-12-25 23:00 IST |
+| 12 | 2,294 | 2026-12-25 23:00 IST |
 | 13 | 2,019 | 2026-12-25 11:03 IST |
 | 14 | 2,049 | 2026-12-25 12:11 IST |
 | 15 | 2,014 | 2026-12-25 11:03 IST |
@@ -34,8 +34,8 @@ this block about chapter counts or files, this block is right.
 | 17 | 2,475 | 2026-12-24 10:04 IST |
 | 18 | 2,439 | 2026-12-24 10:04 IST |
 | 19 | 2,411 | 2026-12-24 10:03 IST |
-| 20 | 2,444 | 2026-12-25 22:19 IST |
-| 21 | 2,358 | 2026-12-25 11:03 IST |
+| 20 | 2,439 | 2026-12-25 23:00 IST |
+| 21 | 2,358 | 2026-12-25 23:00 IST |
 | 22 | 2,337 | 2026-12-24 11:20 IST |
 | 23 | 2,131 | 2026-12-24 11:27 IST |
 | 24 | 2,416 | 2026-12-24 12:16 IST |
@@ -48,13 +48,13 @@ this block about chapter counts or files, this block is right.
 | 31 | 2,512 | 2026-12-25 11:03 IST |
 | 32 | 2,177 | 2026-12-25 11:03 IST |
 | 33 | 2,278 | 2026-12-25 10:28 IST |
-| 34 | 2,301 | 2026-12-25 11:03 IST |
+| 34 | 2,301 | 2026-12-25 23:00 IST |
 | 35 | 2,135 | 2026-12-25 11:03 IST |
-| 36 | 2,111 | 2026-12-25 10:28 IST |
+| 36 | 2,111 | 2026-12-25 23:00 IST |
 | 37 | 2,163 | 2026-12-25 11:03 IST |
 | 38 | 2,029 | 2026-12-25 10:59 IST |
 | 39 | 2,208 | 2026-12-25 11:03 IST |
-| 40 | 2,535 | 2026-12-25 10:53 IST |
+| 40 | 2,535 | 2026-12-25 23:00 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 ## NEXT (2026-12-25 night)

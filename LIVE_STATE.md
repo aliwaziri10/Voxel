@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `31ba7697` (2026-12-25 22:57 IST).
+Built from commit `cfa10108` (2026-12-25 23:00 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,13 +29,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 22:57 IST | 2026-12-25 22:56 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 22:56 IST | no chapters here |
+| `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:00 IST | 2026-12-25 22:58 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-25 23:00 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `cfa10108` 2026-12-25 23:00 IST: Book 6 line by line read ch.1 to 40: fixes in ch.11, 12, 20, 21, 34, 36, 40; stamps; claim closed
 - `31ba7697` 2026-12-25 22:57 IST: Book 6 ch.12, ch.16 revision: Emrys asks Anselm to sit, for his mother's answer, and tells him only half
 - `79f1508d` 2026-12-25 22:55 IST: Book 6: revision plan and ch.9 marked done (LEDGER_18)
 - `6e37081b` 2026-12-25 22:55 IST: Book 6 ch.9 revision: the dig is no longer given away; Linnea misreads the picks; Sorrel on the stopped tally
@@ -50,4 +51,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0f003c0f` 2026-12-25 13:45 IST: Create book6-checks.yml
 - `93a5d4e8` 2026-12-25 12:11 IST: Book 6: stamp ch.7 to 16, 23 to 28, 35 to 38 in PROOFREAD_LOG
 - `bb7c93d8` 2026-12-25 12:11 IST: Book 6 ch.14: six people, not five, holding their breath
-- `9c785e4b` 2026-12-25 12:10 IST: Book 6 ch.7: fix hook-mark notches to match cradle 17 and cradle 7
