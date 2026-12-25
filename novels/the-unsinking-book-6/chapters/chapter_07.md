@@ -94,7 +94,7 @@ Linnea read a few of them herself, by the lamp, at the cost of her sight and her
 
 "The fourteenth is the last link on the first wall," said Linnea. "The hook on the fourteenth goes to the third wall."
 
-She didn't say it as if she were glad. She stood at the Table with her pencil poised, and the slab in front of her, and she read out the number from the corner with her finger on each notch. Two strokes. A cross. A loop. Then a short line before it all, like a gate, and I saw her lips move over it, and I knew that she knew before she said it.
+She didn't say it as if she were glad. She stood at the Table with her pencil poised, and the slab in front of her, and she read out the number from the corner with her finger on each notch. Two strokes. A cross. A loop. Then three short lines before it all, set apart from the rest and no part of the sum, and I saw her lips move over them, and I knew that she knew before she said it.
 
 "Wall three," she said. "Cradle seven."
 
