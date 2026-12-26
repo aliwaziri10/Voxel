@@ -88,6 +88,6 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - On stage: Isaura Thale (Surveyor, not a Delver, chalk on her fingers, thin, still); Emrys; Fitch.
 - Rule: Above the line he can lift. Below it, nothing. She does not sleep, eat or ache and cannot rise.
 - Lock: First small moment. "You walk badly. Heels." only here.
-- Inside: He had a speech ready for thirteen years and uses none of it.
+- Inside: He has had a speech ready since he was small and uses none of it.
 - Stakes: One stroke from forgetting him for good.
 - Callback: Books 1 to 6, the mother he has been following.
