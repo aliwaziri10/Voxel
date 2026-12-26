@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e187c892` (2026-12-26 18:43 IST).
+Built from commit `f8fcb13f` (2026-12-26 18:44 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 8 | 8 | 2026-12-26 18:43 IST | 2026-12-26 18:43 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 18:43 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 8 | 8 | 2026-12-26 18:44 IST | 2026-12-26 18:44 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 18:44 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `f8fcb13f` 2026-12-26 18:44 IST: Book 7: ch.7 and ch.8 new sub-beats to meet the floor; hedge words fixed
 - `e187c892` 2026-12-26 18:43 IST: Book 7: draft ch.8 (The String)
 - `8dad50e5` 2026-12-26 18:42 IST: Book 7: ch.6 and ch.7 brought over the floor with new sub-beats; hedge words fixed
 - `908e96d7` 2026-12-26 18:41 IST: Book 7: draft ch.5 (The Last Stone), ch.6 (Tag Nine), ch.7 (The Loaf)
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6c81026b` 2026-12-26 18:14 IST: ZIA-APPROVED: Book 7 map v6, fixes the five faults and tempo notes in REVIEW_MAP_v5.md (map, beats, canon lock, handoff, ledger)
 - `3538d7be` 2026-12-26 18:08 IST: Book 7: fresh review of beat map v5 (REVIEW_MAP_v5.md)
 - `3c641124` 2026-12-26 18:04 IST: ZIA-APPROVED: Book 7 map v5 (Q9, Q10 yes; ch.39 numb-arm fix), handoff updated, unused claim released
-- `1cadd15a` 2026-12-26 18:03 IST: ZIA-APPROVED: Book 7 full chapter beats ch.31-40; fix years wording in ch.30
