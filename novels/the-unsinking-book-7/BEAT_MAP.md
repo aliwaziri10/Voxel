@@ -1,6 +1,6 @@
-# Beat Map v4: The Floor of the World (Book 7)
+# Beat Map v5: The Floor of the World (Book 7)
 
-Written 2026-12-26 after REVIEW_MAP_v2.md and a reread of Book 6 ch.1 to 40. Replaces v2. Zia answered yes to all eight questions at the end (2026-12-26). Not yet scored by a fresh reader. Spring, Year 4. Emrys 18. Answers to the v2 review: RESPONSE_v3.md. v4 (same day) answers a fresh critical read of v3 and keeps all eight approved answers.
+Written 2026-12-26 after REVIEW_MAP_v2.md and a reread of Book 6 ch.1 to 40. Replaces v2. Zia answered yes to all ten questions at the end (2026-12-26). Not yet scored by a fresh reader. Spring, Year 4. Emrys 18. Answers to the v2 review: RESPONSE_v3.md. v4 (same day) answers a fresh critical read of v3 and keeps all eight approved answers. v5 (same day) adds full chapter beats (BEATS_CH01_10.md, BEATS_CH11_20.md, BEATS_CH21_30.md, BEATS_CH31_40.md) and CANON_LOCK_BOOK_7.md, and fixes ch.39 for Emrys's numb arms.
 
 ## The one problem
 Isaura sits on the Floor and cannot stand up until someone else's weight is in her place. Who?
@@ -102,7 +102,7 @@ Every chapter opens in the action named. "T" marks a mainly talking chapter; no 
 | 36 T | Mar 17 | 4 | Linnea dealing out who can sit while the knock thins | Each name is offered and refused: Fitch's mum, Sorrel, Lucan's garden, Emrys on his tether (voted down by all, then by Isaura, who does not know why she minds). Then they turn to the one who has not spoken, and do not ask her. Fitch puts his last crust in her hand. Lucan shows her the word "seen" and asks where hers is. Linnea reads aloud what she did, all of it, the gallery and the shelf, in the same voice as the rest. | Fitch proposes the goose and Linnea minutes it. | Harrowgate asks Linnea to read the last part again. |
 | 37 | Mar 17 | 4 | Isaura's hand sliding off | Lid lifts a finger. Everyone piles their weight on; the floor will not take it from any but one in the hollow. A knock comes from under the lid's rim (clue 7b). | Dross-like, Tobin reading the seam aloud | One stroke from the end. |
 | 38 | Mar 17 | 5 | Harrowgate taking off the cracked cuff | She answers Lucan: she has signed for this every year and sent others' children past it. She takes off the cracked cuff and tells Emrys how to lift a sitter without breaking her, the page she would have burned. He must lift Isaura out as Harrowgate slides in, knowing he is putting a living woman under for the rest of her life. He does it. Eleven years of ache lands on Isaura. | she asks for her shoe to be set straight | Not forgiven, and she does not ask. "I shall be here, Master Thale, when you come to open it. Bring the girl's book." |
-| 39 | Mar 18 | 4 | drawing the pin, the hoist snatching them up | Isaura, screaming and then quiet, in his lap on the climbing stone, the Counting Man beside them counting the landings. On his arm: three, a gap, one. He waits. Two strokes sideways. | she complains that nobody has brushed his hair | She knows him. She asks who else came. He says all of them. |
+| 39 | Mar 18 | 4 | drawing the pin, the hoist snatching them up | Isaura, screaming and then quiet, in his lap on the climbing stone, the Counting Man beside them counting the landings. Her finger moves on his cheek, since his arm would not feel it: three, a gap, one. He waits. Two strokes sideways. | she complains that nobody has brushed his hair | She knows him. She asks who else came. He says all of them. |
 | 40 | Mar 21 | 3 | hauling her over the lip of the Rim | Up the Office hoist and home: Cindra and the shutter. He tells them what it cost. Linnea shows the line Harrowgate paid for: "Lady Harrowgate asked me to write that the wall was misread. It was read right." Under it she now writes where its asker is. That night, ear to Cindra's floor: the knock, three and one, warm through the boards. The Counting Man sleeps by the shutter. Isaura, white: "I taught that to one man below. He is there, asleep." | Cindra hits him | Book 8. |
 
 ## Ladder
@@ -132,7 +132,7 @@ Every chapter opens in the action named. "T" marks a mainly talking chapter; no 
 No full truth before Book 8. Nothing under the lid answers Lift. Gifts never act on a body. Lift never acts below the Floor line. Sorrel's sense works in open air only. No new belt. Ferrow lives (Book 8). No new names.
 
 ## Questions for Zia: yes or no
-All eight answered YES by Zia in chat, 2026-12-26.
+All ten answered YES by Zia in chat, 2026-12-26.
 1. NEW RULE: a second seat on the Floor, one hollow; its sitter does not sleep, eat or ache, and cannot rise until another's weight is in it; all the lost time's ache lands on rising?
 2. NEW RULE: the knock loses a stroke every three or four days as the sitter forgets?
 3. NEW FACT: one of the Twenty-two has relayed Isaura's knock for eleven years?
@@ -141,10 +141,5 @@ All eight answered YES by Zia in chat, 2026-12-26.
 6. DEATH: the Keeper dies on the page in ch.9?
 7. FATE: Harrowgate ends Book 7 in the Floor seat, and is met there in Book 8?
 8. NEW FACT: slab fifteen says the founders came to a floor that was warm?
-
-## Added by v4, not approved: yes or no
 9. NEW FACT: the Speaker's record says how to lift a sitter without breaking her?
 10. NEW FACT: the man who relays the knock has lived eleven years below on the founders' old stores and in constant ache?
-
-## Still thin
-Rows are one line each; BEAT_MAP_PROTOCOL.md asks for 15 to 20 lines per chapter.

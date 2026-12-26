@@ -2,10 +2,13 @@
 
 ## Claim
 - CLAIM 2026-12-26 (Claude chat session, on Zia's order): WRITING ch.1, 2, 3, in order.
+- RELEASED 2026-12-26: ch.1, 2, 3. No draft was pushed. Open to any session.
 
 ## Approval
 Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo, match the other six, at least three chapters written, claimed, pushed, stamped and proofread. Target: engagement, reader appreciation and tempo not below nine. Plan approved by that delegation. Reversible by Zia.
 
 ## Log
-- 2026-12-26: beat map v3 written (answers REVIEW_MAP_v2.md; see RESPONSE_v3.md). Not approved for drafting yet. Claim lines above unchanged.
-- 2026-12-26: Zia in chat: yes to all eight map questions. Knock timing and ch.36 age wording fixed. Critical review and fresh score next.
+- 2026-12-26: beat map v3 written (answers REVIEW_MAP_v2.md; see RESPONSE_v3.md). Not approved for drafting yet.
+- 2026-12-26: Zia in chat: yes to all eight map questions. Knock timing and ch.36 age wording fixed.
+- 2026-12-26: beat map v4 from a fresh critical read.
+- 2026-12-26: Zia in chat: yes to questions 9 and 10, "fix everything". Added CANON_LOCK_BOOK_7.md and full beats for ch.1 to 40; ch.39 fixed for numb arms. No score claimed. Fresh reader score next.
