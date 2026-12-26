@@ -23,3 +23,5 @@ Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo
 - 2026-12-26: ch.2 and ch.3 drafted, READ by their author (not an independent proofread), dash and hedge-word scan clean. CLAIM for ch.2 and ch.3 RELEASED. Both are over the 2300 floor.
 - After ch.2: Mar 3, the Rim. Emrys has refused the Speaker's terms; keeps the second seat to himself. Young Warden joins. Sorrel knows he has put a thing away.
 - After ch.3: Mar 5, Clay gallery. Cart and four loaves lost; Fitch has crusts, oats, salt, two onions. Warden's ankle bruised. Fitch and Lucan used Clay, Linnea Shale once. Emrys used Lightness once at a quarter. Clue placed: the second seat in the wall.
+- 2026-12-26: ch.4 (Three) claimed and drafted on Zia's order, READ by its author only, released. Independent proofread of ch.1 to 4 still owed.
+- After ch.4: Mar 6, Clay landing. Knock is three; twelve days reckoned. Crusts laid in three rows. Counterweight basket freed, wedged, not yet loaded. Lucan has admitted his father's seal. Emrys used Lightness lightly on the pin.
