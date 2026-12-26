@@ -10,8 +10,8 @@ this block about chapter counts or files, this block is right.
 - No chapter files in this folder yet.
 <!-- AUTO:CHAPTERS:END -->
 
-Read EDITORIAL_CHARTER.md, the series CANON_GUARD.md, then BEAT_MAP.md (v2) and LEDGER.md here.
+Read EDITORIAL_CHARTER.md, the series CANON_GUARD.md, then BEAT_MAP.md (v3) and RESPONSE_v3.md and LEDGER.md here.
 
-State 2026-12-26: map v2 written, awaiting a fresh reader's score. No chapter pushed. ch.1 to 3 claimed by the Claude chat session; ch.3 must follow v2, not the old draft.
+State 2026-12-26: map v3 written, awaiting Zia's yes or no on its eight questions and a fresh reader's score. No chapter pushed, none to be drafted yet. ch.1 to 3 claimed by the Claude chat session; they must follow v3.
 
 Book 6 is still under revision (the-unsinking-book-6/LEDGER_18.md). If a revision changes its ending, recheck Book 7 ch.1.
