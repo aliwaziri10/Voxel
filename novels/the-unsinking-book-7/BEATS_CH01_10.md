@@ -12,7 +12,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md. Narrator: Emrys Thale, 18, first
 - Callback: Book 6 ch.40, three, a gap, one, under the floor.
 
 ## Ch.2 (talk) | Mar 3 | intensity 4
-- Plot: The goose seizes the Speaker's ribbon and she bargains with it first. She lays on the table a chip of her new wall and the page from the sealed record, and takes Emrys to the shaft head to say the rest: one goes down, one comes up. Her terms are that he tells the others, and the page on lifting a sitter goes in the fire. He accepts. On the stairs Sorrel says he has put something away.
+- Plot: The goose seizes the Speaker's ribbon and she bargains with it first. She lays on the table a chip of her new wall and the page from the sealed record, and takes Emrys to the shaft head to say the rest: one goes down, one comes up. Her terms are that he tells the others, and the page on lifting a sitter goes in the fire. He refuses: he will not let her burn the one way to bring his mother up whole. Then they are two parties, she says. She is bound to send after Isaura and will come herself, and she lends him the young Warden to see it properly done. On the stairs Sorrel says he has put something away.
 - On stage: Harrowgate (58, spectacles, stick, the office cuff, "my dear", no Gift); Sorrel (13, weather sense, "that's properly"); Cindra; the goose.
 - Rule: State both seats. Hall: two hollows, held by turns. Floor: one hollow, and its sitter cannot rise until another's weight is in it. State that she relaid the wall in autumn, left Granite hands on it and a hatch for bread, and wintered on the Rim. The season's crying bound her. The Keeper has not stood since December.
 - Lock: The page on lifting is named here and not read until ch.38.
@@ -23,7 +23,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md. Narrator: Emrys Thale, 18, first
 ## Ch.3 | Mar 5 | intensity 4
 - Plot: In a walled Clay gallery a loaded cart breaks its brake. Fitch and Lucan shape the iron, Linnea cleaves one stone to jam the drum, and Emrys holds the young Warden clear. The cart is lost. By the torn lamp he finds the second seat cut on the gallery wall, one hollow, and understands the Speaker's table.
 - On stage: Fitch (Clay, burnt fingers); Lucan (Clay, bad knee, calls himself excitable); Linnea (Shale); the young Warden (new to Harrowgate's service, screams); Sorrel.
-- Rule: Sealed rock leaves Lift a quarter. Sorrel senses nothing in here. Gifts act on stone and iron, never on a person.
+- Rule: Sealed rock leaves Lift a quarter. Sorrel senses nothing in here. Gifts act on stone and iron, never on a person. The young Warden is here as her witness, sent in ch.2.
 - Lock: Only Emrys reads the drawing for what it is.
 - Inside: He notices how easily he stands between the others and the wall so they will not see it.
 - Stakes: A man under the cart, and the only quick way down.
@@ -41,7 +41,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md. Narrator: Emrys Thale, 18, first
 ## Ch.5 | Mar 7 | intensity 4
 - Plot: They ride the counterweight down. Each stone cut loose speeds them and leaves one terrace's haulers without a lift for a year. They vote stone by stone. Dross cries the leaf at them from the Third landing as they pass. They cut the last stone; Sorrel votes no and is right, since it was the only road up.
 - On stage: Dross (crier, reads what is in his hand); Linnea (cleaves the lashings); Fitch; Lucan; Sorrel.
-- Rule: Open shaft, so Lift is whole, but each use Thins him. Shale Cleaving cuts along a line.
+- Rule: Open shaft, so Lift is whole, but each use Thins him. Shale Cleaving cuts along a line. The Float now comes late, about an hour after the Lift that earns it. Linnea notices and writes it down.
 - Lock: The year without lifts is stated as a real cost to named haulers' work, not waved off.
 - Inside: He votes to cut before he has heard the others.
 - Stakes: Haulers' bread for a year, against one day saved.
@@ -57,7 +57,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md. Narrator: Emrys Thale, 18, first
 - Callback: Book 5, Hesper told to go home and following anyway.
 
 ## Ch.7 | Mar 9 | intensity 4
-- Plot: The Granite hands have gone up and left the wall unheld. A loaf jams the hatch. Linnea cracks a joint on the hinge side while Fitch argues with the last mason, who tells him to mind how he goes. Emrys, light from three sheltered nights, goes through tied to Fitch and lands by the old rainwater dish. Behind them they hear one stick on the road.
+- Plot: The Granite hands have gone up and left the wall unheld. A loaf jams the hatch. Linnea cracks a joint on the hinge side while Fitch argues with the last mason, who tells him to mind how he goes. Emrys, light from three sheltered nights, goes through tied to Fitch and lands by the old rainwater dish. Behind them they hear one stick on the road. The young Warden stays at the hatch to wait for her, as he was told to.
 - On stage: the big slow mason with the chalk; Fitch; Linnea; Lucan; Sorrel; Hesper.
 - Rule: A Float cannot be ended by wishing; Fitch's weight is the ballast.
 - Lock: Harrowgate is heard and not seen.

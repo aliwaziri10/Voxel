@@ -20,10 +20,10 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Stakes: Two parties, one road, and only hers can open the next gate.
 - Callback: Book 6 ch.23, Maud is Ferrow's price.
 
-## Ch.13 | Mar 12 | intensity 4
+## Ch.13 | Mar 11 | intensity 4
 - Plot: A silted gallery slides under both parties and they dig one another out. Emrys shelters everyone, Harrowgate too, and wakes against the roof. Before the others wake she asks who would pull her line if she floated. Nobody has offered. He ties it to his own wrist. She tells him that Isaura asked after him before she went, and that she lied about it in the hall.
 - On stage: Harrowgate; Emrys; Lucan (rules for sharing a blanket with the Speaker); Sorrel.
-- Rule: A sheltered night keeps the ache off the count and thins him heavily. Sealed rock shrinks the field.
+- Rule: A sheltered night keeps the ache off the count and thins him heavily. Sealed rock shrinks the field. The night is Mar 11 into Mar 12. He wakes on the floor and only rises an hour later, as Linnea has written that he now does.
 - Lock: She tells one true thing only. She does not soften it.
 - Inside: He ties the knot before he has decided to.
 - Stakes: If nobody holds her she is lost, and so is the record.
@@ -66,13 +66,13 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Ch.12, she came in cord.
 
 ## Ch.18 (talk) | Mar 14 | intensity 3
-- Plot: Fitch counts crusts under guard. Ferrow, low, asks whether she has told Emrys that she means to leave his mother in the seat. The count comes out one crust long, and the crust is Maud's. She puts Emrys's party's sack down by Fitch and says she will guard nobody who cannot stand. Ferrow will not draw on her and will not let Tobin. Harrowgate takes the dry pack and goes on, and the three go with her.
+- Plot: Fitch counts crusts under guard. Ferrow, low, asks whether she has told Emrys that she means to leave his mother in the seat. The count comes out one crust long, and the crust is Maud's. She puts Emrys's party's sack down by Fitch and says she will guard nobody who cannot stand. Ferrow will not draw on her and will not let Tobin. Harrowgate takes the dry pack and goes on, and the three go with her. He speaks too low for Fitch to hear.
 - On stage: Ferrow; Fitch; Emrys; Maud; Tobin; Harrowgate at a distance.
 - Rule: Leaving a sitter is possible: without a new weight she cannot rise.
 - Lock: Ferrow tells the truth and has his own reason: Maud. Maud goes with Ferrow and still will not look at him.
 - Inside: His own secret plan now sounds like the only safe one.
 - Stakes: Free, hungry and behind. Her word was never a promise.
-- Callback: Ch.2, the terms she gave did not mention Isaura going home; ch.17, how would you pack it.
+- Callback: Ch.2, the page she meant to burn; ch.17, how would you pack it.
 
 ## Ch.19 | Mar 15 | intensity 4
 - Plot: A race to the Eighth gate. Tobin chalks the knock on the wrong passage and Emrys follows it. Lucan gives his opinion of following chalk. They lose half a day and the trail of the dry pack.
@@ -84,7 +84,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Ch.10, the low chalk under the jar.
 
 ## Ch.20 | Mar 15 | intensity 5
-- Plot: A founders' stone roller with a rotted chock comes down on both parties in one slot. Lucan knows hoists and shouts where the second chock lies. Harrowgate drags it in with her own hand while Emrys slows the stone for one breath. Afterwards Emrys sees that her cuff is cracked. The roller has squashed one hat.
+- Plot: A founders' stone roller with a rotted chock comes down on both parties in one slot. Lucan knows hoists and shouts where the second chock lies. Harrowgate drags it in with her own hand while Emrys slows the stone for one breath. Afterwards Emrys sees that her cuff is cracked. The roller has squashed one hat. The way out of the slot needs hands from both sides, so terms are made there: one road, two packs, no blades until the Floor.
 - On stage: Lucan; Harrowgate; Emrys; both parties.
 - Rule: Sealed slot: Lift is a quarter. The cuff is stone and gives her nothing.
 - Lock: Only Emrys sees the crack. No remark on it until ch.38.

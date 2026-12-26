@@ -3,7 +3,7 @@
 Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 
 ## Ch.21 | Mar 15 | intensity 3
-- Plot: Harrowgate's ankle gives and Fitch carries her. She pays with the second line of the record: the sitter forgets, and last forgets the child. Lucan finds the copy of his father's loan in her case, asks for a pen and writes "seen" under it. She asks why he does not burn it. "Because it happened." She remarks on being carried like flour.
+- Plot: Harrowgate's ankle gives and Fitch carries her. At the halt, when Fitch has gone for water, she pays Emrys, and only Emrys, with the second line of the record: the sitter forgets, and last forgets the child. Then Lucan finds the copy of his father's loan in her case, asks for a pen and writes "seen" under it. She asks why he does not burn it. "Because it happened." She remarks on being carried like flour.
 - On stage: Harrowgate; Fitch; Lucan (bad knee); Linnea; Emrys.
 - Rule: Knock strokes fall as the sitter forgets.
 - Lock: "Because it happened" appears only here.
@@ -12,7 +12,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Ch.4, the seal on the hoist frame.
 
 ## Ch.22 (talk) | Mar 15 | intensity 4
-- Plot: Harrowgate takes Linnea's book and holds it over a drop. She does not want the book. She wants one line in Linnea's hand: the wall was misread. In return, the dry pack and Sorrel's blanket. Linnea corrects her grammar while refusing, then writes and shows only her. Harrowgate reads it a long time, gives up the pack anyway and says nothing.
+- Plot: Harrowgate takes Linnea's book and holds it over a drop. She does not want the book. She wants one line in Linnea's hand: the wall was misread. In return, the dry pack and Sorrel's blanket. Linnea corrects her grammar while refusing, then writes and shows only her. Harrowgate reads it a long time, gives up the pack anyway and says nothing. When the pack is opened it holds four crusts and nothing else. She has been hiding how little she had.
 - On stage: Harrowgate; Linnea; Sorrel; Emrys.
 - Rule: No Gift. A book over a drop and two hungry people.
 - Lock: Neither Emrys nor the reader learns the line until ch.40. Do not hint that it differs.
@@ -21,7 +21,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Book 6 ch.40, the young Warden and the book.
 
 ## Ch.23 | Mar 15 | intensity 5
-- Plot: At the join of the Seventh and Eighth, Ferrow uses his own ground. With Tobin's blade he sets his Edge through the pillar and drops the way behind them while Hesper is still on the wrong side of it. Sorrel calls the fall, Emrys takes Hesper's weight, and Fitch hauls her over. No way up is left by any stair they know. Hesper judges his workmanship.
+- Plot: At the join of the Seventh and Eighth, Ferrow uses his own ground. With Tobin's blade he sets his Edge through the pillar and drops the way behind them while Hesper is still on the wrong side of it. Sorrel calls the fall, Emrys takes Hesper's weight, and Fitch hauls her over. No way up is left by any stair they know. Hesper judges his workmanship. His reason, in two sentences: "I have turned back before, and thought better of things. I should prefer that none of us be able to."
 - On stage: Ferrow; Tobin; Maud; Hesper; Sorrel; Fitch; Emrys.
 - Rule: Edge acts on the blade and the stone. Broken stone falls and can kill; he answers for it. Emrys aches: Lightness only.
 - Lock: Keep this unlike Book 6's cut line: it is a path, done in front of them, and he says why.
@@ -66,7 +66,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Book 6 ch.9, the empty cradle.
 
 ## Ch.28 | Mar 16 | intensity 5
-- Plot: Dust falls from the hung slabs. The founders' slabs over the Eighth road give way. They run under falling stone while the Counting Man counts the slabs, and come out into the open bottom of the Well: air, weather, a floor of dust, and far off one small figure sitting.
+- Plot: Dust falls from the hung slabs. The founders' slabs over the Eighth road give way. They run under falling stone while the Counting Man counts the slabs, and come out into the open bottom of the Well: air, weather, a floor of dust, and far off one small figure sitting. As the dust clears Emrys sees a narrow founders' stair cut up the open wall to a stone shelf over the Floor. It goes to the shelf and no higher.
 - On stage: all of both parties and the Counting Man.
 - Rule: Open air, so Lift is whole above the Floor line, but he is aching and there is no front to carry anyone to the Rim.
 - Lock: The figure is not named until ch.30.

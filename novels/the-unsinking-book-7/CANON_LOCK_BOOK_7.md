@@ -55,6 +55,9 @@ No new names.
 - The relay: the Counting Man has knocked upward what he hears for eleven years. He lives on the founders' old stores in constant ache. He can walk, carry and count, sleeps only in snatches, and first sleeps through after the ache clears.
 - Float timing: ch.13 to 15 he floats and aches and does not fly. The Drop in ch.35 leaves him Thinned but standing; that Float comes on the hoist in ch.39.
 - The carters set out on Mar 4, after the season's crying, and finish on foot because of the stone cut in ch.5.
+- From ch.5 his Float comes late, about an hour after the Lift that earns it, and later after a Drop.
+- There is no bargain: Emrys refuses the Speaker's terms in ch.2. Terms of truce are made in ch.20.
+- A founders' stair climbs from the Floor to the shelf and no higher (seen ch.28).
 - Eleven years: the figure the published books use for Isaura's absence. Keep it.
 - Deep Ache, Reserve, Thin shelter, Float: series CANON_LOCK.md and the tables in BEAT_MAP.md.
 
