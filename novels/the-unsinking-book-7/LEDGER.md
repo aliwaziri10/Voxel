@@ -19,3 +19,4 @@ Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo
 
 ## Progression
 - After ch.1: Spring, Mar 3, the Rim, at Cindra's. Emrys: no belt; floats when Thinned, held by a line; used Draft once on the roof. Pebble not drawn. Placed: the unwiped knock; the knock growing fainter.
+- CLAIM 2026-12-26 (Claude chat session, on Zia's order): WRITING ch.2 then ch.3.
