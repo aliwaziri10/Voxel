@@ -56,13 +56,11 @@ We got her on to the first tread. She stood on it, a hand's breadth higher than 
 
 I wasn't lying on it. I didn't need to be. In that hall the knock comes up through everything, through the soles of your boots and the legs of the Table, and every one of us stopped where we were.
 
-One. One.
+One. Two.
 
-A gap.
+I stood bent over with my hands on her and waited for the third. It had been three the morning before. It had been three ever since the gallery, and Linnea had reckoned on three or four days apiece, and I had been counting those days out very exactly so as to have them to spend. The silence ran on. It ran past the place where the third should have come, and past the gap, and past the place where the little stroke used to be, and at last the floor started again.
 
-I stood bent over with my hands on her and waited for the rest. It had been three the morning before. It had been three ever since the gallery, and Linnea had reckoned on three or four days apiece, and I had been counting those days out very exactly so as to have them to spend. The gap ran on. It ran past the place where the little stroke used to be, and on, and at last the floor started again.
-
-Two.
+One. Two.
 
 "That's early," said Linnea. Her voice was perfectly flat. "That's four days. That's inside what I said, it's just at the wrong end of it."
 
@@ -72,9 +70,9 @@ The Keeper hadn't moved at all. Her head was down and a little on one side, the 
 
 "That isn't her," said the Keeper.
 
-"It's the same place. It's the same gap."
+"It's the same place. It's the same beat."
 
-"It's the same tune. Listen to the hand." Two. "That's a heavy hand. That's a hand that has been told how. She knocks as if she were thinking of something else." Two. The Keeper shut her eye. "That isn't her. That's someone she taught."
+"It's the same tune. Listen to the hand." The floor gave its two. "That's a heavy hand. That's a hand that has been told how. She knocks as if she were thinking of something else." It came again. The Keeper shut her eye. "That isn't her. That's someone she taught."
 
 I didn't understand it, and I didn't want to. If it wasn't my mother's hand then it was nobody's that I knew, and all winter I had lain on the roof with my ear to the chimney, sending my whole heart down into the dark after a stranger. My hands must have done a thing then. I saw them shift.
 
