@@ -20,3 +20,6 @@ Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo
 ## Progression
 - After ch.1: Spring, Mar 3, the Rim, at Cindra's. Emrys: no belt; floats when Thinned, held by a line; used Draft once on the roof. Pebble not drawn. Placed: the unwiped knock; the knock growing fainter.
 - CLAIM 2026-12-26 (Claude chat session, on Zia's order): WRITING ch.2 then ch.3.
+- 2026-12-26: ch.2 and ch.3 drafted, READ by their author (not an independent proofread), dash and hedge-word scan clean. CLAIM for ch.2 and ch.3 RELEASED. Both are over the 2300 floor.
+- After ch.2: Mar 3, the Rim. Emrys has refused the Speaker's terms; keeps the second seat to himself. Young Warden joins. Sorrel knows he has put a thing away.
+- After ch.3: Mar 5, Clay gallery. Cart and four loaves lost; Fitch has crusts, oats, salt, two onions. Warden's ankle bruised. Fitch and Lucan used Clay, Linnea Shale once. Emrys used Lightness once at a quarter. Clue placed: the second seat in the wall.
