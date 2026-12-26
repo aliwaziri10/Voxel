@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `be6cc7dd` (2026-12-26 18:36 IST).
+Built from commit `385373a8` (2026-12-26 18:39 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,12 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
 | `novels/the-unsinking-book-7` | 4 | 4 | 2026-12-26 18:36 IST | 2026-12-26 18:36 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 18:28 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 18:36 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `385373a8` 2026-12-26 18:39 IST: Book 7: claim ch.5-9
+- `94c56c33` 2026-12-26 18:36 IST: Book 7 ch.4: the Warden and the seal
 - `be6cc7dd` 2026-12-26 18:36 IST: Book 7: draft ch.4 (Three)
 - `c9a042f4` 2026-12-26 18:28 IST: Book 7: draft ch.2 (The Ribbon) and ch.3 (The Brake)
 - `8c190d76` 2026-12-26 18:27 IST: Book 7: claim ch.2, ch.3
@@ -50,5 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c54cf005` 2026-12-26 18:02 IST: ZIA-APPROVED: Book 7 full chapter beats ch.21-30
 - `47675d30` 2026-12-26 18:02 IST: ZIA-APPROVED: Book 7 full chapter beats ch.11-20
 - `304384e8` 2026-12-26 18:01 IST: ZIA-APPROVED: Book 7 full chapter beats ch.1-10
-- `a6add80b` 2026-12-26 18:01 IST: ZIA-APPROVED: Book 7 questions 9 and 10 yes; add Book 7 canon lock
-- `bdf8f3f5` 2026-12-26 17:55 IST: Book 7: map v4 from a fresh critical read, inside Zia's eight approvals
