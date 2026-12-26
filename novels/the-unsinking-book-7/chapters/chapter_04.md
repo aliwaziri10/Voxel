@@ -150,6 +150,10 @@ Fitch looked from him to the board. He worked it through, and I saw him arrive. 
 
 Lucan put his hands back on the iron.
 
+The young Warden had his little book open. "Do I put that in?" he asked. "About the seal?"
+
+"You put that he screamed," said Lucan, with his head down over the pin. "Fair's fair. Put it in. Spell Valcourt properly. There's a u, and my father minds."
+
 It came free all at once. The basket swung level, the rope took the strain with a deep hum that I felt in my teeth, and far overhead the first of the weights stirred on its lashings and knocked against the rock. There was nothing holding us now but a wooden wedge that Linnea had kicked under the wheel.
 
 Lucan got up stiffly. He didn't get into the basket. He stood looking across the yard at the post, at the little roof and the sheet of horn, while the loaf line went on arguing behind it, and his hand went to his coat where he keeps his knife.
