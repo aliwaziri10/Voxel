@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3c641124` (2026-12-26 18:04 IST).
+Built from commit `3538d7be` (2026-12-26 18:08 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `3538d7be` 2026-12-26 18:08 IST: Book 7: fresh review of beat map v5 (REVIEW_MAP_v5.md)
 - `3c641124` 2026-12-26 18:04 IST: ZIA-APPROVED: Book 7 map v5 (Q9, Q10 yes; ch.39 numb-arm fix), handoff updated, unused claim released
 - `1cadd15a` 2026-12-26 18:03 IST: ZIA-APPROVED: Book 7 full chapter beats ch.31-40; fix years wording in ch.30
 - `c54cf005` 2026-12-26 18:02 IST: ZIA-APPROVED: Book 7 full chapter beats ch.21-30
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c9556439` 2026-12-26 17:17 IST: ZIA-APPROVED: Book 7 plan by delegation; claim ch.1-3
 - `16122642` 2026-12-25 23:57 IST: Book 6: claim fresh reader score of ch.1-40
 - `6d4202f6` 2026-12-25 23:47 IST: Book 6: revision row B done; ledger, stamp, handoff
-- `4d47a027` 2026-12-25 23:47 IST: Book 6 ch.4-7: tighten waiting and sums, let the knock and Not yet grow (revision row B)
