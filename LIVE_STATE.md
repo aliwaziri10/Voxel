@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `96dc4b0e` (2026-12-26 18:23 IST).
+Built from commit `8c190d76` (2026-12-26 18:27 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 1 | 1 | 2026-12-26 18:23 IST | 2026-12-26 18:23 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 17:17 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 1 | 1 | 2026-12-26 18:23 IST | 2026-12-26 18:24 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 18:24 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8c190d76` 2026-12-26 18:27 IST: Book 7: claim ch.2, ch.3
 - `96dc4b0e` 2026-12-26 18:23 IST: Book 7: draft ch.1 (Nearly)
 - `eee2c3da` 2026-12-26 18:22 IST: ZIA-APPROVED: Book 7 map v7 answers REVIEW_MAP_v6.md; claim ch.1
 - `657da976` 2026-12-26 18:16 IST: Book 7: review of beat map v6 (REVIEW_MAP_v6.md), not an independent read
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `bdf8f3f5` 2026-12-26 17:55 IST: Book 7: map v4 from a fresh critical read, inside Zia's eight approvals
 - `2641d586` 2026-12-26 17:50 IST: ZIA-APPROVED: Book 7 map, eight questions answered yes; fix knock timing and ch.36 age
 - `29b0b2e6` 2026-12-26 17:43 IST: Book 7: beat map v3 and response to review (awaiting Zia's yes/no)
-- `6798ad80` 2026-12-26 17:29 IST: Book 7: reviewer's critical report on beat map v2
