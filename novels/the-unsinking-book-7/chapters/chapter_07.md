@@ -26,7 +26,7 @@ It came from behind a stack of timber. The big slow mason came round it with a s
 
 "Who's holding the wall?" said Lucan.
 
-"Holding it what for? It's stood all winter. Granite gentlemen went off Monday was a week, or it might've been Tuesday. They'd had their fill. I've stayed on to clear."
+"Holding it what for? It's stood all winter. Granite gentlemen went off last week. They'd had their fill. I've stayed on to clear."
 
 "And the hatch? Who's been putting the bread through?"
 
@@ -54,9 +54,17 @@ At that moment the sound came.
 
 It was far back up the road, past the last houses, where the ledge swings out of sight. The morning was still and the rock threw everything along. It was one small hard knock of wood on stone. A long pause followed it, long enough for a person to bring both feet up level and get her breath, and then it came again.
 
-The mason turned his head politely. The young Warden went white to the hair. There was nothing to see, only the town and the grey road and the cloud lying beyond the edge, but all of us knew that stick. She must have had the Office hoist going down from the Rim for two days and nights. We had broken every weight on the founders' rope to be ahead of her, and she had come down on her own wheels, sitting.
+The mason turned his head politely. The young Warden went white to the hair. There was nothing to see, only the town and the grey road and the cloud lying beyond the edge, but all of us knew that stick. We had broken every weight on the founders' rope to be ahead of her, and she had come down on the Office's own wheels, sitting.
 
-"Fitch," said Linnea. She was already at the wall. "Talk to him."
+Lucan had worked it out before I had. He stood quite still with his face toward the sound.
+
+"Seven wheels," he said. "Two drums and a cage. That's what's in the loan. He had them greased before he sealed it, he would have, he can't bear to lend a thing dirty." He listened to another knock go by. "She'll have had a very smooth ride."
+
+"It isn't your wheel," I said.
+
+"It's going to be. Valcourts inherit." He pushed up his sleeves. "Tell me what wants shaping. I should like to do a thing to this wall that my family wouldn't care for."
+
+"Fitch," said Linnea. She was already at the stones. "Talk to him."
 
 "What about?"
 
@@ -104,6 +112,8 @@ The young Warden stood on the outer side. I held out my hand to him through the 
 
 "I expect she can see which way you went." He hugged the little book to his chest. "I'm going to put that you got through. I'm going to put that the girl did the stone and the big one did the talking." He hesitated. "I'm not putting that anyone screamed."
 
+He unhooked the flat of his coat and pushed a twist of paper through the gap. It was two boiled sweets, stuck together. "For the old lady," he said. "The one in the chair. My gran liked them."
+
 The mason had picked up his sack. He put it down again, evidently feeling that the day had turned out to have more in it than clearing. From inside, the last I saw of him was his broad back filling the slot, and his voice going out to the road, still unhurried. "Morning, mistress," I heard him say, much too early, to nobody who had yet arrived. He was practising.
 
 We were in a low space between the wall and the old mouth of the shaft. It was nearly dark. A blade of light came in at the slot and lay across the floor, and in it was a shallow round dish worn into the rock, about as wide as a cart wheel, full to the brim with water.
@@ -111,6 +121,8 @@ We were in a low space between the wall and the old mouth of the shaft. It was n
 Nobody had disturbed it. The wall had been built round it and over it, and the thaw had found its way down through the flags and was filling it a drop at a time. Each drop made a ring. The ring went out to the edge and was gone before the next.
 
 It was the place where he sang. Above it, far up in the dark, there had been a seat made of jar lids and supper line, and an old man with bad lungs swinging in it, giving out numbers until the stone let go. I had not been able to look at him when I went past the last time. I hadn't had a chance to look at anything.
+
+He had made me learn those numbers. I found that I still had them, all in their order, and that my lips had begun on the first one without consulting me. I stopped them. I didn't care to know how far I could get before my voice did a thing in front of Hesper.
 
 Fitch had gone on to find the stair. Linnea was groping for her lamp. I hung at the end of the line with my face a little above the water and watched the drops come.
 

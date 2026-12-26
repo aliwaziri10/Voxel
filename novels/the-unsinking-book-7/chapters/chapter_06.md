@@ -50,6 +50,22 @@ We made our camp against the wall, twenty paces above the line. The picket built
 
 That was all anybody said on the matter.
 
+Lucan had got his boot off and was working both thumbs into the side of his knee. Linnea sat down by him with the book. She wanted the Warden's ankle, the two nights of the field and the count of the crusts, and when she had those she stayed where she was.
+
+"He means it, that man," she said.
+
+"Of course he means it. You can tell because he didn't shout." Lucan went on with his thumbs. "My father has sent me away on three occasions that I can remember. Once for a broken vase. He never raised his voice. He lifts one eyebrow, the left, and you find that you're in the passage."
+
+"Did you go back?"
+
+"I always went back. I waited until he wanted the salt." He considered the foot of the frame where his knee was. "I don't know what I shall wait for this time. I've got a thing to say to him that he won't care for."
+
+Linnea held the pencil ready. "Is that for the book?"
+
+"It is certainly not for the book. It's for my knee."
+
+She closed it.
+
 Hesper Dunmore came at dusk. I didn't see her arrive. She has a way of being there, and the first I knew of it was that there were five pairs of feet in front of me where there had been four, and the fifth pair were small and bound in rag to the ankle for climbing. She sat on her heels with her back to the rock and her hands loose, and counted her breath out, very quietly, up to twenty, before she spoke.
 
 "You've got thinner," she said to Fitch.
@@ -66,7 +82,7 @@ Hesper Dunmore came at dusk. I didn't see her arrive. She has a way of being the
 
 "I am home. That's why it's a stupid thing to say."
 
-She didn't have long to wait to hear it again. Tull had missed her from somewhere. He came up the road with a lamp and stood over her on his heels, and she stayed exactly as she was, counting the lacings of his boots.
+She didn't have long to wait to hear it again. Tull had missed her. He came up the road with a lamp and stood over her on his heels, and she stayed exactly as she was, counting the lacings of his boots.
 
 "Home," said Tull.
 
@@ -152,6 +168,6 @@ The night came down properly after that. It was our third on the walls with the 
 
 "Inside a wall I've got a roof."
 
-She was some time writing that down. I closed my eyes and opened the field out, a thin still place about as wide as the camp, and held it as you hold a full bowl. I heard them settle under it one at a time. Hesper was last. She lay with the tin tag shut in her fist and her back to me, counting, and somewhere after two hundred the numbers began to come farther apart.
+She was a long while writing that down. I closed my eyes and opened the field out, a thin still place about as wide as the camp, and held it as you hold a full bowl. I heard them settle under it one at a time. Hesper was last. She lay with the tin tag shut in her fist and her back to me, counting, and somewhere after two hundred the numbers began to come farther apart.
 
 I had meant to stay awake and watch the line. I was watching it very carefully when it got light.
