@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `47675d30` (2026-12-26 18:02 IST).
+Built from commit `1cadd15a` (2026-12-26 18:03 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `1cadd15a` 2026-12-26 18:03 IST: ZIA-APPROVED: Book 7 full chapter beats ch.31-40; fix years wording in ch.30
+- `c54cf005` 2026-12-26 18:02 IST: ZIA-APPROVED: Book 7 full chapter beats ch.21-30
 - `47675d30` 2026-12-26 18:02 IST: ZIA-APPROVED: Book 7 full chapter beats ch.11-20
 - `304384e8` 2026-12-26 18:01 IST: ZIA-APPROVED: Book 7 full chapter beats ch.1-10
 - `a6add80b` 2026-12-26 18:01 IST: ZIA-APPROVED: Book 7 questions 9 and 10 yes; add Book 7 canon lock
@@ -50,5 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6d4202f6` 2026-12-25 23:47 IST: Book 6: revision row B done; ledger, stamp, handoff
 - `4d47a027` 2026-12-25 23:47 IST: Book 6 ch.4-7: tighten waiting and sums, let the knock and Not yet grow (revision row B)
 - `9ab86852` 2026-12-25 23:46 IST: Book 6: claim revision row B (ch.4-7)
-- `1e5be5bf` 2026-12-25 23:44 IST: Book 6: claim revision row D (ch.10-20)
-- `243c716c` 2026-12-25 23:41 IST: Book 6: revision row C done; ch.16 read stamp; handoff NEXT updated
