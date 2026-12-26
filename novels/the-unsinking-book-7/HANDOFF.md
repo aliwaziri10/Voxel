@@ -12,6 +12,6 @@ this block about chapter counts or files, this block is right.
 
 Read EDITORIAL_CHARTER.md, the series CANON_GUARD.md, then BEAT_MAP.md (v3) and RESPONSE_v3.md and LEDGER.md here.
 
-State 2026-12-26: map v3 written, awaiting Zia's yes or no on its eight questions and a fresh reader's score. No chapter pushed, none to be drafted yet. ch.1 to 3 claimed by the Claude chat session; they must follow v3.
+State 2026-12-26: Zia said yes to all eight map questions. Map under critical review for a fresh score (target nine). No chapter pushed.
 
 Book 6 is still under revision (the-unsinking-book-6/LEDGER_18.md). If a revision changes its ending, recheck Book 7 ch.1.

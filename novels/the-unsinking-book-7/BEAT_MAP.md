@@ -1,6 +1,6 @@
 # Beat Map v3: The Floor of the World (Book 7)
 
-Written 2026-12-26 after REVIEW_MAP_v2.md and a reread of Book 6 ch.1 to 40. Replaces v2. NOT yet scored by a fresh reader. NOT approved for drafting until Zia answers the questions at the end. Spring, Year 4. Emrys 18. Answers to the review: RESPONSE_v3.md.
+Written 2026-12-26 after REVIEW_MAP_v2.md and a reread of Book 6 ch.1 to 40. Replaces v2. Zia answered yes to all eight questions at the end (2026-12-26). Not yet scored by a fresh reader. Spring, Year 4. Emrys 18. Answers to the review: RESPONSE_v3.md.
 
 ## The one problem
 Isaura sits on the Floor and cannot stand up until someone else's weight is in her place. Who?
@@ -15,7 +15,7 @@ Emrys means it to be himself. To get there he needs the people who would stop hi
 The public knows the first ("two at a time, in turns", Book 6 ch.33). Only the Speaker's sealed record knows the second. Its sitter does not sleep, eat or ache, and cannot rise until another's weight is in the hollow. So no rota: each relief is a whole life.
 
 ## Clock
-The knock (three, a gap, one; never wiped) loses a stroke every four days. It is the sitter forgetting herself. When nothing comes, her hand drifts.
+The knock (three, a gap, one; never wiped) loses a stroke every three or four days. It is the sitter forgetting herself. When nothing comes, her hand drifts.
 | Date | Knock |
 |---|---|
 | Mar 3 | three and one |
@@ -96,7 +96,7 @@ Every chapter opens in the action named. "T" marks a mainly talking chapter; no 
 | 33 T | Mar 17 | 3 | tying her hair back from the dust | She finds the cord on his arm and counts its knots with her eyes shut, and stops at hers. He sends the others to look for a way up, so that he can sit while they are gone. | she criticises Anselm's knot by name | Small moment three. Lucan finds the founders' counterweight pit, its weight gone. |
 | 34 | Mar 17 | 5 | the shelf breaking while his hand is on the hollow | LETTING GO, not chosen. He cannot hold the shelf and reach her. Only Sorrel can call the moment, so he tells her to her face, all of it, then shouts it to the rest while the stone comes: the seat, who it costs, that he meant to leave them. Now they can do what he can't. Fitch and Lucan get under her; Linnea takes the count. | Lucan: "You absolute pudding." | He drops the plan. The seventh line cuts itself into the pebble. |
 | 35 | Mar 17 | 5 | going up under the shelf in open air | ALTITUDE 7, DROP. He lifts the whole shelf high, over the counterweight pit, and lets go. Its fall takes up the founders' rope; the hoist stands ready to haul once, when the pin is drawn. | the noise, then Fitch's hat | There is a way up, once. Emrys cannot feel his arms. |
-| 36 T | Mar 17 | 3 | Linnea dealing out who can sit | Real rota talk, each name said: Fitch's mum, Sorrel thirteen, Lucan's garden, Emrys (voted down by all, then by Isaura, who does not know why she minds). Harrowgate does not speak. | Fitch proposes the goose | Nobody. The knock upstairs is due to stop at dawn. |
+| 36 T | Mar 17 | 3 | Linnea dealing out who can sit | Real rota talk, each name said: Fitch's mum, Sorrel, Lucan's garden, Emrys (voted down by all, then by Isaura, who does not know why she minds). Harrowgate does not speak. | Fitch proposes the goose | Nobody. The knock upstairs is due to stop at dawn. |
 | 37 | Mar 17 | 4 | Isaura's hand sliding off | Lid lifts a finger. Everyone piles their weight on; the floor will not take it from any but one in the hollow. A knock comes from under the lid's rim (clue 7b). | Dross-like, Tobin reading the seam aloud | One stroke from the end. |
 | 38 | Mar 17 | 5 | Harrowgate taking off the cracked cuff | Unasked, on bad legs, she lowers herself in as Isaura is lifted out. Not for forgiveness: she will be sitting on the lid when anyone comes to open it. Eleven years of ache lands on Isaura. | she asks for her shoe to be set straight | The seat has a sitter who will never agree. "I shall be here, Master Thale." |
 | 39 | Mar 18 | 4 | drawing the pin, the hoist snatching them up | SIGNATURE. Isaura, screaming and then quiet, in his lap on the climbing stone. On his arm: three, a gap, one. He waits. Two strokes sideways. | she complains that nobody has brushed his hair | She knows him. She asks who else came. He says all of them. |
@@ -126,8 +126,9 @@ Every chapter opens in the action named. "T" marks a mainly talking chapter; no 
 No full truth before Book 8. Nothing under the lid answers Lift. Gifts never act on a body. Lift never acts below the Floor line. Sorrel's sense works in open air only. No new belt. Ferrow lives (Book 8). No new names.
 
 ## Questions for Zia: yes or no
+All eight answered YES by Zia in chat, 2026-12-26.
 1. NEW RULE: a second seat on the Floor, one hollow; its sitter does not sleep, eat or ache, and cannot rise until another's weight is in it; all the lost time's ache lands on rising?
-2. NEW RULE: the knock loses a stroke every four days as the sitter forgets?
+2. NEW RULE: the knock loses a stroke every three or four days as the sitter forgets?
 3. NEW FACT: one of the Twenty-two has relayed Isaura's knock for eleven years?
 4. NEW FACT: the Floor lies at the open bottom of the Well, under real sky and weather?
 5. NEW FACT: founders' counterweights exist, at T1 to T4 and at the Floor, and each can be used once?
