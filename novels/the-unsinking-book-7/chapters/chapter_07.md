@@ -94,7 +94,9 @@ The mason looked round. He looked for a long time.
 
 Fitch got his shoulder to the stone. It didn't care to move, and he didn't care whether it cared. It groaned round on the dry mortar until there was a slot down one side of it, black, and a breath of old cold air came out of it smelling of lamp oil. The loaf, released, dropped out of the hatch. Fitch caught it without looking.
 
-The slot was narrow. Sorrel went through it sideways without touching. Hesper went through it as if it had been a barn door. Linnea had to pass the book in first and then herself. Lucan got his chest through and stuck at the knee, and said that he was excitable, and was pushed. Then there was Fitch, who breathed out all the way, went an alarming colour and came through leaving two buttons on the far side.
+The slot was narrow. Sorrel went through it sideways without touching. Hesper stopped in the mouth of it. From there you could still see the whole straight street of the Fifth, with the small grey lamps under the eaves, and at the far end of it a man standing by himself. He didn't wave. It isn't a thing they do there. She looked until the stick knocked again, and then she shifted nine higher on her shoulder and went through as if it had been a barn door.
+
+Linnea had to pass the book in first and then herself. Lucan got his chest through and stuck at the knee, and said that he was excitable, and was pushed. Then there was Fitch, who breathed out all the way, went an alarming colour and came through leaving two buttons on the far side.
 
 That left me. The line ran through the gap from Fitch's middle. The trouble was that I wasn't going to go down to the slot merely because I wanted to. I drew myself along the line to the top of it and then hung there, pointing at the sky.
 
@@ -112,7 +114,7 @@ The young Warden stood on the outer side. I held out my hand to him through the 
 
 "I expect she can see which way you went." He hugged the little book to his chest. "I'm going to put that you got through. I'm going to put that the girl did the stone and the big one did the talking." He hesitated. "I'm not putting that anyone screamed."
 
-He unhooked the flat of his coat and pushed a twist of paper through the gap. It was two boiled sweets, stuck together. "For the old lady," he said. "The one in the chair. My gran liked them."
+He unhooked the flap of his coat and pushed a twist of paper through the gap. It was two boiled sweets, stuck together. "For the old lady," he said. "The one in the chair. My gran liked them."
 
 The mason had picked up his sack. He put it down again, evidently feeling that the day had turned out to have more in it than clearing. From inside, the last I saw of him was his broad back filling the slot, and his voice going out to the road, still unhurried. "Morning, mistress," I heard him say, much too early, to nobody who had yet arrived. He was practising.
 

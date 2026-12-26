@@ -2,7 +2,7 @@
 
 The string had cut into Ferrow's wrist so far that at first I took it for a red thread tied there on purpose.
 
-He was asleep sitting up. He was in the shallow hollow of the stone chair, under the iron, with his knees together and his back as straight as a post, and the Keeper lay in the deep one beside him with her head on his shoulder. The string ran from his wrist to hers. Her hand had slipped off her lap and hung down, and all the weight of her arm was on it. He slept on. His chin hadn't dropped. I think he had taught it not to.
+He was asleep sitting up. He was in the shallow hollow of the stone chair, under the iron, with his knees together and his back as straight as a post, and the Keeper lay in the deep one beside him with her head on his shoulder. The string ran from his wrist to hers. Her hand had slipped off her lap and hung down, and the whole of her arm was dragging on it. He slept on. His chin hadn't dropped. I think he had taught it not to.
 
 We had come down to them in a long straggle, by the new stair and the Keeper's hole and the passage. I warned them all about the third tread from the top, which rocks. Fitch trod on it, swore, and then stood still on the next one looking back at it, and I knew that he was remembering who had told us. I came last and highest, tied to him, bumping along the roof of the passage, and by the time we reached the hall I was beginning to sag. It goes like that after the nights of holding the field. I don't come down all at once. My heels drop first.
 
@@ -12,7 +12,7 @@ Fitch looked at the spoon, and into the pot, and at the sacks along the wall. He
 
 "That's dust," he said. "That's oat dust. They've been eating the corners of the sacks." He turned round with his face working. "Where's the bread?"
 
-"It's stuck in the hatch," said Linnea quietly. "You've got it in your shirt."
+"It was stuck in the hatch," said Linnea quietly. "You've got it in your shirt."
 
 He had forgotten. He drew it out and held it in both his hands for a moment, and then he sat down on the floor, broke it against his knee and began to soak the pieces in water from the cistern. He worked very fast. He had done this before, for his mother's youngest, and he tried each piece on the inside of his wrist, though it was stone cold and there was nothing to scald anybody.
 
@@ -32,7 +32,7 @@ He did not start. He looked first at the Keeper, to see that she was there, and 
 
 "You didn't wake," said Sorrel. "Her whole arm was hanging on it."
 
-Ferrow looked at the groove in his wrist. He looked at it for some time, and I watched him work out what it meant. A man who likes things done by the proper number of people had been doing this with fewer, and he had made himself a safeguard, and the safeguard had stopped working without telling him.
+Ferrow looked at the groove in his wrist. He looked at it for a long time, and I watched him work out what it meant. A man who likes things done by the proper number of people had been doing this with fewer, and he had made himself a safeguard, and the safeguard had stopped working without telling him.
 
 "Thank you," he said to her. It came out stiffly.
 
@@ -98,7 +98,23 @@ It began at the base of my back. It wasn't pressure; I know pressure, or I know 
 
 After that it didn't stop. It was very gentle. I found that my shoulders had come down.
 
-There was no knock to wait for yet. The others moved about quietly. Fitch set his soup. Linnea trimmed nothing, to save the wick. Hesper made a round of the walls, rapping here and there with the tin tag and putting her ear to the place. And I sat, and for the first time since autumn there was nothing that I ought to be doing. I was doing it. Every breath that I drew in that hollow was some use to somebody, and it asked for no cleverness, and nobody could look at me and say that I was hiding, because I was in the middle of the room.
+There was no knock to wait for yet. The others moved about quietly. Fitch set his soup. Linnea left the wick alone, to save it. Hesper made a round of the walls, rapping here and there with the tin tag and putting her ear to the place.
+
+She finished at the chair. She didn't look at me. She looked at the iron over my head.
+
+"One way in," she said, to the iron. "One stair up, to a wall. I've tried it all. Where's your other road, the one going down?"
+
+"We haven't found it."
+
+"You haven't. I'm asking is there one."
+
+"There's said to be."
+
+"Said." She wound the cord of the tag round her finger. "I don't buy said. I've bought it off you once."
+
+There was a thing to say there, and it was short, and I had had a night and a morning to find it. I opened my mouth. She waited about as long as it takes to count five, and then she went back to her wall.
+
+And I sat, and for the first time since autumn there was nothing that I ought to be doing. I was doing it. Every breath that I drew in that hollow was of use, and it asked for no cleverness, and nobody could look at me and say that I was hiding, because I was in the middle of the room.
 
 I tried to think what it would be like after a week. After a week I supposed that a person would be very bored and want to scratch. After a year. My mother used to drum on the table when the kettle was slow. She couldn't stand to wait for anything, Cindra said so, it was one of the things about her. How long did it take a woman like that to stop minding? A month? I might be quicker. I had had a winter's practice on a roof. I sat very still, feeling the floor count me, and discovered that I didn't much mind already, and it had not been a quarter of an hour.
 
@@ -110,7 +126,7 @@ I tried to think what it would be like after a week. After a week I supposed tha
 
 "Is that not allowed?"
 
-"I didn't say." She pulled her coat over her knees. "Hesper's not looked at you since we came in."
+"I didn't say." She pulled her coat over her knees. "Hesper's asked you a thing and you've let it drop."
 
 "I know."
 
