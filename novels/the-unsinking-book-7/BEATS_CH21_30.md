@@ -20,13 +20,13 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Stakes: The truth of the account, against food.
 - Callback: Book 6 ch.40, the young Warden and the book.
 
-## Ch.23 | Mar 15 | intensity 3
-- Plot: At the join of the Seventh and Eighth, Ferrow uses his own ground. With Tobin's blade he sets his Edge through the pillar and drops the way behind them. No way up is left by any stair they know. Hesper judges his workmanship.
-- On stage: Ferrow; Tobin; Maud; Hesper; Emrys.
-- Rule: Edge acts on the blade and the stone. Broken stone falls and can kill; he answers for it.
+## Ch.23 | Mar 15 | intensity 5
+- Plot: At the join of the Seventh and Eighth, Ferrow uses his own ground. With Tobin's blade he sets his Edge through the pillar and drops the way behind them while Hesper is still on the wrong side of it. Sorrel calls the fall, Emrys takes Hesper's weight, and Fitch hauls her over. No way up is left by any stair they know. Hesper judges his workmanship.
+- On stage: Ferrow; Tobin; Maud; Hesper; Sorrel; Fitch; Emrys.
+- Rule: Edge acts on the blade and the stone. Broken stone falls and can kill; he answers for it. Emrys aches: Lightness only.
 - Lock: Keep this unlike Book 6's cut line: it is a path, done in front of them, and he says why.
 - Inside: Emrys sees a man making sure nobody can turn back, himself included.
-- Stakes: Go on or starve, both sides.
+- Stakes: Hesper's life, then go on or starve, both sides.
 - Callback: Book 5, Ferrow wishing to go first.
 
 ## Ch.24 | Mar 15 | intensity 4
@@ -48,7 +48,7 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Book 5 ch.27, came back wrong or not at all.
 
 ## Ch.26 | Mar 16 | intensity 4
-- Plot: The man's fist beats three and one. He holds a stub of Isaura's chalk. She taught him on her way down, never the wipe: "Knock when you hear me. Somebody will." For eleven years he has passed up exactly what he hears. He beats one stroke, listens, beats one. Then once, from memory, the whole three and one. He rates Sorrel's knocking.
+- Plot: The man's fist beats three and one. He holds a stub of Isaura's chalk. She taught him on her way down, never the wipe: "Knock when you hear me. Somebody will." For eleven years he has passed up exactly what he hears. He will not stop to be asked: he walks them on toward her, beating one stroke on the wall, listening, beating one. Then once, from memory, the whole three and one. He rates Sorrel's knocking.
 - On stage: the Counting Man; Sorrel; Linnea; Emrys.
 - Rule: The relay copies only what reaches him. What reaches him now is one stroke.
 - Lock: He explains only what the Twenty-two heard in the last eleven years.
@@ -57,10 +57,10 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Ch.9, "someone she taught"; ch.16, the second knocker.
 
 ## Ch.27 (talk) | Mar 16 | intensity 3
-- Plot: Sorrel takes over the count so that the man can lie down, and he sleeps in snatches. On his back is slab fifteen, which he has carried since he found it. He will give it up only if Fitch wears his strap, and he counts Fitch while he does. Linnea reads: "We had come to a floor that was warm." The rest is worn away. Harrowgate, who knew the price and never the thing, loses her colour at the word warm, and begins to hurry.
-- On stage: Sorrel; the Counting Man; Fitch; Linnea; Harrowgate.
+- Plot: Sorrel takes over the count so that the man can sleep, dragged along on her blanket, and they do not stop walking. On his back is slab fifteen, which he has carried since he found it. He will give it up only if Fitch wears his strap, and he counts Fitch while he does. Linnea reads: "We had come to a floor that was warm." The rest is worn away. Ferrow and Tobin carry Harrowgate while Fitch has the strap. She, who knew the price and never the thing, loses her colour at the word warm, and begins to hurry. Ferrow does not look at the slab. He looks at Maud.
+- On stage: Sorrel; the Counting Man; Fitch; Linnea; Harrowgate; Ferrow; Maud.
 - Rule: Slab fifteen is the seventh slab of the third wall.
-- Lock: Nothing after "warm" can be read. Nobody explains it.
+- Lock: Nothing after "warm" can be read. Nobody explains it. Ferrow says nothing until ch.31.
 - Inside: Emrys sees that the Speaker can be frightened by something new.
 - Stakes: What is under the lid is alive or worse, and his mother sits on it.
 - Callback: Book 6 ch.9, the empty cradle.

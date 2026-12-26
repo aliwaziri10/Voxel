@@ -3,13 +3,13 @@
 Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 
 ## Ch.11 | Mar 11 | intensity 3 | SIGNATURE
-- Plot: Feet on the stair. Carters and their wives have queued up it to sit the hall, the Gaffer first and the Sergeant after, each with three days' bread and no more. Emrys counts them aloud as they pass and stops at the Sergeant, who still has blue shutter paint under his nails.
+- Plot: Feet on the stair. Carters and their wives have queued up it to sit the hall, the Gaffer first and the Sergeant after, each with three days' bread and no more. They set out on Mar 4, the morning after the crying ended, on what they had heard all winter from Dross: it takes two. The stone cut in ch.5 took their lift and put them a day behind, on foot. Emrys counts them aloud as they pass and stops at the Sergeant, who still has blue shutter paint under his nails.
 - On stage: the Gaffer (big red face); the Sergeant (big, stooped, tired, belt let out twice); Ferrow; Fitch.
 - Rule: Hall sitting can be left after three days. Each of them will come up aching and hurt from the depth.
 - Lock: No speeches. Nobody calls them brave on the page.
 - Inside: He had believed that only people like him would ever go down.
 - Stakes: Ordinary people will pay in their bodies for this every week.
-- Callback: Book 6 ch.40, "Will they send their sons?"
+- Callback: Book 6 ch.40, "Will they send their sons?"; ch.4, the bread; ch.5, the cut stone.
 
 ## Ch.12 | Mar 11 | intensity 4
 - Plot: A Warden hand is on Sorrel's collar. Harrowgate arrives in form with Ferrow's release, Maud in cord, and Tobin. To shut the founders' stair head she has Tobin edge a chisel and drive it through the hinge pin. Emrys lifts the door off before it seats. She has the key to the next gate: the record. Ferrow goes to her side for Maud.
@@ -39,13 +39,13 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Book 6 ch.40, "that it is a thing that men made, and can fail."
 
 ## Ch.15 | Mar 13 | intensity 5
-- Plot: Meltwater comes down the stair like a wall. Linnea's one crack opens a side course. Sorrel at the open mouth calls the surges. Emrys carries three at once across. The oats go. Fitch mourns them by name. Harrowgate's side keeps the dry pack.
+- Plot: Meltwater comes down the stair like a wall while Emrys is still floating and aching. Linnea's one crack opens a side course and Sorrel calls the surges. He hauls himself along the roof by the edges of the stones with the line in his teeth, ties it off on the far side by eye and teeth, and takes the weight off each of the worst three as they cross under him. Harrowgate pays out his line. The oats go. Fitch mourns them by name. Harrowgate's side keeps the dry pack.
 - On stage: Sorrel; Linnea; Fitch; Lucan (bad knee in the water); Harrowgate; Maud; Tobin; Ferrow.
-- Rule: Open Sky carries several only with open air; at the open mouth he has enough, and he pays in Thinning. Fitch is not used to plug anything.
+- Rule: No flight. He cannot end the Float; it wears off in the night. Lightness takes weight off one touched person at a time and Thins him further. Fitch is not used to plug anything.
 - Lock: Nobody dies. The dry pack is the lasting loss.
-- Inside: He picks which three, and notices whom he picked first.
+- Inside: He picks which three, and in what order, and notices whom he picked first.
 - Stakes: Drowning, then hunger.
-- Callback: Book 6 ch.40, holding four and letting the wind have them.
+- Callback: Ch.13, the line round her wrist; Book 6 ch.40, trusting them to hold on.
 
 ## Ch.16 | Mar 14 | intensity 3
 - Plot: Sorrel's finger on his sleeve: the knock, one. Under it a second knocker, above the first and nearer, copying. Hesper gives her view of what counts as a knock.
@@ -66,13 +66,13 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md.
 - Callback: Ch.12, she came in cord.
 
 ## Ch.18 (talk) | Mar 14 | intensity 3
-- Plot: Fitch counts crusts under guard. Ferrow, low, asks whether she has told Emrys that she means to leave his mother in the seat. The count comes out one crust long.
-- On stage: Ferrow; Fitch; Emrys; Harrowgate at a distance.
+- Plot: Fitch counts crusts under guard. Ferrow, low, asks whether she has told Emrys that she means to leave his mother in the seat. The count comes out one crust long, and the crust is Maud's. She puts Emrys's party's sack down by Fitch and says she will guard nobody who cannot stand. Ferrow will not draw on her and will not let Tobin. Harrowgate takes the dry pack and goes on, and the three go with her.
+- On stage: Ferrow; Fitch; Emrys; Maud; Tobin; Harrowgate at a distance.
 - Rule: Leaving a sitter is possible: without a new weight she cannot rise.
-- Lock: Ferrow tells the truth and has his own reason: Maud.
+- Lock: Ferrow tells the truth and has his own reason: Maud. Maud goes with Ferrow and still will not look at him.
 - Inside: His own secret plan now sounds like the only safe one.
-- Stakes: Her word was never a promise.
-- Callback: Ch.2, the terms she gave did not mention Isaura going home.
+- Stakes: Free, hungry and behind. Her word was never a promise.
+- Callback: Ch.2, the terms she gave did not mention Isaura going home; ch.17, how would you pack it.
 
 ## Ch.19 | Mar 15 | intensity 4
 - Plot: A race to the Eighth gate. Tobin chalks the knock on the wrong passage and Emrys follows it. Lucan gives his opinion of following chalk. They lose half a day and the trail of the dry pack.

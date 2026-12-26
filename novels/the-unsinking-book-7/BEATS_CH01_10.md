@@ -30,10 +30,10 @@ Read with BEAT_MAP.md and CANON_LOCK_BOOK_7.md. Narrator: Emrys Thale, 18, first
 - Callback: Book 6 ch.40, she sent the young Warden at Linnea's book; he now needs their help.
 
 ## Ch.4 | Mar 6 | intensity 3
-- Plot: Emrys counts the knock at dawn: three, and no last one. They work out the days left. Flight is ruled out on the page: there is no front in the shaft, and if he aches he cannot end a Float. They pull the pins of the old counterweight beside the Office hoist. Lucan sees his father's seal on the loan paper nailed to the frame.
-- On stage: Emrys; Lucan; Fitch (rations by the knock); Linnea (writes the count); Sorrel.
+- Plot: Emrys counts the knock at dawn: three, and no last one. They work out the days left. Flight is ruled out on the page: there is no front in the shaft, and if he aches he cannot end a Float. At the carters' bend the Gaffer and the Sergeant are buying bread by the sackful, and Emrys takes it for trade. They pull the pins of the old counterweight beside the Office hoist. Lucan sees his father's seal on the loan paper nailed to the frame.
+- On stage: Emrys; Lucan; Fitch (rations by the knock); Linnea (writes the count); Sorrel; the Gaffer and the Sergeant in passing.
 - Rule: Founders' counterweights work once each. The knock loses a stroke every three or four days.
-- Lock: Lucan says nothing about the seal until he is asked twice.
+- Lock: Lucan says nothing about the seal until he is asked twice. The bread is one glance; nobody explains it until ch.11.
 - Inside: Emrys is glad of the numbers because they leave no time to ask what he is hiding.
 - Stakes: Twelve days, more or less.
 - Callback: Book 6 ch.40, the front that carried five up.

@@ -53,6 +53,8 @@ No new names.
 - Knock loses one stroke every three or four days as the sitter forgets. Sitter forgets last the child.
 - Founders' counterweights: at T1 to T4 and at the Floor, each usable once.
 - The relay: the Counting Man has knocked upward what he hears for eleven years. He lives on the founders' old stores in constant ache. He can walk, carry and count, sleeps only in snatches, and first sleeps through after the ache clears.
+- Float timing: ch.13 to 15 he floats and aches and does not fly. The Drop in ch.35 leaves him Thinned but standing; that Float comes on the hoist in ch.39.
+- The carters set out on Mar 4, after the season's crying, and finish on foot because of the stone cut in ch.5.
 - Eleven years: the figure the published books use for Isaura's absence. Keep it.
 - Deep Ache, Reserve, Thin shelter, Float: series CANON_LOCK.md and the tables in BEAT_MAP.md.
 
@@ -62,13 +64,15 @@ Spring, Year 4. Dates are in BEAT_MAP.md and are fixed: Mar 3 to Mar 21. The pag
 ## Once only
 - The Keeper's death: ch.9.
 - "You walk badly. Heels.": ch.30.
-- Emrys telling Sorrel the whole secret: ch.34.
+- Emrys telling Sorrel the secret: he chooses to begin in ch.33 and finishes, whole, in ch.34.
 - "Lucan: You absolute pudding": ch.34.
 - "Because it happened.": ch.21.
 - "She may be right.": ch.31.
 - "I shall be here, Master Thale, when you come to open it. Bring the girl's book.": ch.38.
+- The wipe: ch.39 from Isaura, and ch.40 from below. Who knocks in ch.40 is not said.
 
 ## Style
+Mar 15 and Mar 17 hold many chapters. Wherever a new part of the day begins, Emrys says so in plain words (morning, noon, night).
 First person past, Emrys. Plain words. No em dashes. No profanity beyond what published Books 1 to 6 use for Anselm. No chapter-number references on the page. The narrator prints no Reserve totals. Chapter length floor and banned words: EDITORIAL_CHARTER.md and WRITER_RULES.md.
 
 ## Watch

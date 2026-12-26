@@ -12,3 +12,4 @@ Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo
 - 2026-12-26: Zia in chat: yes to all eight map questions. Knock timing and ch.36 age wording fixed.
 - 2026-12-26: beat map v4 from a fresh critical read.
 - 2026-12-26: Zia in chat: yes to questions 9 and 10, "fix everything". Added CANON_LOCK_BOOK_7.md and full beats for ch.1 to 40; ch.39 fixed for numb arms. No score claimed. Fresh reader score next.
+- 2026-12-26: REVIEW_MAP_v5.md scored v5 (engagement 7.5, appreciation 7, tempo 6.5). Zia in chat: fix them all. Map v6, beats and canon lock updated. Not yet scored.

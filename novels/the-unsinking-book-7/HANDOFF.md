@@ -10,9 +10,9 @@ this block about chapter counts or files, this block is right.
 - No chapter files in this folder yet.
 <!-- AUTO:CHAPTERS:END -->
 
-Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v5), the four BEATS_CH files, LEDGER.md.
+Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v6), the four BEATS_CH files, LEDGER.md.
 
-State 2026-12-26: Zia said yes to all ten map questions. Canon lock and full chapter beats pushed. NEXT: a fresh reader (a session that wrote none of v5) scores BEAT_MAP.md and the beats, target nine. No chapter pushed.
+State 2026-12-26: map v6 and beats pushed, answering REVIEW_MAP_v5.md (which scored v5 at 7). NEXT: a fresh reader (a session that wrote neither v6 nor its fixes) scores it, target nine. No chapter pushed.
 
 Zia has asked for at least three chapters written (LEDGER.md). Ch.1 to 3 are unclaimed.
 
