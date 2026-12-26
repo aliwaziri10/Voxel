@@ -15,3 +15,7 @@ Zia, in chat, 2026-12-26: start Book 7, decide how it is going to be, high tempo
 - 2026-12-26: REVIEW_MAP_v5.md scored v5 (engagement 7.5, appreciation 7, tempo 6.5). Zia in chat: fix them all. Map v6, beats and canon lock updated. Not yet scored.
 - 2026-12-26: map v7 and beats updated on Zia's order, answering REVIEW_MAP_v6.md.
 - CLAIM 2026-12-26 (Claude chat session, on Zia's order): WRITING ch.1 only.
+- 2026-12-26: ch.1 drafted, READ by its author (not an independent proofread), dash and hedge-word scan clean. CLAIM for ch.1 RELEASED.
+
+## Progression
+- After ch.1: Spring, Mar 3, the Rim, at Cindra's. Emrys: no belt; floats when Thinned, held by a line; used Draft once on the roof. Pebble not drawn. Placed: the unwiped knock; the knock growing fainter.
