@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `bdf8f3f5` (2026-12-26 17:55 IST).
+Built from commit `a6add80b` (2026-12-26 18:01 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a6add80b` 2026-12-26 18:01 IST: ZIA-APPROVED: Book 7 questions 9 and 10 yes; add Book 7 canon lock
 - `bdf8f3f5` 2026-12-26 17:55 IST: Book 7: map v4 from a fresh critical read, inside Zia's eight approvals
 - `2641d586` 2026-12-26 17:50 IST: ZIA-APPROVED: Book 7 map, eight questions answered yes; fix knock timing and ch.36 age
 - `29b0b2e6` 2026-12-26 17:43 IST: Book 7: beat map v3 and response to review (awaiting Zia's yes/no)
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `243c716c` 2026-12-25 23:41 IST: Book 6: revision row C done; ch.16 read stamp; handoff NEXT updated
 - `b48f9b69` 2026-12-25 23:38 IST: Book 6 ch.16: Emrys chooses to lift the lid against advice (revision row C)
 - `d1d3a1d6` 2026-12-25 23:36 IST: Book 6: claim revision row C (ch.9-16)
-- `b1b6515f` 2026-12-25 23:34 IST: Book 6: fresh read of revised ch.9, 12, 16; no changes
