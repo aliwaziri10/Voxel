@@ -135,3 +135,6 @@ ch.37 READ [VERIFIED]. No change.
 ch.38 READ [VERIFIED]. No change.
 ch.39 READ [VERIFIED]. No change.
 ch.40 READ [VERIFIED]. No change.
+
+Correction, ch.25: the line now reads "Days ago, on the ledge," because the night count before it can be read two ways.
+Ch.01 to 33 were read before their claim lines were written; ch.34 to 40 likewise. Sorrel's stated age was removed (series handoff: never on the page). Lengths not padded.

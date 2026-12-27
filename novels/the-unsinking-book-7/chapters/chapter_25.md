@@ -108,7 +108,7 @@ He took it. He did not put it on his foot. He put it on his left hand, the hand 
 
 Sorrel had not taken her eyes from the man. Now she drew me down by the collar and put her lips against my ear. "Last night," she said. "The thing that answered. The second one. Do you think it was him?"
 
-Three nights ago, on the ledge, a knock had come from higher than ours that copied ours with no drag before the gap. I had not forgotten it. I had lain awake inventing owners for it, each worse than the last. I looked at this man with a sock on his hand and could not make him fit. He could not keep a count of forty with ten people holding their breath for him.
+Days ago, on the ledge, a knock had come from higher than ours that copied ours with no drag before the gap. I had not forgotten it. I had lain awake inventing owners for it, each worse than the last. I looked at this man with a sock on his hand and could not make him fit. He could not keep a count of forty with ten people holding their breath for him.
 
 Then the floor spoke. One stroke, heavy and low, far down.
 
