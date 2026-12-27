@@ -7,10 +7,10 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **21** (highest: **21**), 51,033 words in all.
-- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_21.md` (pushed 2026-12-27 10:34 IST).
+- Chapters on main: **21** (highest: **21**), 51,035 words in all.
+- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_21.md` (pushed 2026-12-27 10:57 IST).
 - Missing numbers below the highest: none.
-- Ledger check: ok (the newest ledger file is not older than the newest chapter).
+- Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
@@ -25,7 +25,7 @@ this block about chapter counts or files, this block is right.
 | 8 | 2,269 | 2026-12-26 18:44 IST |
 | 9 | 2,385 | 2026-12-27 10:55 IST |
 | 10 | 2,340 | 2026-12-27 10:55 IST |
-| 11 | 2,544 | 2026-12-26 23:03 IST |
+| 11 | 2,544 | 2026-12-27 10:57 IST |
 | 12 | 2,372 | 2026-12-26 23:03 IST |
 | 13 | 2,334 | 2026-12-26 23:03 IST |
 | 14 | 2,342 | 2026-12-27 10:17 IST |
@@ -34,8 +34,8 @@ this block about chapter counts or files, this block is right.
 | 17 | 2,305 | 2026-12-27 10:27 IST |
 | 18 | 2,312 | 2026-12-27 10:27 IST |
 | 19 | 2,322 | 2026-12-27 10:27 IST |
-| 20 | 2,950 | 2026-12-27 10:33 IST |
-| 21 | 2,901 | 2026-12-27 10:34 IST |
+| 20 | 2,952 | 2026-12-27 10:57 IST |
+| 21 | 2,901 | 2026-12-27 10:57 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v7), the four BEATS_CH files, LEDGER.md.
