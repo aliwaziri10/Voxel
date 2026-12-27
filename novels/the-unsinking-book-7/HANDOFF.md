@@ -7,7 +7,7 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **40** (highest: **40**), 96,655 words in all.
+- Chapters on main: **40** (highest: **40**), 96,652 words in all.
 - Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_40.md` (pushed 2026-12-28 00:48 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
@@ -17,10 +17,10 @@ this block about chapter counts or files, this block is right.
 |---|---|---|
 | 1 | 2,801 | 2026-12-28 00:48 IST |
 | 2 | 2,380 | 2026-12-28 00:42 IST |
-| 3 | 2,306 | 2026-12-28 00:51 IST |
+| 3 | 2,306 | 2026-12-28 01:08 IST |
 | 4 | 2,318 | 2026-12-28 00:51 IST |
 | 5 | 2,624 | 2026-12-28 00:48 IST |
-| 6 | 2,331 | 2026-12-28 00:48 IST |
+| 6 | 2,329 | 2026-12-28 01:08 IST |
 | 7 | 2,252 | 2026-12-28 00:51 IST |
 | 8 | 2,269 | 2026-12-28 00:48 IST |
 | 9 | 2,383 | 2026-12-28 00:48 IST |
@@ -36,21 +36,21 @@ this block about chapter counts or files, this block is right.
 | 19 | 2,322 | 2026-12-28 00:48 IST |
 | 20 | 2,968 | 2026-12-28 01:01 IST |
 | 21 | 2,902 | 2026-12-28 00:48 IST |
-| 22 | 2,715 | 2026-12-28 01:01 IST |
+| 22 | 2,715 | 2026-12-28 01:08 IST |
 | 23 | 2,697 | 2026-12-28 00:48 IST |
 | 24 | 2,389 | 2026-12-28 01:01 IST |
-| 25 | 2,316 | 2026-12-28 01:01 IST |
+| 25 | 2,315 | 2026-12-28 01:03 IST |
 | 26 | 2,272 | 2026-12-27 19:18 IST |
-| 27 | 2,242 | 2026-12-28 01:02 IST |
+| 27 | 2,242 | 2026-12-28 01:08 IST |
 | 28 | 2,367 | 2026-12-28 00:48 IST |
 | 29 | 2,330 | 2026-12-28 01:02 IST |
-| 30 | 2,390 | 2026-12-28 00:51 IST |
+| 30 | 2,390 | 2026-12-28 01:08 IST |
 | 31 | 2,543 | 2026-12-28 00:51 IST |
 | 32 | 2,302 | 2026-12-28 00:48 IST |
-| 33 | 2,348 | 2026-12-28 00:48 IST |
-| 34 | 2,709 | 2026-12-28 00:48 IST |
+| 33 | 2,347 | 2026-12-28 01:03 IST |
+| 34 | 2,709 | 2026-12-28 01:08 IST |
 | 35 | 2,348 | 2026-12-28 00:48 IST |
-| 36 | 2,324 | 2026-12-28 00:51 IST |
+| 36 | 2,325 | 2026-12-28 01:03 IST |
 | 37 | 2,541 | 2026-12-28 00:48 IST |
 | 38 | 2,310 | 2026-12-28 00:51 IST |
 | 39 | 2,365 | 2026-12-28 00:51 IST |

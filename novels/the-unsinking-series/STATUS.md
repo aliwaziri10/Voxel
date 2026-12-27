@@ -10,11 +10,11 @@ hand-written line in this file disagrees with this table, this table is right.
 |---|---|---|---|---|
 | `the-unsinking-book-1` | 40 | 40 | 96,932 | 2026-12-14 04:06 IST |
 | `the-unsinking-book-2` | 40 | 40 | 94,692 | 2026-12-17 18:50 IST |
-| `the-unsinking-book-3` | 40 | 40 | 98,161 | 2026-12-17 11:47 IST |
-| `the-unsinking-book-4` | 40 | 40 | 92,465 | 2026-12-22 23:57 IST |
+| `the-unsinking-book-3` | 40 | 40 | 98,158 | 2026-12-17 11:47 IST |
+| `the-unsinking-book-4` | 40 | 40 | 92,463 | 2026-12-22 23:57 IST |
 | `the-unsinking-book-5` | 40 | 40 | 101,620 | 2026-12-21 09:25 IST |
-| `the-unsinking-book-6` | 40 | 40 | 88,534 | 2026-12-25 23:00 IST |
-| `the-unsinking-book-7` | 40 | 40 | 96,655 | 2026-12-28 00:48 IST |
+| `the-unsinking-book-6` | 40 | 40 | 88,534 | 2026-12-28 01:08 IST |
+| `the-unsinking-book-7` | 40 | 40 | 96,652 | 2026-12-28 00:48 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Updated 2026-12-19. Read CANON_GUARD.md first, then ARC_TWO_DECISIONS.md. LIVE_STATE.md in the repo root is the live count.
