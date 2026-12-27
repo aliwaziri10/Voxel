@@ -72,7 +72,7 @@ She waited. Up the passage came the knock of the stick, and then a long scrape, 
 
 "All right," said Sorrel, as though I had asked her for the salt.
 
-She was good at it. She shut her eyes and went over the wall in long slow sweeps from as high as she could reach down to the floor, with her mouth a little open, and told me what was there in a murmur. Rough. A chip. Wet here. A bit that's smooth where the jar's rubbed. I knelt beside her with the lamp and saw stone. She saw a great deal more than that with her eyes shut, and I could have had none of it, and I minded. I minded dreadfully. It had been my business to find the way down. I had thought of myself finding it, all winter, and in the thought there was never a child of thirteen doing the useful part while I held the light.
+She was good at it. She shut her eyes and went over the wall in long slow sweeps from as high as she could reach down to the floor, with her mouth a little open, and told me what was there in a murmur. Rough. A chip. Wet here. A bit that's smooth where the jar's rubbed. I knelt beside her with the lamp and saw stone. She saw a great deal more than that with her eyes shut, and I could have had none of it, and I minded. I minded dreadfully. It had been my business to find the way down. I had thought of myself finding it, all winter, and in the thought there was never a child doing the useful part while I held the light.
 
 "You're cross," said Sorrel, without opening her eyes.
 
