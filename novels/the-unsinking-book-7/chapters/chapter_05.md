@@ -68,7 +68,7 @@ He looked at the rows of crusts, which he had laid out again on a cloth and weig
 
 "I'll write it," said Linnea.
 
-Lucan voted to cut with the air of a man choosing a cheese. The young Warden said that he was only a witness and couldn't vote, and then, when nobody argued, he looked hurt and voted to keep. Sorrel voted to keep. Linnea voted to keep and said that she would do the cutting all the same, since she had agreed to count hands.
+Lucan voted to cut with the air of a man choosing a cheese. The young Warden said that he was only a witness and couldn't vote, and then, when nobody argued, he looked hurt. Sorrel voted to keep. Linnea voted to keep and said that she would do the cutting all the same, since she had agreed to count hands.
 
 She went to the back of the basket and leaned out over the slot. Cleaving will not touch a rope, and certainly not that one, but the band that held the stone was iron, and iron has lines in it like anything else. She waited with her fingertips stretched out. The Old Sister came up past us, grey and huge, with green growth on her shoulders and a hauler's red rag tied to the loop for luck. There was the flat crack. The band opened. The stone stood a moment on nothing, as if it were surprised, and then it went down.
 
@@ -92,7 +92,7 @@ She sat down with a red face. After a moment she opened the book and began to wr
 
 "What we did to the Third."
 
-The second vote was quicker. It was the Slate landing's weight, which the plate said was smaller, and they used it for nothing but water and stone. I said cut. Lucan said cut. Fitch thought about his half day and said cut. The young Warden said keep, and wrote down that he had. Sorrel didn't speak; she just shook her head. Linnea counted, sighed and cracked the band, and we fell faster.
+The second vote was quicker. It was the Slate landing's weight, which the plate said was smaller, and they used it for nothing but water and stone. I said cut. Lucan said cut. Fitch thought about his half day and said cut. The young Warden, who had got over being a witness, said keep, and wrote down that he had. Sorrel didn't speak; she just shook her head. Linnea counted, sighed, said cut, and cracked the band, and we fell faster.
 
 Then there was one stone left.
 
@@ -136,7 +136,7 @@ That made it two and three. We all turned to Linnea, who had one vote and the on
 
 The crack was very loud. I watched the arrow turn over as the stone went down, pointing sideways, and then at the floor, and then I couldn't see it.
 
-Without any weight but its own the rope howled. There was a brake of the founders' own, a great curved shoe that closed on the wheel at the bottom, and Linnea said that it would catch us, and it did, but it had not been asked to do anything since before there was a Speaker, and it caught late. I saw the floor of the slot coming. I spread myself on the boards with both arms flat and my cheek down and took weight off the basket, off the boards, off Sorrel's ankle where it touched my ear, off anything that I could reach, and I held on to the lightness until my teeth ached. The shoe shrieked. We struck, bounced about as high as a table, and struck again.
+Without any weight but its own the rope howled. There was a brake of the founders' own, a great curved shoe that closed on the wheel at the bottom, and Linnea said that it would catch us, and it did, but it had not been asked to do anything since before there was a Speaker, and it caught late. I saw the floor of the slot coming. I spread myself on the boards with both arms flat and my cheek down and took weight off the basket, off the boards, off Sorrel's boot where it touched my ear, off anything that I could reach, and I held on to the lightness until my teeth ached. The shoe shrieked. We struck, bounced about as high as a table, and struck again.
 
 Nothing was broken. The young Warden said, "Aaa," once, very softly, and then seemed pleased with how short it had been.
 

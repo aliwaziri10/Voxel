@@ -66,7 +66,7 @@ Linnea held the pencil ready. "Is that for the book?"
 
 She closed it.
 
-Hesper Dunmore came at dusk. I didn't see her arrive. She has a way of being there, and the first I knew of it was that there were five pairs of feet in front of me where there had been four, and the fifth pair were small and bound in rag to the ankle for climbing. She sat on her heels with her back to the rock and her hands loose, and counted her breath out, very quietly, up to twenty, before she spoke.
+Hesper Dunmore came at dusk. I didn't see her arrive. She has a way of being there, and the first I knew of it was that there were six pairs of feet in front of me where there had been five, and the sixth pair were small and bound in rag to the ankle for climbing. She sat on her heels with her back to the rock and her hands loose, and counted her breath out, very quietly, up to twenty, before she spoke.
 
 "You've got thinner," she said to Fitch.
 
