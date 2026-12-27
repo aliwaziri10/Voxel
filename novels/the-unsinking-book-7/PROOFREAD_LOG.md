@@ -89,3 +89,9 @@ ch.15 READ [VERIFIED]. No change.
 ## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
 
 CLAIMED ch.16 to 20.
+
+ch.16 READ [VERIFIED]. No change.
+ch.17 READ [VERIFIED]. No change.
+ch.18 READ [VERIFIED]. FIXED: "In a yard with a goose I offered to, for a page, and you refused me." -> "At the shaft head I offered you terms, for a page, and you refused me."
+ch.19 READ [VERIFIED]. No change.
+ch.20 READ [VERIFIED]. FIXED: "left a child of thirteen to limp on it" -> "left a child to limp on it"

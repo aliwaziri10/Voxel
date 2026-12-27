@@ -132,7 +132,7 @@ That left the other cord. Harrowgate raised her wrist from the blanket, as far a
 
 "You gave your word," I said. "No. You gave terms."
 
-"I gave terms while I could enforce them. I have never promised you anything, Master Thale. Examine your memory. In a yard with a goose I offered to, for a page, and you refused me."
+"I gave terms while I could enforce them. I have never promised you anything, Master Thale. Examine your memory. At the shaft head I offered you terms, for a page, and you refused me."
 
 "You held my line in the water."
 
