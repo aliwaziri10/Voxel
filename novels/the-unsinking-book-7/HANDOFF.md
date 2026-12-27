@@ -7,11 +7,11 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **38** (highest: **38**), 92,218 words in all.
-- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_38.md` (pushed 2026-12-28 00:17 IST).
+- Chapters on main: **39** (highest: **39**), 94,199 words in all.
+- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_39.md` (pushed 2026-12-28 00:18 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
-- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`. New entries go in the newest part file.
+- Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`. New entries go in the newest part file.
 
 | Chapter | Words | Last pushed |
 |---|---|---|
@@ -53,6 +53,7 @@ this block about chapter counts or files, this block is right.
 | 36 | 2,323 | 2026-12-28 00:15 IST |
 | 37 | 2,541 | 2026-12-28 00:14 IST |
 | 38 | 2,311 | 2026-12-28 00:17 IST |
+| 39 | 1,981 | 2026-12-28 00:18 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v7), the four BEATS_CH files, LEDGER.md.
