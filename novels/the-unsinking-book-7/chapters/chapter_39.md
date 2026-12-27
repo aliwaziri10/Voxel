@@ -6,7 +6,33 @@ The Speaker stayed where she was. She told us twice that we were wasting lamp oi
 
 "Morning," said Linnea, to all of us, and wrote it.
 
-We loaded the stage. Fitch went on first because he was to be the middle, and everything heavy was arranged about him. Lucan would not let anyone else near the pin. He counted us on and then he counted us again. Ferrow was last. He had gone back to the hollow with the last of Hesper's blanket, and put it round the Speaker's shoulders, though she could not feel the cold, and said a thing to her that I did not hear. I heard the answer.
+We loaded the stage. Fitch went on first because he was to be the middle, and everything heavy was arranged about him. Lucan would not let anyone else near the pin. He counted us on and then he counted us again, and the second time he came out one short.
+
+The man with the bound hand had not moved from the lid. He lay on his side at the edge of it, a few feet from the Speaker's shoe, with his ear down.
+
+"Get him on," said Lucan. "I'm not leaving a man because he's comfortable."
+
+Linnea went. Sorrel would have gone too, but I was tied to Fitch and could not, so I saw it from the boards, and most of what was said came to me afterwards. She knelt down on the wet stone and waited. She is not good at waiting, and she did it very well.
+
+"There's nothing," he said at last.
+
+"No."
+
+"She's not knocking." He meant the Speaker, who sat above him with her hands folded, looking with some distaste at his ear. "Nobody told her how. I could tell her."
+
+"I do not wish to be told," said the Speaker.
+
+He took no notice. "If I go," he said to Linnea, "who's to hear it? If she starts. Eleven years I've had it. You go up, you send it on. That's what I'm for."
+
+It was a thing that had not occurred to any of us. We had thought about getting him fed, and getting his hand seen to, and whether he would bear a roof. None of us had thought that he might have a post.
+
+Linnea opened the book. She turned back a long way, and then she held it where he could see, though I doubt that he could make out her small writing. "I've got you entered," she said. "From the day we found you. Every count you gave me. It's finished, you see. There's a line under it." She put her pencil on the place. "Lady Harrowgate has a lamp and the rest of the blanket and no wish to send anything to anybody."
+
+"None whatever," said the Speaker.
+
+He looked at the line. He looked at it for a long time, and his lips moved. Then he laid his bound hand flat on the lid, beside the rim, and left it there for the space of three breaths, and got up. He did not look back at it. He walked to the stage very stiffly, stepped over Tobin, and sat down against the rail beside my mother, and drew up his knees.
+
+Ferrow was last. He had gone back to the hollow with the last of Hesper's blanket, and put it round the Speaker's shoulders, though she could not feel the cold, and said a thing to her that I did not hear. I heard the answer.
 
 "Do not stand about," said Lady Harrowgate.
 
@@ -50,7 +76,7 @@ A black mouth in the wall went by, with the stump of an iron bracket.
 
 "Two."
 
-He had folded himself up small beside us with his bound hand in his lap. He did not look at the landings. He heard them, I think, as the rope went over the wheel, and gave each its number in a flat, content voice, and she lay and listened to him. How long had she listened to nobody? He had listened to her for all that time. I do not know that either of them knew it.
+He sat with his bound hand in his lap. He did not look at the landings. He heard them, I think, as the rope went over the wheel, and gave each its number in a flat, content voice, and she lay and listened to him. How long had she listened to nobody? He had listened to her for all that time. I do not know that either of them knew it.
 
 "Three," said the Counting Man. "Four."
 
