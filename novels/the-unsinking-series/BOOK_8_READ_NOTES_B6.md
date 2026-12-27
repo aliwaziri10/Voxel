@@ -1,6 +1,6 @@
 # Book 8 read notes: Book 6
 
-NEXT: Book 6 chapter 11
+NEXT: Book 6 chapter 21
 
 ## Ch.1-10
 - Rules: aches start 3 unsheltered days below Terrace; cure is one full night a Terrace up (Float does not count); four dawns more and "it starts" (effect unknown). Basalt's home depth eases Anselm's cough. Keeper has limited draws (door 3, stair flat 3). Flint only sharpens; Office has 3 other Flint hands, 2 trained by Ferrow.
@@ -10,3 +10,12 @@ NEXT: Book 6 chapter 11
 - Promises: Emrys to warn Sorrel plainly of any storm; Ferrow to be told contents; Pennywhistle buns to Speaker.
 - Sixth Letting Go (Open Sky) still unearned.
 - Set pieces used: tipping stair rescue, closing door snatch with pole, voice through wall slot.
+
+## Ch.11-20
+- Rules: a counted, weighted hand on the iron turns the plate (a notch per hundred); it can be handed on between counters. Two Flint edges on one tool blunt it (ch.19). Old weight mechanisms do not stop for skin (ch.15). Emrys is never weighed.
+- Founders (ch.16, 18): twenty names, trades only, no Rite or Band. Hired for seven seasons, pay at the end. "We dug the Well." "Could not be filled again... must be held." "Sit two, that one may sleep." Two worn hollows, one deeper.
+- UNPAID, big: the gap after "We had come to" (oil stain); many more lines behind the jars, never read; who witnessed the first Rite; were the founders paid.
+- UNPAID: Anselm shows no surprise at "We dug it" and warns "don't say it loud under an open hole"; he has one Basalt draw for the door ("not yet"); Tobin carries an exact written copy; the Speaker offers to shut in anyone who read below the names, so she already knows the text; she is walking down.
+- Keeper once refused an eager Basalt girl as pupil (ch.19).
+- Action used: stair, roof-fall bailing on a weighing floor, lid on a pin, lid held on a man's back.
+- Proofread flag, ch.11: after "Don't spoil it," the line "Alone as a boy on a string can get... This is about it" has no line to answer; something seems to be missing. Not fixed.
