@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 2 (The Winding House)
 
 ## Progress
-- Read in full: chapters 1 to 20. NEXT: Book 2 chapter 21.
+- Read in full: chapters 1 to 30. NEXT: Book 2 chapter 31.
 
 ## Chapters 1 to 10
 **Rules**
@@ -32,3 +32,19 @@
 - Lucan owes and will name a price (ch.15). Cindra's sixth pocket waits for an earned stone (ch.19). Ferrow is truly gentle to Wyn and still hunts (ch.17).
 
 **Action used:** scale riot (ch.13), fall off the beam (ch.14), lip lift-off (ch.18).
+
+## Chapters 21 to 30
+**Clues**
+- The Well breathes in a steady rhythm that can be learned before it moves; warm side rises (ch.22).
+- A white thread went DOWN against the whole breath of the Well, and it frightened Anselm (ch.22). Check payment.
+- Rite Stones are warm in the middle of the night, "as where somebody has been sitting", cold at dawn; the Shale Witness hides that she knows (ch.24). Key seed for who or what is below.
+- Anselm gave a nail with the same single mark as the fourth stone; he once stood beside "a man who held the plate"; the Crown is linked to why he stays (ch.27, ch.29).
+
+**Objects to pay**
+- Blank river stone, Emrys to mark it when he knows what for; the nail "holds what you hang on it" (ch.27).
+
+**Lines for Book 8**
+- "Whatever you're going to let go of, it's not a thing you've got to the end of holding"; a man who lets go in order to fly is only bargaining (ch.29). Book 8's release must not be planned.
+- "Comfort is how people are persuaded to stop looking" (ch.29).
+
+**Action used:** Carry rule, sack over the beam (ch.28 to 30).
