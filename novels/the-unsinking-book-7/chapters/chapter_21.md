@@ -8,7 +8,7 @@ She did not cry out. She said, "Ah," quite quietly, and then she said it again, 
 
 It was to be Tobin and the blanket. That was clearly understood by all of us except Tobin. He had brought the blanket up round his neck like a muffler. He shook it out, looked at it, looked at Ferrow, and found that Ferrow was sitting on the stair with his forearms across his knees and his head hung down between them. A man who has had two people standing on him does not at once get up. Maud might have taken the foot end. Maud was looking at the roof.
 
-Fitch had not spoken since the drum. He walked down two steps, turned round, and stood looking at the Speaker for some time with his mouth pushed out.
+Fitch had said very little since the hat. He walked down two steps, turned round, and stood looking at the Speaker for some time with his mouth pushed out.
 
 "No," said the Speaker.
 
