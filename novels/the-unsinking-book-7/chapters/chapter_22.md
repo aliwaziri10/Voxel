@@ -110,7 +110,7 @@ I said nothing. I should like it to be put down that I said nothing for a long t
 
 She did not look up at me.
 
-"It's four crusts' worth of difference to her whether you've written it or not. It's nothing. We can't get to my mother on a pinch of meal. You said yourself, the walk back's the worst part. Write the thing and cross it out afterwards."
+"It makes no difference to anybody whether you meant it. It's nothing. We can't get to my mother on a pinch of meal. You said yourself, the walk back's the worst part. Write the thing and cross it out afterwards."
 
 "I don't cross out."
 

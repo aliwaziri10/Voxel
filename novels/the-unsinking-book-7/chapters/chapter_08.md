@@ -138,7 +138,7 @@ I tried to think what it would be like after a week. After a week I supposed tha
 
 I was thinking how to answer when the weight on my shoulder moved.
 
-The Keeper's head turned. Her one eye came open by degrees, the way a shutter does that has swelled in the wet. It travelled over the lamp, and the Table, and Fitch, and it came round at last, very close, to me. She examined me at length.
+The Keeper's head turned. Her one eye came open by degrees, the way a shutter does that has swelled in the wet. It traveled over the lamp, and the Table, and Fitch, and it came round at last, very close, to me. She examined me at length.
 
 "You're not Ferrow," she said.
 

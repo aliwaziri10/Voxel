@@ -130,7 +130,7 @@ His jaw worked. "Very well," he said.
 
 "Very well, Speaker."
 
-I knew why. I knew it perfectly. If it had been Sorrel on the end of that cord, I would have said Speaker till my tongue dropped off, and thanked her for the honour. I understood him down to the ground, and it made me so angry with him that I had to look somewhere else.
+I knew why. I knew it perfectly. If it had been Sorrel on the end of that cord, I would have said Speaker till my tongue dropped off, and thanked her for the honor. I understood him down to the ground, and it made me so angry with him that I had to look somewhere else.
 
 "You know what she means to do down there," I said.
 

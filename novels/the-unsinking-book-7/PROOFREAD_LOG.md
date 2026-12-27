@@ -16,3 +16,40 @@ ch.04 READ [VERIFIED]. No change.
 ch.05 READ [VERIFIED]. No change. Vote counts checked.
 
 DECIDED by Zia 2026-12-28: Emrys was seven when Isaura left (18 less eleven years). "Five" changed to "seven" in Book 7 ch.02, 13, 21, 30. Earlier books still say five and were not changed.
+
+## Ch.6 to 36 (independent read in order, 2026-12-28 IST, chat session, Claude Sonnet 5.6)
+
+ch.06 READ [VERIFIED]. FIXED: "the foot of the frame" (no frame there); "sort of".
+ch.07 READ [VERIFIED]. FIXED: "sort of".
+ch.08 READ [VERIFIED]. No change.
+ch.09 READ [VERIFIED]. FIXED: the biscuits were at midwinter, so not "before the frost".
+ch.10 READ [VERIFIED]. No change.
+ch.11 READ [VERIFIED]. No change.
+ch.12 READ [VERIFIED]. No change.
+ch.13 READ [VERIFIED]. No change.
+ch.14 READ [VERIFIED]. No change.
+ch.15 READ [VERIFIED]. No change.
+ch.16 READ [VERIFIED]. No change.
+ch.17 READ [VERIFIED]. No change.
+ch.18 READ [VERIFIED]. FIXED: two bearers carry the blanket, as at the end of ch.17.
+ch.19 READ [VERIFIED]. No change.
+ch.20 READ [VERIFIED]. FIXED: banned "particular".
+ch.21 READ [VERIFIED]. No change.
+ch.22 READ [VERIFIED]. FIXED: Emrys named four crusts before the pack was opened.
+ch.23 READ [VERIFIED]. No change.
+ch.24 READ [VERIFIED]. No change.
+ch.25 READ [VERIFIED]. No change.
+ch.26 READ [VERIFIED]. No change.
+ch.27 READ [VERIFIED]. No change.
+ch.28 READ [VERIFIED]. FIXED: "kind of".
+ch.29 READ [VERIFIED]. No change.
+ch.30 READ [VERIFIED]. No change.
+ch.31 READ [VERIFIED]. FIXED: the chisel left at the pillar was Tobin's, not Ferrow's own; the no-blades term had ended at the Floor.
+ch.32 READ [VERIFIED]. No change.
+ch.33 READ [VERIFIED]. FIXED: "the other" read as the jar mark; the mark wiped off was Tobin's.
+ch.34 READ [VERIFIED]. FIXED: title repeated ch.29; now "All of Them".
+ch.35 READ [VERIFIED]. No change.
+ch.36 READ [VERIFIED]. FIXED: the knock went to one on the ledge, not yesterday.
+
+Whole book: American spelling as in Books 1 to 6 (colour, honour, neighbour, favour, towards and the like) in all chapters; grey and mum kept as the series has them. This replaces the earlier note that British spellings were left.
+Checked and left: "sort of" or "kind of" where it means a type; "some" and "something" where they are plain usage; ch.07, 08, 26, 27 and 40 are under 2,300 words and over 2,000, not padded.

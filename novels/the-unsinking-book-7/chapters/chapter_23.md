@@ -132,7 +132,7 @@ He nodded.
 
 "You started too low on the near side and you come round too high. So it's sat on a slant and it's gone where the slant took it. You want it level, or you want it slanting away from where folk are." She patted the stone. "Lovely clean face on it. Very pretty. Tull would've had you sweeping for a month."
 
-A red colour came up out of his collar. He did not dispute a word. "I did not count the company before I began," said Ferrow. "I had it in my mind that you were through."
+A red color came up out of his collar. He did not dispute a word. "I did not count the company before I began," said Ferrow. "I had it in my mind that you were through."
 
 "You never looked?"
 

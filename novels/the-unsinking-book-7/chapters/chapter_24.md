@@ -36,7 +36,7 @@ I have watched Fitch feed people for a long while now. He does not hesitate. He 
 
 "Before you begin," said Ferrow.
 
-He had risen. He stood outside the ring of us, very upright, covered in dust from his hair to his boots. "I have something to ask. I have had the use of this person today." He laid his hand on his own chest. "I shall have the use of it tomorrow, and you will have need of it, for there is a long road and three at the least who cannot walk it without an arm. I ask that the portions go first to those who must carry. I put it to you as arithmetic. I do not put it as a favour."
+He had risen. He stood outside the ring of us, very upright, covered in dust from his hair to his boots. "I have something to ask. I have had the use of this person today." He laid his hand on his own chest. "I shall have the use of it tomorrow, and you will have need of it, for there is a long road and three at the least who cannot walk it without an arm. I ask that the portions go first to those who must carry. I put it to you as arithmetic. I do not put it as a favor."
 
 "No," said Fitch.
 

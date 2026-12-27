@@ -64,7 +64,7 @@ I knew how little that was. While the ache lasted I should float for four times 
 
 The gallery was very still. Fitch, who had been worrying at a knot, stopped with it between his teeth.
 
-"The hall is sat three days at a turn," she went on. "You saw them. They have a list on the door of a bread stall. It is the most remarkable thing that I have seen in my life, and I have had very little time to think about it, and I have thought about very little else. A man will give three days. His wife will make him. He will come home bent and complain for a month and his neighbour will go. But there is no turn at the bottom. There is no list. No one sits there until the end of the week."
+"The hall is sat three days at a turn," she went on. "You saw them. They have a list on the door of a bread stall. It is the most remarkable thing that I have seen in my life, and I have had very little time to think about it, and I have thought about very little else. A man will give three days. His wife will make him. He will come home bent and complain for a month and his neighbor will go. But there is no turn at the bottom. There is no list. No one sits there until the end of the week."
 
 She stopped and got her breath. Linnea's pencil stopped with her.
 
@@ -98,7 +98,7 @@ Ferrow had come back. He stood with the slack of the cord looped over his arm, t
 
 So that was the other price of going back. We would return to the sixth Terrace and sleep, and wake well, and find that the Speaker had gone on down without us with three people who could walk. I looked at her. She gazed mildly back from the blanket, a woman who could not turn over, and waited to see whether I had thought of it.
 
-"We stay," said Linnea, before I could. She shut the book. "All those in favour of aching."
+"We stay," said Linnea, before I could. She shut the book. "All those in favor of aching."
 
 Lucan put up his hand from the floor. Fitch put up both, with the rope in one. Sorrel did not put hers up, having my line in it, and lifted a foot instead. Hesper said that nobody had asked her, and was asked, and said that she had walked further than this on worse and for less, and put up one finger.
 

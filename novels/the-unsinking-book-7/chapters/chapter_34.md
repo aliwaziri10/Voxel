@@ -1,4 +1,4 @@
-# Chapter 34: To Your Face
+# Chapter 34: All of Them
 
 "Finish it," said Sorrel.
 
@@ -84,7 +84,7 @@ The Speaker had had herself carried up again. Of course she had. A lid that had 
 
 "Left!" said Sorrel. "Em! Left!"
 
-I had been looking at them. The corner swung and the last wedge squealed, and I drove my shoulders up under the weight until I saw coloured spots.
+I had been looking at them. The corner swung and the last wedge squealed, and I drove my shoulders up under the weight until I saw colored spots.
 
 "Now all of them," said Sorrel, when it was quiet. She did not look round at them. "I've had it. They haven't."
 
@@ -136,7 +136,7 @@ The brim of his hat jumped out of his shirt and the next lump landed on it. He d
 
 I stayed. It was the worst thing that I had done all day, and I had done it by staying.
 
-A new sound began above me, a fine quick ticking, travelling away along the stone toward the wall. Sorrel snatched her hands off the rock as if it had stung her.
+A new sound began above me, a fine quick ticking, traveling away along the stone toward the wall. Sorrel snatched her hands off the rock as if it had stung her.
 
 "It's running," she said. "It's splitting the other way. Em, it's going under the stair."
 
@@ -168,7 +168,7 @@ What had Anselm said? He had been sitting on the cistern floor with no breath to
 
 I had thought that he meant I should let go of people. That was why it had seemed so reasonable, on the edge of the lid, to go where they could not follow. I had it backward. There they were, and I could not get rid of them. The thing in my fist was smaller and much nastier. It was that I should be the only one who paid.
 
-I did not decide to open my hand. I have no hand to speak of. I was looking at Fitch, propped on his one elbow with his face the colour of suet, shaking his head at me to say that I was not to come, and it went out of me. I could not have kept it if I had tried. Whatever it cost to get her up, it was not mine to pay alone. It would be paid by all of us, the living ones, for as long as we lived, and I should not like it.
+I did not decide to open my hand. I have no hand to speak of. I was looking at Fitch, propped on his one elbow with his face the color of suet, shaking his head at me to say that I was not to come, and it went out of me. I could not have kept it if I had tried. Whatever it cost to get her up, it was not mine to pay alone. It would be paid by all of us, the living ones, for as long as we lived, and I should not like it.
 
 The pebble moved.
 

@@ -4,7 +4,7 @@ The hatch was jammed, and what had jammed it was a loaf.
 
 I had an excellent view of it, being above. I had woken at the end of nine yards of line, well over the heads of the company, and Fitch had walked me through the Fifth that way at first light, like a child with a bladder on a string. The staves had been lifted as Tull said. The windows that weren't there looked at us. A woman came out of one door, saw me, saw nine slung on Hesper's shoulder, and went in again without speaking.
 
-The new wall stood at the end of the town where the shaft used to be open. I had last seen it from underneath, and from outside it looked very plain: dressed grey blocks, squared and true, rising out of the rock as high as two men, with a sort of lid of flags on top. In the middle, at about the height of Fitch's chin, was the hatch. It was an iron door no bigger than a loaf, set in a much larger stone that had its own seams all round it. A round, brown, very hard loaf had been pushed in from our side and had stuck halfway, and there it sat like a cork.
+The new wall stood at the end of the town where the shaft used to be open. I had last seen it from underneath, and from outside it looked very plain: dressed grey blocks, squared and true, rising out of the rock as high as two men, with a lid of flags on top. In the middle, at about the height of Fitch's chin, was the hatch. It was an iron door no bigger than a loaf, set in a much larger stone that had its own seams all round it. A round, brown, very hard loaf had been pushed in from our side and had stuck halfway, and there it sat like a cork.
 
 "That's been there days," said Fitch, in a low voice. He put his nose to it. "Three. Four. Em, if that's been stuck four days, what have they had?"
 
@@ -96,7 +96,7 @@ Fitch got his shoulder to the stone. It didn't care to move, and he didn't care 
 
 The slot was narrow. Sorrel went through it sideways without touching. Hesper stopped in the mouth of it. From there you could still see the whole straight street of the Fifth, with the small grey lamps under the eaves, and at the far end of it a man standing by himself. He didn't wave. It isn't a thing they do there. She looked until the stick knocked again, and then she shifted nine higher on her shoulder and went through as if it had been a barn door.
 
-Linnea had to pass the book in first and then herself. Lucan got his chest through and stuck at the knee, and said that he was excitable, and was pushed. Then there was Fitch, who breathed out all the way, went an alarming colour and came through leaving two buttons on the far side.
+Linnea had to pass the book in first and then herself. Lucan got his chest through and stuck at the knee, and said that he was excitable, and was pushed. Then there was Fitch, who breathed out all the way, went an alarming color and came through leaving two buttons on the far side.
 
 That left me. The line ran through the gap from Fitch's middle. The trouble was that I wasn't going to go down to the slot merely because I wanted to. I drew myself along the line to the top of it and then hung there, pointing at the sky.
 

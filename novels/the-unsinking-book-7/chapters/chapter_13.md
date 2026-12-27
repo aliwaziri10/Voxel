@@ -68,7 +68,7 @@ Lucan took charge of the arrangements. "There are rules," he announced, dragging
 
 "And if her feet are cold?" said Fitch.
 
-"Then it's an honour, Pennywhistle, and you'll lie there and receive it."
+"Then it's an honor, Pennywhistle, and you'll lie there and receive it."
 
 "Master Valcourt," said Harrowgate, with her eyes shut, "your mother would be ashamed of you."
 

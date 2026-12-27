@@ -2,7 +2,7 @@
 
 The first chip that reached her landed in her lap.
 
-It was morning, or the beginning of it. I had sat all night against the side of the lid, below the hollow, with my back to the warm stone and my face turned up, listening to the shelf creak. Twice I heard things strike the dust in the dark. The rain had passed. When the round of sky turned from black to the colour of dishwater I could see the lip again, far off and high up, standing out from the wall by a good deal more than it had at night, and I was still telling myself that it would fall short when something clicked against her button and dropped between her hands.
+It was morning, or the beginning of it. I had sat all night against the side of the lid, below the hollow, with my back to the warm stone and my face turned up, listening to the shelf creak. Twice I heard things strike the dust in the dark. The rain had passed. When the round of sky turned from black to the color of dishwater I could see the lip again, far off and high up, standing out from the wall by a good deal more than it had at night, and I was still telling myself that it would fall short when something clicked against her button and dropped between her hands.
 
 She picked it up. It was flat and sharp and about as long as her finger. She turned it to the light.
 

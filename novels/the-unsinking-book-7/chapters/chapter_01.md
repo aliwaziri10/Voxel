@@ -8,7 +8,7 @@ I passed the line twice round the chimney, bit it snug and lay down on the slate
 
 Three. A gap. One.
 
-It comes up through the house. Cindra's chimney stands on the bare rock of the Rim, and at night, when the carts have stopped and the neighbours have finished shouting at one another, the rock brings things up to it. You can hear it in the kitchen if you know what to listen for. You can hear it better on the roof. I had found this out in the first week of the frosts, and I'd been up there most nights since, wrapped in two coats and an old hauling cape of my aunt's, which smells of mule.
+It comes up through the house. Cindra's chimney stands on the bare rock of the Rim, and at night, when the carts have stopped and the neighbors have finished shouting at one another, the rock brings things up to it. You can hear it in the kitchen if you know what to listen for. You can hear it better on the roof. I had found this out in the first week of the frosts, and I'd been up there most nights since, wrapped in two coats and an old hauling cape of my aunt's, which smells of mule.
 
 Sorrel heard it before I did. That was in autumn, in a bean field, on the night we came up out of the Well. She lay with her ear to the mud and told me there was knocking under the floor, and she gave it to me with one finger on my sleeve, and I knew it before she'd finished.
 
@@ -34,7 +34,7 @@ I looked at the gap for longer than was any use. A sensible person would have go
 
 Draft is a small thing, as my tricks go. You find the warm air coming off a house and you stand on it for as long as it takes to say your name. I stepped off the gable, felt the smoke and the kitchen heat come up under the cape, and sailed across very neatly, and I was pleased with myself right up until my boots failed to arrive on the other side.
 
-I had Thinned. I'd been lying still in the cold for hours on no supper, and it takes me worse like that. Instead of coming down on the wash-house slates I went gently past them, about a foot up, still travelling.
+I had Thinned. I'd been lying still in the cold for hours on no supper, and it takes me worse like that. Instead of coming down on the wash-house slates I went gently past them, about a foot up, still traveling.
 
 I used to have a belt of river stones for this. It's gone, and I haven't had another made, partly for want of money and partly because Anselm would have told me I was holding on too tight, if Anselm had been there to tell me anything. So I have the line. When it pulls up short, I stop.
 

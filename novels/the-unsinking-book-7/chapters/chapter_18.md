@@ -4,7 +4,7 @@
 
 Tobin moved an inch and no more. He had been told to guard the count, and he was guarding it from directly above, with a chisel in one hand and the end of a parcel of dried pears in the other.
 
-We had not got far. It was perhaps two hundred paces beyond the arch before the Speaker, who was being dragged on her blanket by Tobin and objecting to every bump, ordered a halt. By then Lucan had been down three times. The place had a stone bench cut along one side of it, and on the bench, after long negotiation, we were permitted to lie. Fitch asked if he might count what was in the sack. A starving man will eat a thing sooner, he said, if he doesn't know how many there are.
+We had not got far. It was perhaps two hundred paces beyond the arch before the Speaker, who was being carried on her blanket between Tobin and Ferrow and objecting to every bump, ordered a halt. By then Lucan had been down three times. The place had a stone bench cut along one side of it, and on the bench, after long negotiation, we were permitted to lie. Fitch asked if he might count what was in the sack. A starving man will eat a thing sooner, he said, if he doesn't know how many there are.
 
 "Is that so?" said the Speaker.
 
@@ -82,7 +82,7 @@ He stopped. He lifted his head from the bench, which cost him dearly, and looked
 
 "I never heard you complain of that before."
 
-Fitch wasn't listening. He picked up a piece from the edge of the pile and turned it in his burnt fingers. It was a crust, but it was not one of ours. Ours had gone through the hatch and the flood and were the colour of old boots. This one was paler, and square at one end, and it had a little crumb of white cloth sticking to it, the waxed cloth that the dry pack was wrapped in.
+Fitch wasn't listening. He picked up a piece from the edge of the pile and turned it in his burnt fingers. It was a crust, but it was not one of ours. Ours had gone through the hatch and the flood and were the color of old boots. This one was paler, and square at one end, and it had a little crumb of white cloth sticking to it, the waxed cloth that the dry pack was wrapped in.
 
 "That's off their loaf," said Fitch. He raised his eyes. "That's yours."
 

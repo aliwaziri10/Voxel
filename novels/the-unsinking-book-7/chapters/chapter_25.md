@@ -88,7 +88,7 @@ Fitch got down on to one knee, which took him two goes, and put his hand inside 
 
 "Your feet are cold," said Fitch. "I could see the bottoms of 'em from over there."
 
-He brought out a sock. It was a thick one, oatmeal coloured, darned at the heel in blue, and it had been against his chest since the Rim. "I've only got the one spare. I did have two. I don't know what happened to the other, and I'm not accusing anybody." He held it out. "You can swap it over when the first foot's done."
+He brought out a sock. It was a thick one, oatmeal colored, darned at the heel in blue, and it had been against his chest since the Rim. "I've only got the one spare. I did have two. I don't know what happened to the other, and I'm not accusing anybody." He held it out. "You can swap it over when the first foot's done."
 
 The fist stayed where it was. The man looked at the sock. He looked at it so long that the lamp had to be shifted in Maud's hand.
 

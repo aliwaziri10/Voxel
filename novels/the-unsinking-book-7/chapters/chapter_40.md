@@ -106,7 +106,7 @@ I looked. I took my time about it, because she would know if I did not. There wa
 
 My mother had Cindra's chair. She had complained of the salt, and drawn on the seat of the next one while my aunt's back was turned. She did not remember all of it yet. She remembered the cough and not the winter it came in. Twice she had called Sorrel by my name. She would look at me across the table and then quickly at her chalk, and I let her.
 
-I got down on the floor when the house was quiet. I had done it every night of that winter, up on the roof, and I did not think about why I was doing it now. It is a habit. I put my ear to Cindra's flags beside the chimney, where the bare rock of the Rim comes through. There were carts, a long way off. There was the neighbour. I lay and was warm on one side and thought about nothing, and thought that in a little while I should have to ask for a blanket.
+I got down on the floor when the house was quiet. I had done it every night of that winter, up on the roof, and I did not think about why I was doing it now. It is a habit. I put my ear to Cindra's flags beside the chimney, where the bare rock of the Rim comes through. There were carts, a long way off. There was the neighbor. I lay and was warm on one side and thought about nothing, and thought that in a little while I should have to ask for a blanket.
 
 Three.
 
@@ -122,9 +122,9 @@ I did not call her. I could not have said what I was waiting for. I lay with my 
 
 "What is it?" said my mother. She had seen my face. "What have you got down there?"
 
-I could not tell her. I moved my head to make room, and she came down out of the chair on to her knees, stiffly, expecting it to hurt and surprised again that it did not, and laid her ear beside mine. Our noses almost touched. We waited through a cart and through the neighbour. Then it came again, all of it, from the first stroke to the last.
+I could not tell her. I moved my head to make room, and she came down out of the chair on to her knees, stiffly, expecting it to hurt and surprised again that it did not, and laid her ear beside mine. Our noses almost touched. We waited through a cart and through the neighbor. Then it came again, all of it, from the first stroke to the last.
 
-I watched the colour leave her. It left her lips first.
+I watched the color leave her. It left her lips first.
 
 "I never taught that part below," said my mother. She said it very quietly. "The end. Not once, not to it, not in all that time. I'd no business to. I taught it to one person."
 

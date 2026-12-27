@@ -82,7 +82,7 @@ In the middle of them, on an upturned tub, stood Dross.
 
 I don't know how he had got there before us. I think that he had set out down the outer road as soon as the season was cried, to cry it again lower down, and had not let a river stop him. He had his mouth open and a small limp square of paper held out in his fingertips. He saw us coming. It did not put him off in the least.
 
-"*No man found it,*" cried Dross, as we came level. "*No god made it.*" He swivelled on the tub to follow us down. "Good day, Miss Drummond! It's holding up very well!"
+"*No man found it,*" cried Dross, as we came level. "*No god made it.*" He swiveled on the tub to follow us down. "Good day, Miss Drummond! It's holding up very well!"
 
 "That's my *leaf*," screamed Linnea, but we were already past, and his voice was going on above us, rather faint, about rounds.
 

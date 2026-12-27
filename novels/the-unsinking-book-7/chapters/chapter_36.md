@@ -18,7 +18,7 @@ She tied off the knot and wiped her hands down her skirt. Then she turned on the
 
 The Counting Man considered. He did not speak readily when he was not counting, and his lips worked for a while without any sound. "Three sleeps," he said. "Four. Went from four to three. Went to two." He held up his bound hand and folded the fingers down. "Never had one before. One's new."
 
-"It's been one since yesterday," said Linnea.
+"It's been one since the ledge," said Linnea.
 
 "Longer."
 

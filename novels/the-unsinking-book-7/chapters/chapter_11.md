@@ -8,7 +8,7 @@ I had my ear to the doorpost at the foot of the great stair. Behind me the found
 
 Lucan had wanted the lamp out. Linnea had pointed out that we had one lamp and no certain way of lighting it again, and that the people coming would have their own. So the lamp stayed on the Table, turned down, and Sorrel stood by it with the slack of my line in her fist, and Hesper had gone flat against the wall where the shadow was.
 
-Ferrow sat in the shallow hollow. His evening had come and gone long ago. He had not mentioned it, and his mouth had lost its colour.
+Ferrow sat in the shallow hollow. His evening had come and gone long ago. He had not mentioned it, and his mouth had lost its color.
 
 "If it is the Office," he said, scarcely above the hiss of the wick, "you will go down now, all of you. I shall say that I did not see it."
 
@@ -30,7 +30,7 @@ It was my count, and she had started it for me because I had my mouth open. I to
 
 And that was as far as I got. The Sergeant ducked under the lintel sideways, as big men do, though there was room. He was as stooped as ever, and greyer, and he looked as though he had not slept since midwinter. His belt had been let out twice. You could see both of the old creases in the leather, one and then the other, with the buckle sitting well past them. He put a hand on the doorpost to get his breath. It was a wide hand with split nails, and under the nail of the thumb and the two beside it there was a strip of bright blue paint.
 
-I stood and looked at it. I knew a shutter that colour. It was the fourth house past the dyers' steps, and when I had stood outside it in the rain it had hardly been blue at all.
+I stood and looked at it. I knew a shutter that color. It was the fourth house past the dyers' steps, and when I had stood outside it in the rain it had hardly been blue at all.
 
 "You're staring, Thale," said the Sergeant.
 
@@ -100,7 +100,7 @@ She thought about it. "I've had four children," she said, and went on tying her 
 
 I went and stood by the Table. I wanted a thing to hold on to and could not have felt it if I had had it, so I leaned my hip there instead.
 
-All winter I had lain on the roof and thought about who would go down. I had gone through them many times. It was Anselm, till he couldn't. It was Ferrow and the Keeper. It was me, when the wall was opened, and Linnea, who would not let me go alone, and Fitch, who would not let either of us go unfed. It was people who had been on the Terraces and knew the names of things. It was people who had been in it from the start. I had liked that list very much. I had been on it. It had not once crossed my mind that a man would read a notice on his neighbour's door and pack bread.
+All winter I had lain on the roof and thought about who would go down. I had gone through them many times. It was Anselm, till he couldn't. It was Ferrow and the Keeper. It was me, when the wall was opened, and Linnea, who would not let me go alone, and Fitch, who would not let either of us go unfed. It was people who had been on the Terraces and knew the names of things. It was people who had been in it from the start. I had liked that list very much. I had been on it. It had not once crossed my mind that a man would read a notice on his neighbor's door and pack bread.
 
 There was a thing lying under Cindra's old coat by the foot of the back stair. The woman with one shoe off saw it. She looked, and looked at Fitch, and Fitch nodded. She did not ask who it was. She got up with difficulty, on one shod foot and one bare, and drew her shawl up over her head, and said to the others in an ordinary voice to mind where they trod at that end. The men took off their caps. The Sergeant's hand went up toward his head, stopped, hovered, and came down again with the hat still on.
 

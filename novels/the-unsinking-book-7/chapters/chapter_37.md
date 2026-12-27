@@ -108,7 +108,7 @@ The man with the bound hand had not moved since he sat down. Now he bent forward
 
 "We can see that," said Lucan.
 
-"No. She's not." He held up the hand with one finger raised out of the rag. "There's one. One left in her. It's not come." He moved his ear. His lips counted on through a long silence, and then they stopped, and the colour went out of the parts of his face that had any.
+"No. She's not." He held up the hand with one finger raised out of the rag. "There's one. One left in her. It's not come." He moved his ear. His lips counted on through a long silence, and then they stopped, and the color went out of the parts of his face that had any.
 
 I heard it then. I had my head against Fitch and not against the floor, and still I heard it, because he did. His body jerked. It came through him into me. A blow, and two more close behind it.
 
@@ -128,7 +128,7 @@ Not one of us spoke. Maud drew her feet in from the rim. Hesper, who had a remar
 
 I waited for the wipe. I did not mean to. My cheek waited for it by itself, for the two strokes sideways that close the thing, as it had waited all winter on the roof of my aunt's house. None came.
 
-"Who's that knocking?" said my mother. She had turned her head. She looked pleased and puzzled, as if a neighbour had called at an odd hour. "Is that for me?"
+"Who's that knocking?" said my mother. She had turned her head. She looked pleased and puzzled, as if a neighbor had called at an odd hour. "Is that for me?"
 
 "I don't know, ma'am," said Fitch. "Don't get up."
 

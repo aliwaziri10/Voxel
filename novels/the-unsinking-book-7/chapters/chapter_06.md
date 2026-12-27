@@ -58,7 +58,7 @@ Lucan had got his boot off and was working both thumbs into the side of his knee
 
 "Did you go back?"
 
-"I always went back. I waited until he wanted the salt." He considered the foot of the frame where his knee was. "I don't know what I shall wait for this time. I've got a thing to say to him that he won't care for."
+"I always went back. I waited until he wanted the salt." He considered his knee. "I don't know what I shall wait for this time. I've got a thing to say to him that he won't care for."
 
 Linnea held the pencil ready. "Is that for the book?"
 
@@ -118,13 +118,13 @@ He looked at the empty peg for a long while. When he turned, it was to me. "I'll
 
 He went back down the road with his lamp, walking, for once, more toward the front of his feet.
 
-Hesper was very cheerful all that evening. It was the sort of cheerfulness that goes round and round the camp tidying things. She recoiled nine three times. She told the young Warden that he hopped wrong and showed him how to put his weight on the outside of the good foot. She told Fitch that his knots were a scandal.
+Hesper was very cheerful all that evening. It was the cheerfulness that goes round and round the camp tidying things. She recoiled nine three times. She told the young Warden that he hopped wrong and showed him how to put his weight on the outside of the good foot. She told Fitch that his knots were a scandal.
 
 "He won't hold to it," she said to me. "He can't. He's got nobody else that can do the underside. Give him a month without word from the lower pickets and he'll be asking where I've got to."
 
 "If he doesn't?"
 
-"Then I'll go round." She sat down under me and tipped her head back against the rock. "You came down on the founders' rope. Everybody on the ledge is talking about it, there was stone coming past the outer slot all afternoon. Them old ropes keep a weight back to fetch the basket up. My gran had that. So when you're done I go back up the slot to above the Fifth, and walk down to the doors like a traveller, and he has to let a traveller in. It's law."
+"Then I'll go round." She sat down under me and tipped her head back against the rock. "You came down on the founders' rope. Everybody on the ledge is talking about it, there was stone coming past the outer slot all afternoon. Them old ropes keep a weight back to fetch the basket up. My gran had that. So when you're done I go back up the slot to above the Fifth, and walk down to the doors like a traveler, and he has to let a traveler in. It's law."
 
 I knew what was wrong with this, and I knew who had made it wrong. I looked at the top of her head. She was twelve or thirteen at the most, and she had just been shut out of her own town on the strength of a road that I had voted to break.
 

@@ -1,6 +1,6 @@
 # Chapter 30: Heels
 
-I had not run like that since the autumn. It is hardly running. A person who has taken off nearly the whole of himself touches the ground once in a dozen paces, with the tip of one boot, and sails, and the dust goes up behind him in little separate puffs a long way apart. My arms streamed out anyhow behind me. I did not care where they were. The wind was in my ears and the lid was coming toward me very fast, and on it I could make out the colour of a coat, and a head, and hair that had a great deal of white in it.
+I had not run like that since the autumn. It is hardly running. A person who has taken off nearly the whole of himself touches the ground once in a dozen paces, with the tip of one boot, and sails, and the dust goes up behind him in little separate puffs a long way apart. My arms streamed out anyhow behind me. I did not care where they were. The wind was in my ears and the lid was coming toward me very fast, and on it I could make out the color of a coat, and a head, and hair that had a great deal of white in it.
 
 She had not had any white in it.
 
@@ -12,7 +12,7 @@ It came as though someone had dropped a sack of myself on to my shoulders from a
 
 It was not there. It was not slow, or choked, as it is in a shut place. There was nothing to reach with. It was like feeling for a tooth that has been drawn.
 
-I twisted round. Behind me, straight across the floor from one side to the other as far as I could follow it, there was a line in the dust. The wind did not blur it. On the far side of it the dust stirred and shifted and made small ridges. On my side it lay dead flat, with nothing in it but the long furrow that I had ploughed with my chin.
+I twisted round. Behind me, straight across the floor from one side to the other as far as I could follow it, there was a line in the dust. The wind did not blur it. On the far side of it the dust stirred and shifted and made small ridges. On my side it lay dead flat, with nothing in it but the long furrow that I had plowed with my chin.
 
 So that was the Floor. I had heard it spoken of often enough. I had never supposed that it would be a thing that a person could put his foot over.
 

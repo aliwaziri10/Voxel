@@ -110,7 +110,7 @@ She frowned. Her hand moved in her lap, and the paper crackled, and she looked d
 
 "There's two of them. He had them in his pocket."
 
-"They're not sweets. They're one sweet with a corner." She tried it again. "And those biscuits of Ferrow's at midwinter. I didn't say. Soft. A biscuit that bends. I've had it on my chest since before the frost, a man of his age, not to know you shut the tin."
+"They're not sweets. They're one sweet with a corner." She tried it again. "And those biscuits of Ferrow's at midwinter. I didn't say. Soft. A biscuit that bends. I've had it on my chest since midwinter, a man of his age, not to know you shut the tin."
 
 Ferrow drew himself up. "The tin was shut," he said. "I find that the air down here is damp."
 

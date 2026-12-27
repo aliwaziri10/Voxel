@@ -112,7 +112,7 @@ The drum, as if it had been asked, creaked.
 
 "You've broke your word once," said Hesper.
 
-"I have not. I told Master Thale so at the time." The one glass came round to me. "Since he is so particular, he may hear me promise. I promise it. One road, two packs, no blades until the Floor."
+"I have not. I told Master Thale so at the time." The one glass came round to me. "Since he is so fussy, he may hear me promise. I promise it. One road, two packs, no blades until the Floor."
 
 I wanted to refuse her. I wanted it very badly. She had gone off with the food and left a child of thirteen to limp on it, and she meant to leave my mother sitting in the dark until nothing was left of her. I had all that perfectly clear. It had been very easy to keep clear while she was out of sight. Now she sat in front of me, rubbing her wrist, with the print of the bronze ring across the backs of two fingers and the skin gone, and she had dragged that wedge out for Sorrel as much as for herself. For Sorrel and for me. I had not asked her. She had not waited to be asked.
 

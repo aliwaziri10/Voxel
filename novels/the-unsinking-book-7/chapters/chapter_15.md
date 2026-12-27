@@ -26,7 +26,7 @@ Linnea was on her knees feeling along the side wall under the surface. "There's 
 
 "It'll take part of it. Don't ask me how much, I'm not a plumber."
 
-She laid her palm on the place. I saw her shoulders set. There was a flat clap under the water, and a moment later a hole opened in the brown surface like the hole in a basin, and began to turn. The level stopped rising. It did not fall. She sat back against the wall with her hand in her lap and no colour in her at all.
+She laid her palm on the place. I saw her shoulders set. There was a flat clap under the water, and a moment later a hole opened in the brown surface like the hole in a basin, and began to turn. The level stopped rising. It did not fall. She sat back against the wall with her hand in her lap and no color in her at all.
 
 Somebody had to get a line across. Ferrow could not swim and said so, stiffly. Tobin could, and looked at the water, and said that he could not. Fitch had one end of the rope round his middle and was already letting himself down into it.
 
@@ -114,7 +114,7 @@ I was against the arch, at the full length of the line, and the line went down t
 
 "I shall require that loosened," said the Speaker, to Sorrel, "presently." She considered the drowned gallery for a while. "Not yet."
 
-Sorrel did not loosen it presently. She came and knelt and started on it at once, with her teeth for the worst turn, and the Speaker did not repeat that she wanted it left. The flesh came out white and ridged. Sorrel rubbed it between her two hands until the colour crawled back, and it must have hurt dreadfully, for the old woman hissed through her nose.
+Sorrel did not loosen it presently. She came and knelt and started on it at once, with her teeth for the worst turn, and the Speaker did not repeat that she wanted it left. The flesh came out white and ridged. Sorrel rubbed it between her two hands until the color crawled back, and it must have hurt dreadfully, for the old woman hissed through her nose.
 
 "You held on," said Sorrel.
 

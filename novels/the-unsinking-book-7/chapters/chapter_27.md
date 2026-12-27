@@ -134,7 +134,7 @@ I was looking about to see who else remembered, and so my eye lit on the Speaker
 
 She had hung between her two bearers in decent patience while the girl scrubbed. She has all the Office's sealed papers in her head. She knew that there was a second seat, and what it cost, and how a sitter may be lifted, and she had paid these out to us a piece at a time, as a person does who owns the rest of the shop. I had never once seen her hear a thing that she did not know already.
 
-Her lips had lost their colour. The rest of her face went after them, down to a dirty white, and her mouth stayed a little open, and the glass slid to the end of her nose and she did not push it back.
+Her lips had lost their color. The rest of her face went after them, down to a dirty white, and her mouth stayed a little open, and the glass slid to the end of her nose and she did not push it back.
 
 "Read that again," said the Speaker.
 

@@ -32,7 +32,7 @@ The Speaker sat on the rock beside the first wedge with her bad foot stuck out. 
 
 "Presently," said the Speaker, and hit it again.
 
-I got a knee over the lip. Tobin was standing against the wall with his hands behind him, looking very unhappy. Ferrow knelt at the third wedge. He had no chisel; he had laid it down at the pillar and left it lying. But Tobin's was in his hand.
+I got a knee over the lip. Tobin was standing against the wall with his hands behind him, looking very unhappy. Ferrow knelt at the third wedge. He had no chisel of his own. But Tobin's was in his hand.
 
 "You've no right," I said to her. It was a foolish thing to say and I heard that it was. "You've no paper. You've no seal. You haven't had it cried. Where's Dross? Where's your form?"
 
@@ -78,7 +78,7 @@ She understood him. I saw it arrive. Her chapped cheeks went dark and her chin b
 
 "I find that I cannot put it anywhere else."
 
-She held his arm for the space of several breaths. I willed her with all my might to go on holding it. She could not stop him by strength, but he would not cut through her; he had said no blades, and he would not drag an edge across her hands. All she had to do was to stay as she was until morning. She looked at the Speaker. She looked out over the edge at the little figure on the lid. Then she opened her fingers, one hand and then the other, and put them both in her lap, and sat back on her heels and did not look at anything.
+She held his arm for the space of several breaths. I willed her with all my might to go on holding it. She could not stop him by strength, but he would not cut through her; he would not drag an edge across her hands. All she had to do was to stay as she was until morning. She looked at the Speaker. She looked out over the edge at the little figure on the lid. Then she opened her fingers, one hand and then the other, and put them both in her lap, and sat back on her heels and did not look at anything.
 
 "Maud," I said.
 

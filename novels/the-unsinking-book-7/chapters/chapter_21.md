@@ -32,7 +32,7 @@ It was a good hour, going by the lamp, before we stopped. Somewhere about the en
 
 Aching, I cannot stop a Float once it has begun. I did not even try. Sorrel took two turns of the line round her wrist, and I went down the rest of the stair on my back against the roof, being bumped.
 
-The founders had made a halting place where the road levelled. It had a bench on either side and a stone trough in a corner, dry, with a crust of white in the bottom of it, and there we lay down in our two parties, one on each bench, with the width of the road between. That was according to the terms. Nothing in the terms said that any of us had to be pleasant.
+The founders had made a halting place where the road leveled. It had a bench on either side and a stone trough in a corner, dry, with a crust of white in the bottom of it, and there we lay down in our two parties, one on each bench, with the width of the road between. That was according to the terms. Nothing in the terms said that any of us had to be pleasant.
 
 Fitch set the Speaker down at the end of their bench, which was the end nearest to nothing. She had kept her lips shut for the last half of the way.
 
@@ -80,7 +80,7 @@ There was nothing the matter with her arm.
 
 "How much goes with each one?" I said.
 
-"The record does not itemise."
+"The record does not itemize."
 
 "You've thought about it."
 

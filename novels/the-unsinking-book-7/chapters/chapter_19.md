@@ -20,7 +20,7 @@ Fitch was tying up Lucan's knee with the long strip from the sack strap that Tob
 
 "I mean that if it comes to hurrying, I'm the one you leave."
 
-Fitch pulled the knot with his teeth. "I've had that said at me by a mouse," he remarked, "which was dead, and I still took it along." He patted the knee, and Lucan yelped, and they both looked better for it. Then Fitch turned to me with his own face the colour of dough. "He's not being funny. He can't do it fast. Nor can I, Em. You've got that look."
+Fitch pulled the knot with his teeth. "I've had that said at me by a mouse," he remarked, "which was dead, and I still took it along." He patted the knee, and Lucan yelped, and they both looked better for it. Then Fitch turned to me with his own face the color of dough. "He's not being funny. He can't do it fast. Nor can I, Em. You've got that look."
 
 "What look?"
 

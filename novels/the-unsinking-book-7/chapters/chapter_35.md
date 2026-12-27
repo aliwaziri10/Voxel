@@ -32,7 +32,7 @@ To get it to the pit I had to go there. I could not carry it on my shoulders lyi
 
 I leaned. The corner passed the wall with the width of a finger to spare, and took a long scrape of lichen with it, and came round.
 
-Then the coloured spots began again, and this time they did not clear. They grew larger and ran into one another. I could not see the wheel. I could not see which way the stone was swinging, or whether I was still going up it or it was coming down on me, and a soft, easy voice at the back of my head observed that it did not much matter, that it had been a long day, and that stone was very restful to lie against.
+Then the colored spots began again, and this time they did not clear. They grew larger and ran into one another. I could not see the wheel. I could not see which way the stone was swinging, or whether I was still going up it or it was coming down on me, and a soft, easy voice at the back of my head observed that it did not much matter, that it had been a long day, and that stone was very restful to lie against.
 
 I lost it for a moment. I came to with the air rushing past my ears and my own mouth saying a number.
 
@@ -88,7 +88,7 @@ I came down. I had thought that I would have to be caught, but I simply came dow
 
 "Hold still," said Sorrel.
 
-She had the line. She passed one end round my middle and took the other to Fitch. He was sitting against the rim of the lid with his arm tucked inside his shirt, the colour of a candle, and she went round him on the good side, under the sound arm, as gently as I have ever seen her do anything.
+She had the line. She passed one end round my middle and took the other to Fitch. He was sitting against the rim of the lid with his arm tucked inside his shirt, the color of a candle, and she went round him on the good side, under the sound arm, as gently as I have ever seen her do anything.
 
 She made the knot with her teeth showing. She pulled the left end first and left it long.
 

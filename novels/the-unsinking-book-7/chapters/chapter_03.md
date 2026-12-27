@@ -58,7 +58,7 @@ Then there was only the young Warden.
 
 "Aaaa," said the young Warden.
 
-"I've heard screaming. My mother has a cousin who screams at wasps. That's a craftsman. You're just letting it out of one end." Lucan lowered himself to the floor with a grunt and took the boy's ankle into his lap. He felt it over with great care. "Not broken. It's going to be the colour of a plum."
+"I've heard screaming. My mother has a cousin who screams at wasps. That's a craftsman. You're just letting it out of one end." Lucan lowered himself to the floor with a grunt and took the boy's ankle into his lap. He felt it over with great care. "Not broken. It's going to be the color of a plum."
 
 The boy stopped. He looked at me from the floor. "You pushed me."
 
