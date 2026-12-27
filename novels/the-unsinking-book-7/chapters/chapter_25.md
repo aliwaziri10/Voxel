@@ -10,11 +10,17 @@ It was morning. We knew it because Linnea said so. She had sat up with the book 
 
 "Twenty-one," said the wall, very faint now. "Twenty-two." And it stopped, and there was a long breath, and it said the same number over again with great satisfaction.
 
-"If he walks down, he comes out somewhere below," said Linnea, and then she frowned, because she does not care for that word any more than I do. "He comes out at a door. There is a door, or a gap. Fitch, get up."
+"If he walks down, he comes out below," said Linnea, and then she frowned, because she does not care for that word any more than I do. "He comes out at a door. There is a door, or a gap. Fitch, get up."
 
 "I am getting up. I'm doing it in stages."
 
 We went in the order that the hurt allowed. Hesper led with the lamp, and Maud walked behind her to take it if she fell. After them came Ferrow and Tobin with the Speaker's arms round their necks, and her bad foot held clear of the ground between them. Fitch walked bent, with one hand in the small of his back. Lucan had Linnea's shoulder. I came last with Sorrel, my arms hanging. I could see them perfectly well. They swung when I walked and struck my sides, and I knew of it only by the noise of my cuffs.
+
+Sorrel put up with the noise for a hundred paces. Then she stepped in front of me, took my right hand and tucked its thumb into my belt, and did the same with the left. She did not ask first. "You've barked your knuckles," she said. "Both lots. You didn't even know."
+
+"They don't hurt."
+
+"That's what's wrong with them." She gave the belt a tug to see that they would stay. "If they come out, I'll tell you. You're not to be brave about it. You're just to put them back."
 
 The road was narrow and steep, and the dust of yesterday lay over it like flour on a board. No foot had marked it. Whoever he was, he had not come this far up in a long while, and I wondered what had brought him now, and then I knew. It was our noise. Ferrow had dropped a mountain on his doorstep.
 
@@ -63,6 +69,8 @@ I let go. The stone dropped back to its place and dragged him down with it, on t
 Not one of us spoke. We had learned that much. We stood round the walls like pupils who have broken a window, and Hesper sat among the pieces holding her arm and breathing through her teeth, and not counting the breaths. Lucan got his sleeve across his mouth to keep himself in order.
 
 The man began again from one. He put his finger on the wall and drew it along the strokes, and he whispered them, and whenever a jar shard shifted under one of us his shoulders jerked and he went back to the start of the row. It went on a long while. My legs ached. The Speaker lay as she had fallen and did not dare to straighten her foot.
+
+Maud crept along the shelves to Hesper, setting each boot down as though the floor were eggs, and felt over the hurt shoulder with her fingers. Her mouth made the words *not broken*. Hesper's mouth made several words back, and none of them were thanks. Then she looked at the man, and her face altered. She tucked her chin into her collar and did not make another sound, although Maud was drawing the arm across her chest and it must have hurt her badly.
 
 I watched his back.
 

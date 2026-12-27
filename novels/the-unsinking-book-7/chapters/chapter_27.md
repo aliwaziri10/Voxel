@@ -34,6 +34,18 @@ We rolled the man on to it, on his side, on account of the stone. Fitch and Maud
 
 I have never heard a duller thing in my life. She said it without any expression at all, on one note, a number to a pace. After a hundred of them Lucan asked whether she could not put a little feeling into it. She shook her head and went on. After another hundred Linnea's lips were moving with hers. After that I caught myself stepping to it, and so did Hesper, and so, I am sorry to say, did the Speaker's good foot, which tapped the air.
 
+Lucan had been watching the Speaker shiver. He bore it for a long while, muttering. At last he began to fight his way out of his coat, hopping. "Don't thank me," he said, and put it round her crossly. "It's purely selfish. Your teeth are putting her off her stroke."
+
+"You will be cold, Master Valcourt."
+
+"I shall be extremely cold. I intend to mention it often."
+
+She looked down at the sleeve. It was a good coat once, and it had his family's buttons on it. I saw her find one with her thumb. "Your father had those," she said.
+
+"He did." Lucan hopped on a few paces. "He'd have sold you the coat."
+
+She had no answer to that. She did the button up.
+
 "Seven hundred and seventy," said Sorrel.
 
 "Seventy-one," said Lucan, to be helpful, and then clapped both hands over his mouth and stood on one leg staring at the blanket. The man's fist came up, asleep, described a circle, and fell back. We all breathed out.
@@ -82,7 +94,7 @@ He could not deny it. He stood chewing. His eye went over us, one after another,
 
 "Count you. So you're there."
 
-"I've got a back," said Fitch. "I've got a back like a bag of rusty nails. I've been made to understand that I'm the one that carries the lady." He looked at Linnea. Linnea looked at him. She did not ask him. She stood hugging the book against her chest with such a face of wanting that he groaned from the bottom of his boots and turned round and bent his knees. "Put it on me, then. Gently. Gently, I said!"
+"I've got a back," said Fitch. "I've got a back like a bag of rusty nails. I've been made to understand that I'm the one that carries folk." He looked at Linnea. Linnea looked at him. She did not ask him. She stood hugging the book against her chest with such a face of wanting that he groaned from the bottom of his boots and turned round and bent his knees. "Put it on me, then. Gently. Gently, I said!"
 
 Ferrow and Tobin took the Speaker between them again. The man shifted the strap across with trembling hands, and settled it on Fitch's shoulder, and tugged it, and patted it, and stepped back. Without the weight he did not know how to stand. He leaned forward still, as bent as before, and had to catch hold of Maud's apron.
 
@@ -142,7 +154,7 @@ She can be frightened. It had not occurred to me. I had seen her hungry and hurt
 
 Was it warm where she sat? Had it been warm for eleven years, under her, while she forgot us?
 
-I turned to see what Ferrow made of it. He had his shoulder under the Speaker's arm and the stone was a yard from his nose, and he did not give it a glance. His face was turned the other way. He was looking at Maud. She was stooping to tie the man's foot into the sock, at long last, and saying to him crossly to hold still, and the lamp was under her chin. Ferrow looked at her and went on looking. He did not say one word.
+I turned to see what Ferrow made of it. He had his shoulder under the Speaker's arm and the stone was a yard from his nose, and he did not give it a glance. His face was turned the other way. He was looking at Maud. She was stooping to bind a rag round the man's split knuckles, and saying to him crossly to hold still, and the lamp was under her chin. Ferrow looked at her and went on looking. He did not say one word.
 
 "Put me down," said the Speaker.
 

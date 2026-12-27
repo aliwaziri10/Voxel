@@ -62,17 +62,17 @@ That he would tell. He told it in pieces, between the strokes, and she took it d
 
 They had heard it the first spring after she went by. Three, a gap, one, coming up out of the floor at night. He was to answer when he heard it, she had said so, and he answered. "Up," he said, and pointed at the roof with his split hand. "Not back to her. No good back to her. She's got it. It's up that hasn't."
 
-"You passed it up," said Linnea. "Somebody will. You knocked it on upward so that someone at the Rim might hear."
+"You passed it up," said Linnea. "Somebody will. You knocked it on upward so that a person at the Rim might hear."
 
 "Same as it comes. Don't better it. Don't mend it." He struck the wall. "Three comes, three goes. Gap this long, gap this long."
 
 "And the other Delvers? Did they help you?"
 
-"Heard it. Some heard it." His face worked. "Couldn't abide it. Went off where they couldn't hear it. I heard it."
+"Heard it. A few heard it." His face worked. "Couldn't abide it. Went off where they couldn't hear it. I heard it."
 
 That was all that he would say of them, and she had the sense not to press.
 
-All that winter I had lain under Cindra's slates with that sound over my head. I had given it a face. When I was frightened it was a thin white face with no eyes, and when I was not it was my mother's, pressed close to the stone, saying my name between the strokes. I had held whole conversations with it. I had asked it why it went away, and told it about Pebble, and about the time I broke the blue dish. And it was this man. He had never heard of me. He had knelt in that room with his knuckles bleeding and kept a stranger's word exactly, for no better reason than that she asked him, and he had eaten her jar and that jar, and she had said please, or perhaps not even that.
+All that winter I had lain under Cindra's slates with that sound over my head. I had given it a face. When I was frightened it was a thin white face with no eyes, and when I was not it was my mother's, pressed close to the stone, saying my name between the strokes. I had held whole conversations with it. I had asked it why it went away, and told it about Pebble, and about the time I broke the blue dish. And it was this man. He had never heard of me. He had knelt in that room with his knuckles bleeding and kept a stranger's word exactly, for no better reason than that she had sat on his bed place, eaten out of two of his jars and asked him. Perhaps she had said please. Perhaps not even that.
 
 I had to stop and look very hard at the wall for a while.
 
@@ -100,7 +100,21 @@ She struck the wall. Three, a gap, one. She did it neatly, with her tongue betwe
 
 Fitch laughed, and then heard what he had laughed at, and turned it into a cough. Sorrel did not laugh. She did it again from the elbow, and he cocked his head, and nodded once, and she was as pink and pleased as if the Speaker's own examiners had passed her.
 
-The Speaker had been borne up close behind us. She had listened to every word of this with her one glass flashing. "For how long," she said, "has it come as it came just now? A single stroke?"
+I wanted to be passed too. It is a childish thing to own. I could not use a hand, so I turned my back to the wall and struck it with my heel, three, a gap, one, as carefully as I have ever done anything.
+
+He did not even break his step. "That's a man wants paying," he said.
+
+"It's hers. I'm her son. I've known it all winter."
+
+"Too heavy. You're leaning on it. You want it to get there." He struck his own single stroke and listened to it go. "Can't want it. Just send it."
+
+He might as well have told me not to breathe. I walked beside him with my heel stinging, and then I asked the thing that I had been holding back since the chalk. "How was she? When she sat on your bed place. Was she well?"
+
+His mouth moved. I thought that he would tell me to ask what he heard, and I suppose that he thought so too, for he got as far as the first word. "Blister," he said instead. "Left heel. Took her boot off." Seven paces. "Sang while she drew. Not good."
+
+She does not sing well. She goes flat at the top and does not care who knows it. I had forgotten that entirely, and here it was, given back to me by a man who could not keep count of forty.
+
+The Speaker had been borne up close behind us. She had listened with her one glass flashing. "For how long," she said, "has it come as it came just now? A single stroke?"
 
 "Ask me what I heard."
 
@@ -118,7 +132,7 @@ He did not answer. He struck the wall, and put his ear to it, and we all stood s
 
 One. That was all that reached him, and so that was all that he sent. He would not add to it. He had three more strokes in his fist, whole and right, and he would not send them up, because they had not been said.
 
-I knew what the strokes were. The Speaker had told me at the last halt, very low, while Fitch was gone for water. The sitter forgets. My mother did not have three and one any longer. She had one. This man had more of her knock than she did.
+I knew what the strokes were. The Speaker had told me, the day her ankle gave, very low, while Fitch was gone for water. The sitter forgets. My mother did not have three and one any longer. She had one. This man had more of her knock than she did.
 
 "If you knocked it all," I said. My voice came out very badly. "Down to her. The way you did in the room. Would she get it back?"
 
@@ -126,7 +140,7 @@ I knew what the strokes were. The Speaker had told me at the last halt, very low
 
 "But you did it just now. In the room. I heard you."
 
-He looked troubled. He walked on some way with his chin working in the grey beard. "That was for me," he said at last. "So I've got it. When she's done. Somebody's got to have had it."
+He looked troubled. He walked on a long way with his chin working in the grey beard. "That was for me," he said at last. "So I've got it. When she's done. Somebody's got to have had it."
 
 He did not strike at the seventh pace, nor the fourteenth. He walked with his hand shut against his chest. I went beside him. I wished very much to take his arm, and I could not have felt it if I had, and he would very likely have knocked me down.
 
