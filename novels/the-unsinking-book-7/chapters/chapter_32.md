@@ -76,7 +76,7 @@ She bent her neck and put her nose into my hair. Then she took hold of my shirt 
 
 "Whose goose do you smell of?" said my mother.
 
-I lay very still. There is only one goose. It belongs to nobody who will admit to it, and lives in Cindra's lane, and bites me in particular, and when I went about with the belt on it used to stand under my feet and watch for me to come down. It had a habit of sitting on my shirts when they were laid out to dry.
+I lay very still. There is only one goose. It belongs to nobody who will admit to it, and lives in Cindra's lane, and has made a special study of me, and when I went about with the belt on it used to stand under my feet and watch for me to come down. It had a habit of sitting on my shirts when they were laid out to dry.
 
 Did she know it? It could not be the same one. How long does a goose live? Had there been a goose in the lane when she walked out of it, with me hanging on the gate?
 
