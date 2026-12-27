@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c4e30ad1` (2026-12-28 01:12 IST).
+Built from commit `8b5fd389` (2026-12-28 01:17 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,12 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 01:08 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 01:17 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `8b5fd389` 2026-12-28 01:17 IST: Point series handoff to Book 8 review; drop stale Book 6 status
+- `c81b1d5d` 2026-12-28 01:17 IST: Add Book 8 critical review and handoff
 - `c4e30ad1` 2026-12-28 01:12 IST: Book 8 proposal for cross-check (not canon)
 - `60b9d8e5` 2026-12-28 01:08 IST: Series handoff: cross-book fixes through 23786e3, please check
 - `23786e37` 2026-12-28 01:08 IST: Unsinking B1-7: American spelling, Sorrel's stated age, Hesper's age, ch.34 wording
@@ -50,5 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `84674c59` 2026-12-28 01:01 IST: Book 7: second proofread ch.21 to 25, stamped
 - `3b3e9534` 2026-12-28 01:01 IST: Claim Book 7 ch.21 to 25 second proofread
 - `3d46793e` 2026-12-28 01:01 IST: Book 7: second proofread ch.16 to 20, stamped
-- `7c427f0a` 2026-12-28 01:01 IST: Claim Book 7 ch.16 to 20 second proofread
-- `55f49dc6` 2026-12-28 01:01 IST: Book 7: second proofread ch.11 to 15, stamped
