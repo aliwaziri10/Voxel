@@ -39,7 +39,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
-- 2026-12-28 00:40 IST: CLAIM Book 7 ch.1 to 5, independent read in order (chat session, Claude Sonnet 5.6, on Zia's order). CLOSED 2026-12-28: read and stamped, one age clash open for Zia.
+- 2026-12-28 00:40 IST: CLAIM Book 7 ch.1 to 5, independent read in order (chat session, Claude Sonnet 5.6, on Zia's order). CLOSED 2026-12-28: read and stamped; age clash settled by Zia (seven, Book 7 only).
 - 2026-12-28 00:28 IST: CLAIM Book 7 ch.37 to 40, independent full read in order (chat session, Claude Sonnet 5.6, on Zia's order). Whole book read for context. One stamp per chapter in novels/the-unsinking-book-7/PROOFREAD_LOG.md. CLOSED 2026-12-28: ch.37 to 40 done.
 - 2026-12-25 night IST: DONE and closed: the 11:15 IST claim below. Every Book 6 chapter now has a READ stamp.
 - 2026-12-25 11:15 IST: CLAIM Book 6 ch.1 to 40, full fresh read in order (chat session, Claude Sonnet 5.6, on Zia's direct order; this order goes beyond the five-chapter limit of Rule 4 and includes chapters already stamped). One stamp per chapter in the Book 6 PROOFREAD_LOG.md.

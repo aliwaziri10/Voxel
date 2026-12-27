@@ -90,7 +90,7 @@ There was nothing the matter with her arm.
 
 "Then there is one thing left."
 
-She did not say what it was. She had no need. I put my face to the roof, where the rock was cold. It was one stroke now. It had been one stroke since the ledge. All the way down the wrong road after Tobin's chalk, all the while that I was explaining things to myself, she had had one thing left, and it had my face on it, or the face that I had when I was five, and when the stroke stopped she would not have that either. I might walk up to her and she would look at me politely. She would ask if I was lost.
+She did not say what it was. She had no need. I put my face to the roof, where the rock was cold. It was one stroke now. It had been one stroke since the ledge. All the way down the wrong road after Tobin's chalk, all the while that I was explaining things to myself, she had had one thing left, and it had my face on it, or the face that I had when I was seven, and when the stroke stopped she would not have that either. I might walk up to her and she would look at me politely. She would ask if I was lost.
 
 "Why did you tell me?" I said into the stone.
 

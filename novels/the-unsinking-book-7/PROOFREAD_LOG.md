@@ -10,9 +10,9 @@ ch.40 READ [FIXED] [VERIFIED] (commit b8d710d, 2026-12-28 IST). Two month names 
 ## Ch.1 to 5 (read 2026-12-28 IST, text as at c38a01d)
 
 ch.01 READ [VERIFIED]. No change.
-ch.02 READ [VERIFIED]. No change. OPEN for Zia: "My mother had gone down when I was five" (see below).
+ch.02 READ [VERIFIED]. FIXED: "five" to "seven" (see below).
 ch.03 READ [VERIFIED]. No change.
 ch.04 READ [VERIFIED]. No change.
 ch.05 READ [VERIFIED]. No change. Vote counts checked.
 
-OPEN, needs Zia: Emrys is 18 and Isaura has been gone eleven years, which makes him about seven when she left. "Five": ch.02, 13, 21, 30. "Seven" (of her leaving or since): ch.25, 32. "Five" also stands in earlier books, and "eleven years" is locked, so nothing was changed.
+DECIDED by Zia 2026-12-28: Emrys was seven when Isaura left (18 less eleven years). "Five" changed to "seven" in Book 7 ch.02, 13, 21, 30. Earlier books still say five and were not changed.
