@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f7d82a8d` (2026-12-28 00:20 IST).
+Built from commit `fdf5eee1` (2026-12-28 00:25 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `fdf5eee1` 2026-12-28 00:25 IST: Update fix-book7-hat.yml
 - `f7d82a8d` 2026-12-28 00:20 IST: Book 7: ledger and handoff, draft complete ch.1-40
 - `7f79faef` 2026-12-28 00:20 IST: Book 7: ch.40, add Cindra and Isaura, and Sorrel on the stair
 - `da4de2ed` 2026-12-28 00:19 IST: Book 7: ch.40
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `36421eed` 2026-12-27 23:56 IST: Book 7: claim writing ch.34-36
 - `452608a9` 2026-12-27 19:32 IST: Book 7: ledger ch.31-33, claim released
 - `d118b696` 2026-12-27 19:32 IST: Book 7: ch.32 over word floor
-- `5dcff44e` 2026-12-27 19:31 IST: Book 7: ch.30 cord is on the arm, not round the neck
