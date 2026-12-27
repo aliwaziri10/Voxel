@@ -30,7 +30,7 @@ Her eyes were still shut, and water was coming out from under the lids and makin
 
 Her eyes opened.
 
-I have tried to explain to persons who did not know her what it is like to be looked at by Sorrel when she has her sense about her. It is not that she sees what I am thinking. She does not. She has told me often enough that people are not weather, and that she gets it wrong. What she gets is that there is something coming, and which side it is on, and that it is big. After that she simply waits, with her hands where they are, and it is very hard indeed to be waited for in that manner by a person thirteen years old who has not had a proper meal in a week.
+I have tried to explain to persons who did not know her what it is like to be looked at by Sorrel when she has her sense about her. It is not that she sees what I am thinking. She does not. She has told me often enough that people are not weather, and that she gets it wrong. What she gets is that there is something coming, and which side it is on, and that it is big. After that she simply waits, with her hands where they are, and it is very hard indeed to be waited for in that manner by a person of that size who has not had a proper meal in a week.
 
 "What is it?" said Sorrel.
 

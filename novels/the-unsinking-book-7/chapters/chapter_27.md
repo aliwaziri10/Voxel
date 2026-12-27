@@ -22,7 +22,7 @@ His eye dwelt on her. "You won't mend it."
 
 Sorrel swallowed. "Then I send none," she said, "and I wake you, and we've both had it."
 
-I do not know where she found that. She is thirteen. Fitch looked at her as though she had grown a head taller while his back was turned, and then he looked away, up at the roof, and blinked.
+I do not know where she found that. She is a child. Fitch looked at her as though she had grown a head taller while his back was turned, and then he looked away, up at the roof, and blinked.
 
 "Three hundred and six," said the man. It was the place that he had got to, walking. He let go of the wall. "Don't stop. If you stop I'll know." And he went down in a heap, slab and all, before any one of us could get under him.
 
