@@ -75,3 +75,7 @@ ch.07 READ [VERIFIED]. No change.
 ch.08 READ [VERIFIED]. No change.
 ch.09 READ [VERIFIED]. No change.
 ch.10 READ [VERIFIED]. FIXED: "there was never a child of thirteen doing" -> "there was never a child doing"
+
+## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
+
+CLAIMED ch.11 to 15.
