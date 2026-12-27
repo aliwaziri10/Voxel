@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `ec7f58c6` (2026-12-28 00:14 IST).
+Built from commit `5f0e61f1` (2026-12-28 00:15 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 37 | 37 | 2026-12-28 00:14 IST | 2026-12-27 23:59 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 23:59 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 37 | 37 | 2026-12-28 00:14 IST | 2026-12-28 00:15 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 00:15 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `5f0e61f1` 2026-12-28 00:15 IST: Create fix-book7-hat.yml
 - `ec7f58c6` 2026-12-28 00:14 IST: Book 7: ch.37
 - `fdcc1aaa` 2026-12-27 23:59 IST: Book 7: ch.34-36 (To Your Face, Drop, Turns), ledger stamp, claim released
 - `36421eed` 2026-12-27 23:56 IST: Book 7: claim writing ch.34-36
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `87c88f9d` 2026-12-27 19:24 IST: Book 7: draft ch.28 (The Floor), ch.29 (To Your Face), ch.30 (Heels)
 - `d15e5034` 2026-12-27 19:22 IST: Book 7: claim writing ch.28-30
 - `fa7c6e23` 2026-12-27 19:21 IST: Book 7 proofread: ch.5 vote count and no Gift on a living body; ch.6 feet count
-- `ee16bd44` 2026-12-27 19:20 IST: Book 7: claim proofread ch.5-7
