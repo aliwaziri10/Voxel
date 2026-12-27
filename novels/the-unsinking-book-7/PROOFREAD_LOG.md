@@ -79,3 +79,9 @@ ch.10 READ [VERIFIED]. FIXED: "there was never a child of thirteen doing" -> "th
 ## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
 
 CLAIMED ch.11 to 15.
+
+ch.11 READ [VERIFIED]. No change.
+ch.12 READ [VERIFIED]. FIXED: "Fitch had held that lid on his knees the night before and grunted over it." -> "Fitch had held that lid on his knees only hours before and grunted over it."
+ch.13 READ [VERIFIED]. No change.
+ch.14 READ [VERIFIED]. FIXED: "A child of thirteen with the Deep Ache" -> "A child with the Deep Ache"
+ch.15 READ [VERIFIED]. No change.

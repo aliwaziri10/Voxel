@@ -74,7 +74,7 @@ The Warden was holding the girl. Sorrel looked at me again. The eyebrows this ti
 
 I didn't go for Tobin. I couldn't have done a thing to him if I had, not with Lift, not in that place, and I'd not have trusted my hands on him without it. He knelt on one side of the cradle. He set the edge of the chisel to the pin, very exactly, and took the little mallet from his back pocket. I dropped on the other side. I put both my forearms round the lid, as a person hugs a wheel, and laid my cheek flat on top of it.
 
-It was a quarter of myself, in sealed rock. A quarter was not much. Fitch had held that lid on his knees the night before and grunted over it.
+It was a quarter of myself, in sealed rock. A quarter was not much. Fitch had held that lid on his knees only hours before and grunted over it.
 
 I asked for the weight. I asked for all of it that I could get, and I felt it leave the stone through my cheek, not the whole, but most, and the mallet went up. I could not feel whether my arms had hold. I had to watch them, with one eye, from very close. I saw the elbows close. I straightened my back.
 

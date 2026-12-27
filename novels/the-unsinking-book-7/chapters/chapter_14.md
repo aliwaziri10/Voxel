@@ -20,7 +20,7 @@ It came on everywhere at once. The backs of my knees, the roots of my teeth, the
 
 Sorrel was walking directly under me with her shoulders up by her ears. She thought about the question. "No," she said. "It's in my knees." She took two more steps. "It's properly in my knees."
 
-That was her fourth dawn as much as mine. She did not mention it again, and she did not give up her end of the line, though I watched her change hands on it over and over. A child of thirteen with the Deep Ache was holding me off the ceiling, and it was my doing that she was here to get it.
+That was her fourth dawn as much as mine. She did not mention it again, and she did not give up her end of the line, though I watched her change hands on it over and over. A child with the Deep Ache was holding me off the ceiling, and it was my doing that she was here to get it.
 
 We halted at a place where the gallery widened. They let me down as far as the lines would bring me, which was about level with a man's head, and there I hung, while Ferrow took Maud to one side on her cord and Tobin opened the dry pack and inspected the inside of it with love. The Speaker's blanket was drawn up against a block of stone. Fitch and Lucan propped her. My line was still on her wrist. When I drifted, she had to brace her elbow on her knee to hold me, and I could see what it cost her from the way her nostrils whitened.
 
