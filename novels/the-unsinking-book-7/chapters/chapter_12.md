@@ -80,7 +80,7 @@ I asked for the weight. I asked for all of it that I could get, and I felt it le
 
 The lid came up off the pin with a little stony cough.
 
-The mallet came down. The chisel went through the empty socket where the pin end had been riding, and on into the rim, to the handle, and stopped there with a sweet ringing note. I toppled over backwards with the lid on my chest.
+The mallet came down. The chisel went through the empty socket where the pin end had been riding, and on into the rim, to the handle, and stopped there with a sweet ringing note. I toppled over backward with the lid on my chest.
 
 "Oh," said Tobin. He sounded sincerely hurt. "That was a good one."
 

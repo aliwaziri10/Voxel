@@ -130,7 +130,7 @@ It was not, and I did not know why, and I was not going to stand there hunting f
 
 Linnea could not walk by herself. Lucan could not walk at all without Fitch, and Fitch could barely walk without the wall, so that the three of them got up together in one heap, fell, and got up again in another. Sorrel wound my line twice round her hand. She had not looked at the Speaker since the sack changed shoulders. As the blanket began to move she said, to the air, "I tied your arm up nice," and limped on ahead of it, and Harrowgate's eye followed her as far as it would go. It was still following when the bend in the passage took the child away.
 
-The arch was low, and Tobin went through it backwards, complaining. On the other side the lamp showed the road going down between two plain walls. Just beyond the first step there was a patch on the floor the width of my two hands, where the stone was not like the stone round it. It was smooth and pale and slightly hollow. A person had knocked there. He had knocked there a great many times, for much longer than one night, to wear it so.
+The arch was low, and Tobin went through it backward, complaining. On the other side the lamp showed the road going down between two plain walls. Just beyond the first step there was a patch on the floor the width of my two hands, where the stone was not like the stone round it. It was smooth and pale and slightly hollow. A person had knocked there. He had knocked there a great many times, for much longer than one night, to wear it so.
 
 "What is that?" said Ferrow.
 

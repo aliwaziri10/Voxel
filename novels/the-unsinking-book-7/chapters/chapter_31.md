@@ -114,7 +114,7 @@ It was Sorrel's voice that answered, from the foot of the stair. "It's not gone,
 
 The Speaker shut her eyes. "Then there is no need for any more blows," she said, and put the rubble down. Her arms were trembling to the shoulder.
 
-Hesper had come up as far as the last turn, one-handed. She stuck her head over the edge and surveyed the wedge, the two that stood, and the three persons who had done it. "Well, that's lovely," said Hesper. "That's a proper clean cut. Level and all. You've been practising." Ferrow did not answer. She sniffed. "And how was you getting down, after? Seeing as it takes the top of the stair off with it when it goes."
+Hesper had come up as far as the last turn, one-handed. She stuck her head over the edge and surveyed the wedge, the two that stood, and the three persons who had done it. "Well, that's lovely," said Hesper. "That's a proper clean cut. Level and all. You've been practicing." Ferrow did not answer. She sniffed. "And how was you getting down, after? Seeing as it takes the top of the stair off with it when it goes."
 
 Tobin turned round very fast and looked at the grooves, and at the stair, which came up between them, and at Ferrow. "Sir?" he said.
 

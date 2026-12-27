@@ -112,7 +112,7 @@ It was the question that he puts to everybody. He has put it to a Warden, and to
 
 Fitch's mouth opened and stayed open. I have seen him face a flood and a drum of stone and a fist in the dark. None of them did to him what that did. He turned to me as if I must put it right, and then back to her, and his chin began to tremble. "Everybody does," he said. "Missus. Everybody."
 
-His burnt fingers had gone to the button. They rested there. It was Maud's crust, he had said that he was giving it back to her, and I watched him have that out with himself. Then he undid the button. He took out the little dry piece, blew on it, and held it toward my mother across the stone. "I'll square it with her," he muttered. "Here. It's a bit hard. You want to hold it in your cheek."
+His burned fingers had gone to the button. They rested there. It was Maud's crust, he had said that he was giving it back to her, and I watched him have that out with himself. Then he undid the button. He took out the little dry piece, blew on it, and held it toward my mother across the stone. "I'll square it with her," he muttered. "Here. It's a bit hard. You want to hold it in your cheek."
 
 She did not take it. She was too well brought up to push it away. She looked at it with her head on one side, and then she picked up her chalk, and drew round it, very carefully, on the back of his hand.
 

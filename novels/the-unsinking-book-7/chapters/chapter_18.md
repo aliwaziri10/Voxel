@@ -82,7 +82,7 @@ He stopped. He lifted his head from the bench, which cost him dearly, and looked
 
 "I never heard you complain of that before."
 
-Fitch wasn't listening. He picked up a piece from the edge of the pile and turned it in his burnt fingers. It was a crust, but it was not one of ours. Ours had gone through the hatch and the flood and were the color of old boots. This one was paler, and square at one end, and it had a little crumb of white cloth sticking to it, the waxed cloth that the dry pack was wrapped in.
+Fitch wasn't listening. He picked up a piece from the edge of the pile and turned it in his burned fingers. It was a crust, but it was not one of ours. Ours had gone through the hatch and the flood and were the color of old boots. This one was paler, and square at one end, and it had a little crumb of white cloth sticking to it, the waxed cloth that the dry pack was wrapped in.
 
 "That's off their loaf," said Fitch. He raised his eyes. "That's yours."
 

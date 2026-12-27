@@ -148,7 +148,7 @@ Linnea read it again.
 
 "I do not guess at words," said Linnea.
 
-The Speaker did not take offence. I do not think that she heard the tone at all. She looked down the road, where it sank away into the black, and she looked for a long moment, and whatever she saw there it was not in her record.
+The Speaker did not take offense. I do not think that she heard the tone at all. She looked down the road, where it sank away into the black, and she looked for a long moment, and whatever she saw there it was not in her record.
 
 She can be frightened. It had not occurred to me. I had seen her hungry and hurt and caught out, and in each she had been reckoning what it would cost and who should pay. She was not reckoning now. And it was my mother that was sitting on top of whatever this was.
 

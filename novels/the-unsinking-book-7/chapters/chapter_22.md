@@ -110,7 +110,7 @@ I said nothing. I should like it to be put down that I said nothing for a long t
 
 She did not look up at me.
 
-"It makes no difference to anybody whether you meant it. It's nothing. We can't get to my mother on a pinch of meal. You said yourself, the walk back's the worst part. Write the thing and cross it out afterwards."
+"It makes no difference to anybody whether you meant it. It's nothing. We can't get to my mother on a pinch of meal. You said yourself, the walk back's the worst part. Write the thing and cross it out afterward."
 
 "I don't cross out."
 
@@ -164,7 +164,7 @@ Linnea shut the book, put it inside her shirt, buttoned the shirt to the neck an
 
 "Well?" said Lucan. "Is it the right one? Do we eat?"
 
-The Speaker did not answer him. She took off the spectacles. Then she put both hands to the pack, lifted it with difficulty off the bench, and set it down on the floor, and pushed it from her with the ferrule of the stick until it lay in the middle of the road. She did not say a word about it, then or afterwards. She sat back against the wall and looked at the drain.
+The Speaker did not answer him. She took off the spectacles. Then she put both hands to the pack, lifted it with difficulty off the bench, and set it down on the floor, and pushed it from her with the ferrule of the stick until it lay in the middle of the road. She did not say a word about it, then or afterward. She sat back against the wall and looked at the drain.
 
 Sorrel got up. She took the blanket off her own shoulders, hobbled across on her dreadful knees, and dropped it over the old woman, not very neatly, so that one corner covered her face. She left it for the Speaker to sort out and hobbled back.
 

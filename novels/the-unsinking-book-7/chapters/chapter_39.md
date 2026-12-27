@@ -2,7 +2,7 @@
 
 We did not go until morning. There were reasons, and Lucan gave all of them. The stage had to be tried with a foot, and then with stones, and the rail had a gap in it that wanted lashing, and nobody could be carried across the Floor in the dark without being dropped. My mother screamed through most of the night. When she could not scream she made a small dry noise that was worse.
 
-The Speaker stayed where she was. She told us twice that we were wasting lamp oil. Toward daylight she asked Linnea what day of the week it was, and was told, and nodded, and a little while afterwards asked again.
+The Speaker stayed where she was. She told us twice that we were wasting lamp oil. Toward daylight she asked Linnea what day of the week it was, and was told, and nodded, and a little while afterward asked again.
 
 "Morning," said Linnea, to all of us, and wrote it.
 
@@ -12,7 +12,7 @@ The man with the bound hand had not moved from the lid. He lay on his side at th
 
 "Get him on," said Lucan. "I'm not leaving a man because he's comfortable."
 
-Linnea went. Sorrel would have gone too, but I was tied to Fitch and could not, so I saw it from the boards, and most of what was said came to me afterwards. She knelt down on the wet stone and waited. She is not good at waiting, and she did it very well.
+Linnea went. Sorrel would have gone too, but I was tied to Fitch and could not, so I saw it from the boards, and most of what was said came to me afterward. She knelt down on the wet stone and waited. She is not good at waiting, and she did it very well.
 
 "There's nothing," he said at last.
 

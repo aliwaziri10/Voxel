@@ -112,7 +112,7 @@ Lucan had dragged himself round to take her ankles. Ferrow had the Speaker. He s
 
 He let go.
 
-I knew what I was about to do. I should like to set it down that I did not, that it all went too fast and I saw it afterwards. It did not go fast. There was time to look at it from every side. She was alive. She had a sore wrist and a cold, and she was fond of tea, and she could not walk down a stair. She would sit in that place while the rain came on her and then the snow, and she would not sleep, and one by one she would mislay the things that she knew, the carters' guild and the form for a season's crying and her own name, and I was going to take my mother's weight out from under her hands so that she could begin. I could not make it any cleaner than that. I tried it two or three ways.
+I knew what I was about to do. I should like to set it down that I did not, that it all went too fast and I saw it afterward. It did not go fast. There was time to look at it from every side. She was alive. She had a sore wrist and a cold, and she was fond of tea, and she could not walk down a stair. She would sit in that place while the rain came on her and then the snow, and she would not sleep, and one by one she would mislay the things that she knew, the carters' guild and the form for a season's crying and her own name, and I was going to take my mother's weight out from under her hands so that she could begin. I could not make it any cleaner than that. I tried it two or three ways.
 
 "On one," said Linnea. She had to begin twice. "Three. Two."
 
@@ -124,7 +124,7 @@ I drew. My mother did not come. It was not that she was heavy. It was that the s
 
 My mother cried out.
 
-I went on. The Speaker slid in by the left, inch after inch, pushing with her good hand, and where she came my mother went, and for one stretch they were pressed together down the whole side, cheek almost to cheek. The Speaker's spectacles were knocked crooked. The right side stuck. My mother screamed that her back was broken. The Speaker said, "Go *on*," between her teeth. I went on. I went over backwards with the weight on my chest, and Lucan came after us clutching two thin ankles, and her heels scraped over the lip of the hollow and were out.
+I went on. The Speaker slid in by the left, inch after inch, pushing with her good hand, and where she came my mother went, and for one stretch they were pressed together down the whole side, cheek almost to cheek. The Speaker's spectacles were knocked crooked. The right side stuck. My mother screamed that her back was broken. The Speaker said, "Go *on*," between her teeth. I went on. I went over backward with the weight on my chest, and Lucan came after us clutching two thin ankles, and her heels scraped over the lip of the hollow and were out.
 
 Beside my head the black line shut. It shut with one clap, and a spurt of water flew out of it, and Tobin's stones all settled at once.
 
@@ -144,7 +144,7 @@ Ferrow knelt in front of her. He straightened her spectacles.
 
 "And do not stand about."
 
-She found me over his shoulder. I was flat on my back with my mother thrashing on top of me and my heels in the air, and I was in no condition to be addressed. She waited until I had my eyes on her. I did not forgive her. She did not ask for it, then or afterwards, and I do not know what I should have answered.
+She found me over his shoulder. I was flat on my back with my mother thrashing on top of me and my heels in the air, and I was in no condition to be addressed. She waited until I had my eyes on her. I did not forgive her. She did not ask for it, then or afterward, and I do not know what I should have answered.
 
 "I shall be here, Master Thale, when you come to open it," said Lady Harrowgate. "Bring the girl's book."
 

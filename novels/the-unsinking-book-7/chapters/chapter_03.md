@@ -18,7 +18,7 @@ Behind me Fitch had got to the brake.
 
 "I've got the end. Your fingers are in my way."
 
-"They're burnt, they're in everybody's way."
+"They're burned, they're in everybody's way."
 
 I heard the iron begin to give between their hands. Clay will take soft ground or soft enough metal and push it about by touch, and two Clay Delvers together can almost persuade a broken thing that it was never broken. It's slow. They needed the drum not to be running while they did it.
 
@@ -68,7 +68,7 @@ The boy stopped. He looked at me from the floor. "You pushed me."
 
 I hadn't thought of that, and I didn't care for it that he had. "Then who'd see it was properly done?" I said, and he shut his eyes.
 
-Fitch arrived last, nursing his hands against his chest. He had burnt them badly the year before and they had healed pink and tight, and shaping iron at speed isn't what the skin was made for. He didn't look at them. He looked down the gallery where the cart had gone.
+Fitch arrived last, nursing his hands against his chest. He had burned them badly the year before and they had healed pink and tight, and shaping iron at speed isn't what the skin was made for. He didn't look at them. He looked down the gallery where the cart had gone.
 
 "There were four loaves on that," said Fitch.
 
@@ -138,7 +138,7 @@ One goes down.
 
 I had a few breaths. I could call them to look. Linnea would read it in a moment, and she would turn the lamp on the bottom of the drawing, as I had, and then she would turn it on me. I set the lid down. I put my back against the wall with my shoulders spread over the lower picture, held the lamp out in front of me where its light went forward, and lifted the blanket in my other hand so that it hung between.
 
-It was very easy. That is what I noticed, more than the drawing and more than the draught at my neck. I didn't have to think where to stand. I did it as neatly as if I had been practising all winter.
+It was very easy. That is what I noticed, more than the drawing and more than the draught at my neck. I didn't have to think where to stand. I did it as neatly as if I had been practicing all winter.
 
 "What are you doing down there with your arms out?" said Fitch.
 

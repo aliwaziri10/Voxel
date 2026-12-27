@@ -53,3 +53,5 @@ ch.36 READ [VERIFIED]. FIXED: the knock went to one on the ledge, not yesterday.
 
 Whole book: American spelling as in Books 1 to 6 (colour, honour, neighbour, favour, towards and the like) in all chapters; grey and mum kept as the series has them. This replaces the earlier note that British spellings were left.
 Checked and left: "sort of" or "kind of" where it means a type; "some" and "something" where they are plain usage; ch.07, 08, 26, 27 and 40 are under 2,300 words and over 2,000, not padded.
+
+Follow-up 2026-12-28 IST (Claude Sonnet 5.6): the spelling pass had missed offence, practising, burnt, afterwards and backwards; 22 uses changed to American forms. Word counts unchanged. On Zia's word, chapters close to 2,300 words are left at their length.

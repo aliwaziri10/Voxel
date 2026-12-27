@@ -84,7 +84,7 @@ Did she see that I could not answer? She waited through what must have been fift
 
 "Not ask, or not ask yet?"
 
-There is no getting a loose word past her. "Yet," I said. I did not know whether that was a lie. There might very well be a time. A person might tell a thing afterwards, if there was an afterwards in which he could talk, and as far as I knew the sitter could talk perfectly well.
+There is no getting a loose word past her. "Yet," I said. I did not know whether that was a lie. There might very well be a time. A person might tell a thing afterward, if there was an afterward in which he could talk, and as far as I knew the sitter could talk perfectly well.
 
 "Is it a bad one?"
 

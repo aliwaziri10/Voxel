@@ -98,7 +98,7 @@ We weren't there for the hoist. Linnea walked straight past it to the rock behin
 
 "There's no getting it back. It's once."
 
-It was held by two iron pins, one each side, driven through the lip of the basket into the rock and left there for longer than there has been a Speaker to chain anything. They had rusted into their seats. Fitch took hold of one with his burnt hands, said a short word about it, and let go.
+It was held by two iron pins, one each side, driven through the lip of the basket into the rock and left there for longer than there has been a Speaker to chain anything. They had rusted into their seats. Fitch took hold of one with his burned hands, said a short word about it, and let go.
 
 "I'll shape it," he said. "Lucan."
 

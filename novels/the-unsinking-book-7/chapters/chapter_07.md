@@ -116,7 +116,7 @@ The young Warden stood on the outer side. I held out my hand to him through the 
 
 He unhooked the flap of his coat and pushed a twist of paper through the gap. It was two boiled sweets, stuck together. "For the old lady," he said. "The one in the chair. My gran liked them."
 
-The mason had picked up his sack. He put it down again, evidently feeling that the day had turned out to have more in it than clearing. From inside, the last I saw of him was his broad back filling the slot, and his voice going out to the road, still unhurried. "Morning, mistress," I heard him say, much too early, to nobody who had yet arrived. He was practising.
+The mason had picked up his sack. He put it down again, evidently feeling that the day had turned out to have more in it than clearing. From inside, the last I saw of him was his broad back filling the slot, and his voice going out to the road, still unhurried. "Morning, mistress," I heard him say, much too early, to nobody who had yet arrived. He was practicing.
 
 We were in a low space between the wall and the old mouth of the shaft. It was nearly dark. A blade of light came in at the slot and lay across the floor, and in it was a shallow round dish worn into the rock, about as wide as a cart wheel, full to the brim with water.
 

@@ -146,7 +146,7 @@ My mother chalked. She chalked on walls and doorposts and, by my aunt's account,
 
 Nobody offered a reason. Linnea had a look, and wrote down that there was chalk, and where. She began to add a word, and crossed it out.
 
-I drew Isaura's cord up my arm with my teeth so that it shouldn't catch on the rim. Fitch got his burnt fingers into the notch beside Sorrel's small ones. The lid was stiff. He breathed out, settled his weight, and drew, and I laid my cheek to the stone and took a little of its heaviness from it, not much, so that it shouldn't come up with a jump and ring.
+I drew Isaura's cord up my arm with my teeth so that it shouldn't catch on the rim. Fitch got his burned fingers into the notch beside Sorrel's small ones. The lid was stiff. He breathed out, settled his weight, and drew, and I laid my cheek to the stone and took a little of its heaviness from it, not much, so that it shouldn't come up with a jump and ring.
 
 It rose without a sound. Underneath there was a round black throat and, going down it, a step, and below that another, cut steep and narrow and dry. The air that came up was warm.
 
