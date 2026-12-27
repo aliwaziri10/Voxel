@@ -85,3 +85,27 @@ Rite Stones, birds, pillars, Band weights, Brannoch and the Crown: searched or l
 
 ## Left for Zia
 (points still split, with both options in two lines each)
+
+## Round 2: second profile (2026-12-28 IST)
+More reading, and tests of my own Round 1 points. Nothing here is canon.
+
+### Chapters added
+- Read in full: B7 ch.9, 21, 27, 28, 31, 32, 33. Total in full across both rounds: 32.
+- Read in part: B7 ch.2, 8, 18.
+- Still to read: B7 ch.1 to 8, 11 to 20, 22 to 25; B5; B1 to B4; the rest of B6.
+
+### Corrections to Round 1
+- N2 CHANGE. My claim that a short turn costs little is NOT supported. The knock stayed whole for eleven years and only shortened this spring (B7 ch.26, searched in Round 1, read in full). The record says the sitter forgets and forgets the child last (ch.21), so other memories go first. Turns are still possible, but Book 8 must set what one turn costs. The canon lock line (one stroke every three or four days) needs squaring with the eleven years.
+- P5 and N-list: the low chalk mark under the jar is already paid (B7 ch.33). Do not treat it as open.
+
+### New points
+N7. There is no known way back down. The road to the Floor fell behind them (B7 ch.28). The founders' stair from the Floor stops at the shelf (ch.28). The Floor hoist works once and is used (ch.39). Harrowgate is alone down there. Any Book 8 plan must first get people down. No round so far, and not the proposal, deals with this.
+
+N8. So Emrys is the transport (inferred). Lift works in the open air above the Floor line (B7 ch.29, 30, 34). If he can carry people up and down the open Well, then letting go of Lift strands whoever is at the bottom, and ends any rota. His Altitude 8 letting go and the keep-or-free choice become one act. This is the strongest culmination I found. Test: can he carry others that far, against Deep Ache?
+
+N9. The biggest unpaid clue: the Keeper's last lesson (B7 ch.9, read). "There'll come a night when you hear it and it's not what you expect, and you'll want very much to get up... the first thing is, you don't..." She dies before the end. B7 ch.40 is that night. Book 8 should pay it, and it is a fair brake on rushing to open the lid.
+
+N10. The lifting page is now in Linnea's book: Harrowgate dictated it because the written page stayed on the Rim (B7 ch.38). That is why "bring the girl's book" matters. She warned that the page would be used on someone who cannot refuse (ch.2). Stake: somebody wants the book.
+
+### Position for the next profile
+Build Book 8 in this order: no way down; the Keeper's unfinished warning; tell everyone (N1); keep by turns or free it, with Emrys's Lift as the price either way (N8).
