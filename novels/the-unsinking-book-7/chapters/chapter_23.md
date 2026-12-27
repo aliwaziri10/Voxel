@@ -50,7 +50,7 @@ We filed past. Ferrow stood aside at the entrance and let us. He had Tobin by hi
 
 She counted. The Speaker and Fitch made one lump and two numbers. Lucan hopped past on Linnea's shoulder, or she walked past on his; it was hard to say. I came with Sorrel. Maud went by. On the far side there was, as we had been told, a broad flat floor, very dry, and we let ourselves down on it with our backs to the wall and all the usual noises.
 
-"Nine," said Hesper, at my side. Then she counted on her fingers. "And me." She looked at Linnea. "Where's your pencil?"
+"Seven," said Hesper, at my side. Then she counted on her fingers. "And me. Two to come." She looked at Linnea. "Where's your pencil?"
 
 Linnea felt in her shirt. She felt again. Her face fell. She had had it in her hand in the halting place and written her line with it, and shut the book, and buttoned her shirt up to the neck over the book and not the pencil.
 
