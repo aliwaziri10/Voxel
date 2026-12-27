@@ -115,3 +115,7 @@ ch.27 READ [VERIFIED]. FIXED: "She is thirteen." -> "She is a child."
 ch.28 READ [VERIFIED]. No change.
 ch.29 READ [VERIFIED]. FIXED: "by a person thirteen years old who has not" -> "by a person of that size who has not"
 ch.30 READ [VERIFIED]. No change.
+
+## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
+
+CLAIMED ch.31 to 35.
