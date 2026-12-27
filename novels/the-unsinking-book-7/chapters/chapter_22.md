@@ -130,7 +130,7 @@ Sorrel had been sitting with her blanket round her and the line round her wrist,
 
 "Didn't wait. Said it was right because you wanted it." She let me up again. "We had to crawl back."
 
-I had no answer. There is a great deal to be said against being tied to a person of thirteen.
+I had no answer. There is a great deal to be said against being tied to Sorrel.
 
 The Speaker's arm had begun to tremble. It was a long stick and a heavy book, and she was holding them with the same wrist that had been through the ring. I saw the cuff. The lamp struck it squarely, and the white line stood out as bright as a thread. Ferrow had moved his forearm from his brow. He could not see it from where he lay. Tobin might have, if he had not been looking at the pack.
 

@@ -8,7 +8,7 @@ We stayed exactly as we were with our mouths open. Fitch had a rock in each hand
 
 "Can any of us walk down there now?" said Linnea. "Truly? And run back?"
 
-She waited. Ferrow could, and Tobin, and Maud, and Hesper. Ferrow was looking at his open hands. Tobin was looking at Ferrow in a manner that did not suggest that he would follow him round a corner. That left two, and one of them was thirteen.
+She waited. Ferrow could, and Tobin, and Maud, and Hesper. Ferrow was looking at his open hands. Tobin was looking at Ferrow in a manner that did not suggest that he would follow him round a corner. That left two, and one of them was a child.
 
 "Then we eat," said Linnea, "and after that we see what we are."
 

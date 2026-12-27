@@ -99,3 +99,9 @@ ch.20 READ [VERIFIED]. FIXED: "left a child of thirteen to limp on it" -> "left 
 ## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
 
 CLAIMED ch.21 to 25.
+
+ch.21 READ [VERIFIED]. No change.
+ch.22 READ [VERIFIED]. FIXED: "being tied to a person of thirteen." -> "being tied to Sorrel."
+ch.23 READ [VERIFIED]. No change.
+ch.24 READ [VERIFIED]. FIXED: "and one of them was thirteen." -> "and one of them was a child."
+ch.25 READ [VERIFIED]. FIXED: "Two nights ago, on the ledge," -> "Three nights ago, on the ledge,"
