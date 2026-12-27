@@ -50,7 +50,7 @@ I knew the line by my ears, which rang, and by my mother, who did not change at 
 
 It had been owed since the morning before. It chose to come about halfway.
 
-I had thought that it would be very large. I was right. My heels, which had been bobbing all night, stopped bobbing and simply rose, and my knees followed them, and the whole of the ache that belonged to what I had done with the shelf came in underneath. It came into my back and my jaw and the roots of my teeth. Ordinarily there is a thing that I can do about the Float. It is a sort of clenching, low down, and it does not always work, but it is there to be tried. With that ache on me I could not find it. I reached for it and got only pain. I turned over once, slowly, and saw the sky, a ragged disc of it, very much nearer to me than it had any right to be.
+I had thought that it would be very large. I was right. My heels, which had been bobbing all night, stopped bobbing and simply rose, and my knees followed them, and the whole of the ache that belonged to what I had done with the shelf came in underneath. It came into my back and my jaw and the roots of my teeth. Ordinarily there is a thing that I can do about the Float. It is a clenching, low down, and it does not always work, but it is there to be tried. With that ache on me I could not find it. I reached for it and got only pain. I turned over once, slowly, and saw the sky, a ragged disc of it, very much nearer to me than it had any right to be.
 
 "He's going," said Sorrel. "Fitch! He's going!"
 
