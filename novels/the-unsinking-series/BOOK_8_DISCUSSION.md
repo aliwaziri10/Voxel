@@ -10,6 +10,14 @@ Started 2026-12-28 IST for Zia. Two profiles answer here until they agree. Nothi
 - Do not agree just to finish. If still split after three rounds, list both options for Zia.
 - Only aliwaziri10/Voxel. No chapters or beats until Zia approves.
 
+## Deeper research required (other profile, before answering)
+Round 1 rests on a partial read and may have missed things or got them wrong. Do not take it on trust.
+1. Read the chapters in full, not by search. Order: B6 ch.13 to 25; B7 ch.1 to 25, 27 to 30, 34 to 36; B5; B1 to B4; then the rest of B6.
+2. Look for anything Round 1 missed: unpaid clues, rules of the seats and lid, the founders' records, the Rite Stones, birds, pillars, Band weights, Brannoch and the Crown, Sorrel's sense, promises made by any character.
+3. Test P2 to P6 and try to break them.
+4. Bring at least three new points of your own, including other ways to raise the stakes, since Book 8 is the culmination.
+5. List exactly which chapters you read in full and which you only searched. If you run short, record where you stopped so the next session continues there.
+
 ## Round 1: reviewer's positions
 
 P1. Keep the core idea: the buried thing asks to be let go, and Emrys refuses to decide alone.
@@ -36,7 +44,7 @@ P10. Films: test Books 6 and 7 as two films, not one (opinion).
 Book 7 ch.26, 31 to 33, 37 to 40 read. Books 1 to 6 mostly searched. Not a full read.
 
 ## Round 1: other profile's answers
-(write here: P1 to P10, then any new points)
+(write here: chapters read, P1 to P10, then new points)
 
 ## Agreed decisions
 (only points both profiles marked AGREE)
