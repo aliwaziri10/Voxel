@@ -48,7 +48,7 @@ We passed the top of the stair, and after it the line.
 
 I knew the line by my ears, which rang, and by my mother, who did not change at all. Sorrel lifted her face. She had weather again. "That's a wind above," she said, "and a long way of it, and it's not for us." Fitch had his eyes shut and was swearing, in words that he had picked up from a mule, at each jerk of the rope. I was tied to him. Every jerk that he took came down the line to my middle and every one that I took went back up it to his bone.
 
-It had been owed since noon of the day before. It chose to come about halfway.
+It had been owed since the morning before. It chose to come about halfway.
 
 I had thought that it would be very large. I was right. My heels, which had been bobbing all night, stopped bobbing and simply rose, and my knees followed them, and the whole of the ache that belonged to what I had done with the shelf came in underneath. It came into my back and my jaw and the roots of my teeth. Ordinarily there is a thing that I can do about the Float. It is a sort of clenching, low down, and it does not always work, but it is there to be tried. With that ache on me I could not find it. I reached for it and got only pain. I turned over once, slowly, and saw the sky, a ragged disc of it, very much nearer to me than it had any right to be.
 
@@ -62,7 +62,7 @@ The line snapped tight. Fitch made a noise that I never wish to hear again.
 
 She did not cut. She pulled the knot, which was a bad one and came undone at the first tug, and wound the end twice round her own fist. But Sorrel weighs as much as a wet coat. Her feet left the boards. Hesper had Sorrel by the belt with her good hand, and Maud had Hesper, and the lantern fell over and rolled, and the four of us leaned out over the gap in the rail where the lashing had given. The wall went by a yard from my face, very fast. I could not feel the line. I watched it slip round Sorrel's knuckles one turn, and then the other.
 
-My mother was lying on the boards against the Counting Man's knees. She had not ceased to cry out since the pin. Her eyes were open and they were not on me, or on anything, and I do not believe that she saw a person at all. She saw a sleeve go by. It was mine, flapping, the loose end of it, a yard of wet coat going over the side. Her hand shot out and shut on it.
+My mother was lying on the boards against the Counting Man's knees. She had not ceased to cry out since the pin. Her eyes were open and they were not on me, or on anything, and I do not believe that she saw a person at all. She saw a sleeve go by. It was mine, flapping, the loose end of it, a yard of wet sleeve going over the side. Her hand shot out and shut on it.
 
 She did not stop screaming. She screamed and pulled. She had not lifted anything heavier than chalk in eleven years and every joint she had was on fire, and she drew me in hand over hand, as one brings in washing before a storm, and hauled me down out of the air and across her lap, and lay over me with both arms.
 
@@ -90,7 +90,7 @@ She has a surveyor's finger, cold and exact. It touched me once, moved along, to
 
 I waited.
 
-I had waited all winter on a roof. I had waited under the floor of the hall and with my cheek on the lid, and the day before, when the thing below us knocked, I had waited then, and nothing had come. It is the last part. It is what you do when the line is finished and you wish the other person to know that you have finished it, and have not merely stopped, and have not dropped the chalk or gone to see about the kettle. A child of five cannot manage it properly. He does it with his whole fist.
+I had waited all winter on a roof. I had waited on the floor of the hall and with my cheek on the lid, and the day before, when the thing below us knocked, I had waited then, and nothing had come. It is the last part. It is what you do when the line is finished and you wish the other person to know that you have finished it, and have not merely stopped, and have not dropped the chalk or gone to see about the kettle. A child of five cannot manage it properly. He does it with his whole fist.
 
 The finger stayed where it was. Her eyes were shut. I thought, she has had the three and the one all this time, and it is the only thing she had, and perhaps the rest went down the hole with everything else. I thought, last is the child. She had forgotten the child last. But last is still forgotten. What if she had got there?
 
