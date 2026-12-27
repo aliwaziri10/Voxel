@@ -5,6 +5,7 @@ Continues LEDGER_6.md. New entries go here.
 ## Claim
 - CLAIM 2026-12-27 (Claude chat session, on Zia's order): WRITING ch.25, 26, 27, in order.
 - RELEASED 2026-12-27: ch.25, 26, 27 drafted and pushed.
+- CLAIM 2026-12-27 (Claude chat session, on Zia's order): PROOFREAD ch.5, 6, 7 (this session did not write them).
 
 ## Stamps
 - ch.25, 26, 27 written by their author against CANON_LOCK_BOOK_7.md and BEATS_CH21_30.md. NOT independently proofread. Dash and hedge-word scan clean (commit 0830b6bf). No score given.
