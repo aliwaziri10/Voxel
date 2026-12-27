@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `54ef7682` (2026-12-28 02:13 IST).
+Built from commit `2b7da948` (2026-12-28 02:14 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `2b7da948` 2026-12-28 02:14 IST: Book 8 read notes: Book 5 ch.21-30
 - `54ef7682` 2026-12-28 02:13 IST: Book 8 read notes: Book 5 ch.11-20
 - `e1145ba6` 2026-12-28 02:13 IST: Book 8 read notes: Book 5 ch.1-10
 - `57e6ac25` 2026-12-28 02:10 IST: Book 8 read notes: Book 4 complete (ch.31-40)
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `89f0259c` 2026-12-28 02:05 IST: Book 8 read notes: Book 2 complete
 - `209d1808` 2026-12-28 02:05 IST: Book 8 read notes: Book 2 ch.21-30
 - `e6a1e9eb` 2026-12-28 02:04 IST: Book 8 read notes: Book 2 ch.11-20
-- `55179187` 2026-12-28 02:04 IST: Book 8 read notes: Book 2 ch.1-10
