@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `5ad6b297` (2026-12-27 11:21 IST).
+Built from commit `a733456f` (2026-12-27 11:21 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a733456f` 2026-12-27 11:21 IST: Book 7 proofread: ch.24 crust count
 - `5ad6b297` 2026-12-27 11:21 IST: Book 7 proofread: ch.23 head count
 - `a2dd274e` 2026-12-27 11:20 IST: Book 7 proofread: ch.21 Fitch had spoken since the drum
 - `adda87e1` 2026-12-27 11:20 IST: Book 7 proofread: ch.20 aching count and banned word (fixes applied)
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0906cf75` 2026-12-27 10:57 IST: Book 7 proofread: ch.11 vote timing; ch.20 drum in slot; ch.21 late Float and who read the loan
 - `9e305338` 2026-12-27 10:56 IST: Book 7: proofread stamps ch.11-15, claim ch.16-21
 - `2aa23112` 2026-12-27 10:55 IST: Book 7: proofread stamps ch.6-10, claim ch.11-15
-- `7686636d` 2026-12-27 10:55 IST: Book 7 proofread: ch.9 unclear pronoun; ch.10 head count seven
