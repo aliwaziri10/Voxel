@@ -54,7 +54,7 @@ The Speaker had said as much at the start of the spring, on a mounting block, wi
 
 "You dropped a field down a hole an hour ago!"
 
-"From up there." I did not have to try it, but I tried it. We were below the line, all of us, well below, and where the Lift should have been there was only the ordinary inside of my own head. I thought *light* at the rim of the lid and I thought the seventh ridge at it, whatever the seventh ridge was for. The pebble lay in my pocket like any pebble. "No. Nothing works down here. You know that."
+"From up there." I did not have to try it, but I tried it. We were below the line, all of us, well below, and where the Lift should have been there was only the ordinary inside of my own head. I thought *light* at the rim of the lid and then I tried on it what had come to me with the seventh ridge. The pebble lay in my pocket like any pebble. "No. Nothing works down here. You know that."
 
 "I know it," said Lucan. "I thought you might not."
 

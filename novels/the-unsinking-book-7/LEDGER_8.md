@@ -10,3 +10,7 @@ Continues LEDGER_7.md. New entries go here.
 - Written and pushed by the same session. NOT independently proofread. Dash and "particular" scan clean. wc: ch.39 2369, ch.40 2103 (197 under the 2300 floor).
 - After ch.39: Isaura knows Emrys. The Counting Man left his post at the lid and came up.
 - After ch.40: Mar 21. Book 7 draft is complete, ch.1 to 40. The knock from below carries the wipe. Who knocks is not said (Book 8).
+
+## 2026-12-28, self-check of ch.37 to 40 (by the author session, NOT independent)
+- Fixed: ch.37 seventh ridge line; ch.39 and ch.40 day counts.
+- Independent proofread still needed.

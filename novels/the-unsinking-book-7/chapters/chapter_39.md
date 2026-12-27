@@ -90,7 +90,7 @@ She has a surveyor's finger, cold and exact. It touched me once, moved along, to
 
 I waited.
 
-I had waited all winter on a roof. I had waited under the floor of the hall and with my cheek on the lid, and two days before, when the thing below us knocked, I had waited then, and nothing had come. It is the last part. It is what you do when the line is finished and you wish the other person to know that you have finished it, and have not merely stopped, and have not dropped the chalk or gone to see about the kettle. A child of five cannot manage it properly. He does it with his whole fist.
+I had waited all winter on a roof. I had waited under the floor of the hall and with my cheek on the lid, and the day before, when the thing below us knocked, I had waited then, and nothing had come. It is the last part. It is what you do when the line is finished and you wish the other person to know that you have finished it, and have not merely stopped, and have not dropped the chalk or gone to see about the kettle. A child of five cannot manage it properly. He does it with his whole fist.
 
 The finger stayed where it was. Her eyes were shut. I thought, she has had the three and the one all this time, and it is the only thing she had, and perhaps the rest went down the hole with everything else. I thought, last is the child. She had forgotten the child last. But last is still forgotten. What if she had got there?
 

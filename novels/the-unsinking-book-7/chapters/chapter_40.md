@@ -4,7 +4,7 @@ The Sergeant could not straighten. He had got up out of the hollow in the hall a
 
 "I'll go again," he said to the floor. "Seeing I'm this shape. It's the shape for sitting."
 
-No one in the hall argued for long. We had come in off the hoist two nights before and slept, most of us, the clock round. My mother had had her whole night one Terrace above the lid, and had woken without an ache in her anywhere and been so suspicious of it that she made Linnea pinch her. My Float had let go of me on the second landing above that. Fitch's arm was strapped. There was broth.
+No one in the hall argued for long. We had come in off the hoist the day before and slept, most of us, the clock round. My mother had had her whole night one Terrace above the lid, and had woken without an ache in her anywhere and been so suspicious of it that she made Linnea pinch her. My Float had let go of me on the second landing above that. Fitch's arm was strapped. There was broth.
 
 The carter who had once asked if it was to be done with spades came and lowered himself down by the Sergeant, who was going back in, and took the other hollow. He was a small, dry man and not a talker. He arranged his legs. After a while he said that his boy had carried the bread to the stair head.
 
