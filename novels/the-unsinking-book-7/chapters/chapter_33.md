@@ -14,7 +14,7 @@ There were people coming. Sorrel led, picking her way among the fallen rubbish a
 
 My mother was not attending to them. She had noticed my arm.
 
-The shirt sleeve had ridden up when I threw myself over her. Three turns of cord lay round the arm below the elbow, grey and greasy, and after the third the loose end hung down with its knots in it. She took hold of it. I could not feel her do it. I saw her two fingers close, and saw the cord lift off my skin and leave its print behind, and that was how I knew that she had touched me.
+The shirt sleeve had ridden up when I threw myself over her. Three turns of cord had slid down below the elbow, grey and greasy, and after the third the loose end hung down with its knots in it. She took hold of it. I could not feel her do it. I saw her two fingers close, and saw the cord lift off my skin and leave its print behind, and that was how I knew that she had touched me.
 
 She unwound a turn. She drew the free end into her lap, shut her eyes, and began to run it through her fingers from the tip.
 
