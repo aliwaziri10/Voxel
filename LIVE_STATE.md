@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b8d710d0` (2026-12-28 00:33 IST).
+Built from commit `7cfc033a` (2026-12-28 00:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `7cfc033a` 2026-12-28 00:33 IST: Book 7 ch.39 proofread: hedge phrase Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> Claude-Session: https://claude.ai/code/session_01AugjM9
 - `b8d710d0` 2026-12-28 00:33 IST: Book 7 ch.40 proofread: month names, hoist, stick, cord, Tull
 - `1747ef37` 2026-12-28 00:32 IST: Book 7 ch.39 proofread: coat, timing, floor of the hall
 - `5c8df2d9` 2026-12-28 00:32 IST: Book 7 ch.38 proofread: wrist timing
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `3aa2108a` 2026-12-28 00:18 IST: Book 7: ch.39
 - `8789b397` 2026-12-28 00:17 IST: Book 7: ledger part 8, ch.38
 - `d83f5e29` 2026-12-28 00:17 IST: Book 7: ch.38
-- `8d3127f7` 2026-12-28 00:15 IST: Book 7: fix hat and chapter 2 clashes
