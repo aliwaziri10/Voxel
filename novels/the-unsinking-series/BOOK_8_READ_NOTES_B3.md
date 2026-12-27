@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 3
 
 ## Progress
-- Chapters 1 to 10 read in full (2026-12-28 IST). NEXT: Book 3 chapter 11.
+- Chapters 1 to 20 read in full (2026-12-28 IST). NEXT: Book 3 chapter 21.
 
 ## Chapters 1 to 10
 **Rules**
@@ -22,3 +22,21 @@
 - Sorrel keeps a grey pebble "for later" (ch.10).
 
 **Action used:** hail evacuation (ch.1), lip flight and vine catch (ch.4), cage drop in wind (ch.9).
+
+## Chapters 11 to 20
+**Rules**
+- The Clay Stone is warm at night (ch.12, ch.13). The Rite: one candle, one set load; unfinished until the Witness speaks (ch.14, ch.15).
+- A Band is drawn from the Stone and weighs House weight, the same as Fitch's (ch.15).
+- Sealed rock leaves Emrys a quarter of his Lift (ch.19).
+- A Gift "will not touch a person", only rock and iron (ch.20).
+- Emrys can null Gifts: a ring about ten paces stops a Cleave line, Standing and shaped iron; effects resume when it leaves. His heels then lift (ch.20).
+
+**Unpaid clues / promises**
+- A road gust with a "wrong shape", not the Well, not weather, came under a cart; unexplained (ch.11).
+- Clay birds: "This one doesn't need to" cross the Well (ch.12).
+- Shelf walls carry rows of pressed hollows older than Shale hands, House-old or older (ch.17). Lip rope rings older than the House (ch.18).
+- Maud Haskell, Reckoner: "Count the Ribs yourself" (ch.17).
+- A warm wind with wet iron tilts the Shelf; two Rib notes missing (ch.18).
+- Brindle keeps his own grey book and writes in it after the nulling (ch.20). Dross saw it too (ch.20).
+
+**Action used:** runaway cart (ch.11), endurance Rite (ch.14-15), rail tearing out (ch.16), lip counting and Shelf tremor (ch.18), gallery collapse escape (ch.20).
