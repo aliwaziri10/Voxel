@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1747ef37` (2026-12-28 00:32 IST).
+Built from commit `b8d710d0` (2026-12-28 00:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 00:32 IST | 2026-12-28 00:32 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 00:32 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 00:33 IST | 2026-12-28 00:33 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 00:33 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `b8d710d0` 2026-12-28 00:33 IST: Book 7 ch.40 proofread: month names, hoist, stick, cord, Tull
 - `1747ef37` 2026-12-28 00:32 IST: Book 7 ch.39 proofread: coat, timing, floor of the hall
 - `5c8df2d9` 2026-12-28 00:32 IST: Book 7 ch.38 proofread: wrist timing
 - `f3b5ab5b` 2026-12-28 00:31 IST: Book 7 ch.37 proofread: two continuity fixes
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8789b397` 2026-12-28 00:17 IST: Book 7: ledger part 8, ch.38
 - `d83f5e29` 2026-12-28 00:17 IST: Book 7: ch.38
 - `8d3127f7` 2026-12-28 00:15 IST: Book 7: fix hat and chapter 2 clashes
-- `5f0e61f1` 2026-12-28 00:15 IST: Create fix-book7-hat.yml
