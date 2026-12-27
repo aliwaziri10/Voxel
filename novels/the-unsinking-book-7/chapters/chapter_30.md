@@ -64,7 +64,7 @@ I got down on my knees. I did it so that my face should be level with hers, and 
 
 "Are you unwell?" said my mother.
 
-The cord was round my neck, inside my shirt. It was hers. I had only to pull it out. I could not do it with my hands, but I could have asked her to, and she would have leaned and taken hold of it, and perhaps she would have known it. And perhaps she would have turned it over, and admired the knot, and given it back. I knelt there and could not bring myself to find out.
+The cord was wound round my arm, under my sleeve. It was hers. I had only to get the sleeve back. I could not do it with my hands, but I could have asked her to, and she would have leaned and taken hold of it, and perhaps she would have known it. And perhaps she would have turned it over, and admired the knots, and given it back. I knelt there and could not bring myself to find out.
 
 She lifted her right hand. She did it without looking and without interrupting anything, as a person brushes away a fly. She set the heel of it against the lid beside her and struck once.
 
