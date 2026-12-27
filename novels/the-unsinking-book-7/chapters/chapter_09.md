@@ -142,7 +142,7 @@ He did the rest. He shut the eye with the side of his thumb. He straightened the
 
 "Does anybody know it? The end?"
 
-Linnea looked at the page. She had written it down as far as it went, in her small clear writing, with the last three words on a line by themselves. She looked at Ferrow. He shook his head slowly. He had been her pupil since autumn, and she had had all winter to tell him, and I suppose that she had been keeping it back because she thought that he wasn't fit.
+Linnea looked at the page. She had written it down as far as it went, in her small clear writing, with the last three words on a line by themselves. She looked at Ferrow. He shook his head slowly. He had been the Keeper's pupil since autumn, and the old woman had had all winter to tell him, and I suppose that she had been keeping it back because she thought that he wasn't fit.
 
 Linnea ruled a line under the words and shut the book.
 
