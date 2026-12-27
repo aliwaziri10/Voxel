@@ -52,7 +52,7 @@ The Speaker had said as much at the start of the spring, on a mounting block, wi
 
 "I can't make things heavy."
 
-"You dropped a field down a hole an hour ago!"
+"You dropped a field down a hole this morning!"
 
 "From up there." I did not have to try it, but I tried it. We were below the line, all of us, well below, and where the Lift should have been there was only the ordinary inside of my own head. I thought *light* at the rim of the lid and then I tried on it what had come to me with the seventh ridge. The pebble lay in my pocket like any pebble. "No. Nothing works down here. You know that."
 
@@ -94,7 +94,7 @@ I found the tail of the line with my lip. It was wet hemp and tasted of Fitch.
 
 I let it go again.
 
-I should like to say that it cost me nothing. It cost me a great deal, and for longer than you would think, because the stone went on pressing up under my cheek the whole time and telling me that there was not much of that time left. I had said I would not. I had said it with my heart wide open, up in the air, with the shelf on my back, and it had seemed an easy thing to mean up there. It was harder to mean it lying down. I put my forehead against Fitch's side, where I could not see the hollow, and stayed there.
+I should like to say that it cost me nothing. It cost me a great deal, and for longer than you would think, because the stone went on pressing up under my cheek the whole time and telling me that there was not much of that time left. I had given that up. I had given it up with my heart wide open, up in the air, with the shelf on my back, and it had seemed an easy thing to mean up there. It was harder to mean it lying down. I put my forehead against Fitch's side, where I could not see the hollow, and stayed there.
 
 "All right?" said Fitch, without turning round.
 
