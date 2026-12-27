@@ -85,3 +85,7 @@ ch.12 READ [VERIFIED]. FIXED: "Fitch had held that lid on his knees the night be
 ch.13 READ [VERIFIED]. No change.
 ch.14 READ [VERIFIED]. FIXED: "A child of thirteen with the Deep Ache" -> "A child with the Deep Ache"
 ch.15 READ [VERIFIED]. No change.
+
+## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
+
+CLAIMED ch.16 to 20.
