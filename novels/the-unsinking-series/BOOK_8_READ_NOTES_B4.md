@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 4
 
 ## Progress
-- Chapters 1 to 20 read in full (2026-12-28 IST). NEXT: Book 4 chapter 21.
+- Chapters 1 to 30 read in full (2026-12-28 IST). NEXT: Book 4 chapter 31.
 
 ## Chapters 1 to 10
 **Rules**
@@ -39,3 +39,23 @@
 - Anselm has not told why (ch.13).
 
 **Action used:** roof crossing and water theft (ch.12), pipe knocking code (ch.14), talking through a wall (ch.15), balloon on a rope (ch.16), crowd push swinging a wall (ch.18), house break-in (ch.20).
+
+## Chapters 21 to 30
+**Rules**
+- On the Crown plate no Gift works; the Float and drain stop; Wardens' knives dull near it (ch.24-26).
+- The plate "breathes" with the Well, counts in threes, and calls a walker to the iron ring; it takes Gifts in passing (ch.26, ch.27).
+- In the old pipe he has a quarter or less; open sky returns all lightness at once (ch.23).
+- Her cord is a page: knot ten fathoms, double knot a hundred, red thread remeasured (ch.30).
+
+**Unpaid clues / promises**
+- Sounding line: something tugged three, rest, three (ch.28). "Then someone is counting" (ch.27).
+- Young woman clerk at the watch thirty years ago; order ending the watch was "hers" (ch.27).
+- Isaura walked to the plate in the storm, told Anselm to tell Emrys nothing (ch.28).
+- Valcourt knew for eleven years; line kept in an Office cupboard (ch.21, ch.29).
+- Ferrow's paper: Speaker receives Emrys day fifty of autumn, his birthday (ch.25).
+- 138 House people taken to the Hall; Anselm gives himself up (ch.30).
+
+**Contradiction**
+- The line through her figure is black (ch.20) but "red ink" (ch.28).
+
+**Action used:** boot-room escape and wall-jump (ch.21), pipe crawl (ch.23), door-as-stretcher climb (ch.24), sleepwalk to the ring and tackle (ch.26), signed-paper trap (ch.25, ch.28).
