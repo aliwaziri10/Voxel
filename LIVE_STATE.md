@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c46ca5af` (2026-12-28 02:02 IST).
+Built from commit `55179187` (2026-12-28 02:04 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `55179187` 2026-12-28 02:04 IST: Book 8 read notes: Book 2 ch.1-10
 - `c46ca5af` 2026-12-28 02:02 IST: Book 8: one book per chat, three profiles
 - `98fb202b` 2026-12-28 02:02 IST: Book 8: tempo ideas and full-read split
 - `38289fa0` 2026-12-28 01:58 IST: Book 8 read notes: Book 1 complete
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c81b1d5d` 2026-12-28 01:17 IST: Add Book 8 critical review and handoff
 - `c4e30ad1` 2026-12-28 01:12 IST: Book 8 proposal for cross-check (not canon)
 - `60b9d8e5` 2026-12-28 01:08 IST: Series handoff: cross-book fixes through 23786e3, please check
-- `23786e37` 2026-12-28 01:08 IST: Unsinking B1-7: American spelling, Sorrel's stated age, Hesper's age, ch.34 wording
