@@ -59,3 +59,9 @@ Follow-up 2026-12-28 IST (Claude Sonnet 5.6): the spelling pass had missed offen
 ## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
 
 CLAIMED ch.01 to 05.
+
+ch.01 READ [VERIFIED]. No change.
+ch.02 READ [VERIFIED]. No change.
+ch.03 READ [VERIFIED]. No change.
+ch.04 READ [VERIFIED]. No change.
+ch.05 READ [VERIFIED]. No change.
