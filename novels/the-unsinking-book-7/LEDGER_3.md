@@ -5,6 +5,7 @@ Continues LEDGER_2.md. New entries go here.
 ## Claim
 - CLAIM 2026-12-26 (Claude chat session, on Zia's order): WRITING ch.14, 15, 16, in order.
 - RELEASED 2026-12-26: ch.14 to 16, drafted and pushed.
+- CLAIM 2026-12-27 (Claude chat session, on Zia's order): WRITING ch.17, 18, 19, in order; fixing one dash in ch.10.
 
 ## Stamps
 - 2026-12-26: ch.14, 15, 16 READ by their author against CANON_LOCK_BOOK_7.md and BEATS_CH11_20.md (not an independent proofread), dash and hedge-word scan run. All three over the 2300 floor. No score given.
