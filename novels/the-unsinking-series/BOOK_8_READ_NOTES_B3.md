@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 3
 
 ## Progress
-- Chapters 1 to 30 read in full (2026-12-28 IST). NEXT: Book 3 chapter 31.
+- Chapters 1 to 40 read in full (2026-12-28 IST). Book 3 is complete. NEXT: Book 4 chapter 1.
 
 ## Chapters 1 to 10
 **Rules**
@@ -58,3 +58,22 @@
 **Action used:** window burglary (ch.25), gust on the Stair, cut step and leap (ch.29), talking-slab temptation (ch.30).
 
 **Book 8 note:** fear widens the zone; a descent can force Emrys to choose who stands near him.
+
+## Chapters 31 to 40
+**Rules**
+- After Emrys lets Linnea go, the Thin is a ring he can hold: two hands wide, pushed one hand further once; it costs weight and leaves him floating. It stops cutting but cannot undo a cut (ch.34, ch.35). On the Rim he shuts it fast, without fear (ch.38).
+- "A thing that can be thinned has an amount" (ch.34, ch.40).
+- Well gusts have timing Sorrel counts; Draft lifts Emrys and her when he sheds weight (ch.36). The winding cage uses no Gift (ch.38).
+
+**Unpaid clues / promises**
+- Vask had Ferrow's eye as he was taken: who paid him, what was arranged; the Speaker is "she" (ch.37, ch.40).
+- Ferrow holds Brindle's grey book with the drawing of the ring (ch.38).
+- "I don't forgive. I record." Emrys admits letting go felt easy and fears the next time (ch.39, ch.40).
+- The sixth pebble stays warm, warmer at the Slate notch (ch.39, ch.40).
+- A second, older TRUE stamp with soft ink, owner unknown (ch.39).
+- A hum under the Rim changes note by itself; vines swing with no weather: another hand is on it (ch.40).
+- The old measuring cord has a span beyond Adamant, EMRYS THALE already written; Band to be measured first day of summer (ch.40).
+
+**Action used:** collapsing landing and hand-hold (ch.33, ch.34), slab sealing a hatch (ch.35), whole Stair falling, iron-tongue bridge, leap on a gust (ch.36), lowered on a rope to sound a Rib (ch.37), cart pulled over a parapet (ch.38).
+
+**Book 8 caution:** falling stair, forced letting go and lowering on a rope are all used; Book 8's descent and lowering ending must differ.
