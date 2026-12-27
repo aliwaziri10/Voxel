@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `84674c59` (2026-12-28 01:01 IST).
+Built from commit `0e42d979` (2026-12-28 01:02 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,16 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:01 IST | 2026-12-28 00:51 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 00:51 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:02 IST | 2026-12-28 01:02 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 01:02 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `0e42d979` 2026-12-28 01:02 IST: Claim Book 7 ch.31 to 35 second proofread
+- `cea233f3` 2026-12-28 01:02 IST: Book 7: second proofread ch.26 to 30, stamped
+- `633db5ce` 2026-12-28 01:02 IST: Claim Book 7 ch.26 to 30 second proofread
 - `84674c59` 2026-12-28 01:01 IST: Book 7: second proofread ch.21 to 25, stamped
 - `3b3e9534` 2026-12-28 01:01 IST: Claim Book 7 ch.21 to 25 second proofread
 - `3d46793e` 2026-12-28 01:01 IST: Book 7: second proofread ch.16 to 20, stamped
@@ -49,6 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f5869ff6` 2026-12-28 01:01 IST: Claim Book 7 ch.1 to 5 second proofread
 - `a32e66f8` 2026-12-28 00:51 IST: Book 7: fix 22 British spellings the proofread pass missed, lengths unchanged
 - `b1379f6a` 2026-12-28 00:48 IST: Book 7: proofread fixes and stamps, ch.6 to 36
-- `9dde307d` 2026-12-28 00:48 IST: Create fix-book7-proofread.yml
-- `85c779ac` 2026-12-28 00:47 IST: Book 7: add ch.6 to 36 proofread fix script (not yet run)
-- `3f77c93d` 2026-12-28 00:43 IST: Claim Book 7 ch.6 to 36 proofread
