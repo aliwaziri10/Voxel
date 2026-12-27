@@ -72,7 +72,7 @@ None of us said a word.
 
 "Ropes hanging," said the Gaffer. "Great big stone down the bottom of nothing. So we walked it."
 
-We had cut that stone. We had voted on it, hanging in the dark, and Sorrel had said no. I looked at the eighth woman, who had let herself down on to the floor and was easing off one shoe. The heel of her stocking was black and stuck to her. I had thought, when we cut it, about the haulers on the Third, who would have no lift for a year. I had not thought of a single foot.
+We had cut that stone. We had voted on it, on the way down, and Sorrel had said no. I looked at the eighth woman, who had let herself down on to the floor and was easing off one shoe. The heel of her stocking was black and stuck to her. I had thought, when we cut it, about the haulers on the Third, who would have no lift for a year. I had not thought of a single foot.
 
 "That was us," I said.
 

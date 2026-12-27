@@ -74,7 +74,7 @@ It had not been struck. The drum had never touched her. It had been on her wrist
 
 "Then kindly take your face out of my hand."
 
-The next question was how to get out, and it was not a pleasant one. The drum stood behind us from wall to wall with hardly room over it to post a letter. In front of us was the face of rock. It was not a gate. It was a loading step, Lucan said, where goods came off the drum and went up to whatever was above, and there had once been a frame and a tackle there to do it, and there were now four holes where the frame had stood.
+The next question was how to get out, and it was not a pleasant one. The drum stood behind us from wall to wall, too smooth and too tall for any of us to climb. In front of us was the face of rock. It was not a gate. It was a loading step, Lucan said, where goods came off the drum and went up to whatever was above, and there had once been a frame and a tackle there to do it, and there were now four holes where the frame had stood.
 
 Above the step was the road. We could see the lip of it and feel the air coming down.
 

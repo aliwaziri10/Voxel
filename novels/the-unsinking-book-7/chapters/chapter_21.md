@@ -28,7 +28,7 @@ He shifted her so that the left one hung free of the wall, and went on down the 
 
 It was a good hour, going by the lamp, before we stopped. Somewhere about the end of it I began to rise. It was the drum; I had pulled all that I had against it, and now that I had ceased to think about it at all it came round to be paid for. Linnea saw it first. She had been walking with one hand on the wall, hardly able to lift her feet, and she watched my boots come level with her shoulder without any surprise, got out the book, and made a stroke.
 
-"An hour," said Linnea. "About. That's two times it's done that."
+"An hour," said Linnea. "About. It always is, now."
 
 Aching, I cannot stop a Float once it has begun. I did not even try. Sorrel took two turns of the line round her wrist, and I went down the rest of the stair on my back against the roof, being bumped.
 
@@ -106,7 +106,7 @@ I could not tell, from the roof, whether that was a kindness or the other thing.
 
 It was Lucan. He had come along the bench on one leg with a paper in his hand, and he stood under me without a glance upward and held out his other hand to her, palm open, as one does at a counter.
 
-She saw what the paper was before I did. It had the Office's mark at the head, and halfway down it I knew the look of the thing, the close black lines and the long space at the bottom where the great seal had been copied in ink. It was the loan. *With rope, wheels and cage, for the keeping of the shaft, for as long as the Office should think fit.* He had read it out to us from the back of a horn lantern, very fast.
+She saw what the paper was before I did. It had the Office's mark at the head, and halfway down it I knew the look of the thing, the close black lines and the long space at the bottom where the great seal had been copied in ink. It was the loan. *With rope, wheels and cage, for the keeping of the shaft, for as long as the Office should think fit.* I had read it myself, behind its little plate of horn, on the post at the Clay landing.
 
 "That is the Office's copy," said the Speaker.
 
