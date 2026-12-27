@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3f77c93d` (2026-12-28 00:43 IST).
+Built from commit `85c779ac` (2026-12-28 00:47 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `85c779ac` 2026-12-28 00:47 IST: Book 7: add ch.6 to 36 proofread fix script (not yet run)
 - `3f77c93d` 2026-12-28 00:43 IST: Claim Book 7 ch.6 to 36 proofread
 - `03d42e25` 2026-12-28 00:42 IST: Book 7: Emrys was seven when Isaura left (ch.2, 13, 21, 30), on Zia's yes
 - `385782de` 2026-12-28 00:40 IST: Book 7: ch.1 to 5 proofread stamps, age clash flagged
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b21d2dd1` 2026-12-28 00:26 IST: Book 7: self-check fixes in ch.37, 39, 40
 - `fdf5eee1` 2026-12-28 00:25 IST: Update fix-book7-hat.yml
 - `f7d82a8d` 2026-12-28 00:20 IST: Book 7: ledger and handoff, draft complete ch.1-40
-- `7f79faef` 2026-12-28 00:20 IST: Book 7: ch.40, add Cindra and Isaura, and Sorrel on the stair
