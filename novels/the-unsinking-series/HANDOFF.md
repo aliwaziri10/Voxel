@@ -1,4 +1,9 @@
-# The Unsinking: session handoff (2026-12-23)
+# The Unsinking: session handoff (updated 2026-12-28)
+
+## Book 8: start here
+- novels/the-unsinking-series/BOOK_8_PROPOSAL.md: proposal, not approved.
+- novels/the-unsinking-series/BOOK_8_REVIEW_HANDOFF.md: critical review, problems, read queue. Not all books were read.
+- STATUS.md (script table, 2026-12-28) shows Books 1 to 7 at 40 chapters each. The older "Book 6 chapters 1 to 9" note was stale and is removed.
 
 ## Cross-book fixes done through commit 23786e3 (2026-12-28), please check
 - Commit 23786e3: 73 changes in 53 chapter files, Books 1 to 7. See `git show --word-diff 23786e3`.
@@ -15,13 +20,6 @@ Check the live repo first. Only aliwaziri10/Voxel. Zia's rules: short answers, p
 
 ## Decision (Zia, 2026-12-23)
 Write Books 6 to 8 first, then run the full check and a story edit across all eight. While writing: run the checker on every chapter and add its new facts to that book's LEDGER.md.
-
-## Book 6 (The Founders' Ledger): chapters 1 to 9 on main
-- novels/the-unsinking-book-6/chapters/chapter_01.md to chapter_09.md
-- novels/the-unsinking-book-6/LEDGER.md: where they are, ache counts, new canon, clues placed, next steps. Read it before chapter 10.
-- novels/the-unsinking-book-6/BEAT_MAP.md: plan for 1 to 10, blocks 11 to 40. Anselm arrived in chapter 8, so blocks 21 to 28 need a redo.
-- novels/the-unsinking-book-6/HANDOFF.md: short pointer for this book.
-- Next: chapter 10.
 
 ## Tools (all on main, verified 2026-12-21)
 - scripts/unsinking_audit.py: word range 2,000 to 3,300, dashes, digits, month and weekday names, hedge words, British spelling. `--check FILE` for a new draft. New rules go in novels/the-unsinking-series/LESSONS.tsv.
