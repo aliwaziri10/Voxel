@@ -129,3 +129,9 @@ ch.35 READ [VERIFIED]. No change.
 ## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
 
 CLAIMED ch.36 to 40.
+
+ch.36 READ [VERIFIED]. FIXED: "And you're thirteen." -> "And you're a child."
+ch.37 READ [VERIFIED]. No change.
+ch.38 READ [VERIFIED]. No change.
+ch.39 READ [VERIFIED]. No change.
+ch.40 READ [VERIFIED]. No change.

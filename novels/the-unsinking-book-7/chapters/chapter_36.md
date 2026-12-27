@@ -54,7 +54,7 @@ Linnea drew a line through it. She did it very neatly.
 
 "You said names. I'm light. I don't take up room. I can hear it if it's going wrong."
 
-"You couldn't. There's no weather at the lid, you've told us yourself. And you're thirteen."
+"You couldn't. There's no weather at the lid, you've told us yourself. And you're a child."
 
 "She was somebody's mother." Sorrel pointed. "I'm not anybody's."
 
