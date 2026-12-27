@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `031ec519` (2026-12-27 10:27 IST).
+Built from commit `dd602051` (2026-12-27 10:32 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 19 | 19 | 2026-12-27 10:27 IST | 2026-12-27 10:17 IST | ok |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 10:17 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 19 | 19 | 2026-12-27 10:27 IST | 2026-12-27 10:27 IST | ok |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 10:27 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `dd602051` 2026-12-27 10:32 IST: Book 7: claim ch.20-21
 - `031ec519` 2026-12-27 10:27 IST: Book 7: draft ch.17 (The Sack), ch.18 (One Too Many), ch.19 (Neat Chalk); ch.10 dash fix; ledger stamps, claim released
 - `c599d536` 2026-12-27 10:23 IST: Book 7: claim ch.17-19
 - `4ccc28a3` 2026-12-27 10:17 IST: Book 7: draft ch.14 (Not Being Towed), ch.15 (The Water on the Stair), ch.16 (The Second Hand); ledger stamps, claim released
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8dad50e5` 2026-12-26 18:42 IST: Book 7: ch.6 and ch.7 brought over the floor with new sub-beats; hedge words fixed
 - `908e96d7` 2026-12-26 18:41 IST: Book 7: draft ch.5 (The Last Stone), ch.6 (Tag Nine), ch.7 (The Loaf)
 - `385373a8` 2026-12-26 18:39 IST: Book 7: claim ch.5-9
-- `94c56c33` 2026-12-26 18:36 IST: Book 7 ch.4: the Warden and the seal
