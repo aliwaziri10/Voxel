@@ -34,7 +34,7 @@ Linnea worked her own cuff off and laid it on one end of the board, a hand from 
 
 "The third, which ought not to be Loam. If I weigh only Loam, he will say there's a fault in Loam." She looked at the door. "I've made an arrangement."
 
-The door banged open on the arrangement. Wyn came through it backwards, towing his satchel, with the wind at his back and his coat buttoned one hole wrong. He shut the door with great care, looked about him for enemies, and drew out of the satchel a flat dark cuff as wide as the other two.
+The door banged open on the arrangement. Wyn came through it backward, towing his satchel, with the wind at his back and his coat buttoned one hole wrong. He shut the door with great care, looked about him for enemies, and drew out of the satchel a flat dark cuff as wide as the other two.
 
 "Slate," he said, in a whisper. "I got it."
 

@@ -82,7 +82,7 @@ She held the lamp up. A dull line of metal showed in the wall, thick as a man's 
 
 "Fourteen." She let the lamp fall. "Do your sum, girl. I know you're itching to."
 
-Linnea didn't take offence. She took out her pencil, and her book, and went down on one knee on the cold stone with the page against the other, and began to write in the tiny square hand I had watched since the first week. She muttered as she wrote. I caught words, landings, and spans, and weight at the head. Fitch leaned over her shoulder and breathed on the paper, and she said without looking up that if he breathed on it again she would cleave him.
+Linnea didn't take offense. She took out her pencil, and her book, and went down on one knee on the cold stone with the page against the other, and began to write in the tiny square hand I had watched since the first week. She muttered as she wrote. I caught words, landings, and spans, and weight at the head. Fitch leaned over her shoulder and breathed on the paper, and she said without looking up that if he breathed on it again she would cleave him.
 
 "Seven landings," she said at last. "Fourteen cores, one pair to a landing. A landing holds on one core if it's asked to hold little. A full Stair isn't little. A landing needs both."
 

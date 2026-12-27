@@ -32,7 +32,7 @@ I brought him eleven stones before he kept one. The twelfth was brown and veined
 
 He showed me. It was a belt of heavy canvas, as wide as my palm, with a pocket for each stone sewn flat to the strap, and a buckle from an old harness. I had never sewn anything in my life. My first pocket looked like a drunk had done it. He unpicked it without a word and handed the needle back. The second was better. I put the needle through my thumb on the third, and swore, mildly, and he said, "Good. Now you know where it goes," and handed me a rag. By the fourth I had stopped stabbing myself, and by the sixth the stitches had begun to march in a line, and he stood over me with his arms folded and didn't say that it was good. He only said, "Again," when it wasn't, and nothing at all when it was. I found I could tell the difference by the nothing.
 
-I noticed, while I sewed, that his hands weren't quite steady when he threaded the needle for me. It was a small tremor, like a leaf in a draught. He saw me see it, and the needle went through the eye on the first try, as if to prove a point, and he didn't look at me again for a while.
+I noticed, while I sewed, that his hands weren't quite steady when he threaded the needle for me. It was a small tremor, like a leaf in a draft. He saw me see it, and the needle went through the eye on the first try, as if to prove a point, and he didn't look at me again for a while.
 
 When the last stone was sewn in, he buckled the belt around my waist, over my shirt, and stepped back.
 

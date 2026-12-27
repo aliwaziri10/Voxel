@@ -32,7 +32,7 @@ I put it on. It's a strange thing to say, but I hadn't known I'd miss it. On the
 
 "Is it?" I said, and put my hand over the seventh pocket, and said no more about it.
 
-Linnea wouldn't be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterwards as extremely gentle, and put her down on the grass on the far side like a person setting down a full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
+Linnea wouldn't be lifted over the stile. She said so twice. Fitch lifted her over the stile with one arm under her knees, in a manner that he described afterward as extremely gentle, and put her down on the grass on the far side like a person setting down a full cup. She stood with both hands on her pole and glared at the horizon. After a moment she remarked, in a perfectly level voice, that she would be recording that.
 
 "Of course," said Fitch.
 

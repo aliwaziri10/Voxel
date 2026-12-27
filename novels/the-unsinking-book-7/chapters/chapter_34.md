@@ -38,7 +38,7 @@ And I could not go to her. If I came down off the stone it would follow me.
 
 "Which left?"
 
-"Your pole-arm left. Now."
+"Your cord-arm left. Now."
 
 I shoved. The stone swung a little and settled, and the grit that had been pouring past my ear dwindled to a thread.
 

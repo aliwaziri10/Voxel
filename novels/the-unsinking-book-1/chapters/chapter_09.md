@@ -50,7 +50,7 @@ But I had seen the unlit stretch from the weigh-house three nights before, and I
 
 "Post," I whispered. There was a rail post, rough and cold, a few strides out. I put my hand on it. "Post."
 
-The dark thinned as my eyes learned it. The Well lay out beyond the rail like a held breath, a little paler than the sky, and the warm draught came up out of it against my face. Twenty paces along, two shapes stood at the rail with a crate between them. It was a big crate, as long as a coffin and half as deep, roped at both ends, and they weren't carrying it. They were walking it. They tipped it onto the rail, balanced it on the edge, and began to let the rope out over the drop, hand over hand, with their heads bent close.
+The dark thinned as my eyes learned it. The Well lay out beyond the rail like a held breath, a little paler than the sky, and the warm draft came up out of it against my face. Twenty paces along, two shapes stood at the rail with a crate between them. It was a big crate, as long as a coffin and half as deep, roped at both ends, and they weren't carrying it. They were walking it. They tipped it onto the rail, balanced it on the edge, and began to let the rope out over the drop, hand over hand, with their heads bent close.
 
 One was tall. One was stooped. Both had cloth wound round their faces, and both wore hauler's gloves, thick and pale, with the fingers worn through. I couldn't have told you the color of their coats if I had been paid. I couldn't have said whether they were young or old.
 

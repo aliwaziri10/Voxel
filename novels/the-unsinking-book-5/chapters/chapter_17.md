@@ -116,7 +116,7 @@ We looked at one another for the length of a long breath.
 
 I hadn't expected that. "I'm sorry?"
 
-"Last night. In the lane, at the Reckoner's. I'd got my Gift out to test the cellar wall, and it went. It went like a wick in a draught." He hadn't moved. He had his hand on the whistle. "I've been walking the lane since the fourth watch testing it at every door. It comes back at about ten paces. It comes back at ten paces from here." He drew breath. "I'm to report any cold place. That's what the order says. Any place where a Gift fails."
+"Last night. In the lane, at the Reckoner's. I'd got my Gift out to test the cellar wall, and it went. It went like a wick in a draft." He hadn't moved. He had his hand on the whistle. "I've been walking the lane since the fourth watch testing it at every door. It comes back at about ten paces. It comes back at ten paces from here." He drew breath. "I'm to report any cold place. That's what the order says. Any place where a Gift fails."
 
 The whistle came up.
 

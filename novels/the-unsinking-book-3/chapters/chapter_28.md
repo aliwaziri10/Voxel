@@ -10,7 +10,7 @@ She had come up on my other side with her pole in one hand and her ledger under 
 
 "The Auditor's clerk would like a quarter of an hour," she said. "I want to write down who stands where."
 
-"A clerk who writes down who stands where is a great comfort afterward," said Ferrow. He let his hand fall, quite without offence, and took the lantern from between his Wardens. "Take the quarter hour, Miss Drummond. Take the half, if the page needs it. I shall go on and have a look at the head. My knees are old, and I find I like a long start." He turned his kind, tired face to the two men beside him. "Warden Dross. Warden Brindle. The Auditor has a clerk, and the clerk has a plan. They're the most useful people on any stair. You'll go where she puts you."
+"A clerk who writes down who stands where is a great comfort afterward," said Ferrow. He let his hand fall, quite without offense, and took the lantern from between his Wardens. "Take the quarter hour, Miss Drummond. Take the half, if the page needs it. I shall go on and have a look at the head. My knees are old, and I find I like a long start." He turned his kind, tired face to the two men beside him. "Warden Dross. Warden Brindle. The Auditor has a clerk, and the clerk has a plan. They're the most useful people on any stair. You'll go where she puts you."
 
 He went up the first flight at a steady tread, a grey man carrying a yellow light. He took the first step with a stride so long that his boot never touched it, and came down on the second. I put that down to his knees. The lantern went round the first turn and became a glow on the wall, and then the memory of a glow, and nobody spoke until it was gone.
 

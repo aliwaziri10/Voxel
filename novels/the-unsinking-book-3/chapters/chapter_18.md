@@ -32,7 +32,7 @@ The Ribs hung below the Shelf, not on it. From the window of the supper hall I h
 
 I lay down on my front on the white stone with my chin over the lip and the rope under my arms and through the first ring, and Fitch sat behind me with his boots against a post and held the other end as if it were a bun somebody had tried to take. In my hand was the notched stick Linnea had cut at the Winding House, an ash stick as long as my arm, notched every hand's breadth so that I could measure a Rib as well as knock on it. Under my chin was the Well.
 
-I'll say plainly that I don't like heights. The Well went down and down, grey into blue into nothing, and a long slow draught came up the face of the Shelf and moved the hair on my forehead. I reached down with the stick, and I knocked.
+I'll say plainly that I don't like heights. The Well went down and down, grey into blue into nothing, and a long slow draft came up the face of the Shelf and moved the hair on my forehead. I reached down with the stick, and I knocked.
 
 A sound Rib answers a knock like a bell with a cold in its head, low and long, and you feel it come up the stick into your elbow before you hear it, because the weight of the iron inside is talking to the weight of the stone outside. Weight is the one thing I've always been able to feel, and I didn't need Lightness for it. Weight doesn't lie.
 

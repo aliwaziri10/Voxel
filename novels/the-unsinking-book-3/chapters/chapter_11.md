@@ -28,7 +28,7 @@ I looked down the ramp. The cart was a long loaded hauler, two wheels, canvas si
 
 "He wears the cart badge."
 
-"Then he knows what I am." She took one breath and filled her chest with it, all of it, and I understood what it cost her, a twelve-year-old in a coat cut from a sack, to stand on a wall with the Rim's finest hanging on her words and shout at a stranger. She cupped her hands. She didn't shout like a child. She shouted like a hauler's girl, flat and hard, from the belly.
+"Then he knows what I am." She took one breath and filled her chest with it, all of it, and I understood what it cost her, a child in a coat cut from a sack, to stand on a wall with the Rim's finest hanging on her words and shout at a stranger. She cupped her hands. She didn't shout like a child. She shouted like a hauler's girl, flat and hard, from the belly.
 
 "CARTER! The Says is telling you! Get the mule off the shafts! Three breaths!"
 

@@ -48,7 +48,7 @@ It was true, and I was a little ashamed that it had taken a ledger to say it. A 
 
 The door banged against the wall, and a voice said, "I have a fourth."
 
-That was Wyn, who doesn't so much arrive as occur. He came in backwards with the satchel crushed against his chest in both arms and the face of a boy who has been to the court of his own conscience and been sentenced. His nose was pink. He looked at Fitch, and at the pancake, and at the eleven ruins on the shelf, and decided, I think, that a room so full of failure would be kind to him.
+That was Wyn, who doesn't so much arrive as occur. He came in backward with the satchel crushed against his chest in both arms and the face of a boy who has been to the court of his own conscience and been sentenced. His nose was pink. He looked at Fitch, and at the pancake, and at the eleven ruins on the shelf, and decided, I think, that a room so full of failure would be kind to him.
 
 "A fourth what?" said Fitch.
 

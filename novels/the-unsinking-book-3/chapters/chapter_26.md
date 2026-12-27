@@ -68,7 +68,7 @@ I breathed in. I let it out. It was like pulling a coat off a hook, and I did it
 
 "It is I who should say it." His voice wasn't steady. He took up the teapot and put it down again. "You have a remarkable thing, Master Thale. I didn't think so on the first night, when I only saw a thin boy in a coat. I didn't think of it as a thing a town might use." He looked at me. "A town doesn't need Gifts. A town needs Ribs. A boy who can put a hand over a man's Gift as one puts a hand over a candle might be useful to a town that has been robbed. There's a place in the wall that no Examiner has ever found. If you wished one day to be somewhere that nobody counted you, I could show it to you."
 
-It was the kindest offer I've ever been made, and I knew it for a trap in the moment it was said, as one knows the edge of a stair in the dark. I felt the longing go through me like a draught. I didn't say no for a long time.
+It was the kindest offer I've ever been made, and I knew it for a trap in the moment it was said, as one knows the edge of a stair in the dark. I felt the longing go through me like a draft. I didn't say no for a long time.
 
 "I'm the Auditor," I said at last. "I can't sign what isn't true."
 

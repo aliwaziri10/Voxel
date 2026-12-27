@@ -86,7 +86,7 @@ Nobody had ever seen a candidate rise in the Proving Court, and I don't think an
 
 It was then that I understood I was happy.
 
-I hadn't meant to be. It came up through me like the draught from the Well, warm and sudden and without any manners. I was fifteen, a boy with no Band and a lost sitting and a belt full of stones, and I was floating above the Proving Court like a leaf on a string, and the air under me was open and wide and had no weight in it at all. The whole Well lay out beyond the wall. The vines stirred in the wind. All my life I had looked at the Well as a drop, a thing to be kept away from and counted against. From up here it looked like a road, and a wide one, and I thought that nobody had ever told me the road went in this direction too.
+I hadn't meant to be. It came up through me like the draft from the Well, warm and sudden and without any manners. I was fifteen, a boy with no Band and a lost sitting and a belt full of stones, and I was floating above the Proving Court like a leaf on a string, and the air under me was open and wide and had no weight in it at all. The whole Well lay out beyond the wall. The vines stirred in the wind. All my life I had looked at the Well as a drop, a thing to be kept away from and counted against. From up here it looked like a road, and a wide one, and I thought that nobody had ever told me the road went in this direction too.
 
 I laughed. It came out of me as a short, startled bark, and then it went on.
 

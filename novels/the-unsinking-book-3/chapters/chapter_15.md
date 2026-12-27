@@ -38,7 +38,7 @@ The flame went down.
 
 I've never known time to pass so slowly or so fast.
 
-The candle burned. That was all it did, and it was the only thing in the world that moved. The Well breathed under the shelf of rock in long slow draughts, and the draughts shook the flame and it stood up again. A child began to cry and was hushed. The grave mud goat sat down. Dross's lips went on moving, and under my feet the small goat snored, one small helpless snore, and I could have wept at it.
+The candle burned. That was all it did, and it was the only thing in the world that moved. The Well breathed under the shelf of rock in long slow drafts, and the drafts shook the flame and it stood up again. A child began to cry and was hushed. The grave mud goat sat down. Dross's lips went on moving, and under my feet the small goat snored, one small helpless snore, and I could have wept at it.
 
 Linnea's face had gone the color of tallow.
 

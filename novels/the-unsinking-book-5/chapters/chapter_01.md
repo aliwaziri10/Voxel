@@ -102,7 +102,7 @@ She turned the Band on her wrist with two fingers, once, as if testing a lock. I
 
 The cold stirred.
 
-I hadn't called it. It had lain quiet in me all winter, shut, as I'd learned to shut it. But it knew that tone, as a dog knows the sound of its own gate, and it came up under my breastbone like a draught shoving at a shut door. I felt it go out along my arms. In the corner of my eye the wall shivered.
+I hadn't called it. It had lain quiet in me all winter, shut, as I'd learned to shut it. But it knew that tone, as a dog knows the sound of its own gate, and it came up under my breastbone like a draft shoving at a shut door. I felt it go out along my arms. In the corner of my eye the wall shivered.
 
 "Thale," said Brindle sharply. His palms had gone white on the cobbles. "Thale, I am holding this."
 

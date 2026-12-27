@@ -50,7 +50,7 @@ Lucan found me in the passage before noon. He had dough in his hair and the gree
 
 "Then what do you suggest?"
 
-"She said they can smell our soup. She said it's the only thing the whole line talks about." He swallowed. "When I was small, I'd have done nearly anything for a person who gave me something and didn't afterwards mention it. It didn't happen often. I remember each one."
+"She said they can smell our soup. She said it's the only thing the whole line talks about." He swallowed. "When I was small, I'd have done nearly anything for a person who gave me something and didn't afterward mention it. It didn't happen often. I remember each one."
 
 "You want to bribe forty children with soup."
 

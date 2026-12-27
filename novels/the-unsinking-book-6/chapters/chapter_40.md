@@ -144,7 +144,7 @@ She looked at me while the Warden's boots splashed. I saw that she was terribly 
 
 "Do it before I add it up," said Linnea.
 
-There wasn't any line. Fitch had left it tied to the irons under Anselm, and there it would stay. We had hands. Sorrel kept my collar. Linnea took my belt, Lucan took Linnea, and Fitch wrapped his great arms round Lucan from behind and locked his burnt fingers across Lucan's chest. Four of them, and the drop, as the old man had said. I could not feel any of them with my skin below the elbow. I knew exactly where each one was.
+There wasn't any line. Fitch had left it tied to the irons under Anselm, and there it would stay. We had hands. Sorrel kept my collar. Linnea took my belt, Lucan took Linnea, and Fitch wrapped his great arms round Lucan from behind and locked his burned fingers across Lucan's chest. Four of them, and the drop, as the old man had said. I could not feel any of them with my skin below the elbow. I knew exactly where each one was.
 
 I thought of holding on to them as hard as I could, and I knew at once that it would never do. I couldn't grip four people. Nobody could. I had to take their weight off and give it to the wind and let the wind have them, all of them, and trust that they would hold on to me.
 

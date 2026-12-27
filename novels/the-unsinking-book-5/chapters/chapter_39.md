@@ -88,7 +88,7 @@ Hesper took it up without being asked. She carried it along the back of the ledg
 
 The flame wasn't leaning with the shaft. The updraft pulled it up and to the right, all along the lip, as it had pulled everything. But at the very back, where the rock leaned in over the ledge like a shoulder, the flame bent the other way. It bent into the wall. It bent toward a darkness that was a person wide and a person and a half high, with its edges hidden by a fall of old stone, and out of it came a faint dry breath that smelled of nothing at all, not of the Well, not of the Fifth.
 
-"It's a draught," said Hesper. "A runner knows a draught. That's a passage."
+"It's a draft," said Hesper. "A runner knows a draft. That's a passage."
 
 "It wasn't there last night," said Lucan.
 

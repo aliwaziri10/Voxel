@@ -6,7 +6,7 @@ It was the ninth day of spring, and by any fair reckoning it was a bad trade for
 
 "My mother thinks it's a school exercise," Linnea said, turning the key in the lock. "It is. I'm the school."
 
-The weigh-house was a long low shed of black stone with a pair of wide doors at each end, so that a loaded cart could roll straight through. In the middle of the floor sat the scale itself: a platform of oak planks the size of a bed, hung on iron levers, with a long beam running up the wall and a brass weight that slid along the beam like a bead on a string. At the east end the doors stood open to the yard. At the west end they were open too, because a weigh-house keeper who locks both ends has to carry his own lamp oil. Beyond them lay a strip of paving, a waist-high rail, and then the Well, going down into the dusk. A warm draught came up out of it and through the shed and out the other side, the way it does all along the Rim, steady as breathing.
+The weigh-house was a long low shed of black stone with a pair of wide doors at each end, so that a loaded cart could roll straight through. In the middle of the floor sat the scale itself: a platform of oak planks the size of a bed, hung on iron levers, with a long beam running up the wall and a brass weight that slid along the beam like a bead on a string. At the east end the doors stood open to the yard. At the west end they were open too, because a weigh-house keeper who locks both ends has to carry his own lamp oil. Beyond them lay a strip of paving, a waist-high rail, and then the Well, going down into the dusk. A warm draft came up out of it and through the shed and out the other side, the way it does all along the Rim, steady as breathing.
 
 "That door is open," I said.
 
@@ -58,7 +58,7 @@ I'm not afraid of spiders. I'm not afraid of much, which is a strange thing to s
 
 "Entry five," she said. "Spider: no effect."
 
-Then the draught came up out of the dusk, thick with the smell of wet stone, and tickled the inside of my nose.
+Then the draft came up out of the dusk, thick with the smell of wet stone, and tickled the inside of my nose.
 
 I should say that I hadn't been trying to do anything. I had given up. I was standing with my arms hanging, thinking about supper, and the smell of the Well went up my nose like a feather, and I sneezed.
 
@@ -68,7 +68,7 @@ It didn't drop. The planks stayed exactly where they were. It was me that went. 
 
 At my hips the eight river stones hung as heavy as ever, because they hadn't leaked a grain, and for the first time I understood what Anselm's belt was for. I was a boy-shaped bag with an anchor sewn to him. The anchor kept me down. It didn't keep me still.
 
-And the draught was leaning toward the west door.
+And the draft was leaning toward the west door.
 
 "Em," said Fitch, in a small voice. "The bead."
 
@@ -78,13 +78,13 @@ And the draught was leaning toward the west door.
 
 "I know, Fitch."
 
-The draught took me. It wasn't a gale. It didn't have to be. A boy who weighs only his belt is a leaf with a pocketful of stones, and a leaf goes where the air goes, only slower. I felt myself slide. My boots skated along the oak. The belt scraped and clinked. The brass bead on the beam above me had dropped to the very bottom of its track, and in the corner of my eye I saw Linnea lunge for her ledger.
+The draft took me. It wasn't a gale. It didn't have to be. A boy who weighs only his belt is a leaf with a pocketful of stones, and a leaf goes where the air goes, only slower. I felt myself slide. My boots skated along the oak. The belt scraped and clinked. The brass bead on the beam above me had dropped to the very bottom of its track, and in the corner of my eye I saw Linnea lunge for her ledger.
 
 "Fixed," I said, out loud, to nobody. "Fixed. Fixed."
 
 The nearest fixed thing was the post of the west door, a square oak upright as thick as my waist, six strides away and getting closer. I hadn't looked for it before. I hadn't needed to. But my eyes had gone straight to it, as they had gone to the iron post behind the shed, and my arms went out before I told them to.
 
-I got both hands on it. The wood was cold and rough, and the draught dragged my legs out sideways, boots skating on the oak, and for a long breath I hung off the side of that post with the whole dark drop of the Well forty paces away and eight stones pulling at my waist. I didn't say please. I said, "Post," very clearly, three times, and held on.
+I got both hands on it. The wood was cold and rough, and the draft dragged my legs out sideways, boots skating on the oak, and for a long breath I hung off the side of that post with the whole dark drop of the Well forty paces away and eight stones pulling at my waist. I didn't say please. I said, "Post," very clearly, three times, and held on.
 
 Fitch hit me like a wall.
 
@@ -110,7 +110,7 @@ And Linnea, who had every right in the world to be frightened, wasn't. She stood
 
 "I'm always serious. Count for me."
 
-I counted. It was the longest ten breaths of my life. The draught pushed and Fitch pulled and the post creaked, and I could feel the old weight begin to come back the way blood comes back into a numb foot, from the toes upward, with a great deal of complaint. First my boots pressed into the planks. Then my knees. Then the rest of me, all at once, in a heap with Fitch on top of it.
+I counted. It was the longest ten breaths of my life. The draft pushed and Fitch pulled and the post creaked, and I could feel the old weight begin to come back the way blood comes back into a numb foot, from the toes upward, with a great deal of complaint. First my boots pressed into the planks. Then my knees. Then the rest of me, all at once, in a heap with Fitch on top of it.
 
 The bead slid back up the beam to its old notch and stopped.
 
@@ -118,11 +118,11 @@ Nobody moved for a while. The warm wind went on blowing through the shed. In the
 
 "Well," said Linnea. She shut the ledger. Her pencil, I noticed, had left a long smear across the page. "That's entry six."
 
-"I want it noted," I said, from underneath Fitch, "that it was the draught."
+"I want it noted," I said, from underneath Fitch, "that it was the draft."
 
 "It was a sneeze."
 
-"It was a sneeze in a draught."
+"It was a sneeze in a draft."
 
 "It was a sneeze," said Linnea, "and it's going in the book, and you're never to be allowed a handkerchief again."
 
@@ -176,4 +176,4 @@ They came to the door. They looked. It was the first time I had ever seen Fitch 
 
 The rope came up empty. The two men coiled it, and one of them looked back along the rail, toward the gate and the weigh-house and the three small shapes in the doorway, and I felt his eyes go over us as if they were checking whether we were a post.
 
-Then they were gone, and there was only the rail, and the draught, and the dark.
+Then they were gone, and there was only the rail, and the draft, and the dark.

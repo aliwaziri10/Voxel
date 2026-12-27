@@ -36,7 +36,7 @@ She had come up on her elbows. She'd turned her face into the wind with her eyes
 
 "I can feel it at the bottom. It's getting ready. When it turns it'll come up harder than this. A lot harder. And it won't stay."
 
-I looked at the far ledge. I looked at the line of lamps that weren't there any more. And I thought of a thing Sorrel had said in a drain, and a thing that Hesper had said on a wall, and the thing that Isaura had written three times in three places so that no one could say she'd been standing in a draught.
+I looked at the far ledge. I looked at the line of lamps that weren't there any more. And I thought of a thing Sorrel had said in a drain, and a thing that Hesper had said on a wall, and the thing that Isaura had written three times in three places so that no one could say she'd been standing in a draft.
 
 "It doesn't change its mind," I said.
 

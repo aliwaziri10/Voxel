@@ -60,7 +60,7 @@ He said it in the mildest voice, and Ferrow looked at him, and for the space of 
 
 They all looked at me, even the goose.
 
-It should have been easy. I opened my mouth and found that it wasn't, because I had understood where the Weather Hand was going. A person who was named would go down. She would go down past Loam town and Clay town to the Third Terrace, where the Pressure of the Well would sit on a child who had no Gift to meet it with. She was twelve. In a house with a number on the door she would be miserable, and alive.
+It should have been easy. I opened my mouth and found that it wasn't, because I had understood where the Weather Hand was going. A person who was named would go down. She would go down past Loam town and Clay town to the Third Terrace, where the Pressure of the Well would sit on a child who had no Gift to meet it with. In a house with a number on the door she would be miserable, and alive.
 
 "What happens to her if I don't?" I said, low.
 

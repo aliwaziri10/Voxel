@@ -60,7 +60,7 @@ It was not in the speech. It was what a pedlar says at a door.
 
 "Then what on earth are you doing down here?"
 
-I got down on my knees. I did it so that my face should be level with hers, and near, in case it was only that the light was bad. I turned it a little to one side and then the other. I have been told that I have her forehead. Cindra says that I have her way of sticking out the lower lip. I stuck it out, heaven help me. She observed these manoeuvres with mild attention.
+I got down on my knees. I did it so that my face should be level with hers, and near, in case it was only that the light was bad. I turned it a little to one side and then the other. I have been told that I have her forehead. Cindra says that I have her way of sticking out the lower lip. I stuck it out, heaven help me. She observed these maneuvers with mild attention.
 
 "Are you unwell?" said my mother.
 

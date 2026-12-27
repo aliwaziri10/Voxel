@@ -96,7 +96,7 @@ He was a long while about it. "I looked at it."
 
 "I'll write looked."
 
-We stopped where we were. It was no use going on in the dark with one cracked lamp and a lame Warden, and Fitch wanted to cook an onion. He built his little fire against the wall. The others sat round it with their backs to the draught. The young Warden sat a little apart with his foot up on a stone. When Fitch held out half an onion to him he looked at it for a long moment before he understood that it was his.
+We stopped where we were. It was no use going on in the dark with one cracked lamp and a lame Warden, and Fitch wanted to cook an onion. He built his little fire against the wall. The others sat round it with their backs to the draft. The young Warden sat a little apart with his foot up on a stone. When Fitch held out half an onion to him he looked at it for a long moment before he understood that it was his.
 
 "I've got oil," he said abruptly. He unbuttoned his coat and brought out a flat tin flask. "It's mine. It was for my boots. You can have it for the lamp."
 
@@ -138,7 +138,7 @@ One goes down.
 
 I had a few breaths. I could call them to look. Linnea would read it in a moment, and she would turn the lamp on the bottom of the drawing, as I had, and then she would turn it on me. I set the lid down. I put my back against the wall with my shoulders spread over the lower picture, held the lamp out in front of me where its light went forward, and lifted the blanket in my other hand so that it hung between.
 
-It was very easy. That is what I noticed, more than the drawing and more than the draught at my neck. I didn't have to think where to stand. I did it as neatly as if I had been practicing all winter.
+It was very easy. That is what I noticed, more than the drawing and more than the draft at my neck. I didn't have to think where to stand. I did it as neatly as if I had been practicing all winter.
 
 "What are you doing down there with your arms out?" said Fitch.
 

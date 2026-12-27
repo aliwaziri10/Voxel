@@ -2,7 +2,7 @@
 
 "Miss Drummond," said the Speaker. "Wake up. I have your book."
 
-I was the first to see it, having the best view in the house. I was still on the roof, though no longer hard against it. The Float was wearing thin, and I hung an arm's length up, at the end of Sorrel's line, turning very slowly with the draught. I had been watching the dark and thinking about one thing. I had not been watching the Speaker at all.
+I was the first to see it, having the best view in the house. I was still on the roof, though no longer hard against it. The Float was wearing thin, and I hung an arm's length up, at the end of Sorrel's line, turning very slowly with the draft. I had been watching the dark and thinking about one thing. I had not been watching the Speaker at all.
 
 She was at the end of her bench, the end nearest to nothing. Just past it the founders had cut a drain in the floor, square, as wide as a door, to take the overflow from the trough. There had been no overflow for a very long time. There was only the hole. Fitch had dropped a pebble down it on arriving, because he is Fitch, and we had all waited politely, and then stopped waiting.
 

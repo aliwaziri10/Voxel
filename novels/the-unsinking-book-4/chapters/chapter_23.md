@@ -32,7 +32,7 @@ I gave three pulls, and a stop, and one. I waited. Very faint, from a long way d
 
 I untied it.
 
-We crawled. I don't know how long. The candle went out somewhere past the four hundreds, and there was no relighting it, and after that there was only her voice counting and the drag of her boots. My knees gave up and then my elbows. The pipe climbed, gently at first and afterwards not gently, and we slid back a little for every yard we gained, on a skin of wet rust. Once I put my face down on the iron and couldn't lift it. I thought of Anselm saying that the valve might be opened, and I listened for water so hard that I made it, a roar in my own ears, and lay with my heart banging and my mouth full of the taste of it.
+We crawled. I don't know how long. The candle went out somewhere past the four hundreds, and there was no relighting it, and after that there was only her voice counting and the drag of her boots. My knees gave up and then my elbows. The pipe climbed, gently at first and afterward not gently, and we slid back a little for every yard we gained, on a skin of wet rust. Once I put my face down on the iron and couldn't lift it. I thought of Anselm saying that the valve might be opened, and I listened for water so hard that I made it, a roar in my own ears, and lay with my heart banging and my mouth full of the taste of it.
 
 At seven hundred and fifty Sorrel's boots stopped. The hill had shifted here once and taken the pipe with it, and two lengths had slipped, so that one stood a hand down inside the other and left a mouth no bigger than a loaf of bread for a body to go through. Sorrel went through it sideways, saying several hauler's words. I got one arm and my head in and stuck.
 

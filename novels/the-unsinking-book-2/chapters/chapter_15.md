@@ -36,7 +36,7 @@ When we had done, nobody spoke. The lamp ticked. I waited for him to be angry, b
 
 "Who saw?"
 
-"Four who know what they saw. Lucan, Fitch, myself, and the boy, who thinks he closed his eyes at the good part. On the stair, three second-years in good coats. They left when he went over the edge. They saw a first-year on a wet beam, and a rope afterwards, and nothing between."
+"Four who know what they saw. Lucan, Fitch, myself, and the boy, who thinks he closed his eyes at the good part. On the stair, three second-years in good coats. They left when he went over the edge. They saw a first-year on a wet beam, and a rope afterward, and nothing between."
 
 "What will they say?"
 

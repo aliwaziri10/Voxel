@@ -8,7 +8,7 @@
 
 I didn't give her the poker. I put my eye to the crack. Ferrow was a long way down the goat path, a small upright figure in a new grey coat, coming up without any hurry, and stopping now and then to look at the view. Behind him came two Wardens with a chair slung between poles. It was an empty chair. I looked at it for a long while before I understood whom it was for.
 
-I counted what we had. A woman with a broken leg who weighed as much as two of me. A girl of thirteen in wet clothes. A boy with one boot. We couldn't carry her down, for there was only the one path and he was on it. We couldn't take her through the pipe. If we stayed, she would be put in the chair and borne away to the Office, comfortably, and in a day or two a polite card would go to the groundskeeper of the Winding House to say that she was asking for him.
+I counted what we had. A woman with a broken leg who weighed as much as two of me. A child in wet clothes. A boy with one boot. We couldn't carry her down, for there was only the one path and he was on it. We couldn't take her through the pipe. If we stayed, she would be put in the chair and borne away to the Office, comfortably, and in a day or two a polite card would go to the groundskeeper of the Winding House to say that she was asking for him.
 
 "The stile," said Sorrel.
 

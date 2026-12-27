@@ -80,7 +80,7 @@ I hadn't planned to speak. I'm not sure that I decided to. It was the wall, I th
 
 Tull's eyes came round.
 
-"The wind. It goes up the shaft. It doesn't go in and out, it goes up, and it never changes its mind. My mother wrote it three times in a cord, in three places, so that no one could say she'd been standing in a draught. Linnea read it last night." I stopped. "She asked you eleven years ago. You told her you didn't know. You did."
+"The wind. It goes up the shaft. It doesn't go in and out, it goes up, and it never changes its mind. My mother wrote it three times in a cord, in three places, so that no one could say she'd been standing in a draft. Linnea read it last night." I stopped. "She asked you eleven years ago. You told her you didn't know. You did."
 
 Nobody said a word.
 

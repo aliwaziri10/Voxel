@@ -14,7 +14,7 @@ Lucan was already there. I couldn't see him. I heard the little screw creak, and
 
 We went out of the study on the side of the floor that didn't creak and pulled the door to behind us. It wouldn't latch. Of course it wouldn't latch; its tongue hung out of the lock like the tongue of a tired dog. At the end of the passage a lamp was coming up the front stair, and its light swung on the ceiling ahead of the man who carried it. The back stair was at the other end. Between us and it stood Fitch.
 
-He had come up to fetch us. He had taken a long black cloak from a peg, for reasons that he afterwards couldn't explain, and put it on, and a tall hat, and when he saw the light coming he did the only thing that he could think of. He stood against the wall with both arms held out, very straight, and became a coat stand.
+He had come up to fetch us. He had taken a long black cloak from a peg, for reasons that he afterward couldn't explain, and put it on, and a tall hat, and when he saw the light coming he did the only thing that he could think of. He stood against the wall with both arms held out, very straight, and became a coat stand.
 
 I've never seen anything so bad. He was the widest coat stand in the world. He had flour from the night before still in one eyebrow, and he was breathing, and on his left arm, to complete the effect, he had hung his own wet socks.
 

@@ -22,7 +22,7 @@ The door would have passed a cat. It passed a quartern loaf, with Fitch posting.
 
 "So you did," said Tobin agreeably. Tap. "You taught us all sorts, and then you were dismissed."
 
-We got organised, because there was nothing else to be. Sorrel crouched by the hole, just to one side, with her eyes shut, and said *now* a breath before each piece let go. Lucan and the Sergeant carried. Fitch posted. Linnea stood by the door and called the weight of each one against the last, *heavier*, *lighter*, *that's two of those*, and I drifted at the end of my rope taking the top off the big ones, which I did badly, with no fingers. Anselm lay where he was. The Keeper lay where she was, and threw small pieces at nobody's direction, sideways, with tremendous spite.
+We got organized, because there was nothing else to be. Sorrel crouched by the hole, just to one side, with her eyes shut, and said *now* a breath before each piece let go. Lucan and the Sergeant carried. Fitch posted. Linnea stood by the door and called the weight of each one against the last, *heavier*, *lighter*, *that's two of those*, and I drifted at the end of my rope taking the top off the big ones, which I did badly, with no fingers. Anselm lay where he was. The Keeper lay where she was, and threw small pieces at nobody's direction, sideways, with tremendous spite.
 
 Between the second dozen and the third, Lucan's knee gave. He went down with a lump of roof in his arms, and it rolled, and the floor noted it. He tried to get up and couldn't, and tried again, with his face perfectly white and his mouth shut.
 

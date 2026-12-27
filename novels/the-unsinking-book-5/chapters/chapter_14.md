@@ -78,7 +78,7 @@ Linnea came out behind us with her pencil. She looked at the sky as though it ow
 
 "None of them. Do all three anyway."
 
-Fitch was in the doorway in an apron to his boots and a pair of grey sleeves, practising a face. Tarn had said that a master potter was a man who had been let down by clay all his life, and Fitch, who had never been let down by anything but a late bun, was working hard at it. He had his lower lip out. He looked like a man who had found a hair in the soup of the entire Terrace.
+Fitch was in the doorway in an apron to his boots and a pair of grey sleeves, practicing a face. Tarn had said that a master potter was a man who had been let down by clay all his life, and Fitch, who had never been let down by anything but a late bun, was working hard at it. He had his lower lip out. He looked like a man who had found a hair in the soup of the entire Terrace.
 
 "How's that?" he said.
 

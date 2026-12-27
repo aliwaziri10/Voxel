@@ -114,7 +114,7 @@ The pointer slid down the dial by the width of a finger. It stopped there and tr
 
 "Is that all?" said the Slate elder.
 
-The weigher put his nose to the dial. "A finger, sir," he said. "On a dial that wide, I'd call it a draught."
+The weigher put his nose to the dial. "A finger, sir," he said. "On a dial that wide, I'd call it a draft."
 
 A man at the back made a noise that was nearly a laugh, and turned it into a cough.
 

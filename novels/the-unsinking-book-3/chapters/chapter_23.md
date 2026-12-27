@@ -18,7 +18,7 @@ I don't know how better to say it. The rock had been taken out in rows. Each sco
 
 "Don't write that," said Haskell.
 
-She had come up behind us without a sound, the bone stick held across her shawl. She looked at Linnea's page and then at Linnea, and her face didn't change, yet I thought a draught went through it, as through a house.
+She had come up behind us without a sound, the bone stick held across her shawl. She looked at Linnea's page and then at Linnea, and her face didn't change, yet I thought a draft went through it, as through a house.
 
 "I've written it," said Linnea, quite gently. "I'm sorry. I find that I can't write the other thing."
 
@@ -64,7 +64,7 @@ Outside, Sorrel spoke sharply.
 
 I didn't know how to do either. I stood with my hands on the rock and the hum in my teeth, and out in the open air the Well's breath came down over the Shelf with its long cold sigh, and I felt it come. I felt it as a thing, and not as a wind. It rolled in at the mouth of the alcove and over the scoops, and the wall answered it.
 
-That's the only way I can say it. The hum answered. The note under my feet rose to meet the breath, a half step and then a whole step, and held there with the wind on it like a voice answering a voice in a long hall. And then the breath went out again, and the hum went down with it, a little slower, and I stood in the stillness afterwards with the cold going out of my hands, and my own heart so loud I thought they must hear it.
+That's the only way I can say it. The hum answered. The note under my feet rose to meet the breath, a half step and then a whole step, and held there with the wind on it like a voice answering a voice in a long hall. And then the breath went out again, and the hum went down with it, a little slower, and I stood in the stillness afterward with the cold going out of my hands, and my own heart so loud I thought they must hear it.
 
 I wanted, more than anything I've wanted since I was a child, to put my ear against the stone.
 

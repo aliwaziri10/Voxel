@@ -132,7 +132,7 @@ It happened in the middle of the air, where there is nothing to hold, which I su
 
 The lurch came first, the old sick lurch, and the wind went out of my stomach. My wrist, which had been arranging itself to hook the rung, found only air. I had stopped. That was the horror of it. I had been falling, and I had stopped, and the rung went by a hand's breadth from my fingers, going nowhere, because I was the one who was no longer going down.
 
-Then the draught took me. It came up out of the Well warm and steady, as it comes all along the Rim, and a boy who weighs only his belt is a leaf with a pocketful of stones. It leaned on me. I drifted out from the wall, slowly, with my arms flung wide and my coat ballooning, out from the stair and the rungs and the cliff, out over the bright drop, and the only thing in the world that still tied me to Highmarch was a rope no thicker than my thumb.
+Then the draft took me. It came up out of the Well warm and steady, as it comes all along the Rim, and a boy who weighs only his belt is a leaf with a pocketful of stones. It leaned on me. I drifted out from the wall, slowly, with my arms flung wide and my coat ballooning, out from the stair and the rungs and the cliff, out over the bright drop, and the only thing in the world that still tied me to Highmarch was a rope no thicker than my thumb.
 
 I heard Linnea shout my name, once, high and thin. I heard Fitch say "Em" in a small flat voice, as if he were saying it into a pillow. Below me the sacks were a white square in the blue, and below that was no square at all.
 
@@ -152,7 +152,7 @@ I had seen him dry, and gruff, and amused, and once or twice nearly kind. I had 
 
 Linnea had come up the stair at a run, her ledger forgotten on the rail. She didn't write. She stood with the pencil in her fist, and then the pencil snapped. Fitch came up behind her, white to the lips, and for once in his life he had no joke, not even a bad one.
 
-"The belt held," said Linnea. Her voice shook, and she made it stop. "You weighed the belt. The belt didn't rise. The air took you. In the weigh-house the draught moved you six strides. Today it moved you out over the Well."
+"The belt held," said Linnea. Her voice shook, and she made it stop. "You weighed the belt. The belt didn't rise. The air took you. In the weigh-house the draft moved you six strides. Today it moved you out over the Well."
 
 "I know."
 

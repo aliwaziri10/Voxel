@@ -128,7 +128,7 @@ Vask's palms were laid on the iron, and the iron lay quietly under them, and not
 
 My feet came up off the landing.
 
-It cost me at once. It wasn't the old cost, the finger's breadth of float that the ache had given me. It was a thin, cold, silvery pull through the soles of my boots and up my legs, a weight going out of my bones a hand at a time, and I felt it as a man feels a coin leave his pocket that he can't afford. I had spent something. I didn't yet know what it would be called. I only knew it was spent, and that I was holding the ring by an act of will, two hands wide and no wider, as steady as a candle in a draught.
+It cost me at once. It wasn't the old cost, the finger's breadth of float that the ache had given me. It was a thin, cold, silvery pull through the soles of my boots and up my legs, a weight going out of my bones a hand at a time, and I felt it as a man feels a coin leave his pocket that he can't afford. I had spent something. I didn't yet know what it would be called. I only knew it was spent, and that I was holding the ring by an act of will, two hands wide and no wider, as steady as a candle in a draft.
 
 "Em," said Sorrel, from the flight. She had come up the last of the steps on her hands and knees, and she was kneeling in the dust beside my head, with a fist in my belt and her face as white as a plate. "That's thirty. That's the second breath. Hold the rail."
 

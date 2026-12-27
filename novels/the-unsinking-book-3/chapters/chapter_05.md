@@ -34,7 +34,7 @@ Cindra tied off the last strip and put her water flask to his mouth. When he had
 
 For a while there was only the noise of the hoist wheel, going round with an empty cage. Cindra stood with the flask in her hand and her mouth shut tight. My father had been a hauler, and he had gone over from a cage. She didn't look at me, and I didn't look at her, and we were both extremely careful about it.
 
-"I'm the Auditor of the Winding House," I said. It still sounded like a boy in his uncle's coat. "Did you see the step afterwards? Could it be looked at?"
+"I'm the Auditor of the Winding House," I said. It still sounded like a boy in his uncle's coat. "Did you see the step afterward? Could it be looked at?"
 
 The hauler studied me. I watched him take in my age, my belt and the lack of anything on my wrist.
 

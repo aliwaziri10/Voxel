@@ -20,7 +20,7 @@ The Auditor's table had been Lowell's idea. It was a very small table with a ver
 
 My work was simple. When the glass ran out, the Witness said who had held. Lowell wrote it. Then I read what he had written, and if it matched what had happened, I put my name under it. Without my name it didn't count.
 
-I had found that out at breakfast. I hadn't enjoyed my breakfast afterwards.
+I had found that out at breakfast. I hadn't enjoyed my breakfast afterward.
 
 A year before, I had stood at that Stone for the third time while the whole gallery waited to see me fail, and I had obliged them. Now there was a Thale at the bottom of the page again, and this time it could unmake ten people with a blot. I had practiced my signature on the back of a bean sack until Cindra took the pen away.
 

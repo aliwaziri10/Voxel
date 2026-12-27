@@ -22,7 +22,7 @@ He stood a little apart in his clean grey coat, with his gloves on again and the
 
 The Shale Stair began where Clay town ended. There was no gate. The last curved wall simply stopped, and a flight of grey steps went over the edge of the ledge and down the face of the Well, cut into the living rock, wide enough for two porters to pass if neither was proud. On the outer side ran a stone parapet, waist high, its top worn smooth by generations of shoulders. On the inner side an iron rail was pinned into the wall. Eight flights, with a landing between each pair, so that there were seven landings in all, each a ledge about the size of a kitchen. Below the last of them, far down, the Terrace called Shale lay along the wall like a shelf in a larder.
 
-And below that, nothing. The Well breathed, as it always does, in long slow draughts that I felt in my coat and not on my face. The sky above us was the color of old pewter. Birds don't cross it.
+And below that, nothing. The Well breathed, as it always does, in long slow drafts that I felt in my coat and not on my face. The sky above us was the color of old pewter. Birds don't cross it.
 
 Dross went first, because he insisted. He's Ferrow's Warden of the Fourth Terrace, Slate, tall and thin as a ruler, and he counted aloud from the first step. "One. Two. Three." It was the voice of a clerk reading a ledger to a deaf man. At every landing he began again at one, which he said was proper.
 

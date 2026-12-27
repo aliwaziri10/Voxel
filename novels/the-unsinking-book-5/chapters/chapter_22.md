@@ -24,7 +24,7 @@ It came up out of the street ten paces away, between a stall of boots and a stal
 
 "I haven't done anything!" He had both his hands out in front of him, flat and white, and I saw that he was shaking so hard that his Band rattled. "I didn't mean to. I said it. I only said it. I thought it. They're all looking. I'm to take you to the head of the Ramp, I'm to take you to the *head*, I'm not to let anybody..."
 
-The third wall came down the side street like a door slammed in a draught.
+The third wall came down the side street like a door slammed in a draft.
 
 That was when I understood what we were standing in. It was a square, thirty paces across, and every way out of it had shut. The first wall was behind us, the second before us, the third across the side lane where the ducks had been going, and the fourth, which rose with a long grating shudder from the paving on my left, was the one that started to move.
 
@@ -64,7 +64,7 @@ I thought of the Gallery. I thought of the Dark Mile, and Lucan's fist in my bel
 
 She was beside me before I'd finished the sentence. She had her hand on my arm, and Sorrel was on the other side with the second cord out of my shirt and an end of it wound twice round her fist. Between them they had my elbows. I felt them take my weight. I felt the whole of the weight that I wasn't going to have, and a long way down, under everything I'd ever learned, I let go.
 
-I'll tell you how it feels, in the open. In the Mile it had been a whisper. Here, on a Slate street under a wide white sky, the cold went out of me like a door thrown open in winter. It went out to every wall. I felt it close round the boy first, quite gently, and I felt his Gift go out like a candle in a draught, and the grinding stopped.
+I'll tell you how it feels, in the open. In the Mile it had been a whisper. Here, on a Slate street under a wide white sky, the cold went out of me like a door thrown open in winter. It went out to every wall. I felt it close round the boy first, quite gently, and I felt his Gift go out like a candle in a draft, and the grinding stopped.
 
 It stopped mid-stone. The fourth wall hung there with a stall of pots crushed against its foot and a single cabbage rolling slowly from beneath it, and the whole of the Long Market went silent.
 

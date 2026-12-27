@@ -28,7 +28,7 @@ The path flattened near the top. The lightning came again, and there they were.
 
 The Crown is a ring of pillars on the highest ridge above Highmarch, and half of them have fallen. The rest stand taller than a cage, grey and thick and worn smooth. Nobody knows who built it. From the town it's a row of broken teeth that people point at. Up close, in that light, it looked like a ring of very tall people with their backs turned.
 
-They were all leaning. From the town you can't see the lean. Old stone leans toward the drop, any hauler knows that, because a heavy thing goes where the ground lets it go. These leaned back, away from the Well, toward the ridge and the dark, every one the same way, like a row of people turning from a draught. Then the white went out and left their shape printed on my eyes, still leaning.
+They were all leaning. From the town you can't see the lean. Old stone leans toward the drop, any hauler knows that, because a heavy thing goes where the ground lets it go. These leaned back, away from the Well, toward the ridge and the dark, every one the same way, like a row of people turning from a draft. Then the white went out and left their shape printed on my eyes, still leaning.
 
 I didn't know what that meant. I added it to the list of things I didn't know. The list was long, and my mother was at the top of it.
 

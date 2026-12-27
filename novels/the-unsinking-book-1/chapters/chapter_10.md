@@ -8,7 +8,7 @@ The clerk who came for me in the yard didn't speak first. He took hold of my col
 
 "Fitch might."
 
-Behind me Fitch had stopped chewing. He stood with a bun halfway to his mouth and the face of a large dog who has just been told the walk is cancelled. Linnea put a hand flat on his arm. She didn't look at the clerk. She looked at me, and said, so quietly that only I could hear it, "Count your answers before you give them."
+Behind me Fitch had stopped chewing. He stood with a bun halfway to his mouth and the face of a large dog who has just been told the walk is canceled. Linnea put a hand flat on his arm. She didn't look at the clerk. She looked at me, and said, so quietly that only I could hear it, "Count your answers before you give them."
 
 It was the fifteenth day of spring. I had been auditing for twelve days. In that time I had dropped a sack, been laughed at, sewn a belt, been weighed like a prize sheep and watched two crimes go over the edge, and as I followed the clerk's grey back toward the tower door I had the feeling that the bill had come.
 

@@ -28,7 +28,7 @@ Anselm waited until the last of us was settled. He had put his hat on the ground
 
 "What was it for?" said Fitch.
 
-"I was forty. I didn't ask." His mouth moved. "I thought it was an honor. It was a long cold night and a free supper afterwards."
+"I was forty. I didn't ask." His mouth moved. "I thought it was an honor. It was a long cold night and a free supper afterward."
 
 I watched Linnea's pencil. She was writing small and fast. Her bandaged fingers didn't look as if they could hold it, and she held it.
 

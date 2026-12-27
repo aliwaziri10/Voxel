@@ -128,7 +128,7 @@ Nobody told her.
 
 "It's a fire," said Tobin hopefully. He looked from face to face for a taker. "A hearth. They'd have had hearths."
 
-Nobody took it. I thought of the lid under the hall jars, and the warm air that had breathed up round it. I had held that lid on my chest. I had thought that it was pleasant, after the cold, and held my face to the draught.
+Nobody took it. I thought of the lid under the hall jars, and the warm air that had breathed up round it. I had held that lid on my chest. I had thought that it was pleasant, after the cold, and held my face to the draft.
 
 I was looking about to see who else remembered, and so my eye lit on the Speaker.
 

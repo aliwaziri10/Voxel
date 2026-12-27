@@ -116,7 +116,7 @@ He came alone, with his hands behind his back and the crowd parting before him a
 
 "There's none for me," I said. "They said so."
 
-"They said what is written. Roads aren't written." He smiled, and it was warm, and I felt it go over my skin like a draught. "Eleven crates in my book, Thale, condemned and sent down. A twelfth on the lip road. The storekeeper has told us all about his hobby. I find I keep counting them." He lowered his voice, so that it was a confidence between two men who had both been to the tower. "He had a great deal of cutting to do for a man with a ruined thumb. Don't you wonder who has the rest?"
+"They said what is written. Roads aren't written." He smiled, and it was warm, and I felt it go over my skin like a draft. "Eleven crates in my book, Thale, condemned and sent down. A twelfth on the lip road. The storekeeper has told us all about his hobby. I find I keep counting them." He lowered his voice, so that it was a confidence between two men who had both been to the tower. "He had a great deal of cutting to do for a man with a ruined thumb. Don't you wonder who has the rest?"
 
 I opened my mouth. Cindra's hand came down on my arm, once.
 

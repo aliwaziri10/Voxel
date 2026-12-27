@@ -1,6 +1,6 @@
 # Chapter 8: Terms
 
-"I'd be obliged," said the Mouth, in a voice like an old door, "if everybody stopped shouting down this horn. I've been two days on a ledge in a draught, and I've only got the one set of ears."
+"I'd be obliged," said the Mouth, in a voice like an old door, "if everybody stopped shouting down this horn. I've been two days on a ledge in a draft, and I've only got the one set of ears."
 
 I think I made a noise. Linnea told me afterward that it wasn't a word. Fitch nearly dropped me.
 

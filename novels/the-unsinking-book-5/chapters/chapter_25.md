@@ -96,7 +96,7 @@ She was silent for a long time. She had her finger on the cord. I could see her 
 
 Linnea had begun to write. Her pencil ran down the page as I had seen it run only a few times, and I knew, without looking, what she was writing. She was setting down a column of three, in her small hard hand, and over it a word that I had watched her ring on the Ramp in the morning light.
 
-"It's the same as ours," she said. "She hung a thing in the wind and stood there while the Well breathed. In and out. Up, and up, and up. And she counted. Not breaths of mine, not breaths of Sorrel's. A count of the Well's own. Three places, three counts, and every time the mark is the same." Her voice had gone very small. "She wrote down that it didn't change. She wrote it three times, in three places, so that nobody could say she'd happened to be standing in a draught."
+"It's the same as ours," she said. "She hung a thing in the wind and stood there while the Well breathed. In and out. Up, and up, and up. And she counted. Not breaths of mine, not breaths of Sorrel's. A count of the Well's own. Three places, three counts, and every time the mark is the same." Her voice had gone very small. "She wrote down that it didn't change. She wrote it three times, in three places, so that nobody could say she'd happened to be standing in a draft."
 
 "She timed it," I said.
 

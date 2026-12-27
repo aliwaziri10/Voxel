@@ -126,7 +126,7 @@ Hesper was very cheerful all that evening. It was the cheerfulness that goes rou
 
 "Then I'll go round." She sat down under me and tipped her head back against the rock. "You came down on the founders' rope. Everybody on the ledge is talking about it, there was stone coming past the outer slot all afternoon. Them old ropes keep a weight back to fetch the basket up. My gran had that. So when you're done I go back up the slot to above the Fifth, and walk down to the doors like a traveler, and he has to let a traveler in. It's law."
 
-I knew what was wrong with this, and I knew who had made it wrong. I looked at the top of her head. She was twelve or thirteen at the most, and she had just been shut out of her own town on the strength of a road that I had voted to break.
+I knew what was wrong with this, and I knew who had made it wrong. I looked at the top of her head. She was thirteen at the most, and she had just been shut out of her own town on the strength of a road that I had voted to break.
 
 I might have told her then. Tull was not yet out of earshot, and she could have run after him and hung nine back on its peg. I thought about it. I thought that she was a great help on a wall, and that we had walls ahead of us, and that in any case it was more properly Linnea's plate to explain, since Linnea had read it.
 

@@ -114,7 +114,7 @@ At the far end of the cell, where the rock came up in a flat face, there was a l
 
 "Of what?"
 
-"Of a route." Her pencil had begun to move. "I have a scratch on the Stair, and a wall on the Shelf, and a Gallery I walked through with my eyes shut. I haven't got One or Two. I haven't got a Four. It's only a number until I find the ones before it." She looked up at me, and for the first time in a week she looked as if she might cry and meant to be furious about it afterwards. "She wasn't wandering, Emrys. She was surveying. She was making a road, one station at a time, and this is where she stopped to sleep."
+"Of a route." Her pencil had begun to move. "I have a scratch on the Stair, and a wall on the Shelf, and a Gallery I walked through with my eyes shut. I haven't got One or Two. I haven't got a Four. It's only a number until I find the ones before it." She looked up at me, and for the first time in a week she looked as if she might cry and meant to be furious about it afterward. "She wasn't wandering, Emrys. She was surveying. She was making a road, one station at a time, and this is where she stopped to sleep."
 
 I knelt down. I'm not sure why. I think it was Anselm, and the shed, and an old man's dry voice telling me what she used to ask: what a ledge sounded like when you knocked the underside of it. I put my knuckles under the lip of the sill, and I knocked it as the mark said. Three, close. A gap. One.
 

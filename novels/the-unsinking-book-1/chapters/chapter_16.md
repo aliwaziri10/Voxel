@@ -16,7 +16,7 @@ Cindra had sent me to the market with a list and a threat. Linseed oil, a leathe
 
 The market ran along the lip road for the length of three lamps, where the paving widened enough for two carts to pass without insult. The shops stood on the town side. On the Well side the stalls leaned their backs against the old stone rail, close enough that a boy buying onions could have touched the drop with his elbow, and everyone did their best to forget it. The cloth sellers held the best pitches. They hung their bolts from lines strung between the stall posts, blue and red and the yellow of old butter, so that the rail side of the market was one long bright tent, with a narrow walk behind it where porters carried goods in and out without troubling the customers.
 
-It was the hour after noon, when the Well breathes out. Anyone on the Rim can tell you it does, and nobody can tell you why. A warm draught comes up the walls and across the lip, and every hanging in the market lifts together and snaps, and the hawkers hold their hats. I found the nearest fixed thing without deciding to, an iron stall post as thick as my arm, and stood beside it while Linnea argued with an oil seller.
+It was the hour after noon, when the Well breathes out. Anyone on the Rim can tell you it does, and nobody can tell you why. A warm draft comes up the walls and across the lip, and every hanging in the market lifts together and snaps, and the hawkers hold their hats. I found the nearest fixed thing without deciding to, an iron stall post as thick as my arm, and stood beside it while Linnea argued with an oil seller.
 
 "Three coppers," said the oil seller, "for the good linseed."
 
@@ -62,13 +62,13 @@ I watched the top of the frame slide along above the stalls at a steady pace. It
 
 I don't remember deciding to go. I remember the iron post leaving my hand.
 
-Up the row the cloth sellers were arguing over a price, and the Well chose that moment to breathe. The draught came over the lip in one push, and every hanging on the rail side filled, bellied and snapped. For a breath the market was see-through. Between two blue bolts there was a gap the width of my hand, and through it I saw the frame tipped back against the rail and the porter beneath it on both knees, his face turned up and grey as wet ash, his eyes screwed shut, his fingers locked on the stone. The stack leaned out over the drop.
+Up the row the cloth sellers were arguing over a price, and the Well chose that moment to breathe. The draft came over the lip in one push, and every hanging on the rail side filled, bellied and snapped. For a breath the market was see-through. Between two blue bolts there was a gap the width of my hand, and through it I saw the frame tipped back against the rail and the porter beneath it on both knees, his face turned up and grey as wet ash, his eyes screwed shut, his fingers locked on the stone. The stack leaned out over the drop.
 
 I ran.
 
 There's no way through the stalls. They stand shoulder to shoulder for the length of three lamps. I put one boot on the counter of the nearest, among folded linen, to go over the top, and the stallholder shouted, and my weight went.
 
-It never hurts. The ground stops pushing up through your boots and you become a held breath. The belt stayed heavy at my waist, so I didn't rise. I only stopped being heavy anywhere but there. The draught was still climbing the walls, though, and it got under my coat and took me the way a gust takes a sack off a tailboard. I went off that counter in a long slow bound, over the red wool and the blue and the yellow of old butter, and for as long as a sneeze I saw the whole back walk laid out beneath me, narrow as a plank, with the porter on it and the drop beside him.
+It never hurts. The ground stops pushing up through your boots and you become a held breath. The belt stayed heavy at my waist, so I didn't rise. I only stopped being heavy anywhere but there. The draft was still climbing the walls, though, and it got under my coat and took me the way a gust takes a sack off a tailboard. I went off that counter in a long slow bound, over the red wool and the blue and the yellow of old butter, and for as long as a sneeze I saw the whole back walk laid out beneath me, narrow as a plank, with the porter on it and the drop beside him.
 
 Then my weight came back from the toes up, and I landed badly.
 
@@ -96,9 +96,9 @@ The place filled up quickly after that. Cloth sellers pushed their heads out thr
 
 "You went over a stall," said Linnea, very low, with her back to the crowd.
 
-"The draught took me."
+"The draft took me."
 
-"The draught took your coat. You went over a stall." She was still bent over her knees. "Nobody saw. They were looking at the wool, and then at him. I counted heads."
+"The draft took your coat. You went over a stall." She was still bent over her knees. "Nobody saw. They were looking at the wool, and then at him. I counted heads."
 
 "Of course you did."
 
@@ -138,7 +138,7 @@ When I came to the stall he stopped.
 
 "Say that part again."
 
-"My weight went. I was on the counter and it went. The belt stayed heavy, but the draught got under my coat and I went over the hangings."
+"My weight went. I was on the counter and it went. The belt stayed heavy, but the draft got under my coat and I went over the hangings."
 
 "How long?"
 
