@@ -20,31 +20,16 @@ jobs:
               t = p.read_text()
               assert t.count(old) == 1, (n, old)
               p.write_text(t.replace(old, new))
-          sub(20, "He gave it a little pull. It would not come. He laid it straight, patted it, and turned his back.",
-              "He gave it a little pull. It came away in his hand without the crown. He looked at me through the middle of it, rolled it up with great care, put it inside his shirt, and turned his back.")
-          sub(34, '"The Speaker showed me the page at Cindra\'s. In the first week. One goes down and one comes up."',
-              '"The Speaker showed me the page up on the Rim, the morning she came to Cindra\'s. One goes down and one comes up."')
-          sub(34, '"She said if I told you, she\'d shut the hatch and nothing would go down to the hall. So I didn\'t."',
-              '"She asked me to tell you. All of it, before you set a foot below the Rim. I didn\'t."')
-          sub(34, '"And after that there wasn\'t any hatch to shut, and I still didn\'t."',
-              '"And I could have, every day since, and I still didn\'t."')
-          sub(34, "His hat went one way and the next lump landed on it.",
-              "The brim of his hat jumped out of his shirt and the next lump landed on it.")
-          sub(35, '"Did anyone see my hat?"', '"Did anyone see my brim?"')
-          sub(35, "It was as flat as a griddle cake.",
-              "It was bent nearly double and grey with dust, a ring of brown felt round nothing at all.")
-          sub(35, "She hooked the hat with the end of her stick.", "She hooked the brim with the end of her stick.")
-          sub(35, "and pushed her fist up into the crown until it was nearly round again,",
-              "and bent it gently this way and that until it was nearly round again,")
-          sub(35, "She did the top. She did the brim all the way round. She turned it over and did the inside of the brim, where there was no dust, and then she did the top again.",
-              "She did the top. She did it all the way round. She turned it over and did the underneath, where there was no dust, and then she did the top again.")
-          sub(35, "the hat lay on the block beside her", "the brim lay on the block beside her")
-          sub(36, "F. Pennywhistle's hat recovered.", "F. Pennywhistle's hat brim recovered.")
-          with (book / 'LEDGER_7.md').open('a') as f:
-              f.write("\n## 2026-12-28, ch.34 to 37\n"
-                      "- Fixed: hat crown was lost under the drum in ch.20; Fitch now keeps the brim (ch.20, 34, 35, 36).\n"
-                      "- Fixed: ch.34 reversed ch.2. The Speaker asked Emrys to tell his friends; she made no threat.\n"
-                      "- ch.37 written and pushed. NOT independently proofread. Ends with Harrowgate turning the cracked cuff; ch.38 starts there.\n")
+          sub(37, "and I thought the seventh ridge at it, whatever the seventh ridge was for.",
+              "and then I tried on it what had come to me with the seventh ridge.")
+          sub(39, "and two days before, when the thing below us knocked",
+              "and the day before, when the thing below us knocked")
+          sub(40, "We had come in off the hoist two nights before and slept",
+              "We had come in off the hoist the day before and slept")
+          with (book / 'LEDGER_8.md').open('a') as f:
+              f.write("\n## 2026-12-28, self-check of ch.37 to 40 (by the author session, NOT independent)\n"
+                      "- Fixed: ch.37 seventh ridge line; ch.39 and ch.40 day counts.\n"
+                      "- Independent proofread still needed.\n")
           EOF
           python3 /tmp/fix.py
       - name: Save
@@ -52,6 +37,6 @@ jobs:
           git config user.name "voxel-bot"
           git config user.email "voxel-bot@users.noreply.github.com"
           git add novels/the-unsinking-book-7
-          git commit -m "Book 7: fix hat and chapter 2 clashes"
+          git commit -m "Book 7: self-check fixes in ch.37, 39, 40"
           git pull --rebase
           git push
