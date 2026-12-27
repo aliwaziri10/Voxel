@@ -10,6 +10,7 @@ Continues LEDGER_6.md. New entries go here.
 - RELEASED 2026-12-27: ch.28, 29, 30 drafted and pushed.
 - CLAIM 2026-12-27 19:30 IST (same session as ch.28-30, on Zia's order): WRITING ch.31, 32, 33, in order.
 - RELEASED 2026-12-27: ch.31, 32, 33 drafted and pushed.
+- CLAIM 2026-12-27 23:58 IST (Claude chat session, on Zia's order, taking over an unpushed claim): WRITING ch.34, 35, 36, in order.
 
 ## Stamps
 - ch.25, 26, 27 written by their author against CANON_LOCK_BOOK_7.md and BEATS_CH21_30.md. NOT independently proofread. Dash and hedge-word scan clean (commit 0830b6bf). No score given.
