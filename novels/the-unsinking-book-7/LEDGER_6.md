@@ -7,17 +7,16 @@
 - RELEASED 2026-12-27: ch.22, 23, 24 drafted and pushed.
 
 ## Stamps
-- ch.16 READ (2026-12-27). FIX PENDING: "It was stone on stone where the other was, I did not know, the heel of a hand." is unclear.
+- ch.16 READ FIXED VERIFIED (2026-12-27, commit cd54ef26). One unclear sentence rewritten.
 - ch.17 READ (2026-12-27). No fix.
 - ch.18 READ (2026-12-27). No fix.
 - ch.19 READ (2026-12-27). No file change. Open, minor: new pear stalks on the trail after Tobin gave his parcel to Sorrel in ch.18.
-- ch.20 READ (2026-12-27). FIX PENDING: "All five of them were aching" counts Hesper, who is not aching (four); "no particular hurry" is a banned word.
-- ch.21 READ (2026-12-27). FIX PENDING: "Fitch had not spoken since the drum" contradicts ch.20.
+- ch.20 READ FIXED VERIFIED (2026-12-27, commit adda87e1). Aching count five to four; "no particular hurry" to "no great hurry". (Commit 51abe61b just before it changed neither line.)
+- ch.21 READ FIXED VERIFIED (2026-12-27, commit a2dd274e). "Fitch had said very little since the hat."
 - ch.11 fix from LEDGER_5.md confirmed live in commit 0906cf75 ("on the way down").
-- ch.22 written by this session and READ as drafted (not an independent proofread). Word floor met, dash and banned-word scan clean.
-- ch.23 written by this session and READ as drafted (not independent). FIX PENDING: Hesper's head count "Nine" should be "Seven", two to come.
-- ch.24 written by this session and READ as drafted (not independent). FIX PENDING: the crust count between Fitch and Tobin is muddled.
-- The pending fixes are all in one job, .github/workflows/book7-line-fixes.yml, which Zia must add (the chat connector gets 403 on workflow files). Its replacements were tested on a local copy.
+- ch.22 READ (2026-12-27, not independent: written by this session). No fix. Word floor met, dash and banned-word scan clean.
+- ch.23 READ FIXED VERIFIED (2026-12-27, not independent, commit 5ad6b297). Head count "Nine" to "Seven", two to come.
+- ch.24 READ FIXED VERIFIED (2026-12-27, not independent, commit a733456f). Crust count between Fitch and Tobin.
 
 ## Progression
 - After ch.22: Mar 15, halting place. Linnea wrote a line at the foot of the day's page and showed only Harrowgate (text not revealed; see beat map, ch.40). The dry pack held four crusts, a boot and papers. Sorrel's blanket is on Harrowgate.
