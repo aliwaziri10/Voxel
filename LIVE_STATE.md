@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7f20d7ca` (2026-12-27 10:14 IST).
+Built from commit `4ccc28a3` (2026-12-27 10:17 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 13 | 13 | 2026-12-26 23:03 IST | 2026-12-26 23:03 IST | ok |
+| `novels/the-unsinking-book-7` | 16 | 16 | 2026-12-27 10:17 IST | 2026-12-27 10:14 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-26 23:03 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `4ccc28a3` 2026-12-27 10:17 IST: Book 7: draft ch.14 (Not Being Towed), ch.15 (The Water on the Stair), ch.16 (The Second Hand); ledger stamps, claim released
 - `7f20d7ca` 2026-12-27 10:14 IST: Book 7: claim ch.14-16
 - `d6a914ba` 2026-12-26 23:03 IST: Book 7: draft ch.11 (Three Days' Bread), ch.12 (The Hinge Pin), ch.13 (Who Would Pull); ledger stamps, claim released
 - `6d7923bc` 2026-12-26 22:59 IST: Book 7: claim ch.11-13; ledger catch-up for ch.10
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `94c56c33` 2026-12-26 18:36 IST: Book 7 ch.4: the Warden and the seal
 - `be6cc7dd` 2026-12-26 18:36 IST: Book 7: draft ch.4 (Three)
 - `c9a042f4` 2026-12-26 18:28 IST: Book 7: draft ch.2 (The Ribbon) and ch.3 (The Brake)
-- `8c190d76` 2026-12-26 18:27 IST: Book 7: claim ch.2, ch.3
