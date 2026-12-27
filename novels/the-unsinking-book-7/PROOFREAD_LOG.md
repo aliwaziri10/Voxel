@@ -105,3 +105,7 @@ ch.22 READ [VERIFIED]. FIXED: "being tied to a person of thirteen." -> "being ti
 ch.23 READ [VERIFIED]. No change.
 ch.24 READ [VERIFIED]. FIXED: "and one of them was thirteen." -> "and one of them was a child."
 ch.25 READ [VERIFIED]. FIXED: "Two nights ago, on the ledge," -> "Three nights ago, on the ledge,"
+
+## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
+
+CLAIMED ch.26 to 30.
