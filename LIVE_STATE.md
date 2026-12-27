@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `ed00048b` (2026-12-27 11:16 IST).
+Built from commit `91d70dcb` (2026-12-27 11:17 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 22 | 22 | 2026-12-27 11:16 IST | 2026-12-27 11:14 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 10:58 IST | no chapters here |
+| `novels/the-unsinking-book-7` | 23 | 23 | 2026-12-27 11:17 IST | 2026-12-27 11:16 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 11:16 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `91d70dcb` 2026-12-27 11:17 IST: Book 7: draft ch.23 (The Pillar)
 - `ed00048b` 2026-12-27 11:16 IST: Book 7: draft ch.22 (One Line)
 - `a72d3b4d` 2026-12-27 11:15 IST: Book 7: stamps ch.16-21 (fixes pending), claim writing ch.22-24
 - `48503266` 2026-12-27 11:14 IST: Book 7: takeover claim ch.16-21 proofread, on Zia's order
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `95517557` 2026-12-27 10:33 IST: Book 7: draft ch.20 (The Second Chock)
 - `dd602051` 2026-12-27 10:32 IST: Book 7: claim ch.20-21
 - `031ec519` 2026-12-27 10:27 IST: Book 7: draft ch.17 (The Sack), ch.18 (One Too Many), ch.19 (Neat Chalk); ch.10 dash fix; ledger stamps, claim released
-- `c599d536` 2026-12-27 10:23 IST: Book 7: claim ch.17-19
