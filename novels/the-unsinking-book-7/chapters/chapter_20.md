@@ -10,7 +10,7 @@ The founders' road on that side ran straight. I had liked that about it for a do
 
 Fitch took his hat out of his coat. He had not worn it since the Rim. It was a brown felt that had belonged to a man at the back of Cindra's, and it was being saved, as he had explained to me more than once, for going home in, so that his mother should think he had prospered. He unrolled it, punched out the crown, and pulled it down over his ears against whatever was coming. Then he got Lucan's arm round his neck, lifted him clean off the bad leg, and set off down the slope roaring.
 
-I have said that it was not a race that anybody would have paid to see. This was worse. All five of them were aching and so was I. Sorrel went in little stiff hops with the line in her fist and me bumping along at the end of it, for she had no notion of letting go, although I could have gone faster on my own feet. Linnea had the book inside her shirt and both arms wrapped over it. Hesper was in front. Then she was not, because she had stopped to see that the rest of us were coming.
+I have said that it was not a race that anybody would have paid to see. This was worse. Four of them were aching and so was I. Sorrel went in little stiff hops with the line in her fist and me bumping along at the end of it, for she had no notion of letting go, although I could have gone faster on my own feet. Linnea had the book inside her shirt and both arms wrapped over it. Hesper was in front. Then she was not, because she had stopped to see that the rest of us were coming.
 
 "Go on!" I said.
 
@@ -24,7 +24,7 @@ They were sitting down. I saw that before I saw anything else. They had reached 
 
 "I find that we have tried the wall," said Ferrow, without haste, and then he heard it.
 
-There is very little to be done in a slot. You cannot step aside. You cannot lie flat and let it go over, for it filled the trench from wall to wall; we could see that now, since Tobin had held up the lamp. It came round out of the dark above us, grey, taller than Sorrel, a single drum of stone on an iron spindle whose ends ran in grooves in the two walls. It was in no particular hurry to look at. It simply did not stop getting nearer.
+There is very little to be done in a slot. You cannot step aside. You cannot lie flat and let it go over, for it filled the trench from wall to wall; we could see that now, since Tobin had held up the lamp. It came round out of the dark above us, grey, taller than Sorrel, a single drum of stone on an iron spindle whose ends ran in grooves in the two walls. It was in no great hurry to look at. It simply did not stop getting nearer.
 
 "Chock," said Lucan. He had slid off Fitch's neck on to the floor. "There's one gone rotten up top, that's why it's loose. There's always two. Listen to me, will you! There is *always two*. My father made me count them on every drum he owns when I was seven, standing in the rain. The second lives on the uphill side of the unloading place in a recess, knee high, so that the man who's about to be killed can reach it."
 
