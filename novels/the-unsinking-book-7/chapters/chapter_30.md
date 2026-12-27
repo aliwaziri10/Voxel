@@ -60,7 +60,7 @@ It was not in the speech. It was what a pedlar says at a door.
 
 "Then what on earth are you doing down here?"
 
-I got down on my knees. I did it so that my face should be level with hers, and near, in case it was only that the light was bad. I turned it a little to one side and then the other. I have been told that I have her forehead. Cindra says that I have her way of sticking out the lower lip. I stuck it out, God help me. She observed these manoeuvres with mild attention.
+I got down on my knees. I did it so that my face should be level with hers, and near, in case it was only that the light was bad. I turned it a little to one side and then the other. I have been told that I have her forehead. Cindra says that I have her way of sticking out the lower lip. I stuck it out, heaven help me. She observed these manoeuvres with mild attention.
 
 "Are you unwell?" said my mother.
 
@@ -89,6 +89,12 @@ One stroke. I had counted the days of it, and reckoned that there might be one o
 I looked at the hollow. There was very little room in it. She sat in the deepest part, and round her there was a smooth rim as wide as my palm. A person could not creep in beside her. It would have to be done as the record said, her weight taken out as his went in. I looked at it for longer than I had meant to, and measured it, and then I found that she was looking too, at me looking.
 
 "Don't put your knee there," she said sharply. "That's taken."
+
+I drew my knee back. It had got on to the edge of the lid without my sending it there, and it had rubbed out the end of a stair. She saw that too. She tutted, wetted her finger at her lips, cleaned away the smear, and drew the last three treads again, one under another, very fast and without measuring anything. They were perfectly true. For as long as the chalk was moving she was altogether my mother, with her lower lip out and her head on one side, and I watched her as hard as I have ever watched anything, and then the treads were finished, and she looked at the chalk, and did not seem to know how long she had had it.
+
+"That's a good stair," I said.
+
+"Do you think so?" She was pleased. She turned a little to show it me. "I don't know where it goes."
 
 Behind me there was a great squeaking of dust. It came unevenly, with halts and groans. She raised her eyes to it, and they widened, as well they might. Fitch came over the line with the slab on his back, red in the face, bent half double, and sank to his knees beside me with a grunt that blew the chalk dust off the stone.
 

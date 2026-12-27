@@ -80,6 +80,8 @@ I had seen stars through the top of a rain cloud with four friends hanging on to
 
 The cloud from the road was still settling. It hung over the floor in a brown bank, thinning from the top. Sorrel sat up beside me with dust in her eyebrows and turned her face about, sniffing, with her mouth open. She said nothing. Hesper was counting breaths under hers. Fitch had let himself down on his side so as not to hurt the slab, and lay there like a tipped cart, and the man knelt by him, patting it.
 
+Linnea had got the book out before she had got up. She sat with it on her knees, wiping the grit off the page with the side of her hand, and she looked from the sky to the paper and back. "I can write by that," she said, in an astonished voice. "No lamp. I can see the lines." Lucan, lying beside her, asked whether she would be so good as to write down that he had been very brave under seventeen and somewhat less so under the rest. She wrote the date.
+
 I saw the stair first, because it was near.
 
 It began not twenty paces along the wall from the doorway. It was narrow, hardly wide enough for one, cut straight up the open face of the rock with no rail to it, turning back on itself twice. The treads were sharp. No foot had worn them. I followed it up with my eye. Where was it going? I had it in my head that it would go on up, terrace after terrace, and that all of Ferrow's wickedness at the pillar had been for nothing, and we should walk home. It climbed about as high as Cindra's house would be with another house on top of it. There it met a shelf, a flat lip of stone jutting out from the wall, broad enough for ten people to lie on. There it stopped. Above the shelf the rock went up perfectly smooth.
