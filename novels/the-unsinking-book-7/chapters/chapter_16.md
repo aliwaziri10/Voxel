@@ -26,7 +26,7 @@ I put my ear back. The stroke came, heavy and soft at once, from very far under.
 
 Knock. One, two, three. Tap.
 
-It did it again. It was not an echo. An echo is the same noise gone thin, and this was a different noise. It was stone on stone where the other was, I did not know, the heel of a hand. And it was not coming from as far down.
+It did it again. It was not an echo. An echo is the same noise gone thin, and this was a different noise. It was stone on stone, where the other was, for all I could tell, the heel of a hand. And it was not coming from as far down.
 
 "Lamp," I said aloud.
 
