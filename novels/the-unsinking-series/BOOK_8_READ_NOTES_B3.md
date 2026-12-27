@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 3
 
 ## Progress
-- Chapters 1 to 20 read in full (2026-12-28 IST). NEXT: Book 3 chapter 21.
+- Chapters 1 to 30 read in full (2026-12-28 IST). NEXT: Book 3 chapter 31.
 
 ## Chapters 1 to 10
 **Rules**
@@ -40,3 +40,21 @@
 - Brindle keeps his own grey book and writes in it after the nulling (ch.20). Dross saw it too (ch.20).
 
 **Action used:** runaway cart (ch.11), endurance Rite (ch.14-15), rail tearing out (ch.16), lip counting and Shelf tremor (ch.18), gallery collapse escape (ch.20).
+
+## Chapters 21 to 30
+**Rules**
+- Thinned zone: an arm's length when Emrys is calm, about ten paces when frightened. It stops a Gift beginning or being kept; finished work stays (ch.21, ch.28).
+- "Pressure can be thinned. A thing that can be thinned has an amount." (ch.21)
+- Rib cores are cut out and plugged so they ring true; unplugged cuts fail under load (ch.22, ch.25).
+
+**Unpaid clues / promises**
+- A hum under the floor follows Emrys's breathing; heard before under the first great pillar (ch.21).
+- Old Wall: rows of rimmed scoops "older than the Rite"; it answers the Well and Emrys (ch.23). Haskell: walls the Rite built and walls it found.
+- Ferrow "wondered who finished it" (ch.23).
+- Ferrow hides what Emrys can do by not naming it (ch.24); Vask repeats Ferrow's "such a very long way up" (ch.24, ch.26).
+- TRUE stamp on answers to Haskell and on iron bought back by the Stores "by order", no name; Vey's knot on the chest (ch.22, ch.25).
+- Vask offers a room in the wall no Examiner has found (ch.26, ch.30).
+
+**Action used:** window burglary (ch.25), gust on the Stair, cut step and leap (ch.29), talking-slab temptation (ch.30).
+
+**Book 8 note:** fear widens the zone; a descent can force Emrys to choose who stands near him.
