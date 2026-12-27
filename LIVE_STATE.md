@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `36421eed` (2026-12-27 23:56 IST).
+Built from commit `fdcc1aaa` (2026-12-27 23:59 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 33 | 33 | 2026-12-27 19:32 IST | 2026-12-27 19:32 IST | ok |
+| `novels/the-unsinking-book-7` | 36 | 36 | 2026-12-27 23:59 IST | 2026-12-27 23:59 IST | ok |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 19:32 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `fdcc1aaa` 2026-12-27 23:59 IST: Book 7: ch.34-36 (To Your Face, Drop, Turns), ledger stamp, claim released
 - `36421eed` 2026-12-27 23:56 IST: Book 7: claim writing ch.34-36
 - `452608a9` 2026-12-27 19:32 IST: Book 7: ledger ch.31-33, claim released
 - `d118b696` 2026-12-27 19:32 IST: Book 7: ch.32 over word floor
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fa7c6e23` 2026-12-27 19:21 IST: Book 7 proofread: ch.5 vote count and no Gift on a living body; ch.6 feet count
 - `ee16bd44` 2026-12-27 19:20 IST: Book 7: claim proofread ch.5-7
 - `7646e11b` 2026-12-27 19:19 IST: Book 7: ledger ch.25-27, claim released
-- `0830b6bf` 2026-12-27 19:18 IST: Book 7: ch.25-27 expanded to word floor, slips fixed
