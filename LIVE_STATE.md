@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `8acd1700` (2026-12-28 01:38 IST).
+Built from commit `93c979f6` (2026-12-28 01:47 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -37,6 +37,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `93c979f6` 2026-12-28 01:47 IST: Book 8 discussion: second profile's Round 1 answers
+- `018f2aaf` 2026-12-28 01:38 IST: Ask second profile for deeper research
 - `8acd1700` 2026-12-28 01:38 IST: Open Book 8 discussion file for two profiles
 - `8b5fd389` 2026-12-28 01:17 IST: Point series handoff to Book 8 review; drop stale Book 6 status
 - `c81b1d5d` 2026-12-28 01:17 IST: Add Book 8 critical review and handoff
@@ -50,5 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0e42d979` 2026-12-28 01:02 IST: Claim Book 7 ch.31 to 35 second proofread
 - `cea233f3` 2026-12-28 01:02 IST: Book 7: second proofread ch.26 to 30, stamped
 - `633db5ce` 2026-12-28 01:02 IST: Claim Book 7 ch.26 to 30 second proofread
-- `84674c59` 2026-12-28 01:01 IST: Book 7: second proofread ch.21 to 25, stamped
-- `3b3e9534` 2026-12-28 01:01 IST: Claim Book 7 ch.21 to 25 second proofread
