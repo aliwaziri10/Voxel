@@ -140,6 +140,6 @@ Lucan was the last but one. Fitch knelt to put the line round him, and Lucan cau
 
 "He made me stand out there for an hour. I cried. I've hated that yard all my life." He let go of the sleeve. "Two on every drum," he said again, and looked at the wedge, and put his arms through the loop.
 
-From the lip I saw Fitch take one more look at the brim sticking out from under the stone. He gave it a little pull. It would not come. He laid it straight, patted it, and turned his back.
+From the lip I saw Fitch take one more look at the brim sticking out from under the stone. He gave it a little pull. It came away in his hand without the crown. He looked at me through the middle of it, rolled it up with great care, put it inside his shirt, and turned his back.
 
 Far down, on the loading step, the lamp that Tobin had forgotten was still alight. By it I could see the recess, empty, and the drum leaning on its single wedge, and on the floor where the blanket had lain, a flat black case with its strap broken and a great many papers spilled out of it.

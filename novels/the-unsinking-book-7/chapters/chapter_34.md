@@ -58,17 +58,17 @@ So I told it to her in pieces, between the stone's.
 
 "Heavy end. Right."
 
-I leaned right. "The Speaker showed me the page at Cindra's. In the first week. One goes down and one comes up."
+I leaned right. "The Speaker showed me the page up on the Rim, the morning she came to Cindra's. One goes down and one comes up."
 
 "Hold. Hold that."
 
 I held. A block the size of a coffin dropped off the outer edge, turned twice and buried itself in the dust, and the shelf, relieved of it, tried to rise, and then remembered what it was.
 
-"She said if I told you, she'd shut the hatch and nothing would go down to the hall. So I didn't."
+"She asked me to tell you. All of it, before you set a foot below the Rim. I didn't."
 
 "Quiet again."
 
-"And after that there wasn't any hatch to shut, and I still didn't."
+"And I could have, every day since, and I still didn't."
 
 Sorrel had nothing to say to that. She stood with her hands on the wall and her mouth tight, and I saw that she had done the sum of the days.
 
@@ -124,7 +124,7 @@ The corner went.
 
 I could not have held it. It tore off from the rest along the line of the old crack, about as much as a cart would carry, and dropped outside my reach. It burst on the Floor. Most of it flew the other way. One piece, hardly bigger than a man's head, skipped off the dust and took Fitch high on the chest, above the arm, and I heard the crack of it from where I was.
 
-His hat went one way and the next lump landed on it. He did not fall on her. I watched him decide not to. He went sideways on to his other elbow and stayed propped there with his mouth wide open and no noise in it.
+The brim of his hat jumped out of his shirt and the next lump landed on it. He did not fall on her. I watched him decide not to. He went sideways on to his other elbow and stayed propped there with his mouth wide open and no noise in it.
 
 "Fitch!"
 

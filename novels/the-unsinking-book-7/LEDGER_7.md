@@ -35,3 +35,8 @@ Continues LEDGER_6.md. New entries go here.
 - After ch.34: Mar 17. The secret is told whole. Fitch's left collarbone broken. Ferrow carried Harrowgate down the stair, Tobin behind with her spectacles. Seventh line on the pebble. Fitch's hat flattened.
 - After ch.35: the shelf is in the pit; the hoist is wound, pinned, usable once; the stage is in a niche over the pit mouth. Emrys numb, Thinned, not floating, Float owed; tied to Fitch's good side with Anselm's knot. Harrowgate brushed Fitch's hat; Emrys saw and has told nobody.
 - After ch.36: Mar 17, past noon. Turns all refused; nobody named Harrowgate. Fitch gave her his last crust; Lucan laid the loan by her, "seen" up, under a chip of stone. Linnea read her the day, collarbone twice. The Counting Man says the last stroke goes "today, or the day that's after". Isaura raised her hand to knock and did not know why: ch.37 starts there.
+
+## 2026-12-28, ch.34 to 37
+- Fixed: hat crown was lost under the drum in ch.20; Fitch now keeps the brim (ch.20, 34, 35, 36).
+- Fixed: ch.34 reversed ch.2. The Speaker asked Emrys to tell his friends; she made no threat.
+- ch.37 written and pushed. NOT independently proofread. Ends with Harrowgate turning the cracked cuff; ch.38 starts there.

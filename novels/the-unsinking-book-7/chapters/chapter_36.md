@@ -126,7 +126,7 @@ She did not look at it for a long time. When she did, it was only at the corner.
 
 Linnea looked at me. I did not know either. She turned back several pages, held the book under the edge of the blanket, and cleared her throat.
 
-"Morning," she read. "Stone fell, one. Flask lost. Gallery of the wheel found by L. Valcourt, on his stomach. E. Thale told of the second seat, to S. first and afterwards to all, at the top of his voice. Shelf broke. H. Ferrow carried the Speaker down the stair, T. following with her spectacles. F. Pennywhistle, collarbone, left side, from a stone off the Speaker's shelf. Shelf put down the pit. One hoist, set, to be used once. F. Pennywhistle's hat recovered."
+"Morning," she read. "Stone fell, one. Flask lost. Gallery of the wheel found by L. Valcourt, on his stomach. E. Thale told of the second seat, to S. first and afterwards to all, at the top of his voice. Shelf broke. H. Ferrow carried the Speaker down the stair, T. following with her spectacles. F. Pennywhistle, collarbone, left side, from a stone off the Speaker's shelf. Shelf put down the pit. One hoist, set, to be used once. F. Pennywhistle's hat brim recovered."
 
 She did not say who had recovered it. She read the collarbone in exactly the voice in which she read the flask, not louder and not slower, and went on to the next thing.
 

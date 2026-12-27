@@ -104,14 +104,14 @@ Fitch opened one eye. "Is he tied on?"
 
 "To your good side."
 
-"He can stay, then," said Fitch. He shut the eye. "Did anyone see my hat?"
+"He can stay, then," said Fitch. He shut the eye. "Did anyone see my brim?"
 
-I had. I lay down beside him, because lying was easier than keeping my heels, and from there, with my cheek on the dust, I could see it some way off toward the stair. It was as flat as a griddle cake.
+I had. I lay down beside him, because lying was easier than keeping my heels, and from there, with my cheek on the dust, I could see it some way off toward the stair. It was bent nearly double and grey with dust, a ring of brown felt round nothing at all.
 
 The Speaker was nearest. Ferrow had at last found her a fallen block to sit on and gone to look at the pin, and every head on the Floor had gone with him. She sat by herself with her stick. She looked to the pit, and to the lid, and to the stair with its top torn away. I shut my eyes all but a crack. I do not know why.
 
-She hooked the hat with the end of her stick. It took her three tries. She drew it in and got it into her lap, and pushed her fist up into the crown until it was nearly round again, and began to brush the dust off it with the side of her hand. She did the top. She did the brim all the way round. She turned it over and did the inside of the brim, where there was no dust, and then she did the top again. It was quite clean. She went on brushing it. Her spectacles were still in Tobin's fingers, and without them her face was bare and small, and her mouth worked, and the hand went round and round.
+She hooked the brim with the end of her stick. It took her three tries. She drew it in and got it into her lap, and bent it gently this way and that until it was nearly round again, and began to brush the dust off it with the side of her hand. She did the top. She did it all the way round. She turned it over and did the underneath, where there was no dust, and then she did the top again. It was quite clean. She went on brushing it. Her spectacles were still in Tobin's fingers, and without them her face was bare and small, and her mouth worked, and the hand went round and round.
 
 There was nothing that it was for. She could not mend him with it. It would not move the lid an inch.
 
-I shut my eyes properly. When I looked again the hat lay on the block beside her, and she was asking Tobin in a sharp voice where he had been with her glasses, and behind me on the lid the heel of my mother's hand came down once on the stone, so faintly that I almost missed it, and she frowned at it as though it belonged to a stranger.
+I shut my eyes properly. When I looked again the brim lay on the block beside her, and she was asking Tobin in a sharp voice where he had been with her glasses, and behind me on the lid the heel of my mother's hand came down once on the stone, so faintly that I almost missed it, and she frowned at it as though it belonged to a stranger.
