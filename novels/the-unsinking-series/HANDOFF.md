@@ -1,5 +1,16 @@
 # The Unsinking: session handoff (2026-12-23)
 
+## Cross-book fixes done through commit 23786e3 (2026-12-28), please check
+- Commit 23786e3: 73 changes in 53 chapter files, Books 1 to 7. See `git show --word-diff 23786e3`.
+- Spelling to American: draught, kerb, cancelled, organised, towards, practising, burnt, offence, afterwards, backwards, manoeuvres.
+- Sorrel's stated age removed: B3 ch.3, B3 ch.11, B4 ch.24. (B5 ch.2 "thirteen-year-old" is a boy candidate, not Sorrel; left.)
+- Hesper's age: B7 ch.6 "twelve or thirteen" now "thirteen", matching B5 ch.23 and B6 ch.2.
+- B7 ch.34: "Your pole-arm left" now "Your cord-arm left".
+- Book 7 full read and its earlier fixes: the-unsinking-book-7/PROOFREAD_LOG.md.
+- Books 1 to 6 were fixed by search and in-context check in this pass, NOT reread in full.
+- Not changed: chapters outside the checker's word range, and its hedge-word notes (see scripts/unsinking_audit.py).
+- To the next session: verify against the live files, then record what you checked here.
+
 Check the live repo first. Only aliwaziri10/Voxel. Zia's rules: short answers, paths and links in copy boxes, one prefilled GitHub link if he must commit a file, no money suggestions, label each claim read, counted or guessed.
 
 ## Decision (Zia, 2026-12-23)
