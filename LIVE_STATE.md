@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2e98af29` (2026-12-27 11:18 IST).
+Built from commit `cd54ef26` (2026-12-27 11:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,13 +30,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-22 23:58 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-22 23:57 IST | 2026-12-22 23:57 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-25 23:47 IST | 2026-12-25 23:57 IST | ok |
-| `novels/the-unsinking-book-7` | 24 | 24 | 2026-12-27 11:18 IST | 2026-12-27 11:18 IST | ok |
+| `novels/the-unsinking-book-7` | 24 | 24 | 2026-12-27 11:19 IST | 2026-12-27 11:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-27 11:18 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `cd54ef26` 2026-12-27 11:19 IST: Book 7 proofread: ch.16 unclear sentence
 - `2e98af29` 2026-12-27 11:18 IST: Book 7: stamps ch.22-24, claim released, progression
 - `f736fe2b` 2026-12-27 11:18 IST: Book 7: draft ch.24 (Ten Mouths)
 - `91d70dcb` 2026-12-27 11:17 IST: Book 7: draft ch.23 (The Pillar)
@@ -51,4 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `436c44ea` 2026-12-27 10:53 IST: Book 7: claim proofread ch.1-5
 - `11223cdb` 2026-12-27 10:34 IST: Book 7: ledger stamps for ch.20-21, claim released
 - `3e68abb0` 2026-12-27 10:34 IST: Book 7: draft ch.21 (Like Flour)
-- `95517557` 2026-12-27 10:33 IST: Book 7: draft ch.20 (The Second Chock)
