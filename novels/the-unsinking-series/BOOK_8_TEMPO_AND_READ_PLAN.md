@@ -12,18 +12,22 @@ Zia's direction: read Books 1 to 7 in full before deciding. Book 8 ends the arc 
 7. End by lowering, not dropping (Anselm, B1 ch.39). Emrys eases the weight down while others buy him time.
 
 ## Who reads what
-| Share | Books | Words | Notes file |
-|---|---|---|---|
-| done | B1 | 96,931 | BOOK_8_READ_NOTES.md, BOOK_8_READ_NOTES_B1.md |
-| Profile A | B2, B3, B4 | 285,313 | BOOK_8_READ_NOTES_A.md |
-| Profile B | B5, B6, B7 | 286,804 | BOOK_8_READ_NOTES_B.md |
+One book per NEW chat (about 95,000 words each). Book 1 is done.
+
+| Profile | First chat | Second chat |
+|---|---|---|
+| 1 | Book 2 | Book 3 |
+| 2 | Book 4 | Book 5 |
+| 3 | Book 6 | Book 7 |
+
+Notes file for Book n: BOOK_8_READ_NOTES_B<n>.md
 
 ## Rules for readers
 - Read every chapter in full, in order. Searching does not count.
 - After every 10 chapters: add notes, set "NEXT: Book n chapter n", commit and push.
-- Write only your own notes file. Pull before pushing.
+- Write only your own notes file.
 - Note only what matters for Book 8, at most 250 words per 10 chapters: rules, unpaid clues, promises, contradictions, action set pieces already used.
-- If the session runs short, stop at the last saved point. A new session resumes from NEXT.
+- If the chat runs short, stop at the last saved point. A new chat resumes from NEXT.
 
-## After both shares are done
-One profile writes the Book 8 plan from all notes and the tempo ideas. The other attacks it in BOOK_8_DISCUSSION.md. Zia decides. No beats or chapters before that.
+## After all six books
+One profile writes the Book 8 plan from all notes and the tempo ideas. Another attacks it in BOOK_8_DISCUSSION.md. Zia decides. No beats or chapters before that.
