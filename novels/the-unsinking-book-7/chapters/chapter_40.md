@@ -1,6 +1,6 @@
 # Chapter 40: The Part Below
 
-The Sergeant could not straighten. He had got up out of the hollow in the hall at supper, on the nineteenth of March, and he had got about as far as a man bent over a washtub, and there he stayed, with his big hands on his knees.
+The Sergeant could not straighten. He had got up out of the hollow in the hall at supper, and he had got about as far as a man bent over a washtub, and there he stayed, with his big hands on his knees.
 
 "I'll go again," he said to the floor. "Seeing I'm this shape. It's the shape for sitting."
 
@@ -16,7 +16,7 @@ The Sergeant thought about that. "He's a good boy," he said.
 
 "He's a middling boy," said the carter. "He carried it, though."
 
-Linnea had the rota open. Ferrow came and stood over her. His wrist was still bare where a pupil's cord had once been tied to it, and he had the Speaker's cuff buttoned inside his coat, where it made a lump. "Put me behind these two," he said. "I shall take the turn after. And the one that follows my relief."
+Linnea had the rota open. Ferrow came and stood over her. He had no pupil's cord wound round his fist any more, and he had the Speaker's cuff buttoned inside his coat, where it made a lump. "Put me behind these two," he said. "I shall take the turn after. And the one that follows my relief."
 
 "You've done your share of the winter."
 
@@ -24,15 +24,15 @@ Linnea had the rota open. Ferrow came and stood over her. His wrist was still ba
 
 Maud had her lantern in her lap. She held out her hand for the pencil. Linnea gave it to her, and she wrote his name, slowly, with her tongue between her teeth, under the carter's. She gave the pencil back. She said nothing to him whatever, and he stood for a long while looking at the way she had made the F, and then he went to see whether there was any more broth for the Sergeant.
 
-The Office hoist took us up in the morning. We reached the Rim at midday on the twenty-first, in thin sun, with the carts going.
+We got ourselves up to the Fifth in the morning, and the Office hoist took us from there. We reached the Rim at midday on the twenty-first, in thin sun, with the carts going.
 
-Lucan would not come to Cindra's first. He had his father's loan in his hand before we were off the basket, and he asked if one of us would walk with him, and Fitch and I did. His father came to the door himself. He is a tall man and very clean. He looked at his son's leg, and at the state of his son's clothes, and Lucan held out the paper.
+Lucan would not come to Cindra's first. He had his father's loan in his hand before we were out of the cage, and he asked if one of us would walk with him, and Fitch and I did. His father came to the door himself. He is a tall man and very clean. He looked at his son's leg, and at the state of his son's clothes, and Lucan held out the paper.
 
 His father unfolded it. He read the loan from the top, every line, as though he had not written it, and then he came to the corner, where it said *seen*. He did not move for a moment. He folded the paper again on the old creases, kept it, and shut the door.
 
 Lucan stood looking at the knocker.
 
-"Well," he said. "It's been delivered." He leaned on his stick. After a little he said, not turning his head, "Fitch. Has your mother still got that chair? The level one?"
+"Well," he said. "It's been delivered." He shifted his weight off his bad leg. After a little he said, not turning his head, "Fitch. Has your mother still got that chair? The level one?"
 
 "It's only level if you put a slate under."
 
@@ -74,13 +74,13 @@ So I said it at the kitchen table. I told her about the second seat, and what I 
 
 "Yes."
 
-"Well. Don't you go making it sound nicer." She heaved herself up, took down another bowl and set it in front of Hesper, who had explained that the roads were shut to Tull's people and she could not get home for a year. "A year's a lot of bowls," said Cindra, and filled it.
+"Well. Don't you go making it sound nicer." She heaved herself up, took down another bowl and set it in front of Hesper, who had explained that Tull had shut his doors to her and she could not get home for a year. "A year's a lot of bowls," said Cindra, and filled it.
 
 After supper Linnea moved her own bowl out of the way and laid the book open on the boards. "I want this looked at," she said, "because I shan't be asked twice to write it." She put her finger under two lines in her small square hand, at the foot of a day in the middle of the month.
 
 *Lady Harrowgate asked me to write that the wall was misread. It was read right.*
 
-We all read it. Cindra read it with the book held out at the length of her arm. Under the two lines there was fresh ink, not yet dry, and Linnea let us read that too. *Asker: below the Floor, in the seat, from the seventeenth of March.* Her mouth was not very steady, and she shut the book harder than it needed.
+We all read it. Cindra read it with the book held out at the length of her arm. Under the two lines there was fresh ink, not yet dry, and Linnea let us read that too. *Asker: below the Floor, in the seat, from the seventeenth.* Her mouth was not very steady, and she shut the book harder than it needed.
 
 The Counting Man had eaten on the floor by the back door, where he could see out. When the lamp was lit we found that he had pulled the shutter open and lain down under it with his coat over his feet. His lips moved for a time. Then they did not. Sorrel watched him for as long as it takes to boil an egg, and then she came and whispered to me. "He's gone right off," she said. "All of him. That's properly."
 
