@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **37** (highest: **37**), 89,876 words in all.
-- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_37.md` (pushed 2026-12-28 00:14 IST).
+- Chapters on main: **38** (highest: **38**), 92,218 words in all.
+- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_38.md` (pushed 2026-12-28 00:17 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`. New entries go in the newest part file.
@@ -34,7 +34,7 @@ this block about chapter counts or files, this block is right.
 | 17 | 2,305 | 2026-12-27 10:27 IST |
 | 18 | 2,312 | 2026-12-27 10:27 IST |
 | 19 | 2,322 | 2026-12-27 10:27 IST |
-| 20 | 2,951 | 2026-12-27 11:20 IST |
+| 20 | 2,970 | 2026-12-28 00:15 IST |
 | 21 | 2,902 | 2026-12-27 11:20 IST |
 | 22 | 2,722 | 2026-12-27 11:16 IST |
 | 23 | 2,697 | 2026-12-27 11:21 IST |
@@ -48,10 +48,11 @@ this block about chapter counts or files, this block is right.
 | 31 | 2,558 | 2026-12-27 19:30 IST |
 | 32 | 2,302 | 2026-12-27 19:32 IST |
 | 33 | 2,341 | 2026-12-27 19:31 IST |
-| 34 | 2,704 | 2026-12-27 23:59 IST |
-| 35 | 2,342 | 2026-12-27 23:59 IST |
-| 36 | 2,322 | 2026-12-27 23:59 IST |
+| 34 | 2,709 | 2026-12-28 00:15 IST |
+| 35 | 2,348 | 2026-12-28 00:15 IST |
+| 36 | 2,323 | 2026-12-28 00:15 IST |
 | 37 | 2,541 | 2026-12-28 00:14 IST |
+| 38 | 2,311 | 2026-12-28 00:17 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v7), the four BEATS_CH files, LEDGER.md.
