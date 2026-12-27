@@ -56,11 +56,11 @@ She turned her face away. It left a wet mark on her cheek.
 
 "I have said that I do not require it. There are children here. Give it to the little girl."
 
-"She's got hers. It's there, look, it's the one with the nick in." He kept the thing where it was. "You haven't had any since the arch. You've had your people eating in front and you've had your back to them, and I thought you were having yours round the other side. You weren't, were you? There was only five."
+"She's got hers. It's there, look, it's the one with the nick in." He kept the thing where it was. "You haven't had any since the arch. You've had your people eating in front and you've had your back to them, and I thought you were having yours round the other side. You weren't, were you? Ask him how many you dealt."
 
-The Speaker did not say whether there had been five. Tobin had stopped with his hand half way to the cloth.
+The Speaker did not say how many. Tobin had stopped with his hand half way to the cloth.
 
-"Five," said Tobin slowly, "and one over in the hem. I had three." He turned his head. "Sir had one." He turned it again. "Maud had the other, ma'am, and put it in their bag. So what did you have?"
+"Five," said Tobin slowly. "Since the arch. I had three." He turned his head. "Sir had one." He turned it again. "Maud had the other, ma'am, and put it in their bag. So what did you have?"
 
 She gave him no answer at all.
 
