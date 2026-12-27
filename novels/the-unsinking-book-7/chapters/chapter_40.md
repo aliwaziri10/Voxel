@@ -26,7 +26,7 @@ Maud had her lantern in her lap. She held out her hand for the pencil. Linnea ga
 
 The Office hoist took us up in the morning. We reached the Rim at midday on the twenty-first, in thin sun, with the carts going.
 
-Lucan would not come to Cindra's first. He had his father's loan in his hand before we were off the basket, and he asked if one of us would walk with him, and Fitch and I did. His father came to the door himself. He is a tall man and very clean. He looked at his son's leg, and at his son's coat, which was Harrowgate's no longer and nobody's colour, and Lucan held out the paper.
+Lucan would not come to Cindra's first. He had his father's loan in his hand before we were off the basket, and he asked if one of us would walk with him, and Fitch and I did. His father came to the door himself. He is a tall man and very clean. He looked at his son's leg, and at the state of his son's clothes, and Lucan held out the paper.
 
 His father unfolded it. He read the loan from the top, every line, as though he had not written it, and then he came to the corner, where it said *seen*. He did not move for a moment. He folded the paper again on the old creases, kept it, and shut the door.
 
@@ -38,7 +38,11 @@ Lucan stood looking at the knocker.
 
 "Has she got a slate?"
 
-"She's got seven children," said Fitch. "She'll have a slate."
+"She's got seven children," said Fitch. "She'll have a slate." He patted his shirt, where the brim was. "I was going to look like I'd prospered."
+
+"You look like you've been under a cart."
+
+"She'll want to feed me, then," said Fitch, much cheered.
 
 Cindra was in the yard. The goose was with her, and saw us first, and came for Fitch with its neck out, and Fitch was so pleased to be remembered that he let it have his ankle. My aunt turned round on her stick. She looked at Hesper, at Sorrel, at Linnea, at a stranger with chalk on her sleeve. She looked longest at the stranger. Then she came across the mud to me.
 
@@ -47,6 +51,22 @@ Cindra was in the yard. The goose was with her, and saw us first, and came for F
 "I said I would."
 
 She hit me. She did it with the flat of the stick across the backside, as hard as she was able, which is hard. Then she did it again. "That's for the other thing," she said. "The thing you didn't say, with your straight face. Don't tell me there wasn't one. Get indoors and say it."
+
+She did not go in herself at once. I looked back from the step. The two women were standing a yard apart in the mud, and neither seemed to know what to do with the yard. My mother was frowning. I think she was trying to find my aunt among the things that she still had.
+
+"You never liked me," she said at last.
+
+"I did not."
+
+"I chalked on your chairs."
+
+Cindra's chin moved. "You did," she said. "All six. I left one." She waited, very upright, with both hands on the head of the stick. "I left it on. The round one by the stove. I've had to tell people not to sit."
+
+My mother looked at her for a long time. "What was it of?"
+
+"How should I know what it was of? Lines."
+
+"Show me," said my mother, and held out her arm, and after a moment my aunt took it, roughly, above the elbow, and they came up the step one at a time and argued about which of them was to go first.
 
 So I said it at the kitchen table. I told her about the second seat, and what I had meant to do about it, and who was in it now, and how long she would be there. I told her what it had cost, as near as I knew, which was Fitch's bone and Lucan's leg and a woman's whole life, and that the last of those was not paid and was being paid while the kettle boiled. Cindra listened with her mouth shut. At the end she sat a long time.
 
@@ -66,7 +86,25 @@ The Counting Man had eaten on the floor by the back door, where he could see out
 
 It was the first time. He had snatched at sleep all the way up, a few breaths at once, and started awake with a number on his tongue. Now he lay with his mouth open and the night air coming in over him, and snored.
 
-My mother had Cindra's chair. She had had two bowls, and complained of the salt, and drawn on the seat of the other chair while my aunt's back was turned. She did not remember all of it yet. She remembered the cough and not the winter it came in. Twice she had called Sorrel by my name. She would look at me across the table and then quickly at her chalk, and I let her.
+Sorrel did not go away. She sat down on the fourth step of the stair, which is the one you cannot pass without moving somebody's feet, and left hers where they were until I stopped.
+
+"You came up the lane heavy," she said.
+
+"I've had two bowls."
+
+"It isn't bowls. I watched you from the yard." She had a rag round her knuckles where the line had burned them, and she picked at the end of it. "When you went down you were light, and you'd put a thing away. Have you put anything away?"
+
+I looked. I took my time about it, because she would know if I did not. There was the Speaker, who was in front of everything and would not go behind it. There was my mother calling me by the wrong name. There was the number of times that I had been about to say *wait*.
+
+"No," I said. "It's all out. I don't like it."
+
+"You're not meant to." She thought with her chin on her knees. "Do you wish it was you?"
+
+"Sometimes. About as far as the middle of the night."
+
+"Then come and wake me," said Sorrel, and drew in her feet.
+
+My mother had Cindra's chair. She had complained of the salt, and drawn on the seat of the next one while my aunt's back was turned. She did not remember all of it yet. She remembered the cough and not the winter it came in. Twice she had called Sorrel by my name. She would look at me across the table and then quickly at her chalk, and I let her.
 
 I got down on the floor when the house was quiet. I had done it every night of that winter, up on the roof, and I did not think about why I was doing it now. It is a habit. I put my ear to Cindra's flags beside the chimney, where the bare rock of the Rim comes through. There were carts, a long way off. There was the neighbour. I lay and was warm on one side and thought about nothing, and thought that in a little while I should have to ask for a blanket.
 
