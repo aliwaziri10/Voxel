@@ -28,3 +28,10 @@ Continues LEDGER_6.md. New entries go here.
 - After ch.31: Mar 16, dusk. The shelf is a great slab drawn back into the wall over the whole Floor. Harrowgate struck the first blows; Ferrow cut one of three wedges with Tobin's chisel; Maud let go of his arm. The other two wedges are taking the load ("Morning. Maybe past."). The fall will take the top of the stair. "She may be right" (used).
 - After ch.32: Mar 17 morning. Emrys's coat is over Isaura. Flask brought from the stair. The goose exchange. She traced on his neck. Emrys is weighing offering himself to Harrowgate.
 - After ch.33: Mar 17. The flask is smashed. Isaura knows her own knot and Anselm's; nobody told her he is dead. She always chalked low for the small boy. Emrys drew back from the hollow and told Sorrel the first sentence only. Lucan has found the counterweight pit, its weight gone: ch.34 starts there.
+
+## 2026-12-28, ch.34 to 36
+- RELEASED 2026-12-28: ch.34, 35, 36 drafted and pushed.
+- Stamp: READ by their author against CANON_LOCK_BOOK_7.md and BEATS_CH31_40.md. NOT independently proofread. Dash, "particular" and some/something scan clean. No score given. wc: ch.34 2704, ch.35 2342, ch.36 2322.
+- After ch.34: Mar 17. The secret is told whole. Fitch's left collarbone broken. Ferrow carried Harrowgate down the stair, Tobin behind with her spectacles. Seventh line on the pebble. Fitch's hat flattened.
+- After ch.35: the shelf is in the pit; the hoist is wound, pinned, usable once; the stage is in a niche over the pit mouth. Emrys numb, Thinned, not floating, Float owed; tied to Fitch's good side with Anselm's knot. Harrowgate brushed Fitch's hat; Emrys saw and has told nobody.
+- After ch.36: Mar 17, past noon. Turns all refused; nobody named Harrowgate. Fitch gave her his last crust; Lucan laid the loan by her, "seen" up, under a chip of stone. Linnea read her the day, collarbone twice. The Counting Man says the last stroke goes "today, or the day that's after". Isaura raised her hand to knock and did not know why: ch.37 starts there.
