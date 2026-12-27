@@ -108,7 +108,7 @@ Fitch wiped his hands and went and sat. He lowered himself into the deep hollow,
 
 Fitch sat on, and Lucan couldn't move a jar by himself, so the search stopped. We couldn't have the chair and the wall both. There it was, laid out where anyone could see it: eight of us, and if two sat then two didn't walk, and every one of the eight had a use for his legs. Hesper couldn't shift a jar. I couldn't feel one. We let Fitch have a quarter of an hour, which Linnea counted, and then Ferrow told him curtly to get out.
 
-"It's warmer," said Fitch, rising. "I can feel it's warmer. I could stop another—"
+"It's warmer," said Fitch, rising. "I can feel it's warmer. I could stop a bit longer."
 
 "You will move jars."
 
