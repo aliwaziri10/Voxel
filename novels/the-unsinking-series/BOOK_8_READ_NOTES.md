@@ -3,7 +3,7 @@
 Rule: a chapter is listed as read only if read in full. Save after every 10 chapters. Next session starts at the first unread chapter.
 
 ## Progress
-- Book 1: chapters 1 to 10 read in full. NEXT: Book 1 chapter 11.
+- Book 1: chapters 1 to 18 read in full. NEXT: Book 1 chapter 19.
 - Books 2 to 7: not yet read in full for these notes (partial reads are listed in the handoff and discussion files).
 
 ## Book 1, chapters 1 to 10: what matters for Book 8
@@ -25,12 +25,30 @@ Rule: a chapter is listed as read only if read in full. Save after every 10 chap
 - Smugglers drop crates marked with the Winding House wheel; grey grit on the wood (ch.9); a light far below winks twice (ch.9).
 
 ### People and promises
-- Emrys lets his habit be: names the nearest fixed thing (ch.7). A natural last image for Book 8: what is fixed when Lift is gone.
+- Emrys's habit: names the nearest fixed thing (ch.7). A natural last image for Book 8: what is fixed when Lift is gone.
 - Cindra made Emrys swear not to ask about night loads (ch.9).
 - Ferrow keeps a second book (ch.5, ch.10) and asks what Isaura was looking for on the ridge (ch.10).
 
+## Book 1, chapters 11 to 18
+
+### Rules
+- THE BENDS: every Delver owes the depth two nights a month at their Terrace or below; miss a month and they can barely hold a spoon (ch.13). BIG for Book 8: what happens to the Bends, and to every Delver, if the sky is freed?
+- Pressure brings hunger and restlessness the first night (ch.13).
+- A Band is a cut piece of Terrace rock. It gives no Gift; it only has to be believed at a gate (ch.15, ch.16). Forged Bands can put ungifted people under loads that kill them.
+- Weight goes on a sneeze-length leak; the draft carries him (ch.12, ch.16).
+
+### Clues and seeds
+- Isaura was a Surveyor of the Crown; measured the pillars every season for twelve years (ch.11). She left her waxed cord with every brass tag BLANK (ch.11). Check whether later books pay the blank tags.
+- The Well "breathes out" a warm draft every afternoon and nobody can say why (ch.16). Strongest early clue that something below is alive.
+- Anselm: "Surveyors wore them," and turns away (ch.12).
+
+### Threads and people
+- Emrys gives Lowell only half the report and leaves out the stores (ch.17); Linnea says it was wrong (ch.18). His habit of holding back half is a flaw Book 8's "tell everyone" can pay.
+- A breath of doubt breaks Fitch's trust (ch.18). Lucan has the torn notebook page (ch.18).
+- Ferrow takes the wood curl and the cuff pieces (ch.17).
+
 ## Continuity clash found (needs Zia or a fix)
-- B1 ch.3: Isaura gone since Emrys was five (he is 15, so ten years).
+- B1 ch.3: Isaura gone since Emrys was five (he is 15, so ten years). B1 ch.11 also says ten years.
 - B7 ch.32: "since I was seven". Later chapters say eleven years.
 - At 18 in Book 7, "since five" would be thirteen years; "since seven" gives eleven.
 - Books 1 to 4 are frozen, so Book 8 must not restate an age that sharpens this. Searched across B1, B4 and early B7, not a full audit.
