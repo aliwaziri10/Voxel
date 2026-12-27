@@ -1,7 +1,7 @@
 # Book 8 read notes: Book 4
 
 ## Progress
-- Chapters 1 to 30 read in full (2026-12-28 IST). NEXT: Book 4 chapter 31.
+- Book 4 is complete: all 40 chapters read in full (2026-12-28 IST). NEXT: Book 5 chapter 1.
 
 ## Chapters 1 to 10
 **Rules**
@@ -59,3 +59,24 @@
 - The line through her figure is black (ch.20) but "red ink" (ch.28).
 
 **Action used:** boot-room escape and wall-jump (ch.21), pipe crawl (ch.23), door-as-stretcher climb (ch.24), sleepwalk to the ring and tackle (ch.26), signed-paper trap (ch.25, ch.28).
+
+## Chapters 31 to 40
+**Rules**
+- Fourth mastery: Emrys can unseat any hold, at great distance; in anger it loosens floors and Standings (ch.35, ch.36).
+- Held tight at his skin it shields against force (ch.36).
+- The plate takes what a walker carries (Gift, pride, question, grief); with Emrys's "stone" gone it cannot draw him (ch.39, ch.40). The Speaker, with no Gift, feels nothing.
+- The Well breathes out after thirty years, then breathes normally (ch.36, ch.39).
+
+**Unpaid clues / promises**
+- Isaura is below, answering and counting (ch.40).
+- Her waxed cord is an unread page; so is the flour-bin lid. Linnea will read them over winter (ch.39, ch.40).
+- Ferrow will hunt him when he goes down, with what the Speaker gives him (ch.38).
+- Descent by shaft after the spring Rite (ch.40).
+- Speaker's grey books: the plate "wants a walker"; she will not seal it (ch.39, ch.40).
+- Sorrel: the Well is waiting for someone (ch.40).
+- Terms: no watch on the plate (ch.37).
+
+**Minor check**
+- Only a fathom of cord comes up, but Linnea says "a mile" (ch.40).
+
+**Action used:** paper-and-silence duel (ch.31), roof flight home (ch.32), wall climb under the sill and dive (ch.34, ch.35), Well blast (ch.36), plate walk (ch.40).
