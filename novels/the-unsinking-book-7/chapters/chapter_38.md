@@ -1,6 +1,6 @@
 # Chapter 38: The Sitter
 
-The cuff did not want to come off. She had worn it, I suppose, through many winters, and her wrist had swelled that day where the ring had dragged at it, and the band would turn but it would not pass the heel of her hand. She worked at it without any sign of impatience. Under her the knock had stopped, and the black line round the lid stood a finger and a little over.
+The cuff did not want to come off. She had worn it, I suppose, through many winters, and her wrist had not gone down since the ring dragged at it, and the band would turn but it would not pass the heel of her hand. She worked at it without any sign of impatience. Under her the knock had stopped, and the black line round the lid stood a finger and a little over.
 
 "Henrik," she said, and held out her arm.
 
