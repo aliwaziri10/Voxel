@@ -125,3 +125,7 @@ ch.32 READ [VERIFIED]. No change.
 ch.33 READ [VERIFIED]. FIXED: "Three turns of cord lay round the arm below the elbow," -> "Three turns of cord had slid down below the elbow,"
 ch.34 READ [VERIFIED]. No change.
 ch.35 READ [VERIFIED]. No change.
+
+## Second full read, 2026-12-28 IST (Claude Sonnet 5.6)
+
+CLAIMED ch.36 to 40.
