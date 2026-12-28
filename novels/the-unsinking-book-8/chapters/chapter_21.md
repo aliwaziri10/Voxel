@@ -48,7 +48,7 @@ I got to my feet. It took me two attempts. By the time that I was upright there 
 
 Sorrel walked several paces. "He didn't know it was me," she said. "He called me Master Thale."
 
-"She's had the whole road down," said Hesper, arriving, and set the bowl on the edge of the lid. "Twelve landings of it. Slower, I said. Sit down, I said. Hold the rail. Would she?" She took off the cloth, looked into the bowl, and put the cloth back. "Stone cold. Well, she don't know what heat is, I suppose."
+"She's had the whole road down," said Hesper, arriving, and set the bowl on the edge of the lid. "Twelve landings of it. Slower, I said. Sit down, I said. Hold the rail. Would she?" She took off the cloth, looked into the bowl, and put the cloth back. "Stone cold. Well, them that's hungry won't mind."
 
 Sorrel was not attending to the bowl. She had stopped at the rim. She looked at the Speaker, and the Speaker looked back at her through the wet spectacles with mild inquiry, and nothing whatever passed between them that I could see. Then Sorrel knelt and unlaced her own boots.
 
@@ -56,7 +56,7 @@ Sorrel was not attending to the bowl. She had stopped at the rim. She looked at 
 
 "They've got grit. It'll hurt, after, when I can't get them off."
 
-She set them side by side on the dust, toes outward. She took a heel of bread from her pocket, considered it, and gave it to Fitch, who received it with real alarm. She took out a gray pebble and looked at that for longer, and put it back.
+She set them side by side on the dust, toes outward. She took a heel of bread from her pocket, considered it, and gave it to Fitch, who received it with real alarm.
 
 I knew what I was seeing. I had lain on that stone with the tail of a line in my lip and made very nearly the same arrangements in my head, only mine had not included any tidying.
 
@@ -82,7 +82,7 @@ That was the clever part, and it was dreadfully clever. For once the sitter was 
 
 "Em," said Sorrel, over her shoulder. "Get her from behind. If you don't I'll be half in, and she'll break, and very likely the lid. You know she will."
 
-She had the words exactly. They were the Speaker's own.
+She had the words very nearly. They were the Speaker's own.
 
 I got behind. What else was there to do? If there were two persons jammed in that place and one of them struggling, the thing would go badly in any event, and I told myself that this was why I knelt, and got my elbows up. It may even have been why. I watched my own arms go round, gray to the wrists with dust. The Speaker's hair smelled of rain.
 

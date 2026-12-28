@@ -38,7 +38,7 @@ So it was to be me. Sorrel would lie with her ear down and lift one finger, and 
 
 I knelt at the north of the lid, where I could see the finger. That put me face to face with the Speaker.
 
-She had been very quiet while we worked. Once she asked Hesper what the men were doing, and was told that they were mending the step, and thought it high time. Hesper had coaxed the cold broth into her, a spoonful at a time, not that she could taste it. Now she had put on her spectacles again, and the trouble was still in her face, but it was growing dim at the edges. I saw her go to look for it and be uncertain where she had left it. The line sank by a hair.
+She had been very quiet while we worked. Once she asked Hesper what the men were doing, and was told that they were mending the step, and thought it high time. Now she had put on her spectacles again, and the trouble was still in her face, but it was growing dim at the edges. I saw her go to look for it and be uncertain where she had left it. The line sank by a hair.
 
 "Now," said Sorrel.
 
@@ -46,9 +46,9 @@ She had been very quiet while we worked. Once she asked Hesper what the men were
 
 It was not at all what I expected. She had gone past the dinner and the season's crying, to the lid, and the rain, and the night after the exchange.
 
-"*I told her. A little while after she asked again. I told her. She asked a third time, and then she saw my face, and she said, I have asked you that. I said yes. She said, how many times? I did not like to say. She said, put it down, then. Put down every time. When the girl comes back she is to read me the number, so that I shall know how far I have gone, and not be foolish about it.*"
+"*She asked me the day of the week. I told her. A little while after she asked again. I told her, and then she saw my face, and she said, I have asked you that. I said yes. She said, how many times? I did not like to say. She said, put it down, then. Put down every time. When you come back you are to read me the number, so that I shall know how far I have gone, and not be foolish about it.*"
 
-Linnea stopped. She did not have to look for the number. "Three," she said. "That night it was three."
+Linnea stopped. She did not have to look for the number. "Two," she said. "Before we left it was two."
 
 The Speaker's chin lifted. "And how many is it now?"
 

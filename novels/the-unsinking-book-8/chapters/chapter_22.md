@@ -36,7 +36,7 @@ Linnea looked at the book. It lay open in Cindra's lap, stiff with salt. She cou
 
 "Back," said Linnea. "Further. Past the salt. There. No, one more."
 
-She did not begin with the spring. She went a great way further back than I expected, to a thing that the Speaker had said of herself on the road, late at night, when she could not sleep for her hip and supposed that the girl with the pencil was only minding the fire.
+She did not begin with the spring. She went a great way further back than I expected, to a thing that the Speaker had said of herself on the road, late at night, when she could not sleep for her hip and supposed that the girl with the pencil was only minding the lamp.
 
 "*She said,*" read Linnea, "*that when she was little she was put to copy the names of the landings from the top to the bottom, and that she always spoiled the sheet at the seventh, and had to begin again, and that she has never liked the number.*"
 
@@ -58,7 +58,7 @@ The line stood as thick as a straw. It had not moved for a page. The Speaker lis
 
 "She sounds a tiresome woman," she said.
 
-"She was, very," said Linnea. Her voice had nearly gone. "She took the best of the fire. She never once carried her own blanket. Turn, Auntie."
+"She was, very," said Linnea. Her voice had nearly gone. "She had the driest place every time. She never once carried her own blanket. Turn, Auntie."
 
 "What's this with the line under it?"
 
@@ -160,7 +160,7 @@ Sorrel had not stirred. She lay as flat as a dropped glove with her ear to the s
 
 "Weather," said Sorrel.
 
-She had never heard the least breath of it from under that lid. I had watched her try, all the spring, and give up, and say that there was no more in it than in a shut box.
+She had never heard the least breath of it from under that lid. I had watched her try, in the spring, and give up, and say that there was no more in it than in a shut box.
 
 "What sort?"
 
