@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `339742f8` (2026-12-28 18:48 IST).
+Built from commit `d09ee735` (2026-12-28 18:49 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 27 | 27 | 2026-12-28 18:48 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 18:47 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 18:48 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d09ee735` 2026-12-28 18:49 IST: Claim Book 8 ch.28-30
 - `339742f8` 2026-12-28 18:48 IST: Book 8 ch.27: drop unproven distance, fix Gaffer line that clashed with B6/B7
 - `b7af6169` 2026-12-28 18:46 IST: Book 8 ch.26-27: fix wedge count, three-day walk, Gaffer timing
 - `c4b17762` 2026-12-28 12:32 IST: Release Book 8 ch.25-27 claim
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6141a312` 2026-12-28 12:10 IST: Book 8 ch.21-23: new chapters
 - `58d69a80` 2026-12-28 12:08 IST: Book 8: extend writing claim to ch.23
 - `a756a440` 2026-12-28 12:07 IST: Book 8 ch.21-22: writing claim
-- `63d80e74` 2026-12-28 11:52 IST: Book 8 ch.19-20: new chapters, ledger and log
