@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `94dd4b47` (2026-12-28 10:09 IST).
+Built from commit `a5dd75e8` (2026-12-28 10:11 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 0 | 0 | never | never | no chapters here |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 10:04 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 10:09 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a5dd75e8` 2026-12-28 10:11 IST: Book 8: 40-chapter peak ladder and quality bar (draft)
 - `94dd4b47` 2026-12-28 10:09 IST: Book 8: draft beat map, chapters 1 to 10
 - `89fb5fb8` 2026-12-28 10:04 IST: Handoff: Book 8 direction approved, beat map next
 - `e96eab3d` 2026-12-28 10:04 IST: Book 8 direction approved by Zia
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `ad34228b` 2026-12-28 08:44 IST: Book 8 Round 5: adversarial review of the plan, with decisions
 - `45d0359d` 2026-12-28 08:39 IST: Book 8 plan: free it slowly (direction approved by Zia)
 - `61c4de8f` 2026-12-28 08:35 IST: Book 8: Book 7 read complete, Round 4 findings
-- `06f9697c` 2026-12-28 02:20 IST: Book 8 read notes: Book 7 ch.21-30
