@@ -38,7 +38,7 @@ She looked at them. They were an inch off the ledge.
 
 "It's late these days," I said. "It comes an hour after. More."
 
-"It was an hour since the first one an hour ago."
+"It's been more than an hour since the first one."
 
 I added a stone to the belt. It was not a river stone, there being no river, and it did not do the work of one.
 
@@ -70,9 +70,19 @@ The woman looked to see. It was not much of a look. It was enough for Sorrel, wh
 
 Linnea shut her eyes. A line ran up the slab from under her fingers to the top, and the outer half of it stood for a moment as though thinking, and then it went over the edge in one piece.
 
-"That's me done for a bit," she said, and sat down on the planks. Her Gift does not go far, so deep below her own Terrace, and we had not been at the bottom of it yet. "Somebody else be clever."
+"That's me done for a bit," she said, and sat down on the planks. So far below her own Terrace she has only half of what she has at home, and she had very nearly spent it. "Somebody else be clever."
 
-The afternoon was all like that. We got one cut ladder behind us and two ahead. We ate the crusts. About the third hour past noon my knees began to drift up when I sat, and Sorrel tied me to Fitch without asking either of us, and from then on I made my crossings with a line trailing and had to be hauled in at the far end like washing. Each time they hauled me in I untied, and went back.
+The afternoon was all like that. We got one cut ladder behind us and two ahead. We ate the crusts.
+
+We ate them on a ledge where a line had been cut at both ends and left lying. It was not one of the Office's. It was thin and much spliced, and a child's tin cup was still tied to it by the handle, for catching water off a seep. Lucan picked up the cup. He held it for much longer than there was any need to.
+
+"There's people use them," said Lucan. "That's what the man told him, under the window." He turned the cup over. "My father heard it. He's never missed a word in his life. He had a think, and then he said all of them."
+
+"You couldn't have stopped him."
+
+"I could have stayed. He'd have had no cause." He looked into the cup. "That isn't me wishing that I had. I'm only doing the sum." He worked the knot off the handle, very carefully, and buttoned the cup inside the good coat. "Whoever owns this is going to want it back," he said, "and I mean to know where it is."
+
+About the third hour past noon my knees began to drift up when I sat, and Sorrel tied me to Fitch without asking either of us, and from then on I made my crossings with a line trailing and had to be hauled in at the far end like washing. Each time they hauled me in I untied, and went back.
 
 Why did I not send them on and rest? I thought of it. There is nowhere to rest on that wall that the Office does not know.
 
@@ -84,11 +94,11 @@ I could not get to him. I was on my back in the air at the end of Fitch's good h
 
 Linnea did not get up from her knees. She set the case on the rock between them and laid her palm on the lock. There was that small clean sound. She lifted out the book.
 
-"You've got a card," she said, "with both sides written."
+"I've got your card," she said, "with both sides written."
 
-"No, miss. You've got it."
+"I know, miss," said the young man unhappily.
 
-She felt in her shirt. So she had. "*Received, one book*," she read. "*Written pages*, and the number. I said I'd count them when I got it back."
+She drew it out of her shirt. "*Received, one book*," she read. "*Written pages*, and the number. I said I'd count them when I got it back."
 
 "I've been told to cut this rope."
 

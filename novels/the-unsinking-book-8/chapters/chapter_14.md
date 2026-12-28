@@ -2,6 +2,8 @@
 
 Lucan knocked, and I very nearly fell on him.
 
+An hour earlier I had set Linnea down on a ledge at the back of the house, and the price of it had just come due.
+
 I was not meant to be where he could see me. I was meant to be at the back. But the back of Delver Valcourt's house had gone into the Well, and to get to it one has to go round by the front and over the edge, and I was still going round, on the end of Fitch's line, at about the height of the gutter, when the knocker banged under my stomach. I seized a drainpipe. It came away. Fitch reeled me in very fast and I passed over the ridge tiles with the pipe in my arms.
 
 "Stop bringing things," said Fitch.
@@ -24,7 +26,7 @@ The dining room floor had a slope to it now, down toward us. They had wedged the
 
 "That's yours," said Delver Valcourt. He drew out the chair at his right hand. It was the chair that was farthest from the drop. "We left it where it was."
 
-Lucan looked at the chair. He looked a long time at what was on the table beside the plate. It was a sheet of paper under a pane of glass, in a plain wooden frame, leaning on the salt cellar. It had three creases across it. I could not read it from where I hung. I did not need to. There was one word at the foot, small and upright.
+Lucan looked at the chair. He looked a long time at what was on the table beside the plate. It was a sheet of paper under a pane of glass, in a plain wooden frame, leaning on the salt cellar. It was the sheet from Cindra's kitchen, with a grain or two of sand still stuck in the ink. I could not read it from where I hung. I did not need to. There was one word at the foot, small and upright.
 
 "I've had it where I can see it," said his father. He sat, and shook out his napkin. "I was angry for a day. After that it occurred to me that I had brought up a son who would not write what he did not mean, in his own father's presence, with his dinner waiting. I don't know that I could have done it at your age." He cut a slice of the fowl and laid it on Lucan's plate. "I don't know that I could do it now."
 
@@ -114,7 +116,7 @@ I saw Lucan take that. It went through his shoulders. He swayed toward the hall,
 
 It did not slam. It is a heavy door and well hung, and it swung across the light and met the frame with a soft, solid sound, and the latch dropped. We could see the father, from our side, through the arch. He stood where he was on the bottom stair with the candle in one hand and the other still held out. He did not rush to open it. He looked at the inside of the door.
 
-I went round by the roof to meet Lucan, badly, and found him sitting on the mule block with the case in his lap and the good coat still on. He was not making a noise. His face was wet all over.
+I went round by the roof to meet Lucan, badly, and found him sitting on a step across the lane with the case in his lap and the good coat still on. He was not making a noise. His face was wet all over.
 
 "Don't," he said.
 
@@ -128,9 +130,9 @@ I went round by the roof to meet Lucan, badly, and found him sitting on the mule
 
 Fitch came down the outside stair of the next house and looked at him, and then felt in his own shirt and produced a crust and put it in Lucan's hand without speaking. Lucan held it on top of the case.
 
-A bell started up inside the house. A handbell. Above our heads, on the front, a window went up, and there was the candle again and the nightshirt. He did not look down at us. He spoke to the gray coat who had come panting back with a piece of drainpipe, in a perfectly level voice.
+A bell started up inside the house. A handbell. Across the lane, on the front of his father's house, a window went up, and there was the candle again and the nightshirt. He did not look at us. He spoke to the gray coat who had come panting back with a piece of drainpipe, in a perfectly level voice.
 
-"The persons on the step have the Office's property," said Delver Valcourt. "They will attempt the wall. You will rouse the post at the hoist. Every line below the first landing is to be cut."
+"The persons across the lane have the Office's property," said Delver Valcourt. "They will attempt the wall. You will rouse the post at the hoist. Every line below the first landing is to be cut."
 
 "All of them, sir? There's people use them."
 

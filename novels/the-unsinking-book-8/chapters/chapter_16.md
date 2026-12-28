@@ -60,9 +60,29 @@ Then my aunt got up. She did not climb on anything. "I've hauled on that road si
 
 They began to count at dusk and the pipes were still talking when the lamps wanted oil. Every Band had a voice. Those with none had their say and no more, which left out Sorrel, and left out me. I had not thought about it until the first hands went up and I found that mine had nothing on it to show.
 
+It struck me then, as I came slowly round on the rope, that the vote would cost me nothing whichever way it went. Lift is not a Gift. So far as I knew, no hand in the market could take it off me. I had hung up there and told a street full of people to put down the best thing that they had, and I was not putting down so much as a boot.
+
+Sorrel had drawn her feet up on to the beam. For a long while she watched the hands and did not make a single remark, which with her is a bad sign.
+
+"If it's keep," she said, "who goes down after her?"
+
+"It won't be keep."
+
+"You don't know. You're only on a string." She wound the end round her fist. "If it's keep, there's got to be one. And when that one's used up there's got to be another one."
+
+I knew the sum that she was doing. I had heard her shout it from a mule block. No house to fall down, nobody short of a dinner, half of them not knowing what she was called.
+
+"It isn't going to be you," I said.
+
+"You don't get to say. You haven't got a Band either."
+
+"I've got the other end of this."
+
+"*I've* got the other end," said Sorrel. "You've got the ankle." She tied her end round her own wrist, left end first, and put a second knot on top, and did not look at me while she did it. "There," she said. "Now you can't go off."
+
 Fitch was under the beam, sitting on an upturned crate with his arm in its strap. He had not opened his mouth all evening. By and by Sorrel let out enough line for me to come down to him, and I hooked my ankle under the crate.
 
-He had the egg in his hand. I had not known that he had kept it, the round one from the goat path, gone hard and pale. He turned it about in his fingers.
+He had the egg in his hand. I had not known that he had kept it, the little round one of red clay that he had made on the goat path, gone hard and pale. He turned it about in his fingers.
 
 "Fitch."
 
@@ -72,9 +92,9 @@ He had the egg in his hand. I had not known that he had kept it, the round one f
 
 He did not look up.
 
-I knew what I was asking. He was the large one, the hungry one, one of seven, who was sent for when a thing wanted eating. Then he went down to the Second and came back able to close iron with his hands, and people came to the door and asked for him by name. I had seen what it did to his back. He stood differently. I was asking him to put that down on the floor and get nothing in its place, for a woman he had met for less than a month, because I said so.
+I knew what I was asking. He was the large one, the hungry one, one of seven, who was sent for when a thing wanted eating. Then he went down to the Second and came back able to close iron with his hands, and people came to the door and asked for him by name. I had seen what it did to his back. He stood differently. I was asking him to put that down on the floor and get nothing in its place, for a woman at the bottom of the world, because I said so.
 
-"If it goes up," I said, "yours goes. All of it. It won't be small. It'll be nothing. I want you to know that I know what that's like for you, or I think I do, and that if you put your hand up the other way I won't—"
+"If it goes up," I said, "yours goes. All of it. It won't be small. It'll be nothing. I want you to know that I know what that's like for you, or I think I do, and that if you put your hand up the other way I won't think the less of you, not ever, and another thing is"
 
 He put his hand up. He put it up the right way, the good one, with the egg in it, and held it there above his head for the teller to see.
 
@@ -94,6 +114,6 @@ It was past the middle of the night when Dross got the last of it up the pipe. T
 
 There was no cheering. The young hauler with the shoulders looked at his hands for a long while, and then he picked up his coat and walked home. The old woman was still crying. Whether it was the same crying I could not tell. Seven persons. I could have found seven who had put up their hands because a boy was hanging over them looking pathetic.
 
-"That's it, then," said the Gaffer. He got down off the barrel and nobody helped him. "We've bought it. God knows what."
+"That's it, then," said the Gaffer. He got down off the barrel and nobody helped him. "We've bought it. Nobody knows what."
 
-Dross had his ear to the pipe. He was flapping his free hand at us. "There's a woman," he said. "Low pipe. From the Sixth." He listened, and for once he did not give it in his crier's voice. He gave it in hers, very fast and flat. "*It's Maud. They've had the carter out, he couldn't stand. They've shut the inner door and they're holding it. He's in there on his own.*"
+Dross had his ear to the pipe. He was flapping his free hand at us. "There's a woman," he said. "Low pipe. From the Sixth." He listened, and for once he did not give it in his crier's voice. He gave it in hers, very fast and flat. "*It's Maud. They've had the carter out, he couldn't stand. They've shut the inner door and they're holding it. Ferrow's in there on his own.*"
