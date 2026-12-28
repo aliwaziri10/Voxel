@@ -28,3 +28,11 @@
 - Later the same day: invented material removed from ch.22 and 23 and replaced with B7 ch.38/39 material. Sub-beat added to ch.22.
 - ch.24: written and read by the drafting session, 2026-12-28 IST. SCANNED. Not an independent read.
 - ch.25, 26, 27: written by the drafting session, 2026-12-28 IST. SCANNED with scripts/unsinking_audit.py --check. FACTS against beats ch.25 to 27, B7 ch.9, B8 ch.16 to 18. Not an independent read.
+
+## After ch.31. NEXT is ch.32.
+- Up on the stage: the carter with the broken leg, and Cindra (without her stick). Eight left on the lid.
+- The stage post broke at the pit mouth; both got off. Nothing more goes up or down except on the end of a line.
+- Cindra raises a relay of turns from the Rim: at least a thousand walking down, Fitch's mother and all six others among them.
+- Sorrel stays on the lid, tied to Emrys. Hesper tying a fresh knot at his waist.
+- Towns emptying; a washing floor gone from the Fourth.
+- The Office hoist that serves all the landings has been cut. Who cut it: still being argued.
