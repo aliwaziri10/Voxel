@@ -45,3 +45,8 @@ Read in full from the live files; checked against the beat map (ch.14 to 16), le
 READ in full by the writing session, SCANNED with scripts/unsinking_audit.py (word floor met, no dashes or hedge words; name flags are canon names and sentence starts). FACTS checked against Book 7 ch.16, 28, 35, 38 to 40, Book 3 ch.34, Book 4 (Ferrow cut the name himself) and the canon locks.
 - ch.17 READ FIXED (commit 1e6cd781).
 - ch.18 READ FIXED (commit 1e6cd781).
+
+## 2026-12-28 IST, ch.17 and 18 second pass (Claude, chat with Zia; same author, not an independent read)
+FIXED: ch.17 cuff is in Ferrow's coat, not on his wrist (B7 ch.40, B8 ch.9); ch.17 pillar memory now matches B1 ch.40; ch.18 Fitch has one draw at that depth (Deep Ache); ch.18 Linnea earned Shale, not "each Terrace of it".
+CHECKED by search and passage reads in Books 1 to 7, not by reading all seven in full.
+OPEN: no page found that says at which Terrace the stage stops; series CANON_LOCK says the pillar name was cut on Ferrow's order, B4 ch.38 says he cut it himself.

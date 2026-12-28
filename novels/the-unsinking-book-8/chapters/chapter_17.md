@@ -106,13 +106,13 @@ When he had dipped it in the cup and got it down, a morsel at a time, I asked fo
 
 "I can."
 
-"If you fall off that chair, Delver Valcourt takes it off your wrist."
+"If you fall off that chair, Delver Valcourt takes it out of your coat."
 
 "He must first take down a slab that his own officer raised, in the sight of all of you. I do not say that he will not. I say that it will occupy him." Ferrow turned his head to the lamp. "And if I pass it out, Master Thale, who carries it? A girl with a lame knee? A child? There are gray coats on every stair between this door and the Rim. It is a stone that says who may sign. A man would break a great many things to get it off a person on an open road. I do not propose to have him break any of you."
 
 I did not answer at once. I was trying to find the other reason.
 
-With Ferrow there always had been one. He had cut my mother's name fresh into a pillar, once, with his own chisel, and lain in the thorn to see what came. I came. I had stood there with the chips of it under my boots, so glad that I could not speak. Since then I had never heard him say a plain thing without looking underneath it, and here he sat with the one piece of stone that could close this hall, telling me that it was safer with him.
+With Ferrow there always had been one. He had cut my mother's name fresh into a pillar, once, with his own chisel, and lain in the thorn to see what came. I came. I had stood on the swept ground in front of it with my head gone quite empty, and then I had knelt, wanting so much to be told that it was hers. Since then I had never heard him say a plain thing without looking underneath it, and here he sat with the one piece of stone that could close this hall, telling me that it was safer with him.
 
 "Why should I believe you?" I said.
 

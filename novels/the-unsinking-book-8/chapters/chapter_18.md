@@ -70,9 +70,9 @@ Fitch sat down with his back against the iron upright. He took a long while look
 
 "There," said Fitch. His forehead was wet. "Now if you fall you've got to pull the whole lot down."
 
-"That's a lot of draws, Fitch."
+"That was your only draw, Fitch."
 
-"It's all the draws." He opened his eyes and looked at the bent iron, and did not stop looking. "I might as well. I'll not want them, will I? I voted."
+"It was a good one." He opened his eyes and looked at the bent iron, and did not stop looking. "Might as well be the last. I'll not want any more, will I? I voted."
 
 Linnea was busy with a knot. Her fingers stopped.
 
@@ -126,7 +126,7 @@ She went down. I lay on the lip with my heels beginning to rise behind me and wa
 
 "Me. The Shale. I've got my hand flat on it and it's only iron." She was breathing quickly. "It's cold. I didn't know it was cold. I've always known where it would go if I asked, all the way along, and there's nothing. It's a lump."
 
-She had had the Shale for barely a year and a half. I had watched her earn each Terrace of it with a bad leg and no patience, and she used it as easily as she used her pencil. There was nothing that I could send down to her. I could not lighten her by the weight of an apple. I put my whole arm over the edge, and it hung there, heavy and stupid, a yard of useless sleeve.
+She had had the Shale for barely a year and a half. I had watched her earn it with a bad leg and no patience, and she used it as easily as she used her pencil. There was nothing that I could send down to her. I could not lighten her by the weight of an apple. I put my whole arm over the edge, and it hung there, heavy and stupid, a yard of useless sleeve.
 
 "Come up," I said. "We'll think of another way."
 
