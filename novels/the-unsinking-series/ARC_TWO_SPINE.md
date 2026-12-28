@@ -34,3 +34,6 @@ Written 2026-12-19 IST for Zia (delegated). This is NOT a beat map. It lists wha
 - No chapter below 3 and every chapter opens inside a problem (ARC_TWO_DECISIONS.md, section 7).
 - Do not repeat a set-piece shape across Arc Two books: Book 5 uses descent by rope, a hunt in the dark, a closing street, a crossing over an open drop. Book 6 must not repeat these.
 - Book 5 ends with the ache already begun; Book 6 must open inside that problem.
+
+## Override (2026-12-28 IST, decided by the reviewer at Zia's request)
+Through-line 3, Book 8, and P4 ("Ferrow goes first"): Ferrow no longer goes down to the lid to die. He dies in the upper hall seat. See BOOK_8_DECISION.md, item 4.
