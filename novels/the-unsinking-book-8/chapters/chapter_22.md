@@ -54,6 +54,26 @@ A chip of stone as large as my thumb came down out of the dark and struck the li
 
 "That's the wall," said Hesper. "That's the whole shaft grinding its teeth. Don't stop, love, it's only your head."
 
+Cindra turned the page. The salt had glued two leaves together, and she parted them with her thumbnail, breathing through her mouth, and one of them tore a finger's length up from the foot. Linnea made a sound that she had not made over either of her hands.
+
+"It's paper," said my aunt.
+
+"It's written on."
+
+"Then it'll bear a bit of handling." Cindra smoothed the tear down against her knee and held it there with the side of her palm. The wet came through from the other side almost at once, and the pencil on that leaf began to shine, so that it could be read only by bringing one's nose to it. Hesper stripped the cloth off the bowl, shook it, and held it over the book with both hands, like a woman saving washing. She held it very badly. It hung in front of Linnea's face.
+
+"Higher," said Linnea.
+
+"I've got arms this long and no longer, my love. You should've brought a tall one."
+
+Fitch was the tall one. He got up on his knees at once, took two corners of the cloth in his one hand and could not think what to do about the other two, and at last gathered them in his teeth. So he knelt over the book, stretched like an awning, and whenever he wished to remark upon anything he had to say it through linen. He remarked several times. I gathered that the cloth tasted of onion.
+
+The Speaker had watched all this with real concern. "You are spoiling your book," she said.
+
+"It's yours," said Linnea. "I'm only carrying it."
+
+The old woman had nothing to say to that. She folded her hands in her lap, as one does who has been told that she may wait, and waited.
+
 The line stood as thick as a straw. It had not moved for a page. The Speaker listened with her head on one side and an air of the greatest interest, as to the history of a person in another town.
 
 "*She said, I am very frightened, my dear,*" read Linnea, "*and if you give me a quarter of an hour I shall find an excellent reason to do otherwise. I am good at it.*"
