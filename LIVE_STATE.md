@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `10d98063` (2026-12-28 10:03 IST).
+Built from commit `e96eab3d` (2026-12-28 10:04 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,12 +31,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 01:17 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 10:03 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `e96eab3d` 2026-12-28 10:04 IST: Book 8 direction approved by Zia
+- `2c27780d` 2026-12-28 10:03 IST: Handoff: point Book 8 to the decision sheet
+- `f3bfcf7c` 2026-12-28 10:03 IST: Arc Two spine: note override of Ferrow's death place
 - `10d98063` 2026-12-28 10:03 IST: Book 8 decision sheet: items 3 and 4 decided, Crown rule reworded
 - `fed7b5cf` 2026-12-28 10:00 IST: Book 8: decision sheet for Zia, discussion closed
 - `8f75c152` 2026-12-28 09:58 IST: Book 8 Round 9: final objections to Round 8
@@ -49,6 +52,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `06f9697c` 2026-12-28 02:20 IST: Book 8 read notes: Book 7 ch.21-30
 - `eefd3fed` 2026-12-28 02:20 IST: Book 8 read notes: Book 7 ch.11-20
 - `4f2fe26c` 2026-12-28 02:19 IST: Book 8 read notes: Book 7 ch.1-10; tidy Book 6 notes
-- `48a7be7c` 2026-12-28 02:19 IST: Book 8 read notes: Book 6 complete (ch.31-40)
-- `c813478c` 2026-12-28 02:19 IST: Book 8 read notes: Book 6 ch.21-30
-- `c4f1a960` 2026-12-28 02:18 IST: Book 8 read notes: Book 6 ch.11-20
