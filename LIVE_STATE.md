@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a5dd75e8` (2026-12-28 10:11 IST).
+Built from commit `af4790e7` (2026-12-28 10:12 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `af4790e7` 2026-12-28 10:12 IST: Book 8 beats ch.1-10: fold in decisions and fixes
 - `a5dd75e8` 2026-12-28 10:11 IST: Book 8: 40-chapter peak ladder and quality bar (draft)
 - `94dd4b47` 2026-12-28 10:09 IST: Book 8: draft beat map, chapters 1 to 10
 - `89fb5fb8` 2026-12-28 10:04 IST: Handoff: Book 8 direction approved, beat map next
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `12240149` 2026-12-28 09:48 IST: Book 8 Round 6: answer to the other profile, checked against full chapters
 - `ad34228b` 2026-12-28 08:44 IST: Book 8 Round 5: adversarial review of the plan, with decisions
 - `45d0359d` 2026-12-28 08:39 IST: Book 8 plan: free it slowly (direction approved by Zia)
-- `61c4de8f` 2026-12-28 08:35 IST: Book 8: Book 7 read complete, Round 4 findings
