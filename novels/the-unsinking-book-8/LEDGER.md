@@ -67,3 +67,13 @@
 - Well vote (ch.16, at the Fifth): for letting it up, by seven. Fitch voted for, and gave Emrys the red clay egg. Linnea and Lucan voted for.
 - Cindra, Gaffer, Sergeant, Counting Man: at the Fifth by the cart road.
 - Hall (ch.16 end, word from Maud): carter taken out, could not stand; inner door shut and held; Ferrow alone.
+
+## After ch.18 (Sep 19). NEXT is ch.19.
+- Emrys: Altitude 7. Float on him at the lip above the pit (ch.18). Holds Linnea's book, with her slips, inside his coat.
+- Linnea: split two Slate slabs at the hatch (ch.17). Below the line, on the chains at the cradle, with Hesper's pry bar and a lamp; no Gift there. The cradle hangs free, nothing under it; knocking it out will run both chains through the wheel while she stands on it (ch.18 end). CHECK B7 ch.35: two chains, two hooks, cradle of bars.
+- Fitch: anchored at the line by a bent iron strap on the last upright, holding her line in his left hand; used all his draws (ch.18). Right arm strapped.
+- Sorrel: stayed at the hall with her ear to the floor; her line went with Linnea; a short tail tied to Emrys's ankle.
+- Ferrow: ate Maud's crust (ch.17). Keeps the cuff. Gave three days, would not promise a fourth, from Sep 18. Said he was sorry about the pillar; Emrys believes him.
+- Hall: inner door and hatch behind a split Slate slab, gap too narrow to pass. Sergeant waiting with blankets; Maud and Hesper there; the Slate warden spent.
+- Knock: she stopped counting (ch.17), then knocked in a jumble (ch.18).
+- The stage sits at the top of its run; its rope is frayed in four places (Linnea, ch.18).

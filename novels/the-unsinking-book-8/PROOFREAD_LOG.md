@@ -40,3 +40,8 @@ Read in full from the live files; checked against the beat map (ch.14 to 16), le
 - ch.15 READ FIXED VERIFIED (commit 3d2d38f1). Muddled hour line; muddled Deep Ache line; card exchange; added Lucan and the tin cup on a cut line. 2,143 words.
 - ch.16 READ FIXED VERIFIED (commit 3d2d38f1). Dash removed; "less than a month" (no page support) replaced; the egg named as Fitch's red clay one; "He's in there" now names Ferrow; "God knows" removed; added Emrys's own stake and Sorrel on the beam. 2,042 words.
 - Checked and left: the Gaffer says "I'm Loam"; no earlier page was found by search that says so.
+
+## 2026-12-28 IST, ch.17 and 18 (written and proofread by Claude, chat with Zia; not an independent read). Claim released.
+READ in full by the writing session, SCANNED with scripts/unsinking_audit.py (word floor met, no dashes or hedge words; name flags are canon names and sentence starts). FACTS checked against Book 7 ch.16, 28, 35, 38 to 40, Book 3 ch.34, Book 4 (Ferrow cut the name himself) and the canon locks.
+- ch.17 READ FIXED (commit 1e6cd781).
+- ch.18 READ FIXED (commit 1e6cd781).

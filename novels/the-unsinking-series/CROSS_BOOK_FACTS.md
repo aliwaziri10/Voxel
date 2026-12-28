@@ -71,6 +71,8 @@ The scan counts cannot / do not / does not / did not / will not / would not / co
 | The Well votes to let the sky up, by seven persons; only Band wearers vote | B8 ch.16 | SET |
 | Every line below the first landing was ordered cut | B8 ch.14, 15 | SET |
 | Linnea has the book again | B8 ch.15 | SET |
+| Below the Floor line a Gift is gone | B8 ch.18 | SET |
+| Ferrow said three days, from Sep 18 | B8 ch.17 | SET |
 
 ## Rules
 Where this sheet and a chapter disagree, the live chapter and the book's PROOFREAD_LOG.md win; fix the sheet.
