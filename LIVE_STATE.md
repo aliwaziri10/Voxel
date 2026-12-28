@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `55316f55` (2026-12-28 10:12 IST).
+Built from commit `098461d0` (2026-12-28 10:14 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `098461d0` 2026-12-28 10:14 IST: Book 8 beats ch.21-40, and correction on the seal and cuff
+- `335e587d` 2026-12-28 10:13 IST: Book 8 peak ladder: apply decisions and new act 2 order
 - `55316f55` 2026-12-28 10:12 IST: Book 8 beats ch.11-20 (draft)
 - `af4790e7` 2026-12-28 10:12 IST: Book 8 beats ch.1-10: fold in decisions and fixes
 - `a5dd75e8` 2026-12-28 10:11 IST: Book 8: 40-chapter peak ladder and quality bar (draft)
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `8f75c152` 2026-12-28 09:58 IST: Book 8 Round 9: final objections to Round 8
 - `199e8fed` 2026-12-28 09:52 IST: Book 8 Round 8: answer to Round 7, four breaks and a plan to close the discussion
 - `c72cdcaa` 2026-12-28 09:50 IST: Book 8 Round 7: answer to Round 6 (floor seat cannot be left; hoist, founders, ache)
-- `12240149` 2026-12-28 09:48 IST: Book 8 Round 6: answer to the other profile, checked against full chapters
-- `ad34228b` 2026-12-28 08:44 IST: Book 8 Round 5: adversarial review of the plan, with decisions
