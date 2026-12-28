@@ -46,9 +46,9 @@ She had been very quiet while we worked. Once she asked Hesper what the men were
 
 It was not at all what I expected. She had gone past the dinner and the season's crying, to the lid, and the rain, and the night after the exchange.
 
-"*She asked me the day of the week. I told her. A little while after she asked again. I told her, and then she saw my face, and she said, I have asked you that. I said yes. She said, how many times? I did not like to say. She said, put it down, then. Put down every time. When you come back you are to read me the number, so that I shall know how far I have gone, and not be foolish about it.*"
+"*Toward daylight,*" read Linnea, "*she asked me what day of the week it was. I told her. A little while afterward she asked again.*"
 
-Linnea stopped. She did not have to look for the number. "Two," she said. "Before we left it was two."
+Linnea stopped. She did not have to look for the number. "Twice," she said. "Before we left it was twice."
 
 The Speaker's chin lifted. "And how many is it now?"
 
@@ -58,9 +58,7 @@ I watched her understand that. There had been nobody to hear her ask. For half a
 
 It was the best rise that could have been wished. It came slowly. It came level. A finger, two fingers, the breadth of a hand, and at each place the line paused and went on, with the warm air pouring out. I could see the edge of the thing that we were sitting on, gray and clean, with the letters in it. Fitch had his wedges ready. The carters had theirs.
 
-"*She said,*" read Linnea, hurrying, for she wanted all of it used while it was doing its work, "*do not let me forget the boy's name. I have done him an injury and I want to have it by me. Put it at the top of the page.*"
-
-"What boy?" said the Speaker.
+Linnea was turning on, hurrying, for she wanted all of the rise used while it was doing its work, but the Speaker did not wait to be read to. "Who was with me?" she said. "When I asked. There was someone."
 
 She was looking directly at me. She had nowhere else to look, since I was not two yards from her with my heels tucked under me and my beard full of grit. She looked at the beard and was not satisfied. She looked at the ears. Then she looked at my arms, which hung as they are apt to hang when I am not attending to them, turned the wrong way out.
 

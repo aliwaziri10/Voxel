@@ -36,19 +36,19 @@ Linnea looked at the book. It lay open in Cindra's lap, stiff with salt. She cou
 
 "Back," said Linnea. "Further. Past the salt. There. No, one more."
 
-She did not begin with the spring. She went a great way further back than I expected, to a thing that the Speaker had said of herself on the road, late at night, when she could not sleep for her hip and supposed that the girl with the pencil was only minding the lamp.
+She did not begin with the spring of the matter. She began at the end of what she had, with the hours before we left the old woman on the lid.
 
-"*She said,*" read Linnea, "*that when she was little she was put to copy the names of the landings from the top to the bottom, and that she always spoiled the sheet at the seventh, and had to begin again, and that she has never liked the number.*"
+"*She told us twice,*" read Linnea, "*that we were wasting lamp oil.*"
 
-The Speaker had been arranging her blanket. Her fingers stopped. "That is true," she said. "How do you know that?"
+The Speaker had been arranging her blanket. Her fingers stopped. "Well, so you were," she said.
 
-"You told me."
+"*She said, do not stand about.*"
 
-"I should not have told it to a stranger."
+"Very proper."
 
-"No," said Linnea. "You wouldn't."
+"*She said, my left shoe has come round. I should like it set straight. I am going to be looking at it.*"
 
-She went on. She read that the Speaker could not abide the skin on milk. She read that the first paper the Speaker ever signed was for the widening of a stair, and that she had signed it so large that there was no room for the date. She read that the Speaker had once been offered a house with a garden and had refused it, because the garden was on a slope, and had thought about that garden on most evenings since. She read it all in her writing-down voice, without any expression, and put nothing in.
+The Speaker looked down at her shoe. She considered it, and then considered the book, and drew her foot in a little under the edge of her skirt. Linnea went on in her writing-down voice, without any expression, and put nothing in.
 
 A chip of stone as large as my thumb came down out of the dark and struck the lid and skipped away. I looked up. There was nothing to see. Another followed it, farther off.
 
@@ -56,9 +56,11 @@ A chip of stone as large as my thumb came down out of the dark and struck the li
 
 The line stood as thick as a straw. It had not moved for a page. The Speaker listened with her head on one side and an air of the greatest interest, as to the history of a person in another town.
 
-"She sounds a tiresome woman," she said.
+"*She said, I am very frightened, my dear,*" read Linnea, "*and if you give me a quarter of an hour I shall find an excellent reason to do otherwise. I am good at it.*"
 
-"She was, very," said Linnea. Her voice had nearly gone. "She had the driest place every time. She never once carried her own blanket. Turn, Auntie."
+"She sounds a tiresome woman," said the Speaker.
+
+"She could be," said Linnea. Her voice had nearly gone. "Turn, Auntie."
 
 "What's this with the line under it?"
 
@@ -128,11 +130,11 @@ Linnea's mouth remained open. I nodded to her, and then I shook my head, and cou
 
 "*The next week,*" she said, lower, "*I signed a season's crying, and other people's children walked past this to get to whatever they were going to get to, and I knew what was under their feet, and they did not.*"
 
-"Fish," said the Speaker.
+"Dinner," said the Speaker.
 
-It was such an odd thing to say that Fitch looked about for one.
+It was such an odd word to pick out that Fitch looked about for some.
 
-"It was fish. At dinner." Her lips were gray. "There was a bone in it. I was extremely put out about the bone. I remember thinking that I would speak to somebody." She put her hand to her throat. "I had read that page not an hour before, and I was put out about a bone."
+"I went down to my dinner." Her lips were gray. "I remember going down. I remember that I was hungry, and that I was pleased to be done in good time." She put her hand to her throat. "I had read that page not an hour before, and I was hungry."
 
 She turned her spectacles on Sorrel and they stayed there.
 
