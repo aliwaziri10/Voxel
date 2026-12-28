@@ -32,7 +32,7 @@ I got my shoulder into the crowd. It would not open. These were people who had s
 
 "It'll stop it," said Sorrel. "She's frightened because she's forgetting. When she's frightened she moves, and when she moves it comes up. That's your houses. If I'm in there instead, I'm not forgetting anything. I'll sit still."
 
-There was a murmur. It was the murmur of persons who have at last been told something that they can use.
+There was a murmur. It was the murmur of persons who have at last been told a thing that they can use.
 
 "How long would you sit still?" That was the cooper. He put the question seriously.
 
@@ -54,7 +54,7 @@ I knew every piece of that. I had had it ready on the lid, lying in the wet. *I'
 
 And they had all said no. Four voices, and then Hesper, and then my mother. There were threescore voices here or more, and not one of them was saying it.
 
-A fat man near the front took off his hat. I thought for a moment that he was going to object. "God love her," he said. "God love the little thing." And then he put both hands together over his head and clapped.
+A fat man near the front took off his hat. I thought for a moment that he was going to object. "Bless her," he said. "Bless the little scrap." And then he put both hands together over his head and clapped.
 
 It went back through the crowd like fire through stubble. They cheered her. I saw the woman with dust to the elbows cheering with her mouth square and the tears running down, meaning every bit of it, sorry for her from the bottom of her heart and wild with joy that it was not going to be anybody of hers. The baker's widow did not clap. She sat on her blanket with her hands in her lap, and she was the only one.
 
@@ -125,6 +125,18 @@ He took a pen from the clerk. He set the paper on the lid of the flat case, unde
 "One passage," said a voice at my side. It was Lucan, who had arrived without any breath. "Down. Not up. Do you hear how he's put it, Em?"
 
 I heard. Sorrel did not. She was being carried up the road toward the hoist gate, very upright, with the woman with the dust on her arms walking alongside and trying to give her a boiled egg.
+
+I ran after them as far as the bread stall, where the baker's widow still sat. I do not know why I stopped. She had been a relief for the hall. She had stood at the chain with her blanket rolled, and before that she had done two turns in the hollow under the iron, and of all the people in that road she was the only one who knew what she had not clapped for.
+
+"You've sat," I said. "Tell them what it's like. They'd listen to you."
+
+"Would they?" She moved along to make room that I did not take. "It's three days, up there. You ache, and you know it'll stop. You count the lamp. The second night I cried for no reason and thought about my husband's feet." She smoothed the blanket over her knee. "I got up when I was relieved and I ran up the first flight. Me."
+
+"Then tell them."
+
+"And when they say, you've sat, you know the way of it, you're a widow with your children grown, why don't you go?" She looked at me and waited, and I had no answer to give her. "I wouldn't, boy. I've had the best part of my life and I want the rest of it. I'm not going to stand up and say so with that child stood there." Her mouth folded. "So I sat on my hands, and I'll have to live next to it."
+
+She had put them under her, both of them, and there they stayed while I ran on.
 
 "No," I said. I said it to her back, and then to the whole lot of them. "No. She isn't going. I don't care who accepts it."
 

@@ -25,3 +25,9 @@ READ in full by the session that wrote them (not an independent read). SCANNED w
 - B7 ch.38: left shoe, "She pulled the left end first", "a very poor knot". B7 ch.39: "I do not wish to be told"; the lid moving when Isaura's hand slid off her knee. B7 ch.40: the book entry, quoted exactly. CANON_LOCK_BOOK_7: the sitter does not ache and cannot rise alone.
 - Fixed before stamping: an Isaura statement with no earlier page behind it; the line and iron stump in the first sentence.
 - Books 1 to 7 and Book 8 ch.1 to 3 were not edited.
+
+## 2026-12-28 IST, ch.11 to 13 (drafted by Claude, chat with Zia)
+🔒 claimed, then released with this entry. READ by the writing session while drafting (not an independent read). SCANNED with scripts/unsinking_audit.py: remaining flags are sentence-start words. FACTS: B6 ch.34 seal line; B7 ch.36 (Sorrel offers, Emrys's "half forgotten" words) and ch.38 (how a sitter is drawn out).
+- ch.11: stamped READ, SCANNED, FACTS.
+- ch.12: stamped READ, SCANNED, FACTS. Fixed: under the 2,000 floor (added the baker's widow beat); a hedge word.
+- ch.13: stamped READ, SCANNED, FACTS. Fixed: a hedge word; a wrong word in Linnea's line.

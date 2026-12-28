@@ -48,3 +48,12 @@
 - Rim: heave; part of Delver Valcourt's house gone into the Well (his wife unhurt). Water butt split.
 - Delver Valcourt: has read the "read right" entry; keeps the book; first reading of the roll is at the Office door tomorrow (ch.11).
 - Ch.10 ends with her count stopping at one while the ground keeps rising.
+
+## After ch.13 (Sep 14). NEXT is ch.14.
+- Emrys: Altitude 7. Lift returning by degrees since the plate (a loaf's weight ch.11; hopped three rows ch.12; took weight off a house front ch.13). No Float since ch.6.
+- Roll: first reading done (ch.11, Sep 13), Dross as crier. Two readings left. Only persons on the roll (Ferrow, the carter) may answer, and they would have to leave the hollows.
+- The seal: only a Speaker sets it, nobody is Speaker without the Band, Ferrow has the Band. The party knows (ch.11).
+- Sorrel: offered in public to sit; Delver Valcourt wrote "Accepted", one hoist passage, downward only (ch.12). The friends refuse to let her sit and agree to take her to listen (ch.13). Her promise: "I'll promise if it can be helped." Line now on her wrist.
+- Cooper: carried her on his shoulders. Baker's widow: has sat two turns; did not clap (ch.12).
+- Lower street split and houses leaning (ch.13). Cindra's bakery prop collapsed.
+- Book: in the flat case, locked at night in the press in Valcourt's front hall; key in the drawer by the front door. Lucan: "I expect they'd let me in." (ch.13)

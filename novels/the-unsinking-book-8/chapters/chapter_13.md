@@ -94,9 +94,9 @@ She looked at me. She looked at Linnea, who had come up, and at Fitch with his o
 
 "Then I'll ask him." She pointed up the street. Delver Valcourt's clerk stood by the hoist gate with his sleeve rolled, watching us, with a paper in his hand. "He'll send a man. He'll send one that doesn't care if he breaks her."
 
-I wanted very much to hit something. There was nothing to hit that was not already falling down. He would, too. He would send a square young man with a cold, who had never heard that her head goes on your shoulder, and the man would take her by the wrists.
+I wanted very much to hit a thing. There was nothing to hit that was not already falling down. He would, too. He would send a square young man with a cold, who had never heard that her head goes on your shoulder, and the man would take her by the wrists.
 
-"Three" said Linnea. She had her pole planted and both hands on the knob of it. "Come on. All of you who've got a say. She's right about the weather and she's right that she'd hear it first, and we need that whether anybody sits or not. She's right that he'll send her without us." She let out a long breath. "And she's wrong about the seat."
+"Listen," said Linnea. She had her pole planted and both hands on the knob of it. "Come on. All of you who've got a say. She's right about the weather and she's right that she'd hear it first, and we need that whether anybody sits or not. She's right that he'll send her without us." She let out a long breath. "And she's wrong about the seat."
 
 "Wrong," said Fitch.
 
