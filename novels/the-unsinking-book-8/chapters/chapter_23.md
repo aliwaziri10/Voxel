@@ -32,7 +32,7 @@ They made eight. They made three more out of the stair rail, which had to be spl
 
 "I'm not loudest. Fitch is."
 
-"Fitch is under the rim with an armful of wedges. Do you want him with his head up, shouting?"
+"Fitch is down at the rim with a lapful of wedges. Do you want him with his head up, shouting?"
 
 So it was to be me. Sorrel would lie with her ear down and lift one finger, and when the finger dropped I was to roar. It seemed to me the easiest office that I had ever been given. I could not hold a hammer and I could not be trusted to set a stone. A child of five could have done what was left.
 
@@ -46,7 +46,7 @@ She had been very quiet while we worked. Once she asked Hesper what the men were
 
 It was not at all what I expected. She had gone past the dinner and the season's crying, to the lid, and the rain, and the night after the exchange.
 
-"*Friday, I said. A little while after she asked again. Friday, I said. She asked a third time, and then she saw my face, and she said, I have asked you that. I said yes. She said, how many times? I did not like to say. She said, put it down, then. Put down every time. When the girl comes back she is to read me the number, so that I shall know how far I have gone, and not be foolish about it.*"
+"*I told her. A little while after she asked again. I told her. She asked a third time, and then she saw my face, and she said, I have asked you that. I said yes. She said, how many times? I did not like to say. She said, put it down, then. Put down every time. When the girl comes back she is to read me the number, so that I shall know how far I have gone, and not be foolish about it.*"
 
 Linnea stopped. She did not have to look for the number. "Three," she said. "That night it was three."
 
@@ -126,7 +126,7 @@ She was. The round rose under her all the same, a hair and then a hair, without 
 
 "All that weather. It's been shut up with nowhere. Now there's a crack all the way round, and it's felt it, and it's leaning." She swallowed. "It's not angry. It doesn't know we're on top. It only wants to get out, Em, and it's going to keep on."
 
-The Counting Man had his bound hand spread on the Floor. His lips were moving. He was not counting knocks, for there were none. He was counting something that came very regularly, and then less far apart, and then less far apart again.
+The Counting Man had his bound hand spread on the Floor. His lips were moving. He was not counting knocks, for there were none. He was counting a thing that came very regularly, and then less far apart, and then less far apart again.
 
 "How long?" said Cindra, without looking up from the leg.
 

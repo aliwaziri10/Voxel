@@ -20,7 +20,7 @@ I had not thought of an after. Fitch thought of one for me. He let himself down 
 
 "I do not take dinner," said the Speaker. "I do not believe that I have taken it for a long while." She frowned at this, and her elbows gave, and the line closed by half.
 
-We let out our breath. Cindra went on binding Linnea's right hand as though there had been no interruption. The Counting Man lay with his ear to the ground, some way off, and raised one finger to show that the thing was quiet, and then the same finger again, pointing over his shoulder at the pit.
+We let out our breath. Cindra went on binding Linnea's right hand as though there had been no interruption. The Counting Man lay with his ear to the ground, a long way off, and raised one finger to show that the thing was quiet, and then the same finger again, pointing over his shoulder at the pit.
 
 "Stage," said the Counting Man.
 
@@ -108,7 +108,7 @@ That ought to have finished her. She had forgotten her office and her own name, 
 
 "I do not know who," said the Speaker. "I say it."
 
-She opened her fingers. Sorrel hung on. The Speaker drew back her right arm, which had been broken or nearly, and laid it across the child's front like the bar of a gate, and pushed. There was very little strength in it. A kitten could have got past. But Sorrel had not come all that way to fight a sick woman for a seat, and when the arm pushed she went, one foot and then the other, and sat down hard on the lid outside the chalk.
+She opened her fingers. Sorrel hung on. The Speaker drew back her right arm and laid it across the child's front like the bar of a gate, and pushed. There was very little strength in it. A kitten could have got past. But Sorrel had not come all that way to fight a sick woman for a seat, and when the arm pushed she went, one foot and then the other, and sat down hard on the lid outside the chalk.
 
 The Speaker let herself back into the hollow. She had raised herself perhaps the thickness of a coin. "I shall sit until she is gone," she said, to me, over her shoulder. "You may take your arms away, young man."
 
@@ -116,7 +116,7 @@ The line under us closed. It did not shut with a clap, but it came down to very 
 
 "Well, look at that," said Fitch. "She's sitting beautifully."
 
-She was. She had something to sit against.
+She was. She had a reason to sit.
 
 Sorrel got up. She walked round to where the Speaker could see her and stood there in her stocking feet. "You've got to let me," she said. "I offered. It's been accepted. There's a man wrote it."
 
@@ -134,7 +134,7 @@ I saw it reach the child. She had carried that noise about with her since the mu
 
 "It's not all right! I was going to be brave. I had my boots off." Her voice went up very high. "And she pushed me, and I was glad. I was so glad my legs went. What sort's that?"
 
-"The usual sort," I said. "I had my teeth on the knot."
+"The usual sort," I said. "I had my lip on the knot."
 
 She stared at me. I had not told it to anyone. Linnea had gone very still beside me, with the torn neckcloth hanging from her hand, and she did not say a single word, and I knew that I should hear about it later, and in order.
 

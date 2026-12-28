@@ -78,6 +78,14 @@ None of us spoke. This was the fourth day. He had not promised us a fourth.
 
 I bellowed that we had heard. I do not know whether it arrived. One reading was left, and after it Delver Valcourt had only to get a stone band on to his own arm, from a man who no longer knew his own name, and set it to a door. When would he read the third? It would be when it suited the Office. I did not think that it would fail to suit the Office for long.
 
+"He's not had anything since my crust," said Fitch.
+
+"You don't know that."
+
+"I do. If they'd got bread in, Maud would've sent it down. She'd have had him bawl it first, before the roll, before anything." He picked a chip of stone off his knee. "That was a really small crust, Em. It had apron on. I should've saved her a bigger one to save."
+
+I told him that it had not been his to make bigger. He thought this over, found no comfort in it, and shut his hand on the chip.
+
 The Speaker had lifted her head at the first call, and she kept it lifted after the last.
 
 "That is the form for a closing," she said. "Who is crying it?"
@@ -88,7 +96,7 @@ The Speaker had lifted her head at the first call, and she kept it lifted after 
 
 "He can if he gets the cuff."
 
-I watched it pass over her. She did not know what a cuff was, or she had known it a moment and mislaid it. She looked at her wrist again. She looked at Sorrel's stocking, which had a hole at the heel. Something was troubling her very much and she could not find the handle of it, and the line grew no thicker and no thinner, for a trouble that one cannot find is not felt in the hips.
+I watched it pass over her. She did not know what a cuff was, or she had known it a moment and mislaid it. She looked at her wrist again. She looked at Sorrel's stocking, which had a hole at the heel. She was very much troubled and could not find the handle of the trouble, and the line grew no thicker and no thinner, for a trouble that one cannot find is not felt in the hips.
 
 "Read it," I said to Linnea. "The one with the line under."
 
