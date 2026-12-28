@@ -1,16 +1,16 @@
 # Book 8: decision sheet for Zia (2026-12-28 IST)
 
-Nine rounds are closed. Items 3 and 4 are decided. The rest is not canon until you say yes. No beat map or chapters yet.
+APPROVED by Zia in chat, 2026-12-28 IST ("yes to both", after items 3 and 4 were decided at his request). Nine rounds are closed. Next step: the Book 8 beat map. No chapters until the map is settled.
 
 ## The direction
 You already approved it: free the living sky, slowly. Every Delver loses their Gift.
 
-## Two answers needed from you
+## Approved by Zia
 
-**1. Why Emrys must walk to the Crown. Recommended: YES.**
+**1. Why Emrys must walk to the Crown. YES.**
 CLUE_LEDGER.md already says Pressure is the buried sky's weight, Delvers draw it, and Emrys's Lift is the sky's own gift. The new part: the sky will not leave by itself. Emrys walks to the iron ring on the Crown and lets it take his Lift. The sky follows it out, and every Gift ends as the weight goes. The clue is planted by chapter 10.
 
-**2. Change the enemy from Harrowgate to Lucan's father. Recommended: YES.**
+**2. The enemy changes from Harrowgate to Lucan's father. YES.**
 BOOK_ARCS.md names Harrowgate as the enemy of Book 8. By the end of Book 7 she has chosen to sit at the bottom. Lucan's father gets himself named to sign in her place, controls the hoists, and tries to stop the turns and the bread. Harrowgate still says to the end that freeing the sky costs too much (ARC_TWO_SPINE.md).
 
 ## Decided by the reviewer (2026-12-28, Zia: "you decide 3 and 4")
