@@ -1,6 +1,6 @@
 # Chapter 26: On the Finger
 
-The five poor wedges had become eight good ones by the time that the lamp had been twice trimmed. The carter with the ears had dressed them all. He sat cross-legged by his friend with the stone in his lap and tapped, and turned, and tapped, and held each one up to the light to look for its line, and did not once glance at Fitch for approval. Fitch glanced at him very often.
+By the time that the lamp had been twice trimmed, the five poor wedges, with what could be saved of the old ones, had made eight good ones. The carter with the ears had dressed them all. He sat cross-legged by his friend with the stone in his lap and tapped, and turned, and tapped, and held each one up to the light to look for its line, and did not once glance at Fitch for approval. Fitch glanced at him very often.
 
 "He's got it," Fitch said to me in what he took to be a low voice. "Look. He don't even feel for it. He just sees."
 
@@ -8,7 +8,7 @@ The five poor wedges had become eight good ones by the time that the lamp had be
 
 "I did, didn't I?" He nursed this for a moment. "I didn't know it was a thing you could show. I thought it was in your hands or it wasn't."
 
-Three more had come down in the bread sack. They were Tobin's work, done with his little mallet, and one could tell them at once, because they were scored all over where he had tried the chisel first from habit. But they were sound. That made eleven, with the three of stair rail that had not been lost, and Linnea said that fourteen was more than we had had before and as many as there was room for.
+Three more had come down in the bread sack. They were Tobin's work, done with his little mallet, and one could tell them at once, because they were scored all over where he had tried the chisel first from habit. But they were sound. That made eleven, and there were still the three of stair rail that had not been lost, and Linnea said that fourteen was more than we had had before and as many as there was room for.
 
 Then she would not let us use them.
 
