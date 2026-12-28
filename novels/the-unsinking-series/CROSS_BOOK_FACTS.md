@@ -65,5 +65,12 @@ The scan counts cannot / do not / does not / did not / will not / would not / co
 - Judged and left (a flat, precise voice; the lines passed every earlier read; a reader would not mark them): B1 ch.14 (Anselm: "We were not finished."), B2 ch.12 (Anselm's italic supper line "It is not my shed"), B2 ch.21 (Linnea reading her findings: "I was not in a good position to see"; Linnea: "He did not turn."), B3 ch.6 (Linnea: "he does not need to cheat"), B4 ch.7 (Linnea: "I did not put it under FAULTS").
 - Nothing was changed for contractions. If a later profile wants to change any of the five "judged and left" lines, it needs a new log line first.
 
+## Book 8 facts set in ch.14 to 16 (2026-12-28 IST)
+| Fact | Where set | Status |
+|---|---|---|
+| The Well votes to let the sky up, by seven persons; only Band wearers vote | B8 ch.16 | SET |
+| Every line below the first landing was ordered cut | B8 ch.14, 15 | SET |
+| Linnea has the book again | B8 ch.15 | SET |
+
 ## Rules
 Where this sheet and a chapter disagree, the live chapter and the book's PROOFREAD_LOG.md win; fix the sheet.

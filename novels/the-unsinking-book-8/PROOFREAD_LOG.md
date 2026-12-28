@@ -33,3 +33,10 @@ READ in full by the session that wrote them (not an independent read). SCANNED w
 - ch.13: stamped READ, SCANNED, FACTS. Fixed: a hedge word; a wrong word in Linnea's line.
 
 🔒 ch.14-16 claimed by Claude (chat with Zia), 2026-12-28 10:58 IST. Do not edit these three until released.
+
+## 2026-12-28 IST, ch.14 to 16 (independent read: Claude, chat with Zia; not the writing session). Claim released.
+Read in full from the live files; checked against the beat map (ch.14 to 16), ledger, series and Book 7 canon locks, CROSS_BOOK_FACTS.md, Book 7 ch.40 and Book 8 ch.5, 6, 9 to 13. Audit script: word floor met, no dashes or hedge words; remaining name flags are sentence starts and names already used.
+- ch.14 READ FIXED VERIFIED (commit 3d2d38f1). Gave the Float a cause; the framed sheet had three creases, which belong to the Book 7 loan paper, so it is now the ch.5 kitchen sheet; moved Lucan off the Office mule block to a step across the lane, and the window and "persons" line to match.
+- ch.15 READ FIXED VERIFIED (commit 3d2d38f1). Muddled hour line; muddled Deep Ache line; card exchange; added Lucan and the tin cup on a cut line. 2,143 words.
+- ch.16 READ FIXED VERIFIED (commit 3d2d38f1). Dash removed; "less than a month" (no page support) replaced; the egg named as Fitch's red clay one; "He's in there" now names Ferrow; "God knows" removed; added Emrys's own stake and Sorrel on the beam. 2,042 words.
+- Checked and left: the Gaffer says "I'm Loam"; no earlier page was found by search that says so.

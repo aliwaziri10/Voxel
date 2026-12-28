@@ -57,3 +57,13 @@
 - Cooper: carried her on his shoulders. Baker's widow: has sat two turns; did not clap (ch.12).
 - Lower street split and houses leaning (ch.13). Cindra's bakery prop collapsed.
 - Book: in the flat case, locked at night in the press in Valcourt's front hall; key in the drawer by the front door. Lucan: "I expect they'd let me in." (ch.13)
+
+## After ch.16 (Sep 17). NEXT is ch.17.
+- Emrys: Altitude 7. Float came back ch.14 (late, after setting Linnea on a ledge), used hard on the wall ch.15, full Float ch.16. No Band, no vote. Line: Sorrel has tied her end to her own wrist (ch.16).
+- Book: Lucan took the case from the press (ch.14); Linnea opened it and has the book (ch.15). The Warden's receipt is marked returned.
+- Delver Valcourt: ordered every line below the first landing cut (ch.14). Lucan shut the door on him.
+- Lucan: has the good dark coat; took a child's tin cup off a cut line and means to return it (ch.15).
+- Linnea: nearly spent her halved Reserve on the Slate slab (ch.15).
+- Well vote (ch.16, at the Fifth): for letting it up, by seven. Fitch voted for, and gave Emrys the red clay egg. Linnea and Lucan voted for.
+- Cindra, Gaffer, Sergeant, Counting Man: at the Fifth by the cart road.
+- Hall (ch.16 end, word from Maud): carter taken out, could not stand; inner door shut and held; Ferrow alone.

@@ -26,6 +26,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 | 5 | 6 to 10 | CLAIMED 2026-12-22 10:50 IST (a third Zia chat session, Claude Sonnet 5.5; Zia's order of 10:48 IST: clean repo, proofread, make Book 5 KDP ready with proof against Books 1 to 4). First OPEN batch of five after the front claim (ch.1 to 5); read in order, one stamp per chapter in its own push | novels/the-unsinking-book-5/PROOFREAD_LOG.md | 2026-12-22 |
 | 5 | 11 to 35 | OPEN (take the next OPEN batch of five in order; ch.6 to 14 had no independent second read). Before this: every chapter READ once by its writing session; second reads of ch.1 to 5 and 15 to 32 by writing sessions | PROOFREAD_LOG.md, the LEDGER parts | 2026-12-22 |
 | 5 | 36 to 40 | CLAIMED 2026-12-22 10:15 IST (a second Zia chat session, Claude Sonnet 5.5; the back batch, read in order ch.36 first, one stamp per chapter in the same turn). Ch.33 to 40 had no independent second read | novels/the-unsinking-book-5/PROOFREAD_LOG.md | 2026-12-22 |
+| 8 | 14 to 16 | DONE 2026-12-28 IST: independent read, fixed, logged | novels/the-unsinking-book-8/PROOFREAD_LOG.md | 2026-12-28 |
 | 7 | 1 to 5 and 37 to 40 | DONE 2026-12-28 IST: read in order and fixed; ch.1 to 5 also read; no stamp yet for ch.6 to 36 | novels/the-unsinking-book-7/PROOFREAD_LOG.md | 2026-12-28 |
 | 6 | ch.7 line fix and FACTS check of 1 to 40 | DONE 2026-12-25 IST: ch.7 fixed; search-based FACTS check, no clash found, claim closed | LEDGER_16.md | 2026-12-25 |
 | 6 | 1 to 40, line by line | DONE 2026-12-25 IST: all 40 read line by line, fixes in ch.11, 12, 20, 21, 34, 36, 40; claim closed. Text revised by others in ch.9, 12, 16 needs its own read | PROOFREAD_LOG.md | 2026-12-25 |
@@ -39,7 +40,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
-- 2026-12-28 10:58 IST: CLAIM (Claude, chat with Zia; Zia's order: fix Book 8 ch.14 to 16 against the beat map and canon). Book 8 ch.14, 15, 16 only. Not touching ch.1 to 13, ch.17 on, BEATS or other books.
+- 2026-12-28 10:58 IST: CLAIM (Claude, chat with Zia; Zia's order: fix Book 8 ch.14 to 16 against the beat map and canon). Book 8 ch.14, 15, 16 only. Not touching ch.1 to 13, ch.17 on, BEATS or other books. RELEASED same morning: ch.14 to 16 DONE (commit 3d2d38f1, stamps in the Book 8 PROOFREAD_LOG.md).
 - 2026-12-28 00:44 IST: CLAIM Book 7 ch.6 to 36, independent read in order, then manuscript readiness (chat session, Claude Sonnet 5.6, on Zia's order). CLOSED 2026-12-28: ch.6 to 36 read and stamped; manuscript not built, on Zia's word.
 - 2026-12-28 00:40 IST: CLAIM Book 7 ch.1 to 5, independent read in order (chat session, Claude Sonnet 5.6, on Zia's order). CLOSED 2026-12-28: read and stamped; age clash settled by Zia (seven, Book 7 only).
 - 2026-12-28 00:28 IST: CLAIM Book 7 ch.37 to 40, independent full read in order (chat session, Claude Sonnet 5.6, on Zia's order). Whole book read for context. One stamp per chapter in novels/the-unsinking-book-7/PROOFREAD_LOG.md. CLOSED 2026-12-28: ch.37 to 40 done.
