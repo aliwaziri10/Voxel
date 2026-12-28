@@ -96,7 +96,37 @@ She opened her mouth. Below the edge there was a sharp report, like a pot cracki
 
 "She's all right!" said Sorrel. "She's swinging. She says it was the wrong ledge."
 
-So there was another to do. I sat with my heart banging and nothing whatever that I could do with my hands, and my hands found things to do without me. I picked grit out of the crack. I turned a button on my cuff. I watched the rope saw at the rim of the wheel and tried not to count the threads. My fingers got on to the warm rock beside me and began to tap.
+So there was another to do, and nothing for the rest of us but to wait. Fitch could not turn round. He knelt with his back to me and both palms on the iron, and after a little while he said, to the iron, "Is anyone looking at me?"
+
+"I am."
+
+"You don't count. You're upside down." He was not quite right; I was on my side by then. "They've come up in blisters, Em. Big ones. When she wants this shut again I don't know that I can feel where shut is."
+
+"Can Cindra take it?"
+
+"Cindra can haul it. She can't close it." He breathed through his teeth. "Lucan could."
+
+He could. Lucan is Clay, like Fitch, and neater. He was not in the lane. Since the spring he has slept at Fitch's mother's, on the level chair and two others, because the door that his father shut on him has stayed shut.
+
+"Did he come out with you?"
+
+"He was asleep. Well. He was lying there with his eyes open, which he does." Fitch thought. "His dad's been round. Twice. Stood in the road. Didn't knock. Had a paper."
+
+"What paper?"
+
+"I don't know. It had a seal on."
+
+"Why haven't you said?"
+
+"Lucan said not to." His ears had turned red. "And I said we don't do that anymore, keeping things, and he said it wasn't my thing to keep or not keep, it was his. Is that right? I've been at it all week. I can't make out whether it is."
+
+I could not make it out either. We had made our rule about our own things. We had not said what a person did with another person's.
+
+"You've told me now," I said.
+
+"I have, haven't I." He looked wretched. "Oh, pudding. He'll call me that."
+
+I sat with my heart banging and nothing whatever that I could do with my hands, and my hands found things to do without me. I picked grit out of the crack. I turned a button on my cuff. I watched the rope saw at the rim of the wheel and tried not to count the threads. My fingers got on to the warm rock beside me and began to tap.
 
 Two quick. One slow. Three quick.
 
@@ -112,7 +142,7 @@ I put my hands under my arms. That was the whole of it. I mention it because Lin
 
 "Clear!" That was Linnea, very small and far down. "Haul me up, it's going!"
 
-The cooper and the two old men and my aunt hauled. The block went on past her into the depths, and the wheel began to turn, and the empty lift rose to the lip on the other side of the frame and stopped there, or nearly. It had not far to go back. Fitch closed the collar on the axle a hair at a time until it hung quiet. Linnea came over the rail scraped all down one side and sat down in the mud and held out her hand for her book.
+The cooper and the two old men and my aunt hauled. The block went on past her into the depths, and the wheel began to turn, and the empty lift rose to the lip on the other side of the frame and stopped there, or nearly. It had not far to go back. Fitch closed the collar on the axle a hair at a time, making a noise the whole while, until it hung quiet. Linnea came over the rail scraped all down one side and sat down in the mud and held out her hand for her book.
 
 My weight came back while they were loading stones into the empty lift to take it down. It did not come nicely. I dropped the last span on to my tailbone and the child fell off the slab and was delighted.
 
