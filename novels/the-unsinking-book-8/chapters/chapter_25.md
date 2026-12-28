@@ -24,9 +24,33 @@ He gave them very distinctly, with the whole of each, as they are written on a p
 
 "Just so." He considered this. "You cannot see them because you have never put them out. It would be very odd if you could."
 
-She did not think it was odd at all that a man who had not slept since he sat, and had eaten one crust, should see persons on the floor. She had seen her own father see a dog. She told him so, to give him a thing to take hold of, and told him about the dog, and what color it had been, and how her mother had put down a dish for it to quiet him. Ferrow listened to the end with the greatest politeness, and said that it was a sensible woman who put down the dish, and turned back to the floor.
+She did not think it was odd at all that a man who had not slept since he sat should see persons on the floor. What troubled her was how comfortable he was with them. She judged that if he could be got to attend to anything that he could put in his mouth, he might leave off.
 
-It was some while after this that he said a name that she knew.
+She still had bread. The Sergeant had left her the end of a loaf, and it was not so hard as the crust had been. She fixed it on the iron cap of the pole, as she had seen it done, and fed it through the gap an inch at a time. It is more difficult than it looks. Fitch had managed it with one arm and no thought whatever, but Fitch can carry a thing level in his sleep, and Maud was lying on her side with her knee under her. Twice the bread came within an ace of the floor. She got it at last to the arm of the chair and held it there, trembling.
+
+"There's your supper," she said.
+
+Ferrow turned his head and looked at it. He looked for a long while, as though he had to remember what was done with such a thing. Then he lifted it off the pole, said that he was very much obliged to her, and set it down on the floor in front of him, a pace off, at the place where his eyes had been going.
+
+"That's not for them. That's yours."
+
+"They have not had any."
+
+"They're not there to have it!"
+
+"Then it will come to no harm," said Ferrow.
+
+She had carried Fitch's crust in her apron from the haulers' shelf, through everything, and had never been tempted to it. She told me that she lay and looked at that bread on the floor of the hall, where no one could reach it, and was angrier than she had been at anything since she was a child. She called him several names. He heard them all with attention, and did not add any of them to his own.
+
+His hand went to his coat while she was doing it. He felt for the lump over his ribs, and unbuttoned one button, and drew out the cuff and weighed it. The crack ran across it from edge to edge.
+
+"It will not sign properly now," he said. "She told me so. A man outside is waiting for it very patiently."
+
+"Break it, then."
+
+He considered this. "It is not mine to break. It was given me to keep or to throw away, and I have not yet found that I could do either." He buttoned it up again, and missed the hole, and did it a second time.
+
+It was long after this that he said a name that she knew.
 
 "Isaura Thale," said Ferrow. "Band Rock. No offence of any kind. Cut in stone by my own hand, in order to learn who would come."
 
@@ -42,7 +66,7 @@ All this while she had been working at the gap with the handle of the lantern, n
 
 "I cannot. If I lose my place I shall have to begin again."
 
-"Lose it, then. Eat a bit of nothing and shut your eyes. You've had them open till they've gone like boiled ones."
+"Lose it, then. Eat your bread and shut your eyes. You've had them open till they've gone like boiled ones."
 
 "If I shut them she will get up."
 
@@ -50,7 +74,7 @@ All this while she had been working at the gap with the handle of the lantern, n
 
 He was slow to answer. "I mean that I shall," said Ferrow. He lifted one hand an inch from his knee, looked at it, and put it back with care. "You must forgive me. I have been here long enough to speak of it as another person."
 
-The floor moved while he was saying this. It was not the long smooth rising that we had under us at the bottom. Up in the hall it came as a shudder from far below, and then a sort of sigh, and the lamp flame lay over sideways and stayed. Warm air came through the hatch and past her face. The split slab ground its two halves together. She said that the hair rose on her arms, and that she had a great wish, which she could not account for, to be out of doors.
+The floor moved while he was saying this. It was not the long smooth rising that we had under us at the bottom. Up in the hall it came as a shudder from far below, and then a long sigh, and the lamp flame lay over sideways and stayed. Warm air came through the hatch and past her face. The split slab ground its two halves together. She said that the hair rose on her arms, and that she had a great wish, which she could not account for, to be out of doors.
 
 Ferrow had both hands flat on the arms of the chair.
 
@@ -74,7 +98,7 @@ He waited. I think that he was waiting for the rest of it, as we had all waited 
 
 "Don't count," said Maud.
 
-She did not know why she said it. She was sick of hearing him, she told me, and it was what she had wanted to say for some days.
+She did not know why she said it. She was sick of hearing him, she told me, and it was what she had wanted to say for days.
 
 The lamp stood up again. Ferrow looked at the gap for the first time since she had lit it. He looked at her eye, which was all that he can have seen of her, and his lips began the next number, whatever it was, and she watched him hold it in his mouth.
 
@@ -86,9 +110,9 @@ The lamp stood up again. Ferrow looked at the gap for the first time since she h
 
 He was silent. Maud asked whether that was right. He said that he had no means of knowing, since the only person who could have marked it was not in a position to do so, but that he had got down again, and he thought that she might have allowed it.
 
-After that he did not count the names. He went on giving them, but he gave them as they came, with no pause for the springs, and when he lost his place he did not go back. Sometimes he gave the same one twice. It seemed not to distress him. Between two of them he asked Maud whether she had had anything to eat, and between two others he asked her to tell him about the dog again.
+After that he did not count the names. He went on giving them, but he gave them as they came, with no pause for the springs, and when he lost his place he did not go back. Sometimes he gave the same one twice. It seemed not to distress him. Between two of them he asked Maud whether she had had anything to eat, and between two others he asked her what she had done with the pole.
 
-She was in the middle of the dog when the floor moved the second time.
+She was in the middle of telling him when the floor moved the second time.
 
 It was longer. The flame went flat and did not recover, and in the last of its light she saw him with his head lifted and his whole body straining forward from the deep hollow, the cords standing in his neck, and his hands not on the arms of the chair at all but held out before him.
 

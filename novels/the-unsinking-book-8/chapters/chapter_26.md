@@ -16,6 +16,26 @@ Then she would not let us use them.
 
 I knew which of us that was aimed at, though she looked at nobody.
 
+While she was getting her breath to go on, my aunt took hold of Sorrel. The cut on the child's forehead had dried with grit in it. Cindra wet a corner of her own shawl out of the butt and went at it without any warning, and Sorrel, who had lain still under a stone that was trying to rise, screamed the place down.
+
+"Hold still. You've half the Floor in there."
+
+"It's my head!"
+
+"Nobody's saying it isn't."
+
+Sorrel bore it at last with her eyes screwed up and both fists in my shirt. When it was done she did not let go. She felt the short end of line round her own wrist, and then reached down for the one that was still on my ankle, with nothing on the other end of it, and drew it up and looked at the frayed place.
+
+"Which of you goes first," she said, "when it's done? Up."
+
+"I don't know."
+
+"You've got to know. It's a line. There's one at each end."
+
+I might have told her that of course she did. It was the usual thing to tell a child. But I had been caught out once that day already in what I had not told. "If I can," I said.
+
+She thought about this. It was her own form of words, and she knew it, and she gave me a very hard look before she tied the end of my line to the end of hers. The knot was not one that I should care to trust.
+
 The Counting Man gave his part first. He did not rise from the Floor to give it. The leans, he said, came in threes. There was a short one, and a short one, and a long one, and after the long one the stone hung for the space of a breath before it began to give back. It was in that breath that the wedges must go in. If they went in on either of the short ones they would be too near the rim and would drop. If they went in after the stone had begun to fall, he did not need to say.
 
 "Three," said the Counting Man, and raised three fingers, and put two down.
@@ -38,7 +58,7 @@ He did not say this unkindly. It was worse than unkindness. He said it as one wh
 
 He looked at me for longer than was comfortable, and then he picked up his hammer. His friend, who had seemed to be asleep, spoke with his eyes shut. "Stop her ears," said the man with the leg. "Stop his. Stop the old lady's mouth."
 
-We could not stop her mouth. It was the difficulty. Without her there was no one to hold the round to a slow and even going, for when the weather pushed alone it pushed crooked, more at the east than elsewhere, and a crooked lean would take some wedges and spit out others. When she grieved over a thing her whole weight came off the stone alike. Linnea had worked this out from where the chips had fallen. We needed the old woman troubled, and troubled gently, at the right time, and we needed her to stop for nobody's name.
+We could not stop her mouth. It was the difficulty. Without her there was no one to hold the round to a slow and even going, for when the weather pushed alone it pushed crooked, more at the east than elsewhere, and a crooked lean would take half the wedges and spit out the rest. When she grieved over a thing her whole weight came off the stone alike. Linnea had worked this out from where the chips had fallen. We needed the old woman troubled, and troubled gently, at the right time, and we needed her to stop for nobody's name.
 
 "I can't make her do it to a count," said Linnea. "I can read. She'll feel what she feels."
 
@@ -112,7 +132,7 @@ It came down on the fat ends and they took it. I heard them groan. One of Tobin'
 
 Nobody cheered. I think that we were all waiting for it to jump. We waited through two short ones, which did no more than make the wedges creak, and through a long one, in which the stone lifted clean off the lot of them and set itself down again precisely where it had been.
 
-"That's on," said the man with the ears. He sat back on his heels. His whole face was wet, and he wiped it with the arm that held the hammer, and nearly brained himself. "That's on, that is. Jem. That's on."
+"That's on," said the man with the ears. He sat back on his heels. His whole face was wet, and he wiped it with the arm that held the hammer, and nearly brained himself. "That's on, that is. D'you hear? That's on."
 
 "I can see it's on," said the man with the leg, who could see nothing, having his eyes shut.
 
