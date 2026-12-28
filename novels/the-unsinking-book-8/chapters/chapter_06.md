@@ -134,7 +134,7 @@ Delver Valcourt did not open it. He put it in the flat case and locked the case.
 
 "Thank you, Miss Drummond," he said. "I was afraid that you would be foolish."
 
-She stood with the card in her hand until he had turned the corner. When she sat down it was all at once, on the leads, with her bad leg stuck out in front of her.
+She stood with the card in her hand until he had turned the corner. She turned the card over and read the side with his name on it, and the side with hers, and then she went to put it in the book to keep it flat. Her hand went to the front of her shirt, found nothing there, and stayed. When she sat down it was all at once, on the leads, with her bad leg stuck out in front of her.
 
 "Who's going to read to her?" she said. She was not asking me. "I can say the page. I can say the sitter page in my sleep. I can't say the rest. I can't say what Lady Harrowgate told me on which day, in her own words, and she'll know if it's wrong. She'll know it's only me remembering."
 

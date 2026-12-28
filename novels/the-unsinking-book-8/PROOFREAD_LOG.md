@@ -10,3 +10,12 @@ READ in full by the session that wrote them (not an independent read). SCANNED w
 - ch.5: stamped READ, SCANNED. Fixed: head count in the kitchen; an unestablished "good ear"; an unverified line about Fitch.
 - ch.6: stamped READ, SCANNED. Fixed: month name; a new surname (removed); sleep contradiction; page count given as a figure.
 - Not checked: ch.1 to 3 were not proofread in this pass. An independent read of ch.4 to 6 is still owed.
+
+## 2026-12-28 IST, ch.7 to 9 (drafted by Claude, chat with Zia)
+🔒 claimed, then released with this entry. READ in full by the writing session (not an independent read). SCANNED with scripts/unsinking_audit.py: no dashes, digits, month names or hedge words; remaining flags are sentence-start words and names already in canon.
+- ch.6: one added beat for length (Linnea reaches for the missing book); stamped SCANNED.
+- ch.7: stamped READ, SCANNED. Fixed: Lucan unaccounted for; hedge words.
+- ch.8: stamped READ, SCANNED. Fixed: bread stopped a day before the beat map's date; a banned phrase.
+- ch.9: stamped READ, SCANNED. Fixed: number of hall sitters (two, in the two hollows); Maud's climb timing; "drawer in the hall" reading as the Speaker's hall.
+- Note for Zia: ch.9 puts Maud on a haulers' shelf partway up, because B7 ch.40 leaves her in the hall. Beat map lists her on stage.
+- Note: ch.3 (2,084 words) is under the 2,300 base mark and was not touched.

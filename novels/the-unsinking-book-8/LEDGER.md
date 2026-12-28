@@ -29,3 +29,15 @@
 - WIPE CLUE 2 shown (ch.5): the floor taps Emrys's own run back; ch.5 end, it answers a single knock. Only Emrys and Sorrel know.
 - Sorrel: gave Emrys until the third morning (ch.5). It is that morning; Linnea has just said he will tell while they prop Cindra's kitchen, which has split to the chimney (ch.6). Pick up here in ch.7.
 - Checker: ch.4 to 6 not yet entered in any fact index.
+
+## After ch.9 (Sep 11). Supersedes earlier NEXT lines: NEXT is ch.10.
+- Emrys: Altitude 7. Told everyone about the tapping (ch.7). WIPE CLUE 3 shown: the wipe is his own swing. Sleepwalked to the Crown ring (ch.8); Lift much weaker since; cut feet, skinned palm. Line now tied with Isaura's surveyor knot at night.
+- Cindra's chimney and kitchen roof fallen (ch.7); round chair and slate unbroken.
+- Linnea: new book begun on a salt bag (ch.7); Warden's receipt card kept.
+- Fitch: right arm broken. Plate drew his Clay after Emrys's Lift; it is smaller (ch.8). CROWN CLUE placed.
+- Lucan: at the chained hoist gate; recognizes the lock as one of his father's and knows where the keys hang (ch.9). Unused so far.
+- Office: chain on the hoist gate; bread sack slit, change of turn refused (ch.9).
+- Hesper: gone down the old haulers' way with Maud and two sacks to the hall (ch.9).
+- Maud: keeps a bread heel for Fitch (ch.9).
+- Hall: Ferrow and the carter in the two hollows, unrelieved; Ferrow's line, "The floor moved. I do not know which way." (ch.9).
+- Sorrel: hears the pull toward the Crown, and a count from low down that loses its place (ch.9 end). Ch.10 starts here: the faltering knock.
