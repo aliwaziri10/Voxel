@@ -46,7 +46,7 @@ We got out into the yard. The goose was already there, and had formed an opinion
 
 "Nothing."
 
-"You had your face on it all winter."
+"You've had your face on it since spring."
 
 I might have answered that, but a bell began. It was not one of the Winding House bells. It was a handbell, cracked, being swung very hard by someone who did not know how to swing one, and it came from over the edge.
 
@@ -54,7 +54,7 @@ I ran. The crack ran with me, or I ran with the crack, down the lane and past th
 
 I put both arms over the rail and looked.
 
-The Third landing is where I was born. It is a shelf of rock a long way down the inside wall, with a row of houses on it that lean their backs against the stone and their fronts toward nothing. I have a door there. My mother says there is a mark on the wall inside at the height of a small boy. The landing had a lift until spring. Then the haulers cut the old counterweights to get us down to the Floor, each terrace voting, and the landing voted yes, and so the lift stopped, and the Office hoist goes past it twice a day and does not stop for anyone. Since spring the people there have come and gone by one iron stair bolted to the rock.
+The Third landing is where we lived when I was small. It is a shelf of rock a long way down the inside wall, with a row of houses on it that lean their backs against the stone and their fronts toward nothing. I have a door there. My mother says there is a mark on the wall inside at the height of a small boy. The landing had a lift until spring. Then we went down to the Floor, riding the founders' weights and cutting them loose behind us, and we voted on each one, and one of the weights that we voted off was the one the landing could least spare. So the lift stopped, and the Office hoist goes past it twice a day and does not stop for anyone. Since spring the people there have come and gone by one iron stair bolted to the rock.
 
 The stair was not there.
 
