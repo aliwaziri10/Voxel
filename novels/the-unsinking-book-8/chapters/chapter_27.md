@@ -12,7 +12,7 @@ He had not read the third time. The Sergeant is clear upon this, and he had it f
 
 It was a thing that could be done by doing nothing, and the Office was very good at it.
 
-The Sergeant came down on to the walk above the passage with a great number of people behind him and no notion at all of what to do with them. They were the three hundred that he had promised us. The lid lay three days' walking below the hall, and he would not start them down and leave such a thing at his back. They were not fighters. They were haulers and washers and the fishmonger with his hands tied up in rag, and clerks' wives, and a quantity of boys who should have been at home. Several had been Delvers until the night before. These stood about looking at their own palms and were of less use than the rest, for they kept beginning to do a thing and finding that they could not.
+The Sergeant came down on to the walk above the passage with a great number of people behind him and no notion at all of what to do with them. They were the three hundred that he had promised us, who were to walk down to the lid, and he would not take them on and leave such a thing at his back. They were not fighters. They were haulers and washers and the fishmonger with his hands tied up in rag, and clerks' wives, and a quantity of boys who should have been at home. Several had been Delvers until the night before. These stood about looking at their own palms and were of less use than the rest, for they kept beginning to do a thing and finding that they could not.
 
 The lid leaned while he was looking at the grays. Lamps sank all along the walk. A gray coat who had been holding the front of the passage with a wall of Slate, very handsomely, saw it sag at one corner and put up his hands to it, and it did not attend to him.
 
@@ -104,7 +104,7 @@ It was a boy who answered at last, high and frightened, a word at a time. The ol
 
 We waited for the next word from above, and it did not come. Linnea lay with her cheek on the stone. "That's our ears," she said. "He was all we had."
 
-He had been our ears since before the stage struck. He had paid us down on a split post with six men, and held a chain that had no right to be held, and I had never once seen the top of his head without a long drop between us. I did not even know whether he took anything in his tea. It seemed a very poor return.
+He had been our ears since before the stage struck. He had paid us down on a split post with six men, and held a chain that had no right to be held, and once, long before, he had carried me under his arm like a sack down the hoist irons. I did not even know whether he took anything in his tea. It seemed a very poor return.
 
 The Speaker had been listening with the rest. "Is that the man who was calling?"
 
