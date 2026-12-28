@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `7875be8b` (2026-12-28 10:33 IST).
+Built from commit `5fbda47c` (2026-12-28 10:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,13 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-8` | 10 | 10 | 2026-12-28 10:33 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 10:31 IST | no chapters here |
+| `novels/the-unsinking-book-8` | 13 | 13 | 2026-12-28 10:42 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 10:34 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `5fbda47c` 2026-12-28 10:42 IST: Book 8 ch.11-13: new chapters
 - `7875be8b` 2026-12-28 10:33 IST: Book 8 ch.10: new chapter, proofread, ledger stamped
 - `7a9cb19d` 2026-12-28 10:31 IST: Book 8 ch.7-9: new chapters, proofread, ledger stamped
 - `cae1ee7e` 2026-12-28 10:27 IST: Book 8 ch.4-6: new chapters, proofread, ledger stamped
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `96b787ec` 2026-12-28 10:15 IST: Book 8 chapter 1: Two Strokes (draft)
 - `098461d0` 2026-12-28 10:14 IST: Book 8 beats ch.21-40, and correction on the seal and cuff
 - `335e587d` 2026-12-28 10:13 IST: Book 8 peak ladder: apply decisions and new act 2 order
-- `55316f55` 2026-12-28 10:12 IST: Book 8 beats ch.11-20 (draft)
