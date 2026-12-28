@@ -31,3 +31,5 @@ READ in full by the session that wrote them (not an independent read). SCANNED w
 - ch.11: stamped READ, SCANNED, FACTS.
 - ch.12: stamped READ, SCANNED, FACTS. Fixed: under the 2,000 floor (added the baker's widow beat); a hedge word.
 - ch.13: stamped READ, SCANNED, FACTS. Fixed: a hedge word; a wrong word in Linnea's line.
+
+🔒 ch.14-16 claimed by Claude (chat with Zia), 2026-12-28 10:58 IST. Do not edit these three until released.
