@@ -16,7 +16,7 @@ That was Linnea. She had come down the lane with her book under one arm and her 
 
 Fitch looked at the drum, which was an iron barrel as long as a man, going round in a blur. He looked at the ladle. He gave the ladle to my mother, who accepted it, and then he went down on one knee by the frame and put both bare hands flat on the iron collar where the axle ran through.
 
-Fitch passed the Clay Rite when we were fifteen. He can mold soft ground and metal by touch. He is not quick at it, and he does his best work with his tongue between his teeth, on things that are holding still. The axle was not holding still. It was smoking. I watched him take hold of the collar and close it, a hair at a time, the iron creeping inward under his fingers like dough, until it began to grip. There was a smell of burned skin. Fitch said a word that his mother would not have cared for.
+Fitch passed the Clay Rite in our first year at the Winding House. He can mold soft ground and metal by touch. He is not quick at it, and he does his best work with his tongue between his teeth, on things that are holding still. The axle was not holding still. It was smoking. I watched him take hold of the collar and close it, a hair at a time, the iron creeping inward under his fingers like dough, until it began to grip. There was a smell of burned skin. Fitch said a word that his mother would not have cared for.
 
 "Slower," said Linnea. She had her eyes on the lift and her finger on the page, counting marks on the rope as they went by. "More. No, less, you'll stop it dead and fling them off. Less. That. Hold that."
 
@@ -56,7 +56,7 @@ Linnea looked at my boots. "Can you?"
 
 "Tie it to your leg."
 
-Sorrel arrived while he was doing it. She came from the direction of the Winding House at a flat run with her hair in her eyes, and she did not stop at the frame or at me. She went straight to the rail, got her feet on the bottom bar, and leaned right out into the open air with her face turned down. She is thirteen and weighs very little, and I did not like the way the wind plucked at her. She did not move for longer than I could comfortably bear.
+Sorrel arrived while he was doing it. She came from the direction of the Winding House at a flat run with her hair in her eyes, and she did not stop at the frame or at me. She went straight to the rail, got her feet on the bottom bar, and leaned right out into the open air with her face turned down. She weighs very little, and I did not like the way the wind plucked at her. She did not move for longer than I could comfortably bear.
 
 "Sorrel. Come in."
 
