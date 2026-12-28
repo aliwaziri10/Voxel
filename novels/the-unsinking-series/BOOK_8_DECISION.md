@@ -1,22 +1,25 @@
 # Book 8: decision sheet for Zia (2026-12-28 IST)
 
-Nine rounds are closed. Nothing here is canon until you say yes. No beat map or chapters yet.
+Nine rounds are closed. Items 3 and 4 are decided. The rest is not canon until you say yes. No beat map or chapters yet.
 
 ## The direction
 You already approved it: free the living sky, slowly. Every Delver loses their Gift.
 
-## Three answers needed from you
+## Two answers needed from you
 
 **1. Why Emrys must walk to the Crown. Recommended: YES.**
-Every Gift is drawn from what is buried. The sky will not leave by itself. Emrys, who carries the most of it, walks to the iron ring on the Crown and lets it take his. The rest follows, from every Delver. The clue is planted by chapter 10.
-This gives a reason for what the locked plan already says: his last power restores what was buried, and he gives his power up to do it.
+CLUE_LEDGER.md already says Pressure is the buried sky's weight, Delvers draw it, and Emrys's Lift is the sky's own gift. The new part: the sky will not leave by itself. Emrys walks to the iron ring on the Crown and lets it take his Lift. The sky follows it out, and every Gift ends as the weight goes. The clue is planted by chapter 10.
 
 **2. Change the enemy from Harrowgate to Lucan's father. Recommended: YES.**
-BOOK_ARCS.md names Harrowgate as the enemy of Book 8. By the end of Book 7 she has chosen to sit at the bottom. Lucan's father gets himself named to sign in her place, controls the hoists, and tries to stop the turns and the bread.
+BOOK_ARCS.md names Harrowgate as the enemy of Book 8. By the end of Book 7 she has chosen to sit at the bottom. Lucan's father gets himself named to sign in her place, controls the hoists, and tries to stop the turns and the bread. Harrowgate still says to the end that freeing the sky costs too much (ARC_TWO_SPINE.md).
 
-**3. Sorrel goes to take Harrowgate's place, and Harrowgate refuses her. Recommended: YES.**
-The Office does not seize Sorrel. It tells her that Harrowgate is failing, and she goes by night of her own will. The others race to stop her. Harrowgate, who once let other people's children walk past the secret, will not let a child sit. She stays until Emrys comes.
-This one is the reviewer's fix after Round 9. The other side has not tested it.
+## Decided by the reviewer (2026-12-28, Zia: "you decide 3 and 4")
+
+**3. Sorrel offers openly, and Harrowgate refuses her at the lid.**
+The Office does not seize Sorrel. It tells her Harrowgate is failing, and she says in the open that she will sit. The others say no, but have to take her down because she will sense the change at the lid first. A swap needs a second person to draw the sitter out (B7 ch.38), so she cannot do it alone. At the lid Harrowgate, who once let other people's children walk past the secret, will not let a child sit. She stays until Emrys comes.
+
+**4. Ferrow dies in the upper hall seat.**
+This overturns ARC_TWO_SPINE.md (through-line 3 and P4), which had him go down to the lid and die there. A sitter at the lid cannot get up (B7 ch.38), so staying there would be no choice. He is still a second main-cast death.
 
 ## Agreed by both sides
 - **How the sky comes up slowly:** piling weight on the lid does nothing. The one sitting on it lets it rise by feeling, and it is wedged after each rise. The first try goes wrong.
