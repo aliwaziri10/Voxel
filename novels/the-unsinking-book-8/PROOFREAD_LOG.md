@@ -19,3 +19,9 @@ READ in full by the session that wrote them (not an independent read). SCANNED w
 - ch.9: stamped READ, SCANNED. Fixed: number of hall sitters (two, in the two hollows); Maud's climb timing; "drawer in the hall" reading as the Speaker's hall.
 - Note for Zia: ch.9 puts Maud on a haulers' shelf partway up, because B7 ch.40 leaves her in the hall. Beat map lists her on stage.
 - Note: ch.3 (2,084 words) is under the 2,300 base mark and was not touched.
+
+## 2026-12-28 IST, ch.10 (drafted by Claude, chat with Zia)
+🔒 claimed, then released with this entry. READ in full by the writing session (not an independent read), SCANNED with scripts/unsinking_audit.py (only sentence-start and canon-name flags), FACTS checked against Book 7:
+- B7 ch.38: left shoe, "She pulled the left end first", "a very poor knot". B7 ch.39: "I do not wish to be told"; the lid moving when Isaura's hand slid off her knee. B7 ch.40: the book entry, quoted exactly. CANON_LOCK_BOOK_7: the sitter does not ache and cannot rise alone.
+- Fixed before stamping: an Isaura statement with no earlier page behind it; the line and iron stump in the first sentence.
+- Books 1 to 7 and Book 8 ch.1 to 3 were not edited.

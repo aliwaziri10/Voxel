@@ -41,3 +41,10 @@
 - Maud: keeps a bread heel for Fitch (ch.9).
 - Hall: Ferrow and the carter in the two hollows, unrelieved; Ferrow's line, "The floor moved. I do not know which way." (ch.9).
 - Sorrel: hears the pull toward the Crown, and a count from low down that loses its place (ch.9 end). Ch.10 starts here: the faltering knock.
+
+## After ch.10 (Sep 12). NEXT is ch.11.
+- Harrowgate: knocking with her left shoe; counts, loses place, begins again. The ground rises when she loses it (ch.10). Emrys did not answer; Cindra held his wrist.
+- Counting Man: says nothing can be sent down to her, only up.
+- Rim: heave; part of Delver Valcourt's house gone into the Well (his wife unhurt). Water butt split.
+- Delver Valcourt: has read the "read right" entry; keeps the book; first reading of the roll is at the Office door tomorrow (ch.11).
+- Ch.10 ends with her count stopping at one while the ground keeps rising.
