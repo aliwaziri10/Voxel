@@ -1,7 +1,7 @@
 # The Unsinking: session handoff (updated 2026-12-28)
 
 ## Book 8: start here
-- novels/the-unsinking-series/BOOK_8_DECISION.md (2026-12-28): current decision sheet, read this first. Items 3 and 4 decided; 1 and 2 wait for Zia. The files below are older.
+- novels/the-unsinking-series/BOOK_8_DECISION.md (2026-12-28): APPROVED by Zia, read this first. Next step: the beat map. The files below are older.
 - novels/the-unsinking-series/BOOK_8_PROPOSAL.md: proposal, not approved.
 - novels/the-unsinking-series/BOOK_8_REVIEW_HANDOFF.md: critical review, problems, read queue. Not all books were read.
 - STATUS.md (script table, 2026-12-28) shows Books 1 to 7 at 40 chapters each. The older "Book 6 chapters 1 to 9" note was stale and is removed.
