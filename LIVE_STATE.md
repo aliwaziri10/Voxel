@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `db76aa37` (2026-12-28 19:07 IST).
+Built from commit `258e6113` (2026-12-28 19:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,13 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-8` | 30 | 30 | 2026-12-28 18:50 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-book-8` | 31 | 31 | 2026-12-28 19:19 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 18:51 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `258e6113` 2026-12-28 19:19 IST: Book 8: ch.31 Say Them, proofread
 - `db76aa37` 2026-12-28 19:07 IST: Book 8: take over ch.31 claim, add ch.32-33, on Zia's instruction
 - `933e4b35` 2026-12-28 18:54 IST: Claim Book 8 ch.31
 - `deec2f72` 2026-12-28 18:50 IST: Book 8: ch.28, 29, 30
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `628e0df4` 2026-12-28 12:26 IST: Claim Book 8 ch.22 sub-beat and ch.24
 - `cf89215b` 2026-12-28 12:24 IST: Book 8 ch22-23: replace invented material with Book 7 record
 - `c88071ad` 2026-12-28 12:18 IST: Book 8 ch.21-23: canon fixes after check against Books 1-7
-- `af81c92d` 2026-12-28 12:12 IST: Book 8 ch.21-23: audit fixes, ch.22 beat, ledger, claim released
