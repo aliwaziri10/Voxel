@@ -50,3 +50,9 @@ READ in full by the writing session, SCANNED with scripts/unsinking_audit.py (wo
 FIXED: ch.17 cuff is in Ferrow's coat, not on his wrist (B7 ch.40, B8 ch.9); ch.17 pillar memory now matches B1 ch.40; ch.18 Fitch has one draw at that depth (Deep Ache); ch.18 Linnea earned Shale, not "each Terrace of it".
 CHECKED by search and passage reads in Books 1 to 7, not by reading all seven in full.
 OPEN: no page found that says at which Terrace the stage stops; series CANON_LOCK says the pillar name was cut on Ferrow's order, B4 ch.38 says he cut it himself.
+
+## 2026-12-28 IST, ch.19 and 20 (drafted by Claude, chat with Zia; not an independent read)
+🔒 claimed, then released with this entry. READ by the writing session while drafting. SCANNED with scripts/unsinking_audit.py --check: no hedge words or dashes; name flags are Gaffer, Counting Man, Mouth, Tobin and sentence starts. FACTS: beat map ch.19 and 20, B7 ch.35, 38 and 39, BOOK_8_READ_NOTES_B7.md.
+- ch.19: stamped READ, SCANNED, FACTS. ch.20: stamped READ, SCANNED, FACTS.
+- Choices beyond the beat map: Linnea waits overnight until the Gaffer holds the stage rope; she unties at the frame and crawls to the lid; Cindra and the Counting Man ride down.
+- OPEN for ch.21: Sorrel is still at the hall and must ride down before she can go to the hollow.

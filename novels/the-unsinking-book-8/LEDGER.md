@@ -77,3 +77,12 @@
 - Hall: inner door and hatch behind a split Slate slab, gap too narrow to pass. Sergeant waiting with blankets; Maud and Hesper there; the Slate warden spent.
 - Knock: she stopped counting (ch.17), then knocked in a jumble (ch.18).
 - The stage sits at the top of its run; its rope is frayed in four places (Linnea, ch.18).
+
+## After ch.20 (Sep 20). NEXT is ch.21.
+- Emrys: Altitude 7. Float left him in the night (ch.19). Below the line, on foot, at the lid. Linnea's old book is with the party, open at the lid.
+- Linnea: freed the weight with the pry bar and no Gift, rode the chain up, untied herself at the frame and crawled to the lid. Both palms skinned, fingers will not close; hair burned on one side. Lamp broken on the frame.
+- Fitch: cannot bend iron (spent, or gone). Half the strap still round his chest. Below the line at the lid.
+- Stage: now lowered by hand by the Gaffer and six carters; the post is split and loose. Cindra and the Counting Man rode it down.
+- Ferrow: has lost count of the days (Maud's word at first light, Sep 20). This is the third of his three days.
+- Sorrel: at the hall, ear to the floor.
+- Harrowgate: does not know Linnea; remembers Sorrel's knot and Sorrel's words "It holds" but not Sorrel. Trying to get up; the lid has risen by a chalk line (ch.20 end).
