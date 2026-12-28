@@ -56,3 +56,8 @@ OPEN: no page found that says at which Terrace the stage stops; series CANON_LOC
 - ch.19: stamped READ, SCANNED, FACTS. ch.20: stamped READ, SCANNED, FACTS.
 - Choices beyond the beat map: Linnea waits overnight until the Gaffer holds the stage rope; she unties at the frame and crawls to the lid; Cindra and the Counting Man ride down.
 - OPEN for ch.21: Sorrel is still at the hall and must ride down before she can go to the hollow.
+
+## 2026-12-28 IST, ch.31 (draft supplied by Zia, proofread and pushed by Claude on his instruction)
+- READ in full; SCANNED with scripts/unsinking_audit.py; FACTS against beats ch.31, B8 ch.23, 24, 27, 30. Proofreader did not draft it.
+- FIXED: Emrys has no use of his hands (ch.23, 24), so he now holds Hesper's ankle with his elbow and takes the hurt man's hips on his elbows; one hedge ("some time") removed.
+- ch.31 stamped. Ch.32 and 33 are not in the repo yet.
