@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1f37a5b3` (2026-12-29 08:50 IST).
+Built from commit `f80251a4` (2026-12-29 08:53 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `f80251a4` 2026-12-29 08:53 IST: Book 8: ch.36-38 drafts (drafts/ until ch.32-35 are on main), log, release claim
 - `1f37a5b3` 2026-12-29 08:50 IST: Book 8: claim ch.36-38 drafts
 - `1a1cd604` 2026-12-29 06:31 IST: Book 8: claim ch.32-33 for this chat
 - `252d1eef` 2026-12-28 19:19 IST: Book 8: note ch.31 done in claim file
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `b7af6169` 2026-12-28 18:46 IST: Book 8 ch.26-27: fix wedge count, three-day walk, Gaffer timing
 - `c4b17762` 2026-12-28 12:32 IST: Release Book 8 ch.25-27 claim
 - `f66b80f5` 2026-12-28 12:32 IST: Book 8: fill ch.25-27, remove stray new details, ledger
-- `d84265f7` 2026-12-28 12:30 IST: Book 8: ch.25, 26, 27
