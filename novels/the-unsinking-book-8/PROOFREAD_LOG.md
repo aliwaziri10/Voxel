@@ -61,3 +61,13 @@ OPEN: no page found that says at which Terrace the stage stops; series CANON_LOC
 - READ in full; SCANNED with scripts/unsinking_audit.py; FACTS against beats ch.31, B8 ch.23, 24, 27, 30. Proofreader did not draft it.
 - FIXED: Emrys has no use of his hands (ch.23, 24), so he now holds Hesper's ankle with his elbow and takes the hurt man's hips on his elbows; one hedge ("some time") removed.
 - ch.31 stamped. Ch.32 and 33 are not in the repo yet.
+
+## 2026-12-29 IST, ch.36 to 38 DRAFTS (Claude, chat with Zia; written and checked by the same session, not an independent read)
+In drafts/, not chapters/, because ch.32 to 35 are not on main. NOT stamped as final. SCANNED for dashes, digits, hedge words and banned phrases; word floor met. FACTS against beats ch.36 to 38, B8 ch.5, 7, 8, 16, 25, 27 to 31 and B4 ch.36 by search and passage reads, not a full read.
+Assumed about ch.32 to 35, check each before moving to chapters/:
+- Emrys was hauled up, cannot walk yet, has faint Lift from the line, grown full by ch.38.
+- Fitch: right arm still strapped; Clay went on the stair; Loam goes in ch.36. Fitch still has the clay egg until ch.36 only because Emrys holds it (ch.16).
+- Isaura reaches the stile by her own way; Sorrel climbs with them. Linnea, Lucan, Cindra, Harrowgate are not placed on the ridge.
+- People on the Rim stairs are sitting in turns as the relay.
+- Emrys's line runs to Sorrel's wrist.
+Note: BOOK_8_PLAN quotes the Keeper's words as "you don't answer it", but ch.25 has Ferrow finish the lesson as "you don't work out how long". Drafts follow ch.25; Emrys learns it from Maud later.

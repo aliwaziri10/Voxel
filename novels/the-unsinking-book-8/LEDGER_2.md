@@ -36,3 +36,6 @@
 - Sorrel stays on the lid, tied to Emrys. Hesper tying a fresh knot at his waist.
 - Towns emptying; a washing floor gone from the Fourth.
 - The Office hoist that serves all the landings has been cut. Who cut it: still being argued.
+
+## Drafts (2026-12-29)
+- ch.36, 37, 38 drafted in drafts/ (see PROOFREAD_LOG.md for assumptions). NEXT in chapters/ is still ch.32.
