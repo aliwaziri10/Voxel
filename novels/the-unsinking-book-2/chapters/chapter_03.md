@@ -18,7 +18,7 @@ I crouched beside her. At first it was only dust, gray and soft and old, the kin
 
 "Anselm said everyone was in the grounds."
 
-"Everyone was. That's why nobody looked at a man pushing a thing across a yard. A man pushing a thing is a man with a job." She stood, with a small grunt, and took her weight on the pole. "The cobbles will have forgotten it by now. Cobbles keep no secrets, which is their great fault. Where is the dirt?"
+"Everyone was. That's why nobody looked at a man pushing a thing across a yard. A man pushing a thing is a man with a job." She stood, with a small grunt, and took her weight on the pole. "The cobbles will have forgotten it by now. Cobbles keep nothing, which is their great fault. Where is the dirt?"
 
 "Behind the beans," said Anselm.
 
@@ -148,7 +148,7 @@ It went under the arch of the wheel house, and down the long ramp, and stopped a
 
 The hand truck stood there with its handles in the air. It was an old one, gray with use, and its left wheel sat on the axle at a lean, a very slight lean, a lean you could put into an iron axle only with a hammer and a plan. Beside it, folded square, lay a sack of heavy cloth. On the truck's flat bed lay a tin pan, tipped on its side, bright from the oat scale's hook.
 
-Below the truck, at the foot of the steps, was the door of the Weighing Hall. It was shut. I put my hand against the iron and felt nothing, no warmth and no cold, only the dead weight of the rock around it. But from the other side, thin and clear as a bell in a cellar, came a small sound I knew from a hundred mornings in the grounds shed. A pan was being hung on a hook, and let go, and hung again. And under it, in a low flat voice, someone was counting.
+Below the truck, at the foot of the steps, was the door of the Weighing Hall. It was shut. I put my hand against the iron and felt nothing, no warmth and no cold, only the dead weight of the rock around it. But from the other side, thin and clear as a bell in a cellar, came a small sound I knew from a hundred mornings in the grounds shed. A hook was taking a load, and an arm was swinging, coming to rest, and being set swinging again. And under it, in a low flat voice, someone was counting.
 
 Fitch put his ear to the door. Then he took it away, very carefully, as one takes a hand from a stove.
 
