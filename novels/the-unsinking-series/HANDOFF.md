@@ -1,44 +1,54 @@
-# The Unsinking: session handoff (updated 2026-12-28)
+# The Unsinking: session handoff (updated 2026-12-30)
 
-## Book 8: start here
-- novels/the-unsinking-series/BOOK_8_DECISION.md (2026-12-28): APPROVED by Zia, read this first. Next step: the beat map. The files below are older.
-- novels/the-unsinking-series/BOOK_8_PROPOSAL.md: proposal, not approved.
-- novels/the-unsinking-series/BOOK_8_REVIEW_HANDOFF.md: critical review, problems, read queue. Not all books were read.
-- STATUS.md (script table, 2026-12-28) shows Books 1 to 7 at 40 chapters each. The older "Book 6 chapters 1 to 9" note was stale and is removed.
+## START HERE (2026-12-30 session). Where this and older notes below disagree, this wins.
+Zia's order: fix EVERY flaw in all eight books (canon, beat maps, continuity, tempo, pitch, lexicon) and say honestly whether each is manuscript ready. NONE is certified ready yet.
 
-## Cross-book fixes done through commit 23786e3 (2026-12-28), please check
-- Commit 23786e3: 73 changes in 53 chapter files, Books 1 to 7. See `git show --word-diff 23786e3`.
-- Spelling to American: draught, kerb, cancelled, organised, towards, practising, burnt, offence, afterwards, backwards, manoeuvres.
-- Sorrel's stated age removed: B3 ch.3, B3 ch.11, B4 ch.24. (B5 ch.2 "thirteen-year-old" is a boy candidate, not Sorrel; left.)
-- Hesper's age: B7 ch.6 "twelve or thirteen" now "thirteen", matching B5 ch.23 and B6 ch.2.
-- B7 ch.34: "Your pole-arm left" now "Your cord-arm left".
-- Book 7 full read and its earlier fixes: the-unsinking-book-7/PROOFREAD_LOG.md.
-- Books 1 to 6 were fixed by search and in-context check in this pass, NOT reread in full.
-- Not changed: chapters outside the checker's word range, and its hedge-word notes (see scripts/unsinking_audit.py).
-- To the next session: verify against the live files, then record what you checked here.
+### Done and checked live
+- "grey" changed to "gray" in Books 1 to 7 (236 files matched after upload). Book 8 had none.
+- Book 7 mother timeline: ch.21, 25, 30, 32 now say Emrys was FIVE. ch.2, 13, 33 stay SEVEN on purpose.
 
-Check the live repo first. Only aliwaziri10/Voxel. Zia's rules: short answers, paths and links in copy boxes, one prefilled GitHub link if he must commit a file, no money suggestions, label each claim read, counted or guessed.
+### Timeline, do not "fix" again
+She LEFT home when Emrys was five, was still walking a year later (B5 ch.14: twelve years gone, seen eleven years ago), and went DOWN to the Floor later (about seven). "Eleven years" in Books 5 to 8 is deliberate. "since I was seven" in B7 ch.6 (Hesper) and ch.20 (Lucan) is about them.
+
+### Open
+1. Book 8 is claimed: the-unsinking-book-8/CLAIM_FULL_FIX.md (2026-12-30, not released). Ask Zia before editing.
+2. Book 8 belt: B7 ch.1 and ARC_TWO_SPINE say the stone belt is gone and never replaced; B8 ch.5 to 35 has him wear one.
+3. Book 8 ch.28, 29, 30 are about 1,400 to 1,500 words (floor 2,000). Add real sub-beats, no padding.
+4. Book 8 ch.36 to 40 hold "Written by Ali" HTML comments; keep them out of manuscripts.
+5. Book 6 (CRITICAL_REVIEW_2026-12-25.md; rows E, F, G show OPEN in LEDGER_18.md, chapters not rechecked): long night ch.11 to 18, repeated weight-and-door set piece ch.19, "Rule" and "Entered" jokes.
+6. Full chapter-by-chapter read of all eight books, starting Book 1 ch.1. This session did scans and searches only, NOT a full read.
+7. KDP PDFs for Books 1 to 4 are out of date (chapters changed). Rebuild after all fixes.
+
+### How to work with Zia
+Short plain answers, one step at a time, links in copy boxes. Chapter changes are given as files or a zip (one book at a time or one folder link each); he drags them into github.com/aliwaziri10/Voxel/upload/main/... and says "done"; then verify byte for byte with a fresh pull.
+
+---
+## Older notes (2026-12-28)
+
+### Book 8 older files
+- BOOK_8_DECISION.md (approved by Zia). BOOK_8_PROPOSAL.md (not approved). BOOK_8_REVIEW_HANDOFF.md (critical review). All 40 Book 8 chapters are now on main.
+
+### Cross-book fixes through commit 23786e3 (2026-12-28)
+- 73 changes in 53 chapter files, Books 1 to 7 (`git show --word-diff 23786e3`): American spelling (draught, kerb, cancelled, organised, towards, practising, burnt, offence, afterwards, backwards, manoeuvres); Sorrel's stated age removed (B3 ch.3, ch.11, B4 ch.24); Hesper "thirteen" (B7 ch.6); B7 ch.34 "cord-arm".
+- Books 1 to 6 were fixed by search in that pass, not reread.
+
+Check the live repo first. Only aliwaziri10/Voxel. Label each claim read, counted or guessed. No money suggestions.
 
 ## Decision (Zia, 2026-12-23)
-Write Books 6 to 8 first, then run the full check and a story edit across all eight. While writing: run the checker on every chapter and add its new facts to that book's LEDGER.md.
+Write Books 6 to 8 first, then run the full check and a story edit across all eight. Run the checker on every chapter and add new facts to that book's LEDGER.md.
 
-## Tools (all on main, verified 2026-12-21)
-- scripts/unsinking_audit.py: word range 2,000 to 3,300, dashes, digits, month and weekday names, hedge words, British spelling. `--check FILE` for a new draft. New rules go in novels/the-unsinking-series/LESSONS.tsv.
-- scripts/unsinking_names.py: approved-name check (APPROVED_NAMES.txt) and the index builder.
-- novels/the-unsinking-series/FACT_INDEX_BOOK_1.md to _5.md: lookup only, rebuilt by .github/workflows/unsinking-index.yml. Not checked facts.
-- novels/the-unsinking-series/WRITING_PROCESS.md: steps for new chapters.
-- Proper nouns used in Book 6 that the name check flags (Mouth, Table, Altitudes, Rise, Sky, Work) are expected.
+## Tools
+- scripts/unsinking_audit.py: word range 2,000 to 3,300, dashes, digits, month and weekday names, hedge words, British spelling. `--check FILE`. New rules go in LESSONS.tsv.
+- scripts/unsinking_names.py: approved-name check (APPROVED_NAMES.txt) and index builder.
+- FACT_INDEX_BOOK_1.md to _5.md: lookup only, not checked facts. CROSS_BOOK_FACTS.md and FINAL_READ.md hold earlier findings for Books 1 to 4.
+- WRITING_PROCESS.md: steps for new chapters.
 
 ## Canon
-- CANON_LOCK.md (series): stone cut loose by a Gift can hurt or kill (changed 2026-12-21, matches Book 3 chapter 20).
-- Isaura has been gone eleven years in the published books. The Book 6 beat map says twelve. Chapters follow eleven.
+- CANON_LOCK.md (series): stone cut loose by a Gift can hurt or kill.
 - Sorrel's age (13) is never stated on the page.
 
 ## Test result and ratings (provisional)
-Blind test, Book 5 ch.12 copy, 5 planted errors: reading caught 4, name script caught 0. Ratings from chapters 1 and 20 only: Book 1: 8, Book 2: 7.5, Book 3: 8, Book 4: 8, Book 5: 7.
-
-## Not done
-Checked fact sheet; ten-chapter thread read; a fresh-session proofread of Book 6 chapters 4 to 9; real human reader for Book 1; old writing pipeline not connected to the checker; the other older checkers in scripts/ not read by this session. Book 4 shows a push on 2026-12-22 by another session; not looked at.
+Blind test on B5 ch.12, 5 planted errors: reading caught 4, name script 0. Ratings from chapters 1 and 20 only: B1 8, B2 7.5, B3 8, B4 8, B5 7.
 
 ## Before publishing
-KDP counts AI-written text as AI-generated and the box must say so (Zia says he will handle the declaration). Reported limit: two new titles per format a week.
+KDP counts AI-written text as AI-generated and the box must say so (Zia will handle it). Reported limit: two new titles per format a week.
