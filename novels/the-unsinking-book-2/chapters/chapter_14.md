@@ -110,7 +110,7 @@ I looked up at the wheel house. Window after window, all of them dark. The stair
 
 "No."
 
-"Three," he said sadly, counting the satchel. He looked at me. I held out the bun, and he took it back. "That's the one I owe."
+"Three," he said sadly, counting the satchel. He looked at me. I still had the bun, squashed flat, in my other fist. I held it out, and he took it back. "That's the one I owe."
 
 Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." He let his head drop onto his knees. "And you weren't light," he said to me. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
 
@@ -122,4 +122,4 @@ He looked at Wyn, and at the line, and at me. He looked at the shaft last.
 
 Nobody answered.
 
-"It does that." His voice was dry and level and quite quiet. "It has always done that. It'll come to a hand's breadth of a person and it'll not close. Nobody has ever told me why, and I've never asked." He wet his lips. He was still looking at the gray. "Yours didn't."
+"It does that." His voice was dry and level and quite quiet. "It has always done that. It'll come within two hand-spans of a person and it'll not close. Nobody has ever told me why, and I've never asked." He wet his lips. He was still looking at the gray. "Yours didn't."

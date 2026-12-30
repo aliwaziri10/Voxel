@@ -46,7 +46,7 @@ When we had done, nobody spoke. The lamp ticked. I waited for him to be angry, b
 
 He set the cans down at last, carefully, as a man sets down eggs. Then he went out and sat on the step in the dark, with the door ajar behind him, and put his head in his hands.
 
-I had seen Anselm do many things. I had seen him sweep a path that didn't need it, and feed a bird on a wall with a crust, and look at Ferrow's smile for as long as it took to count nine. I hadn't seen him sit down. He sat the way very old rock sits, all at once, and then not at all.
+I had seen Anselm do many things. I had seen him sweep a path that didn't need it, and feed a bird on a wall with a crust, and look at Ferrow's smile for as long as it took to count nine. I had seen him sit on that step with the broom across his knees, pretending to sweep, but I hadn't seen him sit with empty hands. He went down the way very old rock goes, all at once.
 
 "I told you what I should be sorry about," he said, to the yard. "A scale. I thought I knew the shape of the sorrow." The flat voice didn't change, and that was worse. "I find I was wrong about it. I'm sorry about everything but the boy."
 
@@ -140,7 +140,7 @@ I woke in the gray with my head on the pillow and the pillow under it, which I'v
 
 "Faded," she wrote, and underlined it twice, and I saw her breathe out as she did. "Overnight. Eight hours, or a little over. A light Thinning." Then, quite quietly: "I've decided that I like you better with your boots on the ground, but that's not for the ledger."
 
-The trough by the kitchen yard was crowded the way it's before the first lesson, with boys leaning on it who had no need of water. I washed my face and waited to be told what the House knew. It didn't take long. The tallest of the three second-years had a way of standing as if somebody were sketching him, and he stood so now.
+The trough by the kitchen yard was crowded as it always was before the first lesson, with boys leaning on it who had no need of water. I washed my face and waited to be told what the House knew. It didn't take long. The tallest of the three second-years had a way of standing as if somebody were sketching him, and he stood so now.
 
 "Auditor," he said. "Did you really run that beam?"
 
