@@ -91,3 +91,4 @@ ch.15 READ. FIXED: two unclear 'he'/'it' references.
 ch.16 READ. No change. 
 ch.17 READ. No change. 
 ch.18 READ. No change. 
+ch.19 READ. No change. 
