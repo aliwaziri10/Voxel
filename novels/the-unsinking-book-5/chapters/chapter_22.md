@@ -6,7 +6,7 @@ It was a very fine duck. It stood in a wicker cage at the edge of the Long Marke
 
 "Don't," said Linnea, very quietly. "Nobody move."
 
-We had come down through the third lane at the middle of the afternoon with Halden's seal in front of us, in the hand of the thin boy with the flat Band. He was a boy of nineteen, perhaps, no more, out of breath again, with a grey disc on a cord round his neck and a way of saying "Keeper's orders" to every corner as though it were a prayer. The street walls had been laid down all the way to the head of the Ramp. That was what she had promised. We had walked the whole length of the Fourth Terrace like a procession of visiting aunts, between long grey boxes and long grey slabs lying flat on the ground like fallen doors, and not a Warden had looked at us twice.
+We had come down through the third lane at the middle of the afternoon with Halden's seal in front of us, in the hand of the thin boy with the flat Band. He was a boy of nineteen, perhaps, no more, out of breath again, with a gray disc on a cord round his neck and a way of saying "Keeper's orders" to every corner as though it were a prayer. The street walls had been laid down all the way to the head of the Ramp. That was what she had promised. We had walked the whole length of the Fourth Terrace like a procession of visiting aunts, between long gray boxes and long gray slabs lying flat on the ground like fallen doors, and not a Warden had looked at us twice.
 
 Then we came into the Long Market, and a woman screamed.
 
@@ -86,13 +86,13 @@ He was at my other side. I hadn't seen him come. He had one fist in my belt, as 
 
 "The stones," said Lucan. "You've done it twice. Do it for me."
 
-So I did it for Lucan. I named them in a voice I did not know. The flat grey one from the bend below the mill. The white-ringed one that Linnea says is a fossil and I say is a ring. The little black one, which is smug. The one Anselm gave me, with its four marks. The last, which is only a stone. I said it in order and I said it twice, with my eyes on a duck in a wicker cage that had not stopped staring at me, and the cold under my ribs went out of the square like a tide going out of a harbor. It went slowly. It left the stones of the street, and the roofs, and the faces. The last thing it left was the boy.
+So I did it for Lucan. I named them in a voice I did not know. The flat gray one from the bend below the mill. The white-ringed one that Linnea says is a fossil and I say is a ring. The little black one, which is smug. The one Anselm gave me, with its four marks. The last, which is only a stone. I said it in order and I said it twice, with my eyes on a duck in a wicker cage that had not stopped staring at me, and the cold under my ribs went out of the square like a tide going out of a harbor. It went slowly. It left the stones of the street, and the roofs, and the faces. The last thing it left was the boy.
 
 I came down on my heels like a sack dropped from a cart.
 
 "Fitch!" said Linnea.
 
-"Got it." He had gone flat on the paving with both palms on the stones and his eyes shut. A line of grey light ran across the street from his hands, a seam that opened in the slate like a split in a loaf. "Lucan, now, with me, with me..."
+"Got it." He had gone flat on the paving with both palms on the stones and his eyes shut. A line of gray light ran across the street from his hands, a seam that opened in the slate like a split in a loaf. "Lucan, now, with me, with me..."
 
 "Four," said Lucan, and knelt, and laid his own hands down.
 
@@ -126,7 +126,7 @@ It was a squeeze. It was a long, damp, earth-smelling chute that dropped at the 
 
 The tunnel let us out in a drain.
 
-It was a dry stone drain, a hundred paces beyond the fourth wall, with its mouth in a blank grey lane that ran between two high flat houses toward the head of the Ramp road. We came out one at a time, grey with clay and wet through, like a litter of puppies. Lucan sat down at once with his back to the wall and his hands hanging between his knees, and Fitch lay on his back in the lane with his arms spread and looked at the sky with great peace.
+It was a dry stone drain, a hundred paces beyond the fourth wall, with its mouth in a blank gray lane that ran between two high flat houses toward the head of the Ramp road. We came out one at a time, gray with clay and wet through, like a litter of puppies. Lucan sat down at once with his back to the wall and his hands hanging between his knees, and Fitch lay on his back in the lane with his arms spread and looked at the sky with great peace.
 
 "I'd like it minuted," said Lucan, "that the wall was at least straight."
 
@@ -150,7 +150,7 @@ I went. The lane was windless, as far as I could feel. The air stood in it like 
 
 "It isn't," said Sorrel.
 
-She said it flatly. She turned and pointed along the lane, to where it ended on the edge of the great grey road that went down, and down, and down into the white air.
+She said it flatly. She turned and pointed along the lane, to where it ended on the edge of the great gray road that went down, and down, and down into the white air.
 
 "When the Well breathes out it pushes, and then it stops, and then it pulls. I've felt it a hundred times. This doesn't stop." She held her hand out in front of the invisible thing. "It's been coming up that slope since the market. I felt it come through the wall. It doesn't pull. It doesn't ever pull." Her voice dropped. "It just goes."
 

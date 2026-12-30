@@ -68,7 +68,7 @@ It was the Bends cough, the dry, tearing one he's had since the autumn, the one 
 
 He counted the way he does everything, flat and dry and in order. "Five. Six." His eyes were shut. "Seven." I could feel the cough in his arm, a thing that wanted to happen. "Eight. Nine." The numbers didn't want anything. They only came next. Somewhere around twenty I understood that he had given the cough a line to stand in, and that it was waiting there like a man at a door. At thirty the boot over our heads lifted. At thirty-six it walked away across the pantry.
 
-Anselm stopped. He was grey and wet to the hair, and his hand on my sleeve was shaking so that I could hear the bandage.
+Anselm stopped. He was gray and wet to the hair, and his hand on my sleeve was shaking so that I could hear the bandage.
 
 "Sing the numbers," he whispered. "Anything that comes in order. A cough is a thing that wants. A number is a thing that has to. It will hold a shelter longer than a man could on his own, and it will hold a cough, and it will hold you." He drew a breath that rattled. "It takes the voice. I held a rope nine hours once by it, with a man on the end, in a collapse on the Sixth. I couldn't say my own name for a week. Remember both halves."
 

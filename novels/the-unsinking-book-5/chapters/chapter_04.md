@@ -6,7 +6,7 @@ Fitch got his shoulder into the door of the court a breath before it shut, and t
 
 The clerk looked at Fitch's shoulder. He looked at the minutes. Then he opened the door.
 
-The Hall of the Terraces has a court in its east wing, a long room of black wood and white plaster with a bar across the middle and a gallery running round three sides above it. I had been in it twice, both times to be told what I didn't want to hear, and it had never been full. This morning there wasn't a step of floor to spare. Haulers stood packed along the walls in their leather aprons, Delvers sat in grey coats up in the gallery with their Bands shining on their wrists, and the whole room breathed together, hot and heavy, like a cage at the top of its run.
+The Hall of the Terraces has a court in its east wing, a long room of black wood and white plaster with a bar across the middle and a gallery running round three sides above it. I had been in it twice, both times to be told what I didn't want to hear, and it had never been full. This morning there wasn't a step of floor to spare. Haulers stood packed along the walls in their leather aprons, Delvers sat in gray coats up in the gallery with their Bands shining on their wrists, and the whole room breathed together, hot and heavy, like a cage at the top of its run.
 
 "They've come about the ramp," Linnea whispered. She had her ledger open on her palm already. "The Gate on the cart ramp. Nothing's gone down it for four days. The Loam millers can't get their flour up and the Clay potters can't get their coal down."
 
@@ -30,7 +30,7 @@ The room made a low noise. It wasn't unfriendly.
 
 "Then you'll know it's older than your office, madam."
 
-"I do. It's older than most of the people in this room, and it will keep." She said it quietly, and she looked up at the gallery as she said it, at the grey coats and the shining Bands, and I saw a few of them look down. "Headmaster Lowell. I want to say a few words to the court, and I want to say them kindly, because I think that this House has been shown very little kindness by me in the last few months, and I find that I'd like to be fair."
+"I do. It's older than most of the people in this room, and it will keep." She said it quietly, and she looked up at the gallery as she said it, at the gray coats and the shining Bands, and I saw a few of them look down. "Headmaster Lowell. I want to say a few words to the court, and I want to say them kindly, because I think that this House has been shown very little kindness by me in the last few months, and I find that I'd like to be fair."
 
 Lowell's ears went red. "Madam."
 
@@ -52,7 +52,7 @@ Nobody heard her.
 
 At the foot of the gallery stairs stood a young Slate Warden. He had been put there to keep the aisle, and I'd noticed him because he was the only man in the room who looked as frightened as the crowd. He was perhaps twenty. He had both hands out in front of him as though he were pushing on a door, and as the crowd came off the benches toward the aisle I saw him make up his mind.
 
-The first wall rose in front of him with a long grinding groan. It was grey, plumb, and head-high, and it ran across the aisle from the bench end to the bar rail in about the time it takes to blink. A hauler hit it with his shoulder and sat down.
+The first wall rose in front of him with a long grinding groan. It was gray, plumb, and head-high, and it ran across the aisle from the bench end to the bar rail in about the time it takes to blink. A hauler hit it with his shoulder and sat down.
 
 "Oh, no," said Linnea. "Oh, you idiot."
 
@@ -76,7 +76,7 @@ A hand closed on my wrist.
 
 Lucan was in the last of the gap. He'd come over the bench end and under the bar rail on his stomach, with his green scarf in his teeth, and he was lying on the floor with his arm in the slot up to the shoulder. He had my wrist in both hands. He didn't say anything. He pulled.
 
-I got Lowell's coat in my other hand. I don't remember how. The two of us came out of that slot like a cork out of a bottle, backward, along the floor, and the walls met behind us with a long hard clap and a puff of grey dust, and where we had stood there was a seam in the stone no wider than a knife.
+I got Lowell's coat in my other hand. I don't remember how. The two of us came out of that slot like a cork out of a bottle, backward, along the floor, and the walls met behind us with a long hard clap and a puff of gray dust, and where we had stood there was a seam in the stone no wider than a knife.
 
 I lay on my back looking at the ceiling. The plaster had a crack in it, shaped like a river.
 
@@ -84,17 +84,17 @@ I lay on my back looking at the ceiling. The plaster had a crack in it, shaped l
 
 "Thank you."
 
-"Don't." He sat up. He was coated in grey from head to foot, and his scarf was torn, and his dark eyes had gone very wide, and then very flat. "I'm not going to discuss it."
+"Don't." He sat up. He was coated in gray from head to foot, and his scarf was torn, and his dark eyes had gone very wide, and then very flat. "I'm not going to discuss it."
 
 Behind us the room had gone silent in the way a room does when it has frightened itself. Two older Wardens had come down the gallery stairs at a run. One of them took the young Slate man by both shoulders and said a quiet word in his ear, and the first wall sank into the floor, and then the second, and the crowd stood about in the aisle with its mouth open, as people do at the end of a fire.
 
-The Speaker hadn't moved. She had risen from her chair at the first wall, and she stood now with one hand on the arm and the other on her stick, and I saw her look at the young Warden, and then at me, and I saw that her face had gone as grey as the walls.
+The Speaker hadn't moved. She had risen from her chair at the first wall, and she stood now with one hand on the arm and the other on her stick, and I saw her look at the young Warden, and then at me, and I saw that her face had gone as gray as the walls.
 
 "The court is adjourned," said the Speaker.
 
 Lucan wasn't looking at her. He was looking up at the gallery.
 
-I followed his eyes. In the third row, at the end, standing very straight among the Delvers with his hands at his sides, there was a lean man in a grey coat with a Band on his wrist and a face I'd seen on Lucan on his best days. Delver Valcourt hadn't shouted or moved with the crowd. He was looking down at his son in the dust. As I watched, he lowered his chin once, a short, exact movement, as a man does who has a great deal to say and has been taught to ration it. Then he turned and went out with the rest.
+I followed his eyes. In the third row, at the end, standing very straight among the Delvers with his hands at his sides, there was a lean man in a gray coat with a Band on his wrist and a face I'd seen on Lucan on his best days. Delver Valcourt hadn't shouted or moved with the crowd. He was looking down at his son in the dust. As I watched, he lowered his chin once, a short, exact movement, as a man does who has a great deal to say and has been taught to ration it. Then he turned and went out with the rest.
 
 "He saw," said Lucan.
 
@@ -104,7 +104,7 @@ I followed his eyes. In the third row, at the end, standing very straight among 
 
 "One's plenty," said Fitch, who had arrived with a bun for each of us, and was handing them round the wreck of the aisle with great solemnity. Lucan took his. He looked at it for a long while. He didn't eat it.
 
-The corridor outside was full of people being sensible at the tops of their voices. We went along it single file, with Lowell between Linnea and Fitch like a prisoner, and when we came round the corner by the clerk's office a long grey figure stepped out of the wall and fell in beside me.
+The corridor outside was full of people being sensible at the tops of their voices. We went along it single file, with Lowell between Linnea and Fitch like a prisoner, and when we came round the corner by the clerk's office a long gray figure stepped out of the wall and fell in beside me.
 
 "Master Thale."
 
@@ -162,4 +162,4 @@ She went down the stair, step by careful step, and was gone round the turn.
 
 "I don't know," I said.
 
-And I didn't. I stood on the landing with the grey dust still in my hair and my ribs aching, looking at the place where she'd been. It might have been a door. It might have been a wall. In my whole life I have never been so unable to tell the two apart, and I had just been inside both.
+And I didn't. I stood on the landing with the gray dust still in my hair and my ribs aching, looking at the place where she'd been. It might have been a door. It might have been a wall. In my whole life I have never been so unable to tell the two apart, and I had just been inside both.

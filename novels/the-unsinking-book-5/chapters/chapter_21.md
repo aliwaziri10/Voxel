@@ -28,7 +28,7 @@ Linnea had stopped on the last slab with her ledger open against her chest. She 
 
 "It's entered," said Dross.
 
-He had come up behind us in his grey Warden coat, upright as a post, with his crooked arm at his side and the cut end of Cindra's rope looped over his shoulder, and he was looking back down the Gallery into the dark with his narrow face quite empty. Nobody had spoken of the man who had walked fourteen paces and a hair behind us for the whole of the Mile. We had all been spoken to by him. We had not, any of us, been able to answer.
+He had come up behind us in his gray Warden coat, upright as a post, with his crooked arm at his side and the cut end of Cindra's rope looped over his shoulder, and he was looking back down the Gallery into the dark with his narrow face quite empty. Nobody had spoken of the man who had walked fourteen paces and a hair behind us for the whole of the Mile. We had all been spoken to by him. We had not, any of us, been able to answer.
 
 He wasn't there now. Ferrow had gone as plainly as a tide goes. I had looked back, twice, in the last lit hour of the Gallery, and the second time there had been only road. Linnea said afterward that she'd seen him at the final arch, standing with his hands behind him and his face to the light, and that he had stepped through a low door in the rock beside it that none of us had noticed and shut it softly behind him. Sorrel, who had smelled him, said it was cardamom and boots.
 
@@ -36,13 +36,13 @@ He wasn't there now. Ferrow had gone as plainly as a tide goes. I had looked bac
 
 We went down the last stair into Slate town with the whole of the Terrace lying open in front of us.
 
-It was the oddest place I had ever seen. It was flat. Every roof was flat, and every wall was flat, and every house was a grey box with a door in it, and the streets between were laid out so exactly that I found myself looking for the edge of the page. There were walls across the streets, too: tall slabs of dark slate set clean across at the corners like the leaves of a book, shutting every lane. I had heard of the Slate barriers. I had not known that a town could be made of rooms.
+It was the oddest place I had ever seen. It was flat. Every roof was flat, and every wall was flat, and every house was a gray box with a door in it, and the streets between were laid out so exactly that I found myself looking for the edge of the page. There were walls across the streets, too: tall slabs of dark slate set clean across at the corners like the leaves of a book, shutting every lane. I had heard of the Slate barriers. I had not known that a town could be made of rooms.
 
 "It's the Warden's town," said Dross. "A Slate wall rises at a word. A Warden stands at a crossing, says what is wanted, and the street closes. It is very tidy. In a riot it is a great convenience, and in a quiet week it is a great nuisance, and I was born in the third lane from the end."
 
 His sister kept bees on a roof.
 
-I should have known, but I hadn't thought of it as a real thing. It was a flat grey roof at the end of the third lane, reached by an outside stair, and on it stood eleven square hives painted blue, in a line, like soldiers. A big untidy woman with a veil pushed up on her head and a smoker in her hand was standing among them with her back to us. She turned round when our boots rang on the stair, and her whole face rearranged itself as if she'd been dealt a good card.
+I should have known, but I hadn't thought of it as a real thing. It was a flat gray roof at the end of the third lane, reached by an outside stair, and on it stood eleven square hives painted blue, in a line, like soldiers. A big untidy woman with a veil pushed up on her head and a smoker in her hand was standing among them with her back to us. She turned round when our boots rang on the stair, and her whole face rearranged itself as if she'd been dealt a good card.
 
 "You've come," she said.
 
@@ -108,7 +108,7 @@ Linnea wrote it. She wrote it on a fresh page, with the date left off, in her sm
 
 Wynne Halden walked up the third lane at the pace of a woman with nowhere to be, and she was holding a stick of chalk.
 
-She was thin and straight and grey, in a Slate Keeper's long coat with the Band, flat and dark, on her wrist, and she had the plainest face I've ever seen on anyone with that much power. She didn't look at us. She looked at the lane. She stopped at the foot of the roof stair, where the paving was clean, and without a word she bent and drew a line across it with the chalk, from wall to wall, quite straight, as a surveyor draws the edge of a field. Then she stood up and looked at us over it.
+She was thin and straight and gray, in a Slate Keeper's long coat with the Band, flat and dark, on her wrist, and she had the plainest face I've ever seen on anyone with that much power. She didn't look at us. She looked at the lane. She stopped at the foot of the roof stair, where the paving was clean, and without a word she bent and drew a line across it with the chalk, from wall to wall, quite straight, as a surveyor draws the edge of a field. Then she stood up and looked at us over it.
 
 "I'd like one of you on that side of it," she said. "Not you, Warden. You're on my side. And not the girl with the new Band. You're a guest, and a pleasure." She raised her chin at me. "You. The Thale boy. You're the one with the cold."
 

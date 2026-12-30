@@ -12,9 +12,9 @@ I heard it first. A long dry grinding came up through the floor of the dormitory
 
 "I don't think the House owns a wall that fast."
 
-I took the stair two at a time with one boot on and the other in my hand, and came out into the yard in the grey light, hopping.
+I took the stair two at a time with one boot on and the other in my hand, and came out into the yard in the gray light, hopping.
 
-The Winding House yard is a long cobbled box with the hoist-house at one end and the arch to the lane at the other. The arch has stood open for two hundred years. Now it was a slab. Smooth grey stone was wedged from jamb to jamb and from the cobbles up to the keystone, and where it met the old brick the mortar had cracked in fine black lines. Two Slate Wardens had raised it at first light, Lowell told me later, and then gone off to their breakfast. They had left Brindle to hold it.
+The Winding House yard is a long cobbled box with the hoist-house at one end and the arch to the lane at the other. The arch has stood open for two hundred years. Now it was a slab. Smooth gray stone was wedged from jamb to jamb and from the cobbles up to the keystone, and where it met the old brick the mortar had cracked in fine black lines. Two Slate Wardens had raised it at first light, Lowell told me later, and then gone off to their breakfast. They had left Brindle to hold it.
 
 He sat on an upturned bucket in front of the wall with both palms flat on the cobbles and an apple in his teeth. A Granite man Standing a gate looks like somebody listening hard to a conversation in another room.
 
@@ -48,7 +48,7 @@ Behind me Brindle took the apple out of his teeth. "She's here," he said.
 
 The postern door beside the kitchen opened, and the yard went quiet from the back forward, the way a field goes quiet when a hawk comes over.
 
-The Speaker of the Terraces came in with no Wardens and no clerk. She was a small woman in a plain dark gown, with grey hair pinned flat, spectacles hanging on a cord and a smear of ink on her right cuff, and she crossed the cobbles with a stick in one hand as if the yard were a floor she'd been asked to walk on carefully. On her left wrist she wore a Band. I saw it when she lifted the stick. It was stone, as every Band is, but the color of nothing, a dull pale grey like a pebble left out in the weather for a hundred years, and I couldn't have told you what Terrace it came from.
+The Speaker of the Terraces came in with no Wardens and no clerk. She was a small woman in a plain dark gown, with gray hair pinned flat, spectacles hanging on a cord and a smear of ink on her right cuff, and she crossed the cobbles with a stick in one hand as if the yard were a floor she'd been asked to walk on carefully. On her left wrist she wore a Band. I saw it when she lifted the stick. It was stone, as every Band is, but the color of nothing, a dull pale gray like a pebble left out in the weather for a hundred years, and I couldn't have told you what Terrace it came from.
 
 Ferrow followed a step behind her. He wore his plain brown coat, and he had no book and no gloves, and his bare hands hung at his sides like a man's who has set down a heavy bag and hasn't yet decided what to do with them. He saw me looking and gave me a small courteous nod, as one man nods to another across a church.
 
@@ -152,7 +152,7 @@ Lucan had moved. He had taken a half step in front of me while the paper was bei
 
 "Warden Brindle," she said. "You may let it go."
 
-Brindle took his palms off the cobbles. The slab sat down into the ground the way a cat settles, slowly, with a long grinding sigh, until the arch was open again, empty and grey with dust, and the lane beyond it lay full of the dawn.
+Brindle took his palms off the cobbles. The slab sat down into the ground the way a cat settles, slowly, with a long grinding sigh, until the arch was open again, empty and gray with dust, and the lane beyond it lay full of the dawn.
 
 She went out the way she'd come, by the postern, with her stick and her bun. Ferrow went after her. At the door he stopped and looked back, not at the House, at me. He didn't speak. He looked at the place where the wall had been, and then he gave me a very slight bow, such as one man gives another who is about to start a long walk, and the door closed behind him.
 

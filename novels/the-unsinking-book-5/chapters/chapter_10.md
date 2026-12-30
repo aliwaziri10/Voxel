@@ -14,7 +14,7 @@ Below the table of rock, the bridge hung across the cleft without a tremor. The 
 
 "We have a hundred and sixty fathoms," said Linnea. She said it the way a clerk speaks of a bill he has already paid. "That's enough for the bridge if we do it right. If we do it wrong, it's enough to hang us all neatly. Sorrel goes first."
 
-Before anyone moved she took the loose end of Cindra's grey line from Fitch's coil and gave it one hard pull. The four knots she had tied at the ring were a slip, as Cindra had taught her, four turns that look like knots and let go like a handshake. Far above us the dark sighed. Then the whole line came sliding down the wall past our faces in long grey loops, and Fitch caught it and coiled it back across his chest, and I hoped that somewhere up on the Rim a Granite Warden was being surprised by a rope.
+Before anyone moved she took the loose end of Cindra's gray line from Fitch's coil and gave it one hard pull. The four knots she had tied at the ring were a slip, as Cindra had taught her, four turns that look like knots and let go like a handshake. Far above us the dark sighed. Then the whole line came sliding down the wall past our faces in long gray loops, and Fitch caught it and coiled it back across his chest, and I hoped that somewhere up on the Rim a Granite Warden was being surprised by a rope.
 
 "I weigh the least," said Sorrel. She was already unlacing the neck of a sack. "And I can see the far side."
 
@@ -58,7 +58,7 @@ The knee brace clicked at every step behind me. She had her pole through her bel
 
 That left Fitch.
 
-He stood at the bridge head with two sacks and the whole grey coil of rope across his chest, and I saw him look at the planks, and at the handlines, and at his own boots. Then he looked across at us, over the dark, and I saw him decide to be cheerful.
+He stood at the bridge head with two sacks and the whole gray coil of rope across his chest, and I saw him look at the planks, and at the handlines, and at his own boots. Then he looked across at us, over the dark, and I saw him decide to be cheerful.
 
 "I'm a baker," he whispered, over the gap. "I've crossed worse. I crossed a floor once that Anselm had just mopped."
 
@@ -74,7 +74,7 @@ It went without a sound. It simply wasn't there. Fitch dropped to the waist thro
 
 The right-hand line had begun to slide round the stake, a finger at a time, and Fitch with it. Lucan was already moving. He tore the green scarf from his neck, flung it twice round the sliding line and the stake together, and hauled it into a knot with his teeth.
 
-It held. It was green silk, as thin as a ribbon, and it held the line against the stake with the weight of the biggest boy in Highmarch on it. I have no idea why. Lucan said afterward that a knot is only what you decide it is, and then said he had never said that. He was grey and sweating and holding it with both fists, and his eyes were on Fitch.
+It held. It was green silk, as thin as a ribbon, and it held the line against the stake with the weight of the biggest boy in Highmarch on it. I have no idea why. Lucan said afterward that a knot is only what you decide it is, and then said he had never said that. He was gray and sweating and holding it with both fists, and his eyes were on Fitch.
 
 "One minute," he said. "I think I have one minute."
 
@@ -88,7 +88,7 @@ It's called Lightness. It is the first thing I ever learned, and it's the smalle
 
 "Climb," I said.
 
-He climbed. He heaved himself up out of the ladder with Sorrel's fingers in his collar and Linnea hauling on the left line, and the grey coil caught, and there was one bad moment when the rope across his chest hooked a plank and he hung by it, and I hung by him. And then the planks were under his boots, and Lucan was saying through his teeth that the scarf was going, and we ran.
+He climbed. He heaved himself up out of the ladder with Sorrel's fingers in his collar and Linnea hauling on the left line, and the gray coil caught, and there was one bad moment when the rope across his chest hooked a plank and he hung by it, and I hung by him. And then the planks were under his boots, and Lucan was saying through his teeth that the scarf was going, and we ran.
 
 We ran across a bridge that hadn't been run on in thirty years. I had Fitch by the wrist the whole way. I didn't let go because I couldn't. The Lift had its hand in mine and my boots had stopped weighing what they should, and when we reached the stake and Linnea took the line out of Lucan's fists and made it fast with knots of her own, and Lucan pulled his scarf off the stake and sat down on the stone with his head on his knees, I found that my feet weren't on it.
 
@@ -122,7 +122,7 @@ Fitch had my boot. He had it in both hands. His own boots were sliding on the st
 
 "The track," said Sorrel. "It's shaking. We have to go. Now."
 
-We went. I don't remember all of it. The track on the far side went down the wall in broken stairs and then in iron, a ladder of staples driven into the rock by haulers a hundred years dead, and the Well breathed out the whole way down, a long, hard, steady gust that tried to peel us off the wall. The bags went first, lowered on the grey line. Then Sorrel. Then Lucan with his scarf in his teeth. Then Linnea, whose knee wouldn't bend on the iron, and who went down it sitting, rung by rung, with her pole hooked over her arm and her voice counting out above the wind.
+We went. I don't remember all of it. The track on the far side went down the wall in broken stairs and then in iron, a ladder of staples driven into the rock by haulers a hundred years dead, and the Well breathed out the whole way down, a long, hard, steady gust that tried to peel us off the wall. The bags went first, lowered on the gray line. Then Sorrel. Then Lucan with his scarf in his teeth. Then Linnea, whose knee wouldn't bend on the iron, and who went down it sitting, rung by rung, with her pole hooked over her arm and her voice counting out above the wind.
 
 "Forty-one. Forty-two. Don't look. Forty-three."
 
@@ -130,7 +130,7 @@ I came last, which is to say that I didn't climb at all. I floated down the wall
 
 "Eighty-eight," said Linnea, far below, in a voice that had begun to crack. "Eighty-nine. Ninety. Ninety-one. There's a floor. There's a floor!"
 
-There was. I felt it come up under my boots like a table. There was a stone landing, wide and flat, with the iron ladder ending on it and a pair of old cart ruts running off into a grey dawn. Behind the landing the cage shaft went up out of sight, a single black line in the face of the wall, and down at the end of the ruts, below a hill of slate roofs, there was a town with the lights on.
+There was. I felt it come up under my boots like a table. There was a stone landing, wide and flat, with the iron ladder ending on it and a pair of old cart ruts running off into a gray dawn. Behind the landing the cage shaft went up out of sight, a single black line in the face of the wall, and down at the end of the ruts, below a hill of slate roofs, there was a town with the lights on.
 
 Terrace One. The First. The place they had told me I could go.
 
@@ -152,7 +152,7 @@ Linnea was writing, with her ledger against her good knee. She wrote for a long 
 
 I did. They stayed.
 
-We went down the ruts toward the town in the grey light, five of us, one behind the other with the wet rope on our shoulders. The town came up out of its own smoke, all low roofs and flour dust and the long mill-wheel sound of a place that has been up since four. In the middle of it, at the end of a cobbled lane, stood a flight of wide worn steps, and at the top of the steps, a plain block of brown stone, as tall as a man, with a hollow worn in its face the shape of a hand.
+We went down the ruts toward the town in the gray light, five of us, one behind the other with the wet rope on our shoulders. The town came up out of its own smoke, all low roofs and flour dust and the long mill-wheel sound of a place that has been up since four. In the middle of it, at the end of a cobbled lane, stood a flight of wide worn steps, and at the top of the steps, a plain block of brown stone, as tall as a man, with a hollow worn in its face the shape of a hand.
 
 The Loam Stone. The first of the eight. I had never seen it, and I had thought about it more than any other object in the world.
 

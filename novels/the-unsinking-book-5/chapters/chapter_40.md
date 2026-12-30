@@ -12,7 +12,7 @@ Nothing answered. He stood with his big palms flat on the rubble and his eyes sh
 
 "I know you are. It's why I asked."
 
-It took the five of us the best part of the morning, and I did none of it. I lay a hand's breadth off the ledge with the rope from my waist run out to Fitch's belt, which was the new arrangement, and Fitch had said that he'd been promoted from boot, and I watched my friends move a hillside one block at a time. Linnea's pole went under the big grey slab and Lucan hung on the end of it with the green scarf round his fists. Hesper went up the pile like a goat and passed down the small stones, and Sorrel, who couldn't lift anything because of her head, sat at the bottom and sorted them into heaps by size, because she wanted a job for her hands. Fitch took the slab. He got his shoulder under it when the pole had lifted its edge and he said, to nobody, "Thank you," and heaved, and it went over with a long slow boom that rolled away down the shaft, and I counted nine before it stopped.
+It took the five of us the best part of the morning, and I did none of it. I lay a hand's breadth off the ledge with the rope from my waist run out to Fitch's belt, which was the new arrangement, and Fitch had said that he'd been promoted from boot, and I watched my friends move a hillside one block at a time. Linnea's pole went under the big gray slab and Lucan hung on the end of it with the green scarf round his fists. Hesper went up the pile like a goat and passed down the small stones, and Sorrel, who couldn't lift anything because of her head, sat at the bottom and sorted them into heaps by size, because she wanted a job for her hands. Fitch took the slab. He got his shoulder under it when the pole had lifted its edge and he said, to nobody, "Thank you," and heaved, and it went over with a long slow boom that rolled away down the shaft, and I counted nine before it stopped.
 
 Nobody said anything. Nobody looked at the near side.
 
@@ -58,11 +58,11 @@ We had gone a long way. I had lost the count, and the slope had leveled out, whe
 
 It was the end of the passage, and it was the wall of a room.
 
-I don't know what I'd thought we would find. A door, perhaps. A chamber with a table. It was none of these. The passage opened into a place no wider than a cart, and the roof ran up out of the lamp's reach, and the far side was a straight smooth cliff of grey stone, floor to ceiling, with the polish of a thing that had been rubbed by hand for a very long time.
+I don't know what I'd thought we would find. A door, perhaps. A chamber with a table. It was none of these. The passage opened into a place no wider than a cart, and the roof ran up out of the lamp's reach, and the far side was a straight smooth cliff of gray stone, floor to ceiling, with the polish of a thing that had been rubbed by hand for a very long time.
 
 And it was cut.
 
-Hesper lifted the lamp and the light ran over it, and all of us made one small sound. The whole face of the stone was covered with marks. They weren't words, or knots, or sums. They were short, fine cuts, each no longer than a thumbnail and as clean as if they'd been made yesterday, scattered across the grey in nine great drifts. Each drift was ringed round with a single thin line, closed, like a loop of thread, and in a few of them the cuts lay thick and in the rest they lay far apart, and between the rings the bare stone ran dark and wide and smooth.
+Hesper lifted the lamp and the light ran over it, and all of us made one small sound. The whole face of the stone was covered with marks. They weren't words, or knots, or sums. They were short, fine cuts, each no longer than a thumbnail and as clean as if they'd been made yesterday, scattered across the gray in nine great drifts. Each drift was ringed round with a single thin line, closed, like a loop of thread, and in a few of them the cuts lay thick and in the rest they lay far apart, and between the rings the bare stone ran dark and wide and smooth.
 
 Linnea had the cord out before anyone else had moved. She held it up against the wall with her thumb on the last knot, and she looked from one to the other, her eyes going and coming like a shuttle, and I watched her lips go. Nine. She went along the loops of the third line one by one with her free hand, and along the nine rings on the stone with her eyes, and she stopped.
 
@@ -94,7 +94,7 @@ He laid his big hand beside mine. His face changed. He couldn't ask it, he hadn'
 
 "Look up," said Lucan.
 
-We looked. Above the nine rings, high on the cliff, level with the topmost row of cuts and a little to the left, three short strokes had been scratched into the grey, side by side. A finger's gap. And a fourth, alone.
+We looked. Above the nine rings, high on the cliff, level with the topmost row of cuts and a little to the left, three short strokes had been scratched into the gray, side by side. A finger's gap. And a fourth, alone.
 
 Nobody said her name. I reached up as far as the rope would let me, and I couldn't reach it, so Fitch lifted me by the belt, as one lifts a child to a window, and I knocked on the stone beneath the mark. Three, and a gap, and one. I heard it go into the rock. I waited, with my heart in my throat and my knuckles against the warm, as I had waited on the sill in the hollow behind the guest hall, and the stone said nothing. It simply held my knock the way a hand holds a hand.
 
@@ -116,7 +116,7 @@ She did it without a word, as a runner does, to look at the floor. She held the 
 
 "Don't anyone move," she said.
 
-We didn't. She crept along the foot of the wall on her toes, the lamp held out before her at the length of her arm, to the place right under the map where the passage floor was swept thick and soft with fine grey dust, as undisturbed as the flour on a shelf. We had walked every step of the way in a single line, and in all that long way there hadn't been one mark in the dust but our own and the three strokes on the wall.
+We didn't. She crept along the foot of the wall on her toes, the lamp held out before her at the length of her arm, to the place right under the map where the passage floor was swept thick and soft with fine gray dust, as undisturbed as the flour on a shelf. We had walked every step of the way in a single line, and in all that long way there hadn't been one mark in the dust but our own and the three strokes on the wall.
 
 There was one now.
 

@@ -2,11 +2,11 @@
 
 Maud Haskell counted us into her cellar like sacks of bad flour she meant to send back.
 
-"One," she said, and tapped a stick of yellow bone against Linnea's shoulder. "Two. Three, and he's too tall for my ceiling. Four. Five, and that one's a child." She had come down the stair with a candle in her teeth and the stick in her fist, and she was not far off seventy by the look of her, brown and square, with grey hair cut off at the jaw as if she'd done it herself in a hurry. "Five. I was told five. I don't trust being told. Sit."
+"One," she said, and tapped a stick of yellow bone against Linnea's shoulder. "Two. Three, and he's too tall for my ceiling. Four. Five, and that one's a child." She had come down the stair with a candle in her teeth and the stick in her fist, and she was not far off seventy by the look of her, brown and square, with gray hair cut off at the jaw as if she'd done it herself in a hurry. "Five. I was told five. I don't trust being told. Sit."
 
 We had come off the Stair at dusk the night before, nine breaths ahead of the patrol, and Haskell had been standing at the head of her own lane as though she'd grown there. Sorrel had called her a lamppost. She had taken it as a compliment. Now it was morning, though one couldn't tell in a cellar, and I sat on a barrel with my back against shelves of tally-boards and tried to find out whether I was ill.
 
-I wasn't, quite. Linnea had written *Three* in her fourth column at the top of the cellar steps, in the grey of a Shelf dawn, and had looked at me for a long time without saying anything. There was a thin high ring in my ears, like a fork struck in another room. My knees felt a little far away. Sorrel, beside me with her chin on her fists, said that her teeth were humming.
+I wasn't, quite. Linnea had written *Three* in her fourth column at the top of the cellar steps, in the gray of a Shelf dawn, and had looked at me for a long time without saying anything. There was a thin high ring in my ears, like a fork struck in another room. My knees felt a little far away. Sorrel, beside me with her chin on her fists, said that her teeth were humming.
 
 "Which ones?" said Haskell.
 
@@ -74,7 +74,7 @@ The knock came in the afternoon. It was one knock, and then a gap, and then two:
 
 Linnea shut her eyes.
 
-Dross came down the stairs in the grey Warden coat of the Slate Terrace, with his right arm held slightly crooked, as it had healed, and a sealed paper in his left hand. His face was the same face: narrow, unhappy, tidy, the face of a man who has spent his whole service counting things that other people wished not counted. He stopped on the bottom step and looked at us. He looked at us for a long time.
+Dross came down the stairs in the gray Warden coat of the Slate Terrace, with his right arm held slightly crooked, as it had healed, and a sealed paper in his left hand. His face was the same face: narrow, unhappy, tidy, the face of a man who has spent his whole service counting things that other people wished not counted. He stopped on the bottom step and looked at us. He looked at us for a long time.
 
 "I am not here," said Dross.
 
@@ -84,11 +84,11 @@ Dross came down the stairs in the grey Warden coat of the Slate Terrace, with hi
 
 "It's written." She had the pencil out. "I wrote it down on the road above the Spiller, the night you walked past us, and I've kept it ever since. Sit down, Warden. There's a barrel."
 
-"A packet came to my Warden-house this morning," said Dross, not sitting. "Under the grey seal, with a flat ring in it, and a window in the ring. It named me. It says I am to present myself at the Shale Stone at first light and attend a Rite by the Speaker's order. As Witness." He held the paper out in front of him, between finger and thumb, as one holds a dead mouse. "I have never been a Witness. I am a Slate Warden. There is no precedent. I was not asked."
+"A packet came to my Warden-house this morning," said Dross, not sitting. "Under the gray seal, with a flat ring in it, and a window in the ring. It named me. It says I am to present myself at the Shale Stone at first light and attend a Rite by the Speaker's order. As Witness." He held the paper out in front of him, between finger and thumb, as one holds a dead mouse. "I have never been a Witness. I am a Slate Warden. There is no precedent. I was not asked."
 
 "No," said Linnea. "I'm sorry. You weren't."
 
-She opened her ledger at the cover and took out a folded sheet she had carried down the Stair against her ribs, and she held it out, and the grey wax was the same: a flat ring with a window in it. In the window, in a hand that was not Linnea's, in ink that had gone dry a week ago, stood the printed line. And under it, written in Linnea's own ink, *Witness: Dross, Warden of the Fourth Terrace, Slate.*
+She opened her ledger at the cover and took out a folded sheet she had carried down the Stair against her ribs, and she held it out, and the gray wax was the same: a flat ring with a window in it. In the window, in a hand that was not Linnea's, in ink that had gone dry a week ago, stood the printed line. And under it, written in Linnea's own ink, *Witness: Dross, Warden of the Fourth Terrace, Slate.*
 
 He read it. His lips moved. I watched him count the words.
 
@@ -126,7 +126,7 @@ It isn't a feeling one can describe to a person who hasn't done it. I let go of 
 
 Under my ribs, the cost began to open like a purse.
 
-The patrol came an hour into the dark. I heard it with my whole skin before I heard it with my ears: hobnails on the lane outside, four pairs, a lantern, a Warden's Gift walking at the head of them like a small grey dog, tasting every wall. It passed the cellar door. It stopped. Behind the alcove wall there was a Shale Warden, with a Shale Gift in his hands, ten feet of rock from my ear.
+The patrol came an hour into the dark. I heard it with my whole skin before I heard it with my ears: hobnails on the lane outside, four pairs, a lantern, a Warden's Gift walking at the head of them like a small gray dog, tasting every wall. It passed the cellar door. It stopped. Behind the alcove wall there was a Shale Warden, with a Shale Gift in his hands, ten feet of rock from my ear.
 
 "Cold in here," said a voice, through the stone.
 
@@ -152,9 +152,9 @@ That was the cost. The Thinning wasn't a pain. It was a loosening, as if a hundr
 
 "I'm not."
 
-"You are, you've gone grey."
+"You are, you've gone gray."
 
-I tried to come down. I put every thought I owned into it, the stones, the flat grey one, the white ring, the little black one I'd never liked. They were at my knuckles and I couldn't feel them. The air under my back was as clean as a table.
+I tried to come down. I put every thought I owned into it, the stones, the flat gray one, the white ring, the little black one I'd never liked. They were at my knuckles and I couldn't feel them. The air under my back was as clean as a table.
 
 A tug came at my ankle. Fitch, kneeling, had caught the second cord from my shirt, and had passed it twice round my wrist and, with a face I'll remember until I die, tied the other end in four knots round the top of his own boot.
 

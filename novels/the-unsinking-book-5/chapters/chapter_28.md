@@ -2,7 +2,7 @@
 
 The Fifth's stew stood up on the spoon.
 
-It wasn't a figure of speech. Fitch lifted a ladle of it out of the tureen at the long table, and it came up in the shape of the ladle and stayed there, a grey, steaming, perfect dome, and didn't drip.
+It wasn't a figure of speech. Fitch lifted a ladle of it out of the tureen at the long table, and it came up in the shape of the ladle and stayed there, a gray, steaming, perfect dome, and didn't drip.
 
 "It doesn't spill," he said, in a hushed voice. "Em. I've never loved a food so much."
 
@@ -26,7 +26,7 @@ Sorrel walked beside me with her face turned to the open sky, and I saw her shou
 
 Ferrow walked behind us, twelve paces back, with Tull's two men at his elbows and his hands where everybody could see them. He had his small bag over his shoulder. He didn't speak.
 
-The Gate stood at the far end of the main street, where the Fifth ran out of town. It wasn't a gate as I'd thought of gates. It was a long flagged shelf of grey stone with the Well open on the left hand and a low rampart of fitted blocks across the end of it, and in the middle of the rampart an arch with black iron bars. Before the bars, in two ranks, with their staves grounded, stood forty Granite men in grey coats. They didn't turn their heads. They were just there, as a hill is there.
+The Gate stood at the far end of the main street, where the Fifth ran out of town. It wasn't a gate as I'd thought of gates. It was a long flagged shelf of gray stone with the Well open on the left hand and a low rampart of fitted blocks across the end of it, and in the middle of the rampart an arch with black iron bars. Before the bars, in two ranks, with their staves grounded, stood forty Granite men in gray coats. They didn't turn their heads. They were just there, as a hill is there.
 
 "The shift," said Tull. "Eight in front, in turn. The rest at my back."
 
@@ -36,7 +36,7 @@ It came up the flagstones and put its hand on my face. It was the same hush I ha
 
 "Stand there," said Tull. "Where you are. A hundred paces off. I'd like to see you keep it."
 
-I named my stones. I named them in order, aloud, flat grey and white-ringed and the small black one and Anselm's and the last, and I felt Lucan's fist tighten in my belt and Fitch's weight on the cord, and I breathed in the way Anselm had taught me, as if I were holding a bowl of water. The cold stayed where it was. It was like standing with a hand on a door that someone is leaning against from the other side.
+I named my stones. I named them in order, aloud, flat gray and white-ringed and the small black one and Anselm's and the last, and I felt Lucan's fist tighten in my belt and Fitch's weight on the cord, and I breathed in the way Anselm had taught me, as if I were holding a bowl of water. The cold stayed where it was. It was like standing with a hand on a door that someone is leaning against from the other side.
 
 "That's the first time I've seen you keep it," said Tull, when I had finished the third round.
 
@@ -48,7 +48,7 @@ I named my stones. I named them in order, aloud, flat grey and white-ringed and 
 
 Hesper said, very low, "Look at the wall."
 
-When the eight stepped back, I saw what I'd taken for a row of lamps along the inside of the Gate-house wall. They were hooks. They were iron hooks, driven into the stone at the height of a man's chest in one long line, and on every hook hung a coil of line, grey with age and tagged with a little brass plate, like the tags on a surveyor's cord. I counted them. I couldn't help it. I counted them twice.
+When the eight stepped back, I saw what I'd taken for a row of lamps along the inside of the Gate-house wall. They were hooks. They were iron hooks, driven into the stone at the height of a man's chest in one long line, and on every hook hung a coil of line, gray with age and tagged with a little brass plate, like the tags on a surveyor's cord. I counted them. I couldn't help it. I counted them twice.
 
 "Twenty-two," said Tull behind me. "You hang your line on the hook when you go. You take it off when you come back." He didn't say anything else. He didn't have to.
 
@@ -68,7 +68,7 @@ Tull looked at him for some time. "At the rail," he said. "Ten paces. The cord s
 
 "I shouldn't dream of removing it."
 
-The rail ran along the Well side of the shelf, a waist-high bar of black iron on stone posts, and beyond it was nothing at all. I had walked beside the Well for eleven days. I had never got used to it. The wall went down in grey ledges into grey air and then into blue, and a long breath of colder air came up the face and moved my hair. I was a hand off the ground and tied to Fitch's boot, with my cold in a ring round my ribs, and the only living person within arm's reach was a Flint with bare hands.
+The rail ran along the Well side of the shelf, a waist-high bar of black iron on stone posts, and beyond it was nothing at all. I had walked beside the Well for eleven days. I had never got used to it. The wall went down in gray ledges into gray air and then into blue, and a long breath of colder air came up the face and moved my hair. I was a hand off the ground and tied to Fitch's boot, with my cold in a ring round my ribs, and the only living person within arm's reach was a Flint with bare hands.
 
 "You'll forgive me for choosing the rail," said Ferrow. "I find that I like to see what I'm standing next to."
 
@@ -116,7 +116,7 @@ He walked away. He went back to his two guards and gave them a small bow, and th
 
 I stood at the rail with the Well breathing against my face and my pulse knocking, and I understood why the cup had been put down and picked up again. It was the one thing he'd brought that he'd had the choice of leaving.
 
-We walked back to the hall in the thin white light, in a line, with Tull's men behind us and the grey lamps burning in their niches though it was day. Nobody spoke. Linnea had her ledger open on her pole, and was writing as she walked, which I had never seen anyone manage. Lucan said, "Minute that he was polite," and Fitch said, "Minute that he's frightened," and neither of them was joking.
+We walked back to the hall in the thin white light, in a line, with Tull's men behind us and the gray lamps burning in their niches though it was day. Nobody spoke. Linnea had her ledger open on her pole, and was writing as she walked, which I had never seen anyone manage. Lucan said, "Minute that he was polite," and Fitch said, "Minute that he's frightened," and neither of them was joking.
 
 Hesper had fallen in beside me. She had her hands in her jerkin and her eyes on the road, counting. She didn't turn her head. She spoke so low that I felt it more than I heard it.
 

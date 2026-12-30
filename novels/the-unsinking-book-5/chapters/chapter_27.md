@@ -2,7 +2,7 @@
 
 Corwen Tull said nothing for the length of five breaths, and I counted every one.
 
-A hand's breadth of rock stood between his palm and my ear. I could hear the lantern hiss. Behind me Fitch had gone as still as a loaf in an oven, and Linnea had her pencil clamped between her teeth to keep it from making a sound. I did the only thing I knew how to do. I kept my cold in a ring round my ribs, no wider than a belt, and I counted my stones. The flat grey one from the bend below the mill. The white-ringed fossil. The small black one that I'd never liked. Anselm's, with its four marks. The last, which was only a stone.
+A hand's breadth of rock stood between his palm and my ear. I could hear the lantern hiss. Behind me Fitch had gone as still as a loaf in an oven, and Linnea had her pencil clamped between her teeth to keep it from making a sound. I did the only thing I knew how to do. I kept my cold in a ring round my ribs, no wider than a belt, and I counted my stones. The flat gray one from the bend below the mill. The white-ringed fossil. The small black one that I'd never liked. Anselm's, with its four marks. The last, which was only a stone.
 
 "Eleven years," said Tull, to the wall.
 
@@ -16,7 +16,7 @@ I could tell he was standing on his heels, even through a wall.
 
 "Walk on," he told the boots. "To the end of the walk and back. Slowly." Then, lower, and not to the boots: "I lift the cloth in a hundred counts. I'd like every one of my guests at my table with their hands on it, and the wall as they found it."
 
-The boots went. The lantern went with them. The thread of light in the seam shrank to grey, and then to nothing.
+The boots went. The lantern went with them. The thread of light in the seam shrank to gray, and then to nothing.
 
 "He knew," said Linnea, round her pencil. "He's known for eleven years."
 
@@ -38,7 +38,7 @@ We were back on the bench with ten counts to spare. I let the cold out to its pa
 
 The hall boys came and took the cloth.
 
-They lifted it between them, a boy at each end, and walked it to the middle and folded it and folded it again until it was a white square the size of a book. The long table lay bare, brown and scarred, and I found I hadn't known until that moment how safe a cloth could make a place. Corwen Tull came in on his heels and stood at the head of the table, beside the small grey bun on its plate, and looked down the hall at the five of us, and at Hesper, and at the lime on Fitch's knees.
+They lifted it between them, a boy at each end, and walked it to the middle and folded it and folded it again until it was a white square the size of a book. The long table lay bare, brown and scarred, and I found I hadn't known until that moment how safe a cloth could make a place. Corwen Tull came in on his heels and stood at the head of the table, beside the small gray bun on its plate, and looked down the hall at the five of us, and at Hesper, and at the lime on Fitch's knees.
 
 "You've lime on you," he said.
 
@@ -52,7 +52,7 @@ We sat in a row on the long bench, and he didn't. He never did.
 
 Ferrow rose. He did it as he had done everything in that hall, without any hurry. "If I may, Captain. The question is yours. The paper is mine."
 
-He took it out of his coat, a single sheet folded in four, with a seal of grey wax gone dull and brittle at the edges. He didn't hold it out. He read from it, in his soft uncontracted voice, as a man reads a notice that he wrote himself.
+He took it out of his coat, a single sheet folded in four, with a seal of gray wax gone dull and brittle at the edges. He didn't hold it out. He read from it, in his soft uncontracted voice, as a man reads a notice that he wrote himself.
 
 "*No person shall pass the Gate below the Fifth Terrace, save the Examiner of the Speaker, with one in his keeping, upon the Speaker's business.*"
 
@@ -90,7 +90,7 @@ Nobody said a word.
 
 "I didn't!" said Hesper.
 
-"Go home," said Tull, without looking, and she went three steps and sat down against the wall and began to count its stones. He turned his broad grey face to the long hall and the white morning in the oak doors. "Aye. It goes up. We've kept it between ourselves, like a sickness in a family. I'll tell you why."
+"Go home," said Tull, without looking, and she went three steps and sat down against the wall and began to count its stones. He turned his broad gray face to the long hall and the white morning in the oak doors. "Aye. It goes up. We've kept it between ourselves, like a sickness in a family. I'll tell you why."
 
 He rocked back on his heels, once, and forward.
 
@@ -100,7 +100,7 @@ He rocked back on his heels, once, and forward.
 
 "Opens a ring like a cup. I watched it do that to a pebble." He looked at me, and I saw the sums go behind his eyes, and the answer that he didn't like. "If it opens the ring at the head of the shaft, there's a thing at the bottom that hears every Standing in the Fifth let go at once. Do you see why I ask? He's the law, and the law lets him pass. You're what the law's afraid of, and the Order says up. And I'm a man with a wall."
 
-He was silent. Behind him the small grey bun sat on its plate.
+He was silent. Behind him the small gray bun sat on its plate.
 
 "The holders change at dusk," said Tull. "Eight at the shaft, and eight to take their place, and the Standing goes from one eight to the next like a rope passed hand to hand. For a breath between them the bridge from one pair of hands to the other isn't held, and it's the one time the Gate has no one but me. I decide at dusk. Until then you're my guests, and nobody's harmed on my road. You'll walk when I say, and you'll sit when I say, and when the light goes I'll have either a reason or a paper." He turned to Ferrow. "And you'll walk where I can see your hands."
 

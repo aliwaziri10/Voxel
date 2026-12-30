@@ -2,13 +2,13 @@
 
 The Fifth made its bread the way it made everything else: to stay where it was put.
 
-It came to the table on a flat board carried by a boy in a grey coat who couldn't have been ten. He set it down in front of Fitch with the care of a man laying a wreath, and fled. It was a round loaf the color of a paving stone. Fitch knocked on it with one knuckle, and it answered, *tok*, like a door.
+It came to the table on a flat board carried by a boy in a gray coat who couldn't have been ten. He set it down in front of Fitch with the care of a man laying a wreath, and fled. It was a round loaf the color of a paving stone. Fitch knocked on it with one knuckle, and it answered, *tok*, like a door.
 
 "It's a good loaf," he said, with the face of a man who has been asked to admire an enemy.
 
 "Eat it," said Lucan. "It's the law."
 
-We ate at the foot of the table, five of us in a row and Hesper Dunmore at the very end, where she had sat down without being asked and begun to count the nails in the bench. The white cloth lay between us and the far end like a road. At the head of it, on a plate of its own, between the nearest lamp and Ferrow's kettle, stood a small flat grey object that I had last seen go into Corwen Tull's coat. Somebody had carried it in ahead of us. Ferrow looked at it now and then, with the expression of a man who sees an acquaintance across a street. He had Fitch's other one in his bag beside the kettle, and he knew that I knew.
+We ate at the foot of the table, five of us in a row and Hesper Dunmore at the very end, where she had sat down without being asked and begun to count the nails in the bench. The white cloth lay between us and the far end like a road. At the head of it, on a plate of its own, between the nearest lamp and Ferrow's kettle, stood a small flat gray object that I had last seen go into Corwen Tull's coat. Somebody had carried it in ahead of us. Ferrow looked at it now and then, with the expression of a man who sees an acquaintance across a street. He had Fitch's other one in his bag beside the kettle, and he knew that I knew.
 
 He didn't speak to us. That was the courtesy of the thing, and I found I minded it more than I would have minded talk. He drank his tea. He broke a sliver of the loaf and ate it slowly and with every appearance of enjoyment. When Tull had gone out, and the great doors had been shut behind him, and a boy had come in and put out every second lamp, Ferrow set down his cup, folded his napkin into a square, and said to the cloth, "I shall be awake all night. Please don't mind me. A guest who sleeps misses the evening."
 
@@ -32,7 +32,7 @@ I put my hand flat on the bench and let the cold come up.
 
 I did it as gently as I had ever done anything. It wasn't a thing I'd learned. It was a muscle I had found by falling off things, and I'd been told by Anselm and by Linnea and by a long procession of aching mornings that it did better when I didn't ask too much of it. I gave it a circle round the five of us, and Hesper, and the end of the bench. A pace and a half. The air round my face thinned, like the air at the top of a stair.
 
-Across the table a silver spoon in Ferrow's saucer went quietly to the dull grey of a pewter one.
+Across the table a silver spoon in Ferrow's saucer went quietly to the dull gray of a pewter one.
 
 He looked at it. He picked it up. He rubbed his thumb along the bowl, and I watched the small delighted attention go over his face, like a man watching a trick.
 
@@ -40,7 +40,7 @@ He looked at it. He picked it up. He rubbed his thumb along the bowl, and I watc
 
 Then the doors shook.
 
-It wasn't loud. It was a long low shiver that ran through the whole width of the hall from the door-posts to the roof, and one of the Granite men inside the doors said "Here," in a voice that was suddenly frightened. His friend had both hands flat on the oak. He pushed, and the door gave. It gave an inch, the way a door gives when the bolt has gone soft, and a thin line of the Fifth's grey evening came through the gap.
+It wasn't loud. It was a long low shiver that ran through the whole width of the hall from the door-posts to the roof, and one of the Granite men inside the doors said "Here," in a voice that was suddenly frightened. His friend had both hands flat on the oak. He pushed, and the door gave. It gave an inch, the way a door gives when the bolt has gone soft, and a thin line of the Fifth's gray evening came through the gap.
 
 "It's the Standing," said Hesper, without turning her head. "It's in the door. He's thinned it."
 
@@ -48,7 +48,7 @@ It wasn't loud. It was a long low shiver that ran through the whole width of the
 
 "It's a pace and a half and a boy who's afraid, and the Standing in those doors is thirty years old and has never met anything like you," said Hesper. "I told you."
 
-I had it in again before the second man had shouted. I took the circle in until it was no bigger than the table's end, and held it there like a breath, and I heard the door-posts settle with a long wooden groan. The first guard let go of the oak. He looked at his hands. A grey coat put its head round the door from outside, and withdrew it, and in a moment the doors were opened wide and Corwen Tull came in on his heels.
+I had it in again before the second man had shouted. I took the circle in until it was no bigger than the table's end, and held it there like a breath, and I heard the door-posts settle with a long wooden groan. The first guard let go of the oak. He looked at his hands. A gray coat put its head round the door from outside, and withdrew it, and in a moment the doors were opened wide and Corwen Tull came in on his heels.
 
 He stood on the threshold. He looked at the door, and at the guard, and at me, sitting on a bench with my palm flat on the stone.
 
@@ -56,7 +56,7 @@ He stood on the threshold. He looked at the door, and at the guard, and at me, s
 
 "It's the smallest I can make it."
 
-"I'd noticed." He looked at the fine grey circle where the lamplight on the cloth went flat. "Is it going to fall?"
+"I'd noticed." He looked at the fine gray circle where the lamplight on the cloth went flat. "Is it going to fall?"
 
 "No."
 

@@ -8,7 +8,7 @@ Ferrow considered the request. Then he stepped back a pace, with the blade still
 
 "Thank you," said Fitch. "I'll be quick."
 
-He wasn't. Fitch has never been quick at anything but eating, and his hands had been three crossings on that line. He unwound it from his middle a turn at a time, as you take off a bandage you don't trust, and the long grey sag of it came away from his belly and hung in the air. He knelt at the hinge, where the plate's iron pin stood out of the rock, and took two turns round it, and began Cindra's knot. Ferrow stood a pace off. He could have cut it then. Everybody on both sides of the shaft knew he could have cut it then, and he stood with his knife away from his body and his face as blank as a plate. He had promised to be dull, and he was.
+He wasn't. Fitch has never been quick at anything but eating, and his hands had been three crossings on that line. He unwound it from his middle a turn at a time, as you take off a bandage you don't trust, and the long gray sag of it came away from his belly and hung in the air. He knelt at the hinge, where the plate's iron pin stood out of the rock, and took two turns round it, and began Cindra's knot. Ferrow stood a pace off. He could have cut it then. Everybody on both sides of the shaft knew he could have cut it then, and he stood with his knife away from his body and his face as blank as a plate. He had promised to be dull, and he was.
 
 That was the horror of him. He kept his word. You couldn't even hate the man for lying.
 
@@ -60,7 +60,7 @@ It was bigger than the first. It took the line and flung it, and Fitch's boots f
 
 The cold came up under my ribs like a fist.
 
-It was the worst it had been. I'd named the stones so often that they had worn smooth, and I named them again, and they didn't help. The flat grey one. The white ring. The small black one. Anselm's, with its four marks. The last. I said them aloud. I couldn't help it. Lucan's hand closed on the back of my belt, and Sorrel's on my coil, and the cold turned over once, like a sleeper whom somebody has trodden on, and stayed where it was.
+It was the worst it had been. I'd named the stones so often that they had worn smooth, and I named them again, and they didn't help. The flat gray one. The white ring. The small black one. Anselm's, with its four marks. The last. I said them aloud. I couldn't help it. Lucan's hand closed on the back of my belt, and Sorrel's on my coil, and the cold turned over once, like a sleeper whom somebody has trodden on, and stayed where it was.
 
 I leaned the wind. It cost me three hands' weight, all in one breath. The belly of the line came up, and Fitch's boots came down on the hemp and hooked, and Hesper said "Nine," and I thought, *he's halfway. He's across the middle of it. I can't do this again.*
 
@@ -82,11 +82,11 @@ That's what I'll remember. The perfected edge went through Cindra's hauler's lin
 
 Then the near end fell away into the dark, and the line went slack behind him with a long soft hiss, and Fitch came swinging in toward the far wall like a stone on a string.
 
-He came in under the ledge. I saw him go by below me, huge and grey and silent, with his hands still clamped on the hemp and his boots kicking, and the whole length of the line streaming out behind him like a tail. He didn't cry out. He had no breath. He went across the dusk in a long dropping curve and he struck the wall of the shaft as far beneath my boots as he'd been out from me across the drop.
+He came in under the ledge. I saw him go by below me, huge and gray and silent, with his hands still clamped on the hemp and his boots kicking, and the whole length of the line streaming out behind him like a tail. He didn't cry out. He had no breath. He went across the dusk in a long dropping curve and he struck the wall of the shaft as far beneath my boots as he'd been out from me across the drop.
 
 I heard it. I'll hear it all my life. It was the sound of a sack of flour dropped from a cart.
 
-For the length of one breath he hung there against the grey stone, with his arms spread and his face turned up. Then his hands came off the rope.
+For the length of one breath he hung there against the gray stone, with his arms spread and his face turned up. Then his hands came off the rope.
 
 "Ten," said Hesper, on the near shelf, to nobody. She was staring down into the dark with her mouth open. It was only a number. It was a thing that had to come next, and she said it as you'd put out a hand to stop a plate from falling, and it didn't stop anything, and she said, "Eleven."
 
@@ -102,13 +102,13 @@ I didn't hear the rest. I was already on my knees, clawing at the knot at my wai
 
 "Linnea!"
 
-"I know." She had the pole off her knees and her other hand in my belt. Her face was wet and perfectly steady. For a count of one she looked at me, at the grey bright dark behind me where Fitch was going down, and I watched her do the last sum of the day and not like the answer. "Sorrel, the knot. Lucan, his belt. Don't hold him. Let go of him." She drew breath. "Go."
+"I know." She had the pole off her knees and her other hand in my belt. Her face was wet and perfectly steady. For a count of one she looked at me, at the gray bright dark behind me where Fitch was going down, and I watched her do the last sum of the day and not like the answer. "Sorrel, the knot. Lucan, his belt. Don't hold him. Let go of him." She drew breath. "Go."
 
 Sorrel had the coil off me before the word had finished. Lucan's fist came out of my belt, and he put the flat of his other hand in the middle of my back, and he said, quite steadily, "Down, Thale," and shoved.
 
 I went off the ledge head first.
 
-The wind took my heels, and for one breath it wanted to take the rest of me up the shaft with it, and I said no. I said it to the whole breathing Well. I put my hands out flat and bent the air under my ribs so that it slid sideways along the wall, a long steep slope of it, and I went down that slope like a boy down a bannister with the grey stone rushing past my shoulder. I couldn't feel my belt. I couldn't feel the stones. I was the lightest thing in the shaft and I fell like a thrown spear, and below me, turning slowly in the dusk with his coat blown up round his head, a big grey shape grew larger and larger.
+The wind took my heels, and for one breath it wanted to take the rest of me up the shaft with it, and I said no. I said it to the whole breathing Well. I put my hands out flat and bent the air under my ribs so that it slid sideways along the wall, a long steep slope of it, and I went down that slope like a boy down a bannister with the gray stone rushing past my shoulder. I couldn't feel my belt. I couldn't feel the stones. I was the lightest thing in the shaft and I fell like a thrown spear, and below me, turning slowly in the dusk with his coat blown up round his head, a big gray shape grew larger and larger.
 
 I got his collar. I got his belt. I shut both fists in wool and leather, and I leaned the wind with everything I had left and a little that wasn't mine, and I felt it take us both.
 

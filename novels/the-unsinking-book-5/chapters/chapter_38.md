@@ -2,7 +2,7 @@
 
 I woke because the sky was in the wrong place.
 
-It was grey and it was above me, which was correct, but it was also near, and it had a long dark line cutting across it from my belly to somewhere out of sight on my left. It took me a breath to understand that the line was Hesper's coil, that it was tied round my waist, and that I was lying on my back in the air a body's length over the ledge with my arms hanging down like a sleeper's on a cart.
+It was gray and it was above me, which was correct, but it was also near, and it had a long dark line cutting across it from my belly to somewhere out of sight on my left. It took me a breath to understand that the line was Hesper's coil, that it was tied round my waist, and that I was lying on my back in the air a body's length over the ledge with my arms hanging down like a sleeper's on a cart.
 
 Nobody had told me I was asleep. I had meant to keep awake until I was sure of the line. I think the Thinning decided otherwise. It had gone on through the night, slow and heavy, and what it had been taking from me it hadn't given back, and I had hung there on the end of a pole with my boots turning and my head full of wool until the dark ran out.
 
@@ -42,7 +42,7 @@ Somebody was crying quietly, a long way along the ledge. It was the small, regul
 
 "I'm talking about Fitch."
 
-He was sitting against the post with his legs out in front of him and his hands in his lap, like a man waiting for a cart. He had gone from grey to the color of porridge. His eyes were shut. His coat had a long tear down one side from the shaft, and the last bun that he had in any pocket, which he'd found in the night and had been rationing by crumbs, was lying on his knee on a handkerchief.
+He was sitting against the post with his legs out in front of him and his hands in his lap, like a man waiting for a cart. He had gone from gray to the color of porridge. His eyes were shut. His coat had a long tear down one side from the shaft, and the last bun that he had in any pocket, which he'd found in the night and had been rationing by crumbs, was lying on his knee on a handkerchief.
 
 "I heard that," said Fitch, without opening them. "I'd like to say I'm honored."
 
@@ -58,7 +58,7 @@ They did it between them, Linnea and Lucan, with Sorrel passing the knots. It to
 
 "Stop," said Sorrel.
 
-She had come along the ledge on her hands and knees. In the grey light I could see that her face had gone a bad color, too, and that she was holding her head carefully, as you'd carry a full bowl. She put out her hand without a word and laid it flat on my chest. It was as cold as a coin.
+She had come along the ledge on her hands and knees. In the gray light I could see that her face had gone a bad color, too, and that she was holding her head carefully, as you'd carry a full bowl. She put out her hand without a word and laid it flat on my chest. It was as cold as a coin.
 
 "It's the fourth," she said.
 
@@ -92,7 +92,7 @@ I hadn't heard anyone arrive. The dawn had put a little color along the rim of t
 
 I turned my head. It cost me a hand's weight to do it.
 
-Corwen Tull stood on the wall in his grey coat with his hands behind him. He was a broad man, and he looked broader against that sky, and I saw that he hadn't slept. There were forty Granite men on the wall behind him, and eight of them with their palms to the stone. But none of them looked at me. They looked at their own hands. Only Tull looked across, and his big flat face was perfectly still.
+Corwen Tull stood on the wall in his gray coat with his hands behind him. He was a broad man, and he looked broader against that sky, and I saw that he hadn't slept. There were forty Granite men on the wall behind him, and eight of them with their palms to the stone. But none of them looked at me. They looked at their own hands. Only Tull looked across, and his big flat face was perfectly still.
 
 "I've a message," he said, "and I'll say it once, because I'd rather say it than send it. It's not long." He waited for the hush to settle. "The Fifth doesn't forgive what your cold did to my wall. Nor to my man's hand. I've asked my men what they felt when it went over them, and they can't say it, which is worse. Nobody here forgives it. That's the first."
 
@@ -102,11 +102,11 @@ Nobody moved. Linnea had gone still with the pencil in her fist.
 
 "Is that all?" said Lucan, under his breath. "Thale. Ask him if that's all."
 
-"It's all," said Tull. He'd heard. He had ears like an old dog's. "Except that guest law is over, and it was always a fair law, and a person who's asked for bread and eaten it ought to have what's his. I'll see to it. I'll not say how." And for a moment, on the top of the wall in the grey, he did what I'd never seen him do. He turned his big head and looked down the line of his own men until his eyes found a short one at the end, sitting on the stone with his legs hanging over the side of the wall, and an apple in his hand.
+"It's all," said Tull. He'd heard. He had ears like an old dog's. "Except that guest law is over, and it was always a fair law, and a person who's asked for bread and eaten it ought to have what's his. I'll see to it. I'll not say how." And for a moment, on the top of the wall in the gray, he did what I'd never seen him do. He turned his big head and looked down the line of his own men until his eyes found a short one at the end, sitting on the stone with his legs hanging over the side of the wall, and an apple in his hand.
 
 Brindle was biting it. He had his back to the shaft. He didn't look as though he'd been relieved. He looked like a man who has taken his hat off at last.
 
-"That one's done standing," said Tull, to the air. "For the day. I'll not ask the rest of it of him." Then he stepped off the wall, and the grey line of the men closed behind him, and I couldn't see him any more.
+"That one's done standing," said Tull, to the air. "For the day. I'll not ask the rest of it of him." Then he stepped off the wall, and the gray line of the men closed behind him, and I couldn't see him any more.
 
 For a long time none of us spoke. The sun came up. It was a thin white sun, with no weight in it, and it laid its first light on the top of the shaft and let it down, ledge by ledge, in long pale bars, until the whole round hole of it was lit like a lantern. And on the near shelf, thirty paces off, a small figure in a jerkin cut off at the knee stood up from the rock and put its hand out flat in front of it, and I knew it was Hesper, saying words that none of us could hear. Beside her, sitting very straight with his boots together and a battered tin cup in his hand, a man in a plain brown coat lifted the cup to me, gravely, across the drop, as you lift a glass to a person whose name you have just learned.
 

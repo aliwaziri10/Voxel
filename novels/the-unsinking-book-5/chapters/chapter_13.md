@@ -2,7 +2,7 @@
 
 The notice was painted on the rock beside the rope, in white letters as tall as my hand, and it said: MIND THE LAST FATHOM. IT ISN'T THERE.
 
-We stood in a row on a ledge the width of a cart and read it twice. Below us the wall of the Well fell away in a long grey slope of scree. A good way down, further than I liked, a second ledge ran along the rock with a little stone hut on it and a thread of smoke going up from the chimney. Between the two ledges hung one hauler's rope, old and grey, knotted at every fathom and made fast to an iron ring at our feet. It went down the rock like a line of washing, and then it simply stopped, a man's height above the stones.
+We stood in a row on a ledge the width of a cart and read it twice. Below us the wall of the Well fell away in a long gray slope of scree. A good way down, further than I liked, a second ledge ran along the rock with a little stone hut on it and a thread of smoke going up from the chimney. Between the two ledges hung one hauler's rope, old and gray, knotted at every fathom and made fast to an iron ring at our feet. It went down the rock like a line of washing, and then it simply stopped, a man's height above the stones.
 
 "They did warn us," said Lucan.
 
@@ -20,7 +20,7 @@ We stood in a row on a ledge the width of a cart and read it twice. Below us the
 
 "And there are apparently two rings," said Linnea, "because the Terraces like to be thorough."
 
-The hauler had driven us the whole of the day before through the back lanes of Loam, under a tarpaulin, with a mule who disapproved of us, and set us down at dusk at the foot of the spur. There had been a rope-tender's hut there, with a stove and no tender. We had slept in it like five loaves in a tin, and gone up the track in the first grey, and walked four hours along the open wall on a path one body wide, with the Well breathing quietly on our right. Nobody had come after us. I had noticed that, and I hadn't liked it, the way one doesn't like a quiet kitchen.
+The hauler had driven us the whole of the day before through the back lanes of Loam, under a tarpaulin, with a mule who disapproved of us, and set us down at dusk at the foot of the spur. There had been a rope-tender's hut there, with a stove and no tender. We had slept in it like five loaves in a tin, and gone up the track in the first gray, and walked four hours along the open wall on a path one body wide, with the Well breathing quietly on our right. Nobody had come after us. I had noticed that, and I hadn't liked it, the way one doesn't like a quiet kitchen.
 
 Sorrel had gone out to the lip of the ledge with her bare feet over nothing and her face turned to the open dark. She stood there a good while. Then she said, without turning round, "It's going to breathe out."
 
@@ -32,7 +32,7 @@ Sorrel had gone out to the lip of the ledge with her bare feet over nothing and 
 
 "Breaths." She turned. "I count them. It's a hundred."
 
-Linnea looked back along the track, where it ran thin and grey round the shoulder of the rock, and I watched her do the sum. "The fork is two hours," she said. "On a path one body wide, on the open wall, with the Well breathing out like a bellows." She looked at the hut far below, and the thread of smoke. "That hut has a roof."
+Linnea looked back along the track, where it ran thin and gray round the shoulder of the rock, and I watched her do the sum. "The fork is two hours," she said. "On a path one body wide, on the open wall, with the Well breathing out like a bellows." She looked at the hut far below, and the thread of smoke. "That hut has a roof."
 
 "Roofs are good," said Sorrel. "I can't hear under them. I like it."
 
@@ -50,7 +50,7 @@ She went down it like a cat down a curtain and let go at the end without being t
 
 And that left me, and the notice, and the drop.
 
-I had been waiting two days for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long grey slope, the old habit came up in me: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
+I had been waiting two days for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long gray slope, the old habit came up in me: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
 
 And there were the five names on the mill door, which I had read through Linnea's knothole and hadn't answered, because there was nothing to say that wasn't *I'm sorry*, and Linnea would have written it down.
 
@@ -104,7 +104,7 @@ Linnea had her back against the wall and the second cord laid across her good kn
 
 None of us answered. Anselm had chalked the sums for us in the dark of a cellar: every dawn at the Second Terrace counts one against a body that began on the Rim, and four of them bring the ache. Sorrel and I had no Terrace to our names. The Well had not written us down yet. It was a thing to be proud of, I thought, for another half a day.
 
-We walked the lower spur all that afternoon, in the long light, with the track going down in loops beside the cart ramp, and we passed above its cutting once, and looked down through a gap in the rock at a grey scar with a line of carts crawling in it. Nobody on the road looked up. It was the first time I had ever been glad to be looked past.
+We walked the lower spur all that afternoon, in the long light, with the track going down in loops beside the cart ramp, and we passed above its cutting once, and looked down through a gap in the rock at a gray scar with a line of carts crawling in it. Nobody on the road looked up. It was the first time I had ever been glad to be looked past.
 
 We came into Clay town at lamplighting, by the back landing, where the track ran out of the rock and became a lane without any corner in it. Round doors. Round windows. A bridge with no joint. The houses grew out of the stone of the Terrace like loaves out of a tin, and the smell of kilns lay over all of it, warm and mineral and kind, and somebody was shaping a handle out of a wall in the dusk and frowning at it. I had thought I would remember the place. I had not remembered how it made the Well seem a long way off.
 
@@ -130,7 +130,7 @@ The blue door stood at the head of a lane that ran out onto a lip of bare rock, 
 
 There was soup, and it was thick and plain and tasted of the inside of a pot, and I ate it standing up, because I couldn't remember how to do it any other way. Then I went to the basin by the stove and rolled my sleeves to the elbow to wash the last of the mill off me, and I was scrubbing at my forearm when the humming stopped.
 
-I hadn't known it could. In the whole of that Rite, in the whole of that long yard, I had never once heard the man stop humming or seen his hands be still. He sat on his stool with the wheel turning slowly down under his palms, the clay going soft and shapeless between them, and he wasn't looking at my face. He was looking at my arm. At the cord, above the elbow, grey with years and worn flat, that I had worn so long I had stopped feeling it.
+I hadn't known it could. In the whole of that Rite, in the whole of that long yard, I had never once heard the man stop humming or seen his hands be still. He sat on his stool with the wheel turning slowly down under his palms, the clay going soft and shapeless between them, and he wasn't looking at my face. He was looking at my arm. At the cord, above the elbow, gray with years and worn flat, that I had worn so long I had stopped feeling it.
 
 "Where did you come by that?" said Tarn.
 

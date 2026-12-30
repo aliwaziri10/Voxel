@@ -72,7 +72,7 @@ Everyone in the kitchen pointed at me. Fitch pointed with a ladle.
 
 "The sender didn't pay?" said Linnea.
 
-"He paid every other hauler on the road. Silver a hand, they tell me. He didn't pay me, because I'm the last, and he's the sort who'd think it was the last that would see it through." She dug into the sack and brought up a fold of paper, small, grey and flat. "It's been up through three Terraces of hands, and I've not let a Warden look at it. I put it in a turnip."
+"He paid every other hauler on the road. Silver a hand, they tell me. He didn't pay me, because I'm the last, and he's the sort who'd think it was the last that would see it through." She dug into the sack and brought up a fold of paper, small, gray and flat. "It's been up through three Terraces of hands, and I've not let a Warden look at it. I put it in a turnip."
 
 The paper had a thumb on it, or rather four: three leathery ones, and a smudge of ink from the cage master's. Linnea counted them aloud before I could touch it.
 

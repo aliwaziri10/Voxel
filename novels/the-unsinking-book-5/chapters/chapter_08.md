@@ -4,7 +4,7 @@ The Speaker of the Terraces was stuck in the coal chute, and she was being very 
 
 "I'm perfectly comfortable," said her voice, from above the cellar ceiling, in the tone of a woman who is not. "I'd be obliged if somebody would take the other hand. The stick appears to have gone ahead."
 
-We stood at the foot of the chute in a ring, looking up. It was the middle of the night, three days after the note, and the cellar smelled of coal and onions and Fitch's lantern. Above us a slice of sky showed no wider than a book. Below it, wedged at the hips in the iron mouth, a pair of small grey boots waggled over the black slope, under a hem of grey wool that I had last seen on a raised chair at the Hall.
+We stood at the foot of the chute in a ring, looking up. It was the middle of the night, three days after the note, and the cellar smelled of coal and onions and Fitch's lantern. Above us a slice of sky showed no wider than a book. Below it, wedged at the hips in the iron mouth, a pair of small gray boots waggled over the black slope, under a hem of gray wool that I had last seen on a raised chair at the Hall.
 
 "Sorrel," said Linnea, quietly. "Why is the Speaker in our coal chute?"
 
@@ -138,7 +138,7 @@ She sat down again at the table with both hands on the stick. And I saw her look
 
 "Master Thale," she said. "You asked me a second time, and so I'll say the second thing, and I shall say it to your face, as I said the first."
 
-I hadn't noticed that her left hand had come up. She turned the grey Band on her wrist once with two fingers, the way a woman turns a ring she's about to take off, and she didn't take it off.
+I hadn't noticed that her left hand had come up. She turned the gray Band on her wrist once with two fingers, the way a woman turns a ring she's about to take off, and she didn't take it off.
 
 "The Order is mine," said the Speaker, "and I shall keep it. The masons come to the head of the Spiller at first light tomorrow. I ordered that, and I'll not countermand it, because there are people who count what I do and I can't be seen to leave a door open. But a wall of that size takes a long time." She looked at me steadily. "I haven't said anything about the night."
 
@@ -172,6 +172,6 @@ He didn't answer. He turned and went up the stair with the care of a man countin
 
 Linnea had unfolded the tally under the lamp. She read it twice, with her thumb under the line, and then she held it out to me without a word.
 
-The seal was grey wax, unbroken, a flat ring with a window in it. Under it, in a clerk's perfect hand, was a short line of print, and beneath the print a space for a name. She hadn't left it empty. She had filled it in at the pantry table in her own ink, among the buns, with the ink still faintly wet at the foot of the last stroke.
+The seal was gray wax, unbroken, a flat ring with a window in it. Under it, in a clerk's perfect hand, was a short line of print, and beneath the print a space for a name. She hadn't left it empty. She had filled it in at the pantry table in her own ink, among the buns, with the ink still faintly wet at the foot of the last stroke.
 
 *Witness: Dross, Warden of the Fourth Terrace, Slate.*

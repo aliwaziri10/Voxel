@@ -2,7 +2,7 @@
 
 Linnea was running, which she doesn't, and she had the flour bin lid under one arm like a shield.
 
-She came through the kitchen door at the grey end of breakfast with her knee brace banging and half her hair out of its pins, and she set the lid down on the long table among the porridge bowls with a crack that sent the goose out from under the bench in a temper.
+She came through the kitchen door at the gray end of breakfast with her knee brace banging and half her hair out of its pins, and she set the lid down on the long table among the porridge bowls with a crack that sent the goose out from under the bench in a temper.
 
 "Noon," said Linnea.
 
@@ -34,9 +34,9 @@ Fitch came in behind her with a kettle in each hand and a bun in his teeth. He t
 
 "It's got body," said Fitch, wounded, and poured four cups anyway.
 
-I took the second cord out of my shirt. It had lived there since the Crown, against my ribs beside the leaf from Ferrow's grey book, and in all those weeks I had read exactly none of it. I laid it on the table next to the lid, as a man lays down a bet he can't afford.
+I took the second cord out of my shirt. It had lived there since the Crown, against my ribs beside the leaf from Ferrow's gray book, and in all those weeks I had read exactly none of it. I laid it on the table next to the lid, as a man lays down a bet he can't afford.
 
-Linnea had already pushed her tea away. She turned the lid to the light. It was a round of old oak the size of a tea tray, grey with flour and years, with an iron ring to lift it by. Down the left-hand side ran two columns of small tight strokes and loops in black pencil, rubbed to silver by a hundred scoops of flour. Down the right, beside every row, ran a second hand, plain and square.
+Linnea had already pushed her tea away. She turned the lid to the light. It was a round of old oak the size of a tea tray, gray with flour and years, with an iron ring to lift it by. Down the left-hand side ran two columns of small tight strokes and loops in black pencil, rubbed to silver by a hundred scoops of flour. Down the right, beside every row, ran a second hand, plain and square.
 
 "Her sums on the left," said Linnea. "In the same script as the cord. On the right, the answers, in ordinary figures, in somebody else's writing."
 

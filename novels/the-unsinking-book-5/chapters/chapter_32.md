@@ -38,7 +38,7 @@ The room was a long stone cellar with a low arched roof and a lamp on a hook. At
 
 I had seen him stand a gate and a wall and a bridge. I had never seen him stand like that. He had turned himself into a post, with his feet planted and his head bent a little, and the whole room felt held. A pressure came off him that I felt in my ears. His right hand held an apple. It was a good one, and he hadn't touched it for a long time.
 
-Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thing a guest had been relieved of. A coat. A pair of boots tied by the laces. A coil of grey rope. Linnea's lamp. Fitch's blanket, which he swears is a tablecloth. Four packs. Linnea's pole hung on two pegs like a spear on a rack, with its iron cap toward me. And on the last peg, by itself, a green scarf.
+Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thing a guest had been relieved of. A coat. A pair of boots tied by the laces. A coil of gray rope. Linnea's lamp. Fitch's blanket, which he swears is a tablecloth. Four packs. Linnea's pole hung on two pegs like a spear on a rack, with its iron cap toward me. And on the last peg, by itself, a green scarf.
 
 "Eleven steps," said Hesper, in my ear, hardly breathing. "At the first lamp the lamp-boys call it from the yard. Then the new man comes down. He puts his hand over the old man's hand. There's a gap. It's four counts."
 
@@ -48,7 +48,7 @@ Along the right-hand wall ran two rows of iron pegs, and on every peg hung a thi
 
 "Brindle," whispered Fitch.
 
-He had got down on his belly beside me, grey to the lips, with his chin on the flagstone and his mouth at the crack. I put a hand out and he caught it. He was shaking. The Crush had left him with nothing, and he had come down two hundred and fifty steps of rock in the dark on a rope to do the one thing he had left.
+He had got down on his belly beside me, gray to the lips, with his chin on the flagstone and his mouth at the crack. I put a hand out and he caught it. He was shaking. The Crush had left him with nothing, and he had come down two hundred and fifty steps of rock in the dark on a rope to do the one thing he had left.
 
 "Brindle," said Fitch, again, so low that I could hardly hear it. "Bread given. You owe me one."
 
@@ -74,7 +74,7 @@ They were. They came down from the yard in a flat heavy tread, and Hesper counte
 
 "He let go on the call," breathed Hesper, "and the new man has eleven steps to walk. It isn't four counts tonight. It's as long as he takes on the stair."
 
-I had never seen Fitch move so fast with so little in him. He put his shoulder to the iron plate and it flew inward, and he was through it on his hands and knees, and Hesper after him, and then Linnea, her pole being the first thing she went for, and she snatched it off its two pegs without a sound. Then the packs. Then the rope. Fitch took the bar of the cell door in both fists. It was thick as my wrist and bedded in iron brackets, and he raised it with a long grey grunt, without a Gift, with the strength of a large man, and set it down on the flags like a man laying a child in a cot.
+I had never seen Fitch move so fast with so little in him. He put his shoulder to the iron plate and it flew inward, and he was through it on his hands and knees, and Hesper after him, and then Linnea, her pole being the first thing she went for, and she snatched it off its two pegs without a sound. Then the packs. Then the rope. Fitch took the bar of the cell door in both fists. It was thick as my wrist and bedded in iron brackets, and he raised it with a long gray grunt, without a Gift, with the strength of a large man, and set it down on the flags like a man laying a child in a cot.
 
 The door swung in.
 
@@ -158,6 +158,6 @@ The air grew stronger. It came up the passage in a steady cold column that smell
 
 She pushed.
 
-The plate swung out into a long grey light, and the whole stair filled with a wind that went up past us like a river going the wrong way. My boots left the stone. I saw the dusk, a ragged strip of it, high up. I saw a rim of fitted blocks, and eight Granite men in a ring with their palms turned in and their eyes on their own hands. And past them, between them, so near that I could have thrown a pebble in, the floor of the world went away.
+The plate swung out into a long gray light, and the whole stair filled with a wind that went up past us like a river going the wrong way. My boots left the stone. I saw the dusk, a ragged strip of it, high up. I saw a rim of fitted blocks, and eight Granite men in a ring with their palms turned in and their eyes on their own hands. And past them, between them, so near that I could have thrown a pebble in, the floor of the world went away.
 
 "That," said Hesper, "is the shaft."

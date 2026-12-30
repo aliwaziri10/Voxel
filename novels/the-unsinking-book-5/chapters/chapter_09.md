@@ -94,7 +94,7 @@ He stopped and put a bandaged hand to his throat. For a long moment nothing came
 
 Cindra saw us off at the coal-house door, because a hauler doesn't say goodbye at the gate. It's bad for the axle.
 
-She didn't hug anyone. She hung the grey coil of her own line over Fitch's head and settled it across his chest, as she would have settled a collar on a horse, and gave him a long look and told him he'd want the buns in the first hour. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
+She didn't hug anyone. She hung the gray coil of her own line over Fitch's head and settled it across his chest, as she would have settled a collar on a horse, and gave him a long look and told him he'd want the buns in the first hour. She took the clasp of my belt in her fingers and tried it, as she had tried the buckle of every harness I had ever been put into. She said Lucan's name as if she were putting it on a shelf where it would keep. She said nothing to Linnea at all, but she straightened the ledger in Linnea's arms with one tap, which was more than she'd do for an inspector.
 
 "Mind the road," said Cindra, to me.
 

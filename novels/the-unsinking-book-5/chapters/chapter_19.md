@@ -4,7 +4,7 @@
 
 She said it from the threshold, with one hand on the doorframe and the new Band bright on her wrist, in the voice she uses for landlords. Ferrow inclined his head, as to a woman who has made a point at a meeting.
 
-"It's entered, Miss Drummond. I've entered it myself." He touched the front of his coat, where the grey book used to ride, and found nothing there, and let his hand fall. "I find that I still reach for it."
+"It's entered, Miss Drummond. I've entered it myself." He touched the front of his coat, where the gray book used to ride, and found nothing there, and let his hand fall. "I find that I still reach for it."
 
 "What do you want?"
 
@@ -82,13 +82,13 @@ Haskell looked at me. It was the long, level, unillusioned look that she had giv
 
 "Count yourselves," said Haskell. "Every night. It's all that the stick has ever been for." She struck it once on the ground. "Go on. They're coming off the lip."
 
-They were. Six grey coats were walking down toward us from the Stone, not fast, with their staves on their shoulders, and the sun had come over the lip behind them and laid their shadows out long on the stones.
+They were. Six gray coats were walking down toward us from the Stone, not fast, with their staves on their shoulders, and the sun had come over the lip behind them and laid their shadows out long on the stones.
 
 The post at the arch was a Shale sergeant and a Shale boy. The sergeant was a big, stooped, tired man with a belt that had been let out twice, and he looked at the six coming down the lip, and then at the five of us coming up it behind a Slate Warden, with the Slate Warden towing the tallest of us on a string, and I could see the whole matter go across his face like weather.
 
 "Hold there," said the sergeant.
 
-"Sergeant," said Dross. He took a paper out of his coat. It was the packet from the Speaker, with the flat ring in grey wax, and he held it up in front of him the way he'd held the candle. "Warden Dross, Fourth Terrace, Slate. I am taking up five persons named in the Order of the Second Day, as widened at the mill. They are in my custody. That is five."
+"Sergeant," said Dross. He took a paper out of his coat. It was the packet from the Speaker, with the flat ring in gray wax, and he held it up in front of him the way he'd held the candle. "Warden Dross, Fourth Terrace, Slate. I am taking up five persons named in the Order of the Second Day, as widened at the mill. They are in my custody. That is five."
 
 "A Slate Warden can't take up on the Third."
 
@@ -106,7 +106,7 @@ The sergeant looked at me. I did my best to look unwell. I've never needed to tr
 
 "Sergeant!" It was the young Warden. He had come up behind us at a trot with his cap crooked and his whistle out of sight. "I'm to report a cold place, Sergeant. I've found it. It was at the tally-store. It's now in the custody of Warden Dross, and I saw him do it."
 
-The sergeant looked at the young Warden. He looked at the six grey coats coming down the lip. He looked at the paper with the grey ring, which he couldn't read from where he stood but knew by its color, and which came from a hand that nobody in the Terraces wished to cross, and I watched him do the sum that a man does when he's been on duty since midnight.
+The sergeant looked at the young Warden. He looked at the six gray coats coming down the lip. He looked at the paper with the gray ring, which he couldn't read from where he stood but knew by its color, and which came from a hand that nobody in the Terraces wished to cross, and I watched him do the sum that a man does when he's been on duty since midnight.
 
 "Through," said the sergeant. "Take your prisoners through, Warden. Put it in your book."
 
@@ -114,7 +114,7 @@ The sergeant looked at the young Warden. He looked at the six grey coats coming 
 
 The Slate Gallery opened in front of us like a throat.
 
-It was a road, cut straight into the heart of the wall, two men wide and as high as the Hall's great court, with a floor of flat grey slabs worn to a shine down the middle. The roof curved overhead in a long smooth arch. On the walls, on iron brackets every twelve paces, hung lamps, and every one was burning, small and yellow, as far down the Gallery as I could see. They had been lit that morning, Dross said. It was the regulation that they burned until the oil was done.
+It was a road, cut straight into the heart of the wall, two men wide and as high as the Hall's great court, with a floor of flat gray slabs worn to a shine down the middle. The roof curved overhead in a long smooth arch. On the walls, on iron brackets every twelve paces, hung lamps, and every one was burning, small and yellow, as far down the Gallery as I could see. They had been lit that morning, Dross said. It was the regulation that they burned until the oil was done.
 
 The door of daylight shrank behind us. I felt the rock close round us.
 
@@ -136,7 +136,7 @@ At the second hour of the dusk, though we'd had no dusk, by Dross's count, we ca
 
 "I do not sleep on duty," he said. "Prisoners sleep."
 
-We sat down with our backs to the wall, five of us in a line like peas in a pod, with Dross squeezed on the end in his grey coat. I put the belt round my fist and took a breath and did it.
+We sat down with our backs to the wall, five of us in a line like peas in a pod, with Dross squeezed on the end in his gray coat. I put the belt round my fist and took a breath and did it.
 
 It was nothing. I want that plain. The field went out from me a quarter of the size it had been in Haskell's alcove, and it cost me, as far as I could tell, a quarter of what it had cost there, and I lay with my head against the cold rock feeling like a man who has found a coin in an old coat. The little lamp on its bracket above the niche sank to a pin and held. Linnea wrote *Shelter. Two. Quarter,* by its light, and drew a box round it.
 

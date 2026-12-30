@@ -18,7 +18,7 @@ The cage master ran his finger down the list, stopped, looked at me, and looked 
 
 The cage platform is a long stone apron that juts out from the north edge of the quarter, with a waist-high iron rail on three sides and the Well on the far side of the rail. In the middle stands the cage house, a frame of black iron as big as a cottage, and in the frame hangs the cage on a chain as thick as my thigh, over the shaft that drops to the First Terrace. I'd known all that since I could walk. What I'd never seen was the wall.
 
-It ran across the landward end of the apron from rail to rail, new and grey, with one narrow door and one barred window at the height of a man's face. Five Wardens stood along the foot of it with their palms turned to the ground, in a row, like men leaning on a fence. Brindle sat at the end of the row on his bucket, eating a fresh apple.
+It ran across the landward end of the apron from rail to rail, new and gray, with one narrow door and one barred window at the height of a man's face. Five Wardens stood along the foot of it with their palms turned to the ground, in a row, like men leaning on a fence. Brindle sat at the end of the row on his bucket, eating a fresh apple.
 
 "How did you get here first?" I said.
 
@@ -26,7 +26,7 @@ It ran across the landward end of the apron from rail to rail, new and grey, wit
 
 "That is five on the platform," said a cracked, proud voice at my shoulder, and Dross stepped up beside me and began to count the row again, to be sure.
 
-He was the same Dross. Slate, long and grey and young, with a wrist like a broom handle and an arm that had finished healing in the autumn at a slight angle. He counts aloud. He can't help it. It was the thing about him that the Office had found useful and the House had found tiresome, and since the autumn it was the thing about him I trusted most.
+He was the same Dross. Slate, long and gray and young, with a wrist like a broom handle and an arm that had finished healing in the autumn at a slight angle. He counts aloud. He can't help it. It was the thing about him that the Office had found useful and the House had found tiresome, and since the autumn it was the thing about him I trusted most.
 
 "Warden Dross."
 
@@ -44,7 +44,7 @@ The House went through the narrow door two by two, with the cage master ticking 
 
 Then the door closed, and I was on the lane side of a wall with a Slate Warden and a bucket.
 
-It was a good wall. I noticed that. The Granite men along its foot were grey in the face already, and it wasn't yet midmorning, and every one of them was Standing it with his whole attention, as you'd hold a full pail on a stair. I put my face to the window. The bars were cold. Through them I could see the whole apron, and the cage house, and the rail, and the Well beyond the rail, white and endless, with the light lying on it like a lid.
+It was a good wall. I noticed that. The Granite men along its foot were gray in the face already, and it wasn't yet midmorning, and every one of them was Standing it with his whole attention, as you'd hold a full pail on a stair. I put my face to the window. The bars were cold. Through them I could see the whole apron, and the cage house, and the rail, and the Well beyond the rail, white and endless, with the light lying on it like a lid.
 
 "That is two," said Dross, to nobody.
 

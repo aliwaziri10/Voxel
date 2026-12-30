@@ -22,7 +22,7 @@ I held on harder. He took the first finger off and I put it back.
 
 "I'm trying to be noble, and you're making it very difficult."
 
-We fell. The wind roared up past us and the great round wall of the shaft went by in layers of grey, and I leaned the air under my ribs until I tasted metal. Every hand's weight I had left went out of me into that slope of wind, and it bent, and it held us a little, and it was like trying to stop a cart by pushing against the back of the horse. We didn't slow. The lamps came up.
+We fell. The wind roared up past us and the great round wall of the shaft went by in layers of gray, and I leaned the air under my ribs until I tasted metal. Every hand's weight I had left went out of me into that slope of wind, and it bent, and it held us a little, and it was like trying to stop a cart by pushing against the back of the horse. We didn't slow. The lamps came up.
 
 From a long way above us, thin as a thread of wool, a voice was counting. I knew it before I could make out the numbers. "Twelve," it said, and a long time after, "Thirteen." Hesper hadn't stopped. She had counted Fitch off the line and she was counting him on down the wall, and it came to me that she would go on until somebody told her to stop, because she had said that nobody else was to say a number. It was a small, flat, stubborn sound, and it was the only thing in that whole round throat of stone that wasn't falling.
 
@@ -74,7 +74,7 @@ I put my free hand down to my belt.
 
 I'm going to tell it as it was, because I've been told since that it was brave, and it wasn't. It was the least brave thing I've ever done. It was the one thing in the Well that I had never once been able to make myself do. I wore that belt to bed. I'd worn it through the Rite I failed and the Rite I watched. I put my fingers on the clasp, and the clasp was cold, and I felt along the stones in the pockets one by one, the way a man counts his own ribs.
 
-The flat grey one from the bend below the mill. The white-ringed one that Linnea called a fossil. The small black one, which I had never liked, and which I'd kept anyway, because it was mine. The pale one, in the sixth pocket, with its stitches. Sorrel's grey pebble in the seventh, that she had given me and watched me sew in.
+The flat gray one from the bend below the mill. The white-ringed one that Linnea called a fossil. The small black one, which I had never liked, and which I'd kept anyway, because it was mine. The pale one, in the sixth pocket, with its stitches. Sorrel's gray pebble in the seventh, that she had given me and watched me sew in.
 
 And nearest the clasp, Anselm's. The one with the four marks.
 
@@ -110,7 +110,7 @@ It's a stiff clasp, and it had never once come undone by itself. It took both th
 
 I looked at it. I had never seen it from outside.
 
-It was a small thing. That's what shook me. I'd carried it as a weight and a wall and a promise, and out in the great grey air of the shaft it was a strap with stones in it, with the dusk showing through the gaps, and Anselm's stone turned slowly on its stitching and showed me its four marks for the last time. I saw the third one. I saw where my hand had slipped.
+It was a small thing. That's what shook me. I'd carried it as a weight and a wall and a promise, and out in the great gray air of the shaft it was a strap with stones in it, with the dusk showing through the gaps, and Anselm's stone turned slowly on its stitching and showed me its four marks for the last time. I saw the third one. I saw where my hand had slipped.
 
 "Thank you," I said, to nobody. To the stones, to the old man, to the girl who had stitched the pebble in. It was a stupid thing to say. It was the only true one I had.
 
@@ -156,7 +156,7 @@ I looked about me, because for the first time I could. From the middle of the sh
 
 "Em, what did you do with your belt?"
 
-I didn't answer. I couldn't have said it. I was looking down at my own boots, which were turning slowly, with nothing on them, in the grey air, and at a point under them, a long way down, where the dark had a belt in it.
+I didn't answer. I couldn't have said it. I was looking down at my own boots, which were turning slowly, with nothing on them, in the gray air, and at a point under them, a long way down, where the dark had a belt in it.
 
 "I let it go," I said.
 

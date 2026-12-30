@@ -6,7 +6,7 @@ Nobody said a word. In the stove a log settled, and behind me Fitch put down his
 
 It was exactly the right question. I could have kissed her for it, because I couldn't have asked anything. She had put the cord down and taken out the ledger, and she wasn't looking at Tarn. She was looking at the page, with her pencil an inch above it, like a woman who has waited a long while for someone to say a thing that can be written down.
 
-"The left," said Tarn. "She held the staff upright in it, the way a person does who has carried one all day. It was short. It came to about here." He laid a clay-grey hand against his ribs. "Ash, I thought, notched up one side at every hand's width, like a tally. A reel of waxed line at her belt. A stub of chalk behind her ear. I took her for a hauler's wife, or a rope-walker's. She was brown as a nut and thin, and she stood as though she wasn't quite sure the floor was hers."
+"The left," said Tarn. "She held the staff upright in it, the way a person does who has carried one all day. It was short. It came to about here." He laid a clay-gray hand against his ribs. "Ash, I thought, notched up one side at every hand's width, like a tally. A reel of waxed line at her belt. A stub of chalk behind her ear. I took her for a hauler's wife, or a rope-walker's. She was brown as a nut and thin, and she stood as though she wasn't quite sure the floor was hers."
 
 "Did she give a name?"
 
@@ -50,9 +50,9 @@ We all looked at him. He had turned round on the step with his scarf in both han
 
 "That would be handsome," said Tarn, and the wheel began to turn again, and the hum went up half a note.
 
-He told us about the market over a second bowl of soup. Tomorrow was market day, the first since the Order was widened, and the Gate had sent four Wardens down that afternoon in grey coats. They would stand at the mouth of the market lane at first light and look at every wrist that came through. The Wardens of Clay didn't climb ladders, said Tarn, but grey coats were another matter.
+He told us about the market over a second bowl of soup. Tomorrow was market day, the first since the Order was widened, and the Gate had sent four Wardens down that afternoon in gray coats. They would stand at the mouth of the market lane at first light and look at every wrist that came through. The Wardens of Clay didn't climb ladders, said Tarn, but gray coats were another matter.
 
-"A boy of seventeen in a loft is a boy in a hole," he said. "They'll go door to door at noon, and Clay doors don't lock. The one place in this town where a lad of that age with clay on him is expected, and not looked at twice, is a potter's stall on market day. Apprentices stand at stalls. It's what they're for." He set a lump of wet clay in front of me like a dish. "Master Valcourt and Miss Drummond and Sorrel will stay in the kiln room. I'm firing tomorrow. The grey coats won't open a room with a kiln going. They dislike the heat, and nobody in Clay has ever been asked to account for what's in a firing."
+"A boy of seventeen in a loft is a boy in a hole," he said. "They'll go door to door at noon, and Clay doors don't lock. The one place in this town where a lad of that age with clay on him is expected, and not looked at twice, is a potter's stall on market day. Apprentices stand at stalls. It's what they're for." He set a lump of wet clay in front of me like a dish. "Master Valcourt and Miss Drummond and Sorrel will stay in the kiln room. I'm firing tomorrow. The gray coats won't open a room with a kiln going. They dislike the heat, and nobody in Clay has ever been asked to account for what's in a firing."
 
 "I'm to hide in an oven," said Linnea.
 
@@ -60,7 +60,7 @@ He told us about the market over a second bowl of soup. Tomorrow was market day,
 
 "I want it noted that I said so." She noted it.
 
-The first counted dawn came up grey over the lip of rock outside the blue door, and I was awake for it. I had expected to feel it. I had thought the Terrace would arrive in me like a stair that isn't there, a lurch and a drop, and I stood on the bare rock in my stocking feet with my hands in my armpits and waited to be counted. A hen complained somewhere. Smoke went straight up from forty chimneys. I had never been so disappointed to be well.
+The first counted dawn came up gray over the lip of rock outside the blue door, and I was awake for it. I had expected to feel it. I had thought the Terrace would arrive in me like a stair that isn't there, a lurch and a drop, and I stood on the bare rock in my stocking feet with my hands in my armpits and waited to be counted. A hen complained somewhere. Smoke went straight up from forty chimneys. I had never been so disappointed to be well.
 
 Sorrel was already on the lip, barefoot, with her chin up and her eyes shut. "All my teeth are quiet," she said. "It's only morning."
 
@@ -78,7 +78,7 @@ Linnea came out behind us with her pencil. She looked at the sky as though it ow
 
 "None of them. Do all three anyway."
 
-Fitch was in the doorway in an apron to his boots and a pair of grey sleeves, practicing a face. Tarn had said that a master potter was a man who had been let down by clay all his life, and Fitch, who had never been let down by anything but a late bun, was working hard at it. He had his lower lip out. He looked like a man who had found a hair in the soup of the entire Terrace.
+Fitch was in the doorway in an apron to his boots and a pair of gray sleeves, practicing a face. Tarn had said that a master potter was a man who had been let down by clay all his life, and Fitch, who had never been let down by anything but a late bun, was working hard at it. He had his lower lip out. He looked like a man who had found a hair in the soup of the entire Terrace.
 
 "How's that?" he said.
 
@@ -88,7 +88,7 @@ Tarn took my belt from me at the door. It was in the Order, you see: a belt of r
 
 The market was a round square under a ring of round awnings, with a well-head in the middle and the whole of Clay town in it, selling pots to itself. There were thousands of them. They stood in towers and hung from poles and sat in rows by a system that only Clay could follow, and every one was lovely and none had a corner. At the next stall a man was shaping a jug out of the top of his own table, humming, for the pleasure of it.
 
-At the mouth of the lane stood the grey coats. There were four, as Tarn had said, and beside them a Clay Warden in brown who looked as though he'd been given a hat to hold. They looked at every wrist. They weren't hurried. It was the slow, thorough, bored looking of men who have been told that someone dangerous is coming and have decided privately that it won't be them.
+At the mouth of the lane stood the gray coats. There were four, as Tarn had said, and beside them a Clay Warden in brown who looked as though he'd been given a hat to hold. They looked at every wrist. They weren't hurried. It was the slow, thorough, bored looking of men who have been told that someone dangerous is coming and have decided privately that it won't be them.
 
 The Order hung on the well-head. It was the same as the one on the mill door, in the same careful hand, and somebody in the Office had added pictures: five little faces in a row. Mine was at the end, labeled THALE, E. It had a long neck, a chin I'd have been proud of, and round its waist a belt of river stones drawn like a string of onions.
 
@@ -104,11 +104,11 @@ The goat had got there first. It stood at the foot of the well-head with its for
 
 "Goats are good judges," said Tarn, and wheeled the barrow into the line.
 
-The grey coat at the head of it was a sergeant with a flat face and a pencil behind each ear. He didn't speak to us at once. He read the Order, and he read what the goat had done to it, and he looked at the goat, and I watched him decide that he hadn't been trained for goats.
+The gray coat at the head of it was a sergeant with a flat face and a pencil behind each ear. He didn't speak to us at once. He read the Order, and he read what the goat had done to it, and he looked at the goat, and I watched him decide that he hadn't been trained for goats.
 
 "Bands," he said.
 
-Tarn held out his wrist. His Band was the pale grey of a pot before the glaze, worn to a shine on the inside. Fitch held out his. The sergeant looked at it, and then at Fitch, from the apron to the top of his head, for about as long as it takes to count three.
+Tarn held out his wrist. His Band was the pale gray of a pot before the glaze, worn to a shine on the inside. Fitch held out his. The sergeant looked at it, and then at Fitch, from the apron to the top of his head, for about as long as it takes to count three.
 
 "Big," said the sergeant.
 
@@ -134,7 +134,7 @@ I said that I was seventeen. There was a short silence, such as falls in a marke
 
 I held them out. He took them by the fingers, as one takes a fish, and turned them over. They were clean. They had been scrubbed at Tarn's basin until they were pink, and I'd been so busy thinking about the Warden's eyes that I had never once thought about my own hands.
 
-"An apprentice of seventeen is grey to the elbow," said the sergeant.
+"An apprentice of seventeen is gray to the elbow," said the sergeant.
 
 "He's been scrubbing," said Tarn. "It's market day."
 

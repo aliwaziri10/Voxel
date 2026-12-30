@@ -2,7 +2,7 @@
 
 Corwen Tull stood with his weight on his heels, like a man leaning against a wind that had dropped.
 
-He had come out of the grey line without a word of command. The ranks had opened for him and closed behind him as water does, and now he stood six paces from the toes of my boots with his thumbs in his belt, looking at the five of us the way a farmer looks at weather. He was broad and about fifty-five, with cropped grey hair and a face the color of a flagstone, and the Granite Band on his left wrist was worn so smooth that the grain had gone out of it. I had half expected a chair. There wasn't one, and I had the idea there never had been.
+He had come out of the gray line without a word of command. The ranks had opened for him and closed behind him as water does, and now he stood six paces from the toes of my boots with his thumbs in his belt, looking at the five of us the way a farmer looks at weather. He was broad and about fifty-five, with cropped gray hair and a face the color of a flagstone, and the Granite Band on his left wrist was worn so smooth that the grain had gone out of it. I had half expected a chair. There wasn't one, and I had the idea there never had been.
 
 "Dunmore," he said.
 
@@ -46,7 +46,7 @@ It was a long look. I had been looked at slowly before, by a sergeant at the mou
 
 He raised two fingers. Eight men stepped out of the rank, in step, and planted themselves across the road, and I felt the ground change.
 
-I'd stood under a Standing Gate on the Rim, and I thought I knew it. This was another thing. The road in front of us didn't look any different. The grey flags lay as they had lain. But the air above them had the hush of a held breath, and the stillness of it came up the road and touched my face like the side of a wall. Tull picked a pebble off the ground and tossed it underhand onto the stones in front of the eight. It landed, and it didn't roll. It sat where it fell, as if it had been set in lead.
+I'd stood under a Standing Gate on the Rim, and I thought I knew it. This was another thing. The road in front of us didn't look any different. The gray flags lay as they had lain. But the air above them had the hush of a held breath, and the stillness of it came up the road and touched my face like the side of a wall. Tull picked a pebble off the ground and tossed it underhand onto the stones in front of the eight. It landed, and it didn't roll. It sat where it fell, as if it had been set in lead.
 
 "A ring," said Tull. "Eight of us, in turn, at the head of the shaft, day and night, for thirty years. That's a shift. It's the little brother of the big one." He didn't look at the pebble. "Stand there, boy."
 
@@ -92,7 +92,7 @@ I felt Fitch stiffen against the cord.
 
 "Then we shan't sit down with him," said Linnea.
 
-"You can go back up the Ramp. Hesper's road is open to you, and I'll not stop you." He looked at the sky again, and at the long grey road behind us, where the afternoon was thinning. "Or you can sit at my table, and eat my bread, and be a guest, and be safe from him, and from me, until the cloth comes up."
+"You can go back up the Ramp. Hesper's road is open to you, and I'll not stop you." He looked at the sky again, and at the long gray road behind us, where the afternoon was thinning. "Or you can sit at my table, and eat my bread, and be a guest, and be safe from him, and from me, until the cloth comes up."
 
 For a moment nobody spoke.
 
@@ -106,7 +106,7 @@ For a moment nobody spoke.
 
 Fitch took a cured bun out of his pocket and held it out at arm's length, without any hope in his face at all. "For the table," he said. "I don't owe anyone. It's a rule."
 
-Tull took it. He turned it over in his broad grey hand, and he looked at it for a long time, and I saw a look go across his face that I couldn't read. It was the look of a man who has been handed a small, flat, grim object by a very large boy, and who finds, to his own considerable surprise, that he is moved.
+Tull took it. He turned it over in his broad gray hand, and he looked at it for a long time, and I saw a look go across his face that I couldn't read. It was the look of a man who has been handed a small, flat, grim object by a very large boy, and who finds, to his own considerable surprise, that he is moved.
 
 "That," said Corwen Tull, "is a Standing bun."
 
@@ -124,7 +124,7 @@ Linnea had come up beside me. She spoke under her breath, without turning her he
 
 "Yes," I said.
 
-We went through the Fifth Terrace in the last of the daylight, with Tull walking ahead on his heels and Hesper Dunmore, who had been told to go home, following forty paces behind with her hands in her jerkin. I had expected a town. It was a barracks. The houses were squat and thick-walled and had no windows on the side of the Well, and the doors were low, and the streets ran straight and wide, as though a column of men would be coming along them. Women stood in doorways with children against their skirts and watched us pass, and not one child waved. Under every eave a small grey lamp burned in a niche. Nobody sold anything. I had never heard a town so quiet, and it frightened me more than the road had. A town that has stood still for thirty years has forgotten how to make a noise.
+We went through the Fifth Terrace in the last of the daylight, with Tull walking ahead on his heels and Hesper Dunmore, who had been told to go home, following forty paces behind with her hands in her jerkin. I had expected a town. It was a barracks. The houses were squat and thick-walled and had no windows on the side of the Well, and the doors were low, and the streets ran straight and wide, as though a column of men would be coming along them. Women stood in doorways with children against their skirts and watched us pass, and not one child waved. Under every eave a small gray lamp burned in a niche. Nobody sold anything. I had never heard a town so quiet, and it frightened me more than the road had. A town that has stood still for thirty years has forgotten how to make a noise.
 
 "It's the Standing," whispered Hesper, drawing level, though nobody had asked. "You get used to it. It's like having a hand on your back."
 
@@ -136,7 +136,7 @@ We went through the Fifth Terrace in the last of the daylight, with Tull walking
 
 "I know. I counted. You went up twelve times on the wall and you never opened it once." She said it with perfect fairness, as she had said everything. "I'd keep counting, if I were you."
 
-The guest hall stood at the end of the main street, against the wall of the Terrace, with two men at the door in the grey coats and long staves. It was the oldest building I had seen on the Fifth. The stone was dark with age and cut square, and under the lintel a pair of oak doors opened into a long, low, arched room lit by a row of the small grey lamps.
+The guest hall stood at the end of the main street, against the wall of the Terrace, with two men at the door in the gray coats and long staves. It was the oldest building I had seen on the Fifth. The stone was dark with age and cut square, and under the lintel a pair of oak doors opened into a long, low, arched room lit by a row of the small gray lamps.
 
 A table ran down the middle of it, the whole length of the hall, spread with a white cloth that was so clean it looked wet.
 
@@ -156,6 +156,6 @@ Behind us, Tull had stopped just inside the doors, on his heels, with his hands 
 
 "And in the morning?" said Linnea.
 
-He didn't answer her at once. He looked at me, and I looked back, and I thought that I would remember that look when much else had gone, the broad grey face and the worn Band and the whole weight of the Fifth Terrace standing on its heels. It wasn't hatred. It was worse. It was a man doing sums, and not liking the answer.
+He didn't answer her at once. He looked at me, and I looked back, and I thought that I would remember that look when much else had gone, the broad gray face and the worn Band and the whole weight of the Fifth Terrace standing on its heels. It wasn't hatred. It was worse. It was a man doing sums, and not liking the answer.
 
 "In the morning," said Corwen Tull, "you'll tell me why I shouldn't give you to him."

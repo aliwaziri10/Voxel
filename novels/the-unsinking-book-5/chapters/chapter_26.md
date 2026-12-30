@@ -2,7 +2,7 @@
 
 Fitch couldn't open the wall until dawn, and nobody in the hall could tell us when dawn was.
 
-That was the whole problem, and it was a good one. He had spent every draw he owned on a tunnel under four Slate walls, and a draw isn't a thing you borrow. It comes back with the first light and not a breath before. A hall with no windows has no first light. It has a row of grey lamps, two bored Granite men, and a Flint who doesn't sleep.
+That was the whole problem, and it was a good one. He had spent every draw he owned on a tunnel under four Slate walls, and a draw isn't a thing you borrow. It comes back with the first light and not a breath before. A hall with no windows has no first light. It has a row of gray lamps, two bored Granite men, and a Flint who doesn't sleep.
 
 "How long?" I whispered.
 
@@ -10,7 +10,7 @@ That was the whole problem, and it was a good one. He had spent every draw he ow
 
 "It's the sixth call," said Hesper.
 
-She had come back along the bench without a sound, and I'd stopped being startled by it. "The men outside call the watch at every change. They called the fifth a while ago. The sixth is the lamp-boys, and when the last grey lamp goes out, that's first light. A hundred and forty counts after it, the captain comes in on his heels and lifts the cloth." She shrugged. "Everybody on the Fifth knows. It's what we do instead of having much to do."
+She had come back along the bench without a sound, and I'd stopped being startled by it. "The men outside call the watch at every change. They called the fifth a while ago. The sixth is the lamp-boys, and when the last gray lamp goes out, that's first light. A hundred and forty counts after it, the captain comes in on his heels and lifts the cloth." She shrugged. "Everybody on the Fifth knows. It's what we do instead of having much to do."
 
 "A hundred and forty counts," said Linnea, and wrote it down, because she would have written down the end of the world if someone had handed her a time for it. "Fitch has two draws at this depth. I'd like him to spend neither on a bun."
 
@@ -54,7 +54,7 @@ He did it without hurry, a quarter turn, so that he faced the long left-hand wal
 
 Across the hall Ferrow lifted his cup, found it empty, and set it down with a little click, like a man applauding very politely with one finger.
 
-The sixth call came through the oak doors, one flat shout, "Watch!", and the lamp-boys came in on bare feet with brass snuffers. They went down the hall and put out every grey lamp that was left, one after another, and each one went out with a small wet tick. I counted thirty-one. The boys went out again. The hall turned the color of the inside of a slate, and under the oak doors a thread of paler grey appeared that hadn't been there before.
+The sixth call came through the oak doors, one flat shout, "Watch!", and the lamp-boys came in on bare feet with brass snuffers. They went down the hall and put out every gray lamp that was left, one after another, and each one went out with a small wet tick. I counted thirty-one. The boys went out again. The hall turned the color of the inside of a slate, and under the oak doors a thread of paler gray appeared that hadn't been there before.
 
 "First light," whispered Hesper. "One."
 

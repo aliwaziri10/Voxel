@@ -8,7 +8,7 @@ The lantern line came along the lip road every eighty counts, and Fitch was stuc
 
 "I'm not pulling. The cart's holding on."
 
-It was dusk, three days after the soup, and we were crouched in the shadow of the carters' stable with the whole Rim going dark around us. Cindra had put the rope into my hands at the kitchen table that afternoon without a word. It was a hauler's line, grey and hard as a cart spring, with a knot tied at every fathom so that you could count it in the dark. "Hauler's knot," she'd said, tapping the first one. "It doesn't slip and it doesn't talk. Don't let the girl lose it." The girl had taken the coil as if it were a baby and hung it across Fitch's chest, because he's the only one of us who can wear ninety fathoms of rope and still look pleased.
+It was dusk, three days after the soup, and we were crouched in the shadow of the carters' stable with the whole Rim going dark around us. Cindra had put the rope into my hands at the kitchen table that afternoon without a word. It was a hauler's line, gray and hard as a cart spring, with a knot tied at every fathom so that you could count it in the dark. "Hauler's knot," she'd said, tapping the first one. "It doesn't slip and it doesn't talk. Don't let the girl lose it." The girl had taken the coil as if it were a baby and hung it across Fitch's chest, because he's the only one of us who can wear ninety fathoms of rope and still look pleased.
 
 Above the stable wall the lanterns came. Six of them, one every ten paces, carried by six Wardens who walked like men who wanted their suppers. They had walked the lip road every night since the second day of spring, from the cage house to the Hall and back, and the Office called it a precaution. Linnea had timed them from the hayloft three nights running. She was timing them now, with her lips hardly moving.
 
@@ -48,7 +48,7 @@ The track turned back on itself at the third knot and again at the ninth, and th
 
 At the forty-third knot the track doubled back under the road itself and widened to the size of a kitchen table, and we all sat down on it without being told. The lip road ran about fifteen paces over our heads. Below us the wall folded inward in a long cleft, like a page creased down the middle, and far down in the last of the light, across the crease, hung the bridge.
 
-It was two grey ropes and a ladder of planks. A third of the planks were gone. The rest hung at angles like the teeth in an old comb, and one of the handropes had parted and trailed away down into the dark. The wind came up the cleft and set the bridge humming like a wire.
+It was two gray ropes and a ladder of planks. A third of the planks were gone. The rest hung at angles like the teeth in an old comb, and one of the handropes had parted and trailed away down into the dark. The wind came up the cleft and set the bridge humming like a wire.
 
 "It's worse than she said," said Lucan.
 

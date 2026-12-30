@@ -2,7 +2,7 @@
 
 I woke on the ceiling, which was the first problem, and found that the cord round my wrist ran down to a boy asleep on the floor, which was the second.
 
-The alcove had gone grey with the first thinning of the dark. A yard below my nose the candle had burned to a stub. Fitch lay on his back with the other end of my cord tied round his boot in four knots, snoring like a barrel rolled down a stair, and every time he breathed in I sank an inch, and every time he breathed out I rose two.
+The alcove had gone gray with the first thinning of the dark. A yard below my nose the candle had burned to a stub. Fitch lay on his back with the other end of my cord tied round his boot in four knots, snoring like a barrel rolled down a stair, and every time he breathed in I sank an inch, and every time he breathed out I rose two.
 
 "It came down at the fourth watch," said Dross.
 
@@ -40,13 +40,13 @@ Haskell came down the cellar stairs with her candle in her teeth and her bone st
 
 I believe I made a noise.
 
-"It's the long grey sack that the cutters carry aprons in," said Haskell. "Nobody looks into a cutter's sack. Fitch will carry you on a pole like a washing, with the others in front. You'll want to be dull. Can you be dull?"
+"It's the long gray sack that the cutters carry aprons in," said Haskell. "Nobody looks into a cutter's sack. Fitch will carry you on a pole like a washing, with the others in front. You'll want to be dull. Can you be dull?"
 
 "I've been told I can't."
 
 "Try," said Linnea.
 
-So I was carried through the Shelf of the Third Terrace in a washing sack, tied at the neck, over a boy's shoulder, in the last grey of the night. I'll say this for it. I had been in worse places than that sack. I had been in a flour bin, and a pipe, and the ceiling of a cellar, and none of them had smelled so strongly of cutters' aprons. Through the canvas I could see nothing but a dim wet brown. I could feel everything. The sack pulled upward on Fitch's pole like a kite on a string, and every few steps he had to drop his shoulder and walk bent, as a man does into a wind.
+So I was carried through the Shelf of the Third Terrace in a washing sack, tied at the neck, over a boy's shoulder, in the last gray of the night. I'll say this for it. I had been in worse places than that sack. I had been in a flour bin, and a pipe, and the ceiling of a cellar, and none of them had smelled so strongly of cutters' aprons. Through the canvas I could see nothing but a dim wet brown. I could feel everything. The sack pulled upward on Fitch's pole like a kite on a string, and every few steps he had to drop his shoulder and walk bent, as a man does into a wind.
 
 Haskell went in front with her stick, counting. I could hear her under the canvas. "Seventy-one. Seventy-two." She was walking the lane like a woman beating time, and I understood that she knew exactly how long it took a Warden-post to turn its back, and that every count was a pace she had walked before.
 
@@ -90,7 +90,7 @@ The tally-store stood at the very end of the lip, a low stone hut with a slate r
 
 "Don't move," said Sorrel.
 
-Haskell had gone, and Linnea had gone with her, and Dross, down the lip toward the Stone, with Linnea hooded in a Slate clerk's grey and her ledger under her arm like a person who had a perfect right to be somewhere. I had watched her go through the crack of the shutter. She hadn't looked back. I'd have given a year of my life for her to look back, and I knew that she knew it.
+Haskell had gone, and Linnea had gone with her, and Dross, down the lip toward the Stone, with Linnea hooded in a Slate clerk's gray and her ledger under her arm like a person who had a perfect right to be somewhere. I had watched her go through the crack of the shutter. She hadn't looked back. I'd have given a year of my life for her to look back, and I knew that she knew it.
 
 "Lucan," I said.
 
@@ -108,7 +108,7 @@ Lucan looked at me for a long while, with the green scarf in his fist.
 
 The door opened.
 
-It was only a sliver, a hand's width of grey light. It was a Warden. He was young, perhaps twenty, with a sunburned nose and a Shale Band, flat and dark, on his wrist, and a lantern in one hand and a Warden's whistle on a cord round his neck. He had the thin, pale, careful look of a man who has been on night post for a week and has stopped finding anything funny. He saw Fitch first, and the bun knife, and Lucan, and Sorrel, and the rope. His eyes went along the rope, and up, and came to rest on me.
+It was only a sliver, a hand's width of gray light. It was a Warden. He was young, perhaps twenty, with a sunburned nose and a Shale Band, flat and dark, on his wrist, and a lantern in one hand and a Warden's whistle on a cord round his neck. He had the thin, pale, careful look of a man who has been on night post for a week and has stopped finding anything funny. He saw Fitch first, and the bun knife, and Lucan, and Sorrel, and the rope. His eyes went along the rope, and up, and came to rest on me.
 
 We looked at one another for the length of a long breath.
 
@@ -128,7 +128,7 @@ I had known it would. I'd been thin all night and my control was a handful of we
 
 I named the stones.
 
-It was the thing I'd done in the market, with a sergeant's breath on my neck, and I had never thought to do it again. The flat grey one from the bend below the mill. The white-ringed one that Linnea calls a fossil. The little black one, which I'd never liked. Anselm's, with the four marks. The last, which was only a stone. They were at my hip, all five of them, and I couldn't feel them, and I named them one at a time and in order, with my eyes shut, and under my ribs the water went down a hand's breadth, and another, and stopped.
+It was the thing I'd done in the market, with a sergeant's breath on my neck, and I had never thought to do it again. The flat gray one from the bend below the mill. The white-ringed one that Linnea calls a fossil. The little black one, which I'd never liked. Anselm's, with the four marks. The last, which was only a stone. They were at my hip, all five of them, and I couldn't feel them, and I named them one at a time and in order, with my eyes shut, and under my ribs the water went down a hand's breadth, and another, and stopped.
 
 The lantern flame stood up straight.
 
@@ -140,7 +140,7 @@ The Warden stared at me.
 
 "The seal," said the Warden slowly. "Whose?"
 
-"The grey wax. A flat ring, with a window in it."
+"The gray wax. A flat ring, with a window in it."
 
 He didn't say anything. His hand had come off the whistle. For the first time I saw that his fingers were shaking, and that his sunburned face was white under the burn, and that he was not, after all, a man who had stopped finding things funny. He was a man who had stopped being allowed to.
 

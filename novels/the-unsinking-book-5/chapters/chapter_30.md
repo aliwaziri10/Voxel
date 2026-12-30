@@ -1,6 +1,6 @@
 # Chapter 30: Turned Out
 
-The last grey lamp went out with its small wet tick, and I let the shelter go.
+The last gray lamp went out with its small wet tick, and I let the shelter go.
 
 It came off me the way a pail comes off a shoulder at the end of a long road. The hall lost its roof of cold, and I went up another hand on the cord, with Lucan's fist still in my belt and my knees against Linnea's ear. She didn't move. She had her pencil in her teeth and was counting under her breath, and when she reached a hundred and forty the oak doors opened on Corwen Tull.
 
@@ -26,7 +26,7 @@ The main street had been swept. Every door on it had a woman in it, and every wi
 
 Ferrow came behind with his two guards, fourteen paces and a hair back, in his plain brown coat. He had the little black kettle under one arm. I hadn't asked why.
 
-The head of the Ramp was a wide paved apron on the lip of the Terrace, with a waist-high parapet along the outer edge and nothing past it but air and, a long way off, the far wall of the Well. The Ramp itself ran away to the left in a long grey stripe. Sorrel went to the parapet and put both hands on it, and her shoulders came down for the first time since the hall.
+The head of the Ramp was a wide paved apron on the lip of the Terrace, with a waist-high parapet along the outer edge and nothing past it but air and, a long way off, the far wall of the Well. The Ramp itself ran away to the left in a long gray stripe. Sorrel went to the parapet and put both hands on it, and her shoulders came down for the first time since the hall.
 
 "It's backing," she said. "It's going to turn at dusk. Not before."
 
@@ -112,11 +112,11 @@ The men on my arms had let go. They were staring at the stone. I dropped, in the
 
 "Left," said Hesper. "The runners' stair. It's under the parapet, there's a gap by the third post, go, go, go."
 
-Linnea had Fitch under one arm, and Hesper took the other, and between them they got him to his feet; he was grey to the lips. Sorrel had my sleeve. The other side of the wall, a man was shouting an order, and another was shouting a different one, and over both of them I heard, quite clearly, Lucan's voice, pitched the way you'd call an ordinary matter across a room.
+Linnea had Fitch under one arm, and Hesper took the other, and between them they got him to his feet; he was gray to the lips. Sorrel had my sleeve. The other side of the wall, a man was shouting an order, and another was shouting a different one, and over both of them I heard, quite clearly, Lucan's voice, pitched the way you'd call an ordinary matter across a room.
 
 "Don't you dare come back for me until you've got the thing right!"
 
-Then we were over the parapet on to a shelf of rock the width of a cart, with the apron's wall of flags a grey cliff above us and the drop at our heels, and Hesper pulling us in under the lip where the road couldn't see. Fitch sat on a stone with his hands hanging between his knees. He was shaking all over like a horse after a race.
+Then we were over the parapet on to a shelf of rock the width of a cart, with the apron's wall of flags a gray cliff above us and the drop at our heels, and Hesper pulling us in under the lip where the road couldn't see. Fitch sat on a stone with his hands hanging between his knees. He was shaking all over like a horse after a race.
 
 "Three days," he whispered. "That's the ache. Three days, and no Gift. Linnea, I've Crushed."
 

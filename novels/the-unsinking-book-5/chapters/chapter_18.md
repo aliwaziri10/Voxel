@@ -20,19 +20,19 @@ He had put his back against the wall and his whistle inside his coat, where it w
 
 She had taken the crack from me. She's the smallest of us and she has the best eyes, and she kept her chin up on a sack of chalk and her voice flat. "There's clay in a hole on top of the Stone. The old woman put it there. It's wet. Linnea's got her hand on it. She's made it into a cup." A pause. "It's standing."
 
-I got my own eye back to the crack, and I could just make it out. A grey cup, the height of a thumb, on a blue stone, a hundred and twenty paces away. It was the smallest thing I had ever been afraid for.
+I got my own eye back to the crack, and I could just make it out. A gray cup, the height of a thumb, on a blue stone, a hundred and twenty paces away. It was the smallest thing I had ever been afraid for.
 
 I knew the rule, because Linnea had read it to us from the Book on the Stair. She had one candle's burn to hold her Gift in use against the weight of the Third Terrace. She might touch the Stone and the clay and nothing else, no wall, no rail, no pole. If the cup stood until the candle was done, she was Shale. If it fell, she waited a year. It was no more than that. It was the plainest test in the Terraces, and it was the one that had broken more Delvers than any rope.
 
 "The dust's lying down," said Sorrel.
 
-I looked. Between the Stone and the Wardens the fine grey dust of the lip had gone flat, as if a great hand had been laid on it, and the air over the Stone had the dull color of tin. The Pressure had come on. Somebody among the Wardens shifted his feet.
+I looked. Between the Stone and the Wardens the fine gray dust of the lip had gone flat, as if a great hand had been laid on it, and the air over the Stone had the dull color of tin. The Pressure had come on. Somebody among the Wardens shifted his feet.
 
 "That's the second third," said the Warden quietly.
 
 I didn't answer him. Under my ribs, the water had begun to rise.
 
-It came up as it always does, from nowhere, with no sound. One moment it wasn't there, and the next it was standing at my breastbone, cold and clear and eager, and I knew exactly how far it would go. Sixty paces. I had measured it in a hall with a pencil. Linnea had stood at the far end with her pole held up and called out the distance. A hundred and twenty was twice that, and I didn't care. I had been thin all night. I had a hand's width of air under my back and a handful of wet string for control, and I was looking at a grey cup on a stone, and the cup had begun to shake.
+It came up as it always does, from nowhere, with no sound. One moment it wasn't there, and the next it was standing at my breastbone, cold and clear and eager, and I knew exactly how far it would go. Sixty paces. I had measured it in a hall with a pencil. Linnea had stood at the far end with her pole held up and called out the distance. A hundred and twenty was twice that, and I didn't care. I had been thin all night. I had a hand's width of air under my back and a handful of wet string for control, and I was looking at a gray cup on a stone, and the cup had begun to shake.
 
 "It's leaning," said Sorrel.
 
@@ -48,7 +48,7 @@ I turned my head. He was looking at me across the dusty gloom of the hut with th
 
 "You were doing it earlier. You had your eyes shut. I thought, he's naming something. I've done it myself." He swallowed. "Name them for me."
 
-So I named them. I said it aloud, in the dark of the rafters, in the voice of a boy giving the roll. The flat grey one from the bend below the mill. The white-ringed one, which Linnea says is a fossil. Anselm's, with its four marks, which I have scratched with a nail and a lot of care. The little black one.
+So I named them. I said it aloud, in the dark of the rafters, in the voice of a boy giving the roll. The flat gray one from the bend below the mill. The white-ringed one, which Linnea says is a fossil. Anselm's, with its four marks, which I have scratched with a nail and a lot of care. The little black one.
 
 "What's wrong with the black one?" said the Warden.
 
@@ -94,7 +94,7 @@ So I did nothing. It was the hardest thing I have ever done in front of a wall. 
 
 "Third third," said the Warden, so softly that I barely heard.
 
-The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the grey morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the Stair had leaned the day I let go of Linnea's hand.
+The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the gray morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the Stair had leaned the day I let go of Linnea's hand.
 
 "Come on," said Sorrel, to the shutter, in a voice I'd never heard from her. "Come on, you stupid cup."
 
@@ -102,7 +102,7 @@ It stood.
 
 It didn't straighten. It didn't do anything so dramatic as that. It stopped leaning, as a sleeper stops tossing, and it stood on the Stone with its rim crooked and its walls as thin as paper, and the dust that had lain flat all round it began, very slowly, to lift. Dross's hand came down. He pinched the flame out between his finger and thumb. He didn't wince. Then he said something, formally, that none of us could hear, with the stub held up in front of him like a coin.
 
-The old woman stepped forward with her bone stick. I saw her strike it against the corner of the Stone, once, as she might rap a cask. A long flake of stone fell away, blue-grey, with a dark grain in it like the inside of a mussel shell. She caught it in her apron and turned it over, and tapped it twice more with the stick, and it opened along a line like a cuff. She gave it to Dross. Dross held it out, and Linnea held out her wrist, and he fitted the cuff round it, and it closed.
+The old woman stepped forward with her bone stick. I saw her strike it against the corner of the Stone, once, as she might rap a cask. A long flake of stone fell away, blue-gray, with a dark grain in it like the inside of a mussel shell. She caught it in her apron and turned it over, and tapped it twice more with the stick, and it opened along a line like a cuff. She gave it to Dross. Dross held it out, and Linnea held out her wrist, and he fitted the cuff round it, and it closed.
 
 Linnea sat down on the ground.
 
@@ -142,6 +142,6 @@ It was a hundred and twenty paces. It took a long time. By the time Linnea reach
 
 Behind her, a little way off, the man in the brown coat had stopped.
 
-He stopped at exactly the distance where I could have told you the edge of the cold had lain, if I'd had it open, and a pace beyond. He had measured it better than I had. He stood with his bare hands folded and the grey light on his plain face, and he looked at the Band on Linnea's wrist, and then at her, and when he spoke his voice carried across the whole short space of the lip as softly as a hand across a table.
+He stopped at exactly the distance where I could have told you the edge of the cold had lain, if I'd had it open, and a pace beyond. He had measured it better than I had. He stood with his bare hands folded and the gray light on his plain face, and he looked at the Band on Linnea's wrist, and then at her, and when he spoke his voice carried across the whole short space of the lip as softly as a hand across a table.
 
 "The first of your House to be anything, Miss Drummond," said Henrik Ferrow. "I wished to be present. I'm told that it was done very well."

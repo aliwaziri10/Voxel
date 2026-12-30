@@ -36,13 +36,13 @@ She did it the way she'd done everything else on that long road, as if the nothi
 
 I had felt it too. Under my ribs, with the ache for company, the cold turned over in its sleep. I hadn't had a thing to say to it all night, and now there was a girl on a plank of held air thirty paces over the dark, and a ring of men whose Standing would drop out from under her if my cold so much as breathed.
 
-"The flat grey one," said Fitch, in his big slow voice.
+"The flat gray one," said Fitch, in his big slow voice.
 
 I looked at him. He had his eyes open at last, and he was looking at me with such plain, stubborn kindness that I couldn't have looked away.
 
-"The flat grey one from the bend below the mill," he said again. "Go on, Em. We've said it before."
+"The flat gray one from the bend below the mill," he said again. "Go on, Em. We've said it before."
 
-I said it. I said it with him, aloud, in the grey of the dusk, and my voice went out over the shaft as thin as a plate. The flat grey one from the bend below the mill. The white-ringed one that Linnea calls a fossil. The small black one, which I had never liked. Anselm's, with the four marks. The last, which is only a stone. They were at the bottom of the dark with a buckle, and they were here too, in a big slow voice and a thin one, and I felt them come up round the cold like the walls of a cistern, and the cold lay down.
+I said it. I said it with him, aloud, in the gray of the dusk, and my voice went out over the shaft as thin as a plate. The flat gray one from the bend below the mill. The white-ringed one that Linnea calls a fossil. The small black one, which I had never liked. Anselm's, with the four marks. The last, which is only a stone. They were at the bottom of the dark with a buckle, and they were here too, in a big slow voice and a thin one, and I felt them come up round the cold like the walls of a cistern, and the cold lay down.
 
 "Eleven," said Hesper, from the middle of the air. "Twelve."
 
@@ -58,9 +58,9 @@ Nobody did.
 
 "The Fifth won't follow," said Linnea, quite gently. "He said so. He said it twice."
 
-"I'm not following you." Hesper pulled the coil from across her chest. It was a darker line than ours, stiff and grey, once oiled and then not, and from its end hung a small brass tag, green with handling. "I'm going where he went. It happens to be the same road. If you want to put that in your ledger, put it under coincidence."
+"I'm not following you." Hesper pulled the coil from across her chest. It was a darker line than ours, stiff and gray, once oiled and then not, and from its end hung a small brass tag, green with handling. "I'm going where he went. It happens to be the same road. If you want to put that in your ledger, put it under coincidence."
 
-I knew the tag before I knew the line. Twenty-two hooks in the Gate-house wall, and a grey coil on each, and a girl standing at the ninth. *You hang your line on the hook when you go. You take it off when you come back.*
+I knew the tag before I knew the line. Twenty-two hooks in the Gate-house wall, and a gray coil on each, and a girl standing at the ninth. *You hang your line on the hook when you go. You take it off when you come back.*
 
 "It was on the ninth hook," said Lucan.
 
@@ -80,7 +80,7 @@ There was a loaf in the top pack, and a hard cheese, and a bag of dried apples, 
 
 "Bread," said Fitch, with enormous tenderness.
 
-Linnea lit the hooded lamp from the pack, and the little ledge came up out of the dark round us like a room: the post with its cut grey line still hanging, the packs in their row, Sorrel in the corner with a crust held loosely in her fist, not eating it. It was the first light we'd had since the guest hall that hadn't been somebody else's.
+Linnea lit the hooded lamp from the pack, and the little ledge came up out of the dark round us like a room: the post with its cut gray line still hanging, the packs in their row, Sorrel in the corner with a crust held loosely in her fist, not eating it. It was the first light we'd had since the guest hall that hadn't been somebody else's.
 
 Hesper took it up without being asked. She carried it along the back of the ledge, holding the flame a little out before her, the way a runner holds a lamp, and I watched it swing. Then I saw it stop and begin to lean.
 
@@ -98,7 +98,7 @@ The flame wasn't leaning with the shaft. The updraft pulled it up and to the rig
 
 It was Sorrel who gave it to me. She came across the ledge on her hands and knees with her head held carefully level and sat down in front of me, and she opened her fist, and the crust fell out of it, and in the palm underneath lay a pebble.
 
-It was a plain grey one, flat and about the size of a thumb. It had been in the seam all along, she said, under the water she'd been catching in her hands. She'd felt it with the first drink and had left it where it was, and thought about it for a day.
+It was a plain gray one, flat and about the size of a thumb. It had been in the seam all along, she said, under the water she'd been catching in her hands. She'd felt it with the first drink and had left it where it was, and thought about it for a day.
 
 "It isn't the same," she said. "It doesn't know anything yet."
 
@@ -124,13 +124,13 @@ She had turned the ledger to a clean page. Across the top, in a hand that had go
 
 I took it. I held the pebble in my left hand, flat, with the cold of the stone against my palm, and I set the point to it.
 
-I cut the first. It was a short line, white in the grey, and I said nothing. I cut the second under it, and the third. I'll not set down what those were for. They were never anybody's business but the stones'. When I cut the fourth, which was for my mother, Lucan turned his head away, quite politely, to look at the wall.
+I cut the first. It was a short line, white in the gray, and I said nothing. I cut the second under it, and the third. I'll not set down what those were for. They were never anybody's business but the stones'. When I cut the fourth, which was for my mother, Lucan turned his head away, quite politely, to look at the wall.
 
 Then I held the nail still over the stone.
 
 I had been afraid of it for a day. I'd thought it would be a count, a line for the ache and every day of it I'd paid. But the ache would be gone in a week or a month, and no line of mine would mark it. This was for the other thing. It was for a belt of five river stones, and a hand on a buckle, and all of them falling away from me into the dark in order, one after another, while a girl counted from a long way above.
 
-I cut it. One short line, white in the grey, beside the four. It was the same as the others and I had expected it to look larger.
+I cut it. One short line, white in the gray, beside the four. It was the same as the others and I had expected it to look larger.
 
 "There," said Linnea, in a voice gone odd. "It's entered."
 
@@ -150,7 +150,7 @@ She laid the second cord across her knee, and she bent over it until her nose wa
 
 "She was never lost. She wasn't wandering, and she wasn't running. She was working." She said it so quietly that Hesper turned her head. "And the lid is a page, and the cords are pages. They're not letters. A letter's for the person it's written to. A page is for whoever comes after, so they don't have to start from nothing."
 
-I thought of the long grey flour bin lid, and the market sums rubbed so often they were nearly gone. I thought of my mother in the dark, where she could think, writing a thing down for a person she wouldn't be there to tell.
+I thought of the long gray flour bin lid, and the market sums rubbed so often they were nearly gone. I thought of my mother in the dark, where she could think, writing a thing down for a person she wouldn't be there to tell.
 
 I found I couldn't speak.
 

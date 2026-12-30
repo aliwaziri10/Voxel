@@ -2,7 +2,7 @@
 
 "Forty-one," said the girl on the boundary stone, without looking up. "Forty-two. Forty-three."
 
-She was sitting on top of it with her knees under her chin and her eyes shut, and she was counting with her whole face. She was thirteen, if she was a day, a small brown girl in a man's leather jerkin cut off at the knees, with a coil of thin line over one shoulder and a pair of boots so scuffed that they seemed to have been laid out on a road and driven over. She had been there when the grey of the morning came up behind the head of the Ramp, and she had been counting all the while we sat in the lee of the post wall, eating the last of Dross's sister's bread.
+She was sitting on top of it with her knees under her chin and her eyes shut, and she was counting with her whole face. She was thirteen, if she was a day, a small brown girl in a man's leather jerkin cut off at the knees, with a coil of thin line over one shoulder and a pair of boots so scuffed that they seemed to have been laid out on a road and driven over. She had been there when the gray of the morning came up behind the head of the Ramp, and she had been counting all the while we sat in the lee of the post wall, eating the last of Dross's sister's bread.
 
 "What's she counting?" I said.
 
@@ -18,9 +18,9 @@ It was the morning of the third day since the Shale Stone, and I had slept it of
 
 "It's the same number. I'm not saying it twice." She didn't look up. "I'm told that's superstitious."
 
-The Granite Ramp began below us. I had not understood what a ramp was, until I stood at the head of that one. It was a road, as wide as a cart and a half, cut into the open face of the wall, and it went down. It didn't go down the way the Shale Stair did, in tidy flights under a roof. It went down in great grey switchbacks, bend upon bend, each one hanging over the next like the folds of a curtain, with a low wall on the outer side and, beyond the wall, the Well.
+The Granite Ramp began below us. I had not understood what a ramp was, until I stood at the head of that one. It was a road, as wide as a cart and a half, cut into the open face of the wall, and it went down. It didn't go down the way the Shale Stair did, in tidy flights under a roof. It went down in great gray switchbacks, bend upon bend, each one hanging over the next like the folds of a curtain, with a low wall on the outer side and, beyond the wall, the Well.
 
-I had seen the Well from the Stair and the Shelf in pieces. Here it lay open, the whole round bore of it, grey and white and enormous, with the far wall lost in a haze and the bottom nowhere. It breathed. I could feel the breath on my skin: a long, cool, steady lift of air from below.
+I had seen the Well from the Stair and the Shelf in pieces. Here it lay open, the whole round bore of it, gray and white and enormous, with the far wall lost in a haze and the bottom nowhere. It breathed. I could feel the breath on my skin: a long, cool, steady lift of air from below.
 
 "There's a post at the second bend," said the girl on the stone.
 
@@ -52,7 +52,7 @@ She had opened her eyes. They were brown and quick and rather hard, and she'd tu
 
 "I'll take the first in advance."
 
-"It's the last of the good ones," said Fitch. He put his hand in his pocket, and I saw him do it, and I saw what it cost him. He took out a bun. It was grey, and square, and looked as though a very old person had once been angry with it. He put it in her palm. "It's cured."
+"It's the last of the good ones," said Fitch. He put his hand in his pocket, and I saw him do it, and I saw what it cost him. He took out a bun. It was gray, and square, and looked as though a very old person had once been angry with it. He put it in her palm. "It's cured."
 
 "I can see." She turned it over in her fingers, sniffed it once, gravely, and put it in her jerkin. "Rope up. Quiet. I'll count. You step where I step, and if I say stop, you stop, and if I say down, you go down flat. Nobody looks at the Well. The cold one stays at the back, on a short cord, with the big one."
 
@@ -62,7 +62,7 @@ She had opened her eyes. They were brown and quick and rather hard, and she'd tu
 
 We went over the wall at the first bend.
 
-It was an old runners' way, and it was nothing at all. It was a low lip of rock under the Ramp's outer wall, a hand wide where it was wide and nothing where it wasn't, and above it a long line of little scoops cut in the face, one after another, just where a hand would want to go. Hesper went along it like a spider along a gutter. She had her chin on the rock and her mouth moving. "Four. Five. Six. Seven." She never looked down. I did, once. I wish I hadn't. The Well went away from my boots in a long grey curve, down and down, and the sound of nothing came up it like a held note.
+It was an old runners' way, and it was nothing at all. It was a low lip of rock under the Ramp's outer wall, a hand wide where it was wide and nothing where it wasn't, and above it a long line of little scoops cut in the face, one after another, just where a hand would want to go. Hesper went along it like a spider along a gutter. She had her chin on the rock and her mouth moving. "Four. Five. Six. Seven." She never looked down. I did, once. I wish I hadn't. The Well went away from my boots in a long gray curve, down and down, and the sound of nothing came up it like a held note.
 
 "Don't," said Linnea, from in front of me. She had both hands in the scoops and her pole slung across her back, and she did not turn her head. "I can hear you thinking about it."
 
@@ -174,7 +174,7 @@ Fitch put two buns into it, one after the other, with the face of a man laying a
 
 It was beyond the last bend that she told us.
 
-She said it with her back to us, quite lightly, as she walked ahead on the road with her coil of line over her shoulder and her face turned toward the grey light at the bottom of the Ramp. "You'll want to know what's down there," said Hesper. "Everyone does. I'd tell you, but I can't. I've never seen it. Nobody has, except the Gate. Tull never lets anyone see the shaft."
+She said it with her back to us, quite lightly, as she walked ahead on the road with her coil of line over her shoulder and her face turned toward the gray light at the bottom of the Ramp. "You'll want to know what's down there," said Hesper. "Everyone does. I'd tell you, but I can't. I've never seen it. Nobody has, except the Gate. Tull never lets anyone see the shaft."
 
 "Not even Granite?" said Linnea.
 
@@ -184,10 +184,10 @@ She said it with her back to us, quite lightly, as she walked ahead on the road 
 
 "It's the whole of it," said Hesper Dunmore. "He's got very good at bread."
 
-We came out of the last bend onto the open shelf of the Fifth Terrace in the full white light of the morning. It was a long grey ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
+We came out of the last bend onto the open shelf of the Fifth Terrace in the full white light of the morning. It was a long gray ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
 
 It was the Gate.
 
-I knew it by the stillness. I knew it by what stood across the road in front of it: a long double rank of men in grey Granite coats, shoulder to shoulder, with their hands at their sides and their feet planted, so very still that for a long time I took them for pillars. They didn't turn their heads. They didn't shift. There were forty of them if there was one, standing across the head of the road in the white light like furniture put out to be sold.
+I knew it by the stillness. I knew it by what stood across the road in front of it: a long double rank of men in gray Granite coats, shoulder to shoulder, with their hands at their sides and their feet planted, so very still that for a long time I took them for pillars. They didn't turn their heads. They didn't shift. There were forty of them if there was one, standing across the head of the road in the white light like furniture put out to be sold.
 
 "There," said Hesper Dunmore, very quietly. "That's the Gate."

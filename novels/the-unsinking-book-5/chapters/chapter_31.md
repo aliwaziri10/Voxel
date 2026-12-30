@@ -10,7 +10,7 @@ He came slowly, the way a bucket comes down a well, turning a little on the line
 
 "It's a habit. It comes to the same."
 
-The whistling stopped four paces above us. A boot came down on the ledge outside the cleft, and the rope creaked, and a hand with a small grey lantern in it came into the opening and swung slowly into the dark, the way you search for a dropped coin.
+The whistling stopped four paces above us. A boot came down on the ledge outside the cleft, and the rope creaked, and a hand with a small gray lantern in it came into the opening and swung slowly into the dark, the way you search for a dropped coin.
 
 The light went across Sorrel's boots, and Fitch's, and Linnea's folded knees. Then it came to mine, and I felt my heel come up.
 
@@ -28,11 +28,11 @@ The rope creaked. The boot went up the rock. The whistling began again, a little
 
 "I'd like it entered," said Linnea at last, "that we were saved by a baker's stomach."
 
-"I'd like it entered," said Fitch, in a small grey voice, "that I'd have preferred a bun."
+"I'd like it entered," said Fitch, in a small gray voice, "that I'd have preferred a bun."
 
 We stayed in the cleft all that day. There was nothing else to be done with it. Hesper said the shelf was a runners' road and nobody walked a runners' road by daylight, and then she said that by daylight nobody on the Fifth looked at it either, so that we were in what she called the one safe hole in the Terrace, and Sorrel said it didn't feel safe, it felt like being posted. She had her hand out in the open air at the lip. "Dry," she said. "Slow. The Well's breathing in a bit longer every time. It's making up its mind."
 
-By midday Fitch was asleep with his head on his knees, and the grey had gone from his lips, and gone to his eyes instead. Linnea sat beside him with her ledger open across her lap. She turned over a page. Her pencil was in two pieces in her pocket, and she looked at the page for a while.
+By midday Fitch was asleep with his head on his knees, and the gray had gone from his lips, and gone to his eyes instead. Linnea sat beside him with her ledger open across her lap. She turned over a page. Her pencil was in two pieces in her pocket, and she looked at the page for a while.
 
 "I'd like an inventory," she said.
 

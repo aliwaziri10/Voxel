@@ -32,9 +32,9 @@ I rose. We rose. The ladder with its little yellow brackets slid down past our b
 
 I laughed, and it cost me a hand's weight, and I nearly lost him. For a moment his coat streamed and the dark opened under his boots. Then I got the breath back and shut it up in my chest and went on rising, and he said, in a very small voice, "Right. I'll not make you laugh again."
 
-The wall went down past us in grey layers. Far above, the sky had gone from dusk to the color of a bruise, and the round of it over the shaft was small and a long way off. Between us and it, I saw the ledge. It stuck out of the wall like a hand held out for a coin, and a post stood on it with a pale groove round its neck, and three small figures were crouched along the edge of it looking down. I saw them as clearly as I'd seen anything in my life. Linnea was lying flat with her pole out over the drop. I knew that she had been lying there since the line fell.
+The wall went down past us in gray layers. Far above, the sky had gone from dusk to the color of a bruise, and the round of it over the shaft was small and a long way off. Between us and it, I saw the ledge. It stuck out of the wall like a hand held out for a coin, and a post stood on it with a pale groove round its neck, and three small figures were crouched along the edge of it looking down. I saw them as clearly as I'd seen anything in my life. Linnea was lying flat with her pole out over the drop. I knew that she had been lying there since the line fell.
 
-It was close. I was so close that I could see the knot that Cindra's line had left on the post, and the long grey tail of it hanging into the dark, and Sorrel's bare feet.
+It was close. I was so close that I could see the knot that Cindra's line had left on the post, and the long gray tail of it hanging into the dark, and Sorrel's bare feet.
 
 That was the moment the cold came up.
 
@@ -50,25 +50,25 @@ It came up the way it does in a hall full of people, from under the ribs, like a
 
 I knew about the ring. I looked up over the edge of the ledge, across thirty paces of dusk to the rim wall, and I saw the eight of them, standing in their circle with their palms against the stone. They were still holding. They had been holding for thirty years. And behind them, forty more palms were on the wall like a second skin, and Corwen Tull was standing on his heels with his hands behind his back. And my cold went out over all of them like a flood over a field.
 
-I tried to say the stones. My mouth made the first one. *The flat grey one.* And I stopped, because there was nothing at the end of it. I reached for the second and my hand went to my hip and closed on my own coat.
+I tried to say the stones. My mouth made the first one. *The flat gray one.* And I stopped, because there was nothing at the end of it. I reached for the second and my hand went to my hip and closed on my own coat.
 
-"The flat grey one from the bend below the mill," said Fitch.
+"The flat gray one from the bend below the mill," said Fitch.
 
 I looked at him.
 
-He was hanging from my fists with his face turned up, big and grey and absurd, and he didn't look frightened at all. He had the look he wears when he's reading a recipe aloud to somebody who can't see the page.
+He was hanging from my fists with his face turned up, big and gray and absurd, and he didn't look frightened at all. He had the look he wears when he's reading a recipe aloud to somebody who can't see the page.
 
 "The white-ringed one that Linnea calls a fossil," he said, perfectly steady. "The small black one. You never liked it. Anselm's, with the four marks. The last one. Go on."
 
 I said them.
 
-I said them after him, in a croak, and it was the first time anybody had said them to me instead of me saying them to the air. I said the flat grey one and the white ring and the black one that I'd kept because it was mine. I said Anselm's. I said the last, which is only a stone. They weren't on my hip any more. They were lying at the bottom of the dark with a buckle. And I found that they were still in the world, if two of us said them, because I'd said them so often to somebody who was listening that they'd stopped being mine alone.
+I said them after him, in a croak, and it was the first time anybody had said them to me instead of me saying them to the air. I said the flat gray one and the white ring and the black one that I'd kept because it was mine. I said Anselm's. I said the last, which is only a stone. They weren't on my hip any more. They were lying at the bottom of the dark with a buckle. And I found that they were still in the world, if two of us said them, because I'd said them so often to somebody who was listening that they'd stopped being mine alone.
 
 The cold turned over.
 
 It lay back down, slowly, as a sleeper does that has been trodden on. It took a long breath, and then another, and I felt it go in, and in, to a ring round my ribs. But for the length of those breaths it had been out, and I knew what it had done, because I could see it.
 
-Across the shaft, on the near shelf, a man in a plain brown coat had his hand out at the end of his arm with a short bone-handled knife in it. He was looking at the knife. The edge that had gone through a hauler's line as if through thread was a dull dead grey, the color of a spoon, and he turned it slowly in the last of the light, and I saw his face change. It wasn't anger. I think it was the first time I ever saw Henrik Ferrow have nothing to say. He looked up at me across the drop, and I saw him understand that I hadn't done it on purpose, and that it didn't matter.
+Across the shaft, on the near shelf, a man in a plain brown coat had his hand out at the end of his arm with a short bone-handled knife in it. He was looking at the knife. The edge that had gone through a hauler's line as if through thread was a dull dead gray, the color of a spoon, and he turned it slowly in the last of the light, and I saw his face change. It wasn't anger. I think it was the first time I ever saw Henrik Ferrow have nothing to say. He looked up at me across the drop, and I saw him understand that I hadn't done it on purpose, and that it didn't matter.
 
 He put the knife down. He set it on the stone beside the little black kettle, carefully, like a man laying a dead bird on a wall.
 
@@ -78,7 +78,7 @@ And along the rim, in the front rank of the forty, a short man in a Granite coat
 
 I hadn't known it was Brindle until then. He stood in the line with his feet apart and his hand flat on the stone, as he'd stood at the Gate on the Rim with an apple, and I watched the hand go slack. I watched it lift an inch off the wall of its own accord, as a hand does when the thing under it isn't there. His Standing had gone out of him in the breath that mine was out. He didn't snatch it back. He looked at the empty hand and the wall, and then he looked at me, and he didn't pick it up again.
 
-The ring held. It held because forty palms held it, and because the eight at the front had their eyes on their own hands as they had for thirty years. But it was Corwen Tull who'd seen what I'd done. I saw him turn his big grey face and look along the line of his own men, and I saw his eyes go to Brindle's hand, and then to the plain man's dead knife, and then, last, to me, hanging in the air, my arms full of a boy.
+The ring held. It held because forty palms held it, and because the eight at the front had their eyes on their own hands as they had for thirty years. But it was Corwen Tull who'd seen what I'd done. I saw him turn his big gray face and look along the line of his own men, and I saw his eyes go to Brindle's hand, and then to the plain man's dead knife, and then, last, to me, hanging in the air, my arms full of a boy.
 
 He didn't move. He didn't give an order. He looked at me as a man looks at a thing he's been afraid of for thirty years, and finds, at the last, that it has a face. And I saw what was on his own, and it was a sum going the other way.
 
@@ -86,7 +86,7 @@ He didn't move. He didn't give an order. He looked at me as a man looks at a thi
 
 I'd nearly gone past it. I was a boy's length above it, and rising, with the post going by below my boots. I put my whole body into the thing that I didn't have a name for, and *stopped*, and the air stopped me. It held. It was a floor in the sky, and I stood on it, and let Fitch down.
 
-Sorrel and Lucan had him by the coat before his boots touched. They hauled, and Linnea, still flat on her stomach, seized the back of his belt with both hands and dragged. For a moment I saw all four of them heaped together on the little shelf, a knot of arms and legs and bare toes, and Fitch's great grey face come up out of the middle of it, and his boots find the stone.
+Sorrel and Lucan had him by the coat before his boots touched. They hauled, and Linnea, still flat on her stomach, seized the back of his belt with both hands and dragged. For a moment I saw all four of them heaped together on the little shelf, a knot of arms and legs and bare toes, and Fitch's great gray face come up out of the middle of it, and his boots find the stone.
 
 He stood up.
 
@@ -122,4 +122,4 @@ But the updraft had me. I felt it come under my feet like a tide, and the whole 
 
 I went up.
 
-I went up on the end of her pole, past the post and the ledge and the faces, past the rim wall and the eight with their palms turned in and the line of grey coats, a boy flying like a washing-line flag in the last of the dusk.
+I went up on the end of her pole, past the post and the ledge and the faces, past the rim wall and the eight with their palms turned in and the line of gray coats, a boy flying like a washing-line flag in the last of the dusk.

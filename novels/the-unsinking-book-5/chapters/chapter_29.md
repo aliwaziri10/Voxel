@@ -12,7 +12,7 @@ Linnea gave me the sums at dusk, in the flat voice she keeps for rents and bad n
 
 "I know how to be accurate. It lasts longer." She shut the ledger on her pencil. "Tonight I need you dull. That's Anselm's word, not mine."
 
-Corwen Tull came in on his heels with the first round of the lamp-boys, smelling of cold iron and of forty men standing in one place. He had been at the Gate for the changing of the holders. He didn't look at Ferrow. He looked at the little grey bun on its plate at the head of the table, the way a man looks at the one witness in a room who can't be bribed.
+Corwen Tull came in on his heels with the first round of the lamp-boys, smelling of cold iron and of forty men standing in one place. He had been at the Gate for the changing of the holders. He didn't look at Ferrow. He looked at the little gray bun on its plate at the head of the table, the way a man looks at the one witness in a room who can't be bribed.
 
 "I'll say it plain," he said. "I've a reason I don't like and a paper I can't obey, and a man can't stand on either. So I'll stand on what I've got, which is a cloth. It stays down till morning. Nobody's harmed at table. After that I'll tell you what I've decided, and you'll like it as little as I do."
 
@@ -38,7 +38,7 @@ I drew the circle in until it was no wider than the end of the table, and I set 
 
 Anselm had shown me how in the yard, with his hands bandaged and his cough held down by main force: a hauler's count, up a fathom at a time and back down again for the knot, low and level, on a tune that wasn't one. It sounds like a man pricing turnips. It's meant to. When I was tired I'd want to be brave, he'd said, and a brave man gets clever, and a clever man lets go of a number to go and see to the door. So I kept the numbers and did nothing about the door.
 
-I laid them down one after another, one, two, three, up to the knot and back, and each was a thing I didn't have to be frightened about. The hall settled into the sound of itself, the hiss of the grey lamps, the tick of the snuffers, Ferrow's tea going cold in its cup, and my own voice ran along under all of it like a mouse in a wall. The cord on my wrist leaned gently toward Fitch's boot. Fitch, who was on the other end of it, didn't complain.
+I laid them down one after another, one, two, three, up to the knot and back, and each was a thing I didn't have to be frightened about. The hall settled into the sound of itself, the hiss of the gray lamps, the tick of the snuffers, Ferrow's tea going cold in its cup, and my own voice ran along under all of it like a mouse in a wall. The cord on my wrist leaned gently toward Fitch's boot. Fitch, who was on the other end of it, didn't complain.
 
 In the second watch my voice cracked.
 

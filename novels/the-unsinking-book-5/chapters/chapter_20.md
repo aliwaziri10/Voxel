@@ -22,7 +22,7 @@ I've never seen a thing end so plainly. There was a bracket with a small flame i
 
 Behind us a lamp went out. Then the last one, ten paces back. The golden string was gone, and the dark closed over our heads like water over a dropped stone.
 
-Nobody spoke. I had never been in the dark before, not truly. The Well has a glow in it that I'd taken for granted all my life, the faint grey light of the Terraces, and here there was none. I held up my hand in front of my face and there was no hand. My own belt stones clicked together at my hip, and the sound went away in all directions at once and never came back.
+Nobody spoke. I had never been in the dark before, not truly. The Well has a glow in it that I'd taken for granted all my life, the faint gray light of the Terraces, and here there was none. I held up my hand in front of my face and there was no hand. My own belt stones clicked together at my hip, and the sound went away in all directions at once and never came back.
 
 "Line," said Dross.
 
@@ -68,7 +68,7 @@ It was a long way behind us. It was thin and high and clean, a sound like a wet 
 
 "Sound does not carry in the Gallery. It is worse than useless. Six hundred and fourteen."
 
-We walked faster. We couldn't walk faster. I had my right hand round the belt and my left on the wall, and I'd begun to count my five stones, the flat grey one and the white-ringed one and the little black one I never liked and Anselm's with its four marks and the last, which is only a stone, and I counted them again, and the note behind us came no nearer, and no farther, and kept pace.
+We walked faster. We couldn't walk faster. I had my right hand round the belt and my left on the wall, and I'd begun to count my five stones, the flat gray one and the white-ringed one and the little black one I never liked and Anselm's with its four marks and the last, which is only a stone, and I counted them again, and the note behind us came no nearer, and no farther, and kept pace.
 
 I'll own what I was afraid of. It wasn't the knife. Ferrow had given me his terms on the steps at Loam, in the steam of his own cardamom tea, and I believed them, because they were the only thing about him I had ever been able to rely on. A man who has said a thing once doesn't say it twice. He wouldn't touch me above the Fifth. What I was afraid of was the other four. Each of them had a rope round the waist and a name on a list, and none of them had been mentioned in his terms.
 

@@ -4,7 +4,7 @@
 
 It came across thirty paces of air as thin as a thread, and I didn't need to see her face to know which one went with it.
 
-Ferrow didn't move. He stood in the mouth of the plate with his bare hands folded in front of him and the last of the dusk on his brown coat, and he looked at the grey line, which ran from my post to Fitch's belly like a ruled stroke, with real regret, as a man looks at a dish he's been told he can't have.
+Ferrow didn't move. He stood in the mouth of the plate with his bare hands folded in front of him and the last of the dusk on his brown coat, and he looked at the gray line, which ran from my post to Fitch's belly like a ruled stroke, with real regret, as a man looks at a dish he's been told he can't have.
 
 "I haven't asked for the line, Miss Drummond." The wind brought every word to me, light and clear, like a pen scratching in a quiet room. "It's yours. I shouldn't dream of touching it. I said I should like to go first, and I meant it, but not across. A great deal farther than across."
 
@@ -36,7 +36,7 @@ Sorrel was already on her feet, bare toes on the stone, with Hesper's coil going
 
 "You'd better be," said Linnea.
 
-She went out on the grey line the way a cat goes along a fence. She hung beneath it on her back, hands and ankles hooked over the hemp, and hauled herself along in short quick jerks, and against the last green of the dusk she looked like a small grey spider on a thread. The line sang. I sat against my post with my legs in the air and my arm round the stone and did the only thing that I'd been told to do, which was nothing, and I've never been so bad at anything.
+She went out on the gray line the way a cat goes along a fence. She hung beneath it on her back, hands and ankles hooked over the hemp, and hauled herself along in short quick jerks, and against the last green of the dusk she looked like a small gray spider on a thread. The line sang. I sat against my post with my legs in the air and my arm round the stone and did the only thing that I'd been told to do, which was nothing, and I've never been so bad at anything.
 
 At the sixth knot the long note in the shaft went thin.
 
@@ -60,7 +60,7 @@ Across the shaft Linnea had slung her pole on her back and pushed her ledger dow
 
 She counted aloud. It came to me thin as grass seed, in the flat voice she keeps for rents. "One. Two. Three. Four." She counted knots, the way Hesper counted handholds, and her feet found them and her hands found them, and she came out over the dark one fathom at a time.
 
-It was the quiet that frightened me. For nine breaths there was no wind at all. The long note died, the line lost its sing, and the whole shaft hung under us like a held breath, and Linnea in the middle of it, hanging by her hands, with the grey rope sagging under her in a long slow belly toward the drop.
+It was the quiet that frightened me. For nine breaths there was no wind at all. The long note died, the line lost its sing, and the whole shaft hung under us like a held breath, and Linnea in the middle of it, hanging by her hands, with the gray rope sagging under her in a long slow belly toward the drop.
 
 "Four," said Sorrel. "Three. She's slow. Em, she's slow."
 
@@ -78,9 +78,9 @@ Then the ring rose.
 
 I felt it in my ears first. There was a pop and a hush, the other way round from the one that had let go of the shaft, and the whole world seemed to lean in and set its hands on the wall. Above Linnea's head, along the top of the rim, eight men put their palms to the stone. They did it together, all in a breath. The hush that came down off them was wider than the shaft and heavier than a roof, and under my ribs the cold turned over in its sleep.
 
-I knew that tone. It had been a pebble on the road in the hall and a hundred paces on the street, and now it was a ring of men thirty paces away and a thing that wanted to be dropped. It stirred. I named my stones. The flat grey one from the bend below the mill. The white-ringed fossil. The small black one that I'd never liked. Anselm's, with its four marks. The last, which is only a stone. I did it without moving my lips, and the cold lay back down, and my teeth were chattering.
+I knew that tone. It had been a pebble on the road in the hall and a hundred paces on the street, and now it was a ring of men thirty paces away and a thing that wanted to be dropped. It stirred. I named my stones. The flat gray one from the bend below the mill. The white-ringed fossil. The small black one that I'd never liked. Anselm's, with its four marks. The last, which is only a stone. I did it without moving my lips, and the cold lay back down, and my teeth were chattering.
 
-There was more behind the eight. I saw it as I got my head up. Along the whole top of the rim wall, in the last grey light, stood a line of men like a row of posts. They stood with their feet planted and their hands flat on the stone, row behind row, in grey coats buttoned to the chin. I didn't need to count. Linnea would have told me anyway, by the way her lips stopped.
+There was more behind the eight. I saw it as I got my head up. Along the whole top of the rim wall, in the last gray light, stood a line of men like a row of posts. They stood with their feet planted and their hands flat on the stone, row behind row, in gray coats buttoned to the chin. I didn't need to count. Linnea would have told me anyway, by the way her lips stopped.
 
 Forty. And in front of them, a little apart, standing on his heels with his hands behind his back, was Corwen Tull.
 
@@ -96,7 +96,7 @@ He said it across the shaft, quite quietly, and the wind carried it to me clear.
 
 "I know," I whispered, "I'm trying." Beside me Sorrel had her hand on the back of my belt.
 
-He was too far off to see well. I saw him well enough. I had expected anger, because I'd had a week of it from every Warden and Speaker and clerk in the Well, and I knew its shape. This wasn't it. He stood at the edge of his own wall with forty men at his back and his weight on his heels, and his broad grey face was the face of a man standing at the head of his own cellar stair in the middle of the night, listening. He wasn't afraid of me, or of a girl on a rope. He was afraid of what was under the floor. He had kept it from hearing footsteps for thirty years, and he was watching the only boy in the Well who might make a noise.
+He was too far off to see well. I saw him well enough. I had expected anger, because I'd had a week of it from every Warden and Speaker and clerk in the Well, and I knew its shape. This wasn't it. He stood at the edge of his own wall with forty men at his back and his weight on his heels, and his broad gray face was the face of a man standing at the head of his own cellar stair in the middle of the night, listening. He wasn't afraid of me, or of a girl on a rope. He was afraid of what was under the floor. He had kept it from hearing footsteps for thirty years, and he was watching the only boy in the Well who might make a noise.
 
 "That's eleven," said Sorrel, very low, at my shoulder. "It hasn't come, Em. It's gathering. It'll be bigger."
 
@@ -108,7 +108,7 @@ Linnea came in on her seventeenth knot. She came in the way a sack comes in, wit
 
 She got up on one knee and turned and looked at the near shelf. Her face was all cheekbones. Then she took the pole off her back and laid it across her thighs, as she had in the wall of the Hall, and said, "Lucan."
 
-He went out with his scarf in his teeth. I'd told myself I wouldn't watch, and I watched every knot. He went hand over hand along the grey rope in long dry unhurried strokes, as he does everything, with his face to the sky, and when he reached the sag he said a few words. I couldn't hear them. I saw Sorrel lean to catch them.
+He went out with his scarf in his teeth. I'd told myself I wouldn't watch, and I watched every knot. He went hand over hand along the gray rope in long dry unhurried strokes, as he does everything, with his face to the sky, and when he reached the sag he said a few words. I couldn't hear them. I saw Sorrel lean to catch them.
 
 "He says," said Sorrel, flatly, to the wind, "that it's a very poorly kept rope."
 
@@ -120,7 +120,7 @@ He came in on the post side like a man coming into a kitchen, and he sat down on
 
 Then we all looked across at the near shelf, because there was only one left.
 
-Fitch hadn't moved. He sat where he'd sat since the plate opened, with his boots braced in the runner's notch and the grey line round his middle, and he had taken the strain of three crossings on his belly without a sound. He was the color of a candle. I saw him put a hand to his stomach and take it away again.
+Fitch hadn't moved. He sat where he'd sat since the plate opened, with his boots braced in the runner's notch and the gray line round his middle, and he had taken the strain of three crossings on his belly without a sound. He was the color of a candle. I saw him put a hand to his stomach and take it away again.
 
 "Em!" The wind was kind to him and brought it clear. "Anything to report?"
 
