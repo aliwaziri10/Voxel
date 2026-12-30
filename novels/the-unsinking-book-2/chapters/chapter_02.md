@@ -140,7 +140,7 @@ Lowell kept the upper years until the sun stood over the wheel house and a littl
 
 Anselm was in the yard outside with his broom, sweeping a patch of cobbles that was already clean. He didn't look round. The shed door stood open.
 
-Inside, the lantern hung from its nail, unlit. The hook where my belt had hung that morning was there, with the shape of the morning on it. The shelf was there, and the sacks, and the grain scent, thick and sweet. In the middle of the floor lay a clean oblong in the dust, where a swinging arm and a tin pan had stood since before I was born.
+Inside, the lantern hung from its nail, unlit. The shelf was there, and the sacks, and the grain scent, thick and sweet. In the middle of the floor lay a clean oblong in the dust, where a swinging arm and a tin pan had stood since before I was born.
 
 The oat scale was gone.
 
