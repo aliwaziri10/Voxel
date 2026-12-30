@@ -112,3 +112,4 @@ ch.36 READ. No change.
 ch.37 READ. No change. 
 ch.38 READ. No change. Left: the storekeeper says he never saw the tall man's face (read as his lie).
 ch.39 READ. No change. 
+ch.40 READ. No change. 
