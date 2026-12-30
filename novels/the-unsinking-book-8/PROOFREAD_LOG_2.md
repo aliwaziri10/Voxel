@@ -12,3 +12,6 @@
 ## Still to do
 - drafts/chapter_36 has people on the stairs sitting in turns. ch.34 ends the turns, so those lines need changing before ch.36 moves to chapters/.
 - ch.32 to 35 are not yet in LEDGER_2.md.
+
+## Writer names
+- ch.32, 33, 34, 35: written by Adrian (Claude, chat with Zia), 2026-12-30.
