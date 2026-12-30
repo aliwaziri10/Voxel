@@ -24,7 +24,7 @@ I thought of Anselm sitting on the stair with his hands on his knees. He hadn't 
 
 We were. Two Delvers on the platform had stopped talking to watch the boy with no Band climb into the Band cage. I climbed. Fitch moved over, which made the cage tilt, and the cage master said a word I won't put down.
 
-I had ridden this cage six times. Down with a hundred candidates and my eyes shut, three springs running, and up again each time, the last time alone with them open. My father had died in a cage, and I had always known it the way you know the name of a street you've never walked. I made a point of not thinking about it. It took a great deal of effort, and I was proud of how little I managed.
+I had ridden this cage six times. Down with the other candidates and my eyes shut, three springs running, and up again each time, the last time alone with them open. My father had died in a cage, and I had always known it the way you know the name of a street you've never walked. I made a point of not thinking about it. It took a great deal of effort, and I was proud of how little I managed.
 
 Then the floor dropped and the wall began to slide upward past the open side.
 
