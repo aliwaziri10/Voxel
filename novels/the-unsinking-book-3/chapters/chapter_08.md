@@ -34,7 +34,7 @@ He was already throwing the free end over the main beam. He tied a loop, which t
 
 He got down. I took the coil from him to coil it again, and that was when I saw how it had been bound. A cord ran round its middle to keep the turns in order, and the cord was fastened with a cage hitch: under, over, and back through, with the tail laid flat along the standing part and tucked a finger long.
 
-A hundred men tie that knot. Only one of them tucks the tail so. A year before, at a rail over the open dark, I had watched a burned thumb tie it round my waist, quickly, without looking, as a man ties his own boot.
+A hundred men tie that knot. Only one of them tucks the tail so. Five days before, in the Stores, I had watched ten inky fingers tie off coil after coil with it, quickly, without looking, as a man ties his own boot.
 
 "Linnea," I said. "No tag. Nothing stamped. And Vey tied it."
 

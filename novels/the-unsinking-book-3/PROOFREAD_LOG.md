@@ -50,3 +50,10 @@ ch.02 DEEP READ 2026-12-30. No change.
 ch.03 DEEP READ 2026-12-30. FIXED: "What isn't she safe from?" said the opposite of what was meant.
 ch.04 DEEP READ 2026-12-30. No change.
 ch.05 DEEP READ 2026-12-30. FIXED: his father was "a hauler"; Book 1 says cage man.
+ch.06 DEEP READ 2026-12-30. No change.
+ch.07 DEEP READ 2026-12-30. No change.
+ch.08 DEEP READ 2026-12-30. FIXED: the burned thumb was Book 1's convicted storekeeper, not Vey (same fix in ch.25, ch.26).
+ch.09 DEEP READ 2026-12-30. No change.
+ch.10 DEEP READ 2026-12-30. No change.
+ch.25 LINE FIX 2026-12-30 (burned thumb only; chapter not yet deep read).
+ch.26 LINE FIX 2026-12-30 (burned thumb only; chapter not yet deep read).

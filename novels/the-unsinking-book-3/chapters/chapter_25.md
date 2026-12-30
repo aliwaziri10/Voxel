@@ -106,7 +106,7 @@ Under the desk was the low chest, and I looked at it because it was in front of 
 
 I got down on one knee.
 
-The strap went twice round the chest and was made fast on the lid with a knot I knew. It lay flat as a leaf. It had been tied without looking, quickly, in a single turn, as a man ties his own boot. A rope's end went under, and over, and tucked, and the way it went under and over told me, as plainly as a signature, whose thumb had been in the loop.
+The strap went twice round the chest and was made fast on the lid with a knot I knew. It lay flat as a leaf. It had been tied without looking, quickly, in a single turn, as a man ties his own boot. A rope's end went under, and over, and tucked, with the tail laid flat a finger long, and that tail told me, as plainly as a signature, whose fingers had been in the loop.
 
 "Em?" said Linnea.
 
@@ -114,7 +114,7 @@ The strap went twice round the chest and was made fast on the lid with a knot I 
 
 "Everyone ties a cage hitch."
 
-"Not like this." I touched it with one finger, and drew back as if it were hot. "It's Perrin Vey's. I saw it on Ferrow's rope, and a year ago on a rail over the open dark. He ties it under and over, with the burned thumb in the turn, and he can't help it. He told me himself. He said, I didn't make the stamp, I only press it." I stood up. "This chest came from the Stores."
+"Not like this." I touched it with one finger, and drew back as if it were hot. "It's Perrin Vey's. I saw it on Ferrow's rope, and on every coil in the Stores. He tucks the tail flat, a finger long, and he can't help it. He told me himself. He said, I didn't make the stamp, I only press it." I stood up. "This chest came from the Stores."
 
 "Or somebody had it tied at the Stores," said Linnea, carefully. "Or Vey ties for a great many people. Or it's a hitch that cage crews teach."
 

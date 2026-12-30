@@ -1,6 +1,22 @@
 # The Unsinking: session handoff (updated 2026-12-30)
 
-## Latest: 2026-12-30. Deep read at Book 2 ch.26
+## Latest: 2026-12-30 (afternoon). Deep read at Book 3 ch.11
+
+**Next step:** claim Book 3 ch.11 to 15 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 3 PROOFREAD_LOG.md, push, release. No claim is held now.
+
+**Done this session (committed by the session, one full careful pass each):**
+- Book 2 is COMPLETE (ch.1 to 40). This session read ch.26 to 40: fixes in ch.27, 29, 30, 38, 40; the rest unchanged.
+- Book 3 ch.1 to 10: fixes in ch.1, 3, 5, 8. Line fixes in ch.25 and 26 (burned thumb); those two are NOT yet deep read.
+
+**Canon caught:** the burned thumb is Book 1's storekeeper (convicted, B1 ch.38). Perrin Vey has ten inky fingers and no burn. Check Books 4 to 8 for this mix-up while reading.
+
+**Needs Zia:**
+- Book 2 ch.22, 35, 36, 37, 40: afternoon or morning sun on the "east wall". Recommended: change to "west wall" in all five together.
+- Book 2 ch.14 count of three hundred, and ch.4 pan on the dais (see the older note below).
+
+**Still left:** Book 3 ch.11 to 40 and Books 4 to 8. The Book 8 items in the older notes below are still open.
+
+## Earlier: 2026-12-30. Deep read at Book 2 ch.26
 
 **Next step:** claim Book 2 ch.26 to 30 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
 

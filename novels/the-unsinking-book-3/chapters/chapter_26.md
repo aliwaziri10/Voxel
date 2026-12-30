@@ -38,7 +38,7 @@ He did. I'll set it down as he said it, because I've turned it over a great many
 
 "They pay what they pay." He turned his cup. "It's the first fair price this town has had in my life. I didn't ask why. I was a boy when I learned that a good price is a thing you don't ask about."
 
-I thought of Haskell's four letters, and the one red word. I thought of Vey, tying a knot with a burned thumb, and not knowing for whom.
+I thought of Haskell's four letters, and the one red word. I thought of Vey, tying a knot with his inky fingers, and not knowing for whom.
 
 "You're going to drop the Stair," I said.
 
