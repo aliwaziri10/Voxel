@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `3dc05e71` (2026-12-30 14:19 IST).
+Built from commit `09740b69` (2026-12-30 14:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -26,7 +26,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:53 IST | 2026-12-17 12:44 IST | frozen, final |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 13:24 IST | 2026-12-18 16:50 IST | frozen, final |
-| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 13:25 IST | 2026-12-18 17:24 IST | frozen, final |
+| `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 14:45 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `09740b69` 2026-12-30 14:45 IST: Unsinking B3: ch.40 Cindra is aunt not mother (2 lines); ch.33 fifth landing below Linnea
 - `3dc05e71` 2026-12-30 14:19 IST: Unsinking: claim Book 3 ch.11-40 deep read
 - `e7f174ef` 2026-12-30 13:25 IST: Unsinking: rebuild fact indexes
 - `2e68ffc9` 2026-12-30 13:25 IST: Unsinking B3 ch.6-10 deep read, burned-thumb canon fix (ch.8, 25, 26); handoff
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d87b1248` 2026-12-30 11:57 IST: Unsinking: B2 ch.21-25 stamps, release claim
 - `87b25b06` 2026-12-30 11:56 IST: Unsinking B2 ch.21-25: deep read, fixed ch.22 and ch.23
 - `8ef459f4` 2026-12-30 11:55 IST: Unsinking: claim Book 2 ch.21-25 deep read
-- `1fac8e7f` 2026-12-30 11:54 IST: Unsinking: B2 ch.16-20 stamps, release claim, handoff at ch.21
