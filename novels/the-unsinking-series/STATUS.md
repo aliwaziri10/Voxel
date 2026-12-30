@@ -8,14 +8,14 @@ hand-written line in this file disagrees with this table, this table is right.
 
 | Book folder | Chapters on main | Highest | Words | Newest chapter pushed |
 |---|---|---|---|---|
-| `the-unsinking-book-1` | 40 | 40 | 96,928 | 2026-12-30 09:00 IST |
+| `the-unsinking-book-1` | 40 | 40 | 96,925 | 2026-12-30 09:00 IST |
 | `the-unsinking-book-2` | 40 | 40 | 94,692 | 2026-12-30 09:03 IST |
 | `the-unsinking-book-3` | 40 | 40 | 98,158 | 2026-12-30 09:05 IST |
 | `the-unsinking-book-4` | 40 | 40 | 92,463 | 2026-12-30 09:09 IST |
 | `the-unsinking-book-5` | 40 | 40 | 101,620 | 2026-12-30 09:12 IST |
 | `the-unsinking-book-6` | 40 | 40 | 88,534 | 2026-12-28 01:08 IST |
 | `the-unsinking-book-7` | 40 | 40 | 96,652 | 2026-12-28 00:48 IST |
-| `the-unsinking-book-8` | 40 | 40 | 88,482 | 2026-12-30 07:49 IST |
+| `the-unsinking-book-8` | 40 | 40 | 88,457 | 2026-12-30 09:37 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Updated 2026-12-19. Read CANON_GUARD.md first, then ARC_TWO_DECISIONS.md. LIVE_STATE.md in the repo root is the live count.
