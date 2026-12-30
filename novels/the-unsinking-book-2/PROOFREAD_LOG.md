@@ -50,3 +50,8 @@ ch.02 DEEP READ 2026-12-30. FIXED: the hook is part of the oat scale (ch.1, 8), 
 ch.03 DEEP READ 2026-12-30. FIXED: cobbles line said the opposite of its point; the tin pan is outside on the truck, so it cannot be heard being hung inside.
 ch.04 DEEP READ 2026-12-30. FIXED: follows the ch.3 sound.
 ch.05 DEEP READ 2026-12-30. FIXED: broken sentence.
+ch.06 DEEP READ 2026-12-30. FIXED: doubled "hand went up"; Fitch "hadn't slept" while asleep; ranking list put Slate and Shale below Clay.
+ch.07 DEEP READ 2026-12-30. FIXED: Anselm's "longest speech" was not; "nothing under his boots" on a beam; "houses' men"; "sat the long room"; one dog simile cut.
+ch.08 DEEP READ 2026-12-30. No change. The returned oat scale agrees with the ch.3 fix.
+ch.09 DEEP READ 2026-12-30. FIXED: Emrys cannot stand on the oat scale; the weighings added to fifteen, now twelve (ch.10, 12); "had been filed" for a cut no file made.
+ch.10 DEEP READ 2026-12-30. FIXED: count on day eleven is a hundred (ch.8, 11); "Out in the yard" for benches in the long room. Open, left: in ch.4 the storekeeper says he hung the pan on the dais five times, but in ch.3 the pan is outside while the counting goes on.
