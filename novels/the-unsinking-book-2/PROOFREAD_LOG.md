@@ -55,3 +55,8 @@ ch.07 DEEP READ 2026-12-30. FIXED: Anselm's "longest speech" was not; "nothing u
 ch.08 DEEP READ 2026-12-30. No change. The returned oat scale agrees with the ch.3 fix.
 ch.09 DEEP READ 2026-12-30. FIXED: Emrys cannot stand on the oat scale; the weighings added to fifteen, now twelve (ch.10, 12); "had been filed" for a cut no file made.
 ch.10 DEEP READ 2026-12-30. FIXED: count on day eleven is a hundred (ch.8, 11); "Out in the yard" for benches in the long room. Open, left: in ch.4 the storekeeper says he hung the pan on the dais five times, but in ch.3 the pan is outside while the counting goes on.
+ch.11 DEEP READ 2026-12-30. No change.
+ch.12 DEEP READ 2026-12-30. FIXED: the pin went into the seat before the bent nail came out of it.
+ch.13 DEEP READ 2026-12-30. FIXED: all six crates were on the scale while Emrys still held one on his shoulder.
+ch.14 DEEP READ 2026-12-30. FIXED: Lucan's "a hand's breadth" now "two hand-spans", to match the ledge he has just made (and ch.15, 33, 39); the bun is accounted for after the fall. Open, left: Anselm sets a count of three hundred at dusk, while the dawn count on day twenty-four would be two hundred and thirty.
+ch.15 DEEP READ 2026-12-30. FIXED: "I hadn't seen him sit down" clashed with Anselm sitting on the step in ch.12; "the way it's before the first lesson".
