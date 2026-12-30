@@ -12,7 +12,7 @@ Linnea had set a bucket on its end for a desk and ruled her page the night befor
 
 "I say the same," said Anselm, which from Anselm was an oath.
 
-We began small, because Anselm has never begun anything large. A sack of sand went up off the paving like a bubble in a pipe, and I said "hands," and Linnea wrote it. A stool went up and I said "hands" again, and Fitch applauded and was told to stop. Then Anselm took a dipper to the barrel until, he said, it weighed a boy and a cat.
+We began small, because Anselm has never begun anything large. A sack of sand went up off the paving like a bubble in a pipe, and I said "hands," and Linnea wrote it. A stool went up and I said "hands" again, and Fitch applauded and was told to stop. Then Anselm took a dipper to the barrel until, he said, it weighed a boy less a cat.
 
 "Which of us is the cat?" said Fitch.
 
@@ -34,7 +34,7 @@ I stopped. The barrel dropped with a thump that threw a cupful of water over the
 
 "It lost you," said Anselm, looking at the barrel. He sounded neither pleased nor sorry. "That's all. Whatever is heavier than you, you can take off it your own weight and not a pennyweight more. The rest stays. Don't forget it. A boy who thinks he can buy a barrel with a coin he doesn't have will find out the price in the middle of a crowd."
 
-"Let me," said Fitch. He had jumped off his barrel with a look of holy purpose and got both arms round the full one. He lifted it by the hoops, grunting, and walked three steps with it, and put it down again. "Lighter," he said, and wiped his nose on his sleeve. "By about one Em."
+"Let me," said Fitch. He had jumped off his barrel with a look of holy purpose and got both arms round the full one. "Put your hand back," he said. I did, and said the words, and walked beside him while he lifted it by the hoops, grunting, carried it three steps, and put it down again. "Lighter," he said, and wiped his nose on his sleeve. "By about one Em."
 
 Linnea wrote ONE EM in the column marked TAKEN OFF, drew a box round it, and looked as if she regretted nothing.
 
