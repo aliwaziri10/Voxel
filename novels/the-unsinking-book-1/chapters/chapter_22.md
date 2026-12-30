@@ -152,7 +152,7 @@ He sat up on the boards in a heap of linen and straw, saw me, and gave a great s
 
 She came in carrying a tray, which she set on the bed, and under her arm the chained book. She looked as though she hadn't slept either, and for the first time since I had known her she had inked her sleeve to the elbow. She opened the book on the sill and read it aloud without looking at me.
 
-"Entry seven. The forty-third day of spring. The midday wind, a strong one. Subject floated a stool and a half and rose for the better part of a night before the weight returned, just before dawn. Cause: Lift, per Anselm, who won't say more. Witness." Her voice caught, steadied. "All of Highmarch."
+"New entry. The forty-third day of spring. The midday wind, a strong one. Subject floated a stool and a half and rose for the better part of a night before the weight returned, just before dawn. Cause: Lift, per Anselm, who won't say more. Witness." Her voice caught, steadied. "All of Highmarch."
 
 "You wrote that."
 
