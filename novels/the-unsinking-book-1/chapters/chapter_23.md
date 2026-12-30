@@ -8,11 +8,11 @@ He was a thin man with a barrow, set at the corner by the pump, with six small c
 
 "Walk," said Cindra.
 
-She went on my right with her sleeves rolled, and Anselm came behind with his broom, which he had no business carrying to a hearing. Linnea kept at my left elbow with the chained book against her ribs. I wore the thin linen shirt, because it was the only clean one, and under it the belt, with the new scratch on the stone in the fourth place from the buckle. The washers pressed through the lining. Every part of me felt heavy, and my arms still held the hollow ache of the night before, as though somebody had been through me with a spoon.
+She went on my right with her sleeves rolled, and Anselm came behind with his broom, which he had no business carrying to a hearing. Linnea kept at my left elbow with the chained book against her ribs. I wore the thin linen shirt, because it was the only clean one, and under it the belt, with the new scratch on the stone in the fourth place from the buckle. The washers pressed through the lining. Every part of me felt heavy, and my arms still held the hollow ache of the float, as though somebody had been through me with a spoon.
 
 Both sides of the lane were lined. Nobody shouted at first. They looked, and the looks went along beside us like dogs on a lead. Then a woman at the top said, "Luck to you, boy," in a voice that was meant to be private, and a man near her said "Fraud," not loudly, in the tone of a carter giving the price of onions. After that the lane began to hum, and it hummed all the way up the hill.
 
-The Speaker's hall stands where the town gives up being a town and becomes a staircase. It's tall and cold and built of the gray stone that never looks wet and never looks dry, with benches in steps like the gallery of the Proving Court and a dais at the far end under three high windows. On the dais stood a great carved chair. It was empty. A clerk in gray told us that the Speaker had given her leave and would read the record, and he said it as if that were a courtesy.
+The Speaker's hall stands where the town gives up being a town and becomes a staircase. It's tall and cold and built of the gray stone that never looks wet and never looks dry, with benches in steps like the gallery of the Proving Court and a dais at the far end under three high windows. On the dais stood a great carved chair. It was empty. A clerk in gray told us that the Speaker had excused herself and would read the record, and he said it as if that were a courtesy.
 
 I looked at the chair for longer than I meant to. It looked back, in the way an empty chair does.
 
