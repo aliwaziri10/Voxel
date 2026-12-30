@@ -90,7 +90,7 @@ I looked at the lane at the foot of our wall.
 
 The third rank were all there, in their ring, forty small gray figures kneeling on the cobbles with their palms against the stone. Every head was down. The Breath had taken them as it had taken everyone, and they were asleep where they knelt. The gray Warden sat against a lamp-post with his book on the ground beside him and his mouth open. And the wall in front of them had changed.
 
-It had gone soft. I could see it from where I hung. The great gray face of it sagged a little, the way bread dough sags when it's left, and under every child's palm the stone had taken the shape of the hand, like clay. There were forty small hollows in a row, each a thumb deep.
+It had gone soft. I could see it from where I hung. The great gray face of it sagged a little, the way bread dough sags when it's left, and under every child's palm the stone had taken the shape of the hand, like clay. There were eighty small hollows in a row, each a thumb deep.
 
 "Linnea," I said. "The wall is soft."
 

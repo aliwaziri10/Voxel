@@ -8,7 +8,7 @@ The carriage that came for us was so large that Dross counted it twice and was d
 
 Ferrow had come at noon on the sixth day and gone at ten past, and in that time he had drunk one cup of water, walked round the postern from both sides, listened to the Warden on the stool explain that it had been the bread, and said gravely that he was inclined to believe the bread. "It's the only explanation," he told us, pulling on his gloves, "for which nobody could be punished." Then, from the doorway, as if it had only that moment occurred to him, he had mentioned that Delver Valcourt wished the House to know he bore it no ill will, and that Master Thale and the House's recorder would be most welcome at his table on the ninth. He had mentioned it so kindly that there was no way to refuse. It was the Speaker's courtesy. The Speaker had said I wasn't to leave the House, and now the Speaker was inviting me out of it, and I didn't need Linnea to tell me what that meant. A man who wishes to look at a thing doesn't close the door on it. He opens it a hand's breadth and sits down.
 
-The whole House had come out to see us off, which is to say Cindra, Fitch, Sorrel, and a hundred and three people who had nothing better to do. Cindra pressed a covered basket into my hands. It was heavy, and it smelled of autumn.
+The whole House had come out to see us off, which is to say Cindra, Fitch, Sorrel, and everybody else who had nothing better to do. Cindra pressed a covered basket into my hands. It was heavy, and it smelled of autumn.
 
 "Apples," she said. "For the wall."
 
@@ -102,6 +102,6 @@ He pulled me on, past the door and round the corner to a small cold washroom wit
 
 "Anselm."
 
-"He has had it thirty years and never once used it." Lucan held my eyes. "Your aunt has refused four times. She won't refuse a key that he carries. The dark count at the lower gate falls tonight, at the third breath after midnight. You know what that means. Drummond told me what you can do with a count. It's the only night this door will open, Thale, and the next may be the one on which they come." He lifted the candle, and I saw the line of his jaw, and for the first time in my life I saw that he wasn't a proud person at all, only a frightened one who had decided to be brave. "Tonight," he said. "Or never."
+"He has had it thirty years and never once used it." Lucan held my eyes. "Your aunt has refused four times. She won't refuse a key that he carries. The dark count at the lower gate falls tonight, at the third breath after midnight. You know what that means. Drummond told me what you can do with a count. It's the only night this door will open, Thale, and the next may be the one on which they come." He lifted the candle, and I saw the line of his jaw, and I saw that he wasn't a proud person at all, only a frightened one who had decided to be brave. "Tonight," he said. "Or never."
 
 From the far end of the passage, a long way off, I heard Dross begin to count.

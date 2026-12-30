@@ -14,7 +14,7 @@ At the stile the young Warden dropped his chair pole. It rang on the wall. He lo
 
 Ferrow didn't run. He stood at the stile in his gray coat with one glove on the top stone, and I saw the grit dance under his fingers. He took the hand away. He put it behind his back. Then he took one step backward, only one, with the care of a man stepping off a ladder in the dark.
 
-That's a small thing to say about a man. But I had seen him walk into our House through a wall of angry children, and sit at our table, and eat our soup. I had never seen him give up one inch of ground.
+That's a small thing to say about a man. But I had seen him walk into our House through a wall that forty children were pushing, and sit at our table, and eat our soup. I had never seen him give up one inch of ground.
 
 The hum went out. It didn't fade. It went out like a lamp, and the silence left behind it was so large that my aunt said, quite clearly, "Is that the kettle?"
 

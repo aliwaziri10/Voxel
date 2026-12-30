@@ -120,7 +120,7 @@ She was silent so long that I thought the Warden had come back. I looked at Linn
 
 Fitch put both hands over his face.
 
-"There's more," she said. She had dropped her voice until it was no more than the memory of a voice. "They've told us that on the dawn of the sixteenth day, every shift pushes at once. The whole third rank. All of us together, forty hands on the stone, and the Warden says that it's the last push, and that after it we may go home."
+"There's more," she said. She had dropped her voice until it was no more than the memory of a voice. "They've told us that on the dawn of the sixteenth day, every shift pushes at once. The whole third rank. All forty of us together, with our hands on the stone, and the Warden says that it's the last push, and that after it we may go home."
 
 "After what?" I said.
 

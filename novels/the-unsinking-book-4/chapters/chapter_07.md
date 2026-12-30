@@ -62,7 +62,7 @@ I didn't like that. I didn't like how exact it was. I sat down beside her on the
 
 Anselm was in the yard when I came down. It was full dark by then, and the lamps in the kitchen windows laid long yellow oblongs across the cobbles, and he moved through them with his broom as he had done every night of my life. Whisk, whisk, whisk. He had swept that yard for thirty years, and I don't think a single leaf had ever fallen in it that he hadn't been waiting for.
 
-I had a second bowl. I held it out. He leaned the broom against his shoulder and took it in both of his big scarred hands and ate it standing, looking at the wall, and he didn't say one word. He hadn't said one since the ridge. I didn't ask him about the Crown, or the thread, or the width of his smallest finger. I didn't ask about his name on Lucan's tailor's bill. Some questions sit on the tongue like a stone, and I had learned that night what happens when you spit one out.
+I had a second bowl. I held it out. He leaned the broom against his shoulder and took it in both of his big scarred hands and ate it standing, looking at the wall, and he didn't say one word. He hadn't said one since the ridge. I didn't ask him about the Crown, or the thread, or the width of his smallest finger. I didn't ask about his name on Lucan's tailor's bill. Some questions sit on the tongue like a stone, and I wasn't ready to spit these out.
 
 When the bowl was empty he handed it back to me and nodded once toward the kitchen. It meant the salt was right. I had learned to read that nod over eleven years, and it was the nearest thing to a speech I got from him all day.
 

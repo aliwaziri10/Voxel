@@ -152,7 +152,7 @@ Then it let go.
 
 I've never heard a sound like it, and I don't hope to. It came up the Well wall. It was bigger than wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of gray line behind it.
 
-"Stand!" shouted Ferrow. It was the first time I ever heard him use his voice. "Stand, you dogs, *stand!*"
+"Stand!" shouted Ferrow. "Stand, you dogs, *stand!*"
 
 They stood. I don't think that anyone could have said how. Eight men, who had stood since midnight, who were gray and shaking and empty, put their palms to the floor and gave what they had, and the planks stopped. The floor held. It held like a ship's deck in a storm, with the whole room leaning toward the hole in the wall, and the chair of the Speaker went skidding across the boards, and Ferrow caught it, one-handed, by the arm.
 

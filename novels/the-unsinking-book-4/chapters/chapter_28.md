@@ -60,7 +60,7 @@ It was beginning to grow gray in the east. I hadn't noticed. A pale seam had ope
 
 "With the figure struck through," I said.
 
-"Aye. In red ink. And beside it, in the margin, in a very good hand, two words. *Depth not known.*" His jaw worked. "They didn't say that she was wrong. Do you understand? They never said it was wrong. A Surveyor can bear to be told that she's wrong. They said only that it wasn't known. And in the same week her commission at the Crown was ended, and the line she had made was sent for, and taken away in a closed cart."
+"Aye. In black ink. And beside it, in the margin, in a very good hand, two words. *Depth not known.*" His jaw worked. "They didn't say that she was wrong. Do you understand? They never said it was wrong. A Surveyor can bear to be told that she's wrong. They said only that it wasn't known. And in the same week her commission at the Crown was ended, and the line she had made was sent for, and taken away in a closed cart."
 
 "Where?" said Lucan, low.
 

@@ -10,7 +10,7 @@ Nobody answered. Fitch had picked up the poker. Lucan was holding the lid of the
 
 "Nobody is hurt," I said.
 
-"I'm to say that I asked." He bit the apple. He chewed it for a while, looking at the plate, at the dust that lay as flat now as flour on a table, and at the six of us standing in a ring round the old man with our faces white. I don't think he missed a single one of us. "I'm also to say that the Examiner will come up at first light. He heard it begin. He was awake." He chewed again. "He's always awake."
+"I'm to say that I asked." He bit the apple. He chewed it for a while, looking at the plate, at the dust that lay as flat now as flour on a table, and at the rest of us standing in a ring round the old man with our faces white. I don't think he missed a single one of us. "I'm also to say that the Examiner will come up at first light. He heard it begin. He was awake." He chewed again. "He's always awake."
 
 "Thank you, Warden," said Linnea.
 

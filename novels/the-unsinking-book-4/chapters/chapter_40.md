@@ -138,7 +138,7 @@ The ring moved.
 
 It didn't open. It only lifted, a little, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, gray with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
 
-I held it. I didn't have to ask whose it was. I had been reading her cord for fifty days. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It is I.*
+I held it. I didn't have to ask whose it was. I had been reading her cord for a month. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It is I.*
 
 Past it there were more. I ran my thumb along them in the dark, and there were a great many, small and tight and close together, in a pattern that I had never felt. They weren't fathoms. They weren't a measure of anything. They were a page, and it was written in her hand, and I couldn't read a word of it.
 
