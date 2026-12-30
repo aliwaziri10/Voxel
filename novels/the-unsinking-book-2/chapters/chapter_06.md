@@ -72,7 +72,7 @@ The next lesson was Bands, and I took down every word, because it gave my hands 
 
 Linnea's hand went up.
 
-She had sat by the window with her pole against the wall and her ledger open flat, and she had been writing the whole morning without lifting her eyes. Her hand went up as straight as a plumb line. Lowell saw it. He had seen it, I think, before it moved.
+She had sat by the window with her pole against the wall and her ledger open flat, and she had been writing the whole morning without lifting her eyes. The hand was as straight as a plumb line. Lowell saw it. He had seen it, I think, before it moved.
 
 "Not now, Miss Drummond."
 
@@ -92,7 +92,7 @@ She lowered her hand and wrote in the ledger. I could read it from where I sat, 
 
 "Fitch teaches me everything. He's under the desk."
 
-He wasn't under the desk. He was at the back with his chin on his fists and his eyes shut, and his primer had lost a corner. A white fleck of paper sat on his lower lip. He hadn't slept since the first lamp, and he had been told not to eat the primer, and he had done his best.
+He wasn't under the desk. He was at the back with his chin on his fists and his eyes shut, and his primer had lost a corner. A white fleck of paper sat on his lower lip. He had been up since the first lamp, and he had been told not to eat the primer, and he had done his best.
 
 Lowell taught us Terraces until the sun crossed the third window. He taught them dry, the way a man reads out a will, and the room wrote. Once, to catch it napping, he said, "Master Pennywhistle. The second Gift." Fitch came up out of sleep like a whale, with the white fleck of primer still on his lip, and stood. "Clay shapes soft ground and metal by touch, headmaster," he said. "And forgives."
 
@@ -114,7 +114,7 @@ The list was already on the wall by the time I reached it, pasted up by a tired 
 
 Linnea read it first, because she read everything first. She leaned on her pole with her pencil over her ear and ran her finger down the names, Terrace by Terrace, as a person runs a finger down a bill.
 
-"Clay," she said. "Valcourt, L., at the head. A rank at the head is a Terrace, if he holds it." The finger went on down. Past Slate, past Shale, past the long column of Loam, to a line by itself at the very bottom, with a gap above it as wide as a hand. "And there you are."
+"Clay," she said. "Valcourt, L., at the head. A rank at the head is a Terrace, if he holds it." The finger went on down. Past the other Clay names, past the long column of Loam, to a line by itself at the very bottom, with a gap above it as wide as a hand. "And there you are."
 
 THALE, E. AUDITOR. CHALLENGED BY VALCOURT, L.
 
