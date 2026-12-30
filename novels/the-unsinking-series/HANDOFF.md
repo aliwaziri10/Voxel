@@ -1,14 +1,22 @@
 # The Unsinking: session handoff (updated 2026-12-30)
 
-## Latest: 2026-12-30 10:30 IST. Deep read at Book 2 ch.11
+## Latest: 2026-12-30. Deep read at Book 2 ch.16
 
-**Next step:** claim Book 2 ch.11 to 15 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
+**Next step:** claim Book 2 ch.16 to 20 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
+
+**Confirmed (checked live):**
+- Book 2 ch.11 to 15 read in full once. Fixes in ch.12, 13, 14, 15 pushed (no difference from the checked copies); ch.11 unchanged. Stamps in the Book 2 PROOFREAD_LOG.md.
+- Ch.14: Lucan now says "two hand-spans". An earlier read had left "a hand's breadth" as his general rule; changed to match ch.14, 15, 33 and 39.
+
+**Open (read, not changed):**
+- B2 ch.14: Anselm sets a count of three hundred at dusk; the dawn count on day twenty-four would be two hundred and thirty.
+- B2 ch.4: the storekeeper says he hung the pan on the dais five times, but in ch.3 the pan is outside on the truck while the counting goes on inside.
+
+## Earlier: 2026-12-30 10:30 IST. Deep read at Book 2 ch.11
 
 **Confirmed (checked live):**
 - Book 2 ch.6 to 10 read in full once. Fixes in ch.6, 7, 9, 10 pushed (blob hashes match the checked copies); ch.8 unchanged. Stamps in the Book 2 PROOFREAD_LOG.md.
 - Ch.8 oat scale return agrees with the ch.3 fix.
-
-**Open (read, not changed):** in B2 ch.4 the storekeeper says he hung the pan on the dais five times, but in ch.3 the pan is outside on the truck while the counting goes on inside.
 
 ## Earlier: 2026-12-30 10:00 IST. Deep read at Book 2 ch.6
 
