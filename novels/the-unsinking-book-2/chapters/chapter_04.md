@@ -2,7 +2,7 @@
 
 "I didn't hear anything," said Fitch, in the voice of a man who had heard everything. "It was only a counting. People count. Cindra counts."
 
-"Cindra counts coins," said Linnea. "That was a pan on a hook."
+"Cindra counts coins," said Linnea. "That was a scale."
 
 "Then perhaps a very careful person is counting buns."
 
