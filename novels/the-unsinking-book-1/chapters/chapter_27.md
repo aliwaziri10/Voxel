@@ -32,7 +32,7 @@ I didn't ask who had told him about the chits. The answer was the thing I was mo
 
 "Then there's nothing more to say." He closed the tally book. "Auditors forget a great deal, Mr. Thale. It's half their charm."
 
-I should have gone up the stair. I stood with my hand on the half-door and thought about the page that had been torn out of Linnea's notebook, the one this man had read and a hand I couldn't name had taken. If I said no, he would find a boy with a rope and a night, or a cart with a tag, and the load would go down anyway. I'd know only that it had happened, and I'd know it afterward. If I said yes, I'd know it before.
+I should have gone up the stair. I stood with my hand on the half-door and thought about the page from Linnea's notebook, the one this man had read and Lucan had since torn out. If I said no, he would find a boy with a rope and a night, or a cart with a tag, and the load would go down anyway. I'd know only that it had happened, and I'd know it afterward. If I said yes, I'd know it before.
 
 I decided much too quickly. I didn't weigh it, which is a habit of mine.
 
