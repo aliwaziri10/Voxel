@@ -1,5 +1,9 @@
 # The Unsinking: session handoff (updated 2026-12-30)
 
+## Latest: 2026-12-30 09:54 IST. Book 1 deep read finished (ch.1 to 40)
+All 40 chapters read in full in this round; fixes pushed directly to main (stamps in the Book 1 PROOFREAD_LOG.md). Zia's order: sessions commit fixes themselves; do not hand him files to upload. Push needs the repo added to the session with push access.
+Next: Book 2 ch.1.
+
 ## START HERE (2026-12-30 session). Where this and older notes below disagree, this wins.
 Zia's order: fix EVERY flaw in all eight books (canon, beat maps, continuity, tempo, pitch, lexicon) and say honestly whether each is manuscript ready. NONE is certified ready yet.
 
