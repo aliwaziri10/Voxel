@@ -94,7 +94,7 @@ That was the Standing, under Brindle's hands. He was holding the landing up. Eve
 
 And Linnea was over the edge.
 
-She hung from the broken lip with her left hand sunk wrist-deep in the iron, which had run soft under her fingers like warm dough and closed about her wrist in a cuff. Her right arm was out to the side. Her pole was gone. Below her there was nothing at all, only the gray, and a long way down the white square of a cloud that had no business being under us. Her brace rang on the face of the landing with every breath she took, and her left knee was bent at an angle that I didn't look at.
+She hung from the broken lip with her left hand sunk wrist-deep in the iron, which had run soft under her fingers like warm dough and closed about her wrist in a cuff. Her right arm was out to the side. Her pole was gone. Below her there was only the gray, and a long flight down the broken rail stumps of the fifth landing, and a long way under those the white square of a cloud that had no business being under us. Her brace rang on the face of the landing with every breath she took, and her left knee was bent at an angle that I didn't look at.
 
 She looked up. Her face was the color of paper, and she looked quite ordinary and quite young.
 
