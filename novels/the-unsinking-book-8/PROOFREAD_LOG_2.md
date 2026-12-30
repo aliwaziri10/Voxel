@@ -23,3 +23,11 @@
 - ch.36 to 39 end with a hidden comment "Written by Ali". Strip HTML comments when building the manuscript.
 - OPEN: Emrys wears a river-stone belt in Book 8 (ch.5, removed ch.35), but B7 ch.1 says it is gone and ARC_TWO_SPINE says never replace it.
 - NEXT: ch.40. Still owed: chair, leeks, Hesper's road, founders' pay, Linnea's last line, the mother's knock on the table and wipe.
+
+## 2026-12-30 IST, ch.40 written and ch.1 to 3, 28 to 30 proofread (Ali: Claude, chat with Zia)
+- ch.40 Level: written by Ali; SCANNED; word floor 2,300 met; checked against beat ch.40 and the set-ups for the chair, leeks, tin cup, Hesper's road and "We had come to". Not an independent read. Ends with the hidden "Written by Ali" comment.
+- ch.1, 2, 3, 28, 29, 30: READ in full, SCANNED. Old claim notes on them were never closed and no stamp existed; treated as lapsed. Proofreader did not draft them in this chat. No facts re-checked against Books 1 to 7.
+- ch.30 FIXED: garbled line "Ask him once today or once."
+- ch.1, 2, 3, 29, 28: no text changes.
+- OPEN: ch.28 (about 1,480 words), ch.29 (about 1,450) and ch.30 (about 1,400) are under the 2,000 floor. They need real sub-beats added, not padding.
+- Book 8: all 40 chapters are on main.

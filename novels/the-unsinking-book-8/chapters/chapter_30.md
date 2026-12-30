@@ -58,7 +58,7 @@ There was a consultation. It was a long one, and the round banged twice while it
 
 "*Please, they say the post won't stand it loaded how it was. They say three. Three thin ones or two big. Please, and only once, because it's chafing and they can't get at it.*"
 
-"Once," said Cindra. "Ask him once today or once."
+"Once," said Cindra. "Ask him, is that once today, or once."
 
 I did not ask. I had heard him perfectly well, and so had she.
 

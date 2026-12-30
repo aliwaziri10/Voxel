@@ -43,3 +43,6 @@
 ## After ch.39 (2026-12-30, Ali). NEXT is ch.40.
 - Sky is out; birds have crossed; every Band is slack; all Gifts over; Sorrel hears nothing, first rain on her nose.
 - Emrys: no Lift. Fitch: right arm strapped, holds Band and clay egg. Linnea, Hesper, Harrowgate still below; Maud holds the cuff; Cindra at the hall passage.
+
+## After ch.40 (2026-12-30, Ali). Book 8 is complete: 40 of 40.
+- OPEN: ch.28 to 30 under the word floor; river-stone belt clash (see PROOFREAD_LOG_2.md).
