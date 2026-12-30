@@ -1,8 +1,16 @@
 # The Unsinking: session handoff (updated 2026-12-30)
 
-## Latest: 2026-12-30 10:00 IST. Deep read at Book 2 ch.6
+## Latest: 2026-12-30 10:30 IST. Deep read at Book 2 ch.11
 
-**Next step:** claim Book 2 ch.6 to 10 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
+**Next step:** claim Book 2 ch.11 to 15 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
+
+**Confirmed (checked live):**
+- Book 2 ch.6 to 10 read in full once. Fixes in ch.6, 7, 9, 10 pushed (blob hashes match the checked copies); ch.8 unchanged. Stamps in the Book 2 PROOFREAD_LOG.md.
+- Ch.8 oat scale return agrees with the ch.3 fix.
+
+**Open (read, not changed):** in B2 ch.4 the storekeeper says he hung the pan on the dais five times, but in ch.3 the pan is outside on the truck while the counting goes on inside.
+
+## Earlier: 2026-12-30 10:00 IST. Deep read at Book 2 ch.6
 
 **Confirmed (checked live):**
 - Book 1 ch.14 to 40 read once in full this session; ch.13 and earlier stamped by earlier sessions (ch.1 to 12 not reread here). Fixes pushed.
@@ -10,8 +18,6 @@
 - Book 1 and Book 2 ch.1 to 5 reads were ONE careful pass each, not ten.
 
 **Checked only by word search (not a reread):** some changed Book 1 details against Books 2 to 8; no clash seen.
-
-**Watch:** ch.8 of Book 2 returns the oat scale (hook, arm, tin pan with scratched rim). Check it agrees with the ch.3 fix (the pan is outside on the truck; Emrys hears the hook and arm swinging).
 
 **Zia's order:** sessions commit fixes themselves; never hand him files to upload. Push needs the repo added with push access.
 
