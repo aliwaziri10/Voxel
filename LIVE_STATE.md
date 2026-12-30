@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `ca405b3e` (2026-12-30 09:26 IST).
+Built from commit `454f907b` (2026-12-30 09:30 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 07:49 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:25 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:27 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `454f907b` 2026-12-30 09:30 IST: Unsinking: claim Book 1 ch.1-5 deep read
 - `ca405b3e` 2026-12-30 09:26 IST: Add files via upload
 - `e78280e4` 2026-12-30 09:25 IST: Add files via upload
 - `7f54a678` 2026-12-30 09:20 IST: Unsinking handoff: 2026-12-30 fixes done, open items, next steps
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `0702d470` 2026-12-30 08:58 IST: Add files via upload
 - `1233c819` 2026-12-30 07:49 IST: Book 8: claim full fix pass (Ali)
 - `49fe52fb` 2026-12-30 07:49 IST: Book 8: ch.40 Level (Ali), proofread ch.1-3 and 28-30
-- `ebaaa222` 2026-12-30 07:45 IST: Book 8: ch.36-39 written by Ali, ch.32-35 proofread
