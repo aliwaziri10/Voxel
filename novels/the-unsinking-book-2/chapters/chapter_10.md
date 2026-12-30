@@ -114,7 +114,7 @@ The worst of it was that I couldn't tell him he was wrong. I tried. I stood ther
 
 He didn't answer straight away. He broke a corner off the heel of bread on the plate, looked at it, and put it back. "How long can you stand at the edge now?"
 
-"Ninety on the tenth. More since."
+"Ninety on the tenth. A hundred this morning."
 
 "Good. You'll need all of it." Then he came to my question. "Put it right," said Lowell. "Quietly. Or not at all."
 
@@ -134,7 +134,7 @@ He didn't answer straight away. He broke a corner off the heel of bread on the p
 
 "I've given you no instruction," said Lowell. "I wish that to be entirely clear. You came to sign the Book, and Master Thale signed it, and you showed me a pin, which I admired." He wrapped it in the leaf himself, three turns, with his unsteady hand, and held it out. I took it by the thick end.
 
-The sun had got round to the desk. Out in the yard I could hear the benches being dragged in the long room, and soon he would have to go down and teach thirty people the law of the Gifts, with a chair at the back of the room that he hadn't asked for. He didn't get up. He sat looking at the folded paper in my hand.
+The sun had got round to the desk. I could hear the benches being dragged in the long room, and soon he would have to go down and teach thirty people the law of the Gifts, with a chair at the back of the room that he hadn't asked for. He didn't get up. He sat looking at the folded paper in my hand.
 
 "A Clay hand could put it right in a minute," said Lowell, and looked at the door.
 
