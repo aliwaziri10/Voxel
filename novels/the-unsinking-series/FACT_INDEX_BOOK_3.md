@@ -104,7 +104,7 @@
   - canon and ledger: 3/CANON_LOCK.md:36, 3/CANON_LOCK.md:58, 3/CANON_LOCK.md:63, 3/LEDGER.md:25, 3/LEDGER.md:27
 - **One** (9): 1:49, 2:13, 4:51, 10:47, 10:175, 11:5, 38:3, 38:67, 38:91
   - canon and ledger: 3/CANON_LOCK.md:27, 3/CANON_LOCK.md:30, 3/CANON_LOCK.md:31, 3/CANON_LOCK.md:32, 3/CANON_LOCK.md:33, 3/CANON_LOCK.md:40, 3/CANON_LOCK.md:52, 3/CANON_LOCK.md:54, 3/LEDGER.md:5, 3/LEDGER.md:13, 3/LEDGER.md:14, 3/LEDGER.md:15, series/CANON_LOCK.md:29
-- **Pennywhistle** (4): 11:143, 11:161, 28:25, 37:7
+- **Pennywhistle** (5): 1:127, 11:143, 11:161, 28:25, 37:7
   - canon and ledger: 3/CANON_LOCK.md:19, series/CANON_LOCK.md:84
 - **Perrin** (4): 6:89, 25:117, 39:11, 39:173
   - canon and ledger: 3/CANON_LOCK.md:25, 3/CANON_LOCK.md:81
