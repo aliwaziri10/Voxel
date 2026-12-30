@@ -87,3 +87,4 @@ ch.11 READ. No change.
 ch.12 READ. No change.
 ch.13 READ. FIXED: "a hundred candidates" clashed with twelve in ch.2.
 ch.14 READ. FIXED: bootprints bigger than huge Fitch's; 'back onto' a ridge he had not been on; 'to the thigh' clashed with 'up to his belt'.
+ch.15 READ. FIXED: two unclear 'he'/'it' references.

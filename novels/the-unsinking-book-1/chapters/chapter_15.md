@@ -12,7 +12,7 @@ He said it aloud, wrote it down, eyed the pile again and crossed it out. The pil
 
 "He was falling, sir, and they were catching him. It's what they are for." Fitch laid a large hand on the top sack, as you would pat a horse. "They've done enough for the House."
 
-He looked at Fitch for a long time. Then he began to count again.
+The storekeeper looked at Fitch for a long time. Then he began to count again.
 
 It was the thirty-second day of spring, and the stores had sent Fitch three notices about those sacks. He had kept the first two under his pillow, out of respect. Linnea read the third over his shoulder and went quiet, the way she does when a sum comes out in her favor, and that was the whole of her plan for getting us through the door. A person who returns borrowed stock must stand and watch while the return is signed in the tally book, and the signing would be slow, because Fitch was in charge of it. She had told him on the walk over to be slow and to explain everything. It was the first order he had ever been given that he couldn't get wrong.
 
@@ -58,7 +58,7 @@ I stood up with my fingers shut. "House stock is looked at with the eyes," he sa
 
 "I was only looking. I never saw a Band before it was a Band."
 
-That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed gray in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
+That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed gray in the creases of my palm. He brushed it away. The thumb was as smooth and hard as candle wax.
 
 "Floor sweepings," he said. "Flawed pieces. Cracked through, condemned, crated and sent back down to the depth they came from. The House doesn't pay me to admire them."
 
