@@ -80,7 +80,7 @@ I got down on my belly.
 
 I did it without thinking about it, the way you drop to a rope. I spread myself wide, like a cat on a curtain, and I slid down the slope on my chest, and the glossy skin hummed under me like a drumhead and didn't break, because a wide boy is a light boy, and I had made myself as wide as I could. I stopped at the bottom with my boots on the fourth patch and my face in the yard. Fitch let out a roar. I heard Linnea say "Quiet!" and then, a moment later, "Well done," in a small voice.
 
-I was past half. The sixth patch was a surprise, because it was broader than the others and had two bootprints in it, deep and neat, side by side, as if a boy had stood there a long time deciding what to do next. They were bigger than Fitch's and cleaner than mine. I understood whose they were, and I stood in them, and it was an odd feeling to stand in Lucan's boots without his leave.
+I was past half. The sixth patch was a surprise, because it was broader than the others and had two bootprints in it, deep and neat, side by side, as if a boy had stood there a long time deciding what to do next. They were narrower than Fitch's and cleaner than mine. I understood whose they were, and I stood in them, and it was an odd feeling to stand in Lucan's boots without his leave.
 
 The last gap was the worst. The final ridge rose in front of the fence like a wave, and the only rough ground on it sat at the very top, and between me and that crest lay a long glossy face that curved away under the shine like the side of a bowl. I couldn't crawl it. I couldn't jump it. And behind me the glass had gone thin.
 
@@ -106,9 +106,9 @@ He had gone white about the mouth, and it made his eyes look very dark. He cross
 
 "You should have looked," I said, and regretted it, because it was clever, and I had been trying not to be.
 
-He did what I should have seen coming. Without a word he vaulted the rail back onto the last ridge, as if to show me the proper way down, with his back straight and his thumbs in his belt. The slope below him was his friends' work. He had never walked it. He stepped off the crest onto the glossy face.
+He did what I should have seen coming. Without a word he vaulted the rail onto the last ridge, as if to show me the proper way down, with his back straight and his thumbs in his belt. The slope below him was his friends' work. He had never walked it. He stepped off the crest onto the glossy face.
 
-The skin parted like a curtain. He went in to the thigh, with a sound like a large boot coming off a very wet bank, and then he stopped, because the hollow beneath was only soft clay, and he stood in it up to his belt, with one arm out and the other thumb still hooked in his belt, in front of the whole yard.
+The skin parted like a curtain. He went in to the thigh, with a sound like a large boot coming off a very wet bank, and then he stopped, because the hollow beneath was only soft clay, and he stood in it, with one arm out and the other thumb still hooked in his belt, in front of the whole yard.
 
 For about the length of a breath nobody laughed.
 
