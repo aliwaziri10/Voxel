@@ -145,5 +145,3 @@ I was trying to put them in order, and to find one that would not sound like my 
 She stood perfectly still, with her mouth a little open. She had been rained upon, I suppose, many hundreds of times, and not once in her life had it happened to her without notice. Her eyes crossed. She put up her hand, very slowly, and touched the place.
 
 "What was that?" said Sorrel.
-
-<!-- Written by Ali -->

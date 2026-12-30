@@ -185,5 +185,3 @@ Linnea bent over the book. She wrote for a little, clumsily, with her tongue at 
 "There was no pudding."
 
 "There will be," said Fitch's mother, and got up to fetch it, and Sorrel told her to take the lid with her, because she was not certain, but she thought that it might rain.
-
-<!-- Written by Ali -->

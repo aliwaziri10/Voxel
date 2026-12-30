@@ -203,5 +203,3 @@ Sorrel had got up on the wall. She was looking over it, into the shallow bowl am
 The pillars hummed.
 
 "Em," said Sorrel, and did not look round. "It's breathing."
-
-<!-- Written by Ali -->

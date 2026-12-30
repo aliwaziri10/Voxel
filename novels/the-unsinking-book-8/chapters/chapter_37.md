@@ -155,5 +155,3 @@ I stayed on my knees. I did not like to do anything whatever. I had spent so lon
 She was a long while in answering, and when she did she spoke quietly, as though it might be offended.
 
 "It's looking where you go."
-
-<!-- Written by Ali -->

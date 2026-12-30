@@ -42,7 +42,7 @@ I was moving before she finished.
 
 "Then we'd better not stand here admiring it."
 
-Nobody had offered to carry the hopping man, either. A Gift will take the weight off a barrel, a bale or a bear, but never off a person. It's the first rule you learn about them, and the last one a man with a sprained ankle wants to hear.
+Nobody had offered to carry the hopping man, either. A Gift will take the weight off a barrel, a bale or a crate of anvils, but never off a person. It's the first rule you learn about them, and the last one a man with a sprained ankle wants to hear.
 
 Here is the thing about hauling without a Gift. A Loam Delver can just lift. The weight goes into them and sits there quietly, like a well-behaved dog. The rest of us have to argue with it. I had been arguing with weight since I was old enough to hold a rope, and I had learned its opinions. It doesn't like to be pulled with the arms. It'll let you take it on the legs, if you get underneath it first. It'll roll before it'll lift, and it'll swing before it'll roll, and if you can get it swinging the right way at the right moment, it'll do half your work out of sheer enthusiasm.
 

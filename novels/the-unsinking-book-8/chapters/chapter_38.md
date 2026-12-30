@@ -133,5 +133,3 @@ Sorrel had not got up. She lay on her back with her arm still stretched out and 
 For the first time that I could remember, she did not put up her finger. It lay on the stone by her cheek with the others. She had held it up to me on stairs and roofs and in the dark under the lid, to make me wait while she found out what was coming, and I waited for it now from habit.
 
 "Get off the middle," said Sorrel. "Now, Em. Run. It's right under you and it's found the door."
-
-<!-- Written by Ali -->
