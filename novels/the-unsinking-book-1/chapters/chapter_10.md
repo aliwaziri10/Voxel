@@ -34,7 +34,7 @@ Idris Lowell sat on a stool by the window with his hands on his knees. He didn't
 
 Ferrow sat behind the desk, sharpening a penknife.
 
-He was a long, neat man in a gray coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him at the gate on the third day of spring and across the yard on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, pale and glassy, sat on his wrist. As I watched, he drew the blade along a small gray stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
+He was a long, neat man in a gray coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him in the headmaster's room on the third day of spring and at the gate on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, pale and glassy, sat on his wrist. As I watched, he drew the blade along a small gray stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
 
 "Sit, Master Thale."
 
@@ -70,7 +70,7 @@ The room got smaller.
 
 I looked at that for a long moment. The hut had been empty. The watchman had never looked at me. Somebody had told him all the same, or told Ferrow, and I put that away to count later, with the lamps, the posts and a thousand other things I couldn't afford to think about in a chair.
 
-"The rule stands on the ninth page of the House Book," said Ferrow, "which Master Lowell keeps, and which Master Lowell, I notice, isn't reading at present." By the window the headmaster's knees seemed to grow more interesting. "No auditor shall be abroad on the lip road after lamp-lighting, beyond the lamps. One broken rule ends an audit, and the retake with it. Your headmaster said so himself, in front of me, on the third day of spring. I have it here in my own hand."
+"The rule stands on the ninth page of the House Book," said Ferrow, "which Master Lowell keeps, and which Master Lowell, I notice, isn't reading at present." By the window the headmaster's knees seemed to grow more interesting. "No auditor shall be abroad on the lip road after lamp-lighting, beyond the lamps. One broken rule ends an audit, and the retake with it. Your headmaster said so himself, on the third day of spring. I have it here in my own hand."
 
 "I fetched a wheel pin for my aunt," I said. "She was holding a loaded cart over the edge. That's the whole of what I will say about the third lamp."
 
