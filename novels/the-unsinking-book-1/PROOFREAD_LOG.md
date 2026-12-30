@@ -96,3 +96,4 @@ ch.20 READ. No change.
 ch.21 READ. No change. 
 ch.22 READ. FIXED: 'Entry seven' did not allow for the leaks since entries five and six in ch.8.
 ch.23 READ. FIXED: the float was two nights before; 'given her leave' was unclear.
+ch.24 READ. No change. 
