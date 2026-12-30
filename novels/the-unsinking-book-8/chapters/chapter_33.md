@@ -70,17 +70,17 @@ We made a bad start. The boy called *now* when the cooper's brother was only loo
 
 Sorrel's finger stayed up. The round shrieked and twisted. We waited with our cheeks in the grit while the finger stood there, small and very dirty, and then it fell.
 
-"'My father,'" read Linnea, "'kept bees behind the house, and would not let me wear gloves.'"
+"'*She told us twice,*'" read Linnea, "'*that we were wasting lamp oil.*'"
 
-She read on to the foot of the leaf. It was about nothing but bees. It told how he made her stand quite still among them, and how one had walked the whole length of her thumb, and how she had looked up to see whether he was looking, and he was. The Speaker left off gathering her hair. She held a gray lock of it in her hand and did not remember what it was for.
+She read on to the foot of the leaf. It had been read once before, and there was nothing in it but an old woman being sensible: that we were not to stand about, that her left shoe had come round, that she would like it set straight, as she was going to be looking at it. The Speaker left off gathering her hair. She held a gray lock of it in her hand and did not remember what it was for. Then she looked down at her shoe.
 
 "Did I say that?" she asked.
 
-"You did. On the chains."
+"You did. All of it."
 
-"I was not stung."
+"It has come round again."
 
-"No, ma'am. You told me you weren't."
+"Yes, ma'am. Hold still and hear the rest."
 
 The lid went up. It went up so gently that I should not have known it, but for the light. There is very little light down there, and what there is comes from below, and the dim line along the east edge grew from the breadth of a finger to the breadth of two. Then the cooper's brother got his weight down, far above, and the thing shoved, and could get no farther than where it was.
 
@@ -110,15 +110,15 @@ She rolled over twice. It brought her to the rim. Without sitting up, and withou
 
 The crust opened. It parted in one straight line the whole length of the stuck place, as clean as a cut loaf, and the west side of the lid sprang up free and settled, and lay level for the first time that day.
 
-"Flat, Hesper," said Linnea. "I can't read it curled. 'The first paper that I signed by myself was about a drain.'"
+"Flat, Hesper," said Linnea. "I can't read it curled. '*She said, I am very frightened, my dear.*'"
 
-I saw it. The carter saw it, and Sorrel. Linnea saw nothing but the drain. She went on through the drain to the foot of the leaf, and through eight leaves after it, each in its turn, waiting on the finger, and her voice grew hoarse and then very small. She read the Speaker her first winter in the office. She read her the name of a clerk who had brought her hot bricks for her feet. She read the dinner, the one that the old lady had gone down to after signing, and what there was to eat at it, and at that the Speaker put both hands over her face.
+I saw it. The carter saw it, and Sorrel. Linnea saw nothing but the leaf. She went on to the foot of it, and through eight leaves after it, each in its turn, waiting on the finger, and her voice grew hoarse and then very small. She read the Speaker her own words about the quarter of an hour, and the excellent reason that she would find if she were given it. She read the page with the line under it, about the paper, and the signing, and the dinner, and at that the Speaker put both hands over her face.
 
-"There was a custard," said the Speaker through her fingers.
+"I was hungry," said the Speaker through her fingers.
 
-"There was, ma'am."
+"You were, ma'am."
 
-"I had two helpings."
+"I was pleased to be done in good time."
 
 The lid rose a full span. It rose so far that the cooper's people, or whoever was in the chair by then, must have felt it drag at them like a boat at its rope. Sorrel shouted for the change and the change came, and it held.
 

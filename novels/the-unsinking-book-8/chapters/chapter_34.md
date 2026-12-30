@@ -86,19 +86,23 @@ She opened her mouth to tell me, and it was gone. I watched it go. Her eyes, whi
 
 So the chair would be empty above and only she would be left below, and if she sat on she would be a single old woman holding the whole of it until she died, and we had sent away the people who could relieve her. I had done that. I had done it in a very firm voice.
 
-"Ma'am," said Linnea. She was lying with her chin on the edge of a flag. "Do you remember the bees?"
+"Ma'am," said Linnea. She was lying with her chin on the edge of a flag. "Do you remember what you told me? You said that if you were given a quarter of an hour you would find an excellent reason to do otherwise."
 
-"Bees?"
+"Did I?"
 
-"You stood among them. One walked the whole length of your thumb."
+"You said you were good at it."
 
-The old lady looked at her thumb.
+The old lady thought about this. "I am," she said, with a little pride.
 
-"You didn't move," said Linnea, "because he was looking. And then he said that you could."
+"You've had your quarter of an hour, ma'am. You've had far longer."
 
-I do not know that any such thing was on the leaf. I have been through it since and it is not there, and Linnea, who has never in my hearing set down a word that was not spoken, says that it was not a thing that she set down. She says that she said it because he must have. A person does not hold a child among bees for ever.
+"And have I found one?"
 
-Lady Harrowgate looked a long while at her thumb. Then she put that hand flat on the stone beside her, and the other hand, and pushed.
+Linnea could have told her anything at all. There was the lame knee, and the cold, and the drop, and a whole town at the top that might have to sit again if she were wrong. Any of them would have done.
+
+"You've found several," said Linnea. "You're still very frightened. You told me that too."
+
+Lady Harrowgate looked a long while at her left shoe. Then she put one hand flat on the stone beside her, and the other hand, and pushed.
 
 She was a heavy slow old woman who had not stood for a very long time. She got her weight forward. She stuck. Hesper made a noise and started toward her, and Sorrel had her by the skirt before she had gone a step. The Speaker rocked, and said *oof*, as my aunt does, and got one foot under her, and hung there bent like a washerwoman with both hands still upon the lid. Then she took them off.
 
