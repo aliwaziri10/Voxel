@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `5c7ce915` (2026-12-30 07:43 IST).
+Built from commit `ebaaa222` (2026-12-30 07:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,13 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-8` | 35 | 35 | 2026-12-30 07:39 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-book-8` | 39 | 39 | 2026-12-30 07:45 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 07:39 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ebaaa222` 2026-12-30 07:45 IST: Book 8: ch.36-39 written by Ali, ch.32-35 proofread
 - `5c7ce915` 2026-12-30 07:43 IST: Book 8: claim ch.32-39 (Ali)
 - `9f2269ce` 2026-12-30 07:41 IST: Book 8: ch.30 recorded as Adrian on Zia's word
 - `7ed05aaa` 2026-12-30 07:39 IST: Book 8: ch.32-35 written by Adrian
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `1f37a5b3` 2026-12-29 08:50 IST: Book 8: claim ch.36-38 drafts
 - `1a1cd604` 2026-12-29 06:31 IST: Book 8: claim ch.32-33 for this chat
 - `252d1eef` 2026-12-28 19:19 IST: Book 8: note ch.31 done in claim file
-- `9ee52f72` 2026-12-28 19:19 IST: Book 8: ledger after ch.31
