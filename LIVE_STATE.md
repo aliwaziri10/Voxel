@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `9c614997` (2026-12-30 09:59 IST).
+Built from commit `b1851689` (2026-12-30 09:59 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:53 IST | 2026-12-17 12:44 IST | frozen, final |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 09:03 IST | 2026-12-18 16:50 IST | frozen, final |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 09:59 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 09:05 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `b1851689` 2026-12-30 09:59 IST: Unsinking B2 ch.01: deep read, fixed
 - `9c614997` 2026-12-30 09:59 IST: Unsinking: claim Book 2 ch.1-5 deep read
 - `4283c253` 2026-12-30 09:54 IST: Unsinking: Book 1 deep read complete; handoff updated
 - `6c49893b` 2026-12-30 09:54 IST: Unsinking B1 ch.40: deep read, no change
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `e3d6c9be` 2026-12-30 09:53 IST: Unsinking B1 ch.32: deep read, fixed
 - `0bdb5615` 2026-12-30 09:53 IST: Unsinking B1 ch.31: deep read, fixed
 - `ede2460d` 2026-12-30 09:53 IST: Unsinking B1 ch.30: deep read, no change
-- `183cd870` 2026-12-30 09:53 IST: Unsinking B1 ch.29: deep read, fixed
