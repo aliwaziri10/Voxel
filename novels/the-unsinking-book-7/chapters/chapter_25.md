@@ -78,7 +78,7 @@ His knees had worn two hollows in the floor in front of that wall. They were as 
 
 How long did it take to wear stone with your knees?
 
-I had thought of my mother every day since I was seven. I had thought of her walking, and drawing, and frowning at a map with chalk on her nose. I had even thought of her dead, though I did not stay there long. I had not once thought of her like this, on her knees in the dark, waiting, getting thinner in the mind, saying a thing over so as not to lose it. She had been alone for as long as he had. Perhaps longer. Would she swing at me?
+I had thought of my mother every day since I was five. I had thought of her walking, and drawing, and frowning at a map with chalk on her nose. I had even thought of her dead, though I did not stay there long. I had not once thought of her like this, on her knees in the dark, waiting, getting thinner in the mind, saying a thing over so as not to lose it. She had been alone for as long as he had. Perhaps longer. Would she swing at me?
 
 Fitch moved.
 

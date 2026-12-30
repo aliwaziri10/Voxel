@@ -128,7 +128,7 @@ I did not move. I could not very well have gone anywhere.
 
 I waited for the rest. There is generally a rest, with her. It was for the good of the Rim, or she had meant to tell me, or I had been provided for, or I was too young. I hung above her with the line between us and gave her all the time in the world to say one of those things, and she lay with her mouth shut and her face grey and did not say any of them. She did not even say that she was sorry. It was the barest thing that I have ever been told.
 
-I was seven. I had a great many nights after that in which I could have used it.
+I was five. I had a great many nights after that in which I could have used it.
 
 I might have untied the knot. She could not have stopped me, and I think she expected it, for her fingers moved once on the silt and then lay still. I looked at the hitch for a long while. It was a good one. It would have come undone with one pull on the loose end, and the loose end was beside my mouth.
 

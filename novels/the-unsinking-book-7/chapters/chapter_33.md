@@ -92,7 +92,7 @@ She said it to the stone. She was busy. She had already gone back to her line.
 
 Under a jar, up in the hall, there had been a mark in white, low down and crooked, tucked against the rim, in a place that no tall woman would have chosen. I had disliked it. I had carried it about for days thinking that it was some other person's, somebody pretending to be her, and when I found the right sort higher up on the wall I was so grateful that I nearly wept. It had turned out to be Tobin's, and I had wiped it off with my sleeve.
 
-She had knelt for it. She had got down on her knees with a lid in her way, on a road to a place that she did not expect to come back from, and chalked it at the height of a boy of seven. For me to see. Not the young man who floats. She did not know him. For the sticky one who said *lots*, who was at home, and could not possibly come, and whom she had left.
+She had knelt for it. She had got down on her knees with a lid in her way, on a road to a place that she did not expect to come back from, and chalked it at the height of a boy of five. For me to see. Not the young man who floats. She did not know him. For the sticky one who said *lots*, who was at home, and could not possibly come, and whom she had left.
 
 Was I to give her him and then take him away?
 

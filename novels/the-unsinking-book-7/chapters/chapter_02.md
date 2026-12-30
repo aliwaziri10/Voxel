@@ -78,7 +78,7 @@ I waited. She unfolded the leaf and held it where I could see it. The writing wa
 
 "There is a turn. Each one is as long as a life."
 
-I looked down into the Well. It was easier than looking at her. My mother had gone down when I was seven. All that winter, on the roof, I had been seeing her sitting in the dark, waiting for a boy to be big enough to come and get her up, and I had thought that the difficulty was the road.
+I looked down into the Well. It was easier than looking at her. My mother had gone down when I was five. All that winter, on the roof, I had been seeing her sitting in the dark, waiting for a boy to be big enough to come and get her up, and I had thought that the difficulty was the road.
 
 "Is it her?" I said. "In it?"
 

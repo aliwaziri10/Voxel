@@ -46,7 +46,7 @@ She touched it with one finger. She looked at the finger. "So it is," she said. 
 
 "Do it again," said my mother.
 
-I did it again. I did it five times. I was very careful about it, and very slow, and I suppose that it was the happiest quarter of an hour that I had had since I was seven, although there was nobody there to know it, and she would not remember it by noon. She could not thirst. I was not quenching anything. I knew that perfectly. But all my life I had been a person for whom things were done, buttons and soup and having my hair cut by Cindra with the big shears, and here was someone who could not get up, and could not fetch so much as a cup, and I could see to her. I wanted her to need it. I wanted that so badly that I went on long after her lip was as wet as it could be made, until she turned her chin aside.
+I did it again. I did it five times. I was very careful about it, and very slow, and I suppose that it was the happiest quarter of an hour that I had had since I was five, although there was nobody there to know it, and she would not remember it by noon. She could not thirst. I was not quenching anything. I knew that perfectly. But all my life I had been a person for whom things were done, buttons and soup and having my hair cut by Cindra with the big shears, and here was someone who could not get up, and could not fetch so much as a cup, and I could see to her. I wanted her to need it. I wanted that so badly that I went on long after her lip was as wet as it could be made, until she turned her chin aside.
 
 "That's enough," she said. "You're dribbling."
 

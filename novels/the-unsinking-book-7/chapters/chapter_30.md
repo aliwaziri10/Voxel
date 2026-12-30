@@ -84,7 +84,7 @@ The hand did not move. "Was there?"
 
 "I expect it will come to me," she said.
 
-One stroke. I had counted the days of it, and reckoned that there might be one or two more before there was none, and I had thought that to get here while there was one was to get here in time. In time for what? She had the one thing left, and it had my face on it when I was seven, and here was my face, with dust on it and the beginnings of a beard, and she did not see any likeness. Why should she?
+One stroke. I had counted the days of it, and reckoned that there might be one or two more before there was none, and I had thought that to get here while there was one was to get here in time. In time for what? She had the one thing left, and it had my face on it when I was five, and here was my face, with dust on it and the beginnings of a beard, and she did not see any likeness. Why should she?
 
 I looked at the hollow. There was very little room in it. She sat in the deepest part, and round her there was a smooth rim as wide as my palm. A person could not creep in beside her. It would have to be done as the record said, her weight taken out as his went in. I looked at it for longer than I had meant to, and measured it, and then I found that she was looking too, at me looking.
 
