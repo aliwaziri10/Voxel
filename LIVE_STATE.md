@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `b23ff6e7` (2026-12-31 04:08 IST).
+Built from commit `a0b7a27a` (2026-12-31 04:16 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -27,7 +27,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:53 IST | 2026-12-17 12:44 IST | frozen, final |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 13:24 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 15:10 IST | 2026-12-18 17:24 IST | frozen, final |
-| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 15:14 IST | 2026-12-18 16:51 IST | frozen, final |
+| `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-31 04:08 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
@@ -38,6 +38,8 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `a0b7a27a` 2026-12-31 04:16 IST: Unsinking B5 ch1-5: read-through fix script
+- `c2d10027` 2026-12-31 04:08 IST: Unsinking B4: read-through fixes (ch.7-40)
 - `b23ff6e7` 2026-12-31 04:08 IST: Create fix-unsinking-b4-readthrough.yml
 - `c0c02b5c` 2026-12-30 15:17 IST: Unsinking B4: read-through fix script (ch.7-40)
 - `2f07b2d4` 2026-12-30 15:14 IST: Unsinking B4 ch1, ch2: trim two explanatory tags (Zia approved), with log
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `2e68ffc9` 2026-12-30 13:25 IST: Unsinking B3 ch.6-10 deep read, burned-thumb canon fix (ch.8, 25, 26); handoff
 - `30f3b7f6` 2026-12-30 13:25 IST: Unsinking: rebuild fact indexes
 - `cd3a667d` 2026-12-30 13:25 IST: Unsinking B3 ch.1-5: deep read, fixed ch.1, 3, 5; claim ch.6-10
-- `360b2a79` 2026-12-30 13:24 IST: Unsinking: rebuild fact indexes
-- `34442726` 2026-12-30 13:24 IST: Unsinking B2 ch.36-40: deep read, fixed ch.38, 40; Book 2 complete; claim B3 ch.1-5
