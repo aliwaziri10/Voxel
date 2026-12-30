@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1fac8e7f` (2026-12-30 11:54 IST).
+Built from commit `8ef459f4` (2026-12-30 11:55 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `8ef459f4` 2026-12-30 11:55 IST: Unsinking: claim Book 2 ch.21-25 deep read
 - `1fac8e7f` 2026-12-30 11:54 IST: Unsinking: B2 ch.16-20 stamps, release claim, handoff at ch.21
 - `65870f7f` 2026-12-30 11:53 IST: Unsinking B2 ch.16-20: deep read, fixed ch.16 and ch.20
 - `a923e983` 2026-12-30 11:52 IST: Unsinking: claim Book 2 ch.16-20 deep read
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d02b036d` 2026-12-30 10:28 IST: Unsinking B2 ch.10: deep read, fixed
 - `d945d43f` 2026-12-30 10:28 IST: Unsinking B2 ch.09: deep read, fixed
 - `27fc0855` 2026-12-30 10:27 IST: Unsinking B2 ch.07: deep read, fixed
-- `8fd3493e` 2026-12-30 10:27 IST: Unsinking: rebuild fact indexes
