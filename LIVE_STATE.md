@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `87b25b06` (2026-12-30 11:56 IST).
+Built from commit `d87b1248` (2026-12-30 11:57 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 11:54 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 11:56 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d87b1248` 2026-12-30 11:57 IST: Unsinking: B2 ch.21-25 stamps, release claim
 - `87b25b06` 2026-12-30 11:56 IST: Unsinking B2 ch.21-25: deep read, fixed ch.22 and ch.23
 - `8ef459f4` 2026-12-30 11:55 IST: Unsinking: claim Book 2 ch.21-25 deep read
 - `1fac8e7f` 2026-12-30 11:54 IST: Unsinking: B2 ch.16-20 stamps, release claim, handoff at ch.21
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c2afc2cb` 2026-12-30 10:29 IST: Unsinking: release Book 2 ch.6-10 claim
 - `a5d4a2cc` 2026-12-30 10:29 IST: Unsinking B2 ch.06-10: proofread log stamps
 - `d02b036d` 2026-12-30 10:28 IST: Unsinking B2 ch.10: deep read, fixed
-- `d945d43f` 2026-12-30 10:28 IST: Unsinking B2 ch.09: deep read, fixed
