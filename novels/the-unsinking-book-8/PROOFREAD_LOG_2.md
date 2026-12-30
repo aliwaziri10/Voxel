@@ -15,3 +15,4 @@
 
 ## Writer names
 - ch.32, 33, 34, 35: written by Adrian (Claude, chat with Zia), 2026-12-30.
+- ch.30: recorded as Adrian on Zia's word (pushed 2026-12-28 under a claim by Claude in chat with Zia).
