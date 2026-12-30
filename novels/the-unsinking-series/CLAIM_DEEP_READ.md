@@ -23,3 +23,4 @@ RELEASED 2026-12-30 IST: Book 3 ch.1 to 5 done. CLAIMED: Book 3 ch.6 to 10 (same
 RELEASED 2026-12-30 IST: Book 3 ch.6 to 10 done. No claim held. Next: Book 3 ch.11.
 CLAIMED 2026-12-30 14:19 IST: Book 3 ch.11 to 40 (deep read, one session, straight through).
 RELEASED 2026-12-30 IST: Book 3 ch.31 to 40 read in full; ch.33 and ch.40 fixed. Ch.11 to 30: line errors noted in an earlier chat were never committed, so treat ch.11 to 30 as NOT done. No claim held. Next: Book 3 ch.11.
+RELEASED 2026-12-30 IST: Book 3 ch.11 to 30 read in full; ch.16, 17, 24, 30 fixed. Book 3 deep read COMPLETE. No claim held. Next: Book 4 ch.1.

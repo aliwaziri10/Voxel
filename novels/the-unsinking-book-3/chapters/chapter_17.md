@@ -88,7 +88,7 @@ The benches scraped. The Wardens stood, and Ferrow wiped his fingers on his napk
 
 The old woman went down the length of the table with her stick in one hand and her shawl pulled close, small and straight, with her eyes on the floor, and she didn't look at any of us. She passed behind me. She didn't slow her step. A small dry edge touched the back of my hand, and I felt a notched edge slide across my knuckles, and I heard her speak.
 
-She didn't move her mouth. I want that understood. I was a foot from her face and I saw her lips, and they didn't stir. The words came out of her very low and level, in a voice like a seed in a gourd, and they were for me and for nobody else.
+She didn't seem to move her mouth. I want that understood. Linnea was at my elbow, and she heard nothing at all. The words came out of her very low and level, in a voice like a seed in a gourd, and they were for me and for nobody else.
 
 "Count the Ribs yourself. Don't let him count them for you."
 

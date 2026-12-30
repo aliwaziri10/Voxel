@@ -57,3 +57,6 @@ ch.09 DEEP READ 2026-12-30. No change.
 ch.10 DEEP READ 2026-12-30. No change.
 ch.25 LINE FIX 2026-12-30 (burned thumb only; chapter not yet deep read).
 ch.26 LINE FIX 2026-12-30 (burned thumb only; chapter not yet deep read).
+
+## 2026-12-30 deep read
+- ch.11 to 40 READ. Fixed ch.16, 17, 24, 30, 33, 40.

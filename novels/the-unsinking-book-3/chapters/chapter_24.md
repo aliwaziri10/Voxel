@@ -46,7 +46,7 @@ The wind lifted. I put my hands in my sleeves, and found that the cold I had car
 
 "So you are. So you are." He laughed, and it was a good laugh, a warm dry sound with no edge in it, and I felt a worse fear than any I had felt in the gallery, because I liked him. I had always liked him. He had been kind to me on the first day, and on the third, and in the autumn when a kind man had been hard to find, and it's a dreadful thing to learn that you can't stop liking someone because he's dangerous. It's much easier to be afraid of a man who raises his voice.
 
-"I sent word up the Stair this morning," said Ferrow. "By runner, at dawn. I told the Speaker that the audit goes well, and that there are irregularities in the House of the Ribs, and that I'd write more when I knew more. She has been very patient, you know. She's a patient woman. She has waited a good while for this."
+"I sent word up the Stair this morning," said Ferrow. "By runner, at dawn. I told the Speaker that the audit goes well, and that there are irregularities in the House of the Ribs, and that I'd write more when I knew more. The Speaker has been very patient, you know. It's a patient office. It has waited a good while for this."
 
 "For the audit."
 

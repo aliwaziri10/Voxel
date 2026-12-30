@@ -26,7 +26,7 @@ I said nothing. My boots had come a finger's breadth off the landing, and Sorrel
 
 "Why would you?" It came out of me as a croak, like Sorrel's.
 
-"Because of what you are." He said it very gently, the way one tells a man the name of his illness. "Forgive me. let me explain, and please be calm while I do it. I know that's a great deal to ask."
+"Because of what you are." He said it very gently, the way one tells a man the name of his illness. "Forgive me, let me explain, and please be calm while I do it. I know that's a great deal to ask."
 
 There was a small sound at the crack. It was thin and clean, a tearing, like a page turned slowly along a ruler. The slit was growing as he spoke, a hair at a time, so that he might see out as well as hear.
 

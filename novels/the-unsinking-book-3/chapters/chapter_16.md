@@ -42,7 +42,7 @@ The third flight ended in a landing with a crooked lip.
 
 I didn't see it go. Linnea stepped onto the landing with her left foot, the brace foot, and the outer stone of the ledge dropped a finger's width and stopped, with a crack like a dry stick. She swung toward the edge. She didn't scream. She threw out her right hand for the iron rail and caught it, and the rail came out of the wall.
 
-It came out whole. The pin that held it slid from the rock like a nail from butter, and the whole length of iron swung outward on its remaining pins with Linnea hanging from it by one hand over the Well. The pole left her arm and went clattering down the fourth flight, end over end, and I heard Fitch say "Oh no" in a small voice.
+It came out whole. The pin that held it slid from the rock like a nail from butter, and the whole length of iron swung outward on its remaining pins with Linnea hanging from it by one hand over the Well. The pole left her arm and went clattering end over end across the landing toward the fourth flight, and I heard Fitch say "Oh no" in a small voice.
 
 Then Linnea did a thing I had never seen anyone do, and I've seen it since only from her. She slapped her left hand, the hand with the new Band, flat against the rail where it met the wall. The iron ran. It flowed round the pin as water runs round a stone, poured itself into the socket, thickened, and took hold, and the rail stood still with a groan that I felt in my teeth. She hung from it a moment longer. Then she got a foot on the ledge, and Fitch had her round the waist with one arm and her pole in the other hand before I had moved, and I discovered that my own hand was out again in front of me with the fingers spread.
 
