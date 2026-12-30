@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `29518bff` (2026-12-30 10:38 IST).
+Built from commit `7e3c6135` (2026-12-30 10:40 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:53 IST | 2026-12-17 12:44 IST | frozen, final |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 10:28 IST | 2026-12-18 16:50 IST | frozen, final |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 10:40 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 09:05 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `7e3c6135` 2026-12-30 10:40 IST: Unsinking B2 ch.12-13: deep read, fixed
 - `29518bff` 2026-12-30 10:38 IST: Unsinking: claim Book 2 ch.11-15 deep read
 - `e9141a6c` 2026-12-30 10:30 IST: Unsinking: handoff at Book 2 ch.11
 - `c2afc2cb` 2026-12-30 10:29 IST: Unsinking: release Book 2 ch.6-10 claim
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `f8ff892a` 2026-12-30 10:00 IST: Unsinking: rebuild fact indexes
 - `b70a076e` 2026-12-30 09:59 IST: Unsinking: release Book 2 ch.1-5 claim
 - `5dbea2a6` 2026-12-30 09:59 IST: Unsinking B2 ch.05: deep read, fixed
-- `6addb305` 2026-12-30 09:59 IST: Unsinking B2 ch.04: deep read, fixed
