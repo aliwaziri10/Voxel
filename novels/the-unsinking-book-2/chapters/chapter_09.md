@@ -72,7 +72,7 @@ It stopped a hair past the notch.
 
 "Again," said Linnea.
 
-She did all three again. Then she did them in the other order. Then she gave the cuffs to me, and made me lay them in, while she turned her back, so that nobody could say her hand had leaned. Last of all she made Fitch do it, and Fitch, who couldn't set down a loaf without a thump, lowered each cuff into the pan as if it were a new egg. The needle didn't care who fed it. Twelve times it came to the same place, and she counted them aloud, and wrote each one, and her voice grew smaller and neater with every line.
+She did all three again, in the other order. Then she gave the cuffs to me, and made me lay them in, while she turned her back, so that nobody could say her hand had leaned. Last of all she made Fitch do it, and Fitch, who couldn't set down a loaf without a thump, lowered each cuff into the pan as if it were a new egg. The needle didn't care who fed it. Twelve times it came to the same place, and she counted them aloud, and wrote each one, and her voice grew smaller and neater with every line.
 
 That was how I knew. When Linnea is merely cross she's loud and rude and quite enjoyable. When she's frightened she becomes exact. By the twelfth reading she was ruling the lines in her ledger with the edge of the pole.
 
@@ -82,7 +82,7 @@ That was how I knew. When Linnea is merely cross she's loud and rude and quite e
 
 "Perhaps it wants to be weighed itself," said Fitch. "To see how it likes it." Nobody laughed, and he looked at the floor. After a moment he said, in a much lower voice, "Linnea. What does a hair do to Em?"
 
-She turned the ledger round. "If he stands on the true scale and it says one thing, and he stands on this and it says a heavier thing, then the true one will look light beside it." She glanced at Wyn, who was busy with the buckles of his satchel, and chose the rest of her words. "A boy who looks light is a boy with questions to answer."
+She turned the ledger round. "If the true scale says one thing about him, and this one says a heavier thing, then the true one will look light beside it." She glanced at Wyn, who was busy with the buckles of his satchel, and chose the rest of her words. "A boy who looks light is a boy with questions to answer."
 
 Fitch's big hands opened and shut. On the thirty-sixth day he would be at the door of that Hall, and there would be nothing for him to hold, no rope, no load, nothing that Loam could bear on my behalf. I saw him work this out. He took the bun back from his pocket, looked at it, and put it away uneaten.
 
@@ -134,4 +134,4 @@ On the underside, where the arm had rested on it, where nobody would see it whil
 
 "There," said Linnea. "Somebody has filed it."
 
-I bent close. I've seen filed iron. Cindra files the burrs off her crate hooks of an evening, and what she leaves behind is a crowd of little scratches all leaning the same way, which you can feel with your nail. I put my nail to this. It found nothing. The place where the pin had been filed had an edge as clean as glass, and I could see the lantern in it.
+I bent close. I've seen filed iron. Cindra files the burrs off her crate hooks of an evening, and what she leaves behind is a crowd of little scratches all leaning the same way, which you can feel with your nail. I put my nail to this. It found nothing. The place where the iron had gone had an edge as clean as glass, and I could see the lantern in it.
