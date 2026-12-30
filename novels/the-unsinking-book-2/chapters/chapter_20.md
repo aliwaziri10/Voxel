@@ -34,7 +34,7 @@ I knew the pan. Five scratches on the rim, and a long mark across the fourth. It
 
 "Good morning, Master Thale."
 
-Ferrow had been standing at the beam with his back to me and the gray book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft gray gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from the day before, exactly: the tune copied onto a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
+Ferrow had been standing at the beam with his back to me and the gray book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft gray gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from two days before, exactly: the tune copied onto a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
 
 I looked at the beam. Cindra had said that a beam can't smile. She was right. I could feel the man doing it at the side of my face, like a lamp.
 

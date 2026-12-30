@@ -90,7 +90,7 @@ It didn't stop. The truck went on toward the wheel house, smooth and quiet, and 
 
 "Then he's busy," said Linnea. She let out a breath, and the cuff came out of her fingers. "Good. I should like him busy."
 
-Then she lifted the cuff out and put a chip of the Shale from the satchel in its place. It was a plain gray chip no wider than the cuff. The arm went down so hard that the pan clanged against its stop, and the needle ran off the end of the dial and stuck there, shivering.
+Then she lifted the cuff out and put a chip of the Shale from the satchel in its place. It was a plain gray chip no wider than the cuff. The arm went down so hard that the pan clanged against its stop, and the needle swung far round the dial and stuck there, shivering.
 
 Nobody said anything. The lamp hissed.
 
@@ -124,7 +124,7 @@ Fitch said, very gently, "You haven't cheated."
 
 "No." She tried to smile and failed. "I think somebody else has. I think they've been doing it for longer than we've been counting." She went to the door, and stopped, and looked at me, and I saw that she had understood a good deal more of what I had said to the flame than I had meant her to. "I'm only a Shale girl," she said. "I shall not tell. But I should hurry."
 
-The latch fell behind her. Wyn went after her, with the satchel, and a bun held out like a lantern.
+The latch fell behind her. Wyn went after her, with the satchel, and a second bun held out like a lantern.
 
 Linnea took the sheet off the board and folded it in four and put it in the ledger. Her eyes went to the oat scale, hanging quiet on its hook with the notch shining under the lamp, and then to the tin pan, and the window, and the dark mass of the wheel house against the sky.
 
