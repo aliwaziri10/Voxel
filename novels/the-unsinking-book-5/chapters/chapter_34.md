@@ -144,6 +144,6 @@ He had stood in the mouth of the plate with his hands folded all this while, lik
 
 He took out the little black kettle and set it carefully on the stone. Then he put his hand in again, and drew out a short plain knife with a bone handle.
 
-I knew that knife. I had seen it turn to a spoon inside my cold on the Loam steps. But he held it differently now. He held it out from his side at the full length of his arm, well away from his body, as a man holds a candle away from the curtains, because it had traveled all the way down the stair in the bottom of a bag, fourteen paces and a hair behind the boy it was kept from. Thirty paces of dusk lay between its edge and my cold. It had never once been inside it.
+I knew that knife. I had seen it turn to a spoon inside my cold on the Loam steps. But he held it differently now. He held it out from his side at the full length of his arm, well away from his body, as a man holds a candle away from the curtains, because it had traveled all the way down the stair in the bottom of a bag, fourteen paces and a hair behind the boy it was kept from. Thirty paces of dusk lay between its edge and my cold. Not since the steps at Loam had it been inside it.
 
 Across the shaft, on the wind, very thin and very bright, I heard the sound that Dross had named in the dark. It was the sound that a perfected edge makes when it leaves its sheath.

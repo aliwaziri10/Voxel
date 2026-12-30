@@ -142,7 +142,7 @@ She laid the second cord across her knee, and she bent over it until her nose wa
 
 "I've read three lines," said Linnea at last. "I'll say them in order, so I can hear if I've got them wrong. One. A place. *Fifth. Behind. Wall.* That's the hollow. We've sat in it. Two, a wind that blows up, and that's this." She moved her hand an inch. "And three, which I haven't said aloud because I wasn't sure of it. Three is a map."
 
-"You said that at the table," I said.
+"You said that in the hall," I said.
 
 "I said it was the head of it. I've the whole line now." She looked up. Her eyes were red and quite clear. "Emrys, it isn't a message. I've been reading it as a message since the autumn, and that's why I couldn't get it to come right. It's a page. It's a surveyor's page. A station is where a surveyor stops and takes his reading and writes it down, and then he goes on to the next. The hollow was a station. This is one. She went down in stations, and every night she wrote what she'd found on a cord, and tied the cord, and went on."
 

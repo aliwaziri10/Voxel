@@ -44,13 +44,13 @@ I floated. I went along a hand's breadth above the floor at the end of my rope w
 
 There was a niche. It was empty, and its wall was black with old soot.
 
-After that the passage turned and went on, and the soot was on the walls at every few paces, and I understood that I was walking a road that somebody had walked with a lamp, and I was walking it a long time after, with a lamp, and that it was the strangest company I'd ever kept. I stopped counting the turns. I put out a hand and ran it along the wall as I went, and the wall was warm. The air was warm. Sorrel, behind me, had stopped holding her head carefully.
+After that the passage turned and went on, and the soot was on the walls at every few paces, and I understood that I was walking a road that somebody had walked with a lamp, and I was walking it a long time after, with a lamp, and that it was the strangest company I'd ever kept. I stopped counting the turns. I put out a hand and ran it along the wall as I went, and the wall was warm. The air was warm. Sorrel, ahead of us, had stopped holding her head carefully.
 
 "It's quiet," she said.
 
 "I thought you said it was loud."
 
-"It was. It's stopped, like in the Gallery." She came forward and walked at my shoulder, with her face turned up a little, as she'd turn it to a sky. "There's no weather in here. It's all shut out." She said it quite simply, and I couldn't tell whether she was frightened or relieved, and I don't think she could.
+"It was. It's stopped, like in the Gallery." She dropped back and walked at my shoulder, with her face turned up a little, as she'd turn it to a sky. "There's no weather in here. It's all shut out." She said it quite simply, and I couldn't tell whether she was frightened or relieved, and I don't think she could.
 
 We had gone a long way. I had lost the count, and the slope had leveled out, when the lamp in Hesper's hand stopped moving.
 
@@ -96,7 +96,7 @@ He laid his big hand beside mine. His face changed. He couldn't ask it, he hadn'
 
 We looked. Above the nine rings, high on the cliff, level with the topmost row of cuts and a little to the left, three short strokes had been scratched into the gray, side by side. A finger's gap. And a fourth, alone.
 
-Nobody said her name. I reached up as far as the rope would let me, and I couldn't reach it, so Fitch lifted me by the belt, as one lifts a child to a window, and I knocked on the stone beneath the mark. Three, and a gap, and one. I heard it go into the rock. I waited, with my heart in my throat and my knuckles against the warm, as I had waited on the sill in the hollow behind the guest hall, and the stone said nothing. It simply held my knock the way a hand holds a hand.
+Nobody said her name. I reached up as far as the rope would let me, and I couldn't reach it, so Fitch lifted me under the arms, as one lifts a child to a window, and I knocked on the stone beneath the mark. Three, and a gap, and one. I heard it go into the rock. I waited, with my heart in my throat and my knuckles against the warm, as I had waited on the sill in the hollow behind the guest hall, and the stone said nothing. It simply held my knock the way a hand holds a hand.
 
 "Nothing," said Lucan, very low.
 
@@ -116,7 +116,7 @@ She did it without a word, as a runner does, to look at the floor. She held the 
 
 "Don't anyone move," she said.
 
-We didn't. She crept along the foot of the wall on her toes, the lamp held out before her at the length of her arm, to the place right under the map where the passage floor was swept thick and soft with fine gray dust, as undisturbed as the flour on a shelf. We had walked every step of the way in a single line, and in all that long way there hadn't been one mark in the dust but our own and the three strokes on the wall.
+We didn't. She crept along the foot of the wall on her toes, the lamp held out before her at the length of her arm, to the place right under the map where the fine gray dust lay thick and soft, as undisturbed as the flour on a shelf. We had walked every step of the way in a single line, and in all that long way there hadn't been one mark in the dust but our own and the three strokes on the wall.
 
 There was one now.
 

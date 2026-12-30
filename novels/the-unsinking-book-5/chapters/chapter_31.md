@@ -44,7 +44,7 @@ She took it in two fingers. She turned it over. "It's Lucan's father's."
 
 "Yes."
 
-"Then it's on loan." She wrote the date at the top of the page with it, very small, and then she wrote, "Taken," and underlined it. "Four packs. Food, the lamp, my pole, which was strapped to mine, and I'd like that entered as a mistake. The rope. Fitch's blanket, which he swears is a tablecloth. Lucan." She stopped. "I've put Lucan under *Taken*, and I find I don't like where it puts him."
+"Then it's on loan." She wrote the date at the top of the page with it, very small, and then she wrote, "Taken," and underlined it. "Four packs. Food, the lamp, my pole, which was strapped to my pack, and I'd like that entered as a mistake. The rope. Fitch's blanket, which he swears is a tablecloth. Lucan." She stopped. "I've put Lucan under *Taken*, and I find I don't like where it puts him."
 
 "Put him somewhere else."
 

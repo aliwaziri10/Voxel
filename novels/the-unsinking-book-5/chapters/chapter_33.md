@@ -8,7 +8,7 @@ It didn't push. It lifted, the way a hand lifts a kitten, and my boots came off 
 
 We were on a shelf. It ran along the inside of the shaft's lip, under the rim wall, a body wide, chipped out by someone with more patience than money, and its outer edge was the end of the world. I did what Linnea had told me not to do in every stair and on every wall since Highmarch. I turned my head and looked.
 
-The shaft was round. I'd been told thirty paces and I'd pictured a well, and a well has a bottom. The wall on the far side was a gray curve as high as a church and as smooth as the inside of a bowl, and it went down in layers of pale gray, and then a gray like wet slate, and then no color at all. Far below, in the last of the light, there was a row of little lamps going down the wall in a line, like a stair of small stars, and I understood they were the last Granite works, and I watched the row get smaller, and then there was no row. There was only the dark, and a long cool wall of air coming up out of it.
+The shaft was round. I'd been told thirty paces and I'd pictured a well, and a well has a bottom. The wall on the far side was a gray curve as high as the Hall and as smooth as the inside of a bowl, and it went down in layers of pale gray, and then a gray like wet slate, and then no color at all. Far below, in the last of the light, there was a row of little lamps going down the wall in a line, like a stair of small stars, and I understood they were the last Granite works, and I watched the row get smaller, and then there was no row. There was only the dark, and a long cool wall of air coming up out of it.
 
 It wasn't a breath. Sorrel had said so in a drain on the Fourth, and she was right. A breath comes and goes. This came up the shaft like a river that had never once been told it could stop, and it made a sound as it went, one long low note, held, like a wet finger drawn round the rim of a glass. I could feel it in my teeth.
 
@@ -62,7 +62,7 @@ I looked at the far ledge. I looked at the line of lamps that weren't there any 
 
 She looked at me for the length of a held breath. Then she put the end of the gray line into Lucan's hands and said, in the flat voice that she keeps for rents and bad news, "Tie him in. Twice. Cindra's knot."
 
-Lucan tied me in. He tied it round my ribs, above the belt, where Anselm's stone hung with its four marks, and he did it with his scarf in his teeth and his hands steady as a clerk's. "It doesn't slip and it doesn't talk," he said, round the wool. "I'd like it minuted that I don't care for the part where you go anywhere."
+Lucan tied me in. He tied it round my ribs, above the belt, where Anselm's stone hung with its four marks, and he did it with his scarf in his teeth and his hands steady as a clerk's. "It doesn't slip and it doesn't talk," he said, round the silk. "I'd like it minuted that I don't care for the part where you go anywhere."
 
 "Minuted."
 

@@ -53,5 +53,23 @@ ch.23 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia)
 ch.24 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: station simile.
 ch.25 READ (2026-12-31 IST, Claude chat with Zia; live text at 59116aa). No change.
 
+
+### Read-through of 2026-12-31 IST, ch.26 to 40 (read in full from the live files; facts script run; not a full CROSS_BOOK_FACTS.md check)
+ch.26 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). dust age; the bun line. OPEN: Fitch's draws are still spent from the ch.22 tunnel although a dawn has passed (needs Zia's yes on a story fix).
+ch.27 READ (2026-12-31 IST, Claude chat with Zia). No change.
+ch.28 READ (2026-12-31 IST, Claude chat with Zia). No change.
+ch.29 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). Hesper's counting in sixties.
+ch.30 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). Lucan has a Gift.
+ch.31 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). the pole strapped to a pack.
+ch.32 READ (2026-12-31 IST, Claude chat with Zia). No change.
+ch.33 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). church simile; scarf is silk (ch.10).
+ch.34 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). Ferrow's knife had been inside the cold at Loam.
+ch.35 READ (2026-12-31 IST, Claude chat with Zia). No change.
+ch.36 READ (2026-12-31 IST, Claude chat with Zia). No change.
+ch.37 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). scarf is silk.
+ch.38 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). repeated sentence on the counted dawns.
+ch.39 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). where Linnea said it.
+ch.40 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). walking order; Emrys has no belt after ch.36; the dust on the floor.
+
 ## Open items (nothing is closed until it is stamped)
 - 2026-12-22 (IST, late), prose pass after ratings (claims of this morning were over 12 hours old): 13 "I should like" lines and 15 repeated "like a hand / the way a" similes varied in ch.1, 2, 4, 5, 8, 11, 12, 13, 16, 17, 19, 20, 21, 26, 27, 28, 32, 38. Targeted edits only, not a chapter read; stamps are unchanged.

@@ -84,7 +84,7 @@ I shut it. It took everything I had left, and I hadn't much.
 
 "Captain," said Lucan.
 
-He had stepped out in front of the rest, with his green scarf and his chin up, in the voice he uses on clerks. "You want a surety. I'm Delver Valcourt's son, and I've no Gift to trouble you, and the Rim will pay more for me than for the lot of them together. Hold me. Let the others go up the road, and I'll sit in your cell on my own feet until this one's a day up it."
+He had stepped out in front of the rest, with his green scarf and his chin up, in the voice he uses on clerks. "You want a surety. I'm Delver Valcourt's son, and I've no Gift that'd trouble a Granite man, and the Rim will pay more for me than for the lot of them together. Hold me. Let the others go up the road, and I'll sit in your cell on my own feet until this one's a day up it."
 
 "He'll not go up it," said Tull.
 

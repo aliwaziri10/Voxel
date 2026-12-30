@@ -41,6 +41,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2026-12-31 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 5 ch.26 to 40, read in full, fixed and stamped in the Book 5 PROOFREAD_LOG.md. With the claim below, ch.6 to 40 are read. One open item in ch.26 (Fitch's draws).
 - 2026-12-31 IST: CLAIM (Claude, chat with Zia; Zia's order: keep fixing, push, and claim everything proofread). Book 5 ch.6 to 25, read in full, fixed, pushed and stamped in the Book 5 PROOFREAD_LOG.md (over the five-chapter limit of Rule 4 on Zia's order). Ch.1 to 5 were read by another session (READTHROUGH_LOG.md). Ch.26 to 40 are OPEN for this pass.
 - 2026-12-28 11:40 IST: WRITING CLAIM (Claude, chat with Zia). Book 8 ch.17 and 18 only. Zia: one profile works at a time. RELEASED: ch.17 and 18 written, read and stamped by the writing session.
 - 2026-12-28 10:58 IST: CLAIM (Claude, chat with Zia; Zia's order: fix Book 8 ch.14 to 16 against the beat map and canon). Book 8 ch.14, 15, 16 only. Not touching ch.1 to 13, ch.17 on, BEATS or other books. RELEASED same morning: ch.14 to 16 DONE (commit 3d2d38f1, stamps in the Book 8 PROOFREAD_LOG.md).

@@ -110,7 +110,7 @@ I'd known I would, as you know a stair has one more step. His weight had been in
 
 "No."
 
-The scarf came off his neck. He had it in his teeth, and he tried to tie it to the post, and it was the right idea, and I was already out of reach. His fingers slid off my ankle, and the green wool whipped out behind me, and Linnea was on her feet.
+The scarf came off his neck. He had it in his teeth, and he tried to tie it to the post, and it was the right idea, and I was already out of reach. His fingers slid off my ankle, and the green silk whipped out behind me, and Linnea was on her feet.
 
 She had the pole in both hands. She had done it, I think, before she knew she'd decided to. She swept it round over the edge in a long hard flat curve, as she'd swept it over the cage platform on the first morning of that spring, and the iron cap hooked through the back of my collar, and she planted her braced knee against the post and leaned.
 

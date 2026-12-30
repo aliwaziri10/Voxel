@@ -62,7 +62,7 @@ She had come along the ledge on her hands and knees. In the gray light I could s
 
 "It's the fourth," she said.
 
-I knew at once what she meant. The first of the counted dawns was the plain at Clay, and the second was the day after, and the third was the Shelf; I had counted them one by one on my fingers, as you count the rungs of a ladder that's still holding. The first had been at Clay, the second the day after, the third on the Shelf. Then the shelter had come down over us like a roof, six nights of it, and the dawns had stopped counting while it stood. I had let the sixth go at first light the morning before. Last night I hadn't had one more in me. It was the first night in a week that nobody had held the world off us, and the dawn that followed it had come up over the Fifth and counted.
+I knew at once what she meant. The first of the counted dawns was the plain at Clay, and the second was the day after, and the third was the Shelf; I had counted them one by one on my fingers, as you count the rungs of a ladder that's still holding. Then the shelter had come down over us like a roof, six nights of it, and the dawns had stopped counting while it stood. I had let the sixth go at first light the morning before. Last night I hadn't had one more in me. It was the first night in a week that nobody had held the world off us, and the dawn that followed it had come up over the Fifth and counted.
 
 "It's the fourth," I said. "It's come."
 

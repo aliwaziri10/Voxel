@@ -22,7 +22,7 @@ She had come back along the bench without a sound, and I'd stopped being startle
 
 "Then I'll have the bun."
 
-"I haven't got one. I gave you three and the captain one."
+"I've none to spare. I gave you three and the captain one."
 
 "I'll take it on account," said Hesper, and went back to counting nails.
 
@@ -70,7 +70,7 @@ I drew it hand over hand like a rope, until it was no wider than the two of us, 
 
 I put my hand beside his. The wall wasn't cold any more. It was soft, and not as stone goes soft, melting. It gave under my fingers like a loaf that has had a thumb in it.
 
-"It isn't stone," Fitch breathed. "It never was. It's lime and clay, troweled on by hand. A doorway, an arch, as wide as me and as high as my chest. Somebody filled it and smoothed it and let thirty years of dust settle on it so that it'd look like wall." He swallowed. "She laid it herself, Em. A Surveyor can lay mortar. You don't need a Gift for mortar. You need patience and a bucket."
+"It isn't stone," Fitch breathed. "It never was. It's lime and clay, troweled on by hand. A doorway, an arch, as wide as me and as high as my chest. Somebody filled it and smoothed it and let the dust settle on it so that it'd look like wall." He swallowed. "She laid it herself, Em. A Surveyor can lay mortar. You don't need a Gift for mortar. You need patience and a bucket."
 
 He worked it with his thumbs. I'd watched Fitch shape a bowl through my own hands. This was slower and gentler, as if he were taking a bandage off a sleeper. The plaster came away from the stone in one broad pale coil, like dough lifted off a board, and he laid it down on the floor, and it settled into a spiral.
 
