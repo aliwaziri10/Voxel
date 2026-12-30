@@ -109,3 +109,4 @@ ch.33 READ. FIXED: clashed with Fitch's light draws; his count is five of six (L
 ch.34 READ. No change. 
 ch.35 READ. No change. 
 ch.36 READ. No change. 
+ch.37 READ. No change. 
