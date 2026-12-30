@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4456c312` (2026-12-30 09:44 IST).
+Built from commit `743cd188` (2026-12-30 09:45 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -24,7 +24,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/larkmere-series` | 0 | 0 | never | never | no chapters here |
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
-| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:37 IST | 2026-12-17 12:44 IST | frozen, final |
+| `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:45 IST | 2026-12-17 12:44 IST | frozen, final |
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 09:03 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 09:05 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:09 IST | 2026-12-18 16:51 IST | frozen, final |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `743cd188` 2026-12-30 09:45 IST: Add files via upload
 - `4456c312` 2026-12-30 09:44 IST: Add files via upload
 - `ac75fa6f` 2026-12-30 09:42 IST: Add files via upload
 - `698c0564` 2026-12-30 09:37 IST: Add files via upload
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `713628c1` 2026-12-30 09:09 IST: Add files via upload
 - `b97699b0` 2026-12-30 09:05 IST: Add files via upload
 - `cef76c6b` 2026-12-30 09:03 IST: Add files via upload
-- `36771c76` 2026-12-30 09:00 IST: Add files via upload
