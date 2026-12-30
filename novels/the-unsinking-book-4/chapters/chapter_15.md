@@ -12,7 +12,7 @@ Vey measured the trough at first light with a ruler, wrote the answer in his led
 
 It was the thirteenth morning, and the yard looked like a village after a flood. The washing lines hung bare. The pump stood silent, and a hundred and three people were gathered round a stone trough as if it might speak. The two goats had been entered in Dross's ledger as dependents. He had asked Lowell whether the Founders' Book said anything about goats, and Lowell had turned the pages for a long time and said that the Book was silent on goats, and Dross had said that silence was no excuse, and had written them down under persons of uncertain standing. One of them was now eating the back cover of the House Book. Nobody had the heart to say so.
 
-I stood by the gate with Linnea. She had a bread knife in one hand and her ledger under her arm, and she wasn't looking at the trough at all. She was looking at the great oak doors of the gate, and the iron bar that lay across them in its brackets, and the grey stone that had come through the split planks at the foot of the left-hand door, a hand above the flags, like the nose of a patient animal pushed through a fence.
+I stood by the gate with Linnea. She had a bread knife in one hand and her ledger under her arm, and she wasn't looking at the trough at all. She was looking at the great oak doors of the gate, and the iron bar that lay across them in its brackets, and the gray stone that had come through the split planks at the foot of the left-hand door, a hand above the flags, like the nose of a patient animal pushed through a fence.
 
 "Look at the bar," she said.
 
@@ -50,7 +50,7 @@ She didn't argue. She lifted her pole and set the iron foot of it down on the to
 
 Lucan had come up with a slice of bread in one hand and the scarf wound three times round his neck. He had the look of a boy who has been rehearsing a sentence for a while and has decided to say it before it spoils. "At the Winding House, the Slate prefects talked through the dormitory wall at night. A word said against stone goes into the palms of anyone who has their hands on the other side. They used it to cheat at cards." He bit the bread. "I've lost a great deal of money to it."
 
-"They would hear you," said Linnea slowly. "And so would the grey Warden who walks round them."
+"They would hear you," said Linnea slowly. "And so would the gray Warden who walks round them."
 
 "Not if the wall is deaf," I said. My own voice sounded strange to me. "A hand's width. It's enough for a mouth."
 

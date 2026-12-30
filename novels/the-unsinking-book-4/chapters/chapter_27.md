@@ -32,7 +32,7 @@ Anselm waited until the last of us was settled. He had put his hat on the ground
 
 I watched Linnea's pencil. She was writing small and fast. Her bandaged fingers didn't look as if they could hold it, and she held it.
 
-"There was a captain of the watch," said Anselm. "A Granite man, a good one, dead now. There was a stile, as there is today, and at the stile there was a clerk of the Office. They always sent a clerk. She had a grey book. She stood at the wall the whole night, and she wrote down the time of everything that happened, and when I came off that plate at dawn on a blanket, she wrote down the time of that as well."
+"There was a captain of the watch," said Anselm. "A Granite man, a good one, dead now. There was a stile, as there is today, and at the stile there was a clerk of the Office. They always sent a clerk. She had a gray book. She stood at the wall the whole night, and she wrote down the time of everything that happened, and when I came off that plate at dawn on a blanket, she wrote down the time of that as well."
 
 "She?" said Linnea, not looking up.
 
@@ -102,7 +102,7 @@ I understood then why a man who had once been a Basalt Delver, and a good one, h
 
 Lucan gave a short, startled laugh, and then put his hand over his mouth, and I saw his eyes go bright above it. Sorrel moved a little closer to him along the ground without a word, and sat down against his shoulder.
 
-The fire cracked. Beyond the stile the wind went through the thorn, and the pillars leaned out over all of us, black and silent, with the grey light of the coming dawn still a long way off.
+The fire cracked. Beyond the stile the wind went through the thorn, and the pillars leaned out over all of us, black and silent, with the gray light of the coming dawn still a long way off.
 
 "That's why I didn't cross," said Anselm. "You've thought it was fear. I've let you. It was that the plate knows me. I was afraid that if I stood in it again, it would call me, and I should walk, and not stop, and there would be nobody to say no."
 
@@ -146,6 +146,6 @@ He sat for so long that I thought he wouldn't speak. A coal fell. A log shifted.
 
 "And what did she say?"
 
-He looked at the plate, flat and grey and faintly shining in the last of the firelight, with its dark circle in the middle and its iron ring, and a change came over his face that I had seen once before, on a boy who had lost his hold on a wall.
+He looked at the plate, flat and gray and faintly shining in the last of the firelight, with its dark circle in the middle and its iron ring, and a change came over his face that I had seen once before, on a boy who had lost his hold on a wall.
 
 "She said, 'Then someone is counting,'" said Anselm.

@@ -2,11 +2,11 @@
 
 Henrik Ferrow asked for a bowl of soup, and Vey wrote down the spoonful.
 
-It was the morning of the twelfth day, and the Slate wall had opened for him alone. He had walked up the lane at first light with his gloves on and his grey book under his arm, and the wall had parted in front of him without a sound, as a curtain parts for a person it has been expecting, and shut again behind. Dross, who had been detained at the gate for two days, snapped to attention beside the pump and said in a strangled voice, "I was detained, sir."
+It was the morning of the twelfth day, and the Slate wall had opened for him alone. He had walked up the lane at first light with his gloves on and his gray book under his arm, and the wall had parted in front of him without a sound, as a curtain parts for a person it has been expecting, and shut again behind. Dross, who had been detained at the gate for two days, snapped to attention beside the pump and said in a strangled voice, "I was detained, sir."
 
 "I know," said Ferrow, pleasantly. "I admire the wall."
 
-He had taken the long room as if it were his own. He sat at the head of the table, in the chair Lowell used for the children, with his gloves laid beside his plate and the grey book closed in front of him, and he looked about him with the mild interest of a man in a stranger's garden. Linnea sat at his right hand with the ledger. Lowell stood at his left with the brass goose. Lucan had gone to the end of the table and sat down at the far corner with his back to the window and his eyes on the floor, and I understood that he had chosen it so that Ferrow should have to turn his head to see him, and that Ferrow had noticed and hadn't turned it.
+He had taken the long room as if it were his own. He sat at the head of the table, in the chair Lowell used for the children, with his gloves laid beside his plate and the gray book closed in front of him, and he looked about him with the mild interest of a man in a stranger's garden. Linnea sat at his right hand with the ledger. Lowell stood at his left with the brass goose. Lucan had gone to the end of the table and sat down at the far corner with his back to the window and his eyes on the floor, and I understood that he had chosen it so that Ferrow should have to turn his head to see him, and that Ferrow had noticed and hadn't turned it.
 
 "A bowl, if it's not too much trouble," said Ferrow. "I understand that it has been fourteen hours in the making. I should be sorry to miss it."
 
@@ -74,7 +74,7 @@ For a long time nobody moved. Then Vey wrote a line in his ledger, in a small ha
 
 "Then we should refuse," said Fitch.
 
-"We shouldn't do anything yet," said Linnea. "We have three days, and we have a great deal of paper." She looked up, and I saw that her face was grey with a tiredness I had never seen on it, and that her hand on the ledger was shaking. "And I'd like, if nobody objects, to be allowed to be afraid for a moment first. I've put it under COSTS."
+"We shouldn't do anything yet," said Linnea. "We have three days, and we have a great deal of paper." She looked up, and I saw that her face was gray with a tiredness I had never seen on it, and that her hand on the ledger was shaking. "And I'd like, if nobody objects, to be allowed to be afraid for a moment first. I've put it under COSTS."
 
 Nobody objected. Then Lowell, who had been standing all this while with the goose, set it down on the table with a decisive clunk.
 
@@ -82,7 +82,7 @@ Nobody objected. Then Lowell, who had been standing all this while with the goos
 
 "That's a vote," said Dross, from the pump, with an unmistakable gleam. "I can count a vote."
 
-They came out into the yard, all of them, a hundred and three people and two goats, and stood among the washing lines in the grey light while Lowell climbed on the edge of the trough with the House Book in one hand and explained the matter, which took a long time, and wasn't simple. When he had finished he held up his hand.
+They came out into the yard, all of them, a hundred and three people and two goats, and stood among the washing lines in the gray light while Lowell climbed on the edge of the trough with the House Book in one hand and explained the matter, which took a long time, and wasn't simple. When he had finished he held up his hand.
 
 "The question," he said, "is whether Master Thale should go to the Office on the Speaker's terms. All those in favor."
 
@@ -112,7 +112,7 @@ I waited.
 
 "I've not crossed that stile in thirty years," said Anselm. "I've been in that hut. I built the chimney. It was never a goatherd's." He turned his head, slowly, and looked at me with his dry, tired, patient eyes. "It was the surveyors'. They put their instruments in it, and their boots, and their bed. Your mother slept in it, the summer she measured the Crown. I carried her water up from the spring." He looked at his hands. "Your aunt is sleeping in it now. I didn't tell her. I think she knew."
 
-I couldn't speak. The wind moved the washing, and the long grey light lay on the yard.
+I couldn't speak. The wind moved the washing, and the long gray light lay on the yard.
 
 "I'll tell you the rest," said Anselm. "I will, lad. I give you my word. But not tonight, and not here, and not till I've found the way to say it." He took up the broom. "Go and eat. She would say so."
 

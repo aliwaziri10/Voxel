@@ -68,7 +68,7 @@ I hadn't lifted anything heavy since the roofs. I laid both hands on the iron be
 
 "Rope," said Fitch, and had it round my ankle before I could ask. He had become quick.
 
-The plan was to stand at the window, swing the kettle out on the rope's other end, and let it down on the far side among the children while the grey Warden was at the other corner. It was a good plan, and it lasted as long as it took the kettle to leave the window. A thing that weighs next to nothing doesn't swing. It wanders. It went out over the wall in a slow dreamy way, turning, with its lid chattering, and a little gust came round the gatehouse and took it sideways toward the lane, where the Warden's lamp post stood.
+The plan was to stand at the window, swing the kettle out on the rope's other end, and let it down on the far side among the children while the gray Warden was at the other corner. It was a good plan, and it lasted as long as it took the kettle to leave the window. A thing that weighs next to nothing doesn't swing. It wanders. It went out over the wall in a slow dreamy way, turning, with its lid chattering, and a little gust came round the gatehouse and took it sideways toward the lane, where the Warden's lamp post stood.
 
 "He's turning," said Sorrel from above, in her flat voice. "Barley. He's turning now."
 
@@ -128,7 +128,7 @@ We did it all on the floor of the long room that night, without the dough. Linne
 
 She didn't answer. She put one wrapped hand on the page, clumsily, as one lays a mitten on a table, and left it there. "Your threes are still ears," she said, and her voice wasn't steady, and I looked very hard at the lamp.
 
-That was when Sorrel came in from the yard. She didn't run. She walked, and she walked badly, holding on to the backs of the chairs, and her face was as grey as the Slate.
+That was when Sorrel came in from the yard. She didn't run. She walked, and she walked badly, holding on to the backs of the chairs, and her face was as gray as the Slate.
 
 "I counted it wrong," she said.
 

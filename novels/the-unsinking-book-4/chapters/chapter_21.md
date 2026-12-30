@@ -26,7 +26,7 @@ The boots came along the passage. They stopped beside Fitch. For a long moment n
 
 The boots went on.
 
-I don't know why. I've thought that the man was too tired to see what was in front of him. I've thought, too, that he saw it perfectly and had more urgent matters than a fat boy in his cloak. The lamp went by our crack, and I had one glimpse of a sleeve, very fine and grey, and a hand on the lamp ring with an ink stain on the second finger. Then the study door swung, unlatched, and he stopped.
+I don't know why. I've thought that the man was too tired to see what was in front of him. I've thought, too, that he saw it perfectly and had more urgent matters than a fat boy in his cloak. The lamp went by our crack, and I had one glimpse of a sleeve, very fine and gray, and a hand on the lamp ring with an ink stain on the second finger. Then the study door swung, unlatched, and he stopped.
 
 Lucan was so close to me in the linen that I felt him cease to breathe.
 
@@ -126,13 +126,13 @@ Fitch looked down. He was quiet for a long moment.
 
 "On the arm," he said, "of the coat stand."
 
-Nobody had brought them. They were lying, or hanging, in the upper passage of the Valcourt house, two large wet stockings of House grey with his name stitched inside the tops by his mother.
+Nobody had brought them. They were lying, or hanging, in the upper passage of the Valcourt house, two large wet stockings of House gray with his name stitched inside the tops by his mother.
 
 "He will find them," said Fitch, in a hollow voice.
 
 "He walked past them once," said Lucan. He thought about it. "I expect that he will have them washed."
 
-Anselm was in the yard. He was sweeping in the grey light, among the third rank, who lay asleep on sacks, and he went round them with great care, not to wake a single one. I came down on the end of Fitch's rope in front of him. I didn't wait to be untied.
+Anselm was in the yard. He was sweeping in the gray light, among the third rank, who lay asleep on sacks, and he went round them with great care, not to wake a single one. I came down on the end of Fitch's rope in front of him. I didn't wait to be untied.
 
 "Delver Valcourt sends a message," I said. "He says that the line has been asked about."
 

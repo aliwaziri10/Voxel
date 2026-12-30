@@ -64,7 +64,7 @@ The Valcourt house was dark but for one window on the ground floor. We came in o
 
 It swung open at a touch. The latch was still broken. Inside, the stove was lit.
 
-Beside the stove stood a chair, and on the chair lay a plate with bread and cold meat under a cloth, and on the cloth a sheet of paper folded once. Over the back of the chair, washed and dried and most carefully paired, hung two large stockings of House grey.
+Beside the stove stood a chair, and on the chair lay a plate with bread and cold meat under a cloth, and on the cloth a sheet of paper folded once. Over the back of the chair, washed and dried and most carefully paired, hung two large stockings of House gray.
 
 Lucan looked at the stockings for a long while. He didn't say anything about them. He took up the paper.
 

@@ -8,7 +8,7 @@ We were on the roof of the Winding House at first light, the four of us and a ta
 
 "Coming," said Sorrel, from the very edge of the slates. She was sitting with her boots over the gutter and her eyes shut. "Now."
 
-The Well breathed out. It went across the roofs in one long grey sigh and stirred every sheet in the city, and then it stopped, and Sorrel began to count under her breath. Linnea laid her pen on the tablecloth and watched the cage platform. It wasn't far. From the roof I could see the lip, and the cages hanging dead still in their frames, and the two grey figures at the anchor blocks with their palms turned to the stone.
+The Well breathed out. It went across the roofs in one long gray sigh and stirred every sheet in the city, and then it stopped, and Sorrel began to count under her breath. Linnea laid her pen on the tablecloth and watched the cage platform. It wasn't far. From the roof I could see the lip, and the cages hanging dead still in their frames, and the two gray figures at the anchor blocks with their palms turned to the stone.
 
 "Eighty-one," said Sorrel. "Eighty-two."
 
@@ -112,7 +112,7 @@ CONFIRMED. DARK COUNT. ONE HOLD OPENS A FINGER. COST TO E.T.: ONE FLOAT, TWO HOU
 
 "The finger is the point," she said, in her flattest voice, and I saw that her hand wasn't steady on the pen. "A finger is enough to know that a door can be opened. It's a very long way from a finger to a gate." She underlined it. "But it's not nothing, Thale. It's the first thing we've had that's not nothing."
 
-I was about to answer her when the kitchen door opened, and the Slate boy from the gate came in with a grey envelope held out in front of him in both hands, like a person carrying a dish that might be hot.
+I was about to answer her when the kitchen door opened, and the Slate boy from the gate came in with a gray envelope held out in front of him in both hands, like a person carrying a dish that might be hot.
 
 He didn't meet my eyes. He was perhaps fourteen. He had soup on his cuff.
 

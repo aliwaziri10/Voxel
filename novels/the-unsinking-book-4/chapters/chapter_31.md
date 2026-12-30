@@ -34,11 +34,11 @@ I looked at her.
 
 The girl with the plait had been asleep against Fitch's side like a pup. She sat up with the print of his button on her cheek. When Linnea put it to her she didn't understand what was wanted, and then she did, and she went very still.
 
-"I was at the wall before the light," she said slowly. "We all go. To push." She picked at a thorn in her plait. "There were carts with covers. The man in grey told Obbe to shut it." She stopped with her hand over her mouth. "I'm not to say his name."
+"I was at the wall before the light," she said slowly. "We all go. To push." She picked at a thorn in her plait. "There were carts with covers. The man in gray told Obbe to shut it." She stopped with her hand over her mouth. "I'm not to say his name."
 
 "Then we'll not write it," said Linnea at once, and laid her forearm across my pencil. "Write *the Slate hand*. Go on. Did he fall over?"
 
-"No. He asked if he could wait till the carts were through." The child frowned at the memory. "The grey man said that the Office wasn't able to wait."
+"No. He asked if he could wait till the carts were through." The child frowned at the memory. "The gray man said that the Office wasn't able to wait."
 
 I wrote it. My writing went downhill off the line, and I didn't care, because my heart had begun to beat again in a manner that I hadn't expected.
 
@@ -158,13 +158,13 @@ Ferrow waited.
 
 "There were three carts and twenty-seven sacks. There was a door. You spoke to the hand. The hand asked to wait." The sweat was running into his eyes. "That's two," he whispered, to himself or to me. "That's two times that I've said it."
 
-Ferrow stood perfectly still. The wind moved the hem of the grey coat and nothing else about him. I had wanted to see him angry. What I saw was a man looking into the one drawer that he had always kept tidy.
+Ferrow stood perfectly still. The wind moved the hem of the gray coat and nothing else about him. I had wanted to see him angry. What I saw was a man looking into the one drawer that he had always kept tidy.
 
 "Fifteen years," he said, not to us. "I've signed for coal, for boots, for persons. There was a widow on the lowest Terrace to whom I had promised a window. I put the glass in myself."
 
 Nobody knew what to do with the widow. I've thought about her since. I think that she was real, and that he had kept her carefully, as a thing to take out and look at on nights when he had done the other kind of work.
 
-At length he took out the grey book, found the stub of the torn leaf, and looked at it. He drew off his gloves, both of them, which I had never seen him do. His hands were small and pink and ordinary. He wrote a line, tore it out, and set it on the stile beside mine.
+At length he took out the gray book, found the stub of the torn leaf, and looked at it. He drew off his gloves, both of them, which I had never seen him do. His hands were small and pink and ordinary. He wrote a line, tore it out, and set it on the stile beside mine.
 
 *I did not keep it. H. Ferrow.*
 

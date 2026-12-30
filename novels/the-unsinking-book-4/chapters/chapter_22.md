@@ -72,7 +72,7 @@ Sorrel had been standing under the grating, where a little open air came down fr
 
 I looked at Anselm. He had risen from the bucket so fast that it went over.
 
-We went up to the gatehouse roof, all of us, me on the end of a rope like washing. The morning was clear to the very top of the ridge. The Crown stood there in its broken ring, every pillar leaning out, and at the foot of it was the dark patch of thorn and the small grey lid of the surveyors' hut. No thread stood up from it. I looked until my eyes ran.
+We went up to the gatehouse roof, all of us, me on the end of a rope like washing. The morning was clear to the very top of the ridge. The Crown stood there in its broken ring, every pillar leaning out, and at the foot of it was the dark patch of thorn and the small gray lid of the surveyors' hut. No thread stood up from it. I looked until my eyes ran.
 
 "Cindra has put out the fire at last," said Fitch. "She has been sensible."
 
@@ -120,7 +120,7 @@ Vey climbed the ladder before we had finished. He came up one rung at a time wit
 
 "The barley cart didn't come," he said, when he had taken the book out. "It was due by the paper of shelter. There's a notice on the far side of the new wall. A Warden threw it over, wrapped round a stone." He flattened it. "The Office regrets that rations can't be delivered to a house with which it has no road."
 
-We all looked down at the great grey bar across the Upper Street, with the print of two hundred hands in it. We had been proud of it.
+We all looked down at the great gray bar across the Upper Street, with the print of two hundred hands in it. We had been proud of it.
 
 "How long?" said Linnea.
 

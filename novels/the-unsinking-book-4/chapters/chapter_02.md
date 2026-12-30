@@ -4,7 +4,7 @@ The voice didn't rise. It never did, as I would learn. It spoke as though the ro
 
 "Thank you, Warden. Headmaster, I regret the inconvenience. The city is closing for the safety of everyone in it, and the lower streets will seal behind you in a little while. I'd not wish the Auditor to be caught on the wrong side of his own door. Warden, you'll see them home."
 
-"Madam," said Lowell. His face had gone the grey of old candle wax. "I must ask what has happened."
+"Madam," said Lowell. His face had gone the gray of old candle wax. "I must ask what has happened."
 
 "You must ask nothing at all, Headmaster. You must be quick. Slate doesn't wait."
 
@@ -14,7 +14,7 @@ The hand's width of dark closed. A latch dropped on the far side of it. The cler
 
 We ran.
 
-I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a grey gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that's five," and people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said a word about his dignity. The brass goose said nothing, but it rode high.
+I had never before seen a whole building empty itself. The Hall of the Terraces had been silent as a cupboard when we climbed it. Now every door flew open at once and the stairs were full of clerks with their arms around papers, and Wardens going up two steps at a time, and an old woman in a gray gown holding her spectacles on her nose with one finger. Dross went ahead of us down the stair shouting "Escorted party! Escorted party, make way, that's five," and people did. Fitch picked up Lowell under one arm, like a rolled carpet. The headmaster said a word about his dignity. The brass goose said nothing, but it rode high.
 
 The Upper Street runs down from the Hall to the shaft gate in one long hill, and I knew it as well as I know my own hand, and I didn't recognize it. Carts had stopped where they stood. A woman was shaking a wet sheet out of a window and had forgotten to shake it. At every corner a Granite Warden stood like a post with his palms turned down and his face gone slack and strange, and the cobbles around his boots had a still, heavy look, as if the street had been nailed to the hill.
 
@@ -24,7 +24,7 @@ The Upper Street runs down from the Hall to the shaft gate in one long hill, and
 
 "This week it is today."
 
-I heard the first wall before I saw it. It made a low, patient, grinding sound, like a very large animal turning over in its sleep, and behind us the first wall rose out of the street in a smooth grey slab, already knee high and climbing. Two Wardens knelt at its foot with their hands flat on the cobbles. They didn't look up as we jumped it. Sorrel took it in one bound. Linnea took it in a kind of furious hop, with her brace ringing off the stone and her mouth set in a thin line that I knew better than to help. I went over third and Fitch came last, with Lowell dangling, and the slab caught his heel on the way up and took the shine off his boot.
+I heard the first wall before I saw it. It made a low, patient, grinding sound, like a very large animal turning over in its sleep, and behind us the first wall rose out of the street in a smooth gray slab, already knee high and climbing. Two Wardens knelt at its foot with their hands flat on the cobbles. They didn't look up as we jumped it. Sorrel took it in one bound. Linnea took it in a kind of furious hop, with her brace ringing off the stone and her mouth set in a thin line that I knew better than to help. I went over third and Fitch came last, with Lowell dangling, and the slab caught his heel on the way up and took the shine off his boot.
 
 "That's one," said Dross, in a voice like a boy reciting.
 
@@ -40,7 +40,7 @@ We came round the last bend with the roof of the Winding House in sight, and the
 
 It wasn't like the others. It rose in jerks. A great slab of Slate shuddered up out of the cobbles, three fingers, then two, then four, and stopped, and shuddered again, and at its foot, on his knees, with both palms flat on the stones, was a boy.
 
-He couldn't have been much older than Fitch, and he was a good deal smaller. His grey coat was too big in the shoulders. His face was running with sweat and there was blood in the corner of his mouth, where he had bitten it, and he was staring at the slab as if it were a horse he had been asked to hold and couldn't.
+He couldn't have been much older than Fitch, and he was a good deal smaller. His gray coat was too big in the shoulders. His face was running with sweat and there was blood in the corner of his mouth, where he had bitten it, and he was staring at the slab as if it were a horse he had been asked to hold and couldn't.
 
 "It'll not stop," he said to nobody. He had seen the Warden's coat on Dross and spoke to that. "I was told to take it to the top. I was told if it stopped I should write myself up. I can't stop it. I'll be wrung out in a minute and it'll drop. Please, sir. Please, don't write me up."
 
@@ -48,7 +48,7 @@ He couldn't have been much older than Fitch, and he was a good deal smaller. His
 
 "I can't take your order, Warden," said Dross to the boy. His voice cracked. "It's the Speaker's. I only count."
 
-I looked at the wall. I looked at the boy's white knuckles. Behind us the street was filling up with a low grey roar as the first two walls climbed higher, and at the top of the hill, quite small, a line of Wardens had begun to come down at the run. And in front of us, on the other side of three more fingers of Slate, was the door of the only house I had ever lived in that wasn't Cindra's.
+I looked at the wall. I looked at the boy's white knuckles. Behind us the street was filling up with a low gray roar as the first two walls climbed higher, and at the top of the hill, quite small, a line of Wardens had begun to come down at the run. And in front of us, on the other side of three more fingers of Slate, was the door of the only house I had ever lived in that wasn't Cindra's.
 
 I knew what I could do, and that I shouldn't.
 
@@ -94,7 +94,7 @@ On the three we pulled. There was a sound like a cork leaving a bottle and a lon
 
 Behind the slab a faint voice began to wail. It was the boy. He had got up on his knees and put his face against the stone, and was calling through the gap, though not to us. "I did it wrong. It stopped. I wasn't wrung out, and it stopped. I did it wrong. What do I do now?"
 
-Dross was still lying across Fitch's legs, where the pulling had left him. He sat up slowly. He looked at the slab, which had stopped at a height that no Slate Delver would have stopped it, and at me, and at the faint grey dust on my palm. For a moment I saw him add it up. He was a clever man, Dross. He didn't like to be stupid when he could be right.
+Dross was still lying across Fitch's legs, where the pulling had left him. He sat up slowly. He looked at the slab, which had stopped at a height that no Slate Delver would have stopped it, and at me, and at the faint gray dust on my palm. For a moment I saw him add it up. He was a clever man, Dross. He didn't like to be stupid when he could be right.
 
 He got to his feet, dusted down his coat, and went to the gap.
 
@@ -106,9 +106,9 @@ He got to his feet, dusted down his coat, and went to the gap.
 
 I heard the boy's boots go away on the far side. I heard a long sniff. That sniff sat in my stomach like a stone.
 
-"My arm hurts," said Dross, to nobody. Then he turned, brushed his sleeve, and walked with great dignity up to the gate of the Winding House, where a man in a grey coat was standing on the step.
+"My arm hurts," said Dross, to nobody. Then he turned, brushed his sleeve, and walked with great dignity up to the gate of the Winding House, where a man in a gray coat was standing on the step.
 
-He had been standing there for a good while, I think. He had a grey book in one hand and his gloves on, and he was smiling, and the winding wheel stood still on the roof behind his head. I had never in my life been so glad to see a person and so sure that I shouldn't be.
+He had been standing there for a good while, I think. He had a gray book in one hand and his gloves on, and he was smiling, and the winding wheel stood still on the roof behind his head. I had never in my life been so glad to see a person and so sure that I shouldn't be.
 
 "Ah," said Henrik Ferrow. "Master Thale. And all of you. Early. I hadn't thought the third wall would let you through."
 
@@ -118,4 +118,4 @@ He had been standing there for a good while, I think. He had a grey book in one 
 
 He looked at them for the length of one breath. His smile didn't change. He said nothing about it, and that was the most frightening thing he could have done.
 
-"Mind the step, Master Thale," said Ferrow. "It's lower than it looks." He closed the grey book on one gloved finger. "The Speaker has a message for you. She has asked that you not leave the House. By name, you understand." The smile grew a little. "I thought you should hear it from someone who isn't counting. You are, as far as I can tell, the only person in Highmarch she has found it necessary to name."
+"Mind the step, Master Thale," said Ferrow. "It's lower than it looks." He closed the gray book on one gloved finger. "The Speaker has a message for you. She has asked that you not leave the House. By name, you understand." The smile grew a little. "I thought you should hear it from someone who isn't counting. You are, as far as I can tell, the only person in Highmarch she has found it necessary to name."

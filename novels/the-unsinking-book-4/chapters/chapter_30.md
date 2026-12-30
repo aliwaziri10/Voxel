@@ -52,7 +52,7 @@ The House gate is old. It had held a Slate wall against its face for more than a
 
 "The wall has moved back," said Lucan.
 
-I hadn't heard him come. He was scratched from the thorn and grey with stone dust, and he stood holding his side. "I couldn't get in. I got as far as the Terrace steps. They drew the wall back a pace from the gate at dusk, as a favor, so that the House could open it. And it has opened."
+I hadn't heard him come. He was scratched from the thorn and gray with stone dust, and he stood holding his side. "I couldn't get in. I got as far as the Terrace steps. They drew the wall back a pace from the gate at dusk, as a favor, so that the House could open it. And it has opened."
 
 "Did you see the carts?"
 

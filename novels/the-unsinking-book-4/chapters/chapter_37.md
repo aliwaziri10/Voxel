@@ -4,7 +4,7 @@ The House came up the stair of the Hall like a flood coming up a drain.
 
 I heard it before I saw it. There were feet, a great many, and over the feet there was a noise that I can only describe as a hundred and thirty-eight people trying to ask a question at the same time. A woman was shouting that she wished to see the person in charge. A child was crying with great determination. Somewhere in the middle of it all a man's voice, high and hoarse and entirely sure of itself, was reciting an article of the Founders' charter to nobody.
 
-Dross reached the landing first. He had lost his coat and his hat, and he stood in the doorway in his grey stockings and his shirt, holding the key ring that he had taken from the Warden of the door, and he looked at the room. He looked at the eight men on their knees, and the great drum with its line, and the hole where the wall had been. Then he looked at the Speaker, who sat in her chair among the drifted papers with her hands in her lap and an air of having been caught in her nightgown.
+Dross reached the landing first. He had lost his coat and his hat, and he stood in the doorway in his gray stockings and his shirt, holding the key ring that he had taken from the Warden of the door, and he looked at the room. He looked at the eight men on their knees, and the great drum with its line, and the hole where the wall had been. Then he looked at the Speaker, who sat in her chair among the drifted papers with her hands in her lap and an air of having been caught in her nightgown.
 
 "I've opened everything that I could reach," said Dross, with great dignity. "I count the number of doors at forty. I should like it noted that I didn't lose any."
 
@@ -68,13 +68,13 @@ Linnea put down her pencil.
 
 "I should like to hear the next five words again," said Linnea. "I should like to hear them said by you."
 
-"I beg your pardon," said the Speaker, and a faint color came up under the grey of her skin. "I mean that it shall be supplied. Whether or not the Office is able. Whether the door sticks, or a Slate hand loses his grip, or the Hall's own cellars run out. If the Office hasn't got it, I shall buy it myself, from my own pocket, in the market." She was looking at Ferrow, though she was speaking to Linnea. "I'm sorry for that paper. It was clever, and I shouldn't have allowed it."
+"I beg your pardon," said the Speaker, and a faint color came up under the gray of her skin. "I mean that it shall be supplied. Whether or not the Office is able. Whether the door sticks, or a Slate hand loses his grip, or the Hall's own cellars run out. If the Office hasn't got it, I shall buy it myself, from my own pocket, in the market." She was looking at Ferrow, though she was speaking to Linnea. "I'm sorry for that paper. It was clever, and I shouldn't have allowed it."
 
 Linnea wrote it down. She wrote *whether or not*, and underlined it twice.
 
 There were four more terms. Anselm Brannoch was to hold his post at the Winding House for as long as he wished it, and no Warden was to cross his gate without the headmaster's leave. Cindra Thale was to be paid the pension that had been owed her for eleven years, with the arrears, by the Speaker's own hand. The plate on the ridge was to have no watch set on it, and no Warden at the stile.
 
-"And the fifth," said the Speaker. She had folded her hands in her lap. She wasn't looking at the ledger. She was looking at me. "On the fiftieth day of autumn, which is your birthday, Master Thale, I shall receive you in my Office, as I intended, and tell you everything that I know. All of it. I've kept a grey book for thirty years, and you shall have the pages. I shall not leave out a thing because it's unpleasant."
+"And the fifth," said the Speaker. She had folded her hands in her lap. She wasn't looking at the ledger. She was looking at me. "On the fiftieth day of autumn, which is your birthday, Master Thale, I shall receive you in my Office, as I intended, and tell you everything that I know. All of it. I've kept a gray book for thirty years, and you shall have the pages. I shall not leave out a thing because it's unpleasant."
 
 "And in return?"
 
@@ -96,11 +96,11 @@ Then I looked at the cord on my arm. I had let go of a stone eleven years heavy 
 
 Linnea wrote it.
 
-We went out through the Hall at noon with the whole of the House behind us. I had expected to be tired, and I wasn't. I felt as if I had been emptied and rinsed. Ferrow's Wardens stood in two lines on the great steps with their palms at their sides, and nobody told them to do anything, and as I went down between them I saw that the Slate walls in the Upper Street were sinking back into the cobbles one after another, as if a long breath were going out of the city. The grey doors stood open. The lamps were lit in the middle of the day, for nobody had told the lamplighters that they might stop.
+We went out through the Hall at noon with the whole of the House behind us. I had expected to be tired, and I wasn't. I felt as if I had been emptied and rinsed. Ferrow's Wardens stood in two lines on the great steps with their palms at their sides, and nobody told them to do anything, and as I went down between them I saw that the Slate walls in the Upper Street were sinking back into the cobbles one after another, as if a long breath were going out of the city. The gray doors stood open. The lamps were lit in the middle of the day, for nobody had told the lamplighters that they might stop.
 
 Cindra went down the steps on her door, carried by four Wardens, with Fitch walking at the head of it with his hand on the edge as though he were bringing home a prize cheese. She told the Wardens to mind the step. She told them it was very much lower than it looked. They minded it.
 
-At the foot of the Upper Street, by the shaft gate, stood a large man in a grey coat with an apple in his hand.
+At the foot of the Upper Street, by the shaft gate, stood a large man in a gray coat with an apple in his hand.
 
 "Very interesting boy," said Brindle.
 
@@ -108,7 +108,7 @@ He held out the apple. It was a good one, red, with the shine still on it. I too
 
 The House gate lamp was out.
 
-I saw it as we came round the corner, the iron bracket over the gate with its small glass lantern, and I stopped. I had never seen it dark. Somebody had always tended it, in all the years I had lived there, and it had been the first thing I looked for as a small boy coming up from the market, that little yellow point over the gate, with the shaft beyond it and the whole of the Well like a held breath. Now it hung in the daylight, grey and unlit, and I couldn't go in under it.
+I saw it as we came round the corner, the iron bracket over the gate with its small glass lantern, and I stopped. I had never seen it dark. Somebody had always tended it, in all the years I had lived there, and it had been the first thing I looked for as a small boy coming up from the market, that little yellow point over the gate, with the shaft beyond it and the whole of the Well like a held breath. Now it hung in the daylight, gray and unlit, and I couldn't go in under it.
 
 Lowell had come up beside me with the goose. He didn't say a word. He took a taper out of his coat, and a flint, and he put them both in my hand.
 

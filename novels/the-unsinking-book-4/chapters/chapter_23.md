@@ -56,11 +56,11 @@ It hadn't occurred to me that she was frightened. It should have. Under a roof s
 
 "Wind," said Sorrel, at last, and her whole voice changed.
 
-The pipe ended in a tank of black stone with a little grey daylight lying on top of it. The water was up to our chins and so cold that I couldn't speak. The spring-house was a low stone box with a slatted door, and in the corner, above a shelf, stood an iron wheel.
+The pipe ended in a tank of black stone with a little gray daylight lying on top of it. The water was up to our chins and so cold that I couldn't speak. The spring-house was a low stone box with a slatted door, and in the corner, above a shelf, stood an iron wheel.
 
 On the floor by the wheel sat a man.
 
-He was small and bald, in a grey smock, with a lantern that had burned out and a flask and the heel of a loaf, and he had the largest ears that I've ever seen on a human being. He had been asleep. When two drowned children came up out of his tank he opened his eyes and looked at us, and didn't scream. He put his hands over his ears.
+He was small and bald, in a gray smock, with a lantern that had burned out and a flask and the heel of a loaf, and he had the largest ears that I've ever seen on a human being. He had been asleep. When two drowned children came up out of his tank he opened his eyes and looked at us, and didn't scream. He put his hands over his ears.
 
 "Not so loud," said the pipe-man.
 
@@ -80,7 +80,7 @@ I had forgotten. I had been nailed down under the hill for so long, and I had sp
 
 It's ten paces to the hut. She walked them with my ankle in her fist and me bobbing behind like a kite. The door was shut. There was no smoke, and no sound, and the latch was stiff with cold. Above us the pillars of the Crown leaned out against a white sky, much farther than I had seen them before.
 
-The hut was one room. A bed, a table, a chimney with a heap of grey ash, and along the wall a shelf of glass jars clouded with dust. The basket stood on the table. There were cores in it, set out in a row, neatly, and one whole apple, which somebody was saving.
+The hut was one room. A bed, a table, a chimney with a heap of gray ash, and along the wall a shelf of glass jars clouded with dust. The basket stood on the table. There were cores in it, set out in a row, neatly, and one whole apple, which somebody was saving.
 
 Cindra lay on the floor by the chimney with the iron poker in her hand and the end of it against the pipe where it came through the wall. Her left leg wasn't lying as a leg should.
 
@@ -90,7 +90,7 @@ Nothing. I couldn't get down to her. I hung under the rafters like a lamp and sa
 
 Her eyes opened. They wandered about the floor for a while, and then they came up, slowly, and found me.
 
-"You great fool," said Cindra. Her lips were grey. "Get down off my ceiling. You're letting the heat out."
+"You great fool," said Cindra. Her lips were gray. "Get down off my ceiling. You're letting the heat out."
 
 There was no heat. I began to laugh, and it turned into the other thing, and the other thing is heavy. It's the heaviest thing I know. I came down on my knees beside her so hard that the jars rang, and put my forehead on her shoulder, and she brought up the hand without the poker and laid it on the back of my head.
 

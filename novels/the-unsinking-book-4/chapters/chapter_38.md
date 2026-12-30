@@ -30,7 +30,7 @@ I didn't say anything. I remembered it. I had stood there so long that my feet h
 
 "The other thing," said Ferrow, "is the stile."
 
-He put his hand inside his coat. I tensed, and saw him see it, and he stopped. He took the hand out again, slowly, and showed it to me empty, and then he put it back, and brought out the grey book.
+He put his hand inside his coat. I tensed, and saw him see it, and he stopped. He took the hand out again, slowly, and showed it to me empty, and then he put it back, and brought out the gray book.
 
 It was the small one. I knew it. I had seen it in his glove for a year and a half, clipped open to a clean page. This wasn't clean. It was worn soft at the corners and thick with writing, and he opened it near the end, to a leaf that had been torn and mended with a strip of paper, and held it out to me on his flat palm, as one holds out a lump of sugar to a horse.
 
@@ -66,7 +66,7 @@ The sun had gone behind the roof. The lamp over the gate was a small yellow bead
 
 He turned on the bench, so that he sat full toward me. I think it was the first time that I had ever seen him look at a person without arranging his face first.
 
-"On the fiftieth day she will tell you everything. She will keep her word. She will give you the grey books, and she will answer what you ask, and she won't lie." He said it quietly. "She won't tell you what she means to do, because she hasn't made up her mind. She told me last night. She means to seal the plate."
+"On the fiftieth day she will tell you everything. She will keep her word. She will give you the gray books, and she will answer what you ask, and she won't lie." He said it quietly. "She won't tell you what she means to do, because she hasn't made up her mind. She told me last night. She means to seal the plate."
 
 "Seal it."
 
@@ -92,7 +92,7 @@ I looked at him for a long time. I had thought that if I ever had the chance, I 
 
 "I'll remember it."
 
-"Yes. I think that you will." He got to his feet, and put the grey book back into his coat, and stood for a moment looking at the lamp. "I should be disappointed if you didn't."
+"Yes. I think that you will." He got to his feet, and put the gray book back into his coat, and stood for a moment looking at the lamp. "I should be disappointed if you didn't."
 
 I don't know what made me say it. It was the lamp, I think, or the word *son.* I said, "If you're at the stile on the fifty-first day, I'll take the Standing out of your men."
 
@@ -124,7 +124,7 @@ She held it to the lamp. She read it twice. I watched her go over it with her pe
 
 "So he lied."
 
-"No." She said it slowly. "It was true when he wrote it. He hadn't told you. He wrote it down in plain words on the leaf, eleven years ago, that he *would,* and then he left it standing there, in his own hand, saying that he had, for eleven years. A thing in a grey book is the truth. It doesn't matter if it hasn't happened yet." She looked up. "He didn't change a word of what she said. He only corrected himself. It's the first time that I've ever known him to do it."
+"No." She said it slowly. "It was true when he wrote it. He hadn't told you. He wrote it down in plain words on the leaf, eleven years ago, that he *would,* and then he left it standing there, in his own hand, saying that he had, for eleven years. A thing in a gray book is the truth. It doesn't matter if it hasn't happened yet." She looked up. "He didn't change a word of what she said. He only corrected himself. It's the first time that I've ever known him to do it."
 
 "What does that mean?"
 

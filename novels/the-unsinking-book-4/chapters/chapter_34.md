@@ -22,13 +22,13 @@ I had laced Dross's boots as tight as the string would go. They were no use for 
 
 I didn't care to think about that, and thought about nothing else.
 
-The window was the third from the corner on the upper floor. It was as tall as two men and it had been taken out of its frame. I saw it fill with lamplight a little before dawn. Then an iron drum was run forward to the sill on small wheels, and it was so large that it took three Wardens to set the chocks, and it was wound with grey line from one flange to the other. A hundred nights of splicing. It looked like the biggest ball of darning wool in the world.
+The window was the third from the corner on the upper floor. It was as tall as two men and it had been taken out of its frame. I saw it fill with lamplight a little before dawn. Then an iron drum was run forward to the sill on small wheels, and it was so large that it took three Wardens to set the chocks, and it was wound with gray line from one flange to the other. A hundred nights of splicing. It looked like the biggest ball of darning wool in the world.
 
 "Go now," said Lucan. "While they're looking at it."
 
 I went down the back of the counting house and along a gutter and round the corner of the Hall, and after that there was only the wall. I put my fingers in the joints of the stones and let out just so much of the cold that my own weight was about the weight of a cat. Sorrel paid out the line behind me. I didn't look down. I looked down almost at once.
 
-There's nothing to see. That's the dreadful part. There's rock going away, grey, and then darker grey, and then a color that isn't a color. My stomach went down into it without me. I clung with my cheek against the stone and couldn't move my hands, and the wind pushed at my back, idly, and I thought, she looked at this. She stood on the north lip and paid a line into this, two springs and two autumns, and did sums.
+There's nothing to see. That's the dreadful part. There's rock going away, gray, and then darker gray, and then a color that isn't a color. My stomach went down into it without me. I clung with my cheek against the stone and couldn't move my hands, and the wind pushed at my back, idly, and I thought, she looked at this. She stood on the north lip and paid a line into this, two springs and two autumns, and did sums.
 
 I moved my left hand.
 
@@ -80,7 +80,7 @@ There was a long silence.
 
 The chocks came out. The drum turned over once, groaning, and the lead came off the sill above my head, a lump of dull metal as big as a loaf, and dropped past my shoulder, so near that the wind of it moved my hair. The line followed it, hissing.
 
-It ran for a long while. I hung beside it and watched the knots go by, one to every ten fathoms, too fast to count and then, as the weight of the line itself began to drag against it, not so fast. Somebody above was calling them. My arms grew dead. The sky behind the Terraces went from grey to the color of a shell. I moved my feet by inches, one and then the other, and wound my elbow through the bracket, and waited.
+It ran for a long while. I hung beside it and watched the knots go by, one to every ten fathoms, too fast to count and then, as the weight of the line itself began to drag against it, not so fast. Somebody above was calling them. My arms grew dead. The sky behind the Terraces went from gray to the color of a shell. I moved my feet by inches, one and then the other, and wound my elbow through the bracket, and waited.
 
 "Three hundred," said the caller, an age later, and his voice was hoarse.
 
@@ -94,7 +94,7 @@ His eyes didn't change at all. Nothing in his face moved. He looked at me for ab
 
 "There," said Anselm, after a little. "That's the weight on the bottom."
 
-Nobody in the room breathed. I could tell. I didn't breathe myself. The line hung beside my ear, perfectly straight and grey and still, going down farther than any light had ever gone, and the wind couldn't stir it.
+Nobody in the room breathed. I could tell. I didn't breathe myself. The line hung beside my ear, perfectly straight and gray and still, going down farther than any light had ever gone, and the wind couldn't stir it.
 
 It twitched.
 
@@ -116,6 +116,6 @@ Anselm didn't let go. I think that he had been holding that cord in his mind eve
 
 "Em!" My aunt had seen the line at the end of my leg, or else she had simply known. "Em, do not. *Do not.*"
 
-I had one arm through the bracket and a line round my ankle that would take me home. I could have kept both. I watched the old man grow small against the grey, still holding on, turning over, with no Gift that was any use to him and nothing under him at all.
+I had one arm through the bracket and a line round my ankle that would take me home. I could have kept both. I watched the old man grow small against the gray, still holding on, turning over, with no Gift that was any use to him and nothing under him at all.
 
 I pulled the knot off my ankle, let go of the bracket, and took in all my weight.

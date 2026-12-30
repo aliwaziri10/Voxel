@@ -44,7 +44,7 @@ The last person to come up the path was Anselm.
 
 He had no broom. For the second time in my life I saw him with his hands empty, and for the second time I didn't like it. He wore the brown coat. He walked slowly up the goat path with his hat held against his chest, as men walk behind a coffin, and at the stile he stopped, and stood there, and didn't lift his foot.
 
-Nobody said a word. Lucan had put down the shafts. Fitch stood with a sack of barley on each shoulder and an expression of pain. A little wind came over the ridge and moved the grey grass at the foot of the wall, and the pillars stood and leaned and waited.
+Nobody said a word. Lucan had put down the shafts. Fitch stood with a sack of barley on each shoulder and an expression of pain. A little wind came over the ridge and moved the gray grass at the foot of the wall, and the pillars stood and leaned and waited.
 
 It was Cindra who spoke. She had been propped on her door against the nearest pillar with three blankets round her and a face the color of tallow, and she lifted her voice in the same tone in which she had once told a cage master where to put his license.
 
@@ -148,7 +148,7 @@ Anselm rolled off me. He sat up. He didn't let go of my belt.
 
 "Thirty years ago," he said, "it did that to me."
 
-He was grey to the lips. In the dark I could see his big hands trembling in his lap.
+He was gray to the lips. In the dark I could see his big hands trembling in his lap.
 
 "I was forty. I was a Basalt Delver and I had a good name, and I walked to the middle of that plate in my sleep, as you did, and I didn't stop. I walked until my knees folded under me. They carried me down the hill in a blanket." He swallowed. "I've thought for thirty years that it wanted my Gift. That's what it took. I thought it was greedy."
 

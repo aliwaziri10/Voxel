@@ -90,7 +90,7 @@ I did what I always do. I flinched, and the cold went out of me in a rush, and m
 
 He was already there. He put his palm flat over the joint, the whole width of the seam, and shut his eyes, and I saw the Clay come into his hand as a faint warm flush on the skin. The old iron sagged under it like wax by a candle. It ran, and closed, and cooled, and the jet died in his fingers to a dribble and a drip.
 
-"It was a poor joint," said Lucan, a little grey. "Somebody made it badly, a very long time ago, and was never told."
+"It was a poor joint," said Lucan, a little gray. "Somebody made it badly, a very long time ago, and was never told."
 
 "Everyone is told sooner or later," said Linnea. "Question seven. I shall ask it again. Will you put out the fire?"
 
@@ -158,7 +158,7 @@ The pipe knocked again. Four.
 
 Stop.
 
-It wasn't Cindra's hand. It was so clean and so patient that I could almost see the man, sitting beside a stone tank on a roof, in a grey coat, with a small book on his knee. And then the roar in the iron began to change. It dropped a note, and then another, as a crowd drops its voice when somebody enters the room. The water thinned. It dwindled to a hiss, and a trickle, and a long hollow breathing in the empty pipe.
+It wasn't Cindra's hand. It was so clean and so patient that I could almost see the man, sitting beside a stone tank on a roof, in a gray coat, with a small book on his knee. And then the roar in the iron began to change. It dropped a note, and then another, as a crowd drops its voice when somebody enters the room. The water thinned. It dwindled to a hiss, and a trickle, and a long hollow breathing in the empty pipe.
 
 Above us, through the floor, out in the yard, the spout coughed. It coughed again. Then it stopped.
 

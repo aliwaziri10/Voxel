@@ -84,7 +84,7 @@ The ink came away. The soap was another matter. It was warm all the way through 
 
 At noon the Slate boy came.
 
-Dross brought him to the gate and stood him on the step like a parcel. He was in the grey coat that was too big at the shoulder, and he had been crying, and he had washed his face in a trough to hide it, and the wash had left tracks. "That's one," said Dross, to the air. "Warden of the third rank, Slate. By the Examiner's order he's posted to the gate of the House, to stand watch, until the Examiner says otherwise."
+Dross brought him to the gate and stood him on the step like a parcel. He was in the gray coat that was too big at the shoulder, and he had been crying, and he had washed his face in a trough to hide it, and the wash had left tracks. "That's one," said Dross, to the air. "Warden of the third rank, Slate. By the Examiner's order he's posted to the gate of the House, to stand watch, until the Examiner says otherwise."
 
 "What for?" said Fitch.
 
@@ -102,7 +102,7 @@ By dusk I couldn't stand it. I took one of Fitch's buns from the tin without ask
 
 The boy looked at the bun as if it might be a trap. Then he took it in both hands and ate the whole of it in three bites, like a dog. He hadn't eaten since yesterday, I think.
 
-"They say it was my Gift," he said, when he could. "They don't say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens don't give out. He says a Warden who gives out on a wall has no business in a grey coat. I can't go home until I know what I did. I've lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
+"They say it was my Gift," he said, when he could. "They don't say it to me. They say it near me." He rubbed his sleeve across his nose. "My father says Slate Wardens don't give out. He says a Warden who gives out on a wall has no business in a gray coat. I can't go home until I know what I did. I've lain awake all night going over it, and I did everything right. I did it the way I was taught. And it just went out of me. Like a lamp."
 
 I opened my mouth. The truth was right there. It sat on my tongue, plain and small and entirely mine to give him: it wasn't you, it was me. I had a ring of cold in my palm and I put it on your wall, and your wall is the only wall in Highmarch that stands at that height, and every hour you stand here I'm the reason.
 

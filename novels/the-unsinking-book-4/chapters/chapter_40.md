@@ -16,7 +16,7 @@ I hadn't thought about that until we reached the gate. It stood where it had alw
 
 There were forty of us on the hill. I hadn't meant it to be so many. But when the news ran down the Upper Street, as news does, that the Speaker was going up to the Crown with the boy who had no Band, the whole of the House had put on its boots, and so had half the third rank, and the cook, and two clerks of the Office who stood at the back looking as though they hoped nobody would ask them why. Cindra came on her door, carried by four Granite Wardens who had asked to do it, with the poker across her lap. The goose came too, walking, and nobody had the heart to send it home.
 
-The stile stood where it had stood on the first night. It was only a step of two flat stones in a dry wall. Beyond it the ground rose a little, bare and grey, to the ring of the pillars, black against a sky going the color of a pigeon's wing, and every one of them leaned away. The plate lay in the middle. The dust on it was flat as flour.
+The stile stood where it had stood on the first night. It was only a step of two flat stones in a dry wall. Beyond it the ground rose a little, bare and gray, to the ring of the pillars, black against a sky going the color of a pigeon's wing, and every one of them leaned away. The plate lay in the middle. The dust on it was flat as flour.
 
 Ferrow was at the stile.
 
@@ -82,7 +82,7 @@ Fitch sat down on the ground with his hands on the cord. Lucan sat behind him, a
 
 I stepped onto the plate.
 
-It was cold. That's all. It was cold, flat, grey, worn rock, with a skin of dust, and my boots made a small dry noise as they went. I took one step. Two. The hum started at the third. I knew it before I heard it. It came up through my soles like a cat's purr through a floor, and the dust began to hop in small rings round my ankles, and behind me, from the ring of faces, I heard Cindra say sharply, "Em."
+It was cold. That's all. It was cold, flat, gray, worn rock, with a skin of dust, and my boots made a small dry noise as they went. I took one step. Two. The hum started at the third. I knew it before I heard it. It came up through my soles like a cat's purr through a floor, and the dust began to hop in small rings round my ankles, and behind me, from the ring of faces, I heard Cindra say sharply, "Em."
 
 "I know."
 
@@ -136,7 +136,7 @@ I heard someone behind me begin to cry. I didn't turn round. I've never learned 
 
 The ring moved.
 
-It didn't open. It only lifted, a little, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, grey with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
+It didn't open. It only lifted, a little, on one side, the width of a finger, and the warm wind came up round it, and through the crack, slowly, as a snake comes out of a hole, something pale pushed up into the light. It was a cord. It was a fathom of waxed hemp, thin as a bootlace, gray with a long time in the dark, and it lay across my palm as if it had been put there by a hand.
 
 I held it. I didn't have to ask whose it was. I had been reading her cord for fifty days. There was a knot at one end. I put my thumb on it. I knew that one. It was three, a gap, and one. *It is I.*
 

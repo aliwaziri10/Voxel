@@ -14,7 +14,7 @@ Sorrel lay flat with her ear to the slates. Lucan took one arm and I took the ot
 
 My boots were a hand clear of the slates. I had been lifting all week, and it didn't go away overnight as it once had. Fitch saw them, and without a word he took hold of my ankle and didn't let go of it again until we reached the top Terrace.
 
-The Valcourt house turned its back on the Well. We came at it from that side, the blind side, where there was nothing but grey stone and a drain and one small shutter high under the eaves. Lucan looked up at it for a long while.
+The Valcourt house turned its back on the Well. We came at it from that side, the blind side, where there was nothing but gray stone and a drain and one small shutter high under the eaves. Lucan looked up at it for a long while.
 
 "The boot room," he said. "It doesn't latch. I used to go out by it."
 

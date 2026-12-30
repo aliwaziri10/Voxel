@@ -140,7 +140,7 @@ Linnea took up the paper again and read the four names twice. Then, down the lef
 
 "You're not on the list. You're in the book for another reason." She shut the ledger on her finger. "I've not worked out what yet."
 
-Lucan stood. He wound the green scarf once more round his throat, and I saw that the sky in the window had gone from black to the grey of a wet slate. He would have to be in his bed before the maid came. He got as far as the door and stopped there, with crumbs on his coat. Behind him, through the open kitchen door, I could see Cindra asleep in the chair by the stove with her boots on and a ladle in her fist.
+Lucan stood. He wound the green scarf once more round his throat, and I saw that the sky in the window had gone from black to the gray of a wet slate. He would have to be in his bed before the maid came. He got as far as the door and stopped there, with crumbs on his coat. Behind him, through the open kitchen door, I could see Cindra asleep in the chair by the stove with her boots on and a ladle in her fist.
 
 "One thing more," said Lucan. "I didn't climb a hill only to read you a list. My family has a door under the Under Street. It hasn't been opened in my lifetime, and my father has forgotten that it exists. I have the key." He didn't look at Cindra. He was careful not to. "It opens once. Before that order reaches the gates, I can get one person out of Highmarch. One. Not two. Not a family. And not you, Thale, since you have a paper of your own and they would count you gone within the hour."
 

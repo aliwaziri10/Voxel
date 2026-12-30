@@ -2,9 +2,9 @@
 
 I brought him over the sill like a man bringing a sack of flour through a door, and set him down on the boards, and my knees went.
 
-It was a long room. I had seen it only from underneath, as a lamp-colored slot in the wall, and from inside it was far larger than I had thought, with a ceiling that went up into shadow and a floor of black polished planks. The great drum lay on its side with its chocks knocked out and its flanges still wound with grey line, and the line ran from it across the planks and out through the open window and down into the Well, and it didn't move. The air smelled of ink and cold tea.
+It was a long room. I had seen it only from underneath, as a lamp-colored slot in the wall, and from inside it was far larger than I had thought, with a ceiling that went up into shadow and a floor of black polished planks. The great drum lay on its side with its chocks knocked out and its flanges still wound with gray line, and the line ran from it across the planks and out through the open window and down into the Well, and it didn't move. The air smelled of ink and cold tea.
 
-There were eight Granite Wardens in the room. They stood in a ring round the walls on every side but the window, as the paper had said, with their palms turned to the floor and their feet planted wide. They had stood so since before dawn. Every one of them was grey in the face. Sweat ran off their jaws and dripped onto the planks in front of their boots, and one of them was shaking from the shoulders down, as a horse shakes when it's asked for one more mile. They weren't looking at me. They were looking at nothing, at the middle distance, as men do who have been told that if they let go the roof will come in.
+There were eight Granite Wardens in the room. They stood in a ring round the walls on every side but the window, as the paper had said, with their palms turned to the floor and their feet planted wide. They had stood so since before dawn. Every one of them was gray in the face. Sweat ran off their jaws and dripped onto the planks in front of their boots, and one of them was shaking from the shoulders down, as a horse shakes when it's asked for one more mile. They weren't looking at me. They were looking at nothing, at the middle distance, as men do who have been told that if they let go the roof will come in.
 
 My aunt sat in the poor chair by the wall with her splinted leg out in front of her on a footstool, and a rug over her knees, and her poker across her lap. Somebody had given her tea. She had drunk it. When she saw me she didn't say a word. She put the back of her hand to her mouth, and held it there.
 
@@ -14,7 +14,7 @@ I hadn't noticed. I took hold of the edge of the drum and put my boots down hard
 
 In front of the window, with her back to the Well and her face to the room, sat the Speaker.
 
-I don't know what I had expected. A larger person. Somebody tall, I think, with a long grey face and a chain of office, who would look like a wall. She was a small woman in a plain dark gown, with grey hair pinned flat and spectacles hanging on a cord, and a smear of ink on the cuff of her right sleeve. She sat very upright in a chair with arms. She had a pencil in her lap. Her hands lay on top of it, folded, and they weren't quite steady, and I think she had been looking at them when I came in.
+I don't know what I had expected. A larger person. Somebody tall, I think, with a long gray face and a chain of office, who would look like a wall. She was a small woman in a plain dark gown, with gray hair pinned flat and spectacles hanging on a cord, and a smear of ink on the cuff of her right sleeve. She sat very upright in a chair with arms. She had a pencil in her lap. Her hands lay on top of it, folded, and they weren't quite steady, and I think she had been looking at them when I came in.
 
 "Master Thale," said the Speaker.
 
@@ -22,7 +22,7 @@ It was the voice from behind the door. It was dry, and patient, and tired. It wa
 
 "I should like to say that it's a pleasure. It's not, and I don't think that either of us would believe me. Will you tell me what you did?"
 
-Ferrow stood at her shoulder. He had his knife in his hand, the small one with the bone handle, held low against his leg. I don't think he knew it was there. He hadn't looked at me. He was looking past me, at the window, at the grey line running out over the sill, and I saw his throat move.
+Ferrow stood at her shoulder. He had his knife in his hand, the small one with the bone handle, held low against his leg. I don't think he knew it was there. He hadn't looked at me. He was looking past me, at the window, at the gray line running out over the sill, and I saw his throat move.
 
 "Every Standing in this Hall slipped," said the Speaker. "Not one or two. All of them. For the space of three breaths. I have eight Granite hands in this room, and they've not been relieved since midnight, and for three breaths they were eight men holding up nothing. The door of the Hall came open of itself. A Slate wall in the east court sat down in the road." She said it very quietly, as a person reads out a list. "Was that you?"
 
@@ -40,7 +40,7 @@ Ferrow stood at her shoulder. He had his knife in his hand, the small one with t
 
 Behind her, down in the dark, something rang.
 
-It was the iron frame of the drum. The grey line had stirred on the planks, and the whole great flange hummed like a bell, and the sound ran through the floor and into my boots and the bones of my feet. Three. The Wardens' heads came up. A long rest.
+It was the iron frame of the drum. The gray line had stirred on the planks, and the whole great flange hummed like a bell, and the sound ran through the floor and into my boots and the bones of my feet. Three. The Wardens' heads came up. A long rest.
 
 One.
 
@@ -134,7 +134,7 @@ It was the hardest thing I've ever done. It was like closing a door against a cr
 
 It was then that Sorrel's voice came down.
 
-She was on the roof. I knew it was she, because I'd have known her voice in a gale, and it was a gale she was shouting into. It came in at the open window out of the grey morning, thin and high and perfectly clear.
+She was on the roof. I knew it was she, because I'd have known her voice in a gale, and it was a gale she was shouting into. It came in at the open window out of the gray morning, thin and high and perfectly clear.
 
 "It's breathing OUT!"
 
@@ -142,15 +142,15 @@ I turned my head. Nobody in that room moved. I think that nobody understood.
 
 "It's breathing out! Everyone down! It's breathing OUT!"
 
-The first thing that came was the silence. The wind, which had been blowing steadily across the lip all that morning, dropped to nothing. The vines in the window stopped moving. The grey line lay perfectly still. For the length of a long breath the whole Well held itself, and I knew what it was holding, and I hadn't the time to say.
+The first thing that came was the silence. The wind, which had been blowing steadily across the lip all that morning, dropped to nothing. The vines in the window stopped moving. The gray line lay perfectly still. For the length of a long breath the whole Well held itself, and I knew what it was holding, and I hadn't the time to say.
 
 Then it let go.
 
-I've never heard a sound like it, and I don't hope to. It came up the Well wall. It was bigger than wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of grey line behind it.
+I've never heard a sound like it, and I don't hope to. It came up the Well wall. It was bigger than wind. It was a column, a solid, rushing, enormous thing, a breath that had been held for thirty years and a month of days and had been let out all in one go. It took the whole of the window wall in one blow. The frame went like paper. Every sheet in the room flew up to the ceiling and hung there, and the great black drum began to slide, grinding, across the floor, trailing its mile of gray line behind it.
 
 "Stand!" shouted Ferrow. It was the first time I ever heard him use his voice. "Stand, you dogs, *stand!*"
 
-They stood. I don't think that anyone could have said how. Eight men, who had stood since midnight, who were grey and shaking and empty, put their palms to the floor and gave what they had, and the planks stopped. The floor held. It held like a ship's deck in a storm, with the whole room leaning toward the hole in the wall, and the chair of the Speaker went skidding across the boards, and Ferrow caught it, one-handed, by the arm.
+They stood. I don't think that anyone could have said how. Eight men, who had stood since midnight, who were gray and shaking and empty, put their palms to the floor and gave what they had, and the planks stopped. The floor held. It held like a ship's deck in a storm, with the whole room leaning toward the hole in the wall, and the chair of the Speaker went skidding across the boards, and Ferrow caught it, one-handed, by the arm.
 
 I had my aunt. I don't remember getting her. I had her under the arms with my feet braced against the iron of the drum frame and the wind trying to peel the two of us off the floor like a coat. Anselm was on his face with both burned hands locked round the leg of the poor chair, and he was bellowing a thing that sounded like a Delver's hymn.
 
@@ -162,7 +162,7 @@ I held it for the count of a hundred. I've never counted so slowly.
 
 When it was over the quiet was so great that I could hear the paper coming down.
 
-It came down slowly, sheet by sheet, all over the room, settling on the boards and the Wardens' shoulders and the Speaker's lap. Somebody was coughing. The eight men had gone down on one knee, one after another, as a row of reeds goes down, and they stayed there with their heads hanging, and nobody told them to get up. The window wall was gone. There was nothing in it at all but morning, and the grey, endless, lifting mist of the Well.
+It came down slowly, sheet by sheet, all over the room, settling on the boards and the Wardens' shoulders and the Speaker's lap. Somebody was coughing. The eight men had gone down on one knee, one after another, as a row of reeds goes down, and they stayed there with their heads hanging, and nobody told them to get up. The window wall was gone. There was nothing in it at all but morning, and the gray, endless, lifting mist of the Well.
 
 The Speaker had her hand over her mouth. She took it away.
 

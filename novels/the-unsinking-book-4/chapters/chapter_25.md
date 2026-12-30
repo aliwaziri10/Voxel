@@ -12,7 +12,7 @@ The note climbed. The dust on the plate began to jump. It didn't blow, for there
 
 At the stile the young Warden dropped his chair pole. It rang on the wall. He looked at the plate, and at his captain, and went away down the goat path without waiting to be told, holding his sore hand out in front of him as if the air had bitten it. The other one went after him. The chair stayed where it was, on its side.
 
-Ferrow didn't run. He stood at the stile in his grey coat with one glove on the top stone, and I saw the grit dance under his fingers. He took the hand away. He put it behind his back. Then he took one step backward, only one, with the care of a man stepping off a ladder in the dark.
+Ferrow didn't run. He stood at the stile in his gray coat with one glove on the top stone, and I saw the grit dance under his fingers. He took the hand away. He put it behind his back. Then he took one step backward, only one, with the care of a man stepping off a ladder in the dark.
 
 That's a small thing to say about a man. But I had seen him walk into our House through a wall of angry children, and sit at our table, and eat our soup. I had never seen him give up one inch of ground.
 
@@ -64,7 +64,7 @@ There are words that would have sent me up like a kite anywhere else in the worl
 
 "I'll want it in writing."
 
-"I had hoped that you'd ask," said Ferrow, and took out his grey book and a little silver pencil.
+"I had hoped that you'd ask," said Ferrow, and took out his gray book and a little silver pencil.
 
 I thought about Linnea, who reads every page from the bottom up. She says that the line with the fewest words is the one that costs you. Ferrow wrote in a small clear hand, tore the leaf out along its fold, laid it on the top of the stile, and stepped back from it, as one steps back from a dog that one hasn't yet decided to trust. I went up and read it with my hands behind me.
 
@@ -130,17 +130,17 @@ Sorrel knelt on the other side. In her flat voice she began to give the price of
 
 When it was over she lay quite white with her eyes shut, breathing like a bellows, and the surgeon bound the leg in new splints and said that it was to take no weight whatever for a month, not for the Speaker herself. Then she washed her hands in the bucket and went back over the stile without a word to Ferrow, who raised his hat to her back.
 
-Sorrel had left the door the moment the leg was set. She stood at the far edge of the ring, where the ridge dropped away, with the whole of Highmarch lying below her in its grey cloth of roofs. She stood there a long while.
+Sorrel had left the door the moment the leg was set. She stood at the far edge of the ring, where the ridge dropped away, with the whole of Highmarch lying below her in its gray cloth of roofs. She stood there a long while.
 
 "Emrys," she said, in a voice that I hadn't heard her use. "Barley."
 
-I went to look. Far down the Upper Street, past the House, was the great grey bar of the wall with the print of two hundred hands in it, and a cart was standing at the foot of it. As I watched, a door opened in the middle of the stone, as a mouth opens, and the cart went in.
+I went to look. Far down the Upper Street, past the House, was the great gray bar of the wall with the print of two hundred hands in it, and a cart was standing at the foot of it. As I watched, a door opened in the middle of the stone, as a mouth opens, and the cart went in.
 
 Sorrel didn't cry. She said the price of barley to herself, twice, very quietly, as other people say a prayer.
 
-I stood beside her and looked at the little door in the grey wall, and I knew what I had done. I had sold thirty-three days of my life for soup. It was the most expensive soup in the world, and I could think of no other way to have bought it. I knew exactly what Linnea would write in the third column, and I knew that she would write it without a single remark, which is the worst way of all.
+I stood beside her and looked at the little door in the gray wall, and I knew what I had done. I had sold thirty-three days of my life for soup. It was the most expensive soup in the world, and I could think of no other way to have bought it. I knew exactly what Linnea would write in the third column, and I knew that she would write it without a single remark, which is the worst way of all.
 
-Ferrow rose when the light began to turn yellow. He folded the grey book into his coat and lifted a hand, and the two Wardens came back up the path, wary of the stile, for the chair. He didn't leave at once. He stood with his glove on the top of the stile, where the grit lay still now, and he spoke as a man does who's giving back change.
+Ferrow rose when the light began to turn yellow. He folded the gray book into his coat and lifted a hand, and the two Wardens came back up the path, wary of the stile, for the chair. He didn't leave at once. He stood with his glove on the top of the stile, where the grit lay still now, and he spoke as a man does who's giving back change.
 
 "One thing more, which isn't in the paper, because it's not a term but a courtesy. The plate keeps its own hours. If you wake in the night and hear it begin, don't walk toward it."
 

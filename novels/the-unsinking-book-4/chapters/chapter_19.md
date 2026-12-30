@@ -14,7 +14,7 @@ Linnea had the rope. She hadn't got it in her hands, which were no use. She had 
 
 "I couldn't possibly," said Fitch, shocked, and sat on the rope beside her instead.
 
-So I talked from there. I hung over the wall on my stomach in the thin early light, with the print of a stranger's hand under my cheek, and looked down into the Upper Street. It was a strange sight. The road that had run all the way to the Hall now ran all the way to a blank grey face and stopped. Lowell stood at the foot of it with the House Book clasped to his chest and his bare ankles showing under his gown. Ferrow stood three paces off, drawing his gloves tighter, one finger at a time. Up the hill behind him the Wardens were waking at their crossings and feeling about for their hats.
+So I talked from there. I hung over the wall on my stomach in the thin early light, with the print of a stranger's hand under my cheek, and looked down into the Upper Street. It was a strange sight. The road that had run all the way to the Hall now ran all the way to a blank gray face and stopped. Lowell stood at the foot of it with the House Book clasped to his chest and his bare ankles showing under his gown. Ferrow stood three paces off, drawing his gloves tighter, one finger at a time. Up the hill behind him the Wardens were waking at their crossings and feeling about for their hats.
 
 "Master Thale," said Ferrow. "You look rested. No. That's a courtesy. You look dreadful."
 
@@ -52,7 +52,7 @@ Behind me there was a small stir, and Fitch's voice, hoarse. "Emrys. Ask him abo
 
 I passed the question over the wall. I didn't know what else to do with it.
 
-Lowell stood a long moment with his mouth working. Ferrow took out his grey book, looked at it, and put it away again. I'll say that for him. He waited.
+Lowell stood a long moment with his mouth working. Ferrow took out his gray book, looked at it, and put it away again. I'll say that for him. He waited.
 
 "Tell Miss Drummond," said Lowell at last, "that the bear gets home. It's on the last page but one. She's to read it. She will read it very badly, with no voices at all, and the child is to be told that it's nevertheless correct." He drew back his arm. "Catch."
 
@@ -60,7 +60,7 @@ A man who has spent his life sitting down doesn't throw well. The Book went up c
 
 "The Book is in the House," said Lowell. "Vey has the stamps. That's two doors that he hasn't got." He turned round to Ferrow and offered his wrist, though nobody had asked for it. "I shall require a coat," he said. "And I should like it recorded that I'm walking."
 
-"It shall be recorded," said Ferrow. He took off his own grey coat, shook it, and put it round the old man's shoulders. It was the worst thing I saw him do. It was done so kindly.
+"It shall be recorded," said Ferrow. He took off his own gray coat, shook it, and put it round the old man's shoulders. It was the worst thing I saw him do. It was done so kindly.
 
 "It's recorded," said Linnea, from the ground. She couldn't see over the wall. She had heard every word. "Vey. Write it. He walked."
 

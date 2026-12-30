@@ -22,7 +22,7 @@ I had wanted her to be angry with me. It would have been easier. I had stood on 
 
 "That I'm a fool."
 
-"You're a person who was holding a fever, a broken leg, and a man in a grey coat who has been doing this since before you were born. If I write fool I shall have to write it in several columns." She took up her pencil between two fingers. "I'm writing that he meant it from the start. That's more useful."
+"You're a person who was holding a fever, a broken leg, and a man in a gray coat who has been doing this since before you were born. If I write fool I shall have to write it in several columns." She took up her pencil between two fingers. "I'm writing that he meant it from the start. That's more useful."
 
 Fitch had been taking stock of the food. It hadn't taken him long. He came round the pillar with the sack held upside down and shook it, and one grain of barley dropped out and lay on the stone, and he looked at it for a long time with real feeling.
 
@@ -34,7 +34,7 @@ Fitch had been taking stock of the food. It hadn't taken him long. He came round
 
 "You'll have it," said Fitch, in a voice that I had never heard him use to anybody, "and you'll have the skin, because the skin is the part that stays with you." He knelt down by the door and fed her with the handle of the spoon turned toward himself, and she was so astonished that she opened her mouth.
 
-Sorrel stood at the drop. She had been there since the grey light. She didn't turn when I came up beside her.
+Sorrel stood at the drop. She had been there since the gray light. She didn't turn when I came up beside her.
 
 "There's one smoke," she said. "The kitchen. There should be two. The second is the copper for the wash." She waited. "They're saving wood."
 
@@ -112,7 +112,7 @@ Anselm's hand closed on the brim of his hat until the straw cracked.
 
 Dross noted it. He was very slow. Ferrow didn't wait for him, but turned and went down with the chair swaying after him, and Dross stayed bent over his book on the far side of the wall, writing and writing, much more than any time requires.
 
-"I'm to note the time," said Dross, to the page. "I've noted it. I have also a count which I wasn't asked for, and which is therefore not an order, and I don't see that there's anybody to whom I'm forbidden to say it, provided that I say it to myself." He licked his pencil. "At first light there were three carts at the foot of the wall. Loaded. Twenty-seven sacks. At first light the door was open. I counted a grey Warden speak to the Slate hand. I counted the Slate hand kneel. After which there was no door."
+"I'm to note the time," said Dross, to the page. "I've noted it. I have also a count which I wasn't asked for, and which is therefore not an order, and I don't see that there's anybody to whom I'm forbidden to say it, provided that I say it to myself." He licked his pencil. "At first light there were three carts at the foot of the wall. Loaded. Twenty-seven sacks. At first light the door was open. I counted a gray Warden speak to the Slate hand. I counted the Slate hand kneel. After which there was no door."
 
 None of us moved.
 
@@ -132,7 +132,7 @@ The afternoon dragged. Cindra's fever came up again and she talked about flour. 
 
 Lucan hadn't come back.
 
-Evening came. Ferrow didn't climb for his answer. He didn't need to. He sent up one lantern to stand at the stile, to show that he was waiting, and the light burned there while the sky turned from grey to brown.
+Evening came. Ferrow didn't climb for his answer. He didn't need to. He sent up one lantern to stand at the stile, to show that he was waiting, and the light burned there while the sky turned from gray to brown.
 
 "Barley," said Sorrel suddenly. It wasn't the price. It was the voice she uses for weather. "Somebody is on the path. Not the path. Beside it. In the thorn."
 

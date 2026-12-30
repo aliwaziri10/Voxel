@@ -24,7 +24,7 @@ Lowell had brought the Book, open to the page, and he didn't give me anything. H
 
 Cindra had been carried in on her door, and she didn't say anything at all for a while. She set the lid of the flour bin on my knees.
 
-I knew it. I had known it all my life. It was a plain round lid of grey wood, scrubbed pale in the middle where a hundred hands had lifted it, and on the underside there were marks in blue chalk, rubbed and rubbed over, so that they were nearly gone. Market sums. My mother had done them there, as she had done everything, in the dark, where she could think.
+I knew it. I had known it all my life. It was a plain round lid of gray wood, scrubbed pale in the middle where a hundred hands had lifted it, and on the underside there were marks in blue chalk, rubbed and rubbed over, so that they were nearly gone. Market sums. My mother had done them there, as she had done everything, in the dark, where she could think.
 
 "I never scrubbed the last line," said Cindra. "I moved the flour into another bin, and I left that one empty, and I told myself it was because the lid was cracked. It wasn't cracked." She looked at the wall. "I thought that you might want it today."
 
@@ -42,7 +42,7 @@ I hadn't heard her come in. She had the ledger under one arm. She bent over the 
 
 Anselm came last. He stood in the door with his bandaged hands held in front of him, as if they were two loaves that he was afraid of dropping, and his hat under his arm. He didn't say happy birthday. He said, "Hold out your hand."
 
-It was a stone. It lay in the white cloth that bound his palm, flat and grey and river-polished, about the size of a hen's egg cut in half. I knew where it was from before he spoke. It had that cold, bright, scoured look that comes of lying for a long time at the foot of a great drop.
+It was a stone. It lay in the white cloth that bound his palm, flat and gray and river-polished, about the size of a hen's egg cut in half. I knew where it was from before he spoke. It had that cold, bright, scoured look that comes of lying for a long time at the foot of a great drop.
 
 "I went to the north lip," said Anselm. "Where the line went down. There's a little shelf under it where the water runs. I thought that you'd be wanting one."
 
@@ -66,7 +66,7 @@ And on the fiftieth day, at the third hour of the morning, I went up the Upper S
 
 "That's two hundred and twelve," said Dross, at the top. "I wish to say that I've missed them."
 
-It was the same anteroom. Same grey walls, same bench, same tall window open on the great grey nothing of the Well. The clerk stood in the middle of it with his bone spool in his hand and his long pale face turned to the ceiling, and when we came in he bowed to me, quite low.
+It was the same anteroom. Same gray walls, same bench, same tall window open on the great gray nothing of the Well. The clerk stood in the middle of it with his bone spool in his hand and his long pale face turned to the ceiling, and when we came in he bowed to me, quite low.
 
 "Master Thale," said the clerk. "I'm obliged to say that the ninth space is dry again. I've looked at it every morning. I thought that you'd wish to know."
 
@@ -76,11 +76,11 @@ It was the same anteroom. Same grey walls, same bench, same tall window open on 
 
 The inner door stood wide.
 
-I don't know what I had thought was in there. I had thought of it so often, since the first day of autumn, with the hand's width of dark and the smell of cold tea, that I had made it into a cave. It was a room. It was a plain high room with a plain desk, and along three walls of it, from the floor to the ceiling, there were books. They were all the same. They were small and grey and soft at the corners, and there were hundreds of them, in rows, with a date on every spine in a clerk's neat hand.
+I don't know what I had thought was in there. I had thought of it so often, since the first day of autumn, with the hand's width of dark and the smell of cold tea, that I had made it into a cave. It was a room. It was a plain high room with a plain desk, and along three walls of it, from the floor to the ceiling, there were books. They were all the same. They were small and gray and soft at the corners, and there were hundreds of them, in rows, with a date on every spine in a clerk's neat hand.
 
 The fourth wall was a window.
 
-It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with an old friend, and beyond the glass the great grey depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
+It was the same as the others on that floor, a tall window with no curtain, but it was larger. It took up the whole of the wall. And it looked at the Well. The desk was set sideways to it, at an angle, so that anyone sitting at the desk would have her face turned a little to the side, as a woman sits at a table with an old friend, and beyond the glass the great gray depth went down and down with the vines hanging into it, and the light came up off it faintly, like light off water.
 
 "I had the desk moved," said the Speaker, "the week after your mother went. I've not looked at the city since."
 
@@ -88,7 +88,7 @@ She stood up from behind it. She was in the same plain dark gown, with the ink o
 
 "Please sit. All of you. Mr. Lowell, I'm obliged. Miss Drummond, you may bring your book, I should be offended if you didn't."
 
-We sat. She didn't. She went to the shelves and took down the first of the little grey books, from the far left-hand end of the bottom row, and put it in my hands.
+We sat. She didn't. She went to the shelves and took down the first of the little gray books, from the far left-hand end of the bottom row, and put it in my hands.
 
 It weighed almost nothing. The cover was soft as a glove. Inside, in a hand that I shouldn't have known for hers, round and quick and small, there was a date, and under it, a line.
 
@@ -108,7 +108,7 @@ And the Speaker told me, standing at her window with her back to us all, the res
 
 "You have the weight," said the Speaker. "I didn't know it then. I knew only that the child of the woman who had gone down was, on the day of her going, a child whose mother had walked to a place that took people because they were *heavy.* I don't mean in body. I mean in what they held. It took Brannoch's pride. It took your mother's question. And I watched you, Master Thale, from the age of five, and I watched you carry a stone that I could see from the Hall, and I thought, he's the heaviest child I've ever seen."
 
-I didn't say anything. I was holding the little grey book, and I couldn't feel my hands.
+I didn't say anything. I was holding the little gray book, and I couldn't feel my hands.
 
 "On the day before yesterday," said the Speaker, "I made a decision. I shall tell you what it was, because I've promised to tell you everything, and because Henrik has told you already."
 
@@ -122,16 +122,16 @@ Nobody in the room moved. Linnea's pencil stopped.
 
 "It'll not take me."
 
-"That's what I want to be told." She came and stood in front of me. She wasn't tall. I could see the grey in her parting. "I'm asking you to prove it, Master Thale. I'm not able to stop you, and I've stopped trying. I only ask that you show me, with your own feet, that the thing under that stone doesn't want you. If it does, I'll seal it, and I'll do it over your body if I must, and I'll weep. And if it doesn't, I shall not."
+"That's what I want to be told." She came and stood in front of me. She wasn't tall. I could see the gray in her parting. "I'm asking you to prove it, Master Thale. I'm not able to stop you, and I've stopped trying. I only ask that you show me, with your own feet, that the thing under that stone doesn't want you. If it does, I'll seal it, and I'll do it over your body if I must, and I'll weep. And if it doesn't, I shall not."
 
 "Then you'll hold your hand."
 
 "I shall hold my hand," said the Speaker. "I shall tell Henrik that I was wrong again. It's a thing that I've found I can do."
 
-I stood up. I put the little grey book on the desk, carefully, in the exact place that I had taken it from.
+I stood up. I put the little gray book on the desk, carefully, in the exact place that I had taken it from.
 
 "I'll go tonight," I said.
 
-"Yes. I thought that you would." She drew a long breath. She looked past me at Lowell, and at Linnea with her ledger, and at the great grey window with the Well behind it. Her mouth did a thing that I shouldn't have expected from it. It wasn't a smile. It was very nearly the opposite.
+"Yes. I thought that you would." She drew a long breath. She looked past me at Lowell, and at Linnea with her ledger, and at the great gray window with the Well behind it. Her mouth did a thing that I shouldn't have expected from it. It wasn't a smile. It was very nearly the opposite.
 
 "In that case," said the Speaker, "I shall come with you. I've been guarding that wall for thirty years, and I've never once gone over it. I mean to see what it is that I've been guarding."

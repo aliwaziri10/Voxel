@@ -18,7 +18,7 @@ At the front door, Dross's head came up like a dog's at a whistle. "Eleven," he 
 
 We went out through the wash yard, past the pump and the long lines of sheets, and over the back wall where the ivy was thickest. I had Cindra's rope off my ankle and my belt of river stones buckled tight, and the stones held me down like bricks on a tablecloth, though not by much. Every step I took, my boots wanted to leave the ground a little, and I had to put them down hard. Sorrel walked ahead of me in her cut-down coat with her hands in her sleeves. She had stopped talking when we left the House, which was how I knew she was frightened.
 
-Highmarch at dusk was the strangest place I've ever walked through. Nothing moved. The lamps had been lit as usual, but nobody was under them. Every window was shuttered and every door was shut, and in the side lanes the great grey Slate walls stood across the ends of the streets like giants who had sat down to wait. At every crossing a Granite Warden stood with his palms turned to the ground, and I could feel the street holding still under each one, heavy and stiff, as if the whole city had been told to hold its breath. We kept to the lanes. We went the long way, by the tanners' backs and the old bell yard, where nobody goes, and the road began to tilt upward under us.
+Highmarch at dusk was the strangest place I've ever walked through. Nothing moved. The lamps had been lit as usual, but nobody was under them. Every window was shuttered and every door was shut, and in the side lanes the great gray Slate walls stood across the ends of the streets like giants who had sat down to wait. At every crossing a Granite Warden stood with his palms turned to the ground, and I could feel the street holding still under each one, heavy and stiff, as if the whole city had been told to hold its breath. We kept to the lanes. We went the long way, by the tanners' backs and the old bell yard, where nobody goes, and the road began to tilt upward under us.
 
 The ridge road leaves Highmarch behind the House, and it's a poor sort of road. It was made for goats, and for the people who tend them, and for one old man who sweeps a yard. It climbs through bare stone and thorn bushes up to the highest ridge above the Well, where the Crown stands, and in thirty years I don't think more than a dozen people had gone up it on purpose. About halfway there was a gate.
 
@@ -30,7 +30,7 @@ He was broad and silent, and he was eating an apple.
 
 "Brindle," whispered Sorrel, and stopped, and I stopped with her.
 
-He hadn't seen us yet. He stood with his heavy boots planted and his palms turned down on the stone, and his jaw moved slowly on the apple. It was the same grey coat. It was the same still, tired face. I had seen that man hold a landing against the Well's breath for the length of a count of ten and come out of it with his knees folding like paper. He wasn't a man you could creep past, and I didn't have to ask whether he knew who we were. He had a little grey book in his coat. He had drawn a ring in it, with his own hand. I had watched him do it.
+He hadn't seen us yet. He stood with his heavy boots planted and his palms turned down on the stone, and his jaw moved slowly on the apple. It was the same gray coat. It was the same still, tired face. I had seen that man hold a landing against the Well's breath for the length of a count of ten and come out of it with his knees folding like paper. He wasn't a man you could creep past, and I didn't have to ask whether he knew who we were. He had a little gray book in his coat. He had drawn a ring in it, with his own hand. I had watched him do it.
 
 And I was afraid.
 
@@ -60,7 +60,7 @@ Sorrel didn't stop talking. We went by him close enough to touch the sleeve of h
 
 "You weren't listening to a word." She sounded quite pleased. "It's the voice that matters. It's like a rope."
 
-The sky above the ridge was the color of an old pot. The thorns gave out, and the road wound up the last steep slope between slabs of bare grey rock, and there it was.
+The sky above the ridge was the color of an old pot. The thorns gave out, and the road wound up the last steep slope between slabs of bare gray rock, and there it was.
 
 I hadn't seen the Crown since the end of the spring before last, and I had forgotten what it did to the back of the neck. It's a ring of pillars on the top of a hill, broken in places, with gaps between them where others have fallen. They're taller than any house in Highmarch, and square, and very old, and they lean. Every one of them leans outward, away from the middle of the ring, and the middle of the ring faces the Well. Nobody knows who built them. The House says the Founders did. The House says that about everything.
 
@@ -82,7 +82,7 @@ Sorrel sat on the wall on his other side and put her head back and shut her eyes
 
 "No," said Anselm. "It's not."
 
-For a while none of us said anything. Behind the pillars the evening light was going out. Every one of the great stones leaned away from the Well, black against the grey, like a ring of people who have all seen the same terrible thing behind them and are trying not to turn round.
+For a while none of us said anything. Behind the pillars the evening light was going out. Every one of the great stones leaned away from the Well, black against the gray, like a ring of people who have all seen the same terrible thing behind them and are trying not to turn round.
 
 "I've not been past this stile in thirty years," said Anselm.
 

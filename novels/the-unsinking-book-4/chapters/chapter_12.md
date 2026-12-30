@@ -10,7 +10,7 @@ Lucan weighed what a coat weighs, and I was holding him over a drop of four stor
 
 "I know that too. Don't kick."
 
-We were crossing the gap between the Winding House roof and the roof of the tanners' loft, which was the width of a street and four stories above it, in the dark of the eleventh night. The Slate wall rose out of the lane below like a grey cliff. Beyond it the street ran on empty and lamp-lit, with a Warden at every crossing, and I could see the top of the nearest one's head, perfectly round, turned upward in the lamplight like a coin. I had Lucan by the wrist. I had the cold spread out of my hand into his sleeve, a single thin film of it, and I had never held one so for so long. I had taken the weight off people before, in a hurry, for the length of a breath. I had never carried one across a street.
+We were crossing the gap between the Winding House roof and the roof of the tanners' loft, which was the width of a street and four stories above it, in the dark of the eleventh night. The Slate wall rose out of the lane below like a gray cliff. Beyond it the street ran on empty and lamp-lit, with a Warden at every crossing, and I could see the top of the nearest one's head, perfectly round, turned upward in the lamplight like a coin. I had Lucan by the wrist. I had the cold spread out of my hand into his sleeve, a single thin film of it, and I had never held one so for so long. I had taken the weight off people before, in a hurry, for the length of a breath. I had never carried one across a street.
 
 It wasn't the ring. It was the other thing, the oldest thing I could do, the first Altitude, the one Cindra's rope had been tied against since I was nine. A touched thing, lightened. He weighed no more than his scarf, and he hung from my hand like a leaf from a twig, and when I jumped he came with me, and we went over the street together in a long slow arc with the whole city turning underneath.
 
@@ -68,7 +68,7 @@ I breathed out. I breathed out longer than that. We came down onto the slates in
 
 "I'll knit you another," said Sorrel. "It's a good scarf. It's the only one I've seen that works."
 
-The cistern was on the roof of the Hall, as Vey had drawn it. It was bigger than I had thought. A great square tank of grey stone, brimming and black, with a coping round its rim and a smell of cold iron coming off it, and at either end a bronze valve as big as a dinner plate, green with age. The Hall was dark. I could see no Wardens. The Office had closed, I thought, and gone to bed.
+The cistern was on the roof of the Hall, as Vey had drawn it. It was bigger than I had thought. A great square tank of gray stone, brimming and black, with a coping round its rim and a smell of cold iron coming off it, and at either end a bronze valve as big as a dinner plate, green with age. The Hall was dark. I could see no Wardens. The Office had closed, I thought, and gone to bed.
 
 Lucan put his palm on the north valve.
 
@@ -84,7 +84,7 @@ We ran. We went back the way we had come, over the gap and the ridge and the gap
 
 The wall was alive.
 
-They were kneeling in a ring round its foot, in the lamplight, thirty or forty of them, in Slate grey with their sleeves rolled and their palms flat on the stone. They weren't men. I saw that at once. They were boys, and some of them were girls, no older than the children on our stair, and a few of them were younger. Their heads nodded. Their eyes were shut. They were pushing the wall, a hand's width a night, as Ferrow had pushed a paper across a table. They were taking it in turns, kneeling, with a grey Warden walking round them like a shepherd.
+They were kneeling in a ring round its foot, in the lamplight, thirty or forty of them, in Slate gray with their sleeves rolled and their palms flat on the stone. They weren't men. I saw that at once. They were boys, and some of them were girls, no older than the children on our stair, and a few of them were younger. Their heads nodded. Their eyes were shut. They were pushing the wall, a hand's width a night, as Ferrow had pushed a paper across a table. They were taking it in turns, kneeling, with a gray Warden walking round them like a shepherd.
 
 One of them was asleep on his knees. His hands had slid a little way down the stone, and his head had dropped on his chest, and the wall under his palms was growing, I thought, by the thickness of a hair.
 
@@ -92,7 +92,7 @@ One of them was asleep on his knees. His hands had slid a little way down the st
 
 The nearest of them looked up.
 
-It was a girl, perhaps twelve, with a thin pale face and a plait coming loose. She looked up at the roof, and I knew she could see us, against the grey of the sky, three shapes on the ridge-line, and one of them with his boots a finger's width off the slates. She looked at me for the length of a breath. I saw her mouth open.
+It was a girl, perhaps twelve, with a thin pale face and a plait coming loose. She looked up at the roof, and I knew she could see us, against the gray of the sky, three shapes on the ridge-line, and one of them with his boots a finger's width off the slates. She looked at me for the length of a breath. I saw her mouth open.
 
 Then she shut it. She turned her eyes down to the stone, and put her palms against it, and began again to push.
 

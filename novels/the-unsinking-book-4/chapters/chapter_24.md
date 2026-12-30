@@ -6,7 +6,7 @@
 
 "I don't mean to fight him. I mean to hit him."
 
-I didn't give her the poker. I put my eye to the crack. Ferrow was a long way down the goat path, a small upright figure in a new grey coat, coming up without any hurry, and stopping now and then to look at the view. Behind him came two Wardens with a chair slung between poles. It was an empty chair. I looked at it for a long while before I understood whom it was for.
+I didn't give her the poker. I put my eye to the crack. Ferrow was a long way down the goat path, a small upright figure in a new gray coat, coming up without any hurry, and stopping now and then to look at the view. Behind him came two Wardens with a chair slung between poles. It was an empty chair. I looked at it for a long while before I understood whom it was for.
 
 I counted what we had. A woman with a broken leg who weighed as much as two of me. A child in wet clothes. A boy with one boot. We couldn't carry her down, for there was only the one path and he was on it. We couldn't take her through the pipe. If we stayed, she would be put in the chair and borne away to the Office, comfortably, and in a day or two a polite card would go to the groundskeeper of the Winding House to say that she was asking for him.
 
@@ -38,7 +38,7 @@ It hurt. That was new. It wasn't the drunken airy feeling, or not only that. It 
 
 So we went up the hill, the door floating at the height of Sorrel's chest with my aunt on it, and me floating behind it holding on by my fingers with my legs trailing out, and Sorrel in front with her chin down, towing the both of us into the wind like a very small horse.
 
-It's a strange thing to be pulled up a ridge feet first. I saw the whole city go by the wrong way round, laid out below us in the early light. I had never seen it from so high with the walls up. They ran across every street in Highmarch in great grey bars, one behind another, down the whole length of the hill to the shaft, and between them the roofs lay folded like a hand of cards that somebody had been told not to play. It looked as though a child had drawn a large sum, and ruled it, and was waiting for the answer.
+It's a strange thing to be pulled up a ridge feet first. I saw the whole city go by the wrong way round, laid out below us in the early light. I had never seen it from so high with the walls up. They ran across every street in Highmarch in great gray bars, one behind another, down the whole length of the hill to the shaft, and between them the roofs lay folded like a hand of cards that somebody had been told not to play. It looked as though a child had drawn a large sum, and ruled it, and was waiting for the answer.
 
 "I've been carried," said Cindra to the sky, "once. I was three."
 
@@ -82,11 +82,11 @@ Nothing happened. He laid the other one beside it. He frowned. He shut his eyes 
 
 "Sir," he said, "there's no ground."
 
-There was ground. I was lying on it. It was short turf and grey stones, and it was cold, and I could feel it under my cheek. I could feel my own weight, plain and ordinary, which I hadn't felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels weren't lifting at all.
+There was ground. I was lying on it. It was short turf and gray stones, and it was cold, and I could feel it under my cheek. I could feel my own weight, plain and ordinary, which I hadn't felt in a week. The ache had gone out of my arms. I had been wrung out like a rag not a minute before, and I was lying there as fresh as if I had slept a week, and my heels weren't lifting at all.
 
 It was very quiet. I noticed that as I lay there. On the hill outside the wall the wind had been tugging at the thorn and the grass, and a bird somewhere had been complaining of the hour. Inside the ring there was none of it. The grass didn't move. The air lay on my face like a hand. It was the quiet of a room in which somebody has just stopped speaking, and I had the strongest feeling, with my cheek on that cold turf, that somebody had.
 
-I got up on my knees. I looked at Cindra. She had gone quite still on the door, with her eyes shut and her face grey and wet, and when I put the back of my hand to her cheek it was hot as a stove lid.
+I got up on my knees. I looked at Cindra. She had gone quite still on the door, with her eyes shut and her face gray and wet, and when I put the back of my hand to her cheek it was hot as a stove lid.
 
 "It's only the leg," she said, without opening her eyes. "Don't fuss. I've had worse."
 
@@ -104,6 +104,6 @@ The young Warden got up. He took one step back toward the wall, and then another
 
 "He isn't coming over," said Sorrel. She hadn't let go of the latch. "Why isn't he coming over?"
 
-I didn't answer. I was looking at the ring. The pillars stood all round us, leaning out, taller than any house, and in the middle of them there was no grass at all, only a wide flat plate of bare grey rock. Sorrel got up. She walked a few steps toward it, stopped, and turned her face to the sky with the look that she wears when there's weather.
+I didn't answer. I was looking at the ring. The pillars stood all round us, leaning out, taller than any house, and in the middle of them there was no grass at all, only a wide flat plate of bare gray rock. Sorrel got up. She walked a few steps toward it, stopped, and turned her face to the sky with the look that she wears when there's weather.
 
 "It's not coming from the Well," she said. She sounded very young. "Emrys. It's coming from under us."

@@ -50,7 +50,7 @@ That was the thing I hadn't expected. I had thought of a tunnel, a drain, a craw
 
 I looked.
 
-They came down out of the vault like teeth. Three of them, three great slabs of grey Slate hanging in a row across the street, each as thick as a door, each one the root of a wall far above us in the city. They had come down through the old stone as the walls went up. The nearest was a handspan from the floor. The gap beneath it was no wider than a loaf of bread.
+They came down out of the vault like teeth. Three of them, three great slabs of gray Slate hanging in a row across the street, each as thick as a door, each one the root of a wall far above us in the city. They had come down through the old stone as the walls went up. The nearest was a handspan from the floor. The gap beneath it was no wider than a loaf of bread.
 
 "Walls have feet," said Lucan. "I didn't know they went this deep."
 
@@ -82,13 +82,13 @@ Sorrel went like an eel. Lucan went after her, with his lantern scraping. I got 
 
 "Cindra!"
 
-She stopped. The rock had settled onto her shoulders like a yoke. I saw her whole body take it. I saw her arms shake and her knees go down and her face go grey, and the slab, which ought to have driven her flat, stopped.
+She stopped. The rock had settled onto her shoulders like a yoke. I saw her whole body take it. I saw her arms shake and her knees go down and her face go gray, and the slab, which ought to have driven her flat, stopped.
 
 "I can carry a cage," said Cindra, through her teeth. "I've carried forty. Get your hands out of my road."
 
 "Lucan!" I cried.
 
-He was already there, with both hands on the nearest lamp-post stump. He pressed. The Clay in him ran down his arms into the iron like warm wax, and the old stump bent and thickened and rose, a black iron prop, until its head met the underside of the Slate with a ringing note. "Now," he said, grey with effort. "Now, hauler. Slide."
+He was already there, with both hands on the nearest lamp-post stump. He pressed. The Clay in him ran down his arms into the iron like warm wax, and the old stump bent and thickened and rose, a black iron prop, until its head met the underside of the Slate with a ringing note. "Now," he said, gray with effort. "Now, hauler. Slide."
 
 She slid. She came out from under the seal on her belly with the basket still on her arm, and the slab, relieved of her, dropped the last finger onto Lucan's prop with a sound like a great door closing. Dust sifted down. Nobody spoke. Cindra sat up, very slowly, and looked at her hands.
 

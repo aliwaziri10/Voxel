@@ -2,7 +2,7 @@
 
 The carriage that came for us was so large that Dross counted it twice and was dissatisfied both times.
 
-"That's one carriage," he said, in the House yard, in the grey of the ninth evening. "That's four horses. That's a driver, and a second man standing up behind, who has nothing to do. That's eleven windows. I've never seen a carriage with eleven windows."
+"That's one carriage," he said, in the House yard, in the gray of the ninth evening. "That's four horses. That's a driver, and a second man standing up behind, who has nothing to do. That's eleven windows. I've never seen a carriage with eleven windows."
 
 "It's the Valcourts," said Linnea. "They don't own anything with fewer."
 
@@ -46,7 +46,7 @@ She let the curtain fall. For a time the only sounds were the wheels and Dross t
 
 "That you'd take the whole of the Under Street on your back for her." She turned back to the window. "I'm recording that I'd help you lift it."
 
-The Valcourt house stood at the top of the highest Terrace, a long grey building with no windows on the side that faced the Well and a great many on the other. A boy took our coats. Another opened a door. A third, in a green coat, bowed to Dross, which no one had ever done, and led us down a hall so long and high that our footsteps came back to us from the far end like a second party following. And at the end of it, framed in the door of the dining room, in a clean white shirt with my green scarf still wound round his neck three times, stood Lucan.
+The Valcourt house stood at the top of the highest Terrace, a long gray building with no windows on the side that faced the Well and a great many on the other. A boy took our coats. Another opened a door. A third, in a green coat, bowed to Dross, which no one had ever done, and led us down a hall so long and high that our footsteps came back to us from the far end like a second party following. And at the end of it, framed in the door of the dining room, in a clean white shirt with my green scarf still wound round his neck three times, stood Lucan.
 
 "Thale," he said. "Drummond. The Warden, whom I don't know."
 
@@ -80,7 +80,7 @@ We ate. I won't describe it, because Linnea has described it for the record in f
 
 "Nine servants have seen it," said Lucan. "They have all decided that they haven't. It's the most loyal thing that has ever been done for me, and I don't know a single one of their names." He said it lightly, and then he looked at the nearest footman, a boy of perhaps sixteen with a tray, and his face changed. "I shall learn them," he said, to nobody. "If I'm spared."
 
-A grey Warden stood at the door the whole time, with his hands behind him and his face like a shut shutter. He was Ferrow's, and he was there to remember what we said, and we said nothing at all that was worth remembering, with enormous care. Lucan talked about the weather in the Terraces. Linnea talked about the price of candles. I talked about the Well, in the way of a boy who knows nothing about it, and at the third mention of the postern my heart jumped, and the chair dropped away from under me, and Linnea's pole took me by the belt before the Warden had turned his head.
+A gray Warden stood at the door the whole time, with his hands behind him and his face like a shut shutter. He was Ferrow's, and he was there to remember what we said, and we said nothing at all that was worth remembering, with enormous care. Lucan talked about the weather in the Terraces. Linnea talked about the price of candles. I talked about the Well, in the way of a boy who knows nothing about it, and at the third mention of the postern my heart jumped, and the chair dropped away from under me, and Linnea's pole took me by the belt before the Warden had turned his head.
 
 "A tight belt," said Linnea, to the room. "He's growing."
 

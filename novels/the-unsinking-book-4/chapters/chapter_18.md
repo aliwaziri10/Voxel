@@ -34,7 +34,7 @@ The wall went as dough goes. I saw it from above, the whole long bar of it, and 
 
 "Again," said Linnea, and they drew up their knees and walked their shoulders forward along the cobbles, all together, and straightened.
 
-On the far side the third rank slept where they knelt, but not all of them. The girl with the loose plait was awake. I watched her take her hands from the stone and catch the wrist of the boy beside her and pull his away, and he woke, and understood, or half understood, and woke the next. Down the line the small grey figures sat back on their heels with their hands in the air and watched the wall walk away from them.
+On the far side the third rank slept where they knelt, but not all of them. The girl with the loose plait was awake. I watched her take her hands from the stone and catch the wrist of the boy beside her and pull his away, and he woke, and understood, or half understood, and woke the next. Down the line the small gray figures sat back on their heels with their hands in the air and watched the wall walk away from them.
 
 All but one.
 
@@ -44,7 +44,7 @@ At the foot of the lamp post, at the very end that had to travel farthest, a boy
 
 "Can you reach him?"
 
-I couldn't. I hung forty paces over him on the end of a rope, and if I had had him by the collar I wouldn't have been let to use a Gift on him, nor would I. I looked round the lane for anything at all, and what I saw was a tall thin figure in a grey coat climbing with great difficulty over the top of the soft wall, leaving a perfect print of each knee.
+I couldn't. I hung forty paces over him on the end of a rope, and if I had had him by the collar I wouldn't have been let to use a Gift on him, nor would I. I looked round the lane for anything at all, and what I saw was a tall thin figure in a gray coat climbing with great difficulty over the top of the soft wall, leaving a perfect print of each knee.
 
 Dross got down on the far side. He drifted rather than dropped. He arranged his coat, opened his ledger, and walked up behind the boy at the lamp post in the manner of a man who has walked up behind a great many junior Wardens.
 
@@ -94,9 +94,9 @@ He didn't take it away.
 
 The wall went home against the tannery with a soft, thick thud. The weight came back in the same instant. I fell the length of the rope and was caught at the waist and swung into the side of the kitchen chimney, and below me a hundred people thumped down on the cobbles together and groaned as one. When I had my breath again and my head the right way up, I looked.
 
-The Slate had set. It stood square across the Upper Street, from the tannery wall to the old arch, taller than two men, grey and hard and with the print of two hundred hands in it. It had left our gate wide open on the lane. Forty children were standing there in the moonlight, looking in at us, and Cindra's kettle, and not one of them seemed to know whether they were allowed.
+The Slate had set. It stood square across the Upper Street, from the tannery wall to the old arch, taller than two men, gray and hard and with the print of two hundred hands in it. It had left our gate wide open on the lane. Forty children were standing there in the moonlight, looking in at us, and Cindra's kettle, and not one of them seemed to know whether they were allowed.
 
-They stayed where they were. They had been told so often what would happen if they came near our gate that they stood outside it in their grey sleeves, holding their sore hands away from their sides, and waited to catch the fever.
+They stayed where they were. They had been told so often what would happen if they came near our gate that they stood outside it in their gray sleeves, holding their sore hands away from their sides, and waited to catch the fever.
 
 Fitch got up first. He had lost a stocking and most of the back of his shirt. He didn't say anything wise to them. He went to the kettle, which had come to rest against the gatepost, looked into it, and turned round with an expression of real tragedy.
 
@@ -138,6 +138,6 @@ Linnea hadn't tried to get up. Her bandages had come off in the push, and she la
 
 The brass goose stood on the step. It had been set down very carefully, facing the children.
 
-On the other side of the new wall, out of my sight now to the shoulders and then, as the rope turned, altogether, stood an old man in a nightshirt and a very patient man in a grey coat.
+On the other side of the new wall, out of my sight now to the shoulders and then, as the rope turned, altogether, stood an old man in a nightshirt and a very patient man in a gray coat.
 
 "Good morning, Headmaster," said Ferrow. I heard it quite clearly. He didn't sound put out in the least. "How kind of you to come out to meet me."

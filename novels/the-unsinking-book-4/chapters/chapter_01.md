@@ -6,7 +6,7 @@ He stood in the middle of the anteroom with his bone spool in one hand and his l
 
 "That's five," said Dross.
 
-He was at the door, tall and thin and pedantic, in a Warden's grey coat that fitted him much better than the hat had in spring. The arm that was broken on the Stair now hung quite normally at his side. He had said those words nine times since we arrived. Dross counted the way other people breathe, and since the order named one person and the House had brought five, he counted us every time the door so much as creaked, in case we had multiplied.
+He was at the door, tall and thin and pedantic, in a Warden's gray coat that fitted him much better than the hat had in spring. The arm that was broken on the Stair now hung quite normally at his side. He had said those words nine times since we arrived. Dross counted the way other people breathe, and since the order named one person and the House had brought five, he counted us every time the door so much as creaked, in case we had multiplied.
 
 "The order names the Auditor," said the clerk, without looking round.
 
@@ -22,9 +22,9 @@ This was my second visit to that room. The first was on the first day of summer,
 
 What I had done with it was grow a hand's breadth, learn to hold a ring of cold exactly as wide as my own palm without letting it wander, and become so good at being bored that Cindra said I could do it for a living.
 
-The anteroom was grey and square and bare, with a bench, a door in each wall, and one tall window. The window didn't look at the city.
+The anteroom was gray and square and bare, with a bench, a door in each wall, and one tall window. The window didn't look at the city.
 
-I noticed that the way you notice a missing tooth. Every window in Highmarch looks at the city. It's what windows are for. You build the wall, you cut the hole, you look at your neighbors. This one looked the other way. It looked at the Well. Sorrel had been standing in it since we arrived, with her chin on the sill and her cut-down hauler's coat hanging off her like a tent, because the window was open and open air was the only place she could hear. Past her elbows the ground simply stopped. Past the stop there was the great grey nothing, with the vines hanging down into it and the clouds lying flat above it, as they had lain every day of my life.
+I noticed that the way you notice a missing tooth. Every window in Highmarch looks at the city. It's what windows are for. You build the wall, you cut the hole, you look at your neighbors. This one looked the other way. It looked at the Well. Sorrel had been standing in it since we arrived, with her chin on the sill and her cut-down hauler's coat hanging off her like a tent, because the window was open and open air was the only place she could hear. Past her elbows the ground simply stopped. Past the stop there was the great gray nothing, with the vines hanging down into it and the clouds lying flat above it, as they had lain every day of my life.
 
 "All the windows on this floor face it," the clerk had told us when we came in, in the tone of a man who had been asked about it too often. "The Speaker likes to keep an eye on it."
 

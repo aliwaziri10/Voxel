@@ -6,7 +6,7 @@ Dross had counted them twice, once at the gate and once on the way to the kitche
 
 "Nobody starves while I have a ladle," said Cindra.
 
-She said it at the kitchen door, with the ladle in her fist and flour to the elbow. Behind her, in a grey Warden's coat with his hands clasped behind his back, stood the young man who had said her name on the platform. He had been posted there when we came home. He was to see that she didn't leave the House, and he had been seeing it for six hours with great seriousness and a face that grew redder every time she looked at him.
+She said it at the kitchen door, with the ladle in her fist and flour to the elbow. Behind her, in a gray Warden's coat with his hands clasped behind his back, stood the young man who had said her name on the platform. He had been posted there when we came home. He was to see that she didn't leave the House, and he had been seeing it for six hours with great seriousness and a face that grew redder every time she looked at him.
 
 "You're watching me," said Cindra, in the middle of the afternoon.
 
@@ -40,7 +40,7 @@ On my way through the hall I met Fitch coming the other way with a bowl in each 
 
 Then I went to find Sorrel, because she hadn't come down for soup.
 
-She was on the roof of the Winding House, beside the great wheel that didn't turn. I had to climb out through the clerk's window and along a ledge that Fitch could never have used, with a bowl in one hand and my belt of stones dragging at my hip, and the lightness tugging at me all the way. Up there the wind had room. The Well breathed out below us, a long grey exhalation that moved the washing in every yard in Highmarch, and Sorrel sat cross-legged on the slates with her eyes shut and her lips moving.
+She was on the roof of the Winding House, beside the great wheel that didn't turn. I had to climb out through the clerk's window and along a ledge that Fitch could never have used, with a bowl in one hand and my belt of stones dragging at my hip, and the lightness tugging at me all the way. Up there the wind had room. The Well breathed out below us, a long gray exhalation that moved the washing in every yard in Highmarch, and Sorrel sat cross-legged on the slates with her eyes shut and her lips moving.
 
 "Eighty-one," she said, without opening them. "Eighty-two."
 

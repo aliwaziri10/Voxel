@@ -46,7 +46,7 @@ Nobody spoke. Sorrel had pulled her coat up over her ears and was looking at him
 
 "I didn't say that. I've never said that." His voice cracked and mended. "I'm only telling you what I held in my hand."
 
-It was beginning to grow grey in the east. I hadn't noticed. A pale seam had opened in the clouds above the ridge, and the pillars had begun to show their outlines, black against a sky that was slowly turning the color of ash. Somewhere on the hill a bird that didn't belong to the Well began to complain.
+It was beginning to grow gray in the east. I hadn't noticed. A pale seam had opened in the clouds above the ridge, and the pillars had begun to show their outlines, black against a sky that was slowly turning the color of ash. Somewhere on the hill a bird that didn't belong to the Well began to complain.
 
 "She took the paper to the Office," said Anselm. "She was so proud of it. She said that nobody would ever again be able to say that the Well had no end. She said that it would change everything. She came to the shed on the morning that she took it in, in her best coat, and she said, 'Wish me luck, Anselm.'"
 
@@ -90,7 +90,7 @@ It was quiet on the hill.
 
 I didn't speak. I was thinking of every night I had lain awake with my face to the wall, and the cord on my arm, and the three words that I had said to nobody in eleven years, and which I had said so long to myself that they had worn a groove in me. *She left me.* I hadn't known there could be a second half to the sentence.
 
-I got up. I didn't decide to. I walked to the edge of the ring, where the ridge fell away, and stood with my back to all of them and looked down at the grey roofs of Highmarch coming out of the dark one at a time. My hands were shaking. I had no cold in them, and no weight, and nothing at all to hold me down but the belt.
+I got up. I didn't decide to. I walked to the edge of the ring, where the ridge fell away, and stood with my back to all of them and looked down at the gray roofs of Highmarch coming out of the dark one at a time. My hands were shaking. I had no cold in them, and no weight, and nothing at all to hold me down but the belt.
 
 Somebody came and stood beside me. She didn't touch me. I knew who it was by the sound of the pole.
 
@@ -110,7 +110,7 @@ I didn't answer. A small, cold, ugly feeling had begun to open in my chest, like
 
 "Emrys," said Sorrel.
 
-She had come up on my other side, without a sound. She wasn't looking at me. She was staring down the hill, at the great grey bar of the wall across the Upper Street with its two hundred handprints, and her face had gone still.
+She had come up on my other side, without a sound. She wasn't looking at me. She was staring down the hill, at the great gray bar of the wall across the Upper Street with its two hundred handprints, and her face had gone still.
 
 "The cart hasn't come," she said.
 
@@ -118,11 +118,11 @@ She had come up on my other side, without a sound. She wasn't looking at me. She
 
 "It's not early. The first cart came before the light yesterday. The carters come with the lamps." She put out one thin finger. "Look at the door."
 
-I looked. In the middle of the wall, where the door had opened to let the barley in, there was only stone. There was nothing there to show where a door had been. The wall stood grey and blank and whole, as it had stood when the third rank pushed it up out of the street with their hands.
+I looked. In the middle of the wall, where the door had opened to let the barley in, there was only stone. There was nothing there to show where a door had been. The wall stood gray and blank and whole, as it had stood when the third rank pushed it up out of the street with their hands.
 
 "Master Thale."
 
-He had come up the goat path so quietly that none of us had heard. He stood at the stile in his grey coat, with the chair behind him on the shoulders of two Wardens, and he looked as fresh and pleasant as the morning. One glove rested on the wall. He didn't take it away. The dust under it didn't move.
+He had come up the goat path so quietly that none of us had heard. He stood at the stile in his gray coat, with the chair behind him on the shoulders of two Wardens, and he looked as fresh and pleasant as the morning. One glove rested on the wall. He didn't take it away. The dust under it didn't move.
 
 "You walked in the night," said Ferrow.
 
@@ -146,6 +146,6 @@ Behind me Linnea said a word softly. I didn't catch it. It might have been a num
 
 "I shall come back at noon," said Ferrow, "in case you've changed your mind. The offer will stand, naturally. I'd not like you to think that I was impatient." He turned, and stopped, and glanced over his shoulder at the plate, and at the dust that lay as flat as flour. "I'm glad that you're well. It would have been a pity to lose you before your birthday."
 
-He went away down the goat path. I stood on the edge of the ring and watched the whole of the Upper Street grow clear under the morning, every roof and every chimney, and the wall at the bottom with no door in it. A thin grey thread of smoke went up from the House.
+He went away down the goat path. I stood on the edge of the ring and watched the whole of the Upper Street grow clear under the morning, every roof and every chimney, and the wall at the bottom with no door in it. A thin gray thread of smoke went up from the House.
 
 It was the first time that I understood what a signed word can do.

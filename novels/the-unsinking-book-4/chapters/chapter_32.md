@@ -22,7 +22,7 @@ Dross hadn't gone down with his master. He stood on the path below the stile wit
 
 "I've said a thing twice. I don't think that I could run as well." He unlaced his boots. He did it slowly, the left and then the right, and set them on top of the wall side by side. "I counted your boots. There's one. I find that it troubles me more than anything else that has happened."
 
-They were far too big. I stuffed the toes with sacking and tied them round the ankles with string, and Dross stood in his grey stockings on the sharp path and regarded them on my feet with deep satisfaction.
+They were far too big. I stuffed the toes with sacking and tied them round the ankles with string, and Dross stood in his gray stockings on the sharp path and regarded them on my feet with deep satisfaction.
 
 "Two," said Dross.
 
@@ -68,7 +68,7 @@ From the third roof we had a view straight down the ridge road, and there was Fe
 
 "He has to go by the streets," said Lucan. "Door by door. We don't."
 
-It was the first good thing that had occurred to any of us since the carts. We went over the walls. A Slate wall is made to shut a street, and it shuts it very well, but it doesn't shut the air above it. I carried them over one at a time or two at a time, according to how they would agree to be held. At the third wall a grey Warden in the street saw us and opened his mouth, and Sorrel gave him a look of such mild surprise that he shut it again and seemed to think that the mistake was his.
+It was the first good thing that had occurred to any of us since the carts. We went over the walls. A Slate wall is made to shut a street, and it shuts it very well, but it doesn't shut the air above it. I carried them over one at a time or two at a time, according to how they would agree to be held. At the third wall a gray Warden in the street saw us and opened his mouth, and Sorrel gave him a look of such mild surprise that he shut it again and seemed to think that the mistake was his.
 
 We came down on the gatehouse roof of the House a little after noon.
 
@@ -78,7 +78,7 @@ I had never heard it quiet. It isn't a quiet house. There's always a pot, or a q
 
 "Six," said the girl with the plait. "Or seven. You said."
 
-She put two fingers in her mouth and gave a whistle in three falling notes. It wasn't a thing that I had ever heard. I think that it was what the third rank did at the wall when the grey Warden was coming, or when he had gone. For a long moment there was nothing. Then, from under my feet, small, came the same three notes backward.
+She put two fingers in her mouth and gave a whistle in three falling notes. It wasn't a thing that I had ever heard. I think that it was what the third rank did at the wall when the gray Warden was coming, or when he had gone. For a long moment there was nothing. Then, from under my feet, small, came the same three notes backward.
 
 They were in the coal cellar. There were five children, the smallest with a ring of black round each eye where she had rubbed them, and with them, sitting on Anselm's bucket with a goose's feather in his hair, was the young Warden who had peeled the onions.
 
@@ -110,11 +110,11 @@ Somebody at the far end of a mile and a half of rock struck the pipe one great b
 
 "It may be Fitch," said Linnea. "It may be anybody who has found a poker."
 
-I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the grey lid of the hut, and above it the stile, which was too small to see and which I saw.
+I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the gray lid of the hut, and above it the stile, which was too small to see and which I saw.
 
 On the goat path there was a chair. It was going up.
 
-Two men carried it, and four more walked behind, and in front of them all, taking his time, went a small upright figure in a new grey coat. We had watched him go in at the door of the first wall. He had gone in at the door, and waited while we bounded over his head toward the city, pleased with ourselves, and come out again.
+Two men carried it, and four more walked behind, and in front of them all, taking his time, went a small upright figure in a new gray coat. We had watched him go in at the door of the first wall. He had gone in at the door, and waited while we bounded over his head toward the city, pleased with ourselves, and come out again.
 
 "He didn't want the old man," said Lucan, beside me. "He has the old man. You don't fetch a thing that's in your cupboard."
 
@@ -122,4 +122,4 @@ Linnea came up the ladder a rung at a time. She looked at the hill until she had
 
 "He wanted you off the plate," she said, "and her on it."
 
-By then the chair had reached the stile. It stopped there. The small grey figure put one glove on the top stone, as I had seen him do so often, and stood for a moment, and then he lifted his foot and stepped over.
+By then the chair had reached the stile. It stopped there. The small gray figure put one glove on the top stone, as I had seen him do so often, and stood for a moment, and then he lifted his foot and stepped over.

@@ -4,7 +4,7 @@ At first light the young Warden counted Cindra at the kitchen door, as he had be
 
 "Present," he said, to the clerk with the cold, in a voice that cracked on the second syllable. "One hauler. In the kitchen. Stirring."
 
-She was stirring. She stood at the great kettle with her back to the door, in Cindra's apron, with Cindra's grey shawl pulled over her head and her sleeves rolled to the elbow. She was a hand wider than Cindra, and she stirred with a long slow rhythm that was nearly right. The young Warden stood in the doorway with his hands clasped behind him and the face of a man who has put his whole life on a single card.
+She was stirring. She stood at the great kettle with her back to the door, in Cindra's apron, with Cindra's gray shawl pulled over her head and her sleeves rolled to the elbow. She was a hand wider than Cindra, and she stirred with a long slow rhythm that was nearly right. The young Warden stood in the doorway with his hands clasped behind him and the face of a man who has put his whole life on a single card.
 
 "I should like to see her face," said the clerk. He sneezed into a handkerchief. "It's in the order."
 
@@ -24,17 +24,17 @@ I watched all this from the head of the stair with Lucan beside me, and I had to
 
 "I know," gasped Lucan. "That's the worst of it."
 
-The order had come at dawn, as he had said. There were eight of them, a grey Warden with a face like a shut shutter, six Wardens of the relief, and the clerk, and they had marched up the lane to the House gate with a paper in front of them like a battering ram. The little door in the Slate wall had opened for them and closed behind. Now they stood in the yard, in the grey light, among the washing lines and the hundred and three people who had stopped whatever they were doing to stare, and the grey Warden unrolled the paper and read it out to the cobbles in a flat carrying voice.
+The order had come at dawn, as he had said. There were eight of them, a gray Warden with a face like a shut shutter, six Wardens of the relief, and the clerk, and they had marched up the lane to the House gate with a paper in front of them like a battering ram. The little door in the Slate wall had opened for them and closed behind. Now they stood in the yard, in the gray light, among the washing lines and the hundred and three people who had stopped whatever they were doing to stare, and the gray Warden unrolled the paper and read it out to the cobbles in a flat carrying voice.
 
 "By order of the Speaker, for their protection against the dangers of the Well's breathing, the persons named below are to be conveyed to the Office and kept there at the Speaker's charge until the closure is lifted. Cindra Thale, hauler. Perrin Vey, Master of Stores. Idris Lowell, headmaster. Anselm Brannoch, groundskeeper."
 
 Nobody moved. A goat in the corner of the yard made a private remark.
 
-"The persons named will step forward," said the grey Warden.
+"The persons named will step forward," said the gray Warden.
 
 Vey stepped forward. He had come down from Stores in his best coat with his ledger under his arm, and he stopped on the cobbles in front of the paper with his ten ink-stained fingers folded across his chest, and he looked at it as one looks at a bill that has been presented for the second time.
 
-"Perrin Vey," said the grey Warden. "Master of Stores."
+"Perrin Vey," said the gray Warden. "Master of Stores."
 
 "I am," said Vey. "I've been recording the House's stores for thirty-one years. May I see the paper?"
 
@@ -42,11 +42,11 @@ The clerk, from a safe distance, held it out at arm's length. Vey didn't take it
 
 "It's very well drawn," he said. "I congratulate whoever drew it. May I now ask a question?"
 
-"You may ask," said the grey Warden.
+"You may ask," said the gray Warden.
 
 "On what date did the House receive the Office's paper of shelter?"
 
-The grey Warden looked at the clerk. The clerk looked at his handkerchief. "On the first day of the closure," he said. "At noon."
+The gray Warden looked at the clerk. The clerk looked at his handkerchief. "On the first day of the closure," he said. "At noon."
 
 "That's what I've written," said Vey. "I have it here. I wrote it in the ledger in my own hand, with a stamp." He opened the ledger on his forearm. I saw Linnea come down the steps behind him with her pole, as noiselessly as a cat. "The paper declares the Winding House a place of shelter for the duration of the closure, under the seal of the Master of Stores. I'm the Master of Stores. It's my seal. The persons sheltered here are therefore in my keeping, and it's entered in the ledger that nobody has departed." He looked up. "I've not written down any departures. A thing that's not recorded hasn't happened. I'll not be told in a month that anyone left."
 
@@ -54,7 +54,7 @@ The grey Warden looked at the clerk. The clerk looked at his handkerchief. "On t
 
 "It's exactly how a record works," said Vey, and for the first time I saw him smile. It was a small, bleak smile, the smile of a man who has found the only battlefield on which he can't be beaten.
 
-The grey Warden's face didn't change, but I saw his hand tighten on the paper.
+The gray Warden's face didn't change, but I saw his hand tighten on the paper.
 
 "The headmaster," he said.
 
@@ -64,13 +64,13 @@ Lowell came forward with the brass goose under his arm, and the House Book under
 
 The children, who had gathered on the stair in a row with their chins on the rail, made a sound like a kettle beginning to boil.
 
-"Silence," said the grey Warden.
+"Silence," said the gray Warden.
 
 "They're very quiet," said Lowell. "It's the Book."
 
 "Brannoch."
 
-Nobody had seen him come. He was standing at the edge of the circle with his broom, in his brown coat, with his hat pulled low. The grey Warden turned to him. I saw the clerk look from the paper to the broom, and back, and visibly decide that this was the least of the four.
+Nobody had seen him come. He was standing at the edge of the circle with his broom, in his brown coat, with his hat pulled low. The gray Warden turned to him. I saw the clerk look from the paper to the broom, and back, and visibly decide that this was the least of the four.
 
 "Anselm Brannoch," said the clerk. "Groundskeeper. Do you consent to the protection of the Speaker?"
 
@@ -94,7 +94,7 @@ A hundred and three people drew breath. I don't think I've ever heard such a sil
 
 "That is," said Dross, softly, "a great many."
 
-The grey Warden rolled up the paper. He did it slowly and with care, as one folds a flag, and he looked at none of us.
+The gray Warden rolled up the paper. He did it slowly and with care, as one folds a flag, and he looked at none of us.
 
 "The Speaker will be informed," he said. "The order will be served again, under her seal. I'd advise you all to consider your position." He turned to the gate. "I'd advise you, above all, to be inside when it's done."
 
@@ -120,7 +120,7 @@ I'd like to say that it was a triumph. It was a morning, and then it was noon, a
 
 "Come and see," she said. "It's the wall."
 
-We went to the gate. The Slate wall stood across the lane, as it had stood for a week, with its little door in the middle, and I saw at once what was wrong with it, and I think everyone else saw it in the same moment. There was no longer a lane between the wall and the gate. There was no longer a step. The stone stood hard against the planks of the gate, and a hairline of dust still sifted down between them, and the little door, where it had been, was a smooth grey patch with no seam.
+We went to the gate. The Slate wall stood across the lane, as it had stood for a week, with its little door in the middle, and I saw at once what was wrong with it, and I think everyone else saw it in the same moment. There was no longer a lane between the wall and the gate. There was no longer a step. The stone stood hard against the planks of the gate, and a hairline of dust still sifted down between them, and the little door, where it had been, was a smooth gray patch with no seam.
 
 The House was shut. There was no way in and no way out.
 

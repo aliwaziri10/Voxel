@@ -54,7 +54,7 @@ I had thought I'd be afraid. I was, a little, in the way that one is afraid of a
 
 I turned over in the air, slowly, like a leaf on a pond. And I looked at Highmarch.
 
-I had never seen it. I had lived in it for sixteen years, and I had never once seen it whole. It lay under me like a bowl set on a table, the Terraces rising one above another in rings of grey roofs, the Winding House squat and black at the shaft gate, the Hall at the top with the cistern shining on its roof like a flat grey coin. And at the middle of it, round and black and wider than any lake, with the sun lying along its rim, was the Well.
+I had never seen it. I had lived in it for sixteen years, and I had never once seen it whole. It lay under me like a bowl set on a table, the Terraces rising one above another in rings of gray roofs, the Winding House squat and black at the shaft gate, the Hall at the top with the cistern shining on its roof like a flat gray coin. And at the middle of it, round and black and wider than any lake, with the sun lying along its rim, was the Well.
 
 It didn't look like a hole. It looked like an eye that had shut, and was thinking about opening.
 
@@ -72,13 +72,13 @@ She hadn't put out the fire.
 
 I looked at the walls.
 
-They lay across the streets like black bars across a window, grey Slate, blank and tall, each with its Wardens sitting at its foot, heads between their knees, because the Breath had taken them too. I counted them as I had been told to. I counted forty before I saw the shape.
+They lay across the streets like black bars across a window, gray Slate, blank and tall, each with its Wardens sitting at its foot, heads between their knees, because the Breath had taken them too. I counted them as I had been told to. I counted forty before I saw the shape.
 
 "Every wall across a side street is solid," I called. "No door. No gap." I felt the rope shiver. I was thirty paces up now, perhaps more. "But the Upper Street. The Upper Street is open. Every wall across it has a door lowered into it, all in a line, one after another, from the Hall to the bottom of the hill. It's a road. It's straight. It goes all the way down."
 
 "Down to where?"
 
-I looked. I looked at the long grey line of it, running through the walls like a thread through a row of beads, and I saw the end of it, and the hair stood up on my arms.
+I looked. I looked at the long gray line of it, running through the walls like a thread through a row of beads, and I saw the end of it, and the hair stood up on my arms.
 
 "To us," I said. "It ends at our gate."
 
@@ -88,9 +88,9 @@ Nobody on the roof said anything. I could see them, tiny, with their faces turne
 
 I looked at the lane at the foot of our wall.
 
-The third rank were all there, in their ring, forty small grey figures kneeling on the cobbles with their palms against the stone. Every head was down. The Breath had taken them as it had taken everyone, and they were asleep where they knelt. The grey Warden sat against a lamp-post with his book on the ground beside him and his mouth open. And the wall in front of them had changed.
+The third rank were all there, in their ring, forty small gray figures kneeling on the cobbles with their palms against the stone. Every head was down. The Breath had taken them as it had taken everyone, and they were asleep where they knelt. The gray Warden sat against a lamp-post with his book on the ground beside him and his mouth open. And the wall in front of them had changed.
 
-It had gone soft. I could see it from where I hung. The great grey face of it sagged a little, the way bread dough sags when it's left, and under every child's palm the stone had taken the shape of the hand, like clay. There were forty small hollows in a row, each a thumb deep.
+It had gone soft. I could see it from where I hung. The great gray face of it sagged a little, the way bread dough sags when it's left, and under every child's palm the stone had taken the shape of the hand, like clay. There were forty small hollows in a row, each a thumb deep.
 
 "Linnea," I said. "The wall is soft."
 
@@ -106,7 +106,7 @@ Then she did the thing I've thought about every night since.
 
 She took her hands off the wall.
 
-She took them off slowly, one and then the other, and held them up in front of her, open, at the height of her shoulders. Nothing happened. The stone stood where it was. It didn't fall, or lean, or crash into the House, as the Warden had told her that it would. It only stood there, soft and grey and patient, with her two small handprints in it. And she held her hands in the air and looked at them as if they belonged to somebody else.
+She took them off slowly, one and then the other, and held them up in front of her, open, at the height of her shoulders. Nothing happened. The stone stood where it was. It didn't fall, or lean, or crash into the House, as the Warden had told her that it would. It only stood there, soft and gray and patient, with her two small handprints in it. And she held her hands in the air and looked at them as if they belonged to somebody else.
 
 A boy beside her woke. He looked at her. He looked at the wall. Then, one after another, down the whole line, forty pairs of hands came up off the stone, until all of the third rank were kneeling in the lane with their palms held up to the sky like people feeling for rain, and the wall stood behind them, and the Warden slept.
 
@@ -134,7 +134,7 @@ He took it. They hauled me up over the gutter like a sack of washing, and I lay 
 
 "I shall enter it as forty paces," he said. "I should like it known that I counted every one."
 
-Down in the lane I could hear the hum begin again, rising out of the stone like a swarm. The Warden was waking. When I crawled to the edge of the roof and looked over, the third rank were on their knees with their palms against the wall, every one of them, and the wall was hard and grey. But the girl at the corner had her face turned up. I saw it as I looked. She wasn't afraid. She was looking at me as one looks at a person with whom one has an understanding.
+Down in the lane I could hear the hum begin again, rising out of the stone like a swarm. The Warden was waking. When I crawled to the edge of the roof and looked over, the third rank were on their knees with their palms against the wall, every one of them, and the wall was hard and gray. But the girl at the corner had her face turned up. I saw it as I looked. She wasn't afraid. She was looking at me as one looks at a person with whom one has an understanding.
 
 "Linnea," I said. "The wall is soft in the Breath."
 
