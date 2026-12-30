@@ -1,0 +1,21 @@
+name: Fix Unsinking B4 read-through
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fix-unsinking-b4-readthrough.yml']
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fix_unsinking_b4_readthrough.py
+      - run: |
+          git config user.name "voxel-bot"
+          git config user.email "voxel-bot@users.noreply.github.com"
+          git add novels
+          git commit -m "Unsinking B4: read-through fixes (ch.7-40)"
+          git pull --rebase
+          git push
