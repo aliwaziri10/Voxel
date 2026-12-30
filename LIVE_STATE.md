@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `88d879f8` (2026-12-30 07:39 IST).
+Built from commit `7ed05aaa` (2026-12-30 07:39 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 35 | 35 | 2026-12-30 07:39 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 07:38 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 07:39 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `7ed05aaa` 2026-12-30 07:39 IST: Book 8: ch.32-35 written by Adrian
 - `88d879f8` 2026-12-30 07:39 IST: Book 8: ch.33 and 34, replace invented memories with ch.22 material
 - `1b4be26a` 2026-12-30 07:38 IST: Book 8: ch.35 Luggage, stamp ch.32-35, release claim
 - `a0ba8b86` 2026-12-30 07:37 IST: Book 8: ch.34 Have You Come
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9ee52f72` 2026-12-28 19:19 IST: Book 8: ledger after ch.31
 - `958019f4` 2026-12-28 19:19 IST: Book 8: stamp ch.31
 - `258e6113` 2026-12-28 19:19 IST: Book 8: ch.31 Say Them, proofread
-- `db76aa37` 2026-12-28 19:07 IST: Book 8: take over ch.31 claim, add ch.32-33, on Zia's instruction
