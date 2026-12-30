@@ -103,3 +103,4 @@ ch.27 READ. FIXED: Emrys already knows Lucan took the page (ch.18, ch.19).
 ch.28 READ. FIXED: tense.
 ch.29 READ. FIXED: Fitch carried her (ch.28).
 ch.30 READ. No change. 
+ch.31 READ. FIXED: correcting 'half' down to 'a third' ran against 'you're very large'.

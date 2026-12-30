@@ -58,7 +58,7 @@ She did them aloud with her eyes shut, because her book was drying on the sill w
 
 "About half a Fitch," said Fitch, and looked down at himself with interest.
 
-"Rather more than a third. You're very large." Her mouth moved. "Here is what matters. The men on the tail of that rope will be braced for the whole of it. They'll be leaning back with everything they have. If most of it goes from under them all at once, what happens?"
+"Rather more than half. You're very large." Her mouth moved. "Here is what matters. The men on the tail of that rope will be braced for the whole of it. They'll be leaning back with everything they have. If most of it goes from under them all at once, what happens?"
 
 I saw it. I had seen a man at the dye works haul on a bucket he thought was full. "They go over backward."
 
