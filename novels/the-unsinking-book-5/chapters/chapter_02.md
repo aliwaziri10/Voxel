@@ -126,7 +126,7 @@ He'd come all the way across the apron. His hands were shaking, and the color ha
 
 "I didn't drop him, Em."
 
-"No." I put my hand through the bars. I'd had the half bun in my pocket since the fiftieth day of autumn, the thirty-day bun he'd baked me for my birthday, and I took it out and held it through the window. "Here."
+"No." I put my hand through the bars. I'd had a bun in my pocket since the fiftieth day of autumn, a spare from the same baking as my birthday one, and I took it out and held it through the window. "Here."
 
 Fitch looked at it. For a moment I thought he'd take it. Then he put his big hand round mine, bun and all, and pushed it gently back through the bars.
 

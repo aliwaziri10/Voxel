@@ -1,0 +1,1 @@
+- 2026-12-31 IST, ch.1 to 5 read. FIXED ch.1 (church), ch.2 (bun, against Book 4 ch.39), ch.3 (lid marks are blue chalk, as in Book 4).

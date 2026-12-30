@@ -50,7 +50,7 @@ The postern door beside the kitchen opened, and the yard went quiet from the bac
 
 The Speaker of the Terraces came in with no Wardens and no clerk. She was a small woman in a plain dark gown, with gray hair pinned flat, spectacles hanging on a cord and a smear of ink on her right cuff, and she crossed the cobbles with a stick in one hand as if the yard were a floor she'd been asked to walk on carefully. On her left wrist she wore a Band. I saw it when she lifted the stick. It was stone, as every Band is, but the color of nothing, a dull pale gray like a pebble left out in the weather for a hundred years, and I couldn't have told you what Terrace it came from.
 
-Ferrow followed a step behind her. He wore his plain brown coat, and he had no book and no gloves, and his bare hands hung at his sides like a man's who has set down a heavy bag and hasn't yet decided what to do with them. He saw me looking and gave me a small courteous nod, as one man nods to another across a church.
+Ferrow followed a step behind her. He wore his plain brown coat, and he had no book and no gloves, and his bare hands hung at his sides like a man's who has set down a heavy bag and hasn't yet decided what to do with them. He saw me looking and gave me a small courteous nod, as one man nods to another across a crowded hall.
 
 "You've lost the gloves," I said.
 
