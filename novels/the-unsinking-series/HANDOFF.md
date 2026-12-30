@@ -1,8 +1,22 @@
 # The Unsinking: session handoff (updated 2026-12-30)
 
-## Latest: 2026-12-30 09:54 IST. Book 1 deep read finished (ch.1 to 40)
+## Latest: 2026-12-30 10:00 IST. Deep read at Book 2 ch.6
+
+**Next step:** claim Book 2 ch.6 to 10 in CLAIM_DEEP_READ.md, read in full, fix in the chapter file, stamp the Book 2 PROOFREAD_LOG.md, commit, push, release. No claim is held now.
+
+**Confirmed (checked live):**
+- Book 1 ch.14 to 40 read once in full this session; ch.13 and earlier stamped by earlier sessions (ch.1 to 12 not reread here). Fixes pushed.
+- Book 2 ch.1 to 5 read once in full; all five had small fixes, pushed (stamps in the Book 2 PROOFREAD_LOG.md).
+- Book 1 and Book 2 ch.1 to 5 reads were ONE careful pass each, not ten.
+
+**Checked only by word search (not a reread):** some changed Book 1 details against Books 2 to 8; no clash seen.
+
+**Watch:** ch.8 of Book 2 returns the oat scale (hook, arm, tin pan with scratched rim). Check it agrees with the ch.3 fix (the pan is outside on the truck; Emrys hears the hook and arm swinging).
+
+**Zia's order:** sessions commit fixes themselves; never hand him files to upload. Push needs the repo added with push access.
+
+## Earlier: 2026-12-30 09:54 IST. Book 1 deep read finished (ch.1 to 40)
 All 40 chapters read in full in this round; fixes pushed directly to main (stamps in the Book 1 PROOFREAD_LOG.md). Zia's order: sessions commit fixes themselves; do not hand him files to upload. Push needs the repo added to the session with push access.
-Next: Book 2 ch.1.
 
 ## START HERE (2026-12-30 session). Where this and older notes below disagree, this wins.
 Zia's order: fix EVERY flaw in all eight books (canon, beat maps, continuity, tempo, pitch, lexicon) and say honestly whether each is manuscript ready. NONE is certified ready yet.
