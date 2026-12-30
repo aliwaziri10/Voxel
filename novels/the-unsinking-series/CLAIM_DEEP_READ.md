@@ -12,3 +12,4 @@ RELEASED 2026-12-30 10:30 IST: Book 2 ch.6 to 10 done. No claim held. Next: Book
 CLAIMED 2026-12-30 IST: Book 2 ch.11 to 15 (deep read, Claude, chat with Zia, direct commits).
 RELEASED 2026-12-30 IST: Book 2 ch.11 to 15 done. No claim held. Next: Book 2 ch.16.
 CLAIMED 2026-12-30 11:51 IST: Book 2 ch.16 to 20 (deep read, Claude, chat with Zia, direct commits).
+RELEASED 2026-12-30 IST: Book 2 ch.16 to 20 done. No claim held. Next: Book 2 ch.21.

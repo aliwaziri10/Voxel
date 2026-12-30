@@ -60,3 +60,8 @@ ch.12 DEEP READ 2026-12-30. FIXED: the pin went into the seat before the bent na
 ch.13 DEEP READ 2026-12-30. FIXED: all six crates were on the scale while Emrys still held one on his shoulder.
 ch.14 DEEP READ 2026-12-30. FIXED: Lucan's "a hand's breadth" now "two hand-spans", to match the ledge he has just made (and ch.15, 33, 39); the bun is accounted for after the fall. Open, left: Anselm sets a count of three hundred at dusk, while the dawn count on day twenty-four would be two hundred and thirty.
 ch.15 DEEP READ 2026-12-30. FIXED: "I hadn't seen him sit down" clashed with Anselm sitting on the step in ch.12; "the way it's before the first lesson".
+ch.16 DEEP READ 2026-12-30. FIXED: the needle ran off the end of the dial, so "a little more than half again" could not be read; Wyn held out a bun the girl had already taken (now "a second bun").
+ch.17 DEEP READ 2026-12-30. No change.
+ch.18 DEEP READ 2026-12-30. No change.
+ch.19 DEEP READ 2026-12-30. No change.
+ch.20 DEEP READ 2026-12-30. FIXED: Anselm's imitation of Ferrow was two days before (ch.18, day thirty-four), not "the day before".
