@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `183cd870` (2026-12-30 09:53 IST).
+Built from commit `69c4d5bb` (2026-12-30 09:54 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `69c4d5bb` 2026-12-30 09:54 IST: Unsinking B1 ch.35: deep read, no change
+- `8200ca2a` 2026-12-30 09:53 IST: Unsinking: claim B1 ch.35-40
+- `0f79383c` 2026-12-30 09:53 IST: Unsinking B1 ch.34: deep read, no change
+- `c62d831c` 2026-12-30 09:53 IST: Unsinking B1 ch.33: deep read, fixed
+- `e3d6c9be` 2026-12-30 09:53 IST: Unsinking B1 ch.32: deep read, fixed
+- `0bdb5615` 2026-12-30 09:53 IST: Unsinking B1 ch.31: deep read, fixed
+- `ede2460d` 2026-12-30 09:53 IST: Unsinking B1 ch.30: deep read, no change
 - `183cd870` 2026-12-30 09:53 IST: Unsinking B1 ch.29: deep read, fixed
 - `99865129` 2026-12-30 09:53 IST: Unsinking: rebuild fact indexes
 - `d59f28d5` 2026-12-30 09:52 IST: Unsinking: claim B1 ch.29-34
@@ -46,10 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c25c7728` 2026-12-30 09:52 IST: Unsinking B1 ch.26: deep read, no change
 - `0411afe1` 2026-12-30 09:52 IST: Unsinking B1 ch.25: deep read, fixed
 - `b0928302` 2026-12-30 09:52 IST: Unsinking B1 ch.24: deep read, no change
-- `7d402042` 2026-12-30 09:52 IST: Unsinking: claim B1 ch.24-28
-- `82646f94` 2026-12-30 09:52 IST: Unsinking B1 ch.23: deep read, fixed
-- `bf8f449c` 2026-12-30 09:52 IST: Unsinking B1 ch.22: deep read, fixed
-- `b1b9ae25` 2026-12-30 09:52 IST: Unsinking B1 ch.21: deep read, no change
-- `c5a54eef` 2026-12-30 09:51 IST: Unsinking B1 ch.20: deep read, no change
-- `e710ac69` 2026-12-30 09:51 IST: Unsinking B1 ch.19: deep read, no change
-- `f9fbc570` 2026-12-30 09:51 IST: Unsinking: claim B1 ch.19-23
