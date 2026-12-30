@@ -98,3 +98,4 @@ ch.22 READ. FIXED: 'Entry seven' did not allow for the leaks since entries five 
 ch.23 READ. FIXED: the float was two nights before; 'given her leave' was unclear.
 ch.24 READ. No change. 
 ch.25 READ. FIXED: 'a boy and a cat' is more than Emrys weighs, yet it lifted whole; Fitch found the barrel lighter after Emrys had let it drop.
+ch.26 READ. No change. 
