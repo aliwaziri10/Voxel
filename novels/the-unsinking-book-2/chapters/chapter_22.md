@@ -100,7 +100,7 @@ The lamp watch's old man had come up the rail while we talked, and he stopped at
 
 "No. I held it the once." Anselm looked out at the Well. "A man who holds your belt teaches you to lean on it. You may lean on the post. The post hasn't complained."
 
-So I stood. The wind came up and the feather lifted and my wrist said what it always said, and I didn't answer it. And because it was the wrong time to, I thought of a narrow column ruled down the margin of a gray page, and the word Linnea had copied over a gloved shoulder, and the numbers she had inked on the inside of her wrist that morning: thirty-three days to the beam and forty-three to the second weighing. Fear is very patient. It waits until your hands are busy with another thing. I put it on the iron post with the rest, and said the gate, and stood.
+So I stood. The wind came up and the feather lifted and my wrist said what it always said, and I didn't answer it. And because it was the wrong time to, I thought of a narrow column ruled down the margin of a gray page, and the word Linnea had copied from a page at the end of a trestle, and the numbers she had inked on the inside of her wrist that morning: thirty-three days to the beam and forty-three to the second weighing. Fear is very patient. It waits until your hands are busy with another thing. I put it on the iron post with the rest, and said the gate, and stood.
 
 "Again," said Anselm. "Not the feather. A feather has too much to say."
 
