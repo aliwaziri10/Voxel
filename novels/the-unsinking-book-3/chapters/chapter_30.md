@@ -108,7 +108,7 @@ I put my mouth beside Sorrel's ear. "We have to tell them."
 
 "I can shout."
 
-"Ferrow is at the top of the pipe." I had been thinking of it since the slit began to talk. Garrick Vask had said Ferrow's own sentence to us in a lamplit room, the one about such a long way up, and I didn't know who had carried it down to him. I only knew that whatever went up the wall went up past a grey lantern. "Not down a pipe. The first time she stops within a flight of me, with my mouth by her ear."
+"Ferrow is at the top of the pipe." I had been thinking of it since the slit began to talk. Garrick Vask had said Ferrow's own sentence to us in a lamplit room, the one about such a long way up, and I didn't know who had carried it down to him. I only knew that whatever went up the wall went up past a gray lantern. "Not down a pipe. The first time she stops within a flight of me, with my mouth by her ear."
 
 "That's not in the plan."
 

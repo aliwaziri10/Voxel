@@ -16,7 +16,7 @@ We went in. It was the Band cage, brass-barred and open on the shaft side, with 
 
 The cage master shut the gate. He gave the signal cord three short pulls, and above us the wheel began to groan.
 
-The floor dropped away. The wall began to slide upward past the open side, grey and wet and ribbed with old drill marks, and the vines came down to meet us, long green ropes of them hanging from the lip, trailing their leaves across the bars. Fitch moved over, which made the cage tilt, and the cage master said a word I won't put down.
+The floor dropped away. The wall began to slide upward past the open side, gray and wet and ribbed with old drill marks, and the vines came down to meet us, long green ropes of them hanging from the lip, trailing their leaves across the bars. Fitch moved over, which made the cage tilt, and the cage master said a word I won't put down.
 
 "Don't look down," said Linnea.
 
@@ -26,13 +26,13 @@ The floor dropped away. The wall began to slide upward past the open side, grey 
 
 "Then I'm looking at a very small house."
 
-Sorrel sat on the floor in the middle of us with her back against Linnea's legs. She had her head tipped up and her eyes half shut, and her face had the loose pleased look of a cat on a warm stone. She was in the open air again. Under the roof of the Winding House she had been grey for weeks. Here the wind came up the shaft and blew her hair about, and she breathed it as other people breathe bread.
+Sorrel sat on the floor in the middle of us with her back against Linnea's legs. She had her head tipped up and her eyes half shut, and her face had the loose pleased look of a cat on a warm stone. She was in the open air again. Under the roof of the Winding House she had been gray for weeks. Here the wind came up the shaft and blew her hair about, and she breathed it as other people breathe bread.
 
 "Is it good?" I said.
 
 "It's a big sky," said Sorrel. "Nobody is shouting in it."
 
-The wall slid by. Dross counted the vines under his breath and reached sixty and began again. The light came slowly down the shaft behind us. For a long, quiet while it was only a ride, the kind I had made six times, and I looked at the grey with my hands in my coat and was proud of how little I thought.
+The wall slid by. Dross counted the vines under his breath and reached sixty and began again. The light came slowly down the shaft behind us. For a long, quiet while it was only a ride, the kind I had made six times, and I looked at the gray with my hands in my coat and was proud of how little I thought.
 
 Then the rope jarred.
 
@@ -44,7 +44,7 @@ It was a fathom, no more. I felt it in my stomach and the roots of my teeth, a l
 
 We hung.
 
-Nobody said anything. The cage turned a little on its rope, and the shaft turned with it, grey wall and then nothing and then grey wall. Above us, a long way up, the little square of the platform had stopped growing smaller.
+Nobody said anything. The cage turned a little on its rope, and the shaft turned with it, gray wall and then nothing and then gray wall. Above us, a long way up, the little square of the platform had stopped growing smaller.
 
 "Splice," said the cage master. He hadn't raised his voice. He pulled the signal cord four times, short and hard, and waited, and his hand was white on it. "The hoist splice has gone, or most of it. Everybody on the bars. Nobody stands. They'll lower us on the wheel, slow."
 
@@ -58,7 +58,7 @@ I looked up. The loop of rope came down from the iron ring over our heads, and s
 
 The wheel began to turn again, slowly. We went down by a hand's breadth at a time, and every hand's breadth the strands above us sang. Fitch had his eyes shut and one fist full of bun. Dross, folded on the bench, had gone the color of paper and was counting the bars under his breath, over and over, and the number was never right.
 
-Brindle hadn't moved. He stood where he had stood, apple in his hand, one broad foot braced either side, looking at nothing. Ferrow hadn't turned his head. I saw the back of his neck, and the grey collar, and his gloved hands clasped behind him, and I thought, with a horrid little clear part of my mind, that he had known what the wall looked like since the day he was born.
+Brindle hadn't moved. He stood where he had stood, apple in his hand, one broad foot braced either side, looking at nothing. Ferrow hadn't turned his head. I saw the back of his neck, and the gray collar, and his gloved hands clasped behind him, and I thought, with a horrid little clear part of my mind, that he had known what the wall looked like since the day he was born.
 
 "It isn't the knot," said Fitch, with his eyes shut. "I want that known. It isn't the knot."
 
@@ -74,7 +74,7 @@ She hadn't made a sound. She sat on the floor with her head up and her mouth a l
 
 "What is it?"
 
-"Big one." She wasn't looking at me. She was looking at the opening on the shaft side, where the grey went down and down. "From the Well. It's coming up the wall on the left. It hasn't got here yet." She swallowed. "Three minutes. It'll take us sideways into the rock."
+"Big one." She wasn't looking at me. She was looking at the opening on the shaft side, where the gray went down and down. "From the Well. It's coming up the wall on the left. It hasn't got here yet." She swallowed. "Three minutes. It'll take us sideways into the rock."
 
 The cage master turned his head slowly. He was a man of about fifty, weathered as a boot, and he had run that shaft since before I was born. He looked at a child on the floor of his cage in a coat cut from a sack.
 
@@ -150,7 +150,7 @@ Nobody spoke. Above our heads the rope hummed and went quiet. One more strand ha
 
 "Lower," said the cage master, hoarsely, and tugged the cord, and the wheel began to turn.
 
-We went down for a long time. Nobody said anything about it. Brindle stooped, with an effort I could see, and picked up his apple from under the bench. He turned it over, looked at the dent, and ate it. Dross sat with his arms round his knees and his long face in them, saying numbers to himself that were no longer in any order. Fitch lay on his back on the floor with a look of wonder, still light as a leaf, rising a little when he breathed. Sorrel had her face turned up to the grey again. She was shivering all over.
+We went down for a long time. Nobody said anything about it. Brindle stooped, with an effort I could see, and picked up his apple from under the bench. He turned it over, looked at the dent, and ate it. Dross sat with his arms round his knees and his long face in them, saying numbers to himself that were no longer in any order. Fitch lay on his back on the floor with a look of wonder, still light as a leaf, rising a little when he breathed. Sorrel had her face turned up to the gray again. She was shivering all over.
 
 I held on to the bar. I had meant to take my hand off it as soon as we landed, and I found that I couldn't.
 
@@ -162,7 +162,7 @@ I held the bar and couldn't stop shaking.
 
 Someone took hold of my wrist. It was Linnea. She hadn't said a word. She held it as she holds it for the ledger, two fingers on the inside of the bone, counting, and she looked at the wall and not at me. I knew she was counting my pulse for the Thinning and I knew she wasn't. She held on until my hand stopped.
 
-The landing came up under us at last, wide and grey and full of people with their mouths open. The cage touched, and the cage master unlatched the gate with fingers that took three tries.
+The landing came up under us at last, wide and gray and full of people with their mouths open. The cage touched, and the cage master unlatched the gate with fingers that took three tries.
 
 Ferrow was the first out. He stepped onto the stones, and stopped, and brushed a leaf from the shoulder of his coat. It was a vine leaf, torn and green, and he held it a moment between two gloved fingers, and let it drop. Then he turned at last and looked at all of us, at Fitch afloat on the floor and Brindle with his core of apple and Dross with his head between his knees. He didn't look at my belt. He smiled.
 

@@ -8,9 +8,9 @@ Fitch put his whole arm into the scoop and said it would hold a goose.
 
 "You're measuring with your elbow. That's how things get lost." She had her pole out and her book open on her knee, and she was frowning at the rock as if it had spoken out of turn. "Take your arm out. Slowly. Master Haskell has told us that nobody has laid a hand on this wall since her grandmother, and I'd love to keep it that way for at least another hour."
 
-Fitch withdrew his arm. It came out with a faint grey dust on the sleeve, and he looked at it with respect.
+Fitch withdrew his arm. It came out with a faint gray dust on the sleeve, and he looked at it with respect.
 
-We were standing at the back of the Shelf, where the town gave out. The yards and the cart ramps and the low doors of the Terrace houses all ended in a rough path, and the path ended in a wall. I had seen it from a distance and taken it for the Well's own side, a dull curve of rock like any other. Close to, it wasn't like any other. It was smooth as the inside of a bowl, and it rose in one long sweep from the floor of the path to a height I couldn't see in the grey morning, and from end to end it was scooped.
+We were standing at the back of the Shelf, where the town gave out. The yards and the cart ramps and the low doors of the Terrace houses all ended in a rough path, and the path ended in a wall. I had seen it from a distance and taken it for the Well's own side, a dull curve of rock like any other. Close to, it wasn't like any other. It was smooth as the inside of a bowl, and it rose in one long sweep from the floor of the path to a height I couldn't see in the gray morning, and from end to end it was scooped.
 
 I don't know how better to say it. The rock had been taken out in rows. Each scoop was about the length of a man lying down, shallow in the middle and rounded at the ends, with a thin raised rim where it met the next, and they ran along the face one above another in long even courses, as the scales run on a fish. There were hundreds. There were more than hundreds. Near the ground they were worn almost flat. Higher up they were sharp as the day they were made.
 
@@ -98,6 +98,6 @@ I opened my mouth to ask her what the Rite had found, and I didn't get the chanc
 
 "A fine wall."
 
-We all turned. Ferrow stood in the gap with his hands clasped behind his back and his head a little on one side, in his plain grey coat, as warm as a stove. He might have been standing there for a minute or an hour. He looked past us, up the curve of the scoops to where they went away into the dark, and his face was soft and thoughtful and quite without surprise.
+We all turned. Ferrow stood in the gap with his hands clasped behind his back and his head a little on one side, in his plain gray coat, as warm as a stove. He might have been standing there for a minute or an hour. He looked past us, up the curve of the scoops to where they went away into the dark, and his face was soft and thoughtful and quite without surprise.
 
 "I've always wondered," said the Examiner, "who finished it."

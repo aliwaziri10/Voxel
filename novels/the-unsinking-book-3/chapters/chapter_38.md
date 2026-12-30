@@ -34,7 +34,7 @@ Ferrow climbed ahead of us. He had gone up the lower spur of the ramp at dawn on
 
 We caught them at the halfway well, a stone trough where the carters watered their mules.
 
-Brindle lay on a hand cart under a blanket. It was the third day of his Crush, and he had the look of a man who has been dropped. Ferrow sat on the rim of the trough beside him with the little grey book open on his knee. He was reading it slowly, wetting one gloved finger to turn the pages, and then finding that a glove won't wet, and smiling, and turning them in any case.
+Brindle lay on a hand cart under a blanket. It was the third day of his Crush, and he had the look of a man who has been dropped. Ferrow sat on the rim of the trough beside him with the little gray book open on his knee. He was reading it slowly, wetting one gloved finger to turn the pages, and then finding that a glove won't wet, and smiling, and turning them in any case.
 
 "Fourth landing," Ferrow read, to nobody. "Boy goes back down. So as not to hurt us." He turned over. "That was thoughtful of you, Master Thale."
 
@@ -52,7 +52,7 @@ Ferrow looked at the hand. He took an apple from the carter's basket, set it in 
 
 "Rest," he said kindly, and he put the book inside his coat and buttoned it.
 
-That was that. A man can deny a rumor. He can say that four Gifts were tired. He can't do anything at all about a Warden's own notes, with drawings, buttoned inside a grey coat and going up the Rim ahead of him.
+That was that. A man can deny a rumor. He can say that four Gifts were tired. He can't do anything at all about a Warden's own notes, with drawings, buttoned inside a gray coat and going up the Rim ahead of him.
 
 "Well," said Fitch, when they had gone on. "I could knock him into the trough."
 

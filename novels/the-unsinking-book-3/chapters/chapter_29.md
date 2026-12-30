@@ -24,7 +24,7 @@ The sound of the party came down the wall the way a voice comes down a pipe. "Th
 
 "That's twenty-nine," said Dross. "That's thirty. Landing."
 
-They gathered on the first landing, four small shapes and a loaf. Linnea was the one who leaned on nothing. I had been told not to look for her face, and at that distance there was no face to look for, only a grey shape with a stick. It was almost bearable.
+They gathered on the first landing, four small shapes and a loaf. Linnea was the one who leaned on nothing. I had been told not to look for her face, and at that distance there was no face to look for, only a gray shape with a stick. It was almost bearable.
 
 Then Sorrel's fist closed in my belt so hard that it pulled at my ribs.
 
@@ -146,7 +146,7 @@ Thirty steps isn't far. I've climbed the Rim road in the dark and the lip in a g
 
 "A door," said Sorrel.
 
-I looked up. She was pointing at the fourth landing, four flights over our heads, at a patch of the wall as grey and plain as the rest of it. I had looked straight at it twice and not seen it. Now it was swinging outward on a hinge I couldn't see, a plate of rock the size of a cupboard door, and in the dark behind it was a shape with an arm.
+I looked up. She was pointing at the fourth landing, four flights over our heads, at a patch of the wall as gray and plain as the rest of it. I had looked straight at it twice and not seen it. Now it was swinging outward on a hinge I couldn't see, a plate of rock the size of a cupboard door, and in the dark behind it was a shape with an arm.
 
 "Hand," said Sorrel. "Broad."
 
@@ -176,7 +176,7 @@ I couldn't see their faces. I could see shapes. I saw Dross lengthen his stride 
 
 He backed three steps. He took a breath that I heard four flights down. And he ran.
 
-It was a jump of a yard and a half, uphill, with a clerk on his back and a pole across her chest and a ledger in her coat, and for the length of one breath the two of them were a single dark shape against the grey with nothing under it. I forgot that I wasn't supposed to be afraid. The cold came up my arms in one rush, to the elbow, to the shoulder, and my boots left the Stair, and Sorrel hauled on the rope with both hands and said a short, furious word. I breathed. I breathed from low down. I put my thumb in the long cut of the bone and pressed until it hurt.
+It was a jump of a yard and a half, uphill, with a clerk on his back and a pole across her chest and a ledger in her coat, and for the length of one breath the two of them were a single dark shape against the gray with nothing under it. I forgot that I wasn't supposed to be afraid. The cold came up my arms in one rush, to the elbow, to the shoulder, and my boots left the Stair, and Sorrel hauled on the rope with both hands and said a short, furious word. I breathed. I breathed from low down. I put my thumb in the long cut of the bone and pressed until it hurt.
 
 He came down on the lip of the landing with one boot on stone and one on air.
 

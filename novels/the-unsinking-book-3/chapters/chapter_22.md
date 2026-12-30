@@ -8,7 +8,7 @@ It was a small noise, a dry clack on stone, but the Reckoning House was a place 
 
 "They're all heavier than they look," said Haskell. "Count it as a lesson. Most of the House hasn't learned it."
 
-It wasn't yet full light. She had led us there along the back of the Shelf in a grey that was hardly day, her shawl pulled tight and her stick tapping the rock in front of her, and she hadn't said one word on the way. Sorrel had come with us as far as the door, looked up at the low roof, and sat down on the step outside with a heel of bread, where she could, she said, keep an ear on the real sky. She was the only one of us who didn't have to go in.
+It wasn't yet full light. She had led us there along the back of the Shelf in a gray that was hardly day, her shawl pulled tight and her stick tapping the rock in front of her, and she hadn't said one word on the way. Sorrel had come with us as far as the door, looked up at the low roof, and sat down on the step outside with a heel of bread, where she could, she said, keep an ear on the real sky. She was the only one of us who didn't have to go in.
 
 The Reckoning House was one room cut square into the rock, with a ceiling I could have touched on tiptoe. A long table stood in the middle, scarred all over with little notches, as a butcher's block is scarred, and along every wall ran racks, and in every rack stood bone sticks, row upon row of them, pale and yellow and brown, each with its own pattern of cuts down the side. Under the racks, on shelves that bowed in the middle, lay the ledgers. Most were bound in leather gone black. A few were bound in nothing at all, only tied with cord. One at the end had a tree growing out of a crack in its spine, a thin white root that had found the paper and gone to work.
 
@@ -70,7 +70,7 @@ Fitch put up his hand like a boy in a schoolroom.
 
 She took a lamp from a hook and led us through a low door at the back of the room, and down a passage so narrow that Fitch went sideways, and out onto a landing.
 
-I had been on the Stair before. I had come down it, eight flights from Clay town to the Shelf, with a rail on the open side and a wall on the other. I hadn't seen it like this, from the foot, in the grey before the lamps were lit, with the whole of it going up over my head into the dark.
+I had been on the Stair before. I had come down it, eight flights from Clay town to the Shelf, with a rail on the open side and a wall on the other. I hadn't seen it like this, from the foot, in the gray before the lamps were lit, with the whole of it going up over my head into the dark.
 
 "Seven landings," said Haskell. "Each landing is held by two cores of iron, set deep in the rock at the wall side, one at the turn and one at the head. Fourteen. The Ribs hold the Shelf. These hold the Stair."
 

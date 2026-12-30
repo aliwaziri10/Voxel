@@ -52,7 +52,7 @@ It left me with my own ring to hold, and his weight to hold off him, and I had n
 
 "Ten," said Sorrel. "Nine. Get on the landing. Get on it!"
 
-We got on it. Brindle knelt by the wall where we had left him, with his hands on either side of his one joint. His eyes were shut. His lips were grey. We flung ourselves down around him, and Sorrel lay across my legs to keep them on the ground, and the Well breathed out.
+We got on it. Brindle knelt by the wall where we had left him, with his hands on either side of his one joint. His eyes were shut. His lips were gray. We flung ourselves down around him, and Sorrel lay across my legs to keep them on the ground, and the Well breathed out.
 
 I won't try to set down that gust. I had my cheek to the stone and I couldn't hear my own voice. It took Dross's hat. It took the parapet on the outer side, a length of it at a time, neatly, as one takes slices off a loaf. Below us the third flight went and the fourth went with it, the knocking and the wind all mixed into one long roar. But the seventh landing didn't stir. It sat under Brindle's hands as dumb and solid as a doorstep.
 
@@ -120,11 +120,11 @@ I had used everything I had. I had used all three. And the one that saved us was
 
 "There," said Sorrel, on her back on the top step. "That wasn't bad. I said when."
 
-The head of the Stair was three steps above us. Ferrow stood there in his grey coat with the lantern in his hand. Behind him the people of the Shelf filled their doorways, quite silent. He hadn't moved to help. He didn't move now.
+The head of the Stair was three steps above us. Ferrow stood there in his gray coat with the lantern in his hand. Behind him the people of the Shelf filled their doorways, quite silent. He hadn't moved to help. He didn't move now.
 
 In the face of the wall beside the top step, the last hatch opened.
 
-Garrick Vask came out of it on his knees. His good coat was grey with dust. He didn't look at any of us. He put both hands on the iron of the head landing, where it ran into the rock, and I saw what he meant to do, because Fitch was still ten steps down with a man in his arms and Linnea beside him. One long cut there, and the whole of the last flight would go.
+Garrick Vask came out of it on his knees. His good coat was gray with dust. He didn't look at any of us. He put both hands on the iron of the head landing, where it ran into the rock, and I saw what he meant to do, because Fitch was still ten steps down with a man in his arms and Linnea beside him. One long cut there, and the whole of the last flight would go.
 
 My ring wouldn't come. I felt for it and found only the silver ache and my own heartbeat. I tried to get up, and floated, and couldn't get my feet to anything.
 

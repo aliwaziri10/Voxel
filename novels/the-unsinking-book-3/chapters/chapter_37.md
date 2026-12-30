@@ -8,7 +8,7 @@ He didn't give me the chance. Garrick Vask knelt on the head landing with his ha
 
 He had less than that. Fitch got his chest over the top step and rolled Brindle off onto the Shelf like a barrel. He turned, on his knees, and took Linnea by both forearms, and she let him. He hauled. Her boots cleared the edge, the brace struck sparks on the lip, and behind her the eighth flight sighed and leaned out from the wall, with her iron bridge still lying across the middle of it, and went.
 
-It went quite slowly. All of it did, at the end. We lay or knelt where we were and watched the Shale Stair finish falling. The seventh landing held out longest, the one that Brindle had held. It stood alone on the face of the wall with no steps above it and none below, like a shelf put up for a single jar. Then the Rib under it, which had never been cut, let out a groan, and the weight of everything that had been torn from it took it too. It turned over once. It dropped into the grey.
+It went quite slowly. All of it did, at the end. We lay or knelt where we were and watched the Shale Stair finish falling. The seventh landing held out longest, the one that Brindle had held. It stood alone on the face of the wall with no steps above it and none below, like a shelf put up for a single jar. Then the Rib under it, which had never been cut, let out a groan, and the weight of everything that had been torn from it took it too. It turned over once. It dropped into the gray.
 
 No sound came back up.
 
@@ -84,7 +84,7 @@ That stopped them where no Warden would have. The man thought about it. Vask did
 
 Ferrow let the silence run. Then he said, "The Speaker's Office will want you," in the voice in which one mentions that supper is on the table.
 
-Vask's face changed. It was a small change and it didn't last. The warmth went out of it from the middle, and for a moment there was only a heavy man of fifty, frightened, looking at Ferrow as if to ask whether this had been the arrangement. Ferrow looked back pleasantly and told him nothing at all. Vask nodded. He got up without being asked. He went quietly between Dross and two men of the Shelf toward the grey door at the end of the yards, with his hands held out in front of him, and at the door he stopped to let them go through first.
+Vask's face changed. It was a small change and it didn't last. The warmth went out of it from the middle, and for a moment there was only a heavy man of fifty, frightened, looking at Ferrow as if to ask whether this had been the arrangement. Ferrow looked back pleasantly and told him nothing at all. Vask nodded. He got up without being asked. He went quietly between Dross and two men of the Shelf toward the gray door at the end of the yards, with his hands held out in front of him, and at the door he stopped to let them go through first.
 
 That was the last I saw of him.
 
@@ -110,7 +110,7 @@ Haskell had heard it too. She lay down flat at the edge, old as she was, and put
 
 "Your count was from inside, and that was before it was wrenched. Someone must strike it from the face."
 
-There was no stair to the face. There was no ledge. There was nothing under the lip but air, and the long grey drop, and a person who weighed less than nothing tied to the end of a rope.
+There was no stair to the face. There was no ledge. There was nothing under the lip but air, and the long gray drop, and a person who weighed less than nothing tied to the end of a rope.
 
 "Oh, no," said Fitch. "No. He has only just stopped being up. Now you wish him to be down."
 
@@ -210,4 +210,4 @@ Ferrow hadn't gone after his prisoner. He was standing a yard below my boots, wa
 
 Ferrow reached up without looking and took hold of my ankle again, although the rope was perfectly sound. It wasn't for my safety. It was so that I couldn't drift out of hearing.
 
-"A very full morning," he said. "Four Gifts, and then five, and then none. A great many things to set down. I find my own memory isn't what it was." He turned his head toward the Wardens, and his voice grew very kind. "Brindle. Your little grey book, if you please."
+"A very full morning," he said. "Four Gifts, and then five, and then none. A great many things to set down. I find my own memory isn't what it was." He turned his head toward the Wardens, and his voice grew very kind. "Brindle. Your little gray book, if you please."

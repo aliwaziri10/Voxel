@@ -2,7 +2,7 @@
 
 Vask had counted the Ribs for us, which was the first thing wrong with the morning.
 
-A boy in a leather apron stood at the door of the supper hall in the grey before sunrise on the twenty-third day of spring, holding a folded sheet in both hands as if it were hot. He couldn't have been more than ten. He had plainly been told what to say, and he said all of it in one breath.
+A boy in a leather apron stood at the door of the supper hall in the gray before sunrise on the twenty-third day of spring, holding a folded sheet in both hands as if it were hot. He couldn't have been more than ten. He had plainly been told what to say, and he said all of it in one breath.
 
 "The Master's compliments to the Auditor, and he has counted the Ribs of the Shelf with his own hand, every one, and they're all sound, and he begs the Auditor won't trouble to go out in the cold."
 
@@ -32,7 +32,7 @@ The Ribs hung below the Shelf, not on it. From the window of the supper hall I h
 
 I lay down on my front on the white stone with my chin over the lip and the rope under my arms and through the first ring, and Fitch sat behind me with his boots against a post and held the other end as if it were a bun somebody had tried to take. In my hand was the notched stick Linnea had cut at the Winding House, an ash stick as long as my arm, notched every hand's breadth so that I could measure a Rib as well as knock on it. Under my chin was the Well.
 
-I'll say plainly that I don't like heights. The Well went down and down, grey into blue into nothing, and a long slow draft came up the face of the Shelf and moved the hair on my forehead. I reached down with the stick, and I knocked.
+I'll say plainly that I don't like heights. The Well went down and down, gray into blue into nothing, and a long slow draft came up the face of the Shelf and moved the hair on my forehead. I reached down with the stick, and I knocked.
 
 A sound Rib answers a knock like a bell with a cold in its head, low and long, and you feel it come up the stick into your elbow before you hear it, because the weight of the iron inside is talking to the weight of the stone outside. Weight is the one thing I've always been able to feel, and I didn't need Lightness for it. Weight doesn't lie.
 
@@ -40,7 +40,7 @@ A sound Rib answers a knock like a bell with a cold in its head, low and long, a
 
 The first Rib rang low and long and true.
 
-Linnea wrote. Brindle, at the lip beside me, tapped the stone with his boot and listened and nodded and went on with his apple. Ferrow had followed us out along the Shelf at the pace of a man taking the air, with his gloves on and his grey book under his arm, and he stood a little way off looking down into the Well with his head on one side, as if he expected it to speak. Nobody had asked him to count. Nobody had asked him to do anything. I found that worse than if he had.
+Linnea wrote. Brindle, at the lip beside me, tapped the stone with his boot and listened and nodded and went on with his apple. Ferrow had followed us out along the Shelf at the pace of a man taking the air, with his gloves on and his gray book under his arm, and he stood a little way off looking down into the Well with his head on one side, as if he expected it to speak. Nobody had asked him to count. Nobody had asked him to do anything. I found that worse than if he had.
 
 "Pull," I said, and Fitch pulled, and I came up over the lip, and we went on to the second.
 
@@ -74,7 +74,7 @@ At the thirtieth Rib Dross stopped counting aloud, which he had never done. "I h
 
 "We agree," said Dross, with the air of a man who has found a dry spot in a flood. "That's the first time in a long while that anyone has agreed with me."
 
-By the fortieth Rib the sun was properly up. The white dust on the Shelf had gone gold, my arms ached to the shoulder, and Linnea had filled a page and a half. At the foot of the cliff beside the fortieth Rib, where the Shelf met the wall, there was a patch of grey a shade too even, as a patch is that has been painted over. I looked at it and didn't think about it. I think now that's exactly how it was meant to be looked at.
+By the fortieth Rib the sun was properly up. The white dust on the Shelf had gone gold, my arms ached to the shoulder, and Linnea had filled a page and a half. At the foot of the cliff beside the fortieth Rib, where the Shelf met the wall, there was a patch of gray a shade too even, as a patch is that has been painted over. I looked at it and didn't think about it. I think now that's exactly how it was meant to be looked at.
 
 "That's forty," said Dross.
 
@@ -100,9 +100,9 @@ Sorrel considered it. "Count three hundred."
 
 "Yours."
 
-Ferrow was still standing at the edge of the Shelf with his grey book under his arm. Sorrel looked at him. It was a long look, from a girl as high as his belt, and it had no respect in it at all. "You too," she said. "It doesn't care who you are."
+Ferrow was still standing at the edge of the Shelf with his gray book under his arm. Sorrel looked at him. It was a long look, from a girl as high as his belt, and it had no respect in it at all. "You too," she said. "It doesn't care who you are."
 
-For a moment nobody moved. Then Henrik Ferrow looked at the white stone, and at his clean grey coat, and at the child, and with great dignity he took off his gloves, laid them on the stone and sat down on them.
+For a moment nobody moved. Then Henrik Ferrow looked at the white stone, and at his clean gray coat, and at the child, and with great dignity he took off his gloves, laid them on the stone and sat down on them.
 
 "One," said Dross.
 
@@ -148,7 +148,7 @@ Vask looked at us one by one with those soft eyes. At the rope. At the ring. At 
 
 Dross opened his mouth, and Brindle, without looking round, put the apple into it. Linnea had shut her ledger and was sitting on it. Nobody on that ledge so much as glanced at the lip, where two small chalk crosses faced the drop and the drop kept its counsel.
 
-"Auditor." Vask turned his hat in his hands. "Since you're out among the Ribs already, may I show you where the work is done? They're tended from inside. It's the only honest way to count one, and I should be mortified if you went home having only knocked on them." His glance went to the notched stick, and to the fortieth Rib, and to the patch of grey beside it. "Forty. You've come exactly to the place. I couldn't have planned it better."
+"Auditor." Vask turned his hat in his hands. "Since you're out among the Ribs already, may I show you where the work is done? They're tended from inside. It's the only honest way to count one, and I should be mortified if you went home having only knocked on them." His glance went to the notched stick, and to the fortieth Rib, and to the patch of gray beside it. "Forty. You've come exactly to the place. I couldn't have planned it better."
 
 "Em," said Sorrel, very low. She hadn't moved from the wall. "That's a roof. Wherever he is taking us has a roof."
 
@@ -156,6 +156,6 @@ I thought of the old woman's stick, and of the line on the notice where I had pu
 
 Ferrow rose, took his gloves from the stone, dusted each one and put them on. "I shall come as far as the door," he said. "I find I'm not fond of small rooms."
 
-Vask crossed to the grey patch beside the fortieth Rib, the one I had looked at without seeing, and laid his palm on it. A small iron door, painted to match the rock, swung inward on a hinge that made no sound. A smell came out of it into the sunlight: cold iron, and oil, and under them stone that had never once been warm.
+Vask crossed to the gray patch beside the fortieth Rib, the one I had looked at without seeing, and laid his palm on it. A small iron door, painted to match the rock, swung inward on a hinge that made no sound. A smell came out of it into the sunlight: cold iron, and oil, and under them stone that had never once been warm.
 
 "It's a little close," said Vask, holding it wide, with his hat against his chest and his best smile on. "Mind your heads."

@@ -76,7 +76,7 @@ It was a small thing. The glass was dark and the hook was bare. Dross stopped un
 
 "The hatch is open," said Linnea.
 
-It was open by a finger's breadth. The iron plate stood off the wall as a door stands that has been shut by somebody in a hurry, and a thin cold air breathed out of the gap, and under it the white dust on the floor was trampled to a grey paste by many boots. She didn't ask. She put her fingers to the edge of the plate and drew it wide, and Fitch, who's very kind and doesn't know his own size, held up the lamp from the next hook.
+It was open by a finger's breadth. The iron plate stood off the wall as a door stands that has been shut by somebody in a hurry, and a thin cold air breathed out of the gap, and under it the white dust on the floor was trampled to a gray paste by many boots. She didn't ask. She put her fingers to the edge of the plate and drew it wide, and Fitch, who's very kind and doesn't know his own size, held up the lamp from the next hook.
 
 The stone throat was empty.
 

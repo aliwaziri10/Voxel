@@ -32,7 +32,7 @@ He had come up behind us the way he does, with no sound at all. His gloves were 
 
 The cage master looked at the hand. I watched him weigh a man's rank against a man's rope, and I watched the rank win, as it does. He cut the tag from the eye with his own knife and laid it in the glove.
 
-Ferrow slid it between two pages of the grey book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp on the second dawn, when the Stores has sent a rope and I've had my answers. Tonight, I'm told, there are lamps."
+Ferrow slid it between two pages of the gray book, gently, as a man presses a flower. "The hoist is closed until a new line is hung," he said. "The Auditor's party will take the ramp on the second dawn, when the Stores has sent a rope and I've had my answers. Tonight, I'm told, there are lamps."
 
 He walked away. Brindle fell in behind him with a fresh apple from nowhere. Dross, who had finally reached the last strand, said "Eleven," to nobody, and looked as though he wished he hadn't.
 
@@ -70,7 +70,7 @@ Sorrel walked it with her hand on my sleeve, on the outer rail, in the open wind
 
 We had been in the road a quarter of an hour when the trouble found Fitch.
 
-It found him at a stall with a sack on it. A big man in a Loam Band, with arms like two sides of beef, was taking wagers from the crowd and handing out onions to the ones who lost. The sack was a House weight sack, grey leather with a square stamp, and the game was to lift it off the board with one hand, walk it twelve paces, and set it down without a groan.
+It found him at a stall with a sack on it. A big man in a Loam Band, with arms like two sides of beef, was taking wagers from the crowd and handing out onions to the ones who lost. The sack was a House weight sack, gray leather with a square stamp, and the game was to lift it off the board with one hand, walk it twelve paces, and set it down without a groan.
 
 "A Clay Band," said the big man, spotting Fitch's wrist, and the road went quiet around us. "What's a Clay boy doing in the Loam fair? Come to show us how it is done?"
 
@@ -162,9 +162,9 @@ Behind us, in the yard, a man stood at the foot of the lodging wall with a lante
 
 "They make them for the dark."
 
-"There's a great deal of dark." She dug in her coat and held out a hand, and in the palm lay a smooth grey pebble, no bigger than a thumbnail, polished by somebody's pocket until it shone. "Hold it. When you think. It helps me."
+"There's a great deal of dark." She dug in her coat and held out a hand, and in the palm lay a smooth gray pebble, no bigger than a thumbnail, polished by somebody's pocket until it shone. "Hold it. When you think. It helps me."
 
-I took it. It was warm from her coat. It sat in my palm as heavy as a drop of water and as strangely sure, and I held it a long minute, and thought about a splice that had worn through on the very morning we rode it, and a tag that had gone into a grey book as gently as a pressed flower. It did help. That was the annoying part.
+I took it. It was warm from her coat. It sat in my palm as heavy as a drop of water and as strangely sure, and I held it a long minute, and thought about a splice that had worn through on the very morning we rode it, and a tag that had gone into a gray book as gently as a pressed flower. It did help. That was the annoying part.
 
 I gave it back.
 
@@ -200,7 +200,7 @@ The mule shifted. Sorrel, standing at my elbow, put her head on one side.
 
 Then the Well breathed.
 
-It was only a small breath, a long cold sigh up the wall, and it caught the loose corner of the canvas and flapped it back for the space of a heartbeat. I saw what lay under it. It was a bar of iron as long as my arm, grey and plain, and the end of it, the cut end, shone like a coin in the first light. It was flat and bright and perfectly smooth, as if somebody had drawn a single line through it with a ruler, and the line had been obeyed.
+It was only a small breath, a long cold sigh up the wall, and it caught the loose corner of the canvas and flapped it back for the space of a heartbeat. I saw what lay under it. It was a bar of iron as long as my arm, gray and plain, and the end of it, the cut end, shone like a coin in the first light. It was flat and bright and perfectly smooth, as if somebody had drawn a single line through it with a ruler, and the line had been obeyed.
 
 The carter slapped the canvas down. His hand was shaking.
 

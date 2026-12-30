@@ -10,7 +10,7 @@ I held it. It was cold iron under my palm, the nearest fixed thing on the fifth 
 
 "The kind you hold on for."
 
-Ferrow had shut the little grey book. He tucked it into his coat, drew his gloves tight with the neatness of a man about to cross a road, and set his lantern down on the stone at his feet. I looked at it. The flame, which had stood straight as a nail since the foot of the flight, leaned a finger's breadth toward the wall.
+Ferrow had shut the little gray book. He tucked it into his coat, drew his gloves tight with the neatness of a man about to cross a road, and set his lantern down on the stone at his feet. I looked at it. The flame, which had stood straight as a nail since the foot of the flight, leaned a finger's breadth toward the wall.
 
 "Six," said Sorrel.
 
@@ -94,7 +94,7 @@ That was the Standing, under Brindle's hands. He was holding the landing up. Eve
 
 And Linnea was over the edge.
 
-She hung from the broken lip with her left hand sunk wrist-deep in the iron, which had run soft under her fingers like warm dough and closed about her wrist in a cuff. Her right arm was out to the side. Her pole was gone. Below her there was nothing at all, only the grey, and a long way down the white square of a cloud that had no business being under us. Her brace rang on the face of the landing with every breath she took, and her left knee was bent at an angle that I didn't look at.
+She hung from the broken lip with her left hand sunk wrist-deep in the iron, which had run soft under her fingers like warm dough and closed about her wrist in a cuff. Her right arm was out to the side. Her pole was gone. Below her there was nothing at all, only the gray, and a long way down the white square of a cloud that had no business being under us. Her brace rang on the face of the landing with every breath she took, and her left knee was bent at an angle that I didn't look at.
 
 She looked up. Her face was the color of paper, and she looked quite ordinary and quite young.
 
@@ -134,7 +134,7 @@ I had her by the left wrist, with both hands, and the weight came onto my should
 
 "Then you'll want to hear that I'm a great deal more afraid of that than I am of the Well."
 
-It wasn't a joke. It was the plainest thing she had ever said to me. Below the broken edge, in the grey, her free hand scrabbled at the face of the landing and found nothing to hold, and her brace rang against the stone, once, twice, and I understood in my belly where the cold was coming from. It was coming from me. It was coming from my fear, and my fear was her.
+It wasn't a joke. It was the plainest thing she had ever said to me. Below the broken edge, in the gray, her free hand scrabbled at the face of the landing and found nothing to hold, and her brace rang against the stone, once, twice, and I understood in my belly where the cold was coming from. It was coming from me. It was coming from my fear, and my fear was her.
 
 From below me, thin, and very exact, I heard Sorrel's voice, high and level, from the middle of the flight.
 

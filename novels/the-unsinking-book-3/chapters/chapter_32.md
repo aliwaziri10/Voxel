@@ -38,7 +38,7 @@ We crossed the fourth landing a long time after the party had left it. It stood 
 
 At the foot of the fifth flight I looked up, and there he was.
 
-He stood at the head of the steps, on the fifth landing, in his grey coat, with a lantern in one hand lit in the middle of the day. The flame hung quite still. He had his gloves on and a small grey book under his arm, and his kind, tired face was turned down the flight toward us, as if he had been standing there since the Stair was built.
+He stood at the head of the steps, on the fifth landing, in his gray coat, with a lantern in one hand lit in the middle of the day. The flame hung quite still. He had his gloves on and a small gray book under his arm, and his kind, tired face was turned down the flight toward us, as if he had been standing there since the Stair was built.
 
 "Master Thale," said Henrik Ferrow. "Weather Hand. How good. I had begun to think you'd not come."
 
@@ -90,19 +90,19 @@ I had meant to be careful. I had meant to be a clerk, one of the people who writ
 
 Ferrow looked at me for what felt like the length of a candle. The flame in his lantern didn't move at all, and I understood why. It was he who was holding it still.
 
-"I've told a great many people that it's a long way up," he said at last, gently. "It's a thing one says on stairs." He turned his head and looked down the Well, over the low wall, into all that grey. "Master Thale. I have a rule, and it's an old one. I don't go down a flight on the day of a Trial. I watch. A man who comes down to help has taken the examination out of the examiner's hands, and a man who has no examination has no Book. I'm not helping. I'm not hindering. I'm only here."
+"I've told a great many people that it's a long way up," he said at last, gently. "It's a thing one says on stairs." He turned his head and looked down the Well, over the low wall, into all that gray. "Master Thale. I have a rule, and it's an old one. I don't go down a flight on the day of a Trial. I watch. A man who comes down to help has taken the examination out of the examiner's hands, and a man who has no examination has no Book. I'm not helping. I'm not hindering. I'm only here."
 
 "That's cowardice."
 
 "That's the Book." He said it quite without heat. "You'll find that it's a great comfort, in the end, to have one."
 
-I wanted to hit him. I want that set down. I was sixteen and sick and cold from the elbows to the shoulder, and I had a Stair that stood on one leg and a girl above me with a brace on her knee, and I wanted to take his gloved hand off the little grey book and put my own in its place. I think what I felt was more than anger. It was the shame of being treated so gently by a man who had every one of us on a hook. If he had shouted, I should have known what to do.
+I wanted to hit him. I want that set down. I was sixteen and sick and cold from the elbows to the shoulder, and I had a Stair that stood on one leg and a girl above me with a brace on her knee, and I wanted to take his gloved hand off the little gray book and put my own in its place. I think what I felt was more than anger. It was the shame of being treated so gently by a man who had every one of us on a hook. If he had shouted, I should have known what to do.
 
 "Warden Brindle is very tired," said Ferrow. He said it quite softly, as one tells a man the time. "I shouldn't have said so, if I didn't think you ought to know. He has used six of fourteen since dawn and the Well hasn't yet breathed twice. And I should keep the young lady with the pole a good way off you, Master Thale. Not for her sake only. I think you'll find that a thing is easier to carry when it's not looking at you."
 
 I opened my mouth. Nothing in the world would come out of it.
 
-He turned his lantern a little, and the light moved along the wall, over a slab of fresh grey slate beside the fifth hatch. It stood quite straight. "A clean piece of work," said Ferrow. "Warden Dross would be gratified to hear me say so, and I shall not say it to him. He's very easily spoiled."
+He turned his lantern a little, and the light moved along the wall, over a slab of fresh gray slate beside the fifth hatch. It stood quite straight. "A clean piece of work," said Ferrow. "Warden Dross would be gratified to hear me say so, and I shall not say it to him. He's very easily spoiled."
 
 From above, a long way up the wall and thin, Dross's voice came down. "That's five of seven. That's irregular." And then, after a pause that went on a little too long: "Landing six."
 
@@ -116,6 +116,6 @@ We all of us waited.
 
 "Well," said Ferrow, to nobody, quite pleasantly. "That's the second time this morning that somebody has said so."
 
-Sorrel had gone still beside me. It's a thing she does. Her chin was up and her eyes weren't on the wall or on Ferrow, but on nothing at all, on the empty grey over the Well, and her hand had closed in my belt so tightly that I felt each finger.
+Sorrel had gone still beside me. It's a thing she does. Her chin was up and her eyes weren't on the wall or on Ferrow, but on nothing at all, on the empty gray over the Well, and her hand had closed in my belt so tightly that I felt each finger.
 
 "Em," she said. Her voice was flat and calm, as flat as a dropped coin. "Ten breaths. Hold the rail."

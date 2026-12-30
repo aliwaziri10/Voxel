@@ -12,7 +12,7 @@ She had come up on my other side with her pole in one hand and her ledger under 
 
 "A clerk who writes down who stands where is a great comfort afterward," said Ferrow. He let his hand fall, quite without offense, and took the lantern from between his Wardens. "Take the quarter hour, Miss Drummond. Take the half, if the page needs it. I shall go on and have a look at the head. My knees are old, and I find I like a long start." He turned his kind, tired face to the two men beside him. "Warden Dross. Warden Brindle. The Auditor has a clerk, and the clerk has a plan. They're the most useful people on any stair. You'll go where she puts you."
 
-He went up the first flight at a steady tread, a grey man carrying a yellow light. He took the first step with a stride so long that his boot never touched it, and came down on the second. I put that down to his knees. The lantern went round the first turn and became a glow on the wall, and then the memory of a glow, and nobody spoke until it was gone.
+He went up the first flight at a steady tread, a gray man carrying a yellow light. He took the first step with a stride so long that his boot never touched it, and came down on the second. I put that down to his knees. The lantern went round the first turn and became a glow on the wall, and then the memory of a glow, and nobody spoke until it was gone.
 
 "He took the lantern," said Fitch, in a hollow voice. "It's morning."
 
@@ -126,7 +126,7 @@ I said nothing at all.
 
 "No."
 
-"Good." Her mouth moved at one corner. "I prefer an honest silence to a handsome lie. I've been given a great many of both." She looked down at the pole, and then up again. "You'll be three flights away, which means you'll see me as a small grey shape with a stick. Don't look for my face. Look at the step in front of you. Haskell gave you a bone for counting. Count."
+"Good." Her mouth moved at one corner. "I prefer an honest silence to a handsome lie. I've been given a great many of both." She looked down at the pole, and then up again. "You'll be three flights away, which means you'll see me as a small gray shape with a stick. Don't look for my face. Look at the step in front of you. Haskell gave you a bone for counting. Count."
 
 "And if I can't?"
 
@@ -134,7 +134,7 @@ I said nothing at all.
 
 She went back round the stack, and her brace clicked on the stone, and I stayed one moment longer with my back to the dust. The plan was sound. It depended on my being afraid of the right thing at the right distance, and I had never in my life been afraid of anything on purpose.
 
-When I came out they were in their order. The light had gone from grey to a thin yellow. The Shelf behind us was full of people standing in doorways without a word, and the Stair rose in front of us from the end of the stone, seven beads on a pale thread, with a small lantern long gone round the first turn of it.
+When I came out they were in their order. The light had gone from gray to a thin yellow. The Shelf behind us was full of people standing in doorways without a word, and the Stair rose in front of us from the end of the stone, seven beads on a pale thread, with a small lantern long gone round the first turn of it.
 
 "Warden Dross," said Linnea. "Whenever you're ready."
 

@@ -28,7 +28,7 @@ Everywhere I looked, someone was shaping something. A woman on a doorstep drew a
 
 "It says he's a Clay boy," I said.
 
-He laughed, and for a moment he looked more like himself than he had since the cage. Behind us on the lane Dross walked with his long hands clasped behind him, counting the round doors. Brindle walked beside him eating the last of the apple, and I noticed that he had stopped looking at the sky. Ferrow had gone ahead with the grey book under his arm. He was a long way up the lane by now, small and upright, going quietly toward the edge of the town where I knew the Stone stood.
+He laughed, and for a moment he looked more like himself than he had since the cage. Behind us on the lane Dross walked with his long hands clasped behind him, counting the round doors. Brindle walked beside him eating the last of the apple, and I noticed that he had stopped looking at the sky. Ferrow had gone ahead with the gray book under his arm. He was a long way up the lane by now, small and upright, going quietly toward the edge of the town where I knew the Stone stood.
 
 I didn't like that Ferrow knew where it was.
 
@@ -36,7 +36,7 @@ I didn't like that Ferrow knew where it was.
 
 The keeper's house stood a little apart from the rest, at the head of a lane that ran out onto a lip of bare rock. It had a round door painted blue. The door stood open, and out of it, thin and steady as a kettle, came the sound of a man humming.
 
-He was sitting on a low stool in the middle of a room that was only a room because someone had made it one. He had his back to us and a lump of wet clay on a wheel in front of him, and his hands were never still. They went up the sides of the lump as a man's hands go up a drainpipe, quick, light, and sure, and with every pass the lump grew taller and thinner and the hum went up half a note. He was about sixty, round in the shoulder, with white hair cropped like a cap, and the backs of his hands were grey with old clay all the way to the wrist.
+He was sitting on a low stool in the middle of a room that was only a room because someone had made it one. He had his back to us and a lump of wet clay on a wheel in front of him, and his hands were never still. They went up the sides of the lump as a man's hands go up a drainpipe, quick, light, and sure, and with every pass the lump grew taller and thinner and the hum went up half a note. He was about sixty, round in the shoulder, with white hair cropped like a cap, and the backs of his hands were gray with old clay all the way to the wrist.
 
 "Master Tarn," said Linnea.
 
@@ -156,4 +156,4 @@ He was waiting at the blue door with a lantern in his hand. He had washed the cl
 
 Tarn didn't answer. He stood with the lantern in his hand and looked past her, up the dark lane, to the end of it where the Stone stood on its lip of rock with the Well opening out beyond. He began to hum, low. It was the same note he had hummed over the bowl, the one that went up half a tone and stopped. Then he held out one hand toward Linnea, palm up, as though he meant to give her something, and I saw that there was nothing in it.
 
-"Miss Drummond," he said. "I have kept that Stone forty years. The Witness stands beside it and says one word at the end. It is the only word the Book lets him say. I have watched a Witness hold it back a breath too long." The lantern shook very slightly. "I have watched a girl go grey waiting."
+"Miss Drummond," he said. "I have kept that Stone forty years. The Witness stands beside it and says one word at the end. It is the only word the Book lets him say. I have watched a Witness hold it back a breath too long." The lantern shook very slightly. "I have watched a girl go gray waiting."

@@ -94,7 +94,7 @@ A sound rose in the crowd. It wasn't a word. It was the sound a field makes when
 
 I said nothing, because she was right.
 
-I knew it as certainly as I've ever known anything. He wasn't forgetting. He wasn't hesitating. He was standing in a bright cold morning in front of a thousand people with a smile on his face and a small grey book in the crook of his arm, and he was giving a girl the choice that Tarn had warned us of the night before. She could set down the iron, and break the Rite, and have it written. Or she could stand, and go on standing, and go grey, and pay.
+I knew it as certainly as I've ever known anything. He wasn't forgetting. He wasn't hesitating. He was standing in a bright cold morning in front of a thousand people with a smile on his face and a small gray book in the crook of his arm, and he was giving a girl the choice that Tarn had warned us of the night before. She could set down the iron, and break the Rite, and have it written. Or she could stand, and go on standing, and go gray, and pay.
 
 "Seven," said Dross. "Eight."
 
@@ -144,7 +144,7 @@ Tarn came forward.
 
 He had put his hands behind him, and they were trembling so badly that he had to clasp them together. His face had gone to pieces. He knelt, an old man in a white shirt, in front of the girl on the rock, and he looked at her for a long moment without a word. Then he reached out and laid his palm on the Stone beside her head.
 
-I've never seen a Band made. I didn't know how it was done. He didn't speak or hum. He drew his palm slowly down the side of the Stone, and the rock under his hand softened and gave, as dough gives, and a strip of it came away in his fingers as a ribbon comes from a roll, thick as two fingers and long enough to go round a wrist. He rolled it between his palms. He drew a thin wire from his sleeve and cut the ribbon to length, and he bent it round into a ring that didn't close. It was grey-brown. It had a damp, glossy look, as if it had been rained on from inside, and it lay in his hands like something living.
+I've never seen a Band made. I didn't know how it was done. He didn't speak or hum. He drew his palm slowly down the side of the Stone, and the rock under his hand softened and gave, as dough gives, and a strip of it came away in his fingers as a ribbon comes from a roll, thick as two fingers and long enough to go round a wrist. He rolled it between his palms. He drew a thin wire from his sleeve and cut the ribbon to length, and he bent it round into a ring that didn't close. It was gray-brown. It had a damp, glossy look, as if it had been rained on from inside, and it lay in his hands like something living.
 
 "Your hand, Miss Drummond," he said.
 
@@ -162,7 +162,7 @@ She looked down at the ring. I saw her frown, that small hard frown she wears ov
 
 The clay ran.
 
-It didn't melt. It flowed, as a drop of water flows to meet a drop, and where the ends met they were one, with no seam, and the Band shrank a hair and lay snug against her wrist. It was grey-brown and warm. It was a plain thing, and not very beautiful, and it was hers.
+It didn't melt. It flowed, as a drop of water flows to meet a drop, and where the ends met they were one, with no seam, and the Band shrank a hair and lay snug against her wrist. It was gray-brown and warm. It was a plain thing, and not very beautiful, and it was hers.
 
 Linnea Drummond looked at it for a long time.
 
@@ -222,7 +222,7 @@ I don't know how long we stood there. A long time. The crowd had begun to shape 
 
 Ferrow hadn't left.
 
-He stood where he had stood all morning, at the left of the Stone, a pace behind and a pace aside, with his gloves off and his small grey book open in the crook of his arm. There was a pen in his hand. I hadn't seen him take it out. He wrote one line, in a quick round hand, and the pen stopped, and he looked at what he had written for a moment as a man looks at a small coin he has found in the road. Then he shut the book on it, gently, and held it against his chest, and showed it to nobody.
+He stood where he had stood all morning, at the left of the Stone, a pace behind and a pace aside, with his gloves off and his small gray book open in the crook of his arm. There was a pen in his hand. I hadn't seen him take it out. He wrote one line, in a quick round hand, and the pen stopped, and he looked at what he had written for a moment as a man looks at a small coin he has found in the road. Then he shut the book on it, gently, and held it against his chest, and showed it to nobody.
 
 He came across the lane.
 

@@ -24,7 +24,7 @@ She considered that for the length of one breath, and then, without a word, she 
 
 The goat made a small comfortable noise on my foot.
 
-At the head of the lane the crowd had left a square of bare rock, and in the middle of the square stood the Stone, grey-brown and warm and shining faintly in the first light, as if it had been rained on from inside. Odell Tarn stood on the left of it. He had put on a white shirt, and his hands were folded in front of him, and I saw with a start that he wasn't humming. I hadn't known till then how much I had come to rely on the hum.
+At the head of the lane the crowd had left a square of bare rock, and in the middle of the square stood the Stone, gray-brown and warm and shining faintly in the first light, as if it had been rained on from inside. Odell Tarn stood on the left of it. He had put on a white shirt, and his hands were folded in front of him, and I saw with a start that he wasn't humming. I hadn't known till then how much I had come to rely on the hum.
 
 On a stand beside the Stone burned the candle.
 
@@ -94,7 +94,7 @@ I thought, She isn't steady. She's Linnea.
 
 Ferrow hadn't moved.
 
-I had been watching him in the edges of my eyes for as long as the candle had burned. He stood at her left shoulder, a pace behind and a pace aside, in his clean grey coat, with his hands clasped behind his back and his small grey book in the crook of his elbow. He didn't look at her. He looked at the candle. His face was calm, and pleasant, and interested, as a gardener's is who watches a seed he has planted. The crowd had left a space about him, a clean round space like the one about a lamp at noon.
+I had been watching him in the edges of my eyes for as long as the candle had burned. He stood at her left shoulder, a pace behind and a pace aside, in his clean gray coat, with his hands clasped behind his back and his small gray book in the crook of his elbow. He didn't look at her. He looked at the candle. His face was calm, and pleasant, and interested, as a gardener's is who watches a seed he has planted. The crowd had left a space about him, a clean round space like the one about a lamp at noon.
 
 When the first third was done he spoke.
 

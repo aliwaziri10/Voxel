@@ -6,7 +6,7 @@ Nobody looked up. That was the rule, or as good as one. When the Rite of Descent
 
 I looked up. I've always had trouble with rules of that sort.
 
-She was small and thin, and she wore a coat that had been cut down from a hauler's sack, with the stamp of the sack still across her back. She had both fists on the iron and her face pushed between them. Her hair stood out sideways. She wasn't looking at the court at all. She was looking out over the drop, where there was nothing to see but the grey lid of the sky and the same grey going down forever underneath it.
+She was small and thin, and she wore a coat that had been cut down from a hauler's sack, with the stamp of the sack still across her back. She had both fists on the iron and her face pushed between them. Her hair stood out sideways. She wasn't looking at the court at all. She was looking out over the drop, where there was nothing to see but the gray lid of the sky and the same gray going down forever underneath it.
 
 "Em," said Linnea, without moving her mouth. "Eyes front. You're the Auditor."
 
@@ -28,7 +28,7 @@ A year before, I had stood at that Stone for the third time while the whole gall
 
 A cage hand in a leather apron walked to the foot of the gantry, flapped his cap at her as one does at a cat, and walked back.
 
-At the front of the gallery, in the only chair with arms, Henrik Ferrow turned a page of his small grey book. His coat was clean. His gloves lay across one knee. He had the best seat in the court and had arrived last to take it, and the family he displaced had thanked him. He didn't look at the gantry either. I noticed how hard he wasn't looking at it, and then I decided that I was being foolish, because a man can't look hard at not looking.
+At the front of the gallery, in the only chair with arms, Henrik Ferrow turned a page of his small gray book. His coat was clean. His gloves lay across one knee. He had the best seat in the court and had arrived last to take it, and the family he displaced had thanked him. He didn't look at the gantry either. I noticed how hard he wasn't looking at it, and then I decided that I was being foolish, because a man can't look hard at not looking.
 
 Ferrow could.
 
@@ -174,6 +174,6 @@ The hail stopped as it had begun, all at once. In the silence water ran off the 
 
 I was feeling in my pocket when I heard the pen.
 
-It's a small noise. In that silence it carried very well. Ferrow had the grey book open on his knee and he was writing in it, in grey ink, at his ease. He wrote for what seemed a long time. He blotted the line. Then he raised his eyes, past me, past the Witness and the headmaster and the whole dripping court, and they came to rest on the small figure with her hand out.
+It's a small noise. In that silence it carried very well. Ferrow had the gray book open on his knee and he was writing in it, in gray ink, at his ease. He wrote for what seemed a long time. He blotted the line. Then he raised his eyes, past me, past the Witness and the headmaster and the whole dripping court, and they came to rest on the small figure with her hand out.
 
 "Who's that child?" said Ferrow, to nobody at all.

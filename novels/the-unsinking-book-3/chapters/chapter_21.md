@@ -40,7 +40,7 @@ Then Fitch began to laugh. It wasn't a good laugh. It came up out of him in grea
 
 "It's an arm's length," said Linnea, when she could speak. She wiped her eyes with the heel of her hand and took up her pencil. "From Em's belt, to be exact. I've measured it with the pole. Fitch's Clay won't begin inside the line and begins at once outside it. It's like a circle drawn on the floor."
 
-I didn't want to look at what Dross had said. He had come to the door of the guest hall an hour after supper, tall and bent and grey in the face, with his hat in his hands, and he hadn't come in. He had stood on the sill as a man stands at a door he has been told to knock on and can't.
+I didn't want to look at what Dross had said. He had come to the door of the guest hall an hour after supper, tall and bent and gray in the face, with his hat in his hands, and he hadn't come in. He had stood on the sill as a man stands at a door he has been told to knock on and can't.
 
 "I reported," he said. "Slate, Granite and Clay. Every Gift failed at one breath. I told him what I counted."
 
@@ -60,7 +60,7 @@ Then he had put on his hat and gone away, and I had sat on this bench for an hou
 
 "It's the worst thing I've said on purpose."
 
-She stood and went to the door, and put her ear against it for a moment. Then she hit it three times with the flat of her hand, hard, like a man in a grey coat who wishes to be admitted.
+She stood and went to the door, and put her ear against it for a moment. Then she hit it three times with the flat of her hand, hard, like a man in a gray coat who wishes to be admitted.
 
 My heart leaped into my throat like a rabbit.
 
@@ -148,6 +148,6 @@ Someone knocked at the door.
 
 Not three times. Once, with the tip of a bone, a dry sound like a stick on a bucket. Linnea's hand closed on my shoulder. Sorrel's grip on my boot tightened in her sleep. Fitch sat bolt upright in the dark and said "I didn't do it," in a voice of perfect sincerity.
 
-The door opened a hand's breadth. A line of grey light came in with a small black figure in it, a shawl drawn tight, a bone stick held in front of her as a woman holds a candle. She didn't step over the sill. She looked at the dark and the four of us in it, and at the place, a little above the bench, where I wasn't quite sitting.
+The door opened a hand's breadth. A line of gray light came in with a small black figure in it, a shawl drawn tight, a bone stick held in front of her as a woman holds a candle. She didn't step over the sill. She looked at the dark and the four of us in it, and at the place, a little above the bench, where I wasn't quite sitting.
 
 "Auditor," said Maud Haskell. "I'll show you the Old Wall at first light. Bring the girl who can't feel the roof."

@@ -74,7 +74,7 @@ It was the kindest offer I've ever been made, and I knew it for a trap in the mo
 
 "No." He nodded slowly. He was almost smiling. "I didn't think you could. It's why I made the tea."
 
-"It's very good tea," said Fitch, in a small voice, and put down his cup. He was grey. He looked at Vask with a face I had never seen on him, the face of a big boy who has been told a thing that can't be eaten. "Master Vask. I'm a Witness. If I Witness a thing and say nothing, it's as if I did it. I've only just learned that. I'm sorry. I'll not be quiet."
+"It's very good tea," said Fitch, in a small voice, and put down his cup. He was gray. He looked at Vask with a face I had never seen on him, the face of a big boy who has been told a thing that can't be eaten. "Master Vask. I'm a Witness. If I Witness a thing and say nothing, it's as if I did it. I've only just learned that. I'm sorry. I'll not be quiet."
 
 "No," said Vask. "I never thought you would." He rose, and lifted the bar from the door, and set it carefully against the wall. "You may go, all of you. I barred it only for privacy. I don't keep prisoners. I've never in my life kept a person where he didn't wish to be."
 
@@ -92,7 +92,7 @@ Vask had gone back to the stool. He sat with his hands on his knees in the lampl
 
 The night went still around me.
 
-I stood in the doorway with my hand on the frame. I didn't turn my head. A wind came off the Well and lifted the hair on my neck, and I felt the cold in my wrists begin to rise, and I breathed it back down, low and slow, one breath, two. I had heard those words that morning, on a ledge no wider than a cart, with a grey coat beside me and a long grey drop at our feet. I had heard them in a dry kind voice, from a man looking into the dark.
+I stood in the doorway with my hand on the frame. I didn't turn my head. A wind came off the Well and lifted the hair on my neck, and I felt the cold in my wrists begin to rise, and I breathed it back down, low and slow, one breath, two. I had heard those words that morning, on a ledge no wider than a cart, with a gray coat beside me and a long gray drop at our feet. I had heard them in a dry kind voice, from a man looking into the dark.
 
 They weren't the words of a man who had thought of them himself.
 

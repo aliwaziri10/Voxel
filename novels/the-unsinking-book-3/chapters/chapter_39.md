@@ -48,7 +48,7 @@ Someone knocked.
 
 It was three knocks, evenly spaced, and after the third a voice said, "That's three." Sorrel had the door open before Lowell could tell her not to.
 
-Dross stood on the step. His right arm was strapped across his chest, and he had a new hat which didn't fit him. In his left hand was a folded paper with a grey seal. He looked at none of us. He fixed his eyes on the wall above the desk and recited.
+Dross stood on the step. His right arm was strapped across his chest, and he had a new hat which didn't fit him. In his left hand was a folded paper with a gray seal. He looked at none of us. He fixed his eyes on the wall above the desk and recited.
 
 "I'm to take the Master of Stores to the Speaker's Office by the morning cage, which goes at the turn of the next glass," said Dross. "I'm to take any written order in his possession. I'm to take them unless the audit of the House is closed, under the hand of the Headmaster, with the Auditor's column read into it."
 
@@ -120,7 +120,7 @@ I signed. The nib spat. Lowell blew on the page, slid the written order between 
 
 "Closed," he said.
 
-Fitch stood aside. Dross looked in at the Book, and at the man leaning on it, and let out a long breath. "That's five hundred," he said, though it wasn't. He put the grey seal back in his coat. At the step he paused, without turning round. "The Examiner will ask why I counted so slowly," he said. "I shall tell him that my arm hurt." He thought about it. "It does hurt. That's one true thing."
+Fitch stood aside. Dross looked in at the Book, and at the man leaning on it, and let out a long breath. "That's five hundred," he said, though it wasn't. He put the gray seal back in his coat. At the step he paused, without turning round. "The Examiner will ask why I counted so slowly," he said. "I shall tell him that my arm hurt." He thought about it. "It does hurt. That's one true thing."
 
 He went. Vey sat with his face in his hat and shook.
 
@@ -132,7 +132,7 @@ Cindra had my belt across her lap. I hadn't noticed her take it from the chair. 
 
 "Sorrel," said Cindra. "He's ready for it, if you are."
 
-Sorrel came from the window. She dug in her coat, past the mud bird, and brought out the pebble, smooth and grey. She had offered it to me in Loam town and taken it back to keep for later. She held it on her open palm and frowned at it.
+Sorrel came from the window. She dug in her coat, past the mud bird, and brought out the pebble, smooth and gray. She had offered it to me in Loam town and taken it back to keep for later. She held it on her open palm and frowned at it.
 
 "Is it later?" she asked.
 
@@ -146,7 +146,7 @@ I took my knife and set the point to the stone. A first mark is for the first th
 
 "Cut it," said Linnea, from the far chair. "If you leave it off, the column is wrong."
 
-I cut it. One short line, white in the grey. And as the point lifted I felt that the pebble was warm. It had been in Sorrel's pocket, so it ought to have been. But I held it a full minute in my cold hand, and then longer, and it didn't cool. It was as warm as the Clay Stone at night.
+I cut it. One short line, white in the gray. And as the point lifted I felt that the pebble was warm. It had been in Sorrel's pocket, so it ought to have been. But I held it a full minute in my cold hand, and then longer, and it didn't cool. It was as warm as the Clay Stone at night.
 
 "It does that," said Sorrel.
 

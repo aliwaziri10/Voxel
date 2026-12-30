@@ -34,7 +34,7 @@ Lowell laid the sheet on the desk and set the brass goose on it, and left his ha
 
 "That, I think," he said, "is what she wishes to measure."
 
-The word sat in the room. She. I had never heard him use it of the Speaker. I had never heard him use any word at all. The clerk heard it too, and his eyes moved to Lowell and stayed there a moment, and Lowell, who had gone rather grey, didn't take it back.
+The word sat in the room. She. I had never heard him use it of the Speaker. I had never heard him use any word at all. The clerk heard it too, and his eyes moved to Lowell and stayed there a moment, and Lowell, who had gone rather gray, didn't take it back.
 
 "He's House," said Lowell. "An auditor is House while he audits."
 
@@ -62,7 +62,7 @@ My mother's name didn't need to be said. The cold was in my hands before he had 
 
 I walked out of the room. I didn't ask anybody's leave.
 
-I went to the lip. It's where I go. There's a flat stone there, a little past the shaft gate, where the Rim ends without any warning, and one may sit with one's boots over nothing and look down through the vines into the grey. I sat. In a while Sorrel sat beside me, with the mud bird in her lap.
+I went to the lip. It's where I go. There's a flat stone there, a little past the shaft gate, where the Rim ends without any warning, and one may sit with one's boots over nothing and look down through the vines into the gray. I sat. In a while Sorrel sat beside me, with the mud bird in her lap.
 
 "You could run," said Sorrel.
 
@@ -94,7 +94,7 @@ I should have called someone. I did a thing that Anselm would have had me carry 
 
 The hum was there. It was under the Rim, under the stone that the House stands on, where I had never looked for it. It was low and patient. As I listened it changed note.
 
-I hadn't changed anything. My ring lay exactly where I had put it. I made sure of that twice. The note went down by itself, a step, and then another step, as it had gone down on the Stair when I made it go, and far below us somewhere in the grey the vines swung out again, and this time they were slow to come back.
+I hadn't changed anything. My ring lay exactly where I had put it. I made sure of that twice. The note went down by itself, a step, and then another step, as it had gone down on the Stair when I made it go, and far below us somewhere in the gray the vines swung out again, and this time they were slow to come back.
 
 A thing that can be thinned has an amount. I had written nothing down, but Linnea had, and I had read it over her arm. I sat with my mouth dry and understood that I wasn't the only hand on it.
 

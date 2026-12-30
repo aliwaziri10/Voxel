@@ -52,11 +52,11 @@ Dross looked at the strip. He measured it with one eye. He put two long fingers 
 
 "That's two."
 
-Vask looked at the floor of the hatch, where a thin grey line had begun to rise. He looked at me. He set his left hand on it for a moment, as if it were a dog that he hoped would know him, and nothing came out of his palm at all, because the hand was stretched forward, over the sill, into the edge of my ring.
+Vask looked at the floor of the hatch, where a thin gray line had begun to rise. He looked at me. He set his left hand on it for a moment, as if it were a dog that he hoped would know him, and nothing came out of his palm at all, because the hand was stretched forward, over the sill, into the edge of my ring.
 
 "That's three."
 
-The slab came up. It came slowly, a flat grey tongue of rock, and Vask snatched both hands back into the dark with a small cry, more of surprise than of pain. The lamp light narrowed to a bar, and the bar narrowed to a thread, and the thread went out. I heard his feet on the gallery floor behind the wall, quick and soft, going up.
+The slab came up. It came slowly, a flat gray tongue of rock, and Vask snatched both hands back into the dark with a small cry, more of surprise than of pain. The lamp light narrowed to a bar, and the bar narrowed to a thread, and the thread went out. I heard his feet on the gallery floor behind the wall, quick and soft, going up.
 
 "Up," said Fitch. "He's going up. Why is he going up?"
 

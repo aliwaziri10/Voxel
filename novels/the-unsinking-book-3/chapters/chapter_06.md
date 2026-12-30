@@ -2,7 +2,7 @@
 
 Linnea closed the House Book so carefully that I knew we were in trouble.
 
-She did it with both hands, the way one shuts a door on a sleeping baby, and then she laid her palm flat on the cover and kept it there, as if the Book might otherwise get up and leave. It was the thirteenth day of spring. We sat at the Auditor's table in the long room, under the notice board, with grey light coming through the high windows and the brass goose from Lowell's desk perched on one corner of the Book. Lowell had sent the whole business down on a hand-barrow that morning, goose riding on top, with a note in his square writing that said, in full, *Read it before it reads you.*
+She did it with both hands, the way one shuts a door on a sleeping baby, and then she laid her palm flat on the cover and kept it there, as if the Book might otherwise get up and leave. It was the thirteenth day of spring. We sat at the Auditor's table in the long room, under the notice board, with gray light coming through the high windows and the brass goose from Lowell's desk perched on one corner of the Book. Lowell had sent the whole business down on a hand-barrow that morning, goose riding on top, with a note in his square writing that said, in full, *Read it before it reads you.*
 
 "You've read it twice," I said.
 
@@ -28,7 +28,7 @@ I knew that sum, because she had recited it to me most nights since the notice w
 
 "Then take the Rite," I said.
 
-"With him at my shoulder and his hands behind his back." She turned the goose a quarter turn on the Book, so that it faced the wall. "Em, he does not need to cheat. That is where my figures keep arriving. A Witness says one word at the end. If he is slow with it, who can prove he was slow? If he looks at my knee for a breath too long before he opens his mouth, who is to say how long a breath is? It is a very handsome rule. It has a hole in it the exact shape of a man in grey gloves."
+"With him at my shoulder and his hands behind his back." She turned the goose a quarter turn on the Book, so that it faced the wall. "Em, he does not need to cheat. That is where my figures keep arriving. A Witness says one word at the end. If he is slow with it, who can prove he was slow? If he looks at my knee for a breath too long before he opens his mouth, who is to say how long a breath is? It is a very handsome rule. It has a hole in it the exact shape of a man in gray gloves."
 
 I tried three things, in order. I said that Ferrow needed the audit to go on, and needed his clerk for it, and wouldn't wreck his own count. She said he needed the audit to look as though it had gone on, which was a different appetite. I said Lowell would never allow it, and she said Lowell couldn't forbid what the Book required, and had told her so himself with the ink still wet. I said there must be another Stone somewhere, and opened my mouth to name it, and remembered a half breath late that there's one Clay Stone, on the Second Terrace, and nowhere else.
 
@@ -104,7 +104,7 @@ Each coil wore a leather tag at its eye. As Vey counted one off he took a brass 
 
 TRUE.
 
-I had seen that square before. I stood with a coil across my arms trying to say where, and couldn't, which is a poor feeling in an Auditor. Then it came. The oat sacks in the grounds shed carried it, low in one corner. So did a hem of grey sacking that I had once watched lie out on a shed floor with half a letter showing, while a Warden looked at it for three breaths and then at the ceiling. Sorrel's coat. It was only a Stores mark. Everything the House handed out had one. I couldn't have said why a word on a hem should trouble me, only that it did, the way a stair troubles you when you've counted fourteen steps all your life and tonight there are thirteen.
+I had seen that square before. I stood with a coil across my arms trying to say where, and couldn't, which is a poor feeling in an Auditor. Then it came. The oat sacks in the grounds shed carried it, low in one corner. So did a hem of gray sacking that I had once watched lie out on a shed floor with half a letter showing, while a Warden looked at it for three breaths and then at the ceiling. Sorrel's coat. It was only a Stores mark. Everything the House handed out had one. I couldn't have said why a word on a hem should trouble me, only that it did, the way a stair troubles you when you've counted fourteen steps all your life and tonight there are thirteen.
 
 "What's the stamp for?" I said.
 

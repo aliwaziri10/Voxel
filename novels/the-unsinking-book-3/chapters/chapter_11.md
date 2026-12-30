@@ -2,7 +2,7 @@
 
 The first thing Sorrel did on the ramp was laugh.
 
-It was the twenty-first day of spring, a clean cold morning with the wind coming up off the Well, and we had been walking for an hour down the great switchbacking road that links Terrace One to Terrace Two. It's the widest road I have ever stood on. Two carts can pass on it with a hand's breadth to spare, and every bend has a low stone parapet on the outer side that comes to a hauler's knee. Beyond the parapet there's nothing at all. The wall of the Well falls away in grey ribs, and the cold comes up from it, and a long way down, where the haze begins, a few gold lamps hang in the dark like the first stars of an evening that doesn't end.
+It was the twenty-first day of spring, a clean cold morning with the wind coming up off the Well, and we had been walking for an hour down the great switchbacking road that links Terrace One to Terrace Two. It's the widest road I have ever stood on. Two carts can pass on it with a hand's breadth to spare, and every bend has a low stone parapet on the outer side that comes to a hauler's knee. Beyond the parapet there's nothing at all. The wall of the Well falls away in gray ribs, and the cold comes up from it, and a long way down, where the haze begins, a few gold lamps hang in the dark like the first stars of an evening that doesn't end.
 
 Sorrel had run ahead to the first bend and stood on the parapet with her arms out and her sack coat flapping. Dross had said "That's a very low wall" in a pained voice. Fitch had said she was in no danger, she was a girl and not a goat. She had said, "Goats are cleverer," and laughed, and the laugh went out over the drop and didn't come back.
 
@@ -54,7 +54,7 @@ Nobody heard me. Sorrel's face turned toward me, and I saw that she had seen the
 
 It came up the road.
 
-I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of grey dust, taller than a house, wider than the road, and it came along the stone like a broom, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
+I had felt the Well's breath from inside a cage, and I had thought that was all of it. I had never watched one come. It rose out of the haze below us as a moving wall of gray dust, taller than a house, wider than the road, and it came along the stone like a broom, scouring, sweeping, gathering up every bit of grit and straw. It reached the loaded cart, and the cart moved.
 
 It didn't tip. It slid. The mule was gone from the shafts, and the long cart rolled backward under the push of the wind with its wheels screaming on the stone, and the child on the tailboard went with it, still sitting, still holding her bundle, with her mouth wide open and no sound coming out.
 
@@ -86,7 +86,7 @@ I got there. I didn't think. I put one hand on the tailboard and one on the chil
 
 The wind went over us.
 
-It was only a breath, a long grey roar that took the canvas off the cart and flung it out over the Well like a flag and set every pebble on the road dancing. It lasted as long as it takes to say a short prayer. I lay on the stone with a six-year-old in my arms and my face in the dust and heard Fitch groaning, and Linnea shouting numbers, and, high up, the clear flat voice of Sorrel saying, "It's going. It's going. It's gone."
+It was only a breath, a long gray roar that took the canvas off the cart and flung it out over the Well like a flag and set every pebble on the road dancing. It lasted as long as it takes to say a short prayer. I lay on the stone with a six-year-old in my arms and my face in the dust and heard Fitch groaning, and Linnea shouting numbers, and, high up, the clear flat voice of Sorrel saying, "It's going. It's going. It's gone."
 
 Silence came down like a cloth.
 
@@ -150,7 +150,7 @@ Nobody spoke.
 
 We turned.
 
-Henrik Ferrow was leaning on the parapet at the last bend, as comfortable as a man on a garden wall, with his gloves in one hand and the grey book shut under his arm. He had been there, I think, from the beginning. The dust hadn't touched him. There wasn't a speck on his coat. He wore his smile like a coat of its own, and in the other glove, held in two fingers with a delicacy I could never have matched, he had a warm brown bun.
+Henrik Ferrow was leaning on the parapet at the last bend, as comfortable as a man on a garden wall, with his gloves in one hand and the gray book shut under his arm. He had been there, I think, from the beginning. The dust hadn't touched him. There wasn't a speck on his coat. He wore his smile like a coat of its own, and in the other glove, held in two fingers with a delicacy I could never have matched, he had a warm brown bun.
 
 Fitch stared at it.
 

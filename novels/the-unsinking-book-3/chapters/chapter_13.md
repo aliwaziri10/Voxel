@@ -24,7 +24,7 @@ The night had come down cold. It was the cold of a place where the walls go up f
 
 Linnea was standing at the Stone with her palm flat on it.
 
-It was a great rounded rock, as high as my waist and as wide as a cart, grey-brown and curiously smooth, with a shine on it like a river pebble. It looked wet. It wasn't. I put out my hand, and I couldn't help it, and the surface under my fingers was as warm as the flank of a horse that has stood all day in the sun.
+It was a great rounded rock, as high as my waist and as wide as a cart, gray-brown and curiously smooth, with a shine on it like a river pebble. It looked wet. It wasn't. I put out my hand, and I couldn't help it, and the surface under my fingers was as warm as the flank of a horse that has stood all day in the sun.
 
 "Don't say anything," said Linnea, without turning round. "I've been here eleven minutes. I've decided on four things I intend to say, and you've just ruined the order."
 
@@ -124,9 +124,9 @@ I laughed. It came up out of me in a cough, and she laughed too, helplessly, aga
 
 It was an easy voice, soft and pleasant, and it came from the far side of the Stone.
 
-Linnea's head came up off my shoulder as if it had been jerked on a string. I was on my feet before I knew I had moved. The Stone stood between us and whatever was on the other side of it, grey-brown and warm and as high as my waist, and from behind it, slow and unhurried, a long grey shadow rose and unfolded and was a man.
+Linnea's head came up off my shoulder as if it had been jerked on a string. I was on my feet before I knew I had moved. The Stone stood between us and whatever was on the other side of it, gray-brown and warm and as high as my waist, and from behind it, slow and unhurried, a long gray shadow rose and unfolded and was a man.
 
-He had been sitting on the ground with his back against the Stone and his legs crossed at the ankle. There was a small grey book on his knee, shut, with a gloved hand laid on top of it as lightly as a hand on a sleeping cat. There was no lantern. There was no sound of boots. The dark simply gave him back, as it had given back the Stone, as though he had always been there and we had been the ones who had come late.
+He had been sitting on the ground with his back against the Stone and his legs crossed at the ankle. There was a small gray book on his knee, shut, with a gloved hand laid on top of it as lightly as a hand on a sleeping cat. There was no lantern. There was no sound of boots. The dark simply gave him back, as it had given back the Stone, as though he had always been there and we had been the ones who had come late.
 
 "Forgive me," said Henrik Ferrow. "I didn't like to interrupt. It's so rare to hear laughter at this hour. I find it very restful."
 

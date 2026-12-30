@@ -12,7 +12,7 @@ The cold had gone past my shoulders. It lay on my chest like a slab. Behind my t
 
 "It's going to fall."
 
-I turned my head. It was the hardest thing I've done, because it meant looking away from her. Over the edge of the landing I could see Brindle, kneeling in the middle of the tilted slab with his hands spread flat on the stone, and his face was grey and slack and soaked with sweat, and his lips were still forming the shape of a word. He was holding. I don't think he knew what had happened. He was holding with the whole of himself, as a man holds a door against a flood, and the door was leaning, and the flood was me.
+I turned my head. It was the hardest thing I've done, because it meant looking away from her. Over the edge of the landing I could see Brindle, kneeling in the middle of the tilted slab with his hands spread flat on the stone, and his face was gray and slack and soaked with sweat, and his lips were still forming the shape of a word. He was holding. I don't think he knew what had happened. He was holding with the whole of himself, as a man holds a door against a flood, and the door was leaning, and the flood was me.
 
 "It's the field," I said.
 
@@ -58,7 +58,7 @@ That was Sorrel. She was a flight below me and a long way off, and she shouldn't
 
 I looked at Linnea.
 
-I think I've never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the grey light in her eyes. I looked at the smudge of ink on her chin that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
+I think I've never looked at anything so hard. I looked at her left wrist in my fists, and the leather of the brace strap that had come loose at her knee, and the cut on her cheek, and the gray light in her eyes. I looked at the smudge of ink on her chin that nobody had ever told her about. I thought, I shall remember this. I shall remember it for the whole of my life, and I shall not be able to forgive it either.
 
 "Nine," said Sorrel.
 
@@ -74,15 +74,15 @@ I won't say that it was brave. It was nothing like brave. It was a thing the han
 
 She didn't scream. She said my name. She said it quite plainly, the way she says everything. Then she wasn't there, and I was lying on my chest with both arms hanging over a drop and nothing in them, and the sound I made was one I don't wish to describe.
 
-I saw her go. I saw her fall past the face of the flight, one long turn in the grey light, with her coat spread out around her like a bird that has forgotten how, and the pale line of her braid. She fell a flight. It doesn't sound like a great distance. It's the length of thirty steps, and I've never seen anything take so long.
+I saw her go. I saw her fall past the face of the flight, one long turn in the gray light, with her coat spread out around her like a bird that has forgotten how, and the pale line of her braid. She fell a flight. It doesn't sound like a great distance. It's the length of thirty steps, and I've never seen anything take so long.
 
 The iron post of the fifth landing took her.
 
-There had been a rail there once, along the turn-side edge, and a long stretch of it had gone before the audit, so that only the stumps stood up out of their sockets like the teeth of a comb. She struck across two of them with her left side. I heard the brace ring on the iron, one flat clear note, and I understood in my belly that it had taken the whole of the blow, that the bad knee had gone into the post and the post had held, and then the grey sleeve of her coat went over the edge of the landing and didn't go any farther.
+There had been a rail there once, along the turn-side edge, and a long stretch of it had gone before the audit, so that only the stumps stood up out of their sockets like the teeth of a comb. She struck across two of them with her left side. I heard the brace ring on the iron, one flat clear note, and I understood in my belly that it had taken the whole of the blow, that the bad knee had gone into the post and the post had held, and then the gray sleeve of her coat went over the edge of the landing and didn't go any farther.
 
 She lay there.
 
-At the head of the fifth flight a lantern was burning in the middle of the day, and beside it, kneeling, a man in a grey coat had put out one gloved hand and stopped. He didn't touch her. He knelt with his hand in the air a finger's breadth above her shoulder, and his face turned up toward me was the color of ash, and for the first and the last time in all the time I knew him, Henrik Ferrow looked like a man who didn't know what to do.
+At the head of the fifth flight a lantern was burning in the middle of the day, and beside it, kneeling, a man in a gray coat had put out one gloved hand and stopped. He didn't touch her. He knelt with his hand in the air a finger's breadth above her shoulder, and his face turned up toward me was the color of ash, and for the first and the last time in all the time I knew him, Henrik Ferrow looked like a man who didn't know what to do.
 
 I didn't breathe. I don't think anyone on that wall breathed.
 

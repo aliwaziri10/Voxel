@@ -12,7 +12,7 @@ The Book says that a body which goes below its Terrace will be sore after three 
 
 "Fitch," I said. It came out as a thread.
 
-He didn't stir. A voice said, from the bench, quite clearly and without opening its eyes, "He won't wake. He didn't sleep until the sky went grey. He counted the biscuits in his head, and then he cried, and then he counted them again."
+He didn't stir. A voice said, from the bench, quite clearly and without opening its eyes, "He won't wake. He didn't sleep until the sky went gray. He counted the biscuits in his head, and then he cried, and then he counted them again."
 
 "Sorrel."
 
@@ -30,7 +30,7 @@ She was at the table, where she had been the whole night. She sat straight with 
 
 "What did she say?"
 
-"That Vask is gone. Not up, not down. She sent a boy to the tally office at the first grey. The stove was cold. His coat hangs on its hook, and his boots stand under the desk, and the far door of the gallery stands open on the dark." She put her pencil down at last and looked at me, and her eyes were very bright and tired. "A man doesn't leave his boots unless he means to be back or to be gone. She thinks he has gone into the wall."
+"That Vask is gone. Not up, not down. She sent a boy to the tally office at the first gray. The stove was cold. His coat hangs on its hook, and his boots stand under the desk, and the far door of the gallery stands open on the dark." She put her pencil down at last and looked at me, and her eyes were very bright and tired. "A man doesn't leave his boots unless he means to be back or to be gone. She thinks he has gone into the wall."
 
 "The place that no Examiner has found."
 
@@ -66,13 +66,13 @@ Fitch woke at that moment, as a mountain wakes, with a long grumbling roll and a
 
 Somebody knocked, once, with the tip of a bone.
 
-Haskell didn't come in at once. She stood in the door in her black shawl with the grey light behind her and her stick held across her body, and I saw that she hadn't slept either. She had a roll of old hide under one arm, tied with a thong, and her face had the look of a woman who has been walking through a house in the dark, counting the stairs.
+Haskell didn't come in at once. She stood in the door in her black shawl with the gray light behind her and her stick held across her body, and I saw that she hadn't slept either. She had a roll of old hide under one arm, tied with a thong, and her face had the look of a woman who has been walking through a house in the dark, counting the stairs.
 
 "Auditor," she said. "How many days?"
 
 "Three. And the ache." I tried to stand and couldn't, and she watched me not do it. "It's the fourth dawn."
 
-"The Book is the Book." She came in and put the roll on the table. "I'll tell you what I know, and then I'll tell you what I think, and you'll keep them in separate pockets. I know that the Master's boots are in his office and his coat is on its hook. I know that the carters on the lower spur were at their carts before light this morning, thirty of them, with their mules in harness and their wagons empty. They don't go down empty. They're waiting. I know that the Examiner's Warden, the thin one, came to my door at the first grey with the Examiner's compliments, and said that the Auditor's three days are ended and the party will climb at the turn of the light." She didn't smile. "He counted my doorsteps while he was there. He made it three."
+"The Book is the Book." She came in and put the roll on the table. "I'll tell you what I know, and then I'll tell you what I think, and you'll keep them in separate pockets. I know that the Master's boots are in his office and his coat is on its hook. I know that the carters on the lower spur were at their carts before light this morning, thirty of them, with their mules in harness and their wagons empty. They don't go down empty. They're waiting. I know that the Examiner's Warden, the thin one, came to my door at the first gray with the Examiner's compliments, and said that the Auditor's three days are ended and the party will climb at the turn of the light." She didn't smile. "He counted my doorsteps while he was there. He made it three."
 
 "And what do you think?" said Linnea.
 
@@ -100,7 +100,7 @@ I put my hand in my coat. The small bone lay where I had left it, smooth and war
 
 We went out into the dawn.
 
-It was a long grey light, hung with the white dust that never settled on the Shelf, and the streets were empty. Then I saw that they weren't empty. They were full. In every doorway, down the whole length of the Shelf, a person stood quite still. Stonecutters, with their hands hanging. Women with aprons and white hair. A boy on a doorstep with a baby on his hip. They didn't wave. They didn't speak. They stood in the grey with the dust in their hair and watched us go by to the Stair, as people watch a cart go out to the quarry, and I knew that every one of them had known for two winters what we had learned in a night.
+It was a long gray light, hung with the white dust that never settled on the Shelf, and the streets were empty. Then I saw that they weren't empty. They were full. In every doorway, down the whole length of the Shelf, a person stood quite still. Stonecutters, with their hands hanging. Women with aprons and white hair. A boy on a doorstep with a baby on his hip. They didn't wave. They didn't speak. They stood in the gray with the dust in their hair and watched us go by to the Stair, as people watch a cart go out to the quarry, and I knew that every one of them had known for two winters what we had learned in a night.
 
 A woman stepped out of a doorway as we passed. She put a loaf into Fitch's arms, hot, wrapped in a cloth. She didn't say anything at all. She looked at me, and she looked at the pole in Linnea's hand, and she looked at Sorrel, and she went in again.
 
@@ -112,6 +112,6 @@ It rose over our heads from the end of the Shelf, a thread of pale stone going u
 
 Two Wardens stood at the foot with a lantern between them. Dross had his Band shining on his sleeve and his lips moving. Brindle had an apple, and he didn't look at us, and he looked at us harder than anyone in the Well.
 
-Between them, with his plain grey coat buttoned and his small grey book shut under his arm and a smile on his kind, tired face, stood Henrik Ferrow.
+Between them, with his plain gray coat buttoned and his small gray book shut under his arm and a smile on his kind, tired face, stood Henrik Ferrow.
 
 "Auditor," he said. He lifted a gloved hand toward the first step, as a man offers the door of his own house. "Shall we climb?"

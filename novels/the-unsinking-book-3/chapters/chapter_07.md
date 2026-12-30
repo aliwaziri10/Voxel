@@ -4,7 +4,7 @@
 
 "If you say bellows once more," said Linnea through her teeth, "I shall put you in one."
 
-She was eleven paces down the lip road with a cask of lamp oil on her right shoulder. Fitch ran backward in front of her with a bun in each fist, which nobody should do beside a drop. It was the sixteenth day of spring and the light had barely come. It lay along the stones in a grey strip. The carts slept with their shafts down and the Rim lay in its beds, so that only the five of us were about, which was why Cindra had chosen the hour. A girl who means to fall down should be allowed to do it in private.
+She was eleven paces down the lip road with a cask of lamp oil on her right shoulder. Fitch ran backward in front of her with a bun in each fist, which nobody should do beside a drop. It was the sixteenth day of spring and the light had barely come. It lay along the stones in a gray strip. The carts slept with their shafts down and the Rim lay in its beds, so that only the five of us were about, which was why Cindra had chosen the hour. A girl who means to fall down should be allowed to do it in private.
 
 Cindra walked behind with her arms folded, the way she walks behind a mule she's fond of and doesn't trust.
 
@@ -30,7 +30,7 @@ They were in my coat pockets. "Behind your back, where I can see them."
 
 I put them there. I took hold of my own left wrist with my right hand and stood like a boy being measured for a coat.
 
-Sorrel sat on the shaft of the cart with her face turned up to the grey and her mouth full of bread. Nobody had asked her to keep the time. She had appointed herself, by the sky, and she glanced at us only once, to say, "The candle will be wrong," before it was lit.
+Sorrel sat on the shaft of the cart with her face turned up to the gray and her mouth full of bread. Nobody had asked her to keep the time. She had appointed herself, by the sky, and she glanced at us only once, to say, "The candle will be wrong," before it was lit.
 
 "The candle is the measure," said Linnea.
 
@@ -148,7 +148,7 @@ I don't think she knew it had begun. The leg stopped being a leg. She toppled ba
 
 The candle didn't care. It burned on toward the third thread without her, and Sorrel watched it all the way and said nothing, which for Sorrel was a kindness.
 
-Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the grey lid of the sky. Her eyes were dry and furious, the way they are at a column that won't add.
+Linnea lay flat on her back on the stones with her skinned hand on her chest, looking up at the gray lid of the sky. Her eyes were dry and furious, the way they are at a column that won't add.
 
 "I held the Gift the whole time," she said. "I want that in the ledger."
 

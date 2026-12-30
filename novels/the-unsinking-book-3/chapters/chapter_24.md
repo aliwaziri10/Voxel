@@ -2,7 +2,7 @@
 
 "Walk with me, Master Thale," said Ferrow, "and bring nobody."
 
-He said it pleasantly, to the air above all our heads, and Fitch took a step forward as if he meant to be somebody. Linnea caught his sleeve. Haskell didn't move at all. The Examiner stood in the mouth of the alcove with the grey light behind him, and the scoops of the Old Wall went up and away over his shoulder, and I saw that he hadn't once glanced at them since he first spoke.
+He said it pleasantly, to the air above all our heads, and Fitch took a step forward as if he meant to be somebody. Linnea caught his sleeve. Haskell didn't move at all. The Examiner stood in the mouth of the alcove with the gray light behind him, and the scoops of the Old Wall went up and away over his shoulder, and I saw that he hadn't once glanced at them since he first spoke.
 
 "I'll be quite safe," I said. I wasn't certain who I was telling.
 
@@ -14,7 +14,7 @@ We went along the open edge of the Shelf.
 
 I had walked it a dozen times, and never once at that hour, never with a man beside me who matched his step to mine. Halfway along it, a large shape rose from behind a water barrel, said "Not following," and sank down again. The barrel came to about his belt. Ferrow didn't turn his head. "Your large friend is a loyal boy," he said, and walked on, and I laughed once, helplessly, through my nose.
 
-The path ran between the last of the Terrace yards and the edge itself, where a low wall of piled stone stood between the walker and the Well, no higher than a man's knee. Beyond it there was nothing. The Well fell away on that side in a long grey drop, and the far wall stood so many miles off that it was only a paler dark. A thin wind came up the drop and made the hem of Ferrow's coat lift.
+The path ran between the last of the Terrace yards and the edge itself, where a low wall of piled stone stood between the walker and the Well, no higher than a man's knee. Beyond it there was nothing. The Well fell away on that side in a long gray drop, and the far wall stood so many miles off that it was only a paler dark. A thin wind came up the drop and made the hem of Ferrow's coat lift.
 
 "I've always liked this walk," he said. "Do you know, I've done it every morning since we came, and I have yet to meet anyone else on it. It's a sad thing, an open view that nobody looks at. They live with the Well at their elbows and they can't spare it a glance." He smiled. "You're looking at it. I noticed that on your first day. Most of the young ones keep their eyes on the ground."
 
@@ -30,7 +30,7 @@ I was ready for a great many questions. I hadn't thought of that one.
 
 I said nothing.
 
-"And young Brindle. He keeps a small grey book, and I understand that it's mostly about birds, which can't be the whole of it. I'm told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I'd have paid to see his face. I'm fond of a man who takes one side and eats his apple on it."
+"And young Brindle. He keeps a small gray book, and I understand that it's mostly about birds, which can't be the whole of it. I'm told he brought an apple into the gallery." He sounded delighted. "In the Master's own hearing, after the Master had forbidden food. I'd have paid to see his face. I'm fond of a man who takes one side and eats his apple on it."
 
 "He isn't often wrong," I said, before I could stop myself.
 
@@ -56,7 +56,7 @@ The wind lifted. I put my hands in my sleeves, and found that the cold I had car
 
 "Good."
 
-We had come to the place where the path bent out round a buttress of rock and the wall dropped away to nothing. Beyond the buttress the Shelf narrowed to a ledge no wider than a cart, and from that point you could see the whole curve of the Stair above, going up and up into the grey, a thin pale thread wound round the inside of the Well. I looked at it and thought of fourteen cores, and of three, and of a hundred people in good coats.
+We had come to the place where the path bent out round a buttress of rock and the wall dropped away to nothing. Beyond the buttress the Shelf narrowed to a ledge no wider than a cart, and from that point you could see the whole curve of the Stair above, going up and up into the gray, a thin pale thread wound round the inside of the Well. I looked at it and thought of fourteen cores, and of three, and of a hundred people in good coats.
 
 "Now," said Ferrow. "I'll say a thing and you may think what you like of it. I think the Gifts were very strange last night."
 
@@ -82,6 +82,6 @@ He didn't smile. He didn't look surprised. He nodded, slowly, as a man nods at a
 
 He didn't mention the Rite. He didn't mention what he had offered me in the last year, in a plain room with a plain table and a door that I had gone through and he hadn't. He didn't say Lift. He didn't say what had happened to every Gift in ten paces of my feet. He spoke of tired hands, and of the Book, and of knees, and I understood that he wouldn't say the thing, now or later, because the saying of it was a bridge and he wasn't ready for me to cross it.
 
-He stopped at the open edge, at the lip of the low wall, and rested one hand on the cold stone. He looked down into the Well. It fell away under him, grey and bottomless, and the wind came up round his plain grey coat and stirred the thin hair at his temples, and he looked old, and a little tired, and very much like a man who had come out for the air.
+He stopped at the open edge, at the lip of the low wall, and rested one hand on the cold stone. He looked down into the Well. It fell away under him, gray and bottomless, and the wind came up round his plain gray coat and stirred the thin hair at his temples, and he looked old, and a little tired, and very much like a man who had come out for the air.
 
 "I find it's such a very long way up," said the Examiner, to the dark, "and I should hate for you to be late for it."

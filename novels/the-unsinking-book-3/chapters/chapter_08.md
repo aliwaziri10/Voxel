@@ -8,7 +8,7 @@ Nobody had sent for a rope.
 
 Linnea looked up from her list with her pencil still moving. "We have rope. Perrin Vey counted it out to the fathom."
 
-"The Examiner holds that one can't have too much." Dross regarded it. "That's eleven." He appeared to feel that this settled it. Then he put his hand into his sleeve and brought out a twist of grey paper, and held it at arm's length toward the pile of blankets, where Sorrel sat with her knees under her chin. "And for the Weather Hand."
+"The Examiner holds that one can't have too much." Dross regarded it. "That's eleven." He appeared to feel that this settled it. Then he put his hand into his sleeve and brought out a twist of gray paper, and held it at arm's length toward the pile of blankets, where Sorrel sat with her knees under her chin. "And for the Weather Hand."
 
 Sorrel didn't move.
 
@@ -60,7 +60,7 @@ Linnea's pencil stopped. "Slow to act on what, sir?"
 
 He smiled at her with great kindness. "On a great many things, Miss Drummond. It's the nature of a House. Good night."
 
-He bowed to the shed in general and was gone. Through the door I saw Brindle waiting in the yard, a broad shape against the last grey, with a point of white in his fist that was an apple. They went away together toward the east wing without a word between them.
+He bowed to the shed in general and was gone. Through the door I saw Brindle waiting in the yard, a broad shape against the last gray, with a point of white in his fist that was an apple. They went away together toward the east wing without a word between them.
 
 He hadn't said the child's name. He hadn't said a thing that could be written down and read to him later. In the whole of that visit he had done nothing but be sorry, and I stood with the coil in my arms and the back of my neck gone cold.
 
@@ -152,12 +152,12 @@ Linnea sat on her keg with the pencil in her fist and didn't write.
 
 We packed what was left. Fitch counted buns into a fourth sack and Linnea checked him and found him one short, and he found it in his hat. The wick burned low. I coiled it again, tail flat, and tied the hitch as I had been taught, and it wasn't as well tied as Vey's.
 
-Sorrel hadn't touched the coin. It had lain in her coat the whole evening, and I had forgotten it. Now she took it out, in its twist of grey paper, and unfolded the paper on her knee. It was a round of dull yellow metal about the size of my thumbnail. She held it to the lamp and turned it, and I saw her mouth stop moving.
+Sorrel hadn't touched the coin. It had lain in her coat the whole evening, and I had forgotten it. Now she took it out, in its twist of gray paper, and unfolded the paper on her knee. It was a round of dull yellow metal about the size of my thumbnail. She held it to the lamp and turned it, and I saw her mouth stop moving.
 
 "It has a stamp on it," she said. "A little square, with a word." She didn't need to read it. It was on her coat. "TRUE."
 
 She looked once toward the door where Dross had stood and asked me not to tell. Then she put the coin between her side teeth, the way haulers do, and bit.
 
-She took it out and held it up to the lamp. It had a dent in it, and in the dent the metal had gone grey and dull and soft as candle wax.
+She took it out and held it up to the lamp. It had a dent in it, and in the dent the metal had gone gray and dull and soft as candle wax.
 
 "It isn't," said Sorrel.

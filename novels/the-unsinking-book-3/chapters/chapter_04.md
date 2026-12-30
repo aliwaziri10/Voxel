@@ -16,7 +16,7 @@ Then the gust hit me from the side.
 
 It wasn't under me, where I was ready for it. It came flat along the wall and caught the open coat like a sail, and I went over. Sky, vines, wall, sky. I couldn't find up. I tried to make an updraft and made it sideways. The wall came at me very large, and I had time to think that Cindra would be extremely angry, and I dropped fifteen feet into the vine curtain and it caught me.
 
-I got my arms through it. The old stems creaked. Leaves went on falling past me into the grey for a long time afterward. When I dared to look, I found that I wasn't hanging at all. I was lying an inch above the leaves with the vine knotted in my fists, and my legs were drifting up behind me like washing.
+I got my arms through it. The old stems creaked. Leaves went on falling past me into the gray for a long time afterward. When I dared to look, I found that I wasn't hanging at all. I was lying an inch above the leaves with the vine knotted in my fists, and my legs were drifting up behind me like washing.
 
 "Did that hurt?" said a voice by my ear.
 
@@ -36,7 +36,7 @@ This was true, and it was the difficulty. If I let go with both hands I'd rise, 
 
 "He's floating," said Sorrel.
 
-"Then he has time to listen." The old man's face appeared over the edge, grey and upside down. "Hold what you've got and don't squirm. I've been saving something up. Now is as good as any, since you can't walk away from it."
+"Then he has time to listen." The old man's face appeared over the edge, gray and upside down. "Hold what you've got and don't squirm. I've been saving something up. Now is as good as any, since you can't walk away from it."
 
 He lowered a coil of hauling line. Sorrel caught the end and passed it twice round my chest with great speed and tied a hauler's knot, and he took the slack round the barrow shaft and let me stay where I was.
 
@@ -72,7 +72,7 @@ The line was quiet for a time. A long way off a cart wheel squealed on the lip r
 
 I didn't ask what lay below the Fourth that a man who could make stone run like gravy wouldn't go back to. There's a way he has of shutting a subject. He doesn't slam it. He simply isn't there on the other side of it, and you find that you're talking to a broom.
 
-So I hung, and waited for the cold to ebb, and Sorrel hung with me. She was in no hurry. She had a piece of crust in her coat and she worked at it with her side teeth. The light came down the wall to us a yard at a time. Below, the grey lay flat, and no bird crossed it, as no bird ever did.
+So I hung, and waited for the cold to ebb, and Sorrel hung with me. She was in no hurry. She had a piece of crust in her coat and she worked at it with her side teeth. The light came down the wall to us a yard at a time. Below, the gray lay flat, and no bird crossed it, as no bird ever did.
 
 "Are you frightened of the stair?" I said.
 
@@ -104,7 +104,7 @@ Anselm hadn't stirred from the barrow. He looked me over, from my torn palms to 
 
 "So you have. If you walk home now, the next time you stand there you will be standing on a fall. Stand there now and it's only a lip." He tied the free end of the line to my belt behind and gave the barrow shaft two turns. "Again. Take the same two stones off."
 
-My legs didn't care for the idea. I made them walk to the edge, and there they stopped. It hadn't troubled me the first time. Now I couldn't look at the grey without feeling how long it was. My father went into it. I was three, and I don't remember him, only that Cindra won't stand at a cage gate when the wheel is turning. I had supposed that the more I could do in the air, the less that depth would matter to me. It wasn't working out so. The better I flew, the more of it I saw.
+My legs didn't care for the idea. I made them walk to the edge, and there they stopped. It hadn't troubled me the first time. Now I couldn't look at the gray without feeling how long it was. My father went into it. I was three, and I don't remember him, only that Cindra won't stand at a cage gate when the wheel is turning. I had supposed that the more I could do in the air, the less that depth would matter to me. It wasn't working out so. The better I flew, the more of it I saw.
 
 Sorrel came to stand beside me. She didn't ask what was wrong. She opened her mouth to the wind and shut her eyes.
 

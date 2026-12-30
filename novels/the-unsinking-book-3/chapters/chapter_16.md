@@ -18,9 +18,9 @@ An old woman in a brown coat came up the lane with a basket on her arm. I had la
 
 "We've lost a quarter of an hour to a goat, Mr. Pennywhistle," said Henrik Ferrow.
 
-He stood a little apart in his clean grey coat, with his gloves on again and the small grey book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light isn't. Shall we?"
+He stood a little apart in his clean gray coat, with his gloves on again and the small gray book buttoned away inside it, and he wore the look of a man who had enjoyed every minute and meant to be thanked for it. "The Stair is long and the light isn't. Shall we?"
 
-The Shale Stair began where Clay town ended. There was no gate. The last curved wall simply stopped, and a flight of grey steps went over the edge of the ledge and down the face of the Well, cut into the living rock, wide enough for two porters to pass if neither was proud. On the outer side ran a stone parapet, waist high, its top worn smooth by generations of shoulders. On the inner side an iron rail was pinned into the wall. Eight flights, with a landing between each pair, so that there were seven landings in all, each a ledge about the size of a kitchen. Below the last of them, far down, the Terrace called Shale lay along the wall like a shelf in a larder.
+The Shale Stair began where Clay town ended. There was no gate. The last curved wall simply stopped, and a flight of gray steps went over the edge of the ledge and down the face of the Well, cut into the living rock, wide enough for two porters to pass if neither was proud. On the outer side ran a stone parapet, waist high, its top worn smooth by generations of shoulders. On the inner side an iron rail was pinned into the wall. Eight flights, with a landing between each pair, so that there were seven landings in all, each a ledge about the size of a kitchen. Below the last of them, far down, the Terrace called Shale lay along the wall like a shelf in a larder.
 
 And below that, nothing. The Well breathed, as it always does, in long slow drafts that I felt in my coat and not on my face. The sky above us was the color of old pewter. Birds don't cross it.
 
@@ -58,7 +58,7 @@ Over Linnea's head Dross looked at Brindle. Brindle looked at Dross. Dross's mou
 
 "Economical." He came down the last few steps without any hurry at all. His eyes went to the rail, and the pin, and the lip of stone that had dropped under her, and stayed there for the space of a breath. "A small pin. I'm glad it was a small pin."
 
-Linnea was white to the mouth, and she took the pole from Fitch and stood on her own two legs and said nothing at all. When Ferrow had gone back up to his place she crouched, with a click, and put her thumbnail into the hole the pin had left. It was a round socket, and its inside was grey and soft and crumbled under her nail.
+Linnea was white to the mouth, and she took the pole from Fitch and stood on her own two legs and said nothing at all. When Ferrow had gone back up to his place she crouched, with a click, and put her thumbnail into the hole the pin had left. It was a round socket, and its inside was gray and soft and crumbled under her nail.
 
 "Mortar," she said, very low. "It wasn't set in the rock. Someone drilled the wall, filled the hole with new mortar and put the pin in the filling. It was fresh. It hadn't even gone hard." She took out the ledger and wrote one line in the second column, and I saw that her hand wasn't quite steady. "That's what is there."
 
@@ -68,7 +68,7 @@ Linnea was white to the mouth, and she took the pole from Fitch and stood on her
 
 We went down the fourth flight.
 
-It was on the fourth flight that I found the step. It was a single stair in the middle of the run, and it was newer than all the others, a pale clean slab with sharp edges set into the old grey ones like a new tooth in an old mouth. I knew it before I had thought why. A man had gone through here to the thigh with a load on his back, and had hung by the edge of the hole, and somebody had come out in a hurry afterward with a barrow and a trowel. I stepped over it. I didn't step on it. I don't know whether that was sense or superstition, and I'm not sure there's a difference at a time like that.
+It was on the fourth flight that I found the step. It was a single stair in the middle of the run, and it was newer than all the others, a pale clean slab with sharp edges set into the old gray ones like a new tooth in an old mouth. I knew it before I had thought why. A man had gone through here to the thigh with a load on his back, and had hung by the edge of the hole, and somebody had come out in a hurry afterward with a barrow and a trowel. I stepped over it. I didn't step on it. I don't know whether that was sense or superstition, and I'm not sure there's a difference at a time like that.
 
 The fourth landing, the middle one of the seven, rang under my heel like a pot.
 
