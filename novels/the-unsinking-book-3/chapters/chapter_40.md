@@ -58,7 +58,7 @@ Anselm hadn't moved. He stood by the door with both hands on the head of the bro
 
 "Because at noon the cage goes down, and there are two names on my second paper." He touched the satchel. "If the first matter is refused, I'm to proceed to the second. I hope that I shall not be asked to read it. It concerns a woman who hauls to the cage platform."
 
-My mother's name didn't need to be said. The cold was in my hands before he had finished. I shut it down hard, and shut it too hard, for Fitch, who had been leaning his weight on the desk and shaping the brass corner of it without noticing, snatched his fingers back and stared at them. The clerk saw. Nothing moved in his face. He merely unbuckled the satchel, took out a small book, wrote one line in it, and buckled the satchel again.
+Cindra's name didn't need to be said. The cold was in my hands before he had finished. I shut it down hard, and shut it too hard, for Fitch, who had been leaning his weight on the desk and shaping the brass corner of it without noticing, snatched his fingers back and stared at them. The clerk saw. Nothing moved in his face. He merely unbuckled the satchel, took out a small book, wrote one line in it, and buckled the satchel again.
 
 I walked out of the room. I didn't ask anybody's leave.
 
@@ -122,7 +122,7 @@ The clerk had come out to the lip. Behind him came Lowell, without his goose, an
 
 "Lad," said Anselm. He said it low. "Say the word and he goes in the yard trough."
 
-It was a good offer. I looked at my mother's back. Then I stood up, and held out both my arms from my sides, the way one stands for a tailor.
+It was a good offer. I looked at Cindra's back. Then I stood up, and held out both my arms from my sides, the way one stands for a tailor.
 
 "Measure what you like," I said. "You'll find that there's nothing there."
 
