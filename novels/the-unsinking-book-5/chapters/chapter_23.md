@@ -148,7 +148,7 @@ He had come up behind me, on the ledge, with his shoulder against mine and the c
 
 I said it. I said it all the way across, hold by hold, with my face in the stone and my belt stones in my fist and a boy the size of a barn at my back, saying "Hold" in my ear like a man calling a stroke. I had my hands in the scoops. I had my knees on the ledge. The Well breathed up into my face, steady and cool and without end, and my weight went in and out of my body like water in a pail, and every time I rose a finger's width off the rock a hand came down on my belt and put me back.
 
-It was Sorrel who went across first, in the end, barefoot, with Hesper's spare line round her waist. She went like a lizard. She turned on the far end of the ledge and put out a hand. It was Lucan who came last, white as paper, with Linnea's pole in one hand and his green scarf in his teeth, and he stepped onto the safe road at the far end and said, with every shred of his dignity, "I'd like it minuted that I did not look down."
+It was Sorrel who went across first of us, in the end, barefoot, with Hesper's spare line round her waist. She went like a lizard. She turned on the far end of the ledge and put out a hand. It was Lucan who came last, white as paper, with Linnea's pole in one hand and his green scarf in his teeth, and he stepped onto the safe road at the far end and said, with every shred of his dignity, "I'd like it minuted that I did not look down."
 
 "You looked down," said Linnea.
 
@@ -184,7 +184,7 @@ She said it with her back to us, quite lightly, as she walked ahead on the road 
 
 "It's the whole of it," said Hesper Dunmore. "He's got very good at bread."
 
-We came out of the last bend onto the open shelf of the Fifth Terrace in the full white light of the morning. It was a long gray ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
+We came out of the last bend onto the open shelf of the Fifth Terrace in the full white light of the afternoon. It was a long gray ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
 
 It was the Gate.
 

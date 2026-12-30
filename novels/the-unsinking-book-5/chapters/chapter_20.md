@@ -26,7 +26,7 @@ Nobody spoke. I had never been in the dark before, not truly. The Well has a glo
 
 "Line," said Dross.
 
-It was Cindra's rope. Fitch took it off his chest and paid it out in the black, and I felt along it with my fingers for the first knot, round and hard and honest, one at every fathom. I've never been so glad of a hauler. We tied in by feel: Dross in front, who knew the road, then Lucan, then Linnea, then me, then Fitch, and last of all Sorrel, because she was the smallest and Fitch wouldn't have her anywhere but at his back. I put my left hand on the wall. It was smooth and cold and had a groove worn along it at the height of a hip, where a hundred years of Wardens had run their palms.
+It was Cindra's rope. Fitch took it off his chest and paid it out in the black, and I felt along it with my fingers for the first knot, round and hard and honest, one at every fathom. I've never been so glad of a hauler. We tied in by feel: Dross in front, who knew the road, then Linnea, then Lucan, then me, then Fitch, and last of all Sorrel, because she was the smallest and Fitch wouldn't have her anywhere but at his back. I put my left hand on the wall. It was smooth and cold and had a groove worn along it at the height of a hip, where a hundred years of Wardens had run their palms.
 
 "Nobody lights a lamp," said Dross. "A light is a thing a man can see by, and the man behind us has no need of one. He has stood this road on duty with his eyes shut. I have seen him do it." A pause. "And Master Thale."
 
@@ -134,7 +134,7 @@ I don't know how long it was. Linnea said afterward that it was about the length
 
 "Yes?"
 
-"I have counted twelve hundred and six paces of the Dark Mile to the last wall. There is an arch at the end of it, where the lamps begin again. It has no door. It has never had one in my time." A tiny pause. "I am sorry I have not got a better thing to say."
+"It is twelve hundred and six paces by my count to the last wall. There is an arch at the end of it, where the lamps begin again. It has no door. It has never had one in my time." A tiny pause. "I am sorry I have not got a better thing to say."
 
 "That's a very good thing to say," said Linnea.
 
@@ -148,7 +148,7 @@ At first I thought it was a flaw in my eyes. I had been staring at nothing for s
 
 "Master Thale."
 
-It came from behind us, very level, very near, and a good deal farther away than I'd thought. He'd stopped at his fourteen paces and a hair, I realized, and he didn't mean to cross them. I thought of that plain figure in the brown coat standing alone in the dark with a fishmonger's knife and no book, and the far lamp small on his face, and for the first time I wondered who he was walking toward.
+It came from behind us, very level, and a good deal farther away than I'd thought. He'd stopped at his fourteen paces and a hair, I realized, and he didn't mean to cross them. I thought of that plain figure in the brown coat standing alone in the dark with a fishmonger's knife and no book, and the far lamp small on his face, and for the first time I wondered who he was walking toward.
 
 "I've no wish to be misunderstood," said Ferrow. "You've supposed, since the steps at Loam, that I mean to stop you. I don't think I ever said so." I heard him turn the knife over once in his hand, and put it away. "I've only ever followed her. I thought you should know that someone has to."
 

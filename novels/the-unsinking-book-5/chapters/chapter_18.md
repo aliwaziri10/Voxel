@@ -18,7 +18,7 @@ He had put his back against the wall and his whistle inside his coat, where it w
 
 "It's got a cup," said Sorrel.
 
-She had taken the crack from me. She's the smallest of us and she has the best eyes, and she kept her chin up on a sack of chalk and her voice flat. "There's clay in a hole on top of the Stone. The old woman put it there. It's wet. Linnea's got her hand on it. She's made it into a cup." A pause. "It's standing."
+She had taken the crack from me, and she kept her chin up on a sack of chalk and her voice flat. "There's clay in a hole on top of the Stone. The old woman put it there. It's wet. Linnea's got her hand on it. She's made it into a cup." A pause. "It's standing."
 
 I got my own eye back to the crack, and I could just make it out. A gray cup, the height of a thumb, on a blue stone, a hundred and twenty paces away. It was the smallest thing I had ever been afraid for.
 
@@ -78,11 +78,11 @@ It shook, and it shook. A sliver of the rim slid down the side of it like a wet 
 
 "I know her," said Fitch hoarsely. "I've known her since we were small. She's the most stubborn person that was ever born. She had a splinter once in her heel for a week because she said it had to learn its place."
 
-I wanted to say something. I wanted to go. I could feel it in the whole of me, like a rope pulled tight round my chest, the Float that would take me down the lip in a straight line, whatever my belt weighed or my friends did. I had come within a stone's throw of the middle of a Rite once before, and I had failed it. I had stood at the Loam Stone at thirteen and again at fourteen and a third time at fifteen with my hand flat on the rock, and every time the weight had come down on me and every time it had found nothing to hold, and I had been sent away. I had always been the one at the Stone. I had never in my life been the one in the hut.
+I wanted to say something. I wanted to go. I could feel it in the whole of me, like a rope pulled tight round my chest, the Float that would take me down the lip in a straight line, whatever my belt weighed or my friends did. I had been in the middle of a Rite before, three times, and failed every one. I had stood at the Loam Stone at thirteen and again at fourteen and a third time at fifteen with my hand flat on the rock, and every time the weight had come down on me and every time it had found nothing to hold, and I had been sent away. I had always been the one at the Stone. I had never in my life been the one in the hut.
 
 There were five of us in that hut, and I looked along them. Fitch had his Clay Band on his big wrist, and Lucan had his. The Warden had his own. Linnea would have hers in a quarter of an hour, if the cup stood. And there were two bare wrists in the room, and one of them was Sorrel's, and the other was mine, and I was the only one of us who wasn't allowed to want one.
 
-Then I remembered what Linnea had said to me in the kiln room in Clay town, in the dark, with her pencil in her hand.
+Then I remembered what Linnea had said to me on the rock outside Tarn's door, in the first gray, with her pencil in her hand.
 
 *Don't lift. Don't float. Don't be frightened.*
 
@@ -94,7 +94,7 @@ So I did nothing. It was the hardest thing I have ever done in front of a wall. 
 
 "Third third," said the Warden, so softly that I barely heard.
 
-The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the gray morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the Stair had leaned the day I let go of Linnea's hand.
+The flame on the candle in Dross's hand had gone small and blue. I could see it quite clearly now, a point of light in the gray morning. It burned down toward the last mark, and the cup stood on its stone, and was nothing but a stump of wet clay with a ring at the top. It leaned, and it leaned. It was leaning the way the brace on the Stair had leaned under Linnea's foot.
 
 "Come on," said Sorrel, to the shutter, in a voice I'd never heard from her. "Come on, you stupid cup."
 

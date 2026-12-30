@@ -152,9 +152,9 @@ Linnea was writing, with her ledger against her good knee. She wrote for a long 
 
 I did. They stayed.
 
-We went down the ruts toward the town in the gray light, five of us, one behind the other with the wet rope on our shoulders. The town came up out of its own smoke, all low roofs and flour dust and the long mill-wheel sound of a place that has been up since four. In the middle of it, at the end of a cobbled lane, stood a flight of wide worn steps, and at the top of the steps, a plain block of brown stone, as tall as a man, with a hollow worn in its face the shape of a hand.
+We went down the ruts toward the town in the gray light, five of us, one behind the other with the wet rope on our shoulders. The town came up out of its own smoke, all low roofs and flour dust and the long mill-wheel sound of a place that has been up since four. In the middle of it, at the end of a cobbled lane, stood a flight of wide worn steps, and at the top of the steps, a plain block of gray stone, the height of a table, with a crack across the top.
 
-The Loam Stone. The first of the eight. I had never seen it, and I had thought about it more than any other object in the world.
+The Loam Stone. The first of the eight. I had laid my hand on it three springs running, and I had thought about it more than any other object in the world.
 
 A man sat on the steps in front of it.
 

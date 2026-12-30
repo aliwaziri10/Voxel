@@ -26,7 +26,7 @@ She was the Reckoner of the Shelf. She kept the old tally, which was a wall of b
 
 "I record," said Linnea.
 
-"I know. I've heard about your book. An honest book is a danger." Haskell sat down on a keg, and the keg complained. "Tarn's boy came up the cart ramp at noon yesterday with a note. Five coming, it said, and they'll ask about the woman."
+"I know. I've heard about your book. An honest book is a danger." Haskell sat down on a keg, and the keg complained. "Tarn's boy came down the cart ramp at noon yesterday with a note. Five coming, it said, and they'll ask about the woman."
 
 "Which woman?"
 
@@ -60,7 +60,7 @@ I looked at the yellow bone against her knee. It was an ordinary stick, worn pal
 
 "The Old Wall," said Linnea, and wrote it down, and drew a box round it. "Could we see it?"
 
-"After the Rite. Tomorrow, if you're alive." Haskell stood. "Today you stay in this cellar and don't so much as scratch. Ferrow's been on this Shelf since the middle of the month, and he's the most patient man I've ever had to walk past. There's a Warden-post on the lane every eighty counts. They've started to knock on cellars."
+"After the Rite. Tomorrow, if you're alive." Haskell stood. "Today you stay in this cellar and don't so much as scratch. Ferrow's back on this Shelf, and he's the most patient man I've ever had to walk past. There's a Warden-post on the lane every eighty counts. They've started to knock on cellars."
 
 "Is that why you've a stick?" said Fitch, who had got the beets open.
 
@@ -88,7 +88,7 @@ Dross came down the stairs in the gray Warden coat of the Slate Terrace, with hi
 
 "No," said Linnea. "I'm sorry. You weren't."
 
-She opened her ledger at the cover and took out a folded sheet she had carried down the Stair against her ribs, and she held it out, and the gray wax was the same: a flat ring with a window in it. In the window, in a hand that was not Linnea's, in ink that had gone dry a week ago, stood the printed line. And under it, written in Linnea's own ink, *Witness: Dross, Warden of the Fourth Terrace, Slate.*
+She opened her ledger at the cover and took out a folded sheet she had carried down the Stair against her ribs, and she held it out, and the gray wax was the same: a flat ring with a window in it. Below the window, in a clerk's perfect hand, stood the printed line. And under it, written in the Speaker's own ink, dry this week past, *Witness: Dross, Warden of the Fourth Terrace, Slate.*
 
 He read it. His lips moved. I watched him count the words.
 

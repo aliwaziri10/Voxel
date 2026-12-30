@@ -146,7 +146,7 @@ I went. The lane was windless, as far as I could feel. The air stood in it like 
 
 "That's the wind," said Sorrel. "It's coming up at us."
 
-"Then it's the out-breath," said Linnea, behind us. She had her pencil out. "Haskell said that the Well breathes in and out. Tarn said it goes the way the Well goes. In when it breathes in, and out when it breathes out."
+"Then it's the out-breath," said Linnea, behind us. She had her pencil out. "Every hauler says that the Well breathes in and out. Tarn said they all told her it goes the way the Well goes. In when it breathes in, and out when it breathes out."
 
 "It isn't," said Sorrel.
 

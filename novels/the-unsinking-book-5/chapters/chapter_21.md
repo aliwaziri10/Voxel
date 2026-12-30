@@ -78,7 +78,7 @@ Fitch sat down on the bench. There was a hive three inches from his elbow. He lo
 
 "That is exactly my point." He had taken the honey spoon in his hand. "I have been counting them since I was nine. I have never once got the same number."
 
-I had my first laugh in a week. It came out of me by surprise, a high, undignified snort, and I put my bread over my mouth to stop it, and Fitch caught my eye and began to shake, and Lucan, who had been sitting at the edge of the roof with his scarf round his neck and his eyes shut, said, "I'd like it minuted that the Warden is losing." Dross looked at the three of us in his old grave way, and after a moment the corner of his thin mouth went up by a hair.
+I had my first good laugh in days. It came out of me by surprise, a high, undignified snort, and I put my bread over my mouth to stop it, and Fitch caught my eye and began to shake, and Lucan, who had been sitting at the edge of the roof with his scarf round his neck and his eyes shut, said, "I'd like it minuted that the Warden is losing." Dross looked at the three of us in his old grave way, and after a moment the corner of his thin mouth went up by a hair.
 
 We ate the honey. I'll tell you what honey is, after two days in the dark: it's the sun, kept in a jar. I ate three slices of bread with it and licked the knife. Linnea, beside me, had stopped writing for the first time since the Stone. She sat with the Band on her wrist in the light, turning it a little to see it, as if she thought a clerk might ask for it back.
 

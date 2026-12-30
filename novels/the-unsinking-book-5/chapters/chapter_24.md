@@ -142,7 +142,7 @@ A table ran down the middle of it, the whole length of the hall, spread with a w
 
 Henrik Ferrow sat at the far end of it, with his plain brown coat buttoned to the chin and his bare hands folded on the cloth, and a small black kettle steaming at his elbow.
 
-He rose when we came in. He did it without any hurry, as a man rises for ladies at a station, and he stood with one hand on the back of his chair and inclined his head to Linnea, and to me.
+He rose when we came in. He did it without any hurry, as a man rises for a Keeper, and he stood with one hand on the back of his chair and inclined his head to Linnea, and to me.
 
 "Master Thale," said Ferrow. "You'll forgive me for not coming to meet you. I'm told it's a breach of the custom to leave one's place." He gestured, with a slight turn of the wrist, at the cloth. "I've found that I like a custom in which nobody may be harmed. It's rare. I'm sorry only that I'm on the right side of it for the one night."
 

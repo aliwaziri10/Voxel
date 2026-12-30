@@ -62,7 +62,7 @@ She had come down the lip at a stiff run with her bone stick in her fist and the
 
 "I said tomorrow," said Haskell. "You've not died. Look."
 
-She pointed with the stick. The hut stood against the shoulder of the east wall, and at its foot, fifty paces off, a dark arch opened into the rock, with two Wardens standing at it. Above the arch the wall rose bare. It was the Old Wall. I had heard about it for a day and a half, and I'd made a promise to myself that I wouldn't look until she told me, and now I looked.
+She pointed with the stick. The hut stood against the shoulder of the east wall, and at its foot, fifty paces off, a dark arch opened into the rock, with two Wardens standing at it. Above the arch the wall rose bare. It was the Old Wall. I had heard about it for a day, and I'd made a promise to myself that I wouldn't look until she told me, and now I looked.
 
 It went up like the inside of a bowl. It was very smooth and very pale, the color of old bone, curving gently away from us in a great cup of stone, and from the height of a man's reach to higher than I could see it was covered with scoops. They were shallow and rounded and about the width of a hand, and they ran across the stone in rows as straight as the lines of a page. I couldn't see an end to them. I thought of a thumb in dough. I thought, weather doesn't keep its rows.
 
@@ -84,7 +84,7 @@ Haskell looked at me. It was the long, level, unillusioned look that she had giv
 
 They were. Six gray coats were walking down toward us from the Stone, not fast, with their staves on their shoulders, and the sun had come over the lip behind them and laid their shadows out long on the stones.
 
-The post at the arch was a Shale sergeant and a Shale boy. The sergeant was a big, stooped, tired man with a belt that had been let out twice, and he looked at the six coming down the lip, and then at the five of us coming up it behind a Slate Warden, with the Slate Warden towing the tallest of us on a string, and I could see the whole matter go across his face like weather.
+The post at the arch was a Shale sergeant and a Shale boy. The sergeant was a big, stooped, tired man with a belt that had been let out twice, and he looked at the six coming down the lip, and then at the five of us coming up it behind a Slate Warden, with the Slate Warden towing one of us on a string, and I could see the whole matter go across his face like weather.
 
 "Hold there," said the sergeant.
 
