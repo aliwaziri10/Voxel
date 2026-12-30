@@ -1,1 +1,2 @@
 RELEASED 2026-12-30 IST: Book 1 ch.1 to 5 read; fixes delivered to Zia as a zip. Next: Book 1 ch.6.
+CLAIMED 2026-12-30 09:49 IST: Book 1 ch.14 to 18 deep read (Claude, chat with Zia, direct commits).
