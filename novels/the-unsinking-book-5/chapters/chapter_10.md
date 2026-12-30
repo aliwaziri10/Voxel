@@ -10,7 +10,7 @@ By the forty-third knot a quarter of our hour was gone, and the loudest thing on
 
 We listened. There was nothing to hear. All spring the cleft had breathed under the lip road with a sound like someone turning over in bed, and now it had stopped, and the quiet was so big that I could hear my belt stones shift against my hip. Far above us the Wardens' lanterns had stopped swaying. They stood in a row along the edge of the world like candles on a cake that nobody was going to cut.
 
-Below the table of rock, the bridge hung across the cleft without a tremor. The wind that had played it like a bad harp was gone, and it looked like a drawing of a bridge, made by a person who disliked bridges.
+Below the table of rock, the bridge hung across the cleft without a tremor. The wind that had set it humming was gone, and it looked like a drawing of a bridge, made by a person who disliked bridges.
 
 "We have a hundred and sixty fathoms," said Linnea. She said it the way a clerk speaks of a bill he has already paid. "That's enough for the bridge if we do it right. If we do it wrong, it's enough to hang us all neatly. Sorrel goes first."
 

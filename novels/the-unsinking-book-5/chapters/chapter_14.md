@@ -4,7 +4,7 @@ Nobody said a word. In the stove a log settled, and behind me Fitch put down his
 
 "Which hand?" said Linnea.
 
-It was exactly the right question. I could have kissed her for it, because I couldn't have asked anything. She had put the cord down and taken out the ledger, and she wasn't looking at Tarn. She was looking at the page, with her pencil an inch above it, like a woman who has waited a long while for someone to say a thing that can be written down.
+It was exactly the right question. I could have kissed her for it, because I couldn't have asked anything. She had taken out the ledger, and she wasn't looking at Tarn. She was looking at the page, with her pencil an inch above it, like a woman who has waited a long while for someone to say a thing that can be written down.
 
 "The left," said Tarn. "She held the staff upright in it, the way a person does who has carried one all day. It was short. It came to about here." He laid a clay-gray hand against his ribs. "Ash, I thought, notched up one side at every hand's width, like a tally. A reel of waxed line at her belt. A stub of chalk behind her ear. I took her for a hauler's wife, or a rope-walker's. She was brown as a nut and thin, and she stood as though she wasn't quite sure the floor was hers."
 

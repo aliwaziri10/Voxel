@@ -50,7 +50,7 @@ I have never heard a boot sound like that boot. It was a Slate boot, a heavy one
 
 "They're thirteen," said Fitch.
 
-There wasn't time to plan it. There was only time to be where we were, and I will say for the five of us that nobody argued. Lucan went down a sack chute like a letter into a post box. Linnea dropped behind the wooden case of the first stone with her knee brace folded up under her, and left her pole leaning against the post, because a pole doesn't fold. Sorrel went up the nearest beam like a squirrel and flattened herself along it with her hair full of meal. And Fitch, being too large for any hiding place invented by man, stood in the middle of the floor and looked around him with a growing and horrible light in his face, and walked to the great open bin by the hopper, and climbed into the flour.
+There wasn't time to plan it. There was only time to be where we were, and I will say for the five of us that nobody argued. Lucan went down a sack chute feet first, without a word. Linnea dropped behind the wooden case of the first stone with her knee brace folded up under her, and left her pole leaning against the post, because a pole doesn't fold. Sorrel went up the nearest beam like a squirrel and flattened herself along it with her hair full of meal. And Fitch, being too large for any hiding place invented by man, stood in the middle of the floor and looked around him with a growing and horrible light in his face, and walked to the great open bin by the hopper, and climbed into the flour.
 
 "What are you doing?" I whispered.
 
@@ -116,7 +116,7 @@ The lane behind the mill was narrow and wet and ran down between high brick wall
 
 I knew her at once. She had slept across four sacks in a loft on the Rim, two nights ago, in another life.
 
-"Four sacks," she said, without looking at anybody. "Stenciled BEDDING, DAMP. I said to bring them back." She looked at the sacks, which Fitch was carrying, and at the five white ghosts under them. "I'll bill Vey."
+"Four sacks," she said, without looking at anybody. "Painted BEDDING, DAMP. I said to bring them back." She looked at the sacks, which Fitch was carrying, and at the five white ghosts under them. "I'll bill Vey."
 
 "We need them," said Linnea.
 

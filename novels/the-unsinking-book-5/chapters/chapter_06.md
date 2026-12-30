@@ -12,7 +12,7 @@ It was dusk, three days after the soup, and we were crouched in the shadow of th
 
 Above the stable wall the lanterns came. Six of them, one every ten paces, carried by six Wardens who walked like men who wanted their suppers. They had walked the lip road every night since the second day of spring, from the cage house to the Hall and back, and the Office called it a precaution. Linnea had timed them from the hayloft three nights running. She was timing them now, with her lips hardly moving.
 
-"Sixty-one. Sixty-two. The last lantern's past the trough." A pause. "When I say eighty, we go."
+"Sixty-one. Sixty-two. The last lantern's past the trough." A pause. "When I say go, we go. We have till eighty."
 
 "What happens at eighty?" said Fitch.
 
@@ -26,7 +26,7 @@ Behind the water trough the low parapet of the lip road had a gap in it the widt
 
 That was the Spiller. I had lived on the Rim all my life and never once looked at it. It was a ledge a body wide, chipped out of the rock by haulers who had no money for anything better. On the left was the wall. On the right was nothing, and far down in the nothing the Well was breathing, slow and soft, like a person drawing a sheet up.
 
-"Eighty," said Linnea.
+"Go," said Linnea.
 
 We went.
 

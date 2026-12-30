@@ -18,13 +18,13 @@ My weight was wrong. I stood at the foot of the steps with the belt stones knock
 
 Ferrow raised the tin cup an inch.
 
-"Sir," said the Warden with the broken nose. It came out like a cough. He touched his stave to his forehead, and his friend did the same, and they walked on across the square toward the head of the cart ramp, and neither of them looked at the five of us standing at the foot of the steps in coats stiff with rope and dust. Nobody looks at what an Examiner is having tea with. It must be on somebody's list.
+"Sir," said the Warden with the broken nose. It came out like a cough. He touched his stave to his forehead, and his friend did the same, and they walked on across the square toward the head of the cart ramp, and neither of them looked at the five of us standing at the foot of the steps in coats stiff with rope and dust. Nobody looks at what a man like that is having tea with. It must be on somebody's list.
 
 "I want it understood that I told them nothing," said Ferrow, when they had gone. "I find that sitting is a very persuasive form of speech. Please. The tea is going cold, and I'm told that the steps are the only dry place in Loam this morning."
 
 He poured. He did it very well, with a small turn of the wrist at the end of each cup that stopped the last drop falling. Nobody moved.
 
-"It's not poisoned," said Ferrow. "I'd have no reason to. If I wished to do anything to you at all, I could have done it on the landing, while the Well was breathing and you were hanging on a rope." He picked up a cup and drank from it, and set it down. "There. I've been Examiner of the Terraces a long time, and I have never once found it necessary to poison a person. It's an untidy business."
+"It's not poisoned," said Ferrow. "I'd have no reason to. If I wished to do anything to you at all, I could have done it on the landing, while the Well was breathing and you were hanging on a rope." He picked up a cup and drank from it, and set it down. "There. I was Examiner of the Terraces a long time, and I never once found it necessary to poison a person. It's an untidy business."
 
 Fitch took the nearest cup. We all stared at him.
 
@@ -42,7 +42,7 @@ I laughed. I couldn't stop it, and it came out cracked and shaky, and it was the
 
 "Why would you tell us?"
 
-"Because I've no wish to see you break your necks on a stair, Miss Drummond. I wish to see where you go." He looked up at me for the first time since we had come to the steps, and I made myself look back. "I came up the ramp on the eighteenth day of spring. I read the notice that the Office had posted at the Hall, with the head of the Spiller named in it, and I thought: now there's a door that somebody means to shut. And a door that is shut on a given day is the best map I've ever been handed. I didn't know about any slack. I knew only that people who are told which door will be shut don't wait to watch it shut. So I came and sat on the steps. I heard the bridge go. I'm sorry about the scarf."
+"Because I've no wish to see you break your necks on a stair, Miss Drummond. I wish to see where you go." He looked up at me for the first time since we had come to the steps, and I made myself look back. "I came up the ramp on the eighteenth day of spring. I read the notice that the Office had posted, with the head of the Spiller named in it, and I thought: now there's a door that somebody means to shut. And a door that is shut on a given day is the best map I've ever been handed. I didn't know about any slack. I knew only that people who are told which door will be shut don't wait to watch it shut. So I came and sat on the steps. I heard the bridge go. I'm sorry about the scarf."
 
 Lucan's hand went to his bare neck. "How do you know about the scarf?"
 
@@ -90,7 +90,7 @@ I shut it. I did it badly. I felt it snatch itself back down inside me, and the 
 
 "Why?" I said. My voice came out smaller than I meant. "Why do you want to see what it does?"
 
-"Because I cut a name in a pillar in the dark, so that I shouldn't have to read it," said Ferrow. "And a boy came. And the Speaker has told me for a long time that what answers has a price, and I've never been told what the price is for. I've kept every book, Master Thale, for thirty-six years, and not one of them has said." He looked at me. "She has counted what it will cost. I'd like to see what she has counted."
+"Because I cut a name in a pillar in the dark, so that I shouldn't have to read it," said Ferrow. "And a boy came. And the Speaker has told me for a long time that what answers has a price, and I've never been told what the price is for. I kept every book, Master Thale, for thirty-six years, and not one of them has said." He looked at me. "She has counted what it will cost. I'd like to see what she has counted."
 
 "That isn't a reason," said Linnea.
 
@@ -126,6 +126,6 @@ He came down the steps. He passed within an arm's length of me, and I felt every
 
 At the arch he stopped, and half turned, and called back across the width of the square in his small, level voice.
 
-"I shall go ahead, then. I do dislike arriving at a place and finding nothing there to be disappointed by." He lifted a hand, as to a friend at a station. "Mind the Gate."
+"I shall go ahead, then. I do dislike arriving at a place and finding nothing there to be disappointed by." He lifted a hand, as to a friend across a market. "Mind the Gate."
 
 Then he went down the ramp out of sight, to be disappointed on arrival, and the arch was only an arch.

@@ -50,7 +50,7 @@ She went down it like a cat down a curtain and let go at the end without being t
 
 And that left me, and the notice, and the drop.
 
-I had been waiting two days for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long gray slope, the old habit came up in me: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
+I had been waiting a day for the air to want me. Since the mill I had been as heavy as any boy in the Terraces. My belt hung at my hip, five stones knocking where they ought, and when I stood at the lip of that ledge and looked down the long gray slope, the old habit came up in me: the lean, the asking. I put my own hand on the belt instead. It ought to have felt like coming home. It felt like a sentence I had been let off, and I was ashamed of how glad I was. The whole point of me was the air.
 
 And there were the five names on the mill door, which I had read through Linnea's knothole and hadn't answered, because there was nothing to say that wasn't *I'm sorry*, and Linnea would have written it down.
 
@@ -58,7 +58,7 @@ And there were the five names on the mill door, which I had read through Linnea'
 
 "I haven't got a face."
 
-"You've got the one where you arrange your guilt in alphabetical order." Her voice came up the rock thin and dry and perfectly clear. "Thale, Emrys, first. Then the rest of us, in the order Lowell wrote it. It's a tidy face. Come down. Fitch has found a kettle."
+"You've got the one where you arrange your guilt in order." Her voice came up the rock thin and dry and perfectly clear. "Thale, Emrys, first. Then the rest of us, in the order Lowell wrote it. It's a tidy face. Come down. Fitch has found a kettle."
 
 I took the rope.
 
@@ -68,7 +68,7 @@ It was a good rope, whatever else was said of it. I went down it knot by knot, w
 
 I held the knot. The Well breathed out.
 
-It came up the face of the rock in a long soft shove, as it had come at the rail on Rite day, warm and smelling of old stone, and it took me by the coat and lifted me. A hand's width. Two. My boots left the rock and I hung off the end of that rope by my fists with my legs trailing out sideways like a flag, and the whole Well was gently and impersonally trying to put me on the roof. It wasn't me. That was the good of it. I knew exactly what it was, and I knew exactly what it wasn't, and for the first time in two days nobody was asking me anything. On the lower ledge the green scarf stood straight out from Lucan's neck. Somebody's hair stood straight up.
+It came up the face of the rock in a long soft shove, as it had come at the rail on Rite day, warm and smelling of old stone, and it took me by the coat and lifted me. A hand's width. Two. My boots left the rock and I hung off the end of that rope by my fists with my legs trailing out sideways like a flag, and the whole Well was gently and impersonally trying to put me on the roof. It wasn't me. That was the good of it. I knew exactly what it was, and I knew exactly what it wasn't, and for the first time that day nobody was asking me anything. On the lower ledge the green scarf stood straight out from Lucan's neck. Somebody's hair stood straight up.
 
 Then the breath ended, all at once, the way a held note does, and I fell the last fathom.
 

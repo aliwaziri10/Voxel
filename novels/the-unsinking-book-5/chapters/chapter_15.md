@@ -14,7 +14,7 @@ His hands came down over mine, broad and gray-sleeved. Under the noise of it, lo
 
 He asked, and I felt it go. Not through me. Past me, down my wrists like water going round a stone, and into the clay: a slow, warm pressing, as though the lump had been waiting its whole life to be a bowl and Fitch had said, go on, then. The wall rose between my thumbs. The lip opened. I did nothing at all, and it was the hardest thing I had ever done, because all the while the cold lay under my ribs like a cat on a warm stove, and each time the Gift ran past my wrists, the cat lifted its head.
 
-Fitch had told us in the barrow how much Reserve he had for the morning. It was about enough for one bowl and a little over, and he had said it cheerfully, which is how Fitch says the worst things.
+Fitch had told us on the way to market how much Reserve he had for the morning. It was about enough for one bowl and a little over, and he had said it cheerfully, which is how Fitch says the worst things.
 
 The sergeant leaned in. He put his flat face a hand's width from the wheel and watched the clay come up as though it might turn rude, and the cat stood up.
 
@@ -38,7 +38,7 @@ The sergeant looked at the clay on me. Then he took one pencil from behind his e
 
 Tarn went the color of a candle. "It's a poor bowl, Sergeant."
 
-"It's a bowl." He paid three coppers, in full, without haggling, and walked off up the lane with it under his arm and four gray coats behind him. It was Tarn who said afterward, over the soup, that in thirty years nobody had ever done anything crueler to him.
+"It's a bowl." He paid three coppers, in full, without haggling, and walked off up the lane with it under his arm and the other three gray coats behind him. It was Tarn who said afterward, over the soup, that in thirty years nobody had ever done anything crueler to him.
 
 That night the kiln room hummed like a hive, and I slept in a ring of warm brick beside Sorrel, who talked in her sleep about the weather in a very rude voice. The second counted dawn came up as quiet as the first. Linnea wrote *Two* in her fourth column and looked at me over the top of it, and I said that I felt all right, and she said that nobody had asked, which was an answer in itself.
 
@@ -74,9 +74,9 @@ The second flight was the worst. It ran under an overhang, a long gray roof of r
 
 "I can't hear it," she said. "The weather. The roof's too thick." She didn't cry. She had the face of a girl holding a door shut against a crowd. "It's like being a bell with a hand on it."
 
-"Then I'll be your weather," said Fitch, behind her. "It's raining. I'm sure of it. Mind the step."
+"Then I'll be your weather," said Fitch, from farther up the line, without turning round. "It's raining. I'm sure of it. Mind the step."
 
-It was the step that went. Linnea was at the foot of the flight, and I was two behind her, and the outer brace under her good foot slumped like a pudding. She went sideways. Her pole skidded on the lip, and I did a thing I hadn't been taught to do and wouldn't have chosen. I grabbed her arm in both hands, braced my heel against the rail, and sat down hard on the step, and the whole of Linnea Drummond hung off my arms over the Well with her mouth open.
+It was the step that went. Linnea was at the foot of the flight, and I was just behind her, and the outer brace under her good foot slumped like a pudding. She went sideways. Her pole skidded on the lip, and I did a thing I hadn't been taught to do and wouldn't have chosen. I grabbed her arm in both hands, braced my heel against the rail, and sat down hard on the step, and the whole of Linnea Drummond hung off my arms over the Well with her mouth open.
 
 "Don't lift!" she said.
 
