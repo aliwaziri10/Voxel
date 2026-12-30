@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `4011d2b1` (2026-12-30 09:15 IST).
+Built from commit `ba95456b` (2026-12-30 09:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,7 +30,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:09 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:15 IST | 2026-12-30 08:58 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:15 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 07:49 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:12 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `ba95456b` 2026-12-30 09:19 IST: Add files via upload
 - `4011d2b1` 2026-12-30 09:15 IST: Add files via upload
 - `541b5c07` 2026-12-30 09:13 IST: Add files via upload
 - `496c3296` 2026-12-30 09:12 IST: Add files via upload
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5c7ce915` 2026-12-30 07:43 IST: Book 8: claim ch.32-39 (Ali)
 - `9f2269ce` 2026-12-30 07:41 IST: Book 8: ch.30 recorded as Adrian on Zia's word
 - `7ed05aaa` 2026-12-30 07:39 IST: Book 8: ch.32-35 written by Adrian
-- `88d879f8` 2026-12-30 07:39 IST: Book 8: ch.33 and 34, replace invented memories with ch.22 material
