@@ -2,3 +2,4 @@ RELEASED 2026-12-30 IST: Book 1 ch.1 to 5 read; fixes delivered to Zia as a zip.
 CLAIMED 2026-12-30 09:49 IST: Book 1 ch.14 to 18 deep read (Claude, chat with Zia, direct commits).
 RELEASED 2026-12-30 09:51 IST: ch.14 to 18 done. CLAIMED: Book 1 ch.19 to 23 (same session).
 RELEASED 2026-12-30 09:52 IST: ch.19 to 23 done. CLAIMED: Book 1 ch.24 to 28 (same session).
+RELEASED 2026-12-30 09:52 IST: ch.24 to 28 done. CLAIMED: Book 1 ch.29 to 34 (same session).
