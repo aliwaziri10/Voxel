@@ -108,3 +108,4 @@ ch.32 READ. FIXED: the split corner and sacking belong to the seventh crate (ch.
 ch.33 READ. FIXED: clashed with Fitch's light draws; his count is five of six (Loam, CANON_LOCK).
 ch.34 READ. No change. 
 ch.35 READ. No change. 
+ch.36 READ. No change. 
