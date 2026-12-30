@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `1233c819` (2026-12-30 07:49 IST).
+Built from commit `0702d470` (2026-12-30 08:58 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,7 +30,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 08:58 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 07:49 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 07:49 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `0702d470` 2026-12-30 08:58 IST: Add files via upload
 - `1233c819` 2026-12-30 07:49 IST: Book 8: claim full fix pass (Ali)
 - `49fe52fb` 2026-12-30 07:49 IST: Book 8: ch.40 Level (Ali), proofread ch.1-3 and 28-30
 - `ebaaa222` 2026-12-30 07:45 IST: Book 8: ch.36-39 written by Ali, ch.32-35 proofread
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `fda4cf34` 2026-12-30 07:33 IST: Book 8: claim ch.32-35
 - `3292064d` 2026-12-30 07:30 IST: Standing rule: show each chapter on the side panel the moment it is drafted
 - `f80251a4` 2026-12-29 08:53 IST: Book 8: ch.36-38 drafts (drafts/ until ch.32-35 are on main), log, release claim
-- `1f37a5b3` 2026-12-29 08:50 IST: Book 8: claim ch.36-38 drafts
