@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `f6f1fdaf` (2026-12-30 09:51 IST).
+Built from commit `e710ac69` (2026-12-30 09:51 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:46 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:51 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `e710ac69` 2026-12-30 09:51 IST: Unsinking B1 ch.19: deep read, no change
+- `f9fbc570` 2026-12-30 09:51 IST: Unsinking: claim B1 ch.19-23
+- `baca6f4a` 2026-12-30 09:51 IST: Unsinking B1 ch.18: deep read, no change
+- `f39f01c8` 2026-12-30 09:51 IST: Unsinking B1 ch.17: deep read, no change
+- `113b7352` 2026-12-30 09:51 IST: Unsinking B1 ch.16: deep read, no change
+- `a64a47b2` 2026-12-30 09:51 IST: Unsinking B1 ch.15: deep read, fixed
 - `f6f1fdaf` 2026-12-30 09:51 IST: Unsinking B1 ch.14: deep read, fixed
 - `180d6f81` 2026-12-30 09:49 IST: Unsinking: claim Book 1 ch.14-18 deep read
 - `5e191059` 2026-12-30 09:47 IST: Remove stray copy uploaded to repo root
@@ -47,9 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `5f4c4b5b` 2026-12-30 09:47 IST: Add files via upload
 - `01996fa8` 2026-12-30 09:46 IST: Add files via upload
 - `6bb82e8e` 2026-12-30 09:45 IST: Unsinking: rebuild fact indexes
-- `743cd188` 2026-12-30 09:45 IST: Add files via upload
-- `4456c312` 2026-12-30 09:44 IST: Add files via upload
-- `ac75fa6f` 2026-12-30 09:42 IST: Add files via upload
-- `698c0564` 2026-12-30 09:37 IST: Add files via upload
-- `454f907b` 2026-12-30 09:30 IST: Unsinking: claim Book 1 ch.1-5 deep read
-- `ca405b3e` 2026-12-30 09:26 IST: Add files via upload
