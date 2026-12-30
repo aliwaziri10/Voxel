@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `698c0564` (2026-12-30 09:37 IST).
+Built from commit `ac75fa6f` (2026-12-30 09:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:27 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 09:37 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `ac75fa6f` 2026-12-30 09:42 IST: Add files via upload
 - `698c0564` 2026-12-30 09:37 IST: Add files via upload
 - `454f907b` 2026-12-30 09:30 IST: Unsinking: claim Book 1 ch.1-5 deep read
 - `ca405b3e` 2026-12-30 09:26 IST: Add files via upload
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `cef76c6b` 2026-12-30 09:03 IST: Add files via upload
 - `36771c76` 2026-12-30 09:00 IST: Add files via upload
 - `0702d470` 2026-12-30 08:58 IST: Add files via upload
-- `1233c819` 2026-12-30 07:49 IST: Book 8: claim full fix pass (Ali)
