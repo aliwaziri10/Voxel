@@ -62,7 +62,7 @@ Cindra wasn't looking down. I knew her by her blue arms.
 
 I looked along the rail for a tall thin man in gray, or for a neat one who cuts his food very small, and found neither. I had carried Lucan's warning back up the stairs of the infirmary with the water jug. Linnea heard it twice. Then she said that a boy who's tied by the waist to a rail, with a hundred neighbors looking at the knot, is a hard boy to call a smuggler, and that I was to make sure the knot was seen. She said it was a thin answer. We hadn't found a fatter one.
 
-"What's it, Auditor?"
+"What is it, Auditor?"
 
 "The wind," I said, and came away from the rail.
 
@@ -98,7 +98,7 @@ They went back up the path.
 
 They came with the fourth.
 
-I watched them put it down. I watched them turn round. The fifth had a split corner stuffed with sacking. The sixth was dragged, because the man with the bad back would no longer lift his end. By the time the seventh came out of the arch the shelf had no room left to walk on, and Fitch was standing with one boot on either side of the coil, and the sun had gone off the far wall altogether.
+I watched them put it down. I watched them turn round. The fifth was bound round with old cord. The sixth was dragged, because the man with the bad back would no longer lift his end. By the time the seventh came out of the arch, with a split corner stuffed with sacking, the shelf had no room left to walk on, and Fitch was standing with one boot on either side of the coil, and the sun had gone off the far wall altogether.
 
 "You said three," I told the storekeeper.
 

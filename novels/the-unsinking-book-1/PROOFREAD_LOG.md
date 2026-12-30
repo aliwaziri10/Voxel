@@ -104,3 +104,4 @@ ch.28 READ. FIXED: tense.
 ch.29 READ. FIXED: Fitch carried her (ch.28).
 ch.30 READ. No change. 
 ch.31 READ. FIXED: correcting 'half' down to 'a third' ran against 'you're very large'.
+ch.32 READ. FIXED: the split corner and sacking belong to the seventh crate (ch.33, ch.34), not the fifth.
