@@ -71,10 +71,18 @@ Do not redo these. Live commits: ch26 thirty sacks (34da3a8), ch27 "hadn't notic
 1. ch26 sack count: six sacks could not give five loads of six. Fixed (thirty sacks).
 - 2026-12-17 IST SCANNED: ch.25 "What's it?" to "What is it?" (one-line fix, not a re-read).
 
-## 2026-12-30 IST deep read (Claude, chat with Zia). Fixes are in the upload zip, NOT on main until Zia uploads it.
+## 2026-12-30 IST deep read (Claude, chat with Zia). Fixes uploaded and verified on main.
 ch.01 READ. FIXED: a bear is a living body, Gifts cannot lift it.
 ch.02 READ. FIXED: list pinned at the Court clashed with the gate list in ch.3.
 ch.03 READ. FIXED: "end of a long day" clashed with a morning Rite.
 ch.04 READ. No change.
 ch.05 READ. FIXED: hoped "twice" after three tries; repeated "how I knew it had landed" from ch.4.
-OPEN: the red line under Emrys's name (ch.1, ch.3) is never explained in any book. Zia to decide.
+Red line (ch.1, ch.3): now answered in Book 4 ch.36, Ferrow drew it.
+ch.06 READ. No change.
+ch.07 READ. No change.
+ch.08 READ. FIXED: boots off then boots on; the night load came up and went out at once; repeated phrase from ch.2.
+ch.09 READ. No change.
+ch.10 READ. No change.
+ch.11 READ. No change.
+ch.12 READ. No change.
+ch.13 READ. FIXED: "a hundred candidates" clashed with twelve in ch.2.
