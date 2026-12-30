@@ -118,7 +118,7 @@ Then we had terms. The Keeper gave them in order, and Linnea took them down in o
 
 "And the girl with the line goes home," said the Keeper.
 
-Hesper had been standing still with the grey coil across her chest. "I'm not one of them," she said.
+Hesper had been standing still with the gray coil across her chest. "I'm not one of them," she said.
 
 "No. You're Fifth. I can hear it in your mouth." The old woman's voice softened a little. "I don't take the Fifth down. They've held that shaft thirty years. If one of them walks on my road and goes back and tells it, I'll have forty of them in here with their hands on my walls."
 
@@ -146,7 +146,7 @@ We watched her go up the passage with her own small stub of light. At the turn s
 
 She led us through the doorway. On the other side was a round chamber with a floor of pressed clay, just as Fitch had said, and a bed like a shelf, and a pot, and the rows of lamps with nothing in them. At the far side a stair went down into the dark. Sorrel came in last and stopped just past the threshold, with her back to the way we had come, as if she meant to keep it in sight.
 
-The Keeper took a tin down from the shelf and shook five biscuits into her palm. They were grey, and about the size of a saucer.
+The Keeper took a tin down from the shelf and shook five biscuits into her palm. They were gray, and about the size of a saucer.
 
 "They're old," she said.
 

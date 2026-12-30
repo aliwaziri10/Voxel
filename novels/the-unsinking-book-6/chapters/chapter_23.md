@@ -10,7 +10,7 @@ There were other boots with her. Several.
 
 There was no back down. The treads hung behind us one below another, and would hang until they'd had time to forget we'd stood on them. I don't know how long a stair takes to forget. Longer than we had.
 
-We went forward instead, along the passage, to the Keeper's wall. A hole had been cut in it where the slot used to be, with edges as smooth as the side of a cheese, big enough for a man carrying a hod. Fitch went through it without taking off his coat, which I believe was the first pleasant thing to happen to him in two days. On the other side there was open air, and the grey of early morning, and the post with its two sheets stirring on their nail.
+We went forward instead, along the passage, to the Keeper's wall. A hole had been cut in it where the slot used to be, with edges as smooth as the side of a cheese, big enough for a man carrying a hod. Fitch went through it without taking off his coat, which I believe was the first pleasant thing to happen to him in two days. On the other side there was open air, and the gray of early morning, and the post with its two sheets stirring on their nail.
 
 And there was Maud. She sat with her back to the rock and her lantern beside her, and a wet rag on a string in her lap. She saw the Sergeant come through the hole with an old man on his back, and she saw me, and her mouth began to come open. Sorrel put a finger to her own lips. Maud shut her mouth.
 
@@ -88,7 +88,7 @@ The boots passed overhead. We heard them cross the ledge and stop. There was tal
 
 I hoped. I'm not proud of how much. She was old, and couldn't see her feet, and nobody had told her to sing. I lay over the hole and waited to hear a cry. Instead I heard the Flint edges, one clean ring after another, at even spaces, all the way down. She'd brought her own remedy. She was having a new stair cut.
 
-It took a long time. The square of light up the shaft turned from grey to white. Sorrel sat with her hands over her ears, which does no good. Lucan's leg stuck straight out into the grit, and Linnea had taken his heel into her lap, I suppose to stop it sliding toward the hole. Neither of them was looking at it.
+It took a long time. The square of light up the shaft turned from gray to white. Sorrel sat with her hands over her ears, which does no good. Lucan's leg stuck straight out into the grit, and Linnea had taken his heel into her lap, I suppose to stop it sliding toward the hole. Neither of them was looking at it.
 
 Then the stick was below us.
 

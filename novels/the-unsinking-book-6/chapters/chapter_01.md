@@ -34,7 +34,7 @@ It was long and narrow. The heel was pressed deep and the toe pointed at the wal
 
 We all looked at the wall.
 
-It was the only place left. If a person stood with one foot in the dust and the other farther in than the toe of the first, then the other foot had been where there was nothing but grey cut stone, polished smooth and as solid as anything I've ever leaned on.
+It was the only place left. If a person stood with one foot in the dust and the other farther in than the toe of the first, then the other foot had been where there was nothing but gray cut stone, polished smooth and as solid as anything I've ever leaned on.
 
 "Flint can't do that," said Lucan quickly. He had clearly been thinking about a man in a brown coat. "Edge is for blades. He couldn't get himself through a wall with it."
 
@@ -110,7 +110,7 @@ Linnea did the sums that don't need a pencil, which are the worst ones. Hesper's
 
 "I'm restrained," said Fitch. "I'm being restrained right now." He had an apple in each hand. He looked at them, and set one down with the care of a man putting a baby to bed.
 
-The pebble was in the pocket of my coat. I took it out while the others were talking. It was flat and grey, with five short white lines on it, and it was as cold as it had been when Sorrel gave it to me. I held it, and it did nothing, and I put it back. My hand had gone to my hip three times that day, looking for a stone to press the ache into. It kept doing that. I supposed it would go on doing it until somebody told it.
+The pebble was in the pocket of my coat. I took it out while the others were talking. It was flat and gray, with five short white lines on it, and it was as cold as it had been when Sorrel gave it to me. I held it, and it did nothing, and I put it back. My hand had gone to my hip three times that day, looking for a stone to press the ache into. It kept doing that. I supposed it would go on doing it until somebody told it.
 
 Fitch's Gift came back a little before what I judged to be dusk.
 
@@ -132,7 +132,7 @@ He shut his eyes. "Not a lot. It's thin down here. It's like the end of a jar."
 
 He crawled to the end of the map wall, where the dust was thin and his knees wouldn't spoil anything, and laid one hand against it low down. I bobbed along after him. Up close the stone gave off that loaf warmth, and the small cuts in the nearest ring caught the lamp one by one.
 
-In the shed at the Winding House, Anselm had once said that Clay was for soft things. You couldn't shape grey rock like that with it. But you could ask what was soft behind it, if anything was, and you could ask whether it was thick.
+In the shed at the Winding House, Anselm had once said that Clay was for soft things. You couldn't shape gray rock like that with it. But you could ask what was soft behind it, if anything was, and you could ask whether it was thick.
 
 Fitch asked. His lips moved. His ears, I noticed, went pink with the effort, and after a moment the pink drained out of them again.
 
@@ -150,7 +150,7 @@ He stopped.
 
 The place under his hand was exactly in front of the print's toe.
 
-Linnea had come up behind us. She held the lamp close, and we looked at the thin place, and there was nothing to see. There was no seam or crack or hinge. It was grey stone, rubbed to a shine, with a thread of bare dark rock between two of the rings.
+Linnea had come up behind us. She held the lamp close, and we looked at the thin place, and there was nothing to see. There was no seam or crack or hinge. It was gray stone, rubbed to a shine, with a thread of bare dark rock between two of the rings.
 
 "Don't knock," she said.
 

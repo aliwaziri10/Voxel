@@ -20,7 +20,7 @@ She laid her right palm on the black door, inside the thin ring, and set her lef
 
 The ring didn't slide. It folded. The black stone drew back from the middle in nine rings, each shrinking into the next with a small dry click, like a very large eye closing the wrong way, until there was a round hole as wide as a cart. The cold of the room behind it came out and touched our faces. It smelled of a forge that has been out for a long time.
 
-The Keeper let her hand fall. She was grey to the lips.
+The Keeper let her hand fall. She was gray to the lips.
 
 "Three draws," she said. "That's the cheap part. Stand on the pale stones and listen, because I shall say the rules once and then I shall be sick."
 

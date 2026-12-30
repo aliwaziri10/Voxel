@@ -132,7 +132,7 @@ Ferrow regarded it. I think he'd have found a chisel in the face easier. "I'm no
 
 "You're a liar, and it's stale."
 
-"On those terms," said Ferrow, and took it. He didn't eat it where we could see. He carried it back under the hole and stood there holding it, a man in a good brown coat gone grey with grit, looking up at where his pupil had been.
+"On those terms," said Ferrow, and took it. He didn't eat it where we could see. He carried it back under the hole and stood there holding it, a man in a good brown coat gone gray with grit, looking up at where his pupil had been.
 
 Sorrel chewed hers lying down. "He's sorry," she said to me, when I drifted by.
 
@@ -156,7 +156,7 @@ The Keeper gazed up into the dark for a while. "It never crossed my mind," she s
 
 The fifth notch went. The sixth.
 
-Anselm's right hand lay on the iron with the black Band against it. The skin had gone grey to the wrist. I put my cheek close to his, to hear whether he was still making the notes himself, and he was, barely, a breath behind Lucan. His eyes slid round and found me. Between one number and the next there is a space about as long as a blink. He used it.
+Anselm's right hand lay on the iron with the black Band against it. The skin had gone gray to the wrist. I put my cheek close to his, to hear whether he was still making the notes himself, and he was, barely, a breath behind Lucan. His eyes slid round and found me. Between one number and the next there is a space about as long as a blink. He used it.
 
 "Legs," said Anselm.
 

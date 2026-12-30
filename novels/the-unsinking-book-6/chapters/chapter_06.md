@@ -54,7 +54,7 @@ Sorrel was the one who found me. I had drifted to the end of my rope, as I do wh
 
 "You've got the pebble out," she said.
 
-I had. I hadn't known I'd taken it out. It lay in my palm, flat and grey, with its five short white lines cut in a row, one for each of the five times I had let go of a thing I held tight. It was cold, as it always was.
+I had. I hadn't known I'd taken it out. It lay in my palm, flat and gray, with its five short white lines cut in a row, one for each of the five times I had let go of a thing I held tight. It was cold, as it always was.
 
 "What's the sixth for?" said Sorrel.
 

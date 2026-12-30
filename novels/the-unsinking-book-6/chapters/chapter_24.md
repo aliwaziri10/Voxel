@@ -84,7 +84,7 @@ There were three sheets.
 
 I didn't read the third one straight away. I passed the rope twice round the foot of the post, and tied it as well as a person can with no fingers and his teeth, and shouted down the hole that it was fast. Then I hung on and waited, and it was there in front of my nose, and I'm a boy who reads what's in front of him.
 
-They came up one at a time. Sorrel first, who weighed the least. Linnea. Lucan, by his arms again, grey with it. Then Fitch and the Sergeant stood under the gap and tied Anselm on, and the rest of us hauled.
+They came up one at a time. Sorrel first, who weighed the least. Linnea. Lucan, by his arms again, gray with it. Then Fitch and the Sergeant stood under the gap and tied Anselm on, and the rest of us hauled.
 
 He coughed at the sixtieth iron. He coughed all the way up. There wasn't anybody left to hide it from, so he let it come, and the noise of it boomed out of the hole and went round the whole shaft, and we hauled faster, which only jolted him. When his head came over the rim his lips were blue and the bandage was red through. Sorrel wiped his mouth with her scarf.
 

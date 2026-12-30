@@ -70,7 +70,7 @@ It's a strange thing to be the danger. I had been afraid of falling for most of 
 
 "Fitch, if I go up, I hit a roof. If you go down..."
 
-"You said the flat grey one," said Fitch, through his teeth, "and I said it with you, and I'm not saying it to an empty rope. *Linnea.*"
+"You said the flat gray one," said Fitch, through his teeth, "and I said it with you, and I'm not saying it to an empty rope. *Linnea.*"
 
 She was already there. She didn't try to stand. She lay down on her front on the tread below him, where her weight was spread and would settle slowest, and jammed the iron cap of her pole into the seam where the stair met the wall. She braced her bad knee against the tread above, and she held the pole out flat across the drop, the way you'd hold out a rail.
 
