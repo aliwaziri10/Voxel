@@ -101,3 +101,4 @@ ch.25 READ. FIXED: 'a boy and a cat' is more than Emrys weighs, yet it lifted wh
 ch.26 READ. No change. 
 ch.27 READ. FIXED: Emrys already knows Lucan took the page (ch.18, ch.19).
 ch.28 READ. FIXED: tense.
+ch.29 READ. FIXED: Fitch carried her (ch.28).
