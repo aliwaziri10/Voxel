@@ -90,3 +90,4 @@ ch.14 READ. FIXED: bootprints bigger than huge Fitch's; 'back onto' a ridge he h
 ch.15 READ. FIXED: two unclear 'he'/'it' references.
 ch.16 READ. No change. 
 ch.17 READ. No change. 
+ch.18 READ. No change. 
