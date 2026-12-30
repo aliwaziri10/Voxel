@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `56ec7aed` (2026-12-30 09:47 IST).
+Built from commit `180d6f81` (2026-12-30 09:49 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,9 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `180d6f81` 2026-12-30 09:49 IST: Unsinking: claim Book 1 ch.14-18 deep read
+- `5e191059` 2026-12-30 09:47 IST: Remove stray copy uploaded to repo root
+- `a7fc88b5` 2026-12-30 09:47 IST: Remove stray copy uploaded to repo root
 - `56ec7aed` 2026-12-30 09:47 IST: Remove stray copy uploaded to repo root
 - `ed7de93e` 2026-12-30 09:47 IST: Unsinking: rebuild fact indexes
 - `5f4c4b5b` 2026-12-30 09:47 IST: Add files via upload
@@ -50,6 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `454f907b` 2026-12-30 09:30 IST: Unsinking: claim Book 1 ch.1-5 deep read
 - `ca405b3e` 2026-12-30 09:26 IST: Add files via upload
 - `e78280e4` 2026-12-30 09:25 IST: Add files via upload
-- `7f54a678` 2026-12-30 09:20 IST: Unsinking handoff: 2026-12-30 fixes done, open items, next steps
-- `ba95456b` 2026-12-30 09:19 IST: Add files via upload
-- `4011d2b1` 2026-12-30 09:15 IST: Add files via upload
