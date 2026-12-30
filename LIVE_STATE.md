@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `e861ed10` (2026-12-30 10:23 IST).
+Built from commit `27fc0855` (2026-12-30 10:27 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -25,7 +25,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/proof-of-home` | 32 | 32 | 2026-10-21 22:31 IST | 2026-10-18 17:47 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/proof-of-home-canon` | 0 | 0 | never | 2026-10-17 12:25 IST | no chapters here |
 | `novels/the-unsinking-book-1` | 40 | 40 | 2026-12-30 09:53 IST | 2026-12-17 12:44 IST | frozen, final |
-| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 09:59 IST | 2026-12-18 16:50 IST | frozen, final |
+| `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 10:27 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 09:05 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-30 09:46 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-30 09:12 IST | 2026-12-30 09:12 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
@@ -38,6 +38,9 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `27fc0855` 2026-12-30 10:27 IST: Unsinking B2 ch.07: deep read, fixed
+- `8fd3493e` 2026-12-30 10:27 IST: Unsinking: rebuild fact indexes
+- `8f45c035` 2026-12-30 10:27 IST: Unsinking B2 ch.06: deep read, fixed
 - `e861ed10` 2026-12-30 10:23 IST: Unsinking: claim Book 2 ch.6-10 deep read
 - `29d2d5ff` 2026-12-30 10:00 IST: Unsinking: handoff at Book 2 ch.6
 - `f8ff892a` 2026-12-30 10:00 IST: Unsinking: rebuild fact indexes
@@ -50,6 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `9c614997` 2026-12-30 09:59 IST: Unsinking: claim Book 2 ch.1-5 deep read
 - `4283c253` 2026-12-30 09:54 IST: Unsinking: Book 1 deep read complete; handoff updated
 - `6c49893b` 2026-12-30 09:54 IST: Unsinking B1 ch.40: deep read, no change
-- `48efdb8f` 2026-12-30 09:54 IST: Unsinking B1 ch.39: deep read, no change
-- `ed5e524c` 2026-12-30 09:54 IST: Unsinking B1 ch.38: deep read, no change
-- `8037c3c0` 2026-12-30 09:54 IST: Unsinking B1 ch.37: deep read, no change
