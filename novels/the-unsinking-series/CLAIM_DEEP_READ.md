@@ -1,0 +1,1 @@
+CLAIM 2026-12-30 IST: Claude (chat with Zia). Book 1 ch.1 to 5, full read against canon and beat map. Also a new read-only checker across all eight books. Book 8 chapters are not being edited (see CLAIM_FULL_FIX.md). Stale after 12 hours with no stamp.
