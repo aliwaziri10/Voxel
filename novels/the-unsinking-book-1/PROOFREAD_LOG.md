@@ -107,3 +107,4 @@ ch.31 READ. FIXED: correcting 'half' down to 'a third' ran against 'you're very 
 ch.32 READ. FIXED: the split corner and sacking belong to the seventh crate (ch.33, ch.34), not the fifth.
 ch.33 READ. FIXED: clashed with Fitch's light draws; his count is five of six (Loam, CANON_LOCK).
 ch.34 READ. No change. 
+ch.35 READ. No change. 
