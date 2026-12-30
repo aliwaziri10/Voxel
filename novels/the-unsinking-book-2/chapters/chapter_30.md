@@ -30,7 +30,7 @@ He sat on the clean one. It complained, as the buckets do, and he started, and t
 
 "Linnea tests it every morning against four Bands and a roof slate."
 
-"Of course she does." He looked at the pin where it sat in its seat, the color of the hook, and for a moment I watched him not say anything about it. "I don't do it again. I mean the pin. I don't mend things for people. My father says a Clay hand is for making what is ordered. He says a good one never has to be asked to stop."
+"Of course she does." He looked at the pin where it sat in its seat, the color of the hook, and for a moment I watched him not say anything about it. "I won't do it again. I mean the pin. I don't mend things for people. My father says a Clay hand is for making what is ordered. He says a good one never has to be asked to stop."
 
 "You've not been asked to stop."
 
@@ -44,7 +44,7 @@ The wind rattled the shed's one small window and went on. I put the nail down on
 
 "You say it as if someone told you."
 
-"I have eyes." It came out harder than I meant. It came out, I think, exactly as hard as I meant, which was the trouble. "You told me in the bean rows. I've known since the first week. A man doesn't stand in a coat that straight unless somebody is holding the other end."
+"I have eyes." It came out harder than I meant. It came out, I think, exactly as hard as I meant, which was the trouble. "You told me in the bean rows. A man doesn't stand in a coat that straight unless somebody is holding the other end."
 
 Lucan was quiet for a moment. "That's a fair thing to say," he said. "It's not a kind one."
 

@@ -70,3 +70,8 @@ ch.22 DEEP READ 2026-12-30. FIXED: Linnea's word was "copied over a gloved shoul
 ch.23 DEEP READ 2026-12-30. FIXED: twelve ruins on the shelf when the twelfth had been rolled back into a ball; now eleven.
 ch.24 DEEP READ 2026-12-30. No change.
 ch.25 DEEP READ 2026-12-30. No change.
+ch.26 DEEP READ 2026-12-30. No change.
+ch.27 DEEP READ 2026-12-30. FIXED: "told nobody what day it was" clashed with telling Linnea; "that morning" for gifts given at noon.
+ch.28 DEEP READ 2026-12-30. No change.
+ch.29 DEEP READ 2026-12-30. FIXED: Wyn stood on the oat scale (a hook and tin pan; see ch.9 fix), now weighed in a sling.
+ch.30 DEEP READ 2026-12-30. FIXED: Emrys "known since the first week" clashed with ch.26; "I don't do it again".

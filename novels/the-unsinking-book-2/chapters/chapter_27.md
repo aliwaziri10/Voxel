@@ -4,7 +4,7 @@ I woke on the fiftieth day of autumn already sixteen, and nothing about it had b
 
 The long room slept around me in its rows. Frost had come to the inside of the window, a gray fur along the sill, and I lay and counted what a person is supposed to have at sixteen. A trade, in the village. A bench of his own. In the House, a Band and a place on the list. I had a belt with five stones and an empty pocket, a Lift that didn't show on any scale, and a gray book somewhere in the east wing with my name written in it by a man who smiled.
 
-I had told nobody what day it was. I had told Linnea in the first week, once, because she had asked and I hadn't yet learned to lie to her, and I had thought nothing of it.
+I hadn't reminded a soul what day it was. I had told Linnea in the first week, once, because she had asked and I hadn't yet learned to lie to her, and I had thought nothing of it.
 
 She was waiting at the shed door when I got there, with her ledger under her arm and her wrist turned up so that I couldn't miss the ink. Twenty-one, it said, and under it, thirty-one. The days to the contest and the days to the weigh-again, as they had been every morning since the coat came through the gate.
 
@@ -94,7 +94,7 @@ I saw her from the shed and I ran, which I hadn't done in the yard since the fir
 
 "Good. Cake is a start." She held me out at the length of her arms and went over me with her eyes, my coat and my cuffs and the belt, and she saw that there was still a sixth pocket with nothing in it, and her face did a small thing and stopped. "Hold your hand out."
 
-Everyone was giving me things that morning, and I was beginning to feel like a very fortunate beggar.
+Everyone was giving me things that day, and I was beginning to feel like a very fortunate beggar.
 
 It was a river stone, the length of my thumb and flat as a coin, smooth and pale and without a mark on it. It had been warmed in her hand. I turned it over and it was the same on the other side.
 
