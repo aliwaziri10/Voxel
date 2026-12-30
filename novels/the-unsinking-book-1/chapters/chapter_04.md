@@ -48,7 +48,7 @@ My legs went out behind me and streamed in the wind like washing on a line. In t
 
 I'd like to say I made a brave remark to the storm. What I said, twice, to an iron post, was "Please."
 
-Get under it, I told myself, as I had told Fitch that very morning. Let it come to you. But my legs weren't available. The iron was freezing and wet and smelled of rust, and the ring dug into my chin. The wind got a hand under each of my boots and pulled. My arm had held a sack of sand in the Proving Court until it quit, and it had very little left. I gave it all of that. I held on. I don't know how long.
+Get under it, I told myself, as I had told Fitch that very morning. Let it get under you. But my legs weren't available. The iron was freezing and wet and smelled of rust, and the ring dug into my chin. The wind got a hand under each of my boots and pulled. My arm had held a sack of sand in the Proving Court until it quit, and it had very little left. I gave it all of that. I held on. I don't know how long.
 
 Then the weight came back.
 
