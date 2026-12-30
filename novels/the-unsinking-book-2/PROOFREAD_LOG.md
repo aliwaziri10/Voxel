@@ -75,3 +75,8 @@ ch.27 DEEP READ 2026-12-30. FIXED: "told nobody what day it was" clashed with te
 ch.28 DEEP READ 2026-12-30. No change.
 ch.29 DEEP READ 2026-12-30. FIXED: Wyn stood on the oat scale (a hook and tin pan; see ch.9 fix), now weighed in a sling.
 ch.30 DEEP READ 2026-12-30. FIXED: Emrys "known since the first week" clashed with ch.26; "I don't do it again".
+ch.31 DEEP READ 2026-12-30. No change.
+ch.32 DEEP READ 2026-12-30. No change.
+ch.33 DEEP READ 2026-12-30. No change.
+ch.34 DEEP READ 2026-12-30. No change.
+ch.35 DEEP READ 2026-12-30. No change.
