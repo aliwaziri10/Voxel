@@ -39,3 +39,7 @@
 
 ## Drafts (2026-12-29)
 - ch.36, 37, 38 drafted in drafts/ (see PROOFREAD_LOG.md for assumptions). NEXT in chapters/ is still ch.32.
+
+## After ch.39 (2026-12-30, Ali). NEXT is ch.40.
+- Sky is out; birds have crossed; every Band is slack; all Gifts over; Sorrel hears nothing, first rain on her nose.
+- Emrys: no Lift. Fitch: right arm strapped, holds Band and clay egg. Linnea, Hesper, Harrowgate still below; Maud holds the cuff; Cindra at the hall passage.

@@ -16,3 +16,10 @@
 ## Writer names
 - ch.32, 33, 34, 35: written by Adrian (Claude, chat with Zia), 2026-12-30.
 - ch.30: recorded as Adrian on Zia's word (pushed 2026-12-28 under a claim by Claude in chat with Zia).
+
+## 2026-12-30 IST, ch.32 to 39 (Ali: Claude, chat with Zia)
+- ch.32 to 35: READ in full and SCANNED. Written by Adrian. FIXED: ch.34 "that God gave him" to "that he was born with". No continuity clash found between the four.
+- ch.36 to 39: written by Ali, moved to chapters/ and matched to ch.34 and 35. SCANNED, word floor 2,300 met. FACTS against beats ch.36 to 39 and ch.32 to 35, by the writer, not an independent read. Drafts in drafts/ are superseded.
+- ch.36 to 39 end with a hidden comment "Written by Ali". Strip HTML comments when building the manuscript.
+- OPEN: Emrys wears a river-stone belt in Book 8 (ch.5, removed ch.35), but B7 ch.1 says it is gone and ARC_TWO_SPINE says never replace it.
+- NEXT: ch.40. Still owed: chair, leeks, Hesper's road, founders' pay, Linnea's last line, the mother's knock on the table and wipe.

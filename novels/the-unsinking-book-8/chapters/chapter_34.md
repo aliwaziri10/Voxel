@@ -60,7 +60,7 @@ What came down at last was short. "*She says all right. She says she never could
 
 That was untrue. She had stopped me a thousand times. I put my nose against the stone and left it there.
 
-The next thing was to get everybody off. It could not be far off, for there was nowhere far. The Floor had a shelf of old broken flags to the north, a long stride from the rim, and a stump of pillar behind it to make a line fast to. Fitch took them one by one. He could not lift, having nothing left to lift with down there but the arm that God gave him, and so he dragged. He dragged the carter by the collar. He dragged Linnea by her belt, while she told him that she was not luggage. The Counting Man walked. Sorrel would not go without me and I could not go without being taken, so we went as one parcel, and Hesper came last, paying out line.
+The next thing was to get everybody off. It could not be far off, for there was nowhere far. The Floor had a shelf of old broken flags to the north, a long stride from the rim, and a stump of pillar behind it to make a line fast to. Fitch took them one by one. He could not lift, having nothing left to lift with down there but the arm that he was born with, and so he dragged. He dragged the carter by the collar. He dragged Linnea by her belt, while she told him that she was not luggage. The Counting Man walked. Sorrel would not go without me and I could not go without being taken, so we went as one parcel, and Hesper came last, paying out line.
 
 Linnea had Hesper put the book down open and weight its two corners with stones.
 
