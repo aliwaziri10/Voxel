@@ -14,7 +14,7 @@ The weigh-house was a long low shed of black stone with a pair of wide doors at 
 
 "It's open onto a drop."
 
-"I'm aware of the drop. I've lived beside it for fifteen years." She set the ledger on a barrel and uncapped her ink. "Boots off. Belt on. Stand in the middle and don't lean on anything."
+"I'm aware of the drop. I've lived beside it for fifteen years." She set the ledger on a barrel and uncapped her ink. "Pockets empty. Belt on. Stand in the middle and don't lean on anything."
 
 Fitch sat on an upturned crate by the wall with a second ledger on his knees. He had been given the job of holding it, which was Linnea's way of keeping his hands busy. He had also been sworn to silence on the subject of everything he was about to see, and he had practiced a secret face for the occasion, which involved shutting one eye and pressing his lips together until they went white. It looked like a man trying to hold in a sneeze.
 
@@ -126,7 +126,7 @@ Nobody moved for a while. The warm wind went on blowing through the shed. In the
 
 "It was a sneeze," said Linnea, "and it's going in the book, and you're never to be allowed a handkerchief again."
 
-Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I hadn't seen on him in fifteen years. He wasn't laughing. His face was trying hard to do four things at once.
+Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I hadn't known he owned. He wasn't laughing. His face was trying hard to do four things at once.
 
 "You went light," he said.
 
@@ -166,7 +166,7 @@ The light had nearly gone. The Well lay under the dusk like a great bowl of dark
 
 I took it for a post. Then it moved.
 
-It was a bundle, long as a barrel, wrapped in dark canvas and lashed with rope, and it was coming up over the rail on the end of a line, hand over hand, from somewhere below the edge. A man's shape bent over it. A second man stooped on the paving, hauling. Neither of them carried a lamp. They worked in the dark, with no sound, and they weren't hauling the load up. They were swinging it out, past the rail, over the open drop, and as I watched, the rope paid out through the first man's hands, and the bundle slid away from the lip and out into the dusk, down into the blue, and was gone.
+It was a bundle, long as a barrel, wrapped in dark canvas and lashed with rope, and two men were working it up onto the rail on the end of a line. A man's shape bent over it. A second man stooped on the paving, hauling. Neither of them carried a lamp. They worked in the dark, with no sound, and they weren't bringing the load in. They were swinging it out, past the rail, over the open drop, and as I watched, the rope paid out through the first man's hands, and the bundle slid away from the lip and out into the dusk, down into the blue, and was gone.
 
 "Linnea," I said. "Fitch."
 
