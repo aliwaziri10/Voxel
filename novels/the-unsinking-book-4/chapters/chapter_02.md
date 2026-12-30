@@ -116,6 +116,6 @@ He had been standing there for a good while, I think. He had a gray book in one 
 
 "Was it." Ferrow's eyes slid to the Slate, and across the dust on my hand, and down, very slowly, to my boots. I looked down too. They were a finger's breadth clear of the step, in plain view of everyone, and Linnea's pole was still hooked through my belt, holding me down like a kite on a string.
 
-He looked at them for the length of one breath. His smile didn't change. He said nothing about it, and that was the most frightening thing he could have done.
+He looked at them for the length of one breath. His smile didn't change. He said nothing about it.
 
 "Mind the step, Master Thale," said Ferrow. "It's lower than it looks." He closed the gray book on one gloved finger. "The Speaker has a message for you. She has asked that you not leave the House. By name, you understand." The smile grew a little. "I thought you should hear it from someone who isn't counting. You are, as far as I can tell, the only person in Highmarch she has found it necessary to name."

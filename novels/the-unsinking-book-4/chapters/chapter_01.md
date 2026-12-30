@@ -86,7 +86,7 @@ He snatched the cord away. It came out from under my wrist with a small sticky s
 
 "You mean you don't know."
 
-"I mean that I shouldn't like to say," said the clerk, and that was worse.
+"I mean that I shouldn't like to say," said the clerk.
 
 I turned my wrist over. The ink was already drying, a thin brown stain in the creases of the skin, and the cold in my hands had drained away to nothing at all, as if it had been frightened off. I wanted to be sick. I wanted to put my wrist under a pump. I wanted, more than I could have said, for somebody in that room to tell me it was a trick of the light, and nobody did. Even Fitch had gone quiet, and when Fitch is quiet the whole world should take notice.
 
