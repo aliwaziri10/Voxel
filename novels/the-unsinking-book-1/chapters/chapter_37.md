@@ -106,7 +106,7 @@ Anselm stayed through the night, as he had stayed through the first. He sat agai
 
 I said it until the word was solid enough to lean on. After a while I slept.
 
-The weight came back in the grey before the second dawn.
+The weight came back in the gray before the second dawn.
 
 It began in my toes, as it always does, a feeling like a shoe being drawn slowly over a cold foot. I woke and didn't know what it was. Then it reached my ankles, and my knees, and I felt the belt begin to be a belt and not a rope about nothing, and I understood that the wind had drawn back for the last time. It didn't come again. The yard stopped turning.
 
@@ -132,9 +132,9 @@ He sat down in the dust with me in his lap. Neither of us said anything. His arm
 
 "In a column of its own."
 
-I could see the yard properly now, in the grey light, with the lamps all out and the hundred faces gone. Cindra had put down the stocking at last. She didn't say a word about the weather or my boots. She knelt in the dust and took my face in both her blue hands, and held it. I let her.
+I could see the yard properly now, in the gray light, with the lamps all out and the hundred faces gone. Cindra had put down the stocking at last. She didn't say a word about the weather or my boots. She knelt in the dust and took my face in both her blue hands, and held it. I let her.
 
-It was then that a clerk in the Speaker's grey came in at the gate.
+It was then that a clerk in the Speaker's gray came in at the gate.
 
 He walked across the yard in the first light with a sealed paper held out in front of him, and he stopped at a careful distance from the sack of boy on the ground, and cleared his throat. He was a clerk who had read aloud at a great many gates.
 

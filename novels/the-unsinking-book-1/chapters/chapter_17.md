@@ -8,7 +8,7 @@ I stood in front of it with a sore hip and a sentence in my mouth that I had pra
 
 "It's a large office," said the clerk.
 
-Fitch had come up with me. A friend is a person who stands near a shut door, and Fitch took the duty seriously. He sat on the top stair with his scrubbing bucket between his boots, grey to the elbows from the stores' vault, and hummed at me in an encouraging key.
+Fitch had come up with me. A friend is a person who stands near a shut door, and Fitch took the duty seriously. He sat on the top stair with his scrubbing bucket between his boots, gray to the elbows from the stores' vault, and hummed at me in an encouraging key.
 
 "You're making the stair sad," I said.
 
@@ -26,7 +26,7 @@ Lowell touched it. "So it is. Thank you, Mr. Pennywhistle. That's the most usefu
 
 The room was as I remembered it, with the desk the size of a cart and the window that looked straight into the wheel, so that the floor shook gently under my boots. Lowell sat. He didn't ask me to. I stood, and then my hip made the decision for me, and I sat in the chair across from him and gave him the whole of the cuff.
 
-I laid it out in order, the way Linnea would have written it, and I put my own faults in where they came, so that he wouldn't have to dig for them. There was the wheel pin, and the unlit stretch past the third lamp after dark. Two men with cloth over their faces lowered a long crate over the rail, and a corner broke off it, with a cage hitch on the rope and grey grit in the wood. I had kept a curl of that board. I had lied to my aunt about the corner, and she had made me swear an oath on top of the lie. In a Loam town alley the twin of that crate lay on a rack, and a rope merchant had asked who sent me. Then came the market, and the porter, and the cuff splitting on the rail with raw Band rock showing grey inside it.
+I laid it out in order, the way Linnea would have written it, and I put my own faults in where they came, so that he wouldn't have to dig for them. There was the wheel pin, and the unlit stretch past the third lamp after dark. Two men with cloth over their faces lowered a long crate over the rail, and a corner broke off it, with a cage hitch on the rope and gray grit in the wood. I had kept a curl of that board. I had lied to my aunt about the corner, and she had made me swear an oath on top of the lie. In a Loam town alley the twin of that crate lay on a rack, and a rope merchant had asked who sent me. Then came the market, and the porter, and the cuff splitting on the rail with raw Band rock showing gray inside it.
 
 I didn't say how I had reached the porter ahead of the watch. I said I had run round the end of the row, which was Linnea's sentence, and I said it in her voice so that it would sound true. And I didn't say one word about the stores. I decided the stores belonged to Linnea and to Fitch's bucket, and that they were no part of the cuff. It was a good argument. It had a hole in it the exact shape of the half Anselm had warned me about.
 
@@ -60,7 +60,7 @@ Lowell listened with his hands flat on the Book. He didn't interrupt. When I sto
 
 "It's as thin as the edge of that cuff," said Lowell. "It'll bear a great deal, so long as nobody leans."
 
-Nobody had to lean. A single knock came at the door, and it opened before anyone had said to come in, and Ferrow was in the room, neat from his collar to his heels, with the small grey book in one hand and a flat packet of papers in the other. The Flint on his wrist was as pale and glassy as a chip of window.
+Nobody had to lean. A single knock came at the door, and it opened before anyone had said to come in, and Ferrow was in the room, neat from his collar to his heels, with the small gray book in one hand and a flat packet of papers in the other. The Flint on his wrist was as pale and glassy as a chip of window.
 
 "Headmaster." He didn't look at me, which was how I knew he had been told I was there. "The lamp watch's report was on its way to the Speaker's office, and I met it on your stair. It seemed a pity to let it travel unread."
 
@@ -80,7 +80,7 @@ Lowell said, "Master Ferrow," in a voice that meant a great deal. Ferrow waited 
 
 I took it out of my coat. It was a thumbnail of pale board with a burned edge and the grit still stuck in it, the only thing I owned that said the wheel had been on that crate. I didn't want to give it to him. I gave it to him, because Lowell was watching, and because there's no sentence that says no to Ferrow in front of the headmaster without costing the headmaster.
 
-He looked at it for as long as it takes to read a short line. Then he slid it inside the grey cover and shut it.
+He looked at it for as long as it takes to read a short line. Then he slid it inside the gray cover and shut it.
 
 "The House thanks you. Your aunt's tag was renewed this spring, I believe." He said it the way a man mentions rain. "A hauler's file is a delicate thing, Master Thale. It would be a shame to see it carry a note about a nephew on the lip road after dark. I shall do what I can to see that it doesn't." He turned toward the door. "And I assume the sitting won't be needed now, with the audit under inquiry."
 
@@ -100,7 +100,7 @@ For a while neither of us moved. Then Lowell took up the pen and wrote one line 
 
 "You did. You had no choice, and I should have found you one, and I didn't." He rubbed his eyes with an inky hand and left a streak across his brow, which he didn't know about. "Go and tell Brannoch the day. He won't thank you. He will say 'Again.'"
 
-Fitch was where I had left him, with a smudge of grey on his nose and the bucket between his boots. He stood up so fast that the bucket rang.
+Fitch was where I had left him, with a smudge of gray on his nose and the bucket between his boots. He stood up so fast that the bucket rang.
 
 "Was I a comfort?"
 
@@ -126,7 +126,7 @@ The yard was full when we came down. People stood in a knot at the notice board,
 
 The notice was short. SPECIAL SITTING OF THE RITE OF DESCENT, THE FORTY-THIRD DAY OF SPRING. ONE CANDIDATE: THALE, EMRYS, AUDITOR. WITNESS OF CLAY. BY ORDER OF THE HEADMASTER.
 
-At the edge of the crowd I saw Lucan with his two grey coats. He read it twice and walked away without a word.
+At the edge of the crowd I saw Lucan with his two gray coats. He read it twice and walked away without a word.
 
 Linnea found me at the board. She read it over my shoulder, and I felt her go through it once for the date and once for the spelling.
 

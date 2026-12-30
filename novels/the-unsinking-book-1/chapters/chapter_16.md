@@ -2,7 +2,7 @@
 
 For three days nothing happened, and I had never been so frightened of nothing.
 
-The storekeeper had read my name in Linnea's handwriting and said "Interesting sums," and then he had gone quiet. No note came. No clerk took me by the collar in the yard. The stores sent one thing only, a bill for the flour, the sacks and the ceiling, with a line at the foot saying that a boy who could burst a sack could also be put to scrubbing the vault. So Fitch went down the nine steps every morning with a bucket and a pole, whistling, and came up at noon grey to the elbows and entirely happy. Nobody had ever trusted him with a ceiling before.
+The storekeeper had read my name in Linnea's handwriting and said "Interesting sums," and then he had gone quiet. No note came. No clerk took me by the collar in the yard. The stores sent one thing only, a bill for the flour, the sacks and the ceiling, with a line at the foot saying that a boy who could burst a sack could also be put to scrubbing the vault. So Fitch went down the nine steps every morning with a bucket and a pole, whistling, and came up at noon gray to the elbows and entirely happy. Nobody had ever trusted him with a ceiling before.
 
 Linnea kept her notebook buttoned inside her coat and touched the place whenever a door opened. She no longer wrote in it where anyone could see.
 
@@ -42,7 +42,7 @@ I knew that stride. I had been rehearsing it in my head since the vault.
 
 "Look at the edge."
 
-A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine grey dust had come off onto the linen of his sleeve. I didn't need to rub it between my fingers.
+A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine gray dust had come off onto the linen of his sleeve. I didn't need to rub it between my fingers.
 
 "Filed to fit," said Linnea. She turned the jar in her hand without looking at it. "Eleven crates don't vanish."
 
@@ -62,7 +62,7 @@ I watched the top of the frame slide along above the stalls at a steady pace. It
 
 I don't remember deciding to go. I remember the iron post leaving my hand.
 
-Up the row the cloth sellers were arguing over a price, and the Well chose that moment to breathe. The draft came over the lip in one push, and every hanging on the rail side filled, bellied and snapped. For a breath the market was see-through. Between two blue bolts there was a gap the width of my hand, and through it I saw the frame tipped back against the rail and the porter beneath it on both knees, his face turned up and grey as wet ash, his eyes screwed shut, his fingers locked on the stone. The stack leaned out over the drop.
+Up the row the cloth sellers were arguing over a price, and the Well chose that moment to breathe. The draft came over the lip in one push, and every hanging on the rail side filled, bellied and snapped. For a breath the market was see-through. Between two blue bolts there was a gap the width of my hand, and through it I saw the frame tipped back against the rail and the porter beneath it on both knees, his face turned up and gray as wet ash, his eyes screwed shut, his fingers locked on the stone. The stack leaned out over the drop.
 
 I ran.
 
@@ -88,7 +88,7 @@ The cloth seller's shears were made for linen. The strap was leather as thick as
 
 "I'd like a long sit-down," she said, "before I'm old."
 
-The porter lay with his chest going in short pulls. When the strap came off his arm it had dragged the cuff against the rail, and the cuff had split. It lay on the paving in two pieces, grey inside and shedding dust. The skin where it had sat was white and damp, a stripe a finger wide, and he looked at it as though the wrist belonged to a stranger.
+The porter lay with his chest going in short pulls. When the strap came off his arm it had dragged the cuff against the rail, and the cuff had split. It lay on the paving in two pieces, gray inside and shedding dust. The skin where it had sat was white and damp, a stripe a finger wide, and he looked at it as though the wrist belonged to a stranger.
 
 I thought of the slab in the straw, and how little it would have taken to try. Beside that white stripe I knew what trying cost.
 
@@ -106,7 +106,7 @@ The place filled up quickly after that. Cloth sellers pushed their heads out thr
 
 "My hip is going to write me a long letter tomorrow."
 
-Two men of the lamp watch came down the row in their grey coats, one tall and one in a hurry. The tall one looked at the frame, and the porter, and the pieces on the paving. He crouched and picked up the larger piece with two fingers and turned it over. The inside was bright, like a cut turnip.
+Two men of the lamp watch came down the row in their gray coats, one tall and one in a hurry. The tall one looked at the frame, and the porter, and the pieces on the paving. He crouched and picked up the larger piece with two fingers and turned it over. The inside was bright, like a cut turnip.
 
 "That's not a Band," he said.
 

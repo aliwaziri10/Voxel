@@ -162,7 +162,7 @@ The light was going by the time I crossed the yard again. The notice board had i
 
 "Thale."
 
-Lucan stood beside me with his two grey coats waiting at the gate. He didn't look at me. He looked at the notice, in the manner of a man reading a bill.
+Lucan stood beside me with his two gray coats waiting at the gate. He didn't look at me. He looked at the notice, in the manner of a man reading a bill.
 
 "You said you'd learn what I hide."
 
@@ -172,6 +172,6 @@ My mouth dried. "Where did you get that?"
 
 "Does it matter?" He asked it honestly, and waited as if the answer might interest him. "A boy with no Band keeps a list of crates. I wonder why." He squared his shoulders. "I'll not hurry you."
 
-He walked to the gate. The two grey coats fell in on either side, and none of the three looked back.
+He walked to the gate. The two gray coats fell in on either side, and none of the three looked back.
 
 I stayed at the board while the clerk finished his paste. I counted the morning backward: the first bucket on the step, the pause long enough for a boy to climb a ladder and be told to go again, the second bucket. Nobody takes that long to put down water.

@@ -56,11 +56,11 @@ I looked away over the drop so that he wouldn't see me see it. A hundred men tie
 
 "Then don't go up," said the storekeeper pleasantly. But he shortened it.
 
-Far above, at the top of the stair, there was the road. I couldn't see it from the middle of the shelf, because the rock bellied out over our heads. I could see it from one place only, hard against the rail at the open end, if I leaned back and looked up past the overhang. I leaned there as though I were feeling sick, which was no great feat of acting. There was the rail of the lip road, black on the grey sky. A woman in a dyer's apron was leaning on it, talking to another woman. A rope-seller had set down his coils beside them to rest. A little farther along an old man of the lamp watch was trimming a wick that didn't need it. There were more, in twos and threes, doing nothing whatever in a hardworking way.
+Far above, at the top of the stair, there was the road. I couldn't see it from the middle of the shelf, because the rock bellied out over our heads. I could see it from one place only, hard against the rail at the open end, if I leaned back and looked up past the overhang. I leaned there as though I were feeling sick, which was no great feat of acting. There was the rail of the lip road, black on the gray sky. A woman in a dyer's apron was leaning on it, talking to another woman. A rope-seller had set down his coils beside them to rest. A little farther along an old man of the lamp watch was trimming a wick that didn't need it. There were more, in twos and threes, doing nothing whatever in a hardworking way.
 
 Cindra wasn't looking down. I knew her by her blue arms.
 
-I looked along the rail for a tall thin man in grey, or for a neat one who cuts his food very small, and found neither. I had carried Lucan's warning back up the stairs of the infirmary with the water jug. Linnea heard it twice. Then she said that a boy who's tied by the waist to a rail, with a hundred neighbors looking at the knot, is a hard boy to call a smuggler, and that I was to make sure the knot was seen. She said it was a thin answer. We hadn't found a fatter one.
+I looked along the rail for a tall thin man in gray, or for a neat one who cuts his food very small, and found neither. I had carried Lucan's warning back up the stairs of the infirmary with the water jug. Linnea heard it twice. Then she said that a boy who's tied by the waist to a rail, with a hundred neighbors looking at the knot, is a hard boy to call a smuggler, and that I was to make sure the knot was seen. She said it was a thin answer. We hadn't found a fatter one.
 
 "What's it, Auditor?"
 

@@ -50,7 +50,7 @@ I was wrong. Lowell was at the Speaker's office. He was there still the next mor
 
 On the sixty-second day of spring the door at the end of the landing opened before I had finished climbing the stair.
 
-Lowell stood in it with the House Book under his arm and his pen behind his ear. He looked, if possible, thinner than he had in the court. There was ink on his cuff and a grey shadow under each eye, and he looked at me, and at Anselm, who had come up the stair behind me with the broom, and at Fitch, who stood up so fast the bun went over the banister, and he said, "I'm told you've been sitting on my stair for two mornings, Mr. Thale. Come in. All of you except the bun."
+Lowell stood in it with the House Book under his arm and his pen behind his ear. He looked, if possible, thinner than he had in the court. There was ink on his cuff and a gray shadow under each eye, and he looked at me, and at Anselm, who had come up the stair behind me with the broom, and at Fitch, who stood up so fast the bun went over the banister, and he said, "I'm told you've been sitting on my stair for two mornings, Mr. Thale. Come in. All of you except the bun."
 
 His room still shook faintly with the wheel. He didn't sit. He stood behind his desk the size of a cart, and Anselm took his place against the wall, and Fitch stood in the doorway with his bound hands clasped and his face composed in the secret expression he had practiced in the weigh-house, which made him look like a man being patient about a sneeze.
 
@@ -90,7 +90,7 @@ I didn't say anything. Neither did Anselm. Fitch, in the doorway, had stopped br
 
 "Then you have your ledge," said Lowell, "and I have no right to say a word of it."
 
-It wasn't what I had expected. I had thought he would call the watch, or the cage guild, or the hall, and there would be a great deal of noise and a hundred lamps, and that would be that. I hadn't thought he would sit there in his thin grey coat, with the wheel shaking his floor, and tell me that the whole matter had been put in my hands because the law had no better place to put it.
+It wasn't what I had expected. I had thought he would call the watch, or the cage guild, or the hall, and there would be a great deal of noise and a hundred lamps, and that would be that. I hadn't thought he would sit there in his thin gray coat, with the wheel shaking his floor, and tell me that the whole matter had been put in my hands because the law had no better place to put it.
 
 "I don't like it," said Lowell, as if I had spoken. "I want that known. I've served this House for thirty years, and I don't like to hear myself say that a boy of fifteen is the only door that's open." He looked at Anselm. "Brannoch."
 
@@ -102,7 +102,7 @@ It wasn't what I had expected. I had thought he would call the watch, or the cag
 
 Lowell nodded. He took the pen from behind his ear and wrote a line in the House Book, very slowly, and I saw the words as they went down: A roof fell on a student of this House. He didn't say what else was written. Then he shut the Book, and put his hand flat on the cover, as one does on a dog one wishes to stay.
 
-"As for Ferrow," he said, "the examination of the tally has been closed for two days. He found the book in order. He has already asked at the infirmary how a girl of fifteen came to Crush on a stair. The tall physician told him she didn't believe in the jars, and he thanked her, and wrote it in the small grey book." He lifted his eyes. "I tell you so that you know what sort of morning it is. Say nothing of the tunnel at the infirmary. Say nothing to Miss Drummond's mother. Say very little to Cindra."
+"As for Ferrow," he said, "the examination of the tally has been closed for two days. He found the book in order. He has already asked at the infirmary how a girl of fifteen came to Crush on a stair. The tall physician told him she didn't believe in the jars, and he thanked her, and wrote it in the small gray book." He lifted his eyes. "I tell you so that you know what sort of morning it is. Say nothing of the tunnel at the infirmary. Say nothing to Miss Drummond's mother. Say very little to Cindra."
 
 "I told Cindra about the lip road on the forty-second day."
 

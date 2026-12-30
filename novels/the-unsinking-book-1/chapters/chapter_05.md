@@ -18,7 +18,7 @@ She was waiting inside the Winding House gate with her ledger under one arm and 
 
 "You're also white as a candle, you've lost your cap, no, you've found it, it has a bigger hole, and you jumped when the wheel turned." She put the bun in her pocket. It was the first time in her life she had put food away uneaten. "Em."
 
-The wheel turned again behind the tall windows and I felt it in my teeth. I did jump. I looked across the yard for somewhere to stand that wasn't in front of her, and found a stone trough with a pump handle beside it, and I walked to it as if I were thirsty. She walked beside me. The yard was filling. Candidates in clean shirts crossed it in twos and threes, carefully not looking at me, and the Delvers who trained here went by with their Bands flashing at the wrist, brown and grey and the dull blue-black of Slate. Nobody looked at me for long. A boy who has been told he is finished is as easy to see through as a window.
+The wheel turned again behind the tall windows and I felt it in my teeth. I did jump. I looked across the yard for somewhere to stand that wasn't in front of her, and found a stone trough with a pump handle beside it, and I walked to it as if I were thirsty. She walked beside me. The yard was filling. Candidates in clean shirts crossed it in twos and threes, carefully not looking at me, and the Delvers who trained here went by with their Bands flashing at the wrist, brown and gray and the dull blue-black of Slate. Nobody looked at me for long. A boy who has been told he is finished is as easy to see through as a window.
 
 I told her at the trough, low, with the pump handle between us.
 

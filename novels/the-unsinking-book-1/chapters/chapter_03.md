@@ -42,7 +42,7 @@ Then he turned and went back to the Stone, because there were ten more names on 
 
 There's a cage that runs up from Terrace One for those who have finished. It's the plain one, with benches. I rode it alone. Behind me the bell rang for the next candidate, a girl whose name I didn't catch, and I didn't turn around to see.
 
-The cage climbed. The wall slid down past the open side in browns and greys. The air thinned out until my shoulders came up again, an inch, and I realized I had been carrying them low the whole time. I breathed in. It tasted like rain that hadn't arrived.
+The cage climbed. The wall slid down past the open side in browns and grays. The air thinned out until my shoulders came up again, an inch, and I realized I had been carrying them low the whole time. I breathed in. It tasted like rain that hadn't arrived.
 
 Somewhere around the halfway point I started thinking about my mother.
 
@@ -124,7 +124,7 @@ He stared at me with his big wet honest face, and I understood that this was goi
 
 "Fitch," said Linnea. She said it quietly, and he went silent. Then she turned to me and looked at the sky.
 
-I looked too. I hadn't noticed it, in the cage and the yard and the cart. The slate-grey of the cloud over the Well had gone darker along its far edge, and the flags on the Winding House wheel had begun to snap on their poles. Over the roofs, up on the high ridge where the land climbs out of Highmarch toward the broken pillars of the Crown, a long dark lid of cloud was coming down.
+I looked too. I hadn't noticed it, in the cage and the yard and the cart. The slate-gray of the cloud over the Well had gone darker along its far edge, and the flags on the Winding House wheel had begun to snap on their poles. Over the roofs, up on the high ridge where the land climbs out of Highmarch toward the broken pillars of the Crown, a long dark lid of cloud was coming down.
 
 "The wind is rising," said Linnea. "They'll close the Crown path by dark. They always do, in this. Em."
 

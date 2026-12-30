@@ -24,7 +24,7 @@ I had done it twice before. It hadn't improved.
 
 Terrace One is a ledge cut into the wall of the Well, as long as a town and about as wide as a street, and the people who live on it have made the most of every hand's breadth. Houses lean against the rock. Bean vines hang down over the edge in long green curtains. Ropes run from roof to roof with washing on them, and the washing was flapping in the warm air that comes up out of the dark, so that the whole place looked as if it were waving at us. At the far end of the ledge was a square of pale paving with a low gallery of steps around it. The Proving Court. In the middle of the court sat the Stone.
 
-It isn't a large stone. I had always thought it would be. It was grey, about the height of a kitchen table, and a single crack ran across the top of it like a river on a map. Nothing about it looked as if it could hurt anyone.
+It isn't a large stone. I had always thought it would be. It was gray, about the height of a kitchen table, and a single crack ran across the top of it like a river on a map. Nothing about it looked as if it could hurt anyone.
 
 "That's it?" said Fitch.
 
@@ -42,7 +42,7 @@ Idris Lowell stood by the Stone with the list in one hand and a glass of sand in
 
 "The Rite of Descent," he said, "is the first Rite, and the only one anyone may try without a Gift. Each candidate will lay one hand flat on the Stone. When the Pressure comes, the candidate will hold the proving sack out at arm's length with the other hand. The glass runs for a slow song. A candidate who drops the sack, lifts the hand from the Stone, or sits down has failed. A candidate who holds until the last grain falls has passed, if the Witness agrees."
 
-He nodded at the Witness. She was a lean woman in a grey Clay Band the color of dried mud, who had come up a Terrace from Terrace Two for this and looked as if she resented every rung. A Rite needs one. The Witness must wear the Band of the next Terrace down, so that someone in the court knows what the Stone is supposed to feel like. She had a book on her knee and a pen with a very sharp nib.
+He nodded at the Witness. She was a lean woman in a gray Clay Band the color of dried mud, who had come up a Terrace from Terrace Two for this and looked as if she resented every rung. A Rite needs one. The Witness must wear the Band of the next Terrace down, so that someone in the court knows what the Stone is supposed to feel like. She had a book on her knee and a pen with a very sharp nib.
 
 Behind her, carrying her folding stool, came Lucan Valcourt.
 
@@ -150,7 +150,7 @@ Lowell had turned a page. The gallery had begun to settle, and the sand in the g
 
 Two words. They went around the gallery the way a cold draft goes around a room. I felt every head turn.
 
-I walked out onto the paving. It was about twelve steps. I had counted them twice before, and they had been twelve both times. At the Stone I did what you do. I laid my left hand flat on the crack, where Fitch's hand had been, and the rock was cold, and it was grey, and it was exactly as it had been the other two times.
+I walked out onto the paving. It was about twelve steps. I had counted them twice before, and they had been twelve both times. At the Stone I did what you do. I laid my left hand flat on the crack, where Fitch's hand had been, and the rock was cold, and it was gray, and it was exactly as it had been the other two times.
 
 Lowell set the sack in my right hand and turned the glass.
 

@@ -2,13 +2,13 @@
 
 The sack was already out at the end of my arm, and the sand had been running for as long as it takes to say a name.
 
-I stood at the Stone on the forty-third day of spring with my left hand flat on the crack and my right arm straight, and I did what Anselm had drilled into me beside the pump. I didn't think about the hat. The Stone was cold under my palm. It was the same grey rock as the first three times, with the same pale seam running across it, and the same nothing came up through it. Nothing pressed on me. A sack of sand hung from my hand, and it was heavy, and that was the whole of the Rite.
+I stood at the Stone on the forty-third day of spring with my left hand flat on the crack and my right arm straight, and I did what Anselm had drilled into me beside the pump. I didn't think about the hat. The Stone was cold under my palm. It was the same gray rock as the first three times, with the same pale seam running across it, and the same nothing came up through it. Nothing pressed on me. A sack of sand hung from my hand, and it was heavy, and that was the whole of the Rite.
 
 "Steady," said the Witness, to her book, at the first third of the glass. She says it to the page at every third, and it commits her to nothing.
 
-She was the lean woman in the grey Clay Band who had written the word failed beside my name six weeks before, and she looked at me now as she might look at a bridge that had stood longer than she had expected. Lowell stood by the Stone holding the glass. He didn't look at me. He looked at the sand, as if it might try a trick.
+She was the lean woman in the gray Clay Band who had written the word failed beside my name six weeks before, and she looked at me now as she might look at a bridge that had stood longer than she had expected. Lowell stood by the Stone holding the glass. He didn't look at me. He looked at the sand, as if it might try a trick.
 
-The court was fuller than I had ever seen it. Word had run down the cage shaft before dawn that the boy with three failures would be sitting a fourth time under a rule nobody had read, and Highmarch never misses a chance to watch a man attempt the foolish. The gallery rows were packed with families and haulers and lamp watchmen. Cindra stood at the back among the carters, with her arms folded and her face as still as a shut door. Anselm leaned against the post by the gate with his broom, which he had no business bringing. Ferrow sat in the first row in his grey coat, with the small grey book open on his knee and a pen over it. He smiled when I looked. It was the smile of a man who has come to see a play and has been told the ending is good.
+The court was fuller than I had ever seen it. Word had run down the cage shaft before dawn that the boy with three failures would be sitting a fourth time under a rule nobody had read, and Highmarch never misses a chance to watch a man attempt the foolish. The gallery rows were packed with families and haulers and lamp watchmen. Cindra stood at the back among the carters, with her arms folded and her face as still as a shut door. Anselm leaned against the post by the gate with his broom, which he had no business bringing. Ferrow sat in the first row in his gray coat, with the small gray book open on his knee and a pen over it. He smiled when I looked. It was the smile of a man who has come to see a play and has been told the ending is good.
 
 At the rail where the sightline ran straight to the Stone stood Fitch, and Linnea beside him, with the chained book hugged to her chest. Fitch had his mouth open already. He was a friend ready to make a very large noise.
 
@@ -86,9 +86,9 @@ Then I looked up.
 
 The gallery was hanging over the wall above me, row on row of white faces. Nobody screamed. A thing that large and that silent has a sound of its own, and I heard it, a thousand people holding one breath. Lowell stood at the wall with the glass tipped over and the sand pouring from it onto his boots. The Witness had her pen in the air. Cindra's face had gone the color of paper, and she was running. Fitch had both hands over his mouth. I saw Linnea standing very straight, with the chained book open against her chest, and she wasn't looking at the child at all. She was looking at my fingers.
 
-In the first row sat Ferrow, who hadn't risen. He had lowered the pen. The grey book lay open on his knee, and above it his eyes were fixed on a small girl hanging in the air at the end of my arm. For the first time since I had known him, he looked like a man who has been handed a coin and can't tell what it is made of.
+In the first row sat Ferrow, who hadn't risen. He had lowered the pen. The gray book lay open on his knee, and above it his eyes were fixed on a small girl hanging in the air at the end of my arm. For the first time since I had known him, he looked like a man who has been handed a coin and can't tell what it is made of.
 
-And at the end of the wall Lucan stood alone, with his two grey coats pressed behind him, and he wasn't looking at me or at the child. He was looking at the sky.
+And at the end of the wall Lucan stood alone, with his two gray coats pressed behind him, and he wasn't looking at me or at the child. He was looking at the sky.
 
 The wind came up the wall again. The vine swayed. The girl turned slowly in the air, light as a seed, with her hand in mine.
 

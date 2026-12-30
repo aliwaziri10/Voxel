@@ -16,7 +16,7 @@ The elders sat on a bench set out before the first row: the Slate elder, upright
 
 "And so that nobody can say a Gift was used," said the Shale woman, "the Witness of Clay will kneel by the pack with her palm on the paving. Clay feels another Gift through the ground, the way a palm feels a fire through a wall. If one answers, she will say."
 
-The lean Witness knelt in her grey Band with her hand flat on the stone, like a woman who had been asked to listen for mice.
+The lean Witness knelt in her gray Band with her hand flat on the stone, like a woman who had been asked to listen for mice.
 
 "The boy may be tied," added the Slate elder. "Highmarch has seen what he is like untied."
 
@@ -30,7 +30,7 @@ Fitch came across the paving with the rope over his shoulder. The bandages were 
 
 "It's a very good rope."
 
-There was no wind. That was the first thing I noticed when he stepped back. The vines hung down the wall as straight as plumb lines, and the pennant over the gate drooped on its pole like a wet sock. In all my life I hadn't seen the Well so still. At the end of the rail Lucan stood with his two grey coats behind him, looking at the sky again, which was the white of a bedsheet and had nothing in it to look at.
+There was no wind. That was the first thing I noticed when he stepped back. The vines hung down the wall as straight as plumb lines, and the pennant over the gate drooped on its pole like a wet sock. In all my life I hadn't seen the Well so still. At the end of the rail Lucan stood with his two gray coats behind him, looking at the sky again, which was the white of a bedsheet and had nothing in it to look at.
 
 Linnea wrote one word in the chained book, underlined it, and held the page up for me to read across the court. CALM. Then she wrote a second word, and held that up too, with both eyebrows. BAD?
 
@@ -100,7 +100,7 @@ I said yes before Lowell could open his mouth. I'd like to say I weighed it. I h
 
 I noticed one more thing, and I didn't know what to do with it. Ferrow's pen had started to move before the old man finished speaking. He didn't look up. He didn't look surprised. He wrote as if he were filling in a line he had ruled himself.
 
-The weigh-house stood against the back wall of the court, a low building of cut grey rock with walls as thick as my forearm is long, one door, and a slit window high up that let in a stripe of white light and the smell of cold iron. In the middle sat the great scale, a balance with a dial as wide as a cartwheel, a pointer like a spear and a pan the size of a bath. Fifty people could get in if they liked each other. Rather more than fifty got in. The rest stood on the steps and peered through the door.
+The weigh-house stood against the back wall of the court, a low building of cut gray rock with walls as thick as my forearm is long, one door, and a slit window high up that let in a stripe of white light and the smell of cold iron. In the middle sat the great scale, a balance with a dial as wide as a cartwheel, a pointer like a spear and a pan the size of a bath. Fifty people could get in if they liked each other. Rather more than fifty got in. The rest stood on the steps and peered through the door.
 
 Fitch couldn't come inside. The rope went through the door, and he held it from the step, so that I went in tethered to a boy I couldn't see.
 
@@ -158,7 +158,7 @@ Anselm stopped on the step below. He stood with the broom against his shoulder a
 
 "Em," said Linnea.
 
-She had come out behind us with the chained book shut on her thumb. She wasn't looking at me. She was looking at the weigh-house door, where Ferrow stood in the shadow buttoning his grey coat, and her face was the face she wears when two columns won't add.
+She had come out behind us with the chained book shut on her thumb. She wasn't looking at me. She was looking at the weigh-house door, where Ferrow stood in the shadow buttoning his gray coat, and her face was the face she wears when two columns won't add.
 
 "He's happy," she said.
 

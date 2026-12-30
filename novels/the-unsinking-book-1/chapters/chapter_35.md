@@ -38,7 +38,7 @@ I didn't wait to see what he would do next. I pulled at my own tether until the 
 
 The knot came apart. I caught the cut rope in both hands before I could drift, wound it once round my wrist, thought of the man with the bad back, and unwound it again. Then I went over the lip head first, pulling.
 
-It wasn't like falling. It was like hauling a bucket, except that the bucket was the whole Rim and I was drawing it up toward me. Every handful of rope pulled me down against my own wish to rise. The wind had the tail of my coat. The wall went by an inch from my nose, grey, veined, wet in the cracks, with a swift's nest in one of them and the bird in it looking at me with great offense.
+It wasn't like falling. It was like hauling a bucket, except that the bucket was the whole Rim and I was drawing it up toward me. Every handful of rope pulled me down against my own wish to rise. The wind had the tail of my coat. The wall went by an inch from my nose, gray, veined, wet in the cracks, with a swift's nest in one of them and the bird in it looking at me with great offense.
 
 Halfway down the wind came out of the Well in one of its long warm pushes and swung me off the rock like washing on a line. I hung on. My legs went out sideways into nothing, and the rope hummed, and I saw the crate below me lift and rock on its knob as the line jerked it.
 
@@ -46,7 +46,7 @@ Not during the push. Linnea hadn't said so about this. She had said it about the
 
 That way I reached it.
 
-The crate sat tilted on a lump of stone that a cat would have found cramped. Its split corner was caught on a tooth of rock, and the sacking hung out of the hole, and grey raw stone showed behind. I put my face close. It smelled of straw and wet iron. This was it. This was the thing a headmaster could see.
+The crate sat tilted on a lump of stone that a cat would have found cramped. Its split corner was caught on a tooth of rock, and the sacking hung out of the hole, and gray raw stone showed behind. I put my face close. It smelled of straw and wet iron. This was it. This was the thing a headmaster could see.
 
 I couldn't carry it. I had tried to think of a way all down the rope and hadn't found one, and I didn't need one. It didn't have to be carried by me. It had to be tied so that it couldn't fall, and then there were a hundred haulers overhead whose whole trade was getting heavy things up a wall.
 
@@ -116,6 +116,6 @@ She made a noise that was meant to be a snort. It didn't come out as one, and sh
 
 I hung at the end of her apron, a foot above the road, with three stones gone and my boots swinging. The singing stopped. The crate came up over the rail, dripping straw, and the men set it down on the paving under a ring of lamps, split corner and all, and nobody touched the lid.
 
-The crowd made way before I saw who they were making way for. A neat man in grey came through them without hurrying. He walked to the crate and stood close beside it, took out a small grey book, and looked about him with polite interest until he found me.
+The crowd made way before I saw who they were making way for. A neat man in gray came through them without hurrying. He walked to the crate and stood close beside it, took out a small gray book, and looked about him with polite interest until he found me.
 
 "How very fortunate," said Ferrow, "that I happened to be here when the lamps came out. Nobody is to touch this. It's under my seal."

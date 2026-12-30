@@ -10,7 +10,7 @@ I had slept badly for five nights, and none of it was the field's fault. The rop
 
 "Thale."
 
-Lucan Valcourt had come across the yard with his two grey-coated friends and the Clay Witness, a short broad woman with a sandglass in her fist and a face that had watched boys of every sort do every foolish thing. Lucan wore his Band as though it had been polished for the occasion. He didn't wait to be greeted.
+Lucan Valcourt had come across the yard with his two gray-coated friends and the Clay Witness, a short broad woman with a sandglass in her fist and a face that had watched boys of every sort do every foolish thing. Lucan wore his Band as though it had been polished for the occasion. He didn't wait to be greeted.
 
 "The yard crosses this field today," he said. "The second years will do it by shaping, as the Witness taught them. I've been wondering how an auditor does it."
 
@@ -86,7 +86,7 @@ The last gap was the worst. The final ridge rose in front of the fence like a wa
 
 I did the only thing I had left, which was to look again. A hollow is a hole, and a hole has an edge. At the foot of the slope, where the ridge met the trench, ran a narrow lip of ordinary earth, about as wide as my hand, that the shapers hadn't bothered to polish because nobody could stand on it. I took it with my toes and the first joint of my fingers. I went up the side of that ridge like a lizard up a wall, with my face against the cold clay and my boots on nothing, and for four heartbeats I was sure I had made a terrible mistake.
 
-Then my hand closed on the iron foot of the fence, and the foot didn't move. It was the nearest fixed thing in the world, and I loved it. I hauled myself onto the crest, and rolled over the rail, and landed on my back on the yard side with my ribs heaving and every part of me coated in grey clay.
+Then my hand closed on the iron foot of the fence, and the foot didn't move. It was the nearest fixed thing in the world, and I loved it. I hauled myself onto the crest, and rolled over the rail, and landed on my back on the yard side with my ribs heaving and every part of me coated in gray clay.
 
 "Glass," said the Witness.
 
@@ -112,11 +112,11 @@ The skin parted like a curtain. He went in to the thigh, with a sound like a lar
 
 For about the length of a breath nobody laughed.
 
-Then Fitch did, and after him the cook, and after the cook the entire second year. It was a kind laugh, if it's possible for a laugh to be kind, and Lucan heard every note of it. His face didn't change. The two grey coats hauled him out by the arms, and he didn't look at them, or at the field, or at the yard, and his hands were shaking at his sides in a way that I didn't think he knew about.
+Then Fitch did, and after him the cook, and after the cook the entire second year. It was a kind laugh, if it's possible for a laugh to be kind, and Lucan heard every note of it. His face didn't change. The two gray coats hauled him out by the arms, and he didn't look at them, or at the field, or at the yard, and his hands were shaking at his sides in a way that I didn't think he knew about.
 
 I had won. It didn't feel the way I had expected winning to feel. I had expected the feeling at the end of a long drill. It felt more like standing too near a wall that has just fallen down.
 
-Anselm had come out of the shed during the noise. I hadn't seen him. He stood at the corner with his broom, grey in the grey light, and he had the whole field in his eye, the gloss, the knee-prints, the long scar of my belly across the slope. His face was as closed as a door.
+Anselm had come out of the shed during the noise. I hadn't seen him. He stood at the corner with his broom, gray in the gray light, and he had the whole field in his eye, the gloss, the knee-prints, the long scar of my belly across the slope. His face was as closed as a door.
 
 "Lip, not face," he said, when I came past him toward the pump.
 
@@ -130,7 +130,7 @@ Anselm had come out of the shed during the noise. I hadn't seen him. He stood at
 
 He went in, and shut the door.
 
-I washed at the pump. Linnea held my coat and the ledger and a towel, and wrote nothing down, and Fitch told every person in the yard what had happened as though they hadn't been there. The water ran grey and then brown. When I straightened up Lucan was standing a stride away with the field's mud drying on him to the belt, quite alone. The grey coats had gone to find him a clean pair of trousers. He didn't seem to have noticed that he had followed me to the pump.
+I washed at the pump. Linnea held my coat and the ledger and a towel, and wrote nothing down, and Fitch told every person in the yard what had happened as though they hadn't been there. The water ran gray and then brown. When I straightened up Lucan was standing a stride away with the field's mud drying on him to the belt, quite alone. The gray coats had gone to find him a clean pair of trousers. He didn't seem to have noticed that he had followed me to the pump.
 
 "A month of water," he said. "I'll do it. I keep my word."
 

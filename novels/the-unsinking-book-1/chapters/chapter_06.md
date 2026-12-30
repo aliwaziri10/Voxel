@@ -4,7 +4,7 @@ Lucan Valcourt handed me a sack of sand and told me it weighed nothing.
 
 "Training weight," he said. "Half a proving sack. A first-year could carry it asleep."
 
-He said it to the whole yard, in his pleasant voice. It was the fourth day of spring, and the Winding House yard was full of people who could do what I couldn't. Candidates in clean shirts. A dozen older students in grey tunics. Delvers of every Terrace stretching in the thin sun with their Bands showing at the wrist: brown for Loam, mud-grey for Clay, and the dull blue-black of Slate on a woman who was lacing her boot one-handed because the other hand was holding up a barrel.
+He said it to the whole yard, in his pleasant voice. It was the fourth day of spring, and the Winding House yard was full of people who could do what I couldn't. Candidates in clean shirts. A dozen older students in gray tunics. Delvers of every Terrace stretching in the thin sun with their Bands showing at the wrist: brown for Loam, mud-gray for Clay, and the dull blue-black of Slate on a woman who was lacing her boot one-handed because the other hand was holding up a barrel.
 
 Some of them were doing more than stretching. A Clay Delver by the water trough ran two fingers along a bent iron rail, and the metal straightened under her touch like a cat getting up from a nap. A man in Slate laid his palm flat on the cobbles, and a slab of paving the width of a door rose out of the ground, hung there upright and perfectly flat, and sank back into its own bed with a sound like a book closing. Nobody applauded. For them it was breakfast. I had been watching that sort of thing my whole life, and my mouth still wanted to open.
 
@@ -36,7 +36,7 @@ It landed in lane three. Fitch, who was bending to pat his stack into line, put 
 
 Then he did look up. "Oh," he said. "Sorry, Em. Reflex."
 
-The yard laughed. It wasn't a cruel sound, which made it much worse. It was the easy laugh of people watching a thing go wrong in a way they could never do themselves, and it started in the Delvers and ran across the candidates and out to the grey tunics.
+The yard laughed. It wasn't a cruel sound, which made it much worse. It was the easy laugh of people watching a thing go wrong in a way they could never do themselves, and it started in the Delvers and ran across the candidates and out to the gray tunics.
 
 Lucan didn't laugh. He waited until it had died, and then he spoke, quietly, in the voice you use for a line you've been saving.
 
@@ -50,7 +50,7 @@ I put it out.
 
 Then I saw Ferrow.
 
-He was standing in the gate, in the arch, where the stuck gate had been leaned against the wall the day before and put back that morning by someone with more patience than Fitch. He wasn't watching the drill. He was watching me. He had a small grey book open in one hand and a pen in the other, and he wrote a line in it, unhurried, and then looked up at the yard again with the mild brown look of a man waiting for a parcel.
+He was standing in the gate, in the arch, where the stuck gate had been leaned against the wall the day before and put back that morning by someone with more patience than Fitch. He wasn't watching the drill. He was watching me. He had a small gray book open in one hand and a pen in the other, and he wrote a line in it, unhurried, and then looked up at the yard again with the mild brown look of a man waiting for a parcel.
 
 The second book. I had forgotten, for a day, that there was one.
 
@@ -108,7 +108,7 @@ I laughed. It surprised me. It came out of my chest like a hiccup, and I put a s
 
 I went back to the stacks.
 
-Above me a window moved. I didn't look up. I knew whose it was, because the window at the top of the second stair looked straight down on the yard, and because I had felt the weight of a very still person standing behind the glass. Lowell. He had been there a while. He didn't open the window and he didn't call, and when I finally did look, there was nothing but a pane of grey sky and the long dark shape of the wheel.
+Above me a window moved. I didn't look up. I knew whose it was, because the window at the top of the second stair looked straight down on the yard, and because I had felt the weight of a very still person standing behind the glass. Lowell. He had been there a while. He didn't open the window and he didn't call, and when I finally did look, there was nothing but a pane of gray sky and the long dark shape of the wheel.
 
 I finished the last stack with the sun standing over the yard. I stood back. Three sacks high, nine stacks of them, on the chalk, the length of the wall.
 

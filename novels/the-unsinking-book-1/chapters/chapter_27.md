@@ -6,7 +6,7 @@ We were in the vault under the wheel house on the fifty-fifth day of spring, wit
 
 The tally book lay open on the counter. I read it upside down, because Linnea had taught me how. Eleven long crates since the start of winter, flawed rock, returned to depth, in the same tidy columns as before. But the last column, the one that had been empty on every line, was full. A second hand had signed all eleven, upright and black, in one quick stroke that might have been any name at all. Linnea had said the book would be the tidiest in Highmarch. She hadn't said how tidy.
 
-"You'll have wondered why I sent for you, Auditor," said the storekeeper. His voice was the one I remembered, a drawer sliding shut. He was spare and grey in his grey apron, and he laid his left hand flat on the counter with the burned thumb turned up, so that I couldn't help looking at the shiny pink knot where the nail should be. I couldn't tell whether he did it to be seen or from habit. "I've read your sums."
+"You'll have wondered why I sent for you, Auditor," said the storekeeper. His voice was the one I remembered, a drawer sliding shut. He was spare and gray in his gray apron, and he laid his left hand flat on the counter with the burned thumb turned up, so that I couldn't help looking at the shiny pink knot where the nail should be. I couldn't tell whether he did it to be seen or from habit. "I've read your sums."
 
 "They were Linnea's sums."
 

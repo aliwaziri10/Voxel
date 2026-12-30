@@ -2,7 +2,7 @@
 
 I woke up tied to a bed, and my first thought was that I had been very well looked after.
 
-There was a sack of river stones on each wrist and one on each ankle, tied off to the bedposts with hauler's rope, and a fifth lying across my chest like a cat that had decided to stay. I couldn't sit up. I could move my fingers, and I tested them one at a time, the way you test a stair in the dark. The ceiling was Cindra's loft ceiling, with the stain on it the shape of a pear. The window was grey with the start of a day.
+There was a sack of river stones on each wrist and one on each ankle, tied off to the bedposts with hauler's rope, and a fifth lying across my chest like a cat that had decided to stay. I couldn't sit up. I could move my fingers, and I tested them one at a time, the way you test a stair in the dark. The ceiling was Cindra's loft ceiling, with the stain on it the shape of a pear. The window was gray with the start of a day.
 
 My belt was still on. Somebody had loosened the buckle, which I took as a kindness, and left the stones where they sat.
 
@@ -166,7 +166,7 @@ I laughed, and it hurt, and Fitch laughed with his face still wet. Linnea didn't
 
 "There's a man at the gate."
 
-I got to the window in two steps. Below, at the foot of the yard in the new light, a clerk in the Speaker's grey stood with a sealed paper in one hand and the other on the latch, as if he had been told not to knock and didn't intend to wait. Behind him, up the lane, I could see four more, and behind them a cart with a small closed box on it, and on the box the broad white seal of the Speaker's hall.
+I got to the window in two steps. Below, at the foot of the yard in the new light, a clerk in the Speaker's gray stood with a sealed paper in one hand and the other on the latch, as if he had been told not to knock and didn't intend to wait. Behind him, up the lane, I could see four more, and behind them a cart with a small closed box on it, and on the box the broad white seal of the Speaker's hall.
 
 Cindra was crossing the yard to meet him with her sleeves rolled and a face like a closed door.
 

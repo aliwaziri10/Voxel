@@ -16,7 +16,7 @@ The infirmary stood beside the lamp-oil street, a long whitewashed room that sme
 
 I had carried her to the dye shop in the dark. Her mother had opened the door in her nightgown, looked at the three of us, said one word that I'll not write, and then done the sensible thing and sent a lamp boy running for the physicians. Fitch had said she fell on the stair by the third lamp, in the wind. His ears had turned the color of beetroot. Her mother had looked from him to me the way a woman looks at jars she suspects of leaking, and had said nothing, and had put the kettle on.
 
-The tall physician in the leather apron had come out at the end of the morning. She had grey hair cropped like a boy's and hands that smelled of lye, and she spoke to the corridor in general.
+The tall physician in the leather apron had come out at the end of the morning. She had gray hair cropped like a boy's and hands that smelled of lye, and she spoke to the corridor in general.
 
 "The leg will mend straight if she lies still and crooked if she doesn't. Tell the mother three weeks on her back, and then a stick." She looked at the three of us. "The Gift went out of her like a snuffed wick. Which of you is the Loam?"
 
@@ -32,7 +32,7 @@ Fitch didn't go in. He held the bun and looked at the wall.
 
 I went in alone.
 
-The long room had a dozen cots and two of them were full. Linnea had the one by the window. They had propped her left leg on a roll of coats and bound it from knee to ankle in wooden splints, and the sheet over it made a small hard hill. Her face was grey. Her hair, which she kept in a plait like a rope, had been brushed out of its dust and lay across the pillow. On her chest, with the cart chain looped twice around the cot post so that nobody could take it, lay her book.
+The long room had a dozen cots and two of them were full. Linnea had the one by the window. They had propped her left leg on a roll of coats and bound it from knee to ankle in wooden splints, and the sheet over it made a small hard hill. Her face was gray. Her hair, which she kept in a plait like a rope, had been brushed out of its dust and lay across the pillow. On her chest, with the cart chain looped twice around the cot post so that nobody could take it, lay her book.
 
 Her eyes were open. She was looking at the ceiling with the frown she wears when a column doesn't add.
 
@@ -42,7 +42,7 @@ Her eyes were open. She was looking at the ceiling with the frown she wears when
 
 "The book. It came out under me. I felt it go." Her voice was dry as paper. "It was damp from the dust. I want it opened on the sill."
 
-I opened it on the sill. The pages were soft and grey at the edges, and the last entry ran into a smear, and under the smear, in her small square hand, were the words OPEN LEDGE, underlined once, and beside them a little drawing of a stair. I looked at it for a while. Then I came back and sat on the edge of the next cot, because there was nowhere else, and the cot creaked.
+I opened it on the sill. The pages were soft and gray at the edges, and the last entry ran into a smear, and under the smear, in her small square hand, were the words OPEN LEDGE, underlined once, and beside them a little drawing of a stair. I looked at it for a while. Then I came back and sat on the edge of the next cot, because there was nowhere else, and the cot creaked.
 
 "You may as well say it," said Linnea.
 

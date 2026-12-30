@@ -30,7 +30,7 @@ I looked round. I wish I could say I didn't need to. The storekeeper had folded 
 
 There was a thing under each of my hands, so to speak, and only one hand's worth of me left to use.
 
-I could go to the seventh. It was two paces off. I could lay hold of it and make it heavy again in his arms. No, I couldn't. I can't make anything heavy. I could only make it light, and a light crate wouldn't stop him. But I could catch the sacking in the corner and hang on, and drift there on my rope with my fingers in the proof, and he would have to cut me off it. There would be a boy holding the evidence when Anselm broke through. Nobody could write in a small grey book that such a boy had been helping.
+I could go to the seventh. It was two paces off. I could lay hold of it and make it heavy again in his arms. No, I couldn't. I can't make anything heavy. I could only make it light, and a light crate wouldn't stop him. But I could catch the sacking in the corner and hang on, and drift there on my rope with my fingers in the proof, and he would have to cut me off it. There would be a boy holding the evidence when Anselm broke through. Nobody could write in a small gray book that such a boy had been helping.
 
 Or I could go to the edge.
 
@@ -44,7 +44,7 @@ The tether was too short. I had asked for that. I had complained that it was too
 
 I clawed at the knot round my waist. My fingers were no more use than five pieces of candle. A cage hitch comes undone with one pull if you know which end, and I didn't know which end, and Fitch's boot went past the corner of my eye, sliding. I gave up on the knot. I got my hands into the rope above it, turned my whole body head downward over the edge, and let my legs go up behind me. That gave me the length of myself.
 
-I've seen the Well every day of my life. I had never looked into it upside down. The wall went away below, grey and then blue and then no color, with the lamps of Loam town very small on one side of it like crumbs. The wind came up and took my coat over my head. I put out one hand into all that and found the lid.
+I've seen the Well every day of my life. I had never looked into it upside down. The wall went away below, gray and then blue and then no color, with the lamps of Loam town very small on one side of it like crumbs. The wind came up and took my coat over my head. I put out one hand into all that and found the lid.
 
 Not you. Not heavy. Not now.
 
@@ -112,7 +112,7 @@ It tipped, and ground, and went. Fitch cried out. Anselm cried out too, from beh
 
 I threw myself to the end of my rope and looked over.
 
-It hadn't gone far. The cut line had two ends, and the one that wasn't through the ring still trailed from the foot of the rail where it had been tied. The crate had gone through a loop of it on the way down and carried the loop along. It had fetched up on a knob of rock below the shelf, perhaps the height of three men down, and there it sat, tilted, snagged by its split corner, with the loose rope tangled round it and the sacking beginning to work its way out. A little grey stone dribbled from the hole and fell, and then a little more.
+It hadn't gone far. The cut line had two ends, and the one that wasn't through the ring still trailed from the foot of the rail where it had been tied. The crate had gone through a loop of it on the way down and carried the loop along. It had fetched up on a knob of rock below the shelf, perhaps the height of three men down, and there it sat, tilted, snagged by its split corner, with the loose rope tangled round it and the sacking beginning to work its way out. A little gray stone dribbled from the hole and fell, and then a little more.
 
 The rock under it was no bigger than a bun. The wind pushed, and the crate rocked, and settled, and rocked.
 

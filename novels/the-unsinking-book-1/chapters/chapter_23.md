@@ -12,11 +12,11 @@ She went on my right with her sleeves rolled, and Anselm came behind with his br
 
 Both sides of the lane were lined. Nobody shouted at first. They looked, and the looks went along beside us like dogs on a lead. Then a woman at the top said, "Luck to you, boy," in a voice that was meant to be private, and a man near her said "Fraud," not loudly, in the tone of a carter giving the price of onions. After that the lane began to hum, and it hummed all the way up the hill.
 
-The Speaker's hall stands where the town gives up being a town and becomes a staircase. It's tall and cold and built of the grey stone that never looks wet and never looks dry, with benches in steps like the gallery of the Proving Court and a dais at the far end under three high windows. On the dais stood a great carved chair. It was empty. A clerk in grey told us that the Speaker had given her leave and would read the record, and he said it as if that were a courtesy.
+The Speaker's hall stands where the town gives up being a town and becomes a staircase. It's tall and cold and built of the gray stone that never looks wet and never looks dry, with benches in steps like the gallery of the Proving Court and a dais at the far end under three high windows. On the dais stood a great carved chair. It was empty. A clerk in gray told us that the Speaker had given her leave and would read the record, and he said it as if that were a courtesy.
 
 I looked at the chair for longer than I meant to. It looked back, in the way an empty chair does.
 
-Lowell was already standing at the low table to the left, with the House Book under his arm. Ferrow sat at the right-hand table, with the small grey book open and a clean pen laid across it, and he rose and inclined his head to me as one does to a guest. Behind the tables the benches had filled to the doors. A Slate elder in a long robe sat on the near bench with a voice I could already hear in my head, like a dropped plate. Beside him were a Shale woman with scarred knuckles and a Granite elder who had folded his hands on his stomach and closed his eyes before anything had begun. The lean Witness of Clay sat at the end with her book. Lucan sat three rows up, upright as a post, with his two grey coats behind him. He didn't look at me.
+Lowell was already standing at the low table to the left, with the House Book under his arm. Ferrow sat at the right-hand table, with the small gray book open and a clean pen laid across it, and he rose and inclined his head to me as one does to a guest. Behind the tables the benches had filled to the doors. A Slate elder in a long robe sat on the near bench with a voice I could already hear in my head, like a dropped plate. Beside him were a Shale woman with scarred knuckles and a Granite elder who had folded his hands on his stomach and closed his eyes before anything had begun. The lean Witness of Clay sat at the end with her book. Lucan sat three rows up, upright as a post, with his two gray coats behind him. He didn't look at me.
 
 "We'll hear the matter," said the clerk, and read it from a paper in a flat voice. "That Emrys Thale, auditor of the Winding House, bearing no Band, did on the forty-third day of spring cause a living child to be made light, which no Gift may do. The question is whether the thing was done, by what means, and by what right."
 
@@ -30,7 +30,7 @@ Lowell was already standing at the low table to the left, with the House Book un
 
 "With your leave," said Ferrow.
 
-He didn't raise his voice, which he never does. One hand rested on the grey book, and he surveyed the benches as a landlord surveys a room he has already furnished.
+He didn't raise his voice, which he never does. One hand rested on the gray book, and he surveyed the benches as a landlord surveys a room he has already furnished.
 
 "I don't say the boy is a villain," he said. "I say there are two things that can't both be true. The Law holds, or the seeing was false. I've lived by the Law a long time and I mean to see it kept. So I ask what could have been arranged." He turned a page. "A candidate who has failed three times, and who is, by every account, a clever and stubborn boy, loses his one sitting at the last grain of the glass, before every family in Highmarch, in a manner that nobody in the court will ever forget. A child is on the ledge path that no parent allows, and a rope hangs ready. And a girl is carried up on the end of an arm, and honest people find themselves unable to say what they saw."
 
@@ -144,4 +144,4 @@ It followed us down the hill without shouting or cheering, only walking, in its 
 
 "I always count them." She didn't look away from the lane. "That's what I am for."
 
-I looked back, once, at the top of the steps. The hall doors were closing. In the narrowing gap of the doors, Ferrow stood at the head of the flight with the grey book open on his arm and the pen in his hand, and he wasn't writing. He was looking down the lane at the people, one by one, as a man looks at a field he has been told is his.
+I looked back, once, at the top of the steps. The hall doors were closing. In the narrowing gap of the doors, Ferrow stood at the head of the flight with the gray book open on his arm and the pen in his hand, and he wasn't writing. He was looking down the lane at the people, one by one, as a man looks at a field he has been told is his.

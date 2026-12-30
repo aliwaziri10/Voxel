@@ -16,7 +16,7 @@ There is. It comes down off the hills behind Highmarch in a shallow brown braid,
 
 I took off my boots and went in.
 
-The water was so cold it felt like a rule. I stood on the stones and gasped, and bent, and picked up the first one that looked right. It was flat, grey and as long as my hand. I held it up to the pale sky. It was lovely. It was a stone that had had a long time.
+The water was so cold it felt like a rule. I stood on the stones and gasped, and bent, and picked up the first one that looked right. It was flat, gray and as long as my hand. I held it up to the pale sky. It was lovely. It was a stone that had had a long time.
 
 I took it back to the shed.
 

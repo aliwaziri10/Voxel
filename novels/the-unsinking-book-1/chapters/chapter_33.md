@@ -30,7 +30,7 @@ I lay with my chin over the edge and stared at it. One corner had sprung by the 
 
 I couldn't look up at the road. I didn't dare. I looked at the corner, and the corner gave a small creak, such as a chair gives, and the nails began to walk. They walked out one after another. The lid swung down on the two that were left, and the whole load poured out of the crate into the evening.
 
-I had seen raw Terrace rock before, in straw, in a bad light. I hadn't seen it fall. It went down in a long grey slither, and the last of the sun wasn't on the shelf but it was on the Well below us, and the fresh broken faces caught it and flashed. Every Delver in Highmarch wears a piece of that stone on one wrist. Any hauler would know it as far as he could see.
+I had seen raw Terrace rock before, in straw, in a bad light. I hadn't seen it fall. It went down in a long gray slither, and the last of the sun wasn't on the shelf but it was on the Well below us, and the fresh broken faces caught it and flashed. Every Delver in Highmarch wears a piece of that stone on one wrist. Any hauler would know it as far as he could see.
 
 A lamp came out on the lip road. Then there were two, and then a ragged line of them all along the rail, swinging, and a woman's voice carrying down the wall with great force and clearness.
 
@@ -72,7 +72,7 @@ Between the third and the fourth the storekeeper squatted down beside me. He did
 
 I didn't answer. My jaw wasn't working well.
 
-"They'll ask you what you did tonight. You'll say you were trying to stop a thief." He watched the crate slide past my shoulder. "And a hundred people will say they saw you lie on your belly and send his goods down to him as fast as ever you could. Which do you suppose a gentleman with a small grey book will write?"
+"They'll ask you what you did tonight. You'll say you were trying to stop a thief." He watched the crate slide past my shoulder. "And a hundred people will say they saw you lie on your belly and send his goods down to him as fast as ever you could. Which do you suppose a gentleman with a small gray book will write?"
 
 "I'm tied," I said.
 

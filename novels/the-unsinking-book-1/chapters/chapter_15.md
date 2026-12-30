@@ -2,7 +2,7 @@
 
 The storekeeper counted the flour sacks a third time and arrived at a third number.
 
-He said it aloud, wrote it down, eyed the pile again and crossed it out. The pile didn't help him. It sagged against the front of the counter in grey heaps, crusted with flour and grass seed, with the air of a thing that has been through a war and would like to be left alone. Fitch stood behind it wearing the face of a boy asked to account for a hill.
+He said it aloud, wrote it down, eyed the pile again and crossed it out. The pile didn't help him. It sagged against the front of the counter in gray heaps, crusted with flour and grass seed, with the air of a thing that has been through a war and would like to be left alone. Fitch stood behind it wearing the face of a boy asked to account for a hill.
 
 "That one is only half a sack," said the storekeeper.
 
@@ -26,7 +26,7 @@ Her part was the book. Mine was to be useful at the back, which I had agreed to 
 
 The stores ran beneath the north side of the wheel house, down nine worn steps, a low vault that smelled of lamp oil and rope. Hanging lamps lit shelves of canvas, rail brackets, drill weights and a barrel of horseshoes. Overhead the wheel turned, and every turn sifted a little dust down from the beams, so that the whole vault stood in a thin, slow snowfall. A half-door and a counter cut off the front. At the very back an iron pen ran from wall to wall, barred from floor to ceiling, with a padlock the size of a loaf.
 
-The storekeeper himself was a spare, tidy man in a grey apron, with chalk on his cuffs and a voice like a drawer sliding shut. When he turned a page I saw his left thumb. It was burned, a shiny pink knot with no nail, as if it had been dipped in the wrong pot, and he held it clear of the paper when he wrote.
+The storekeeper himself was a spare, tidy man in a gray apron, with chalk on his cuffs and a voice like a drawer sliding shut. When he turned a page I saw his left thumb. It was burned, a shiny pink knot with no nail, as if it had been dipped in the wrong pot, and he held it clear of the paper when he wrote.
 
 Linnea waited at the far end of the counter with her ledger open and her pencil moving, as calm as a cat on a wall. The tally book was turned toward him, and she was reading it upside down. She had read accounts upside down since she was small, from the customers' side of her mother's dye shop. On the steps she had said to the wall in front of her, "I checked whether your bad days line up with the crate nights. They don't. Put it down as a result."
 
@@ -38,13 +38,13 @@ I picked up a coil of rope that didn't need moving and carried it down the aisle
 
 Behind the bars the racks stood three high, and on the racks lay pale crates, each as long as a man, with a mark burned into every lid: a circle, a hub, eight spokes. I had known they would be there. It was different to see them. My mouth went dry.
 
-The crate on the bottom rack rested an arm's length from the bars. A nail had split its lid down one side, and through the crack, packed in straw, I could see a slab of grey rock the size of a loaf. A broken corner of it was shedding grit onto the floor.
+The crate on the bottom rack rested an arm's length from the bars. A nail had split its lid down one side, and through the crack, packed in straw, I could see a slab of gray rock the size of a loaf. A broken corner of it was shedding grit onto the floor.
 
 I knelt as if to tie my boot. My belt chose that moment to speak. Eight river stones struck the bars together with a sound like a small bell, and I clamped my palm over them and held my breath until the vault had stopped listening.
 
-Then I put two fingers through the bars and rubbed a pinch of the grit between them. It was fine, and grey, and it scratched. I had carried a curl of that wood in my coat since the night on the lip road, and I had rubbed the grit stuck in it so many evenings that I knew it the way you know a face. This was the same.
+Then I put two fingers through the bars and rubbed a pinch of the grit between them. It was fine, and gray, and it scratched. I had carried a curl of that wood in my coat since the night on the lip road, and I had rubbed the grit stuck in it so many evenings that I knew it the way you know a face. This was the same.
 
-I knew what rock it was, too. Every spring I had watched it carried into the Proving Court in a cloth, cut open down one side, and offered on a headmaster's palm. A Band is a piece of a Terrace. This was a crate of them before anyone had cut the gap. I had wanted that grey with my whole body for as long as I could remember, and it sat in the straw like turnips.
+I knew what rock it was, too. Every spring I had watched it carried into the Proving Court in a cloth, cut open down one side, and offered on a headmaster's palm. A Band is a piece of a Terrace. This was a crate of them before anyone had cut the gap. I had wanted that gray with my whole body for as long as I could remember, and it sat in the straw like turnips.
 
 For the length of one breath I thought about the slab. It wouldn't have gone through the bars. I want that on the record, because I'd have tried.
 
@@ -58,7 +58,7 @@ I stood up with my fingers shut. "House stock is looked at with the eyes," he sa
 
 "I was only looking. I never saw a Band before it was a Band."
 
-That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed grey in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
+That was true, which is the best thing to say when you have nothing else. He took my wrist. My hand wanted to shake. I told it not to, and for once it listened. With the burned thumb he opened my fingers one at a time, as gently as you would open a letter that wasn't yours, and the grit showed gray in the creases of my palm. He brushed it away. It was smooth and hard as a candle.
 
 "Floor sweepings," he said. "Flawed pieces. Cracked through, condemned, crated and sent back down to the depth they came from. The House doesn't pay me to admire them."
 
@@ -88,7 +88,7 @@ Linnea hadn't moved. She stood in the white with her sleeve over her mouth and h
 
 I came up beside her. She didn't look at me. She wrote. The storekeeper had gone for a broom, and out in the drift Fitch was apologizing to the counter, which was taking it better than he had.
 
-"The grey in the pen," she said, low, from behind the sleeve. "That's Band rock."
+"The gray in the pen," she said, low, from behind the sleeve. "That's Band rock."
 
 "You saw me at the bars."
 

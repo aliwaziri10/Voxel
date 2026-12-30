@@ -1,12 +1,12 @@
 # Chapter 36: Caught in the Open
 
-The wax was grey, the length of a finger, and Ferrow was warming it at the nearest lamp.
+The wax was gray, the length of a finger, and Ferrow was warming it at the nearest lamp.
 
 He took his time. The lamp belonged to one of Cindra's neighbors, a cage hand with a singed sleeve, who had plainly not been told that his lamp would be asked to help seal a Speaker's crate. He held it out at arm's length with his face turned away, the way a man holds a dead fish for a person who has promised to buy it.
 
 I hung at the end of Cindra's apron a foot above the paving and watched the wax go soft. The road looked a long way off, as it does when you can't get a boot to it. Five stones pulled at my hips. Three were at the bottom of the Well. The rest of me was still out on the cut line, and hadn't decided whether to come back.
 
-Ferrow turned the stick. A grey drop gathered at the tip and hung over the split corner of the crate, over the sacking, over the place where the raw stone showed. When it fell the crate would be his. It would go in a cart to the Speaker's strongroom, where the cuff pieces had gone, and the stores' book, and a curl of House wood inside the cover of a small grey book, and nobody would open it again. I thought of Linnea in her cot with the mirror on her chest. I had gone down a wall for that crate, and a drop of wax would take it from me.
+Ferrow turned the stick. A gray drop gathered at the tip and hung over the split corner of the crate, over the sacking, over the place where the raw stone showed. When it fell the crate would be his. It would go in a cart to the Speaker's strongroom, where the cuff pieces had gone, and the stores' book, and a curl of House wood inside the cover of a small gray book, and nobody would open it again. I thought of Linnea in her cot with the mirror on her chest. I had gone down a wall for that crate, and a drop of wax would take it from me.
 
 "Master Ferrow," said Cindra.
 
@@ -32,7 +32,7 @@ The old man of the lamp watch limped out of the crowd. He was the one who owed C
 
 "It's not in the stores, sir." He looked sincerely unhappy about it. "It's on the road, with a hundred lamps on it and a hole in its corner. I've been wrong about a good many things. I've never been wrong about a load in the open."
 
-Ferrow let the wax drop. It hit the paving a hand's breadth from the crate and spread there like a small grey coin. He wiped his thumb on a handkerchief and looked round at the lamps, one face after another, as a man looks at a field he has been told is his and finds has other people in it.
+Ferrow let the wax drop. It hit the paving a hand's breadth from the crate and spread there like a small gray coin. He wiped his thumb on a handkerchief and looked round at the lamps, one face after another, as a man looks at a field he has been told is his and finds has other people in it.
 
 "Henrik!"
 
@@ -42,7 +42,7 @@ I heard Lowell before I saw him, because a man of fifty with a House Book clampe
 
 "Idris," said Ferrow pleasantly. "How good of you. I had begun to think you'd not come."
 
-"Mistress Thale sent for me when the rope went down." Lowell stopped, and put a hand to his ribs, and looked at the crate, and at the grey coin of wax lying beside it on the paving. "You've not sealed it."
+"Mistress Thale sent for me when the rope went down." Lowell stopped, and put a hand to his ribs, and looked at the crate, and at the gray coin of wax lying beside it on the paving. "You've not sealed it."
 
 "I was about to."
 
@@ -60,13 +60,13 @@ The old watchman counted. It didn't take long, because there was one crate. He s
 
 Straw. The old watchman put his arm in to the elbow, drew out a handful, and held it to a lantern.
 
-It was stone. Grey, rough-faced, heavy for its size, with a glitter in the break. I knew that grit. It had lodged under my thumbnail on the night of the wheel pin, and I had scraped it onto a board in a kitchen. The rock came out in loaves. Under the loaves, packed like eggs, lay a layer of thick rough rings, half cut, each one the width of a wrist.
+It was stone. Gray, rough-faced, heavy for its size, with a glitter in the break. I knew that grit. It had lodged under my thumbnail on the night of the wheel pin, and I had scraped it onto a board in a kitchen. The rock came out in loaves. Under the loaves, packed like eggs, lay a layer of thick rough rings, half cut, each one the width of a wrist.
 
 Nobody said anything. The cage hand with the bar picked up a ring and turned it. It had one face as smooth as lamp glass and one as raw as a shingle beach. He held it against his own wrist, and then he looked at the Band that was already there.
 
 "That's the cuff that split," said a thin voice. It was the porter from the market, past forty, pushing to the front with his bare wrist held out ahead of him as if he feared a person might take it. "That's what I paid a week of plate pay for. That's what I wore to carry a stove."
 
-I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, grey stone cuffs that each stood for a Rite held at the Stone. A Loam hauler with a face like a boiled beetroot held his up to the light, and turned it over, and turned it back.
+I had expected a roar. The sound that came was worse. It was the sound of a crowd counting. All round the crate the lamps tilted, one after another, and the people under them looked down at their own wrists, at the Bands there, Loam nearly all of them, gray stone cuffs that each stood for a Rite held at the Stone. A Loam hauler with a face like a boiled beetroot held his up to the light, and turned it over, and turned it back.
 
 "Mine is real," he said. Nobody had asked. "I held the Stone."
 
@@ -78,11 +78,11 @@ I had expected a roar. The sound that came was worse. It was the sound of a crow
 
 A hundred wrists went up to a hundred lights. In all my life I had never heard Highmarch go quiet, and it did it then.
 
-Ferrow had taken out the small grey book. He wrote one short line in it, and when he lifted his head his face had changed. It was grave now, and a little weary, the face of a man who's sorry to have been right.
+Ferrow had taken out the small gray book. He wrote one short line in it, and when he lifted his head his face had changed. It was grave now, and a little weary, the face of a man who's sorry to have been right.
 
 "My book shows eleven crates of flawed stock condemned and returned to depth," he said, in the carrying voice of a man reading a notice. "This is a twelfth. It's not in my book. I'm obliged to the haulers of the lip road for finding what was taken from them, and from the Speaker, under my own seal." He turned. "I regret to say that the man who kept my stores has been keeping a second book."
 
-The storekeeper stood between the two large women with his burned hand hanging at his side. He hadn't spoken since the knife. He looked at Ferrow. He looked for a long while at the grey book, and at the line that had just gone into it, and at the thumb that held it open, and I thought I saw him count.
+The storekeeper stood between the two large women with his burned hand hanging at his side. He hadn't spoken since the knife. He looked at Ferrow. He looked for a long while at the gray book, and at the line that had just gone into it, and at the thumb that held it open, and I thought I saw him count.
 
 "I'll tell the hall what I did," he said. His voice was a drawer closing.
 
@@ -108,7 +108,7 @@ I wanted to shout. I had a whole speech ready: that he had lost a crate and a st
 
 "Linnea is right about most things, and a trial to everyone." Her hand didn't move from my back. "Don't tell her I said so."
 
-Fitch arrived then, which took every eye off Ferrow. He came up the last of the stair on Anselm's arm with his hands in two clean cloths, held out in front of him like a man carrying a pair of loaves. He was grey in the face. He stopped when he saw the storekeeper, and the storekeeper, going past him between the women, stopped too, because a very large boy in a doorway is hard to pass.
+Fitch arrived then, which took every eye off Ferrow. He came up the last of the stair on Anselm's arm with his hands in two clean cloths, held out in front of him like a man carrying a pair of loaves. He was gray in the face. He stopped when he saw the storekeeper, and the storekeeper, going past him between the women, stopped too, because a very large boy in a doorway is hard to pass.
 
 They only looked at each other. The storekeeper's face did a small, strange thing, as if he had meant to say a number and found it gone.
 
@@ -140,7 +140,7 @@ Behind the lamps came the squeak of a barrow, and I knew without looking that a 
 
 "The gate," said Lowell, and didn't look at him.
 
-"The gate. Naturally." Ferrow tucked the grey book inside his coat. He looked up at me last, over the rim of all those lamps, and in the face that had been sorry a moment before there was an expression I couldn't read, and have gone on being unable to read for a long time. "See that he's fed. He will be a while coming down, and I want him in good health when we speak."
+"The gate. Naturally." Ferrow tucked the gray book inside his coat. He looked up at me last, over the rim of all those lamps, and in the face that had been sorry a moment before there was an expression I couldn't read, and have gone on being unable to read for a long time. "See that he's fed. He will be a while coming down, and I want him in good health when we speak."
 
 He walked off into the dark with his hands behind him. He didn't hurry. Nobody stopped him, and the road let him through as if he were a lamp post that happened to be going home.
 

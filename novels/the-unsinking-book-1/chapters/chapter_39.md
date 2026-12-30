@@ -24,7 +24,7 @@ Fitch was three steps below, on his back in the dust, with a flour sack under ea
 
 "Thank you. I thought so."
 
-She reached the landing at the top and sat down on it all at once, as if a string had been cut, and went on sitting there with her face turned to the Well and her pole across her knees. I sat beside her. The sky was low and grey, as it nearly always is over Highmarch, with a long yellow seam in it where the sun was trying to find its way through the lid. Below the ledge the Well opened its mouth, and the air coming up out of it was warm and smelled of wet rock and distance.
+She reached the landing at the top and sat down on it all at once, as if a string had been cut, and went on sitting there with her face turned to the Well and her pole across her knees. I sat beside her. The sky was low and gray, as it nearly always is over Highmarch, with a long yellow seam in it where the sun was trying to find its way through the lid. Below the ledge the Well opened its mouth, and the air coming up out of it was warm and smelled of wet rock and distance.
 
 "I wanted to see it from here," said Linnea. "On my feet. I didn't want to see it from a cot."
 
@@ -42,7 +42,7 @@ Fitch had been quiet for as long as it takes a large boy to remember a thing. Th
 
 "I know. I'm going to be very embarrassed in about a minute."
 
-It was a grey, mild morning, and nobody did anything for a while.
+It was a gray, mild morning, and nobody did anything for a while.
 
 Lucan came across the yard below us at about the time the sun found the seam.
 
@@ -98,7 +98,7 @@ I didn't say anything. It was too large to hold at once. I held it in sections, 
 
 "There's a sack in the shed," said Anselm. "Fitch."
 
-Fitch went, and came back with a sack of grain, and he put it down on the landing in front of me with the care of a man laying a person to bed. It must have weighed the better part of me. I put my hand on it, flat, the way I had put it on the crate. I thought of the grey bundle in the lamplight, light as a leaf and coming apart at the corner, and I let go of what it weighed.
+Fitch went, and came back with a sack of grain, and he put it down on the landing in front of me with the care of a man laying a person to bed. It must have weighed the better part of me. I put my hand on it, flat, the way I had put it on the crate. I thought of the gray bundle in the lamplight, light as a leaf and coming apart at the corner, and I let go of what it weighed.
 
 The sack rose. I had known that it would. I held it at the height of my chest and felt the cold begin in my fingers, a small thin cold, like putting a hand into a stream.
 
@@ -142,7 +142,7 @@ He got to his feet. It took him a little while. He stood with his hand on the ra
 
 "Write it down," said Fitch, in a whisper.
 
-"I'm writing it," said Linnea. "I'm writing all of it. I've never filled so many lines in a morning." She had the book open on her bad knee and the pole across her lap, and the grey light on her face, and she didn't look as though she minded who was watching. "Em."
+"I'm writing it," said Linnea. "I'm writing all of it. I've never filled so many lines in a morning." She had the book open on her bad knee and the pole across her lap, and the gray light on her face, and she didn't look as though she minded who was watching. "Em."
 
 "Yes."
 
@@ -150,4 +150,4 @@ He got to his feet. It took him a little while. He stood with his hand on the ra
 
 "It seems so."
 
-"I don't think you've ever had a hand at the other end of the rope," she said, "until now." She went on writing, and didn't say anything else, and the sun came all the way through the seam and lay across the ledge, grey and gold, with nothing at all in the sky above it.
+"I don't think you've ever had a hand at the other end of the rope," she said, "until now." She went on writing, and didn't say anything else, and the sun came all the way through the seam and lay across the ledge, gray and gold, with nothing at all in the sky above it.

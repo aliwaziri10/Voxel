@@ -10,13 +10,13 @@ The clerk who came for me in the yard didn't speak first. He took hold of my col
 
 Behind me Fitch had stopped chewing. He stood with a bun halfway to his mouth and the face of a large dog who has just been told the walk is canceled. Linnea put a hand flat on his arm. She didn't look at the clerk. She looked at me, and said, so quietly that only I could hear it, "Count your answers before you give them."
 
-It was the fifteenth day of spring. I had been auditing for twelve days. In that time I had dropped a sack, been laughed at, sewn a belt, been weighed like a prize sheep and watched two crimes go over the edge, and as I followed the clerk's grey back toward the tower door I had the feeling that the bill had come.
+It was the fifteenth day of spring. I had been auditing for twelve days. In that time I had dropped a sack, been laughed at, sewn a belt, been weighed like a prize sheep and watched two crimes go over the edge, and as I followed the clerk's gray back toward the tower door I had the feeling that the bill had come.
 
 The Winding House has a hundred and four stairs between the yard and the room where Henrik Ferrow works. I know, because I counted them. Counting was better than thinking. The walls of the stairwell were hung with the brass plaques of every Delver house that had ever sent a son or daughter to the Stone, hundreds of them, each polished by a servant who had never held a Band. The great wheel turned somewhere inside the stone beside me, and I felt it in my teeth and in the river stones at my hip, a slow low grinding, like a very large animal chewing a very small thought.
 
 On the fortieth stair we met Lucan Valcourt coming down.
 
-He had two Clay students with him, a boy and a girl in matching grey coats, and he stopped dead in the middle of the step so that they walked into his back. Lucan was sixteen and had a face made for coins. He looked at the clerk's hand on my collar. He looked at my face. He looked, and I saw it happen, at my waist, where the belt had clinked as I climbed.
+He had two Clay students with him, a boy and a girl in matching gray coats, and he stopped dead in the middle of the step so that they walked into his back. Lucan was sixteen and had a face made for coins. He looked at the clerk's hand on my collar. He looked at my face. He looked, and I saw it happen, at my waist, where the belt had clinked as I climbed.
 
 "The tower," said Lucan. "Three failures, and now the tower. How flattering."
 
@@ -28,13 +28,13 @@ He had two Clay students with him, a boy and a girl in matching grey coats, and 
 
 I didn't turn round. I climbed. At the top the clerk knocked twice, pushed me through the door, and shut it behind me.
 
-It was a narrow room, and tidy in the way a trap is tidy. A desk with nothing on it but a lamp and a small grey book. A single chair for visitors, set too far from the desk. A window looking down on the yard, where the afternoon drill was going on without me, tiny and bright, with Fitch standing among the Loam candidates like a barn among cottages. Anselm was down there too. He was sweeping the paving outside the grounds shed in long, slow strokes. As I watched he stopped, and leaned on the broom, and looked up at the tower window for as long as it takes to draw one breath. Then he went on sweeping.
+It was a narrow room, and tidy in the way a trap is tidy. A desk with nothing on it but a lamp and a small gray book. A single chair for visitors, set too far from the desk. A window looking down on the yard, where the afternoon drill was going on without me, tiny and bright, with Fitch standing among the Loam candidates like a barn among cottages. Anselm was down there too. He was sweeping the paving outside the grounds shed in long, slow strokes. As I watched he stopped, and leaned on the broom, and looked up at the tower window for as long as it takes to draw one breath. Then he went on sweeping.
 
 Idris Lowell sat on a stool by the window with his hands on his knees. He didn't look at me. He looked, hard, at the floor.
 
 Ferrow sat behind the desk, sharpening a penknife.
 
-He was a long, neat man in a grey coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him at the gate on the third day of spring and across the yard on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, pale and glassy, sat on his wrist. As I watched, he drew the blade along a small grey stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
+He was a long, neat man in a gray coat buttoned to the chin, and nothing about him was loud. Not the coat, not the boots, not the voice. I had seen him at the gate on the third day of spring and across the yard on the fourth, and both times he had looked like a man who had never hurried in his life, because nothing had ever dared to make him. A Flint Band, pale and glassy, sat on his wrist. As I watched, he drew the blade along a small gray stone with two fingers, and the edge went pale and thin and perfect, and the room rang once, faintly, like a wet finger on the rim of a glass.
 
 "Sit, Master Thale."
 
@@ -44,7 +44,7 @@ There was only one chair, so I sat in it. This put me in the middle of the floor
 
 I said nothing. Count your answers, Linnea had said. So far I had given none, which was the best score I had ever had at anything.
 
-"You've been auditing for twelve days," said Ferrow. He laid the knife down and opened the small grey book. "I like to read a thing back before it grows old. Humor me."
+"You've been auditing for twelve days," said Ferrow. He laid the knife down and opened the small gray book. "I like to read a thing back before it grows old. Humor me."
 
 He read in a pleasant, level voice, the way a man reads out a laundry list.
 
@@ -130,7 +130,7 @@ I didn't move. I didn't trust anything that moved.
 
 "She keeps it all in her head," I said, and heard it leave my mouth, and would have given a year of my life to catch it.
 
-Ferrow wrote one short line in the small grey book. It didn't take him long.
+Ferrow wrote one short line in the small gray book. It didn't take him long.
 
 "Master Thale may go," said Lowell.
 

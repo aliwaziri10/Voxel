@@ -68,13 +68,13 @@ It was a small sound, and it went through me from heel to scalp. It was the soun
 
 I turned, and I did the stupidest thing I did that month. I ran straight for the grille, with Cindra's washers clinking behind me like a bag of coins, and my left hip, which hadn't been right since the market, caught the corner of a yellow prop.
 
-It didn't seem like much. A prop skated on its splint, with a long, slow, grinding noise, and then it wasn't standing. The one next to it leaned on it as if in sympathy. Dust came down off the roof in a fine grey sheet, and over our heads one of the old black beams gave a sound I had never heard a beam make, a sound like a large animal clearing its throat.
+It didn't seem like much. A prop skated on its splint, with a long, slow, grinding noise, and then it wasn't standing. The one next to it leaned on it as if in sympathy. Dust came down off the roof in a fine gray sheet, and over our heads one of the old black beams gave a sound I had never heard a beam make, a sound like a large animal clearing its throat.
 
 "Run!"
 
 Linnea ran. I ran. I reached the grille first, and I went through it sideways, and turned on the shelf to take her hand.
 
-She wasn't behind me. She had stopped three strides inside the hall, with her book dropped at her feet, and her feet planted wide, and both her hands thrown up over her head. Above her the roof had opened. A slab of grey rock as long as a door had come away from between the beams and hung there, on the very edge of falling, and she was under it, and she was holding it up.
+She wasn't behind me. She had stopped three strides inside the hall, with her book dropped at her feet, and her feet planted wide, and both her hands thrown up over her head. Above her the roof had opened. A slab of gray rock as long as a door had come away from between the beams and hung there, on the very edge of falling, and she was under it, and she was holding it up.
 
 She was holding it with Bearing. I know the Gift when I see it. I had seen it on Fitch carrying a gate, and on Cindra carrying lamp oil. A Loam Delver takes the weight into herself and sits quietly under it, like a dog, and the weight lets her. It was exactly that, for the length of three breaths. The slab stopped. The dust hung. A cord stood out along Linnea's neck, and her teeth showed.
 
@@ -114,7 +114,7 @@ The slab fell the instant she cleared it. It struck the floor of the hall like a
 
 Through the dust, across the length of the hall, a light moved in the barred arch. It was a lantern, held low. It shone on the broken floor and the fallen slab and the leaning props, and I saw a shape stand behind it, a long shape, still, with its face in the dark. It didn't call. It didn't come on. It stood there with the lantern, looking, as the chain of the arch clinked once in the wind, and then it lowered the light and was gone, and I heard the bar go down across the arch, and the key turn.
 
-Fitch was on the shelf with Linnea across his knees. He was saying her name, over and over, in a small cracked voice, as a man says the name of a street he is trying to find in the dark. She wasn't answering. Her eyes had closed. Her breath came short and shallow, and her hair was grey with dust, and the boot on her left leg was turned the wrong way round.
+Fitch was on the shelf with Linnea across his knees. He was saying her name, over and over, in a small cracked voice, as a man says the name of a street he is trying to find in the dark. She wasn't answering. Her eyes had closed. Her breath came short and shallow, and her hair was gray with dust, and the boot on her left leg was turned the wrong way round.
 
 "We have to carry her," said Fitch. "We have to carry her up the stair."
 

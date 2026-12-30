@@ -142,7 +142,7 @@ Then a quiet voice came from the front of the gallery, pleasant as a dish of cre
 
 "Headmaster. A moment."
 
-Ferrow had risen at last. He closed the small grey book on his knee, and slid the pen into his coat, and came down the steps to the paving as unhurried as the first day of spring. The whole court made way for him. He looked up at me, mildly, from a stride beyond Anselm's broom.
+Ferrow had risen at last. He closed the small gray book on his knee, and slid the pen into his coat, and came down the steps to the paving as unhurried as the first day of spring. The whole court made way for him. He looked up at me, mildly, from a stride beyond Anselm's broom.
 
 "I should like to be sure I understood the sitting," he said. "The candidate left the Stone, and the sitting was lost. That's plain. But the manner of his leaving isn't plain at all." He tilted his head, and the light ran down the edge of the Flint on his wrist. "The child went over the lip. She was caught by a boy with no Gift and no Band. And she weighed, if I'm any judge of the matter, rather less than a hat."
 

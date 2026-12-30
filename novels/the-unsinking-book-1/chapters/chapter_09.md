@@ -88,7 +88,7 @@ When I came out, the dark was empty. The crate had gone, down on its long rope i
 
 I picked it up.
 
-It was the corner of a crate, as long as my forearm, with a torn loop of rope still lashed through a hole drilled near the end. The wood was new, pale and clean, with grey grit pressed into the broken edge that wasn't coal and not sand. I turned the loop in my fingers, and my stomach dropped as it does when a cage gate shuts.
+It was the corner of a crate, as long as my forearm, with a torn loop of rope still lashed through a hole drilled near the end. The wood was new, pale and clean, with gray grit pressed into the broken edge that wasn't coal and not sand. I turned the loop in my fingers, and my stomach dropped as it does when a cage gate shuts.
 
 The rope had been tied off with a double turn, and the tail tucked back under itself, and drawn tight.
 
@@ -100,7 +100,7 @@ I put the splinter inside my coat.
 
 "Where in the wide, wicked world," said Cindra, "have you been?"
 
-She had the cart held level by sheer stubbornness. Her face was grey in the lamp, her arm was trembling to the shoulder, and a very small, high note of fear sat under her anger like a stone under a cart. I put the pin into her free hand. She fitted the wheel, hammered the pin home with the flat of her palm, and let the whole weight of the cart settle back onto its axle with a long grateful groan. She didn't say anything for a while.
+She had the cart held level by sheer stubbornness. Her face was gray in the lamp, her arm was trembling to the shoulder, and a very small, high note of fear sat under her anger like a stone under a cart. I put the pin into her free hand. She fitted the wheel, hammered the pin home with the flat of her palm, and let the whole weight of the cart settle back onto its axle with a long grateful groan. She didn't say anything for a while.
 
 "The watchman had a visitor," I said. "I waited."
 
@@ -156,4 +156,4 @@ The mark was burned into the grain, small and sharp. A circle, with a hub, and e
 
 It was the mark of the Winding House. It was the same wheel that sat stamped on the wage chits in Cindra's apron. It was the same wheel that hung on a brass tag from the rail of our cart, the one that said, as plainly as a slap, that Cindra Thale was licensed to haul.
 
-I turned the wood over. There was nothing on the back. There was only the grit, grey and fine, pressing into my thumb like a small cold question.
+I turned the wood over. There was nothing on the back. There was only the grit, gray and fine, pressing into my thumb like a small cold question.

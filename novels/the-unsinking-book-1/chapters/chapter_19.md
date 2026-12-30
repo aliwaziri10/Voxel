@@ -56,7 +56,7 @@ When I stopped, she drew the pins out one at a time and pushed each into the cus
 
 "You should." She pulled the needle through and said nothing for a stitch, and then another. "There's more. You have the face of a boy with more."
 
-So I told her about Ferrow and the grey book, and the curl of wood he had taken, and the remark about a hauler's file being a delicate thing. She stopped sewing at that.
+So I told her about Ferrow and the gray book, and the curl of wood he had taken, and the remark about a hauler's file being a delicate thing. She stopped sewing at that.
 
 "He said it to you," she said. "Not to me."
 
@@ -80,7 +80,7 @@ The shirt was the lightest linen she owned, washed thin. "A boy in a thinner shi
 
 "No." She hauled the buckle tight, one hole too far, and I breathed out harder than I had planned to. "Your mother asked me where to find flat river stones, the week before she went. I told her. I've not asked either of you what they are for, and I'll not start on the eve of a Rite. If you have a thing to tell me, you'll tell me when you can."
 
-I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's cord above my elbow, and I knew that I wanted the Band. I wanted it more than I had ever let myself say. I wanted it more than I wanted to learn why my weight left me in a wind. If the gatekeeper had offered to take every leak I'd ever have and give me one plain grey cuff that nobody looked at twice, I'd have taken the cuff and thanked him. I knew that about myself the way you know about a bad tooth. I thought of the porter on the paving, and the white stripe where a false cuff had sat. I wanted a real one on that wrist, and a wrist nobody counted.
+I stood in my aunt's kitchen in a thin shirt and a heavy belt, with my mother's cord above my elbow, and I knew that I wanted the Band. I wanted it more than I had ever let myself say. I wanted it more than I wanted to learn why my weight left me in a wind. If the gatekeeper had offered to take every leak I'd ever have and give me one plain gray cuff that nobody looked at twice, I'd have taken the cuff and thanked him. I knew that about myself the way you know about a bad tooth. I thought of the porter on the paving, and the white stripe where a false cuff had sat. I wanted a real one on that wrist, and a wrist nobody counted.
 
 "Stand straight," said Cindra. "The Stone will want to see a boy who means to be there."
 
@@ -146,7 +146,7 @@ I walked them to the end of the lane. Fitch went off down the hill with the buck
 
 "I know." She went.
 
-I turned back toward the yard, and a figure stood at our gate already, in the lamp with his hands behind him and his two grey coats waiting a decent distance down the lane. It was a long walk from the Valcourt end of Highmarch to a hauler's yard, and he had made it in the dark in the wrong direction.
+I turned back toward the yard, and a figure stood at our gate already, in the lamp with his hands behind him and his two gray coats waiting a decent distance down the lane. It was a long walk from the Valcourt end of Highmarch to a hauler's yard, and he had made it in the dark in the wrong direction.
 
 Cindra stood in the kitchen door, drying her hands.
 
@@ -166,4 +166,4 @@ I said nothing. My throat had stopped working.
 
 "I shall watch the retake, Thale," said Lucan. "And I shall watch the sky."
 
-He nodded, as he nods to Anselm, and walked back down the lane to his grey coats. They fell in around him. I stood at the gate with four iron pins in my fist, and above the roofs the pennant on the highest pole of the wheel house, which had hung all day like a wet rag, lifted and stood out toward the Well.
+He nodded, as he nods to Anselm, and walked back down the lane to his gray coats. They fell in around him. I stood at the gate with four iron pins in my fist, and above the roofs the pennant on the highest pole of the wheel house, which had hung all day like a wet rag, lifted and stood out toward the Well.

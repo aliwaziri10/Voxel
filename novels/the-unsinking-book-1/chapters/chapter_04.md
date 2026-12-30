@@ -6,7 +6,7 @@ It hung between two iron posts at about the height of my knees, and that was the
 
 The wind took my cap at once. I watched it tumble back down toward Highmarch, and I didn't go after it. It was a good cap. I had grown fond of the hole in it.
 
-Behind me the town was lighting its lamps, one street at a time. Ahead the path climbed the ridge in long tilted steps of grey rock, and the rain had begun, in big cold drops that came sideways and hit like thrown gravel.
+Behind me the town was lighting its lamps, one street at a time. Ahead the path climbed the ridge in long tilted steps of gray rock, and the rain had begun, in big cold drops that came sideways and hit like thrown gravel.
 
 I had told Cindra I'd be back for supper. I had meant it when I said it. That's the trouble with saying things at the moment you turn your back on them.
 
@@ -26,7 +26,7 @@ Then the dark came back, and I put my head down and went on.
 
 The path flattened near the top. The lightning came again, and there they were.
 
-The Crown is a ring of pillars on the highest ridge above Highmarch, and half of them have fallen. The rest stand taller than a cage, grey and thick and worn smooth. Nobody knows who built it. From the town it's a row of broken teeth that people point at. Up close, in that light, it looked like a ring of very tall people with their backs turned.
+The Crown is a ring of pillars on the highest ridge above Highmarch, and half of them have fallen. The rest stand taller than a cage, gray and thick and worn smooth. Nobody knows who built it. From the town it's a row of broken teeth that people point at. Up close, in that light, it looked like a ring of very tall people with their backs turned.
 
 They were all leaning. From the town you can't see the lean. Old stone leans toward the drop, any hauler knows that, because a heavy thing goes where the ground lets it go. These leaned back, away from the Well, toward the ridge and the dark, every one the same way, like a row of people turning from a draft. Then the white went out and left their shape printed on my eyes, still leaning.
 

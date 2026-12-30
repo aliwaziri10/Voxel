@@ -50,7 +50,7 @@ I saw it as a line of lesser darkness, a long sag of links between posts, hung a
 
 The first pillar stood below it, as Anselm had said, and a long way below.
 
-It rose out of the ridge like a tooth. It was a plain grey pillar of cut stone, thicker than a barrel, taller than Fitch and a half again, and it leaned. I had seen that by lightning and believed that I had been mistaken. It leaned out, away from the Well, toward the rock of the mountain, like a tired man leaning on a wall.
+It rose out of the ridge like a tooth. It was a plain gray pillar of cut stone, thicker than a barrel, taller than Fitch and a half again, and it leaned. I had seen that by lightning and believed that I had been mistaken. It leaned out, away from the Well, toward the rock of the mountain, like a tired man leaning on a wall.
 
 "It's only stone," said Anselm.
 
@@ -68,7 +68,7 @@ I went up to the stone and put my hand on it. It was cold and a little damp, and
 
 "Fitch," I said. "The lantern."
 
-He opened the shutter by a hair. The yellow hand went up the pillar, a long slow stroke, and the face that looked at the path came out of the dark. It was plain grey stone, cut square and weathered smooth, with a stain of damp down one edge and nothing else on it at all. I went over it with my eyes and then with my fingers, and it gave me nothing. Fitch held the light for me without being asked, as steady as a post, and Linnea, on his back, leaned out far enough to see the top and said that it was taller than a pillar had any right to be.
+He opened the shutter by a hair. The yellow hand went up the pillar, a long slow stroke, and the face that looked at the path came out of the dark. It was plain gray stone, cut square and weathered smooth, with a stain of damp down one edge and nothing else on it at all. I went over it with my eyes and then with my fingers, and it gave me nothing. Fitch held the light for me without being asked, as steady as a post, and Linnea, on his back, leaned out far enough to see the top and said that it was taller than a pillar had any right to be.
 
 "Perhaps it's not here," said Linnea, quietly, from Fitch's back. "Pillars have four faces."
 
@@ -84,17 +84,17 @@ I stood back and looked up at it as far as the lantern would go. It leaned, as I
 
 I went round to the other side.
 
-I don't know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard grey earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
+I don't know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard gray earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
 
 It had been swept.
 
-It was a half circle, clean as a table, as wide as a man could reach with a broom, and in the whole of it there wasn't one grain of grit. The rest of the ledge lay in its old crust of dust and loose chips, grey and flat and weathered. I could see where the clean place began. It had a line, as clear as the edge of a rug. And beyond the line, on the dusty side, lay a drift of pale small flakes, thrown there in a heap, no bigger than the nail of my thumb, each as bright as new bread.
+It was a half circle, clean as a table, as wide as a man could reach with a broom, and in the whole of it there wasn't one grain of grit. The rest of the ledge lay in its old crust of dust and loose chips, gray and flat and weathered. I could see where the clean place began. It had a line, as clear as the edge of a rug. And beyond the line, on the dusty side, lay a drift of pale small flakes, thrown there in a heap, no bigger than the nail of my thumb, each as bright as new bread.
 
 "Fitch," I said. "Bring the light."
 
 He brought it, and Linnea behind it on his back, with her mirror out. She held the glass to the lantern and bounced the light up the pillar, onto the low part of the stone, a hand above the ground, where a man would have knelt.
 
-The stone was pale there, in a patch the width of my two hands. The grey skin of the pillar had been cut through to the bright body of it. It had been cut clean and sharp, with a good tool and a patient hand, and the dust of the cutting lay in the swept half circle like frost, where whoever had made the marks had knelt on clean ground to make them. There was no weather on it. There was no moss. The edges were so crisp that I could have cut my thumb on them.
+The stone was pale there, in a patch the width of my two hands. The gray skin of the pillar had been cut through to the bright body of it. It had been cut clean and sharp, with a good tool and a patient hand, and the dust of the cutting lay in the swept half circle like frost, where whoever had made the marks had knelt on clean ground to make them. There was no weather on it. There was no moss. The edges were so crisp that I could have cut my thumb on them.
 
 "That's new," said Fitch, softly. "That's very new. That isn't a year, Em. That isn't even a month."
 
