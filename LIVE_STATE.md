@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `fe1b39f3` (2026-12-31 04:30 IST).
+Built from commit `21900294` (2026-12-31 04:42 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -28,16 +28,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-2` | 40 | 40 | 2026-12-30 13:24 IST | 2026-12-18 16:50 IST | frozen, final |
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 15:10 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-31 04:08 IST | 2026-12-18 16:51 IST | frozen, final |
-| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-31 04:29 IST | 2026-12-31 04:29 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-31 04:29 IST | 2026-12-31 04:30 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-31 04:21 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-31 04:30 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `21900294` 2026-12-31 04:42 IST: Unsinking B5 ch26-40: fixes, stamps and claim
+- `6637cf0a` 2026-12-31 04:30 IST: Apply pending fixes
 - `fe1b39f3` 2026-12-31 04:30 IST: Unsinking B5: stamp and claim ch.6 to 25
 - `59116aa8` 2026-12-31 04:29 IST: Apply pending fixes
 - `f4ce0f16` 2026-12-31 04:28 IST: Unsinking B5 ch10, 16-24: read-through fix script
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c0c02b5c` 2026-12-30 15:17 IST: Unsinking B4: read-through fix script (ch.7-40)
 - `2f07b2d4` 2026-12-30 15:14 IST: Unsinking B4 ch1, ch2: trim two explanatory tags (Zia approved), with log
 - `cf5d5543` 2026-12-30 15:10 IST: Unsinking B3: deep read fixes ch.16, 17, 24, 30
-- `8be95435` 2026-12-30 15:10 IST: Create workflow to fix chapters in Unsinking Book 3
-- `60e3284d` 2026-12-30 14:46 IST: Unsinking B3: ch.33 fall geography fix; release ch.11-40 claim (31-40 read)
