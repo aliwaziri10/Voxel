@@ -2,7 +2,7 @@
 
 Anselm weighed my belt at first light on the first day of autumn, and it came to five stones and one mark, which he said was the whole of my education so far.
 
-He did it on the oat scale in the grounds shed, a hook, a swinging arm and a tin pan, with the belt hung over the hook like a snake that had given up. The needle swung and settled. Three stones had gone down the Well on the night of the cut line, and nobody knew where they had landed, because nobody knew what the Well had at the bottom. Cindra said a river stone was a fair gift to whoever wanted one. She sews as if the belt may be needed to hold back a flood, and she hadn't yet decided whether to sew me three more.
+He did it on the oat scale in the grounds shed, a hook, a swinging arm and a tin pan, with the belt hung over the hook like a snake that had given up. The needle swung and settled. Three stones had gone down the Well on the night of the cut line, and nobody knew where they had landed, because nobody knew what the Well had at the bottom. Cindra said a river stone was a fair gift to whoever wanted one. She sewed as if the belt might be needed to hold back a flood, and she hadn't yet decided whether to sew me three more.
 
 "The fourth from the buckle," said Anselm.
 
