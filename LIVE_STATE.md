@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `9b8aa291` (2026-12-30 07:34 IST).
+Built from commit `d903ec9e` (2026-12-30 07:36 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,13 +31,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-28 01:08 IST | 2026-12-28 01:08 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-8` | 32 | 32 | 2026-12-30 07:34 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-28 19:20 IST | no chapters here |
+| `novels/the-unsinking-book-8` | 33 | 33 | 2026-12-30 07:36 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 07:35 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `d903ec9e` 2026-12-30 07:36 IST: Book 8: ch.33 A Little and Then a Little
 - `9b8aa291` 2026-12-30 07:34 IST: Book 8: ch.32 Both Hands
 - `fda4cf34` 2026-12-30 07:33 IST: Book 8: claim ch.32-35
 - `3292064d` 2026-12-30 07:30 IST: Standing rule: show each chapter on the side panel the moment it is drafted
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `933e4b35` 2026-12-28 18:54 IST: Claim Book 8 ch.31
 - `deec2f72` 2026-12-28 18:50 IST: Book 8: ch.28, 29, 30
 - `d09ee735` 2026-12-28 18:49 IST: Claim Book 8 ch.28-30
-- `339742f8` 2026-12-28 18:48 IST: Book 8 ch.27: drop unproven distance, fix Gaffer line that clashed with B6/B7
