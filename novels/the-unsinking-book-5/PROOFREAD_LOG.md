@@ -30,5 +30,28 @@ ch.07 READ FIXED VERIFIED (commits 8e05e916 and 4846df74, 2026-12-22 IST, third 
 ch.08 READ FIXED VERIFIED (commit d37b3d10, 2026-12-22 IST, third Zia chat session). Read in full from the live file against ch.1 to 7, the beat map and Books 1 to 4. Fixed: "a boot leaving a bog" had no precedent in Books 1 to 4 (now mud). Checked and left: three days after the note (the eighteenth); the week running out on the thirteenth and five days over; the masons coming the next morning (the nineteenth); the Speaker's second locked thing said once; Dross named as the Witness, Warden of the Fourth Terrace, Slate; Henrik Ferrow; Mistress Thale and her eleven years of pension; the goose listed as a fixture; the bun callback; poker, drawer, spectacles, barrel and platform all appear in Books 1 to 4; "crock" is the ch.5 coinage.
 ch.09 READ FIXED VERIFIED (commit 57cb2b6c, 2026-12-22 IST, third Zia chat session). Read in full from the live file against ch.1 to 8, the beat map and Books 1 to 4. Fixed: "kitchen tongs", "carthorse" and "stenciled" had no precedent in Books 1 to 4 (now kitchen poker, horse, painted); two uncontracted lines in speech ("We have a Witness", "We have an hour") now contracted. Checked and left: the nineteenth day of spring at noon; Perrin Vey (Storekeeper, B1 to B4); the washing line a finger short against the fathom rod; the goose tagged FIXTURE; Dross's "enter that the lad was on the Rim"; the OUT column in the House Book and the roll entry of five names; Anselm's nine hours on the rope and a week without his own name (set in ch.5, "the Sixth"); Cindra's ninety fathoms against the seventy of damp bedding (ch.6 and ch.7 sums); the lantern line of six Wardens, a pass in eighty counts; Brindle on the bucket by the new brick, "Very interesting hole" (B4 ch.10 "Very interesting wall"); the slack the Well gives for an hour.
 
+
+### Read-through of 2026-12-31 IST, ch.6 to 25 (read in full from the live files; facts script run; not a full CROSS_BOOK_FACTS.md check)
+ch.06 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: lantern count logic (we go on 'Go', till eighty).
+ch.07 READ (2026-12-31 IST, Claude chat with Zia; live text at 6b5929f). No change.
+ch.08 READ (2026-12-31 IST, Claude chat with Zia; live text at 6b5929f). No change.
+ch.09 READ (2026-12-31 IST, Claude chat with Zia; live text at 6b5929f). No change.
+ch.10 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: harp simile; Loam Stone matched to Book 1 (gray, table height, cracked; Emrys had sat there three springs).
+ch.11 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: Ferrow is a former Examiner; the notice; station simile.
+ch.12 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: post box simile; 'Stenciled' to 'Painted'.
+ch.13 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: days since the mill.
+ch.14 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: cord already handed back.
+ch.15 READ FIXED VERIFIED (commit 6b5929f, 2026-12-31 IST, Claude chat with Zia). Fixed: Warden count; line order on the Stair.
+ch.16 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: Tarn's boy comes down the ramp; the Speaker, not Linnea, inked Dross's name; Ferrow back on the Shelf.
+ch.17 READ (2026-12-31 IST, Claude chat with Zia; live text at 59116aa). No change.
+ch.18 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: repeated line; three failed Rites; where Linnea said 'Don't lift'; the Stair callback.
+ch.19 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: Old Wall heard of for one day; 'tallest of us'.
+ch.20 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: rope order (Linnea then Lucan); Dross's pace count; Ferrow's distance.
+ch.21 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: 'first laugh in a week'.
+ch.22 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: Haskell never gave the hauler's answer.
+ch.23 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: they reach the Fifth in the afternoon (ch.24 has Ferrow there since noon).
+ch.24 READ FIXED VERIFIED (commit 59116aa, 2026-12-31 IST, Claude chat with Zia). Fixed: station simile.
+ch.25 READ (2026-12-31 IST, Claude chat with Zia; live text at 59116aa). No change.
+
 ## Open items (nothing is closed until it is stamped)
 - 2026-12-22 (IST, late), prose pass after ratings (claims of this morning were over 12 hours old): 13 "I should like" lines and 15 repeated "like a hand / the way a" similes varied in ch.1, 2, 4, 5, 8, 11, 12, 13, 16, 17, 19, 20, 21, 26, 27, 28, 32, 38. Targeted edits only, not a chapter read; stamps are unchanged.
