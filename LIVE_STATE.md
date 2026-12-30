@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `2e68ffc9` (2026-12-30 13:25 IST).
+Built from commit `3dc05e71` (2026-12-30 14:19 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2026-12-30 09:13 IST | 2026-12-30 09:13 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 13:25 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2026-12-30 13:26 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `3dc05e71` 2026-12-30 14:19 IST: Unsinking: claim Book 3 ch.11-40 deep read
+- `e7f174ef` 2026-12-30 13:25 IST: Unsinking: rebuild fact indexes
 - `2e68ffc9` 2026-12-30 13:25 IST: Unsinking B3 ch.6-10 deep read, burned-thumb canon fix (ch.8, 25, 26); handoff
 - `30f3b7f6` 2026-12-30 13:25 IST: Unsinking: rebuild fact indexes
 - `cd3a667d` 2026-12-30 13:25 IST: Unsinking B3 ch.1-5: deep read, fixed ch.1, 3, 5; claim ch.6-10
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `87b25b06` 2026-12-30 11:56 IST: Unsinking B2 ch.21-25: deep read, fixed ch.22 and ch.23
 - `8ef459f4` 2026-12-30 11:55 IST: Unsinking: claim Book 2 ch.21-25 deep read
 - `1fac8e7f` 2026-12-30 11:54 IST: Unsinking: B2 ch.16-20 stamps, release claim, handoff at ch.21
-- `65870f7f` 2026-12-30 11:53 IST: Unsinking B2 ch.16-20: deep read, fixed ch.16 and ch.20
-- `a923e983` 2026-12-30 11:52 IST: Unsinking: claim Book 2 ch.16-20 deep read
