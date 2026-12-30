@@ -80,7 +80,7 @@ Anselm got up off the bucket and stood over me with the broom.
 
 "Loam, in my second year. The ranking was the same, and so was the beam." He looked out at the iron. "I was sick over the side halfway. I'm told it's still falling."
 
-I laughed, and couldn't stop for a moment, and he waited with his face blank. It was the longest speech he had made to me that autumn, and I understood that it was a gift, and that he would deny it if I thanked him.
+I laughed, and couldn't stop for a moment, and he waited with his face blank. He didn't hand out stories about himself. I understood that this one was a gift, and that he would deny it if I thanked him.
 
 "Nobody saw," he said. "That's why you're hearing it."
 
@@ -110,13 +110,13 @@ He was quiet so long that I thought he hadn't heard. The wind came up the shaft 
 
 "I can count. It's the whole of my trade." He picked up the bucket. "Breakfast."
 
-I sat the long room all that day with my hand under the desk. Ferrow's chair stood at the back, and his pen moved when I breathed. The cold lay under my palm like a dog that has been walked and wants more. Wyn sat beside me and gave me half a bun and a full account of what the first-years believed happened to a person who fell down the shaft. I won't repeat it. It had a goat in it. Linnea, across the aisle, wrote the number sixty-six on the inside of her wrist and underlined it, and when I looked at her she didn't look back, which was how I knew she had counted it too.
+I sat in the long room all that day with my hand under the desk. Ferrow's chair stood at the back, and his pen moved when I breathed. All day the cold lay under my palm, rested and wanting more. Wyn sat beside me and gave me half a bun and a full account of what the first-years believed happened to a person who fell down the shaft. I won't repeat it. It had a goat in it. Linnea, across the aisle, wrote the number sixty-six on the inside of her wrist and underlined it, and when I looked at her she didn't look back, which was how I knew she had counted it too.
 
 At the gate, when the lessons were done, Anselm gave me my grounds hours. "Stand again at dusk," he said. "By yourself. I shall not ask how long."
 
 So I went back.
 
-The yard was emptying. A few houses' men in good coats stood by the wheel house arch with their hands behind them, saying nothing to each other in the way of men who are paid to look. I went round the wheel house and came out by the shaft, and I stopped at the corner with my hand on the stone.
+The yard was emptying. A few men from the great houses, in good coats, stood by the wheel house arch with their hands behind them, saying nothing to each other in the way of men who are paid to look. I went round the wheel house and came out by the shaft, and I stopped at the corner with my hand on the stone.
 
 Somebody was already on the beam.
 
@@ -130,7 +130,7 @@ He was good. He had the beam the way a person has a stair he has climbed all his
 
 He stopped.
 
-It was the middle. He stood on the exact center of the beam, with gray on either hand and nothing under his boots, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
+It was the middle. He stood on the exact center of the beam, with gray on either hand and nothing under the iron, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
 
 He stood for the length of a long breath. Then, in four careful steps, he turned himself round on the iron, as one turns a loaded cart in a narrow lane, and walked back to the near rail. He didn't run. He stepped off the lip and stood there with his hands on his knees.
 
