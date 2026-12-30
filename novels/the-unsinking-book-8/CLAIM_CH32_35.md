@@ -1,0 +1,1 @@
+🔒 Book 8 ch.32, 33, 34, 35: WRITING CLAIM, Claude (chat with Zia), 2026-12-30 IST, on Zia's instruction. Replaces the ch.32-33 claim in CLAIM_CH31.md (those drafts never reached the repo). Do not draft or edit ch.32 to 35 until this file says RELEASED.
