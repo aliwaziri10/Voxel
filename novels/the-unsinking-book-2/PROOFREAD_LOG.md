@@ -65,3 +65,8 @@ ch.17 DEEP READ 2026-12-30. No change.
 ch.18 DEEP READ 2026-12-30. No change.
 ch.19 DEEP READ 2026-12-30. No change.
 ch.20 DEEP READ 2026-12-30. FIXED: Anselm's imitation of Ferrow was two days before (ch.18, day thirty-four), not "the day before".
+ch.21 DEEP READ 2026-12-30. No change.
+ch.22 DEEP READ 2026-12-30. FIXED: Linnea's word was "copied over a gloved shoulder", but in ch.21 she read it from a page at the end of a trestle with Ferrow's gloves off. Open, left: the "east wall" sun note.
+ch.23 DEEP READ 2026-12-30. FIXED: twelve ruins on the shelf when the twelfth had been rolled back into a ball; now eleven.
+ch.24 DEEP READ 2026-12-30. No change.
+ch.25 DEEP READ 2026-12-30. No change.
