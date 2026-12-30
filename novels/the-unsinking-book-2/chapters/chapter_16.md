@@ -12,7 +12,7 @@ I wasn't demonstrating anything. I was standing in the long room at the end of t
 
 "Then it has a gap."
 
-A small sharp tap came at my ankle. That was the signal, and I wouldn't have chosen it. Down by my boot a hand came out from under the bench, grey with dust, and made a fist, and went back in, and I knew from the way the satchel slid after it that four sins had just been joined by a good deal of rock.
+A small sharp tap came at my ankle. That was the signal, and I wouldn't have chosen it. Down by my boot a hand came out from under the bench, gray with dust, and made a fist, and went back in, and I knew from the way the satchel slid after it that four sins had just been joined by a good deal of rock.
 
 "Master Thale."
 
@@ -32,7 +32,7 @@ We went. Wyn came out last, under the lee of Fitch's elbow, walking very straigh
 
 "You were splendid," said Fitch.
 
-"I was under a bench for the length of a lesson. I thought I was going to be the heaviest thing in the room." He opened the satchel. Four buns sat in the bottom, a little flattened. Over them, grey and sharp and glittering where the lamp caught it, lay a heap of broken Shale the size of a hand. "She said the corner. She didn't say it would look like that."
+"I was under a bench for the length of a lesson. I thought I was going to be the heaviest thing in the room." He opened the satchel. Four buns sat in the bottom, a little flattened. Over them, gray and sharp and glittering where the lamp caught it, lay a heap of broken Shale the size of a hand. "She said the corner. She didn't say it would look like that."
 
 "It looks like the right rock," said Linnea, who had come limping up the back path as we crossed it with her pole going like a clock. She didn't ask how. She took a chip out with two fingers, held it to the light, and a look went across her face that I had learned to be afraid of. It was the look of a girl who had just been handed the next page. "Shed. Now. Fitch, bring the girl."
 
@@ -90,7 +90,7 @@ It didn't stop. The truck went on toward the wheel house, smooth and quiet, and 
 
 "Then he's busy," said Linnea. She let out a breath, and the cuff came out of her fingers. "Good. I should like him busy."
 
-Then she lifted the cuff out and put a chip of the Shale from the satchel in its place. It was a plain grey chip no wider than the cuff. The arm went down so hard that the pan clanged against its stop, and the needle ran off the end of the dial and stuck there, shivering.
+Then she lifted the cuff out and put a chip of the Shale from the satchel in its place. It was a plain gray chip no wider than the cuff. The arm went down so hard that the pan clanged against its stop, and the needle ran off the end of the dial and stuck there, shivering.
 
 Nobody said anything. The lamp hissed.
 

@@ -10,7 +10,7 @@ My half went out from under me. I hit it with my chest and hooked both arms over
 
 Lucan was on the far leaf, a pace from me, and the pace had become the width of a room.
 
-His sack went first. The iron dropped and his hands flew open, and the House weight turned once in the air with its grey wax shining and went down into the dark. I didn't hear it land. I never heard it land. Then his hands found the metal, and he did what a Clay hand does. The iron went soft under his fingers and took the shape of them, two deep grips, and he hung from them with his face against the leaf and his boots kicking at nothing.
+His sack went first. The iron dropped and his hands flew open, and the House weight turned once in the air with its gray wax shining and went down into the dark. I didn't hear it land. I never heard it land. Then his hands found the metal, and he did what a Clay hand does. The iron went soft under his fingers and took the shape of them, two deep grips, and he hung from them with his face against the leaf and his boots kicking at nothing.
 
 For a moment I thought he had it.
 
@@ -18,7 +18,7 @@ For a moment I thought he had it.
 
 "Hold on."
 
-"I'm holding. It's a bad iron." He turned his face against the leaf and looked at me, and I saw that he knew exactly what my wrist was asking. "The whole yard is watching, and a man in a grey coat is writing it down. Don't give yourself away for me."
+"I'm holding. It's a bad iron." He turned his face against the leaf and looked at me, and I saw that he knew exactly what my wrist was asking. "The whole yard is watching, and a man in a gray coat is writing it down. Don't give yourself away for me."
 
 I had no answer for that. I had a hand on the iron and a cold in my wrist, and he was telling me, with his boots over the dark, to keep a secret he had kept for me all autumn.
 
@@ -32,7 +32,7 @@ I reached for it the old way. A hair of the cold, to take his weight off him as 
 
 I looked at what I was holding.
 
-I had held it since the first week of term. It had gone everywhere with me, in a hand that had also held a rope and a nail and a belt and a feather, and I had never once let the fingers go slack. I had told myself it was fairness. I had told myself it was memory. It was a thousand small things: a look at my bare wrist, a coat pressed with love, a nod I hadn't asked for, a list with his name at the head of it and mine at the foot. He had been given everything I wanted and had carried it like a bucket he wasn't allowed to spill. In the bean rows and on the roof and at the foot of the list with a clerk's brush drying over my name, I had held it, and when he came to the shed in the night and sat on my bucket, I had held it harder. A name. A small grey weight, the size of a river stone, and it had made my arm tired for a season. It was the heaviest thing I owned, and it weighed nothing at all.
+I had held it since the first week of term. It had gone everywhere with me, in a hand that had also held a rope and a nail and a belt and a feather, and I had never once let the fingers go slack. I had told myself it was fairness. I had told myself it was memory. It was a thousand small things: a look at my bare wrist, a coat pressed with love, a nod I hadn't asked for, a list with his name at the head of it and mine at the foot. He had been given everything I wanted and had carried it like a bucket he wasn't allowed to spill. In the bean rows and on the roof and at the foot of the list with a clerk's brush drying over my name, I had held it, and when he came to the shed in the night and sat on my bucket, I had held it harder. A name. A small gray weight, the size of a river stone, and it had made my arm tired for a season. It was the heaviest thing I owned, and it weighed nothing at all.
 
 Anselm had said: don't try to find out in a fall. I wasn't trying. It found out me.
 
@@ -66,7 +66,7 @@ It came from the soles of my boots, as if I had stepped into a river in the dead
 
 "Lean," I said, aloud, to nobody.
 
-We slid. The east wall slid by, courses of black block with the sun on them, and Lucan swung against me, and I got my other arm round him. Below us a long shelf came up out of the dark, the old lamp ledge where the lamp men had sat in the days when the shaft was lit, two paces wide and as long as a barn. I leaned toward it. The air leaned with me. Our boots touched stone, and scraped, and the sack on my back dragged its grey wax across the blocks with a shriek, hanging in Cindra's hitch as it had hung under the beam and over the Well, because the hitch didn't slip, and that was what it was for, and we went down the ledge on our sides in a long slow slide, and stopped against the wall with a bump as gentle as a bun on a plate.
+We slid. The east wall slid by, courses of black block with the sun on them, and Lucan swung against me, and I got my other arm round him. Below us a long shelf came up out of the dark, the old lamp ledge where the lamp men had sat in the days when the shaft was lit, two paces wide and as long as a barn. I leaned toward it. The air leaned with me. Our boots touched stone, and scraped, and the sack on my back dragged its gray wax across the blocks with a shriek, hanging in Cindra's hitch as it had hung under the beam and over the Well, because the hitch didn't slip, and that was what it was for, and we went down the ledge on our sides in a long slow slide, and stopped against the wall with a bump as gentle as a bun on a plate.
 
 I lay there with the taste of iron in my mouth and my teeth ringing, and I didn't try to stand.
 

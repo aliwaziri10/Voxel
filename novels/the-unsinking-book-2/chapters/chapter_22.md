@@ -24,7 +24,7 @@ I had been keeping it, because I couldn't help it. It had been forty on the fift
 
 "Good. Now look at the feather."
 
-I looked. It was brown and grey and ragged along one vane, and it was standing straight up from my fingers like a flag in a gale, in a wind I could hardly feel on my skin.
+I looked. It was brown and gray and ragged along one vane, and it was standing straight up from my fingers like a flag in a gale, in a wind I could hardly feel on my skin.
 
 "What's the air doing?"
 
@@ -68,7 +68,7 @@ I opened my eyes without being told. The yard had started, as it does, all at on
 
 "They're looking at their tea."
 
-I had my eyes on the beam instead, which was worse. It ran out from the foot of the rail into the grey, flat and black and no wider than two hands. At the middle of it the iron had a bright scrape the width of a heel, which the damp hadn't managed to dull, and I thought of a boy going out and stopping, and standing, and coming back, again and again in the dusk with nobody to see him. I looked away from it.
+I had my eyes on the beam instead, which was worse. It ran out from the foot of the rail into the gray, flat and black and no wider than two hands. At the middle of it the iron had a bright scrape the width of a heel, which the damp hadn't managed to dull, and I thought of a boy going out and stopping, and standing, and coming back, again and again in the dusk with nobody to see him. I looked away from it.
 
 The gust came without a warning.
 
@@ -100,11 +100,11 @@ The lamp watch's old man had come up the rail while we talked, and he stopped at
 
 "No. I held it the once." Anselm looked out at the Well. "A man who holds your belt teaches you to lean on it. You may lean on the post. The post hasn't complained."
 
-So I stood. The wind came up and the feather lifted and my wrist said what it always said, and I didn't answer it. And because it was the wrong time to, I thought of a narrow column ruled down the margin of a grey page, and the word Linnea had copied over a gloved shoulder, and the numbers she had inked on the inside of her wrist that morning: thirty-three days to the beam and forty-three to the second weighing. Fear is very patient. It waits until your hands are busy with another thing. I put it on the iron post with the rest, and said the gate, and stood.
+So I stood. The wind came up and the feather lifted and my wrist said what it always said, and I didn't answer it. And because it was the wrong time to, I thought of a narrow column ruled down the margin of a gray page, and the word Linnea had copied over a gloved shoulder, and the numbers she had inked on the inside of her wrist that morning: thirty-three days to the beam and forty-three to the second weighing. Fear is very patient. It waits until your hands are busy with another thing. I put it on the iron post with the rest, and said the gate, and stood.
 
 "Again," said Anselm. "Not the feather. A feather has too much to say."
 
-He pulled a loose grey thread from the cuff of his sleeve, which took a while, and held it up between finger and thumb, so fine that I could see it only against the black of the wall. "Watch what a thread does. It has no opinions. That's why I use it."
+He pulled a loose gray thread from the cuff of his sleeve, which took a while, and held it up between finger and thumb, so fine that I could see it only against the black of the wall. "Watch what a thread does. It has no opinions. That's why I use it."
 
 He held it out past the lip and let go.
 
@@ -132,7 +132,7 @@ East. The thread climbed and curled and slid across to the far side and hung in 
 
 "I like this," I said.
 
-I said it to the shaft. It came out louder than I had meant, and it went away across the black blocks and the grey, and nothing answered. Anselm didn't turn his head.
+I said it to the shaft. It came out louder than I had meant, and it went away across the black blocks and the gray, and nothing answered. Anselm didn't turn his head.
 
 "The shaft won't repeat it," he said.
 
@@ -146,7 +146,7 @@ I didn't know what to say to that, so I held out my hand for another thread, and
 
 He drew a last thread from his cuff, a longer one, paler than the others, nearly white, and he held it out past the lip with his arm as steady as a rail, and let go.
 
-It rose. I felt the breath of the Well come up against my shins as it had all morning, cold and steady, and the thread rose with it, a hand over the rail, two hands, as a thread should. Then it stopped. It hung in the middle of the throat of the shaft, where there was nothing to hold it, with the long cold breath still pouring up past it, and it hesitated, the way a man stops at a door he thought was his. And it turned. It turned over once, and went down. It went down along the black blocks against the whole breath of the Well, quite slowly, a pale line dwindling into the green and then the grey, and I lost it at the place where I always lost things.
+It rose. I felt the breath of the Well come up against my shins as it had all morning, cold and steady, and the thread rose with it, a hand over the rail, two hands, as a thread should. Then it stopped. It hung in the middle of the throat of the shaft, where there was nothing to hold it, with the long cold breath still pouring up past it, and it hesitated, the way a man stops at a door he thought was his. And it turned. It turned over once, and went down. It went down along the black blocks against the whole breath of the Well, quite slowly, a pale line dwindling into the green and then the gray, and I lost it at the place where I always lost things.
 
 I felt the air on my shins. It was still coming up.
 
@@ -154,4 +154,4 @@ I felt the air on my shins. It was still coming up.
 
 "What is?"
 
-He didn't answer. He had taken a step back from the rail, a thing I had never in all that autumn seen him do, and he stood looking at the place in the grey where the thread had gone, with the broom held upright in both hands like a staff.
+He didn't answer. He had taken a step back from the rail, a thing I had never in all that autumn seen him do, and he stood looking at the place in the gray where the thread had gone, with the broom held upright in both hands like a staff.

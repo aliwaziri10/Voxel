@@ -34,7 +34,7 @@ Fitch laughed so hard that the stool gave up and he finished on the floor. Lowel
 
 "A generous act," said a pleasant voice from the doorway. "I thought so at the time."
 
-Ferrow hadn't knocked. He never seemed to need to. Doors in the House opened for him as if they had been told. He crossed to the armchair, sat down in the dent of himself, and laid the grey book on his knee, and the room rearranged itself to be looked at. Linnea slid her ledger under her coat. It was exactly what I had done with my belt all spring, and I thought that we were all carrying our evidence under our coats now.
+Ferrow hadn't knocked. He never seemed to need to. Doors in the House opened for him as if they had been told. He crossed to the armchair, sat down in the dent of himself, and laid the gray book on his knee, and the room rearranged itself to be looked at. Linnea slid her ledger under her coat. It was exactly what I had done with my belt all spring, and I thought that we were all carrying our evidence under our coats now.
 
 "Do go on, Idris. I came only to hear the end." He smiled at Lucan, and Lucan stiffened. "I said very neat in the yard, Master Valcourt, and I meant it. I've only been wondering what the yard will make of it. A Valcourt shapes House iron into a stair for the auditor, before every house on the Rim." He said it to the window. "A yard likes a tale. I should hate for it to choose the wrong one."
 
@@ -76,7 +76,7 @@ Linnea leaned toward the page. The thumb pressed down, and she leaned back.
 
 He gave it as he would give an order to the cook. Lessons in the long room from the morning. Grounds hours before and after. The ranking, he said, would be run in the open shaft on the seventy-first day of autumn, and he said it now so that nobody could tell him later they hadn't been told. Every ranked student crossed over the shaft in front of the houses that sent men to watch, and the Terraces read a boy's whole life off what they saw. A rank at the foot of the list was a place in the cages for good. A rank at the head was a Terrace.
 
-The open shaft was the one beside the wheel house that had never been given a roof, a square throat in the yard with a rail around it and grey air going down. I had walked round it all my life and never once looked into it for longer than it takes to swallow.
+The open shaft was the one beside the wheel house that had never been given a roof, a square throat in the yard with a rail around it and gray air going down. I had walked round it all my life and never once looked into it for longer than it takes to swallow.
 
 He didn't look at me. "Master Thale doesn't cross. An auditor isn't on the list."
 
@@ -104,7 +104,7 @@ Lowell turned to me. "You may decline. It costs you nothing but the good opinion
 
 "The Book does allow it," said Ferrow, "though I find the yard remembers."
 
-I thought about it for the length of one breath. I had no Band. I had no Gift I could show anyone without losing everything, and the boy waiting for my answer could shape iron as if it were warm wax. A sensible person would have said no and gone to supper. Across the room the man in the armchair, who had counted me on a roof that morning for doing nothing, sat with his pen over the grey book and waited to see what I would do with a choice.
+I thought about it for the length of one breath. I had no Band. I had no Gift I could show anyone without losing everything, and the boy waiting for my answer could shape iron as if it were warm wax. A sensible person would have said no and gone to supper. Across the room the man in the armchair, who had counted me on a roof that morning for doing nothing, sat with his pen over the gray book and waited to see what I would do with a choice.
 
 But I had been refused by a stone in front of the whole of Highmarch, and I had learned that a boy who has been refused by a stone doesn't take his refusals from a coat.
 
@@ -112,7 +112,7 @@ But I had been refused by a stone in front of the whole of Highmarch, and I had 
 
 Lucan nodded once, hard, like a man driving a nail. I opened my mouth, to thank him for the iron or to say anything at all, and he said, fast and low, "Don't say anything," as he had in the yard, and went out. The door closed behind him with great care. That's how a proud boy slams a door.
 
-Ferrow rose and brushed the grey book as if it had been dusty, and smiled around the room at each of us in turn. "A contest is a clean thing," he said. "It settles a yard. I shall bring a chair."
+Ferrow rose and brushed the gray book as if it had been dusty, and smiled around the room at each of us in turn. "A contest is a clean thing," he said. "It settles a yard. I shall bring a chair."
 
 "I wonder how you came to be reading page nineteen this afternoon, Henrik," said Lowell.
 

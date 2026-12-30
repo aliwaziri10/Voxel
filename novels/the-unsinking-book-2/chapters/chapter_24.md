@@ -20,7 +20,7 @@ Terrace Two was a town cut into the wall rather than built against it. The house
 
 The Rite court lay at the end of the street, cut back into the rock like a half moon, with a bench along the curved wall and a single lamp on a hook. In the middle of it stood the Clay Stone.
 
-I had expected a cousin of the Loam Stone, grey and the height of a table, with a crack across the top like a river on a map. This was the same height and the same squat shape and had nothing else in common. It was the color of wet brick, and smooth, and where the Loam Stone had its crack this one had a shallow hollow in the top, the size of a hand, polished by every palm that had ever been laid in it. It looked like the place on a bench where somebody has been sitting.
+I had expected a cousin of the Loam Stone, gray and the height of a table, with a crack across the top like a river on a map. This was the same height and the same squat shape and had nothing else in common. It was the color of wet brick, and smooth, and where the Loam Stone had its crack this one had a shallow hollow in the top, the size of a hand, polished by every palm that had ever been laid in it. It looked like the place on a bench where somebody has been sitting.
 
 Beside it, on a stool, sat the Shale girl. I knew the ink on her sleeves before I knew her face.
 
@@ -96,7 +96,7 @@ The Witness didn't move. She looked at the page on her board with her pen above 
 
 I went back to the bench and sat down.
 
-The long grey end of the night was the worst of it, and I won't make it better than it was. Fitch fought sleep in a dozen small ways, with his boot heels and his teeth and a handful of cold water from the cup by the door, and between the fights he talked, in a flat tired voice that didn't sound like him. He talked about the barrow. He talked about his mother again, and the cart he had pushed as a small boy, and what a stone looks like when you've carried it and what it looks like when you haven't. Once he stopped in the middle of a word and sat with his mouth a little open, and I pinched his arm hard, and he said "Thank you" with great dignity and went on.
+The long gray end of the night was the worst of it, and I won't make it better than it was. Fitch fought sleep in a dozen small ways, with his boot heels and his teeth and a handful of cold water from the cup by the door, and between the fights he talked, in a flat tired voice that didn't sound like him. He talked about the barrow. He talked about his mother again, and the cart he had pushed as a small boy, and what a stone looks like when you've carried it and what it looks like when you haven't. Once he stopped in the middle of a word and sat with his mouth a little open, and I pinched his arm hard, and he said "Thank you" with great dignity and went on.
 
 "Em. Tell me about the crack."
 
@@ -114,11 +114,11 @@ I looked at the hollow in the top of the Clay Stone, worn by a thousand palms. I
 
 "A thumb," said Fitch. He said it as if it were a good bun. "I can look at a thumb."
 
-The lamp went out by itself a little before the light came. The court wasn't dark, because the far end of the street had begun to turn grey, and a long wedge of cold daylight was sliding down the opposite wall of the Well, slow as a tide, until it reached the gap at the end of the street and laid a pale square on the floor at the Witness's feet. She stood up. Her pen was in her hand and her page was blank. I don't think she had written one word since I came into the court.
+The lamp went out by itself a little before the light came. The court wasn't dark, because the far end of the street had begun to turn gray, and a long wedge of cold daylight was sliding down the opposite wall of the Well, slow as a tide, until it reached the gap at the end of the street and laid a pale square on the floor at the Witness's feet. She stood up. Her pen was in her hand and her page was blank. I don't think she had written one word since I came into the court.
 
-Fitch stood up too. It took him two tries. He was grey in the face and his hair stood up on one side, and his Loam Band had slid down to the bones of his wrist, and he held himself in the grey square of light with his heels together like a boy being measured for a coat. He hadn't touched the Stone. He hadn't slept. I thought of the barrow, and the rope, and the best barrow in the House, and I thought that I had never seen anyone look so entirely like a person who was going to do it.
+Fitch stood up too. It took him two tries. He was gray in the face and his hair stood up on one side, and his Loam Band had slid down to the bones of his wrist, and he held himself in the gray square of light with his heels together like a boy being measured for a coat. He hadn't touched the Stone. He hadn't slept. I thought of the barrow, and the rope, and the best barrow in the House, and I thought that I had never seen anyone look so entirely like a person who was going to do it.
 
-The Witness took the glass from its hook on the wall, a long glass with grey sand in it, and set it upright on the ledge beside the Stone. She didn't turn it. She stood looking at the Stone for a moment, and then at me, and then at the Stone.
+The Witness took the glass from its hook on the wall, a long glass with gray sand in it, and set it upright on the ledge beside the Stone. She didn't turn it. She stood looking at the Stone for a moment, and then at me, and then at the Stone.
 
 I hadn't planned to. I walked over to it while she was looking, and I laid two fingers against the brick-colored flank, quickly, as a man tests the iron.
 
@@ -128,4 +128,4 @@ It was cold the way a step is cold. It was the cold of the Loam Stone in the spr
 
 "They're always cold when the Rite starts," said the Shale girl.
 
-I hadn't asked. I hadn't said a word. I turned my head, and she was looking at the glass, and then at the lamp that had gone out, and then at the grey square of light on the floor, at anything in that court but me.
+I hadn't asked. I hadn't said a word. I turned my head, and she was looking at the glass, and then at the lamp that had gone out, and then at the gray square of light on the floor, at anything in that court but me.

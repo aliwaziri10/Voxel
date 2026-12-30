@@ -78,7 +78,7 @@ Three places ahead of us stood Lucan Valcourt, in a coat that someone had presse
 
 By the time we reached the arch I could see the table. It was a long board on trestles, and at the near end stood a beam scale of black iron, hip high, with a pan hung from each arm. In the left pan sat a copy of the House weight, a squat brass cylinder the size of a loaf, with a ring on top and one side worn bright by hands. Behind the scale a young man with ink to his wrists was unbuckling Bands, setting them in the right pan and reading the beam. He was the new storekeeper. The old one had gone below to the cut gangs, and this one had all ten fingers and showed them to anyone who looked at him, as a point in his favor.
 
-At the far end sat Ferrow, in a clean grey coat, with the small grey book shut under his palm and the pleasant look of a man at a christening. Lowell stood behind his chair with the House Book under his arm and the look of a man at a different sort of occasion.
+At the far end sat Ferrow, in a clean gray coat, with the small gray book shut under his palm and the pleasant look of a man at a christening. Lowell stood behind his chair with the House Book under his arm and the look of a man at a different sort of occasion.
 
 I watched three Bands go on the pan. A girl from the upper years slid her Slate cuff over her knuckles and laid it down. The beam sank, trembled, and lay level.
 
@@ -102,7 +102,7 @@ She went up to the table when she was called, laid her Loam cuff on the pan, and
 
 "Good morning, Master Ferrow. I have no Band."
 
-"I know. The hall was most clear, and I was there." He folded his hands on the grey book. "A person is weighed whether or not he's banded. The House Book says an auditor is House while he audits. Idris wrote it himself, I believe, in the spring."
+"I know. The hall was most clear, and I was there." He folded his hands on the gray book. "A person is weighed whether or not he's banded. The House Book says an auditor is House while he audits. Idris wrote it himself, I believe, in the spring."
 
 "I did," said Lowell, to the air above the scale. "And have regretted most of it since."
 
@@ -138,4 +138,4 @@ A few people near the front laughed. Ferrow smiled at them too, at each in turn,
 
 I had never been inside the Weighing Hall. Everyone knew it, the way everyone knew the cellar of a house they didn't live in: a room cut into the living rock beneath the wheel house, with one door and no window. I had stood in the weigh-house behind the Proving Court in the spring and felt my own strength fall to a quarter under its roof of rock, and Ferrow had sat in the front row watching, quite pleased.
 
-He handed the belt back himself. It was cold from his hands. I looked down to buckle it on, and the page open in front of him showed over the edge of the grey book. It was ruled already, in the clerk's square hand: five lines, one for each stone, and a narrow column down the right headed marks. Beside the fourth line stood a single tally. The other four were blank. Below them, where there were no stones, he had ruled room for more.
+He handed the belt back himself. It was cold from his hands. I looked down to buckle it on, and the page open in front of him showed over the edge of the gray book. It was ruled already, in the clerk's square hand: five lines, one for each stone, and a narrow column down the right headed marks. Beside the fourth line stood a single tally. The other four were blank. Below them, where there were no stones, he had ruled room for more.

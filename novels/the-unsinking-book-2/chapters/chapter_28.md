@@ -30,7 +30,7 @@ Under it ran Lowell's name, in his cramped hand.
 
 I stood in front of the notice with the whole yard at my back and thought about the brass loaf.
 
-I hadn't thought of it in days. It sat in the left pan in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House its twin had weighed down the pan and sent me away with no Band and the word *light*. The true loaf was a thing of the Hall. It would never leave the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with grey wax by a man with a small grey book.
+I hadn't thought of it in days. It sat in the left pan in my mind, small and gold and exactly the size of a loaf from the third terrace ovens, and in my first hour in the House its twin had weighed down the pan and sent me away with no Band and the word *light*. The true loaf was a thing of the Hall. It would never leave the Hall, which was the one place in the House where a weight was a fact and not a verdict. What was on this notice was a different weight, and I knew it before I had done the thinking, the way one knows a step in the dark. It would be a sack, a sealed leather sack cast to House weight and stamped shut with gray wax by a man with a small gray book.
 
 It wasn't a rule for a contest. It was a rule for me.
 
@@ -84,7 +84,7 @@ Lowell came out onto the step then with a hammer in one hand, which I hadn't kno
 
 "By the clerk of the House." He didn't smile, and he didn't look at anything. "As the Book provides."
 
-That was when I saw Ferrow. I hadn't seen him come, which is how he comes. He was at the far end of the step, in his clean grey, with the small grey book held shut against his chest in both gloves, and he was doing the thing he does with his face, which is to hold it still in the shape of a friendly one. He wasn't looking at the notice, and he wasn't looking at Lowell. His eyes rested on me, across the whole width of the yard, for as long as it takes to read a short line.
+That was when I saw Ferrow. I hadn't seen him come, which is how he comes. He was at the far end of the step, in his clean gray, with the small gray book held shut against his chest in both gloves, and he was doing the thing he does with his face, which is to hold it still in the shape of a friendly one. He wasn't looking at the notice, and he wasn't looking at Lowell. His eyes rested on me, across the whole width of the yard, for as long as it takes to read a short line.
 
 Then he inclined his head, very slightly, and went in.
 

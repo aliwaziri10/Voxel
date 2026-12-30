@@ -2,11 +2,11 @@
 
 Fitch's hand fitted the hollow, and that was the first thing that frightened me.
 
-I had thought it would be too small, or too large, and that he would have to ask the Stone for room. It took his palm as a shoe takes a foot. He laid it down in the worn dish at the top, with his fingers spread, and his thumb found the bright flat on the far lip without looking, and stayed there. The Witness turned the glass. The grey sand began to run, and the grey square of morning on the floor moved a finger's breadth toward the wall.
+I had thought it would be too small, or too large, and that he would have to ask the Stone for room. It took his palm as a shoe takes a foot. He laid it down in the worn dish at the top, with his fingers spread, and his thumb found the bright flat on the far lip without looking, and stayed there. The Witness turned the glass. The gray sand began to run, and the gray square of morning on the floor moved a finger's breadth toward the wall.
 
 I watched his hand in the dish, and I thought of my own palm on the flank of that Stone in the black middle of the night, and of how it had given back my own heat and a good deal more. There was nothing of that in it now. It sat there under his palm as stone sits in a quarry, and the Shale girl, who had sat beside it for a whole night, didn't so much as glance at it. She watched Fitch's face. She watched it so hard that I had the feeling she was looking at it so as not to look at anything else.
 
-"The candidate holds the sack and holds his Gift against the Pressure of the Terrace until the last grain has fallen," said the Shale girl. Her voice shook on the first word and steadied on the rest. "He is allowed to use the Gift he has. He is not allowed to use the one he is asking for." She took the sack from the box under the bench, a grey canvas bag stamped with the House seal and twice the size of the one I remembered from the Loam court, and set it in his right hand. His arm dipped at the wrist and came up again. "Master Pennywhistle, your Gift?"
+"The candidate holds the sack and holds his Gift against the Pressure of the Terrace until the last grain has fallen," said the Shale girl. Her voice shook on the first word and steadied on the rest. "He is allowed to use the Gift he has. He is not allowed to use the one he is asking for." She took the sack from the box under the bench, a gray canvas bag stamped with the House seal and twice the size of the one I remembered from the Loam court, and set it in his right hand. His arm dipped at the wrist and came up again. "Master Pennywhistle, your Gift?"
 
 "Loam," said Fitch. His voice cracked, and he cleared it. "Bearing. I carry things."
 
@@ -40,7 +40,7 @@ His hand stopped sliding.
 
 "Dough forgives." The sweat stood on his forehead in beads, and his jaw was clenched so hard that the cords in his neck stood out like rope. "The baker doesn't. The baker doesn't. A thumb. I can look at a thumb." He fixed his eyes on the bright flat worn in the lip of the hollow, the size of a thumbnail, and he said it again, and again, and the sack came up a finger's breadth, and the hand went back into its dish and stayed.
 
-I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from grey to the color of milk.
+I looked at the glass. Half the sand lay in the lower bulb, and the light in the court had gone from gray to the color of milk.
 
 I had been waiting for the sourness to arrive, and it hadn't arrived. That was the thing I noticed, standing there with my back against the cold rock. In the spring I had stood at the rail of the Loam court and been sick with envy, and the sickness had been there before the Pressure had even come, a sour hot lump high in my chest that I hadn't been able to swallow. I had put my hand on my stomach more than once that morning, without meaning to, waiting for it. It wasn't there. I felt the whole of the Pressure on my shoulders, and the cold under the roof, and the long ache of the night in my eyes, and not a trace of the sourness anywhere. There was nothing in me but the wish that the last of the sand would hurry.
 
@@ -78,11 +78,11 @@ It wasn't a good laugh. It was cracked and high and a little wet, and it went on
 
 "She will anyway."
 
-"Yes," said Fitch, and for a while he didn't say anything else. Then he lifted his arm, with the old grey Loam Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I'm the same Terrace as Lucan now."
+"Yes," said Fitch, and for a while he didn't say anything else. Then he lifted his arm, with the old gray Loam Band still on it, and looked at it as one looks at a coat about to be handed down. "Em. I'm the same Terrace as Lucan now."
 
 "You are."
 
-"He will have to look at me across the long room. He will have to see a boy who pushes a barrow at the same Stone as a Valcourt, with the same grey cuff." He said it without pride, with plain wonder, and then his face fell a little. "His father will hear of it by supper. I think I shall be very unpopular on the third floor."
+"He will have to look at me across the long room. He will have to see a boy who pushes a barrow at the same Stone as a Valcourt, with the same gray cuff." He said it without pride, with plain wonder, and then his face fell a little. "His father will hear of it by supper. I think I shall be very unpopular on the third floor."
 
 "He mended the pin," I said.
 
@@ -94,11 +94,11 @@ I want to set down what I felt, because I didn't expect it, and because I won't 
 
 "Master Pennywhistle," said the Witness, quietly.
 
-He lifted his head. She was standing over us with a small iron-bound box in her hands, the one that had stood under the bench all night, and she had opened its lid. There was a cuff inside, laid on a cloth. It was cut from a grey stone the color of dried mud, split down one side like a ring with a gap, and it looked a good deal plainer than the thing it stood for.
+He lifted his head. She was standing over us with a small iron-bound box in her hands, the one that had stood under the bench all night, and she had opened its lid. There was a cuff inside, laid on a cloth. It was cut from a gray stone the color of dried mud, split down one side like a ring with a gap, and it looked a good deal plainer than the thing it stood for.
 
 "By the rule," she said, "you put it on yourself."
 
-Fitch got up, and it took two tries. He wiped his palm down his shirt. He took the cuff from the cloth between his finger and thumb, and then, before he put it on, he did what I had seen him do with every new thing he had ever been handed, which was to weigh it. He slid the old Loam Band off his wrist and set it in his left palm. The new grey Clay Band sat in his right. He held the two of them out in front of him at the height of his chin, one in each hand, and bobbed them up and down, slowly, like a pair of scale pans.
+Fitch got up, and it took two tries. He wiped his palm down his shirt. He took the cuff from the cloth between his finger and thumb, and then, before he put it on, he did what I had seen him do with every new thing he had ever been handed, which was to weigh it. He slid the old Loam Band off his wrist and set it in his left palm. The new gray Clay Band sat in his right. He held the two of them out in front of him at the height of his chin, one in each hand, and bobbed them up and down, slowly, like a pair of scale pans.
 
 "Huh," said Fitch.
 

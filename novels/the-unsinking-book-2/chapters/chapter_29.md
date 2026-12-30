@@ -4,13 +4,13 @@ I was standing on the first pace of the beam with a sack of wet sand across both
 
 "You said it as if you did."
 
-"I said it as a man says it who has been asked the same thing by the same boy since the first week of autumn." He sat on his bucket in the gap of the rail with the broom across his knees and his eyes on the grey. "Hold it higher. You're letting it sag. A sack that sags is a sack that has begun to think of the floor."
+"I said it as a man says it who has been asked the same thing by the same boy since the first week of autumn." He sat on his bucket in the gap of the rail with the broom across his knees and his eyes on the gray. "Hold it higher. You're letting it sag. A sack that sags is a sack that has begun to think of the floor."
 
 I held it higher. It was the fifty-eighth day of autumn, near the end of the light, and the east shaft was drawing its evening breath up past my shins, cold and slow, with the dust of the whole Rim in it. Under my boots the iron of the beam was as wide as my two hands laid together. Ahead of it, forty paces off, the far stanchion stood in the dusk like a post at the end of a world.
 
 The sack weighed what a first-year weighs. I knew because Wyn had stood on the oat scale that noon for a bun and a lecture, and Linnea had made the sand to match him, handful by handful, with the ledger open on her knee. Wyn had asked whether he would be allowed to watch me fall. Linnea had said that nobody was going to fall, and Fitch had said the same, a beat late.
 
-The first trial had been two days ago. I'll set it down plainly, because I didn't set it down well at the time. They had called us by name from a drawn list, one after another, and a clerk with grey wax had weighed each sack on a hand scale at the near stanchion and certified it with his thumb. Lucan had gone third and crossed like a man walking a corridor. Fitch had gone ninth and had hummed, and it had helped him. I had gone last, because the list is drawn and the drawing had put me there, and I had carried my sack the full forty paces with the cold standing at my wrist like a dog at a door, and I hadn't let it in. The crossing took longer than any in the term. Ferrow wrote down the time, which Anselm said afterward was only a number, and a number doesn't argue. Then I had sat on the far stanchion and been sick, quietly, over the side, into eight terraces of nothing, and nobody had said a word.
+The first trial had been two days ago. I'll set it down plainly, because I didn't set it down well at the time. They had called us by name from a drawn list, one after another, and a clerk with gray wax had weighed each sack on a hand scale at the near stanchion and certified it with his thumb. Lucan had gone third and crossed like a man walking a corridor. Fitch had gone ninth and had hummed, and it had helped him. I had gone last, because the list is drawn and the drawing had put me there, and I had carried my sack the full forty paces with the cold standing at my wrist like a dog at a door, and I hadn't let it in. The crossing took longer than any in the term. Ferrow wrote down the time, which Anselm said afterward was only a number, and a number doesn't argue. Then I had sat on the far stanchion and been sick, quietly, over the side, into eight terraces of nothing, and nobody had said a word.
 
 My forearms still had the sack's shape in them.
 
@@ -88,7 +88,7 @@ I tried it. I let the sack settle against the belt, with the stones either side 
 
 My arms were failing in earnest now. The sand had begun to run in the sack, as sand does, down into the corners, and all the weight of a first-year had slid to the bottom of the bag, and the bag itself had begun to feel like a small, patient animal that wanted to be set down. I hadn't been told I could set it down. The notice didn't say. Fitch had said that a rule which doesn't name its penalty is keeping one for later.
 
-I looked along the beam to the far stanchion, which was only a post, and I thought of the beam as it would be on the seventy-first day. I thought of the yard behind me, and the long coat at a window, and Ferrow's glove over a small grey book. And at the far end of the beam, in my head, standing quite still with his hands at his sides and his coat unmarked by any wind, I saw Lucan Valcourt, waiting to see how I would cross.
+I looked along the beam to the far stanchion, which was only a post, and I thought of the beam as it would be on the seventy-first day. I thought of the yard behind me, and the long coat at a window, and Ferrow's glove over a small gray book. And at the far end of the beam, in my head, standing quite still with his hands at his sides and his coat unmarked by any wind, I saw Lucan Valcourt, waiting to see how I would cross.
 
 It wasn't a hard picture to hold. I had been holding it a good while.
 
@@ -98,9 +98,9 @@ I had a name in my fist, and it had my hand's whole strength behind it.
 
 "Oh," I said.
 
-Anselm didn't ask. He had the grace never to ask. He sat very still on his bucket, with his face to the grey and his two hands on the broom, and for a long moment neither of us said a word.
+Anselm didn't ask. He had the grace never to ask. He sat very still on his bucket, with his face to the gray and his two hands on the broom, and for a long moment neither of us said a word.
 
-My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I've ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam didn't shake. No grey wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I didn't mind who knew.
+My arms gave then, all at once, as a branch gives. I let the sack down. I set it on the iron at the foot of the rail with the greatest care I've ever taken over a bag of sand, and it settled with a soft wet sound, and nothing happened. The beam didn't shake. No gray wax flared. The shaft went on breathing its long cold breath past my shins. I straightened, with both arms hanging, and found that I was crying a little, from the strain, and that I didn't mind who knew.
 
 "There," said Anselm. "Now you know what the rule costs."
 

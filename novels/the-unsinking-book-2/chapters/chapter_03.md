@@ -10,7 +10,7 @@ Fitch backed. He did it the way he did most things, all at once and a little too
 
 "There," she said.
 
-I crouched beside her. At first it was only dust, grey and soft and old, the kind that settles in a shed over years and keeps whatever is put in it. Then my eye caught the edge of it and the dust turned into a page. Two lines ran out of the clean oblong toward the door. They were thin, no wider than a pencil stroke, and they lay side by side about the length of my forearm apart.
+I crouched beside her. At first it was only dust, gray and soft and old, the kind that settles in a shed over years and keeps whatever is put in it. Then my eye caught the edge of it and the dust turned into a page. Two lines ran out of the clean oblong toward the door. They were thin, no wider than a pencil stroke, and they lay side by side about the length of my forearm apart.
 
 "A barrow," said Fitch.
 
@@ -44,7 +44,7 @@ The corner of the back path was a smear of black mud where the bean rows ran out
 
 "That's my own business."
 
-The lines went on across the grass, toward the wheel house, with the wander in the left one as faithful as a dog's tail. I stood and looked along them. Past the arch, past the long board where the table had stood that morning, the wheel house itself rose up grey and heavy over the hole in the rock where the Weighing Hall lay under it. One door. No window.
+The lines went on across the grass, toward the wheel house, with the wander in the left one as faithful as a dog's tail. I stood and looked along them. Past the arch, past the long board where the table had stood that morning, the wheel house itself rose up gray and heavy over the hole in the rock where the Weighing Hall lay under it. One door. No window.
 
 "It's going the wrong way," I said. "If you wanted to hide a scale, you'd put it in the beans."
 
@@ -142,11 +142,11 @@ Fitch picked up his own cuff and weighed it in his palm, frowning at it as if it
 
 I looked down at it. Five stones, and no two of them the same weight. For once I didn't mind being the untidy one.
 
-Lowell's study lay on the far side of the yard, beyond the wheel house, so following the lines cost us nothing but the lecture we had already earned. We went in a row, Fitch first with his cuff in his fist, Linnea last with her pole going tock on the cobbles. Past the bean rows the mud gave out and the cobbles took over, and for twenty paces I thought the track had gone. Then Linnea said, "There," and pointed, and I saw it. On the cobbles, in the cracks between the stones, ran a faint grey thread of dust, shed dust, carried a hundred paces on two iron wheels.
+Lowell's study lay on the far side of the yard, beyond the wheel house, so following the lines cost us nothing but the lecture we had already earned. We went in a row, Fitch first with his cuff in his fist, Linnea last with her pole going tock on the cobbles. Past the bean rows the mud gave out and the cobbles took over, and for twenty paces I thought the track had gone. Then Linnea said, "There," and pointed, and I saw it. On the cobbles, in the cracks between the stones, ran a faint gray thread of dust, shed dust, carried a hundred paces on two iron wheels.
 
 It went under the arch of the wheel house, and down the long ramp, and stopped at the head of the steps.
 
-The hand truck stood there with its handles in the air. It was an old one, grey with use, and its left wheel sat on the axle at a lean, a very slight lean, a lean you could put into an iron axle only with a hammer and a plan. Beside it, folded square, lay a sack of heavy cloth. On the truck's flat bed lay a tin pan, tipped on its side, bright from the oat scale's hook.
+The hand truck stood there with its handles in the air. It was an old one, gray with use, and its left wheel sat on the axle at a lean, a very slight lean, a lean you could put into an iron axle only with a hammer and a plan. Beside it, folded square, lay a sack of heavy cloth. On the truck's flat bed lay a tin pan, tipped on its side, bright from the oat scale's hook.
 
 Below the truck, at the foot of the steps, was the door of the Weighing Hall. It was shut. I put my hand against the iron and felt nothing, no warmth and no cold, only the dead weight of the rock around it. But from the other side, thin and clear as a bell in a cellar, came a small sound I knew from a hundred mornings in the grounds shed. A pan was being hung on a hook, and let go, and hung again. And under it, in a low flat voice, someone was counting.
 

@@ -8,7 +8,7 @@ The clay took the request under advice. It slumped on the board between his palm
 
 They stood on the plank above her head in a row, drying to the color of old bread. Each was wrong in its own way. One leaned like a tired man against a wall. One had sides as thin as a leaf and a base as thick as a boot. One had been meant for a cup, I think, and had lost heart halfway up and become a chimney.
 
-It was the fortieth day of autumn, and Fitch had been at it since the long room let out. He was clay to the elbows. He had a grey streak down one cheek and a smear on his ear where he had pushed back his hair, and he had taken great care, I noticed, to keep the buns in his pockets out of it, which told me how seriously he meant the business. Lowell's primer lay open at his elbow under a stone, a thin grey book with one corner gone.
+It was the fortieth day of autumn, and Fitch had been at it since the long room let out. He was clay to the elbows. He had a gray streak down one cheek and a smear on his ear where he had pushed back his hair, and he had taken great care, I noticed, to keep the buns in his pockets out of it, which told me how seriously he meant the business. Lowell's primer lay open at his elbow under a stone, a thin gray book with one corner gone.
 
 "Lowell says a man must have the hand before he has the Gift," said Fitch, to the pancake. "The Gift is the answer, he says, and the hand is the question, and nobody can hear an answer who hasn't learned how to ask." He scraped the clay off the board with the edge of his palm. "I've been asking for an hour. It's very rude of it."
 
@@ -60,7 +60,7 @@ Linnea's pencil had stopped. Fitch did a thing I hadn't seen him do all week, wh
 
 He picked up the pancake and rolled it between his palms into a ball, and dropped the ball on the board with a smack, and the clay took the blow and lay there round and brown and not in the least offended.
 
-"I've done the worst thing I can do to it. I've done it twelve times." He pressed a thumb into the ball, and the ball took the thumb. "And each time it lets me start again. That's why the primer begins here. The first thing a Clay hand learns is that it's forgiven by the thing it's working on, and will go on being forgiven, because it's clay and has nothing else to do. Dough is the same. Dough forgives." He lifted one finger, floury and grey. "The baker doesn't."
+"I've done the worst thing I can do to it. I've done it twelve times." He pressed a thumb into the ball, and the ball took the thumb. "And each time it lets me start again. That's why the primer begins here. The first thing a Clay hand learns is that it's forgiven by the thing it's working on, and will go on being forgiven, because it's clay and has nothing else to do. Dough is the same. Dough forgives." He lifted one finger, floury and gray. "The baker doesn't."
 
 "Doesn't?" said Wyn, going whiter.
 
@@ -104,7 +104,7 @@ I didn't tell him it would be all right. We had all agreed without a word, in th
 
 "I'd let go at the gate."
 
-He laughed, a real one, and rubbed the back of his wrist across his nose, and left a grey streak there beside the other. "Em. Come down with me. The night before, to the vigil. Lowell will find a Witness for the Stone, but nobody has said a person can sit up with the candidate, and I find I don't want to sit up with a Witness." He looked at the pancake. "You're the auditor. You're House while you audit, Ferrow says so every time he sees you. Surely the Book that lets him weigh you lets you go down a stair."
+He laughed, a real one, and rubbed the back of his wrist across his nose, and left a gray streak there beside the other. "Em. Come down with me. The night before, to the vigil. Lowell will find a Witness for the Stone, but nobody has said a person can sit up with the candidate, and I find I don't want to sit up with a Witness." He looked at the pancake. "You're the auditor. You're House while you audit, Ferrow says so every time he sees you. Surely the Book that lets him weigh you lets you go down a stair."
 
 A knock sounded on the doorframe.
 

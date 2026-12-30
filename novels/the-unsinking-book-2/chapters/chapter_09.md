@@ -56,7 +56,7 @@ Linnea took the Slate cuff by its edges. She didn't put it straight on the scale
 
 "Three," she said. "All alike. Would anyone care to dispute it?"
 
-Nobody cared to. I looked at the Slate cuff lying beside the Loam one, dark beside grey, and thought that a lump of that rock ought to drag its end to the floor. It didn't. I had known that since the first day. It still made the back of my neck prickle, the way a stair does when your foot expects one more and finds the floor.
+Nobody cared to. I looked at the Slate cuff lying beside the Loam one, dark beside gray, and thought that a lump of that rock ought to drag its end to the floor. It didn't. I had known that since the first day. It still made the back of my neck prickle, the way a stair does when your foot expects one more and finds the floor.
 
 "Now," said Linnea.
 
@@ -88,7 +88,7 @@ Fitch's big hands opened and shut. On the thirty-sixth day he would be at the do
 
 I wanted to say that I wasn't worried. I got as far as opening my mouth. What came out was, "It weighed my belt true."
 
-It had, on the first morning. Five stones and a mark. Anselm had held the lantern, and the needle had settled, and for all my fretting about the Well and the term and the man with the grey book, that had been one thing I didn't have to wonder about. I hadn't known I was leaning on it until it moved.
+It had, on the first morning. Five stones and a mark. Anselm had held the lantern, and the needle had settled, and for all my fretting about the Well and the term and the man with the gray book, that had been one thing I didn't have to wonder about. I hadn't known I was leaning on it until it moved.
 
 Wyn had to go. His very big friend was waiting, and so was the water butt. Linnea held the Slate cuff to the lantern first and showed him both faces, so that he could swear there was no scratch, and he swore it on the satchel. At the door he stopped.
 

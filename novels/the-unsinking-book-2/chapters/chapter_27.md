@@ -2,7 +2,7 @@
 
 I woke on the fiftieth day of autumn already sixteen, and nothing about it had been announced to the ceiling.
 
-The long room slept around me in its rows. Frost had come to the inside of the window, a grey fur along the sill, and I lay and counted what a person is supposed to have at sixteen. A trade, in the village. A bench of his own. In the House, a Band and a place on the list. I had a belt with five stones and an empty pocket, a Lift that didn't show on any scale, and a grey book somewhere in the east wing with my name written in it by a man who smiled.
+The long room slept around me in its rows. Frost had come to the inside of the window, a gray fur along the sill, and I lay and counted what a person is supposed to have at sixteen. A trade, in the village. A bench of his own. In the House, a Band and a place on the list. I had a belt with five stones and an empty pocket, a Lift that didn't show on any scale, and a gray book somewhere in the east wing with my name written in it by a man who smiled.
 
 I had told nobody what day it was. I had told Linnea in the first week, once, because she had asked and I hadn't yet learned to lie to her, and I had thought nothing of it.
 
@@ -42,7 +42,7 @@ It was a cake. It wasn't a good cake, and I mean that with love. It leaned a lit
 
 "You have thousands. Pick the least dangerous."
 
-I looked at the small bent flame. Under the cake, under the grey book and the Hall and the seventy-first day, there was one that hadn't changed since I was twelve and had stood at the lip of the Well and watched the lift go down without me. I wished it, and I blew, and the candle went out, and the smoke rose in a thin thread and bent toward the stove door as if it were going home.
+I looked at the small bent flame. Under the cake, under the gray book and the Hall and the seventy-first day, there was one that hadn't changed since I was twelve and had stood at the lip of the Well and watched the lift go down without me. I wished it, and I blew, and the candle went out, and the smoke rose in a thin thread and bent toward the stove door as if it were going home.
 
 "What was it?" said Fitch.
 
@@ -62,13 +62,13 @@ We ate it standing, with our fingers, in the cold shed, and it was dry in the mi
 
 It was Linnea who said, afterward, with her mouth quite clear of crumbs, that there was a letter. She said it flatly, the way she said all the worst things, and she held it out at arm's length between two fingers, the way one holds a thing that has been in a drain.
 
-It was a square of grey paper, folded once, sealed with a thumb of grey wax. It had been left on the shed step, she said, before first light. There was no name on the outside. There didn't need to be one.
+It was a square of gray paper, folded once, sealed with a thumb of gray wax. It had been left on the shed step, she said, before first light. There was no name on the outside. There didn't need to be one.
 
 I broke the wax. The writing inside was small and square and entirely without hurry.
 
 *Master Thale. I understand that it is a birthday. The Book has a line for it. It reads: the auditor is a year older and no lighter. I offer this in a spirit of accuracy. H. F.*
 
-I read it to the end, and then I held it so that the others could, and Fitch said a word that I won't set down here, and Linnea didn't say anything at all. She took it out of my fingers, walked to the stove, opened the door with the poker, and put the paper in. The wax spat. A small, bad smell of burning grey went up the flue.
+I read it to the end, and then I held it so that the others could, and Fitch said a word that I won't set down here, and Linnea didn't say anything at all. She took it out of my fingers, walked to the stove, opened the door with the poker, and put the paper in. The wax spat. A small, bad smell of burning gray went up the flue.
 
 "No spirit of accuracy," she said, "on a day when there's cake."
 

@@ -10,7 +10,7 @@ The toes of my boots hung over the edge of the open shaft, and Anselm had told m
 
 It was the fifth day of autumn, and the sun hadn't yet cleared the wheel house. I had signed the House Book at first light, which took one line and a pen that Lowell held out without looking up. Anselm had been waiting at the study door. "Grounds hours," he had said, and he had walked me across the yard and past the wheel house to the one place in the House I had spent my whole life walking round.
 
-Now I looked. The shaft was a square throat in the yard, as wide as a barn and railed on all four sides. The wall went down in great blocks of black stone, each block greener than the one above it. Then the green gave out, and then the blocks, and below that was grey. It was grey the way a held breath is grey, flat and without a floor, and I stopped looking for the bottom about as deep as the wheel house is tall.
+Now I looked. The shaft was a square throat in the yard, as wide as a barn and railed on all four sides. The wall went down in great blocks of black stone, each block greener than the one above it. Then the green gave out, and then the blocks, and below that was gray. It was gray the way a held breath is gray, flat and without a floor, and I stopped looking for the bottom about as deep as the wheel house is tall.
 
 "How deep?" I said.
 
@@ -120,7 +120,7 @@ The yard was emptying. A few houses' men in good coats stood by the wheel house 
 
 Somebody was already on the beam.
 
-I heard his boots first. They rang on the iron, even and slow. Then I saw him, small and dark against the grey air, walking out from the near rail with his arms held wide. His coat was folded square on the rail by the gap, as neatly as a flag. His Clay Band showed on his sleeve. Across his chest, on a strap, hung a grain sack tied at the neck and heavy enough to drag him a little forward. Four more sacks stood in a row along the rail, as a man lines up what he intends to lose.
+I heard his boots first. They rang on the iron, even and slow. Then I saw him, small and dark against the gray air, walking out from the near rail with his arms held wide. His coat was folded square on the rail by the gap, as neatly as a flag. His Clay Band showed on his sleeve. Across his chest, on a strap, hung a grain sack tied at the neck and heavy enough to drag him a little forward. Four more sacks stood in a row along the rail, as a man lines up what he intends to lose.
 
 It was Lucan.
 
@@ -130,7 +130,7 @@ He was good. He had the beam the way a person has a stair he has climbed all his
 
 He stopped.
 
-It was the middle. He stood on the exact center of the beam, with grey on either hand and nothing under his boots, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
+It was the middle. He stood on the exact center of the beam, with gray on either hand and nothing under his boots, and he stood there as I had stood on the lip, doing nothing, and he did it worse than I did. His arms had begun to shake. I could see it from the corner. The sack on his chest swung with each shake and swung back.
 
 He stood for the length of a long breath. Then, in four careful steps, he turned himself round on the iron, as one turns a loaded cart in a narrow lane, and walked back to the near rail. He didn't run. He stepped off the lip and stood there with his hands on his knees.
 
@@ -146,11 +146,11 @@ It fell without a noise. I listened for three breaths, then four, and it didn't 
 
 The cold in my wrist stood straight up.
 
-It was at its full strength in the open air, and it went for the sack. Not for Lucan. For the sack, falling forever into the grey, and every nerve in me leaned after it with my palm out. I had my hand up. I had no memory of lifting it.
+It was at its full strength in the open air, and it went for the sack. Not for Lucan. For the sack, falling forever into the gray, and every nerve in me leaned after it with my palm out. I had my hand up. I had no memory of lifting it.
 
 I said the gate.
 
-I said it aloud. I don't know if he heard. I said it with my whole weight, and the cold stood at the end of my fingers like a dog on a chain and trembled, and the sack went down out of sight. I stood with my arm out, and I didn't use it. If anyone had been watching that corner, I should have been written in the grey book with one more tally.
+I said it aloud. I don't know if he heard. I said it with my whole weight, and the cold stood at the end of my fingers like a dog on a chain and trembled, and the sack went down out of sight. I stood with my arm out, and I didn't use it. If anyone had been watching that corner, I should have been written in the gray book with one more tally.
 
 Out on the beam Lucan lay still. Then he lifted his head. He pulled himself up astride the iron, as a boy sits a wall, and he held on with both hands and breathed. I could see his chest going. Then, slowly, with his hands in front of him, he shuffled back along the beam toward the rail, one hand and then the other, as one shuffles back along a branch.
 

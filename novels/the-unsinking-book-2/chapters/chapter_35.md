@@ -22,7 +22,7 @@ A hundred people did a sum at once, and I heard it. It sounded like pigeons shif
 
 "Then you'll have to get one. Sit on your satchel." The corner of his mouth moved, once, and he sat on it.
 
-Fitch had my sack by then. He had taken it from the clerk's thumb and the clerk's grey wax, and he knelt at the near stanchion with Cindra's cord in both fists, and he didn't look up. He passed it over my shoulder and down across my back and through the neck of the sack, and I felt the loop settle against the bone.
+Fitch had my sack by then. He had taken it from the clerk's thumb and the clerk's gray wax, and he knelt at the near stanchion with Cindra's cord in both fists, and he didn't look up. He passed it over my shoulder and down across my back and through the neck of the sack, and I felt the loop settle against the bone.
 
 "Nine times it let go," he said, to the knot. "This one won't. I've sworn at it, and it's frightened of me now."
 
@@ -54,7 +54,7 @@ The beam took my boot with a small dry ring. Two hands wide, cold, black, with t
 
 The first ten paces were simple. That was the cruelty of it. A beam over nothing is only a plank until you look at what is under it, and I didn't look. I looked at Lucan's back. He walked as he did everything, very straight, and at every second step the metal under his boots went soft and flat with a faint smell of heat, a hand's width wider on either side, and stayed so behind him, like footprints in tar.
 
-I didn't step on them. I kept to the old narrow strip down the middle, with the dark running past on both sides like water past a post, and I don't think anyone but Linnea saw why. Ferrow saw. I knew it without turning round. A boy who walks on another boy's footing has been assisted, and a column in a grey book was waiting for it.
+I didn't step on them. I kept to the old narrow strip down the middle, with the dark running past on both sides like water past a post, and I don't think anyone but Linnea saw why. Ferrow saw. I knew it without turning round. A boy who walks on another boy's footing has been assisted, and a column in a gray book was waiting for it.
 
 The wind came out of the east and a little north. I had known it would. I had stood on the lip every dawn for a term, with a feather and a hen's opinion, and my face knew the Well's breath the way my hand knows a door. It leaned on the right side of the sack. I leaned back. And because I couldn't help it, I felt where the air was going. The sun lay hot on the east wall of the shaft, and the breath of the Well was climbing that wall in a slow warm stream, as smoke climbs a chimney, a hand off the black blocks and a great deal stronger than it had any right to be. I knew it as I knew my own step in the dark. I put it away at once, like a coin I had no leave to spend. The cold in my wrist woke, stretched, and looked about for a thing to be of use to, and I said the gate and put my weight on the iron post in my head, plain and cold and fixed, and it lay down again.
 
@@ -92,7 +92,7 @@ Lucan had stopped shaping the iron. I saw it as I came up level with the place w
 
 I looked up, because I had to.
 
-Ferrow had moved. He had walked along the rail on the north side, quietly, without the least appearance of hurry, and he stood now at the one place on the north rail that lay level with the middle of the shaft. His hands were folded on the grey book. He wasn't looking at Lucan or at me. He was looking at the sag of the beam, the long thin curve of it between us and the stanchion, and the look on his face was one I knew. It was the look he had worn in the Hall when I crossed the sill. He was waiting for a thing he had already written down.
+Ferrow had moved. He had walked along the rail on the north side, quietly, without the least appearance of hurry, and he stood now at the one place on the north rail that lay level with the middle of the shaft. His hands were folded on the gray book. He wasn't looking at Lucan or at me. He was looking at the sag of the beam, the long thin curve of it between us and the stanchion, and the look on his face was one I knew. It was the look he had worn in the Hall when I crossed the sill. He was waiting for a thing he had already written down.
 
 "I shall see you at the middle," he had said.
 

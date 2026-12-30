@@ -44,7 +44,7 @@ I looked at Linnea. She met it with a face as blank as a plate, and I understood
 
 "Halls don't stop chains. That's the trouble with halls." She didn't look up from the board.
 
-Anselm sank the axe in the block, and it took him two tries, and he left it standing there and turned round. I hadn't seen his face in a day and a night. It was grey as old rope, and his eyes were red, and it was the face of a man who has waited in the dark for a long while and been made to hear everything.
+Anselm sank the axe in the block, and it took him two tries, and he left it standing there and turned round. I hadn't seen his face in a day and a night. It was gray as old rope, and his eyes were red, and it was the face of a man who has waited in the dark for a long while and been made to hear everything.
 
 "I let you go down," he said.
 
@@ -108,7 +108,7 @@ Fitch sat pleased with himself for the length of a breath, and then his face wen
 
 Nobody told him it would be all right. We were all too fond of him for that, and Anselm, who has no tact at all, said only, "You'll be bad at it for three days and then slightly less bad, which is the whole of Clay, and I've known Shale men who never got further." It was the kindest thing I had heard him say about anyone, and Fitch took it with both hands.
 
-"Tomorrow, first light, the shaft," said Anselm. "We don't stop standing at the edge because a man in a grey coat has written a word. If I stop, he has the whole of it."
+"Tomorrow, first light, the shaft," said Anselm. "We don't stop standing at the edge because a man in a gray coat has written a word. If I stop, he has the whole of it."
 
 That took the wind out of the shed for a time. I split the last of the ash and set the axe down and sat on the block with my arms hanging, and I looked at the board on the wall and at the line of ink under Linnea's thumb, and I thought of a pen going on a little longer than the line wanted.
 

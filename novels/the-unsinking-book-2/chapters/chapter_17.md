@@ -10,7 +10,7 @@ Now the poles lay across my arms like a drowned man's, and Ferrow stood against 
 
 "Master Ferrow," said Anselm, to the floor.
 
-"I'll not keep you. I've come about the oat scale." He held up the sack. It was small and brown and sealed at the neck with a lump of grey wax, and he held it as a man holds a bird he doesn't mean to hurt. "Cast to the House weight in the stores, and sealed with my own hand this morning. It weighs what a Band weighs, to the grain. Let me try your scale with it, if you'll allow me."
+"I'll not keep you. I've come about the oat scale." He held up the sack. It was small and brown and sealed at the neck with a lump of gray wax, and he held it as a man holds a bird he doesn't mean to hurt. "Cast to the House weight in the stores, and sealed with my own hand this morning. It weighs what a Band weighs, to the grain. Let me try your scale with it, if you'll allow me."
 
 "It's mine," said Anselm.
 
@@ -20,7 +20,7 @@ The broom stopped. In the quiet I heard a small sound from under the bench in th
 
 "Hang it," said Anselm.
 
-It wasn't an invitation. It was a man giving up a door. Ferrow stepped in past the bean poles, and the shed seemed to shrink round the grey of his coat, and he went to the hook where the oat scale hung with its tin pan quiet and its needle resting on the notch.
+It wasn't an invitation. It was a man giving up a door. Ferrow stepped in past the bean poles, and the shed seemed to shrink round the gray of his coat, and he went to the hook where the oat scale hung with its tin pan quiet and its needle resting on the notch.
 
 "The hook sways, I find," he said. "Even in a shed. Master Thale, would you be so good as to steady it for me? I've only the one free hand."
 
@@ -78,7 +78,7 @@ I didn't take my hand from the hook. I had forgotten that I could. The cold went
 
 "It reads true," said Ferrow. "It didn't read true on the ninth day, I understand. It read a hair heavy, a hair heavy on everything, and for several days." He laid the pen down along the page, as one lays a spoon. "Instruments do wander, Master Brannoch. And then, in my experience, someone mends them. It's a curious thing. A scale that has been wrong can't mend itself. Somebody must put a hand to it." He didn't look at me. He looked at Anselm, and the look had a long patience in it, the look of a man who has all the time in the world and a small book. "Do you know who put a hand to this one?"
 
-"No," said Anselm. He had begun to sweep again, a little nearer the door, and a small grey cloud rose from the boards and drifted across the polished toes of Ferrow's boots. Ferrow looked down at it with great gentleness.
+"No," said Anselm. He had begun to sweep again, a little nearer the door, and a small gray cloud rose from the boards and drifted across the polished toes of Ferrow's boots. Ferrow looked down at it with great gentleness.
 
 "The yard is never clean, Master Brannoch."
 
@@ -100,7 +100,7 @@ Four words. I'd not have thought four words could be so heavy. They went into th
 
 There was a long, long silence. The satchel didn't move. Then a boy's voice, thin and entirely without hope, said, "I wasn't listening."
 
-"I should be very much surprised if you were." Ferrow crouched, with a fine, neat movement, and looked under the bench. I saw the top of his head and the grey of his shoulder, and I saw Wyn's face rise in the dark below him like a pale small moon. "What's your name?"
+"I should be very much surprised if you were." Ferrow crouched, with a fine, neat movement, and looked under the bench. I saw the top of his head and the gray of his shoulder, and I saw Wyn's face rise in the dark below him like a pale small moon. "What's your name?"
 
 "Wyn."
 
@@ -120,6 +120,6 @@ He took one. He broke a bit off, and ate it, standing there with his gloves on a
 
 I've tried since to hate him cleanly, as one hates a man who has never been kind. It can't be done. He had taken a bun from a frightened child and eaten it as if it were an honor, and he had meant the thanks. I could see that he meant it. That was what made the book under his arm so hard to look at: a man who could be gentle with a boy under a bench and still rule a column for a boy on a beam, and see no quarrel between the two.
 
-He went to the door. The light took him, and for a moment I saw him only as a shape, a clean thin shape with the small grey book against his chest, and the broom didn't move, and the dust stood in the air as if it didn't dare fall.
+He went to the door. The light took him, and for a moment I saw him only as a shape, a clean thin shape with the small gray book against his chest, and the broom didn't move, and the dust stood in the air as if it didn't dare fall.
 
 "I've always found it interesting," said Ferrow, "that a boy who can't use a thing is so very careful not to."

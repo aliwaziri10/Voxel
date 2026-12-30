@@ -16,7 +16,7 @@ Fitch sat on the cobbles beside us with the sack off my back across his knees an
 
 "Let me," I said. My hands went up toward the knot and the rest of me went with them, and the belt came taut with a twang that turned every head within three carts. I put my heels down again.
 
-The clerk got there before the knot gave. He bent over the sack with his slate under one arm and pressed his thumb to the grey wax at its neck, as he had pressed it to every sack that morning. He held it there. He straightened.
+The clerk got there before the knot gave. He bent over the sack with his slate under one arm and pressed his thumb to the gray wax at its neck, as he had pressed it to every sack that morning. He held it there. He straightened.
 
 "Seal whole."
 
@@ -50,7 +50,7 @@ She looked at the belt, and the wheel, and the inch of daylight under my boots, 
 
 "That's a form," said Linnea, and wrote it, and her pencil slipped once on the paper, and she didn't mention it.
 
-Across the yard the man in the slate-colored coat had come down off his carpet. He didn't hurry. I don't think he knew how. He walked with his hat in one hand and a small grey object shut in the other, and the House opened for him as it opens for weather, and he stopped in front of his son at the near stanchion.
+Across the yard the man in the slate-colored coat had come down off his carpet. He didn't hurry. I don't think he knew how. He walked with his hat in one hand and a small gray object shut in the other, and the House opened for him as it opens for weather, and he stopped in front of his son at the near stanchion.
 
 Lucan stood in a House blanket with the dust still in his hair. His hands hung a little away from his sides. The palms were raw. The new pink skin was gone, torn off on the edge of the iron, and he had skinned them for me twice now and called it nothing both times.
 
@@ -162,7 +162,7 @@ The broom outside stopped.
 
 I didn't hear a step, only the stopping. Cindra's hand went still on the belt. Fitch, by the stove, sat up. The latch lifted, and the door opened a hand's width and then the whole way.
 
-Ferrow stood in it with the dark behind him. His coat was clean, and his gloves, and the small grey book was shut in both hands. He didn't come in. His eyes went to the belt buckled to the leg of the bench, and the inch of lamplight under my back, and the sewn pocket under Cindra's palm, and he looked at that last for a long moment.
+Ferrow stood in it with the dark behind him. His coat was clean, and his gloves, and the small gray book was shut in both hands. He didn't come in. His eyes went to the belt buckled to the leg of the bench, and the inch of lamplight under my back, and the sewn pocket under Cindra's palm, and he looked at that last for a long moment.
 
 Then he bowed his head to me, as he had bowed it in the lee of the wheel house wall to a good move.
 

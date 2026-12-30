@@ -88,7 +88,7 @@ I walked out.
 
 It returned at the third step. I had been told it would, and I had even been told how, and it didn't help in the least. It returned the way a door returns when the wind takes it, the whole cold at once, a slam under my wrist and a roar behind it, and it didn't go into the iron or the stone or the air. It went into me. My heels left the cobbles. I felt it happen, the way you feel a stair that isn't there, and the dusk wind from the shaft slid under my coat like a palm and found a boy who weighed no more than a hat.
 
-I went up a thumb. Then a hand. The lip slid under my boots, and I was over the gap with nothing beneath me but ten paces of black stone going green and then grey, and the wind took me by the coat and leaned, a cork on a pond, turning with whatever the air felt like doing. I couldn't steer. I had never been able to steer. I hung over the Well with my arms out, trying to be a weathercock, and a grip took me by the belt.
+I went up a thumb. Then a hand. The lip slid under my boots, and I was over the gap with nothing beneath me but ten paces of black stone going green and then gray, and the wind took me by the coat and leaned, a cork on a pond, turning with whatever the air felt like doing. I couldn't steer. I had never been able to steer. I hung over the Well with my arms out, trying to be a weathercock, and a grip took me by the belt.
 
 It was a hand. It had been there since the arch, and I had taken it for an old man steadying himself. It closed on the buckle end of the leather, and the five stones that I had cursed all summer dragged on my hips, and I swung round on the end of them, and the whole length of Anselm's arm went tight.
 
@@ -114,7 +114,7 @@ Neither of us said anything for a good while. He let go of the buckle by degrees
 
 I looked at my hands. They were shaking, and they were light. I could feel the cold sitting in my wrist like a hot stone in a pocket, thin and spent, and I knew I'd find myself a thumb above the pencil mark at the shed wall before the night was done.
 
-"That's what I'm afraid of," said Anselm. "Not the scale. The scale will weigh you or it'll not, and Ferrow will write what he writes. I'm afraid of the stair. A quarter is nothing. A quarter feels like nobody home. And then you climb out into the light, and the whole of it comes up through you at once, with a grey coat at your elbow being kind."
+"That's what I'm afraid of," said Anselm. "Not the scale. The scale will weigh you or it'll not, and Ferrow will write what he writes. I'm afraid of the stair. A quarter is nothing. A quarter feels like nobody home. And then you climb out into the light, and the whole of it comes up through you at once, with a gray coat at your elbow being kind."
 
 "What do I do?"
 

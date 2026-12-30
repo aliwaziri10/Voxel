@@ -96,7 +96,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "What does your father want from the beam?"
 
-"He wants it certified true. He says the whole House shall see that I crossed an honest one." Lucan almost smiled, and didn't. "He showed me his seal at supper. He carries a small one now, in his waistcoat. It's the same grey as Ferrow's wax."
+"He wants it certified true. He says the whole House shall see that I crossed an honest one." Lucan almost smiled, and didn't. "He showed me his seal at supper. He carries a small one now, in his waistcoat. It's the same gray as Ferrow's wax."
 
 "Why are you telling me this?"
 

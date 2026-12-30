@@ -10,7 +10,7 @@ It was the seventy-first day of autumn. The wrist that Linnea kept pushed up on 
 
 I looked at the chair.
 
-It stood on a square of carpet that someone had carried out from the east wing and laid on the cobbles, by itself, a little forward of the masters, where the best of the light fell. A tall man sat in it with one boot crossed over the other knee. The same slate-colored coat. The same calm. He held his hat in his lap and a small grey object in his hand, and he didn't look at the shaft, or at the crowd, or at me. He looked at the sky above the shaft, as a man looks at the weather when it has been promised to him.
+It stood on a square of carpet that someone had carried out from the east wing and laid on the cobbles, by itself, a little forward of the masters, where the best of the light fell. A tall man sat in it with one boot crossed over the other knee. The same slate-colored coat. The same calm. He held his hat in his lap and a small gray object in his hand, and he didn't look at the shaft, or at the crowd, or at me. He looked at the sky above the shaft, as a man looks at the weather when it has been promised to him.
 
 "Rank is a weather," I said.
 
@@ -58,7 +58,7 @@ Nobody said a name. They didn't have to.
 
 "I didn't draw first," said Fitch, appearing at my side with his sleeves rolled and a smear of bun on his chin that I didn't point out. "First drew me. Here. Hold this."
 
-He gave me the Clay Band, the grey cuff off his wrist, as one hands over a pie one hopes to return to, and went to the near stanchion with his shoulders high around his ears and his lips already moving. They put four first-years and two second-years up with him and a quiet boy from the Shale benches who held his sack in both arms like a baby he hadn't been introduced to. The clerk went along the line pressing his thumb to every seal.
+He gave me the Clay Band, the gray cuff off his wrist, as one hands over a pie one hopes to return to, and went to the near stanchion with his shoulders high around his ears and his lips already moving. They put four first-years and two second-years up with him and a quiet boy from the Shale benches who held his sack in both arms like a baby he hadn't been introduced to. The clerk went along the line pressing his thumb to every seal.
 
 "Cross," said Lowell.
 
@@ -104,7 +104,7 @@ Behind him, in the chair, his father uncrossed his boots and put his hat on his 
 
 The sixth heat finished. A girl from the Slate benches took the sixth, to a roar, and the wind came round the east wall and made the sack on its chain sway, once, left to right, and Master Vey put out a hand to still it. It didn't need stilling. It was only that the wind knew something, as I did.
 
-Ferrow hadn't moved. I hadn't seen him arrive. He stood at the end of the masters' line with his grey book closed under one arm, and he didn't look at the shaft any more than the man in the chair did. He looked at me. He looked at me with the grave and gentle attention of a doctor who has been told the patient won't take the medicine, and has already written the second prescription.
+Ferrow hadn't moved. I hadn't seen him arrive. He stood at the end of the masters' line with his gray book closed under one arm, and he didn't look at the shaft any more than the man in the chair did. He looked at me. He looked at me with the grave and gentle attention of a doctor who has been told the patient won't take the medicine, and has already written the second prescription.
 
 A step sounded on the stone behind my left shoulder. I didn't turn round. I knew the weight of it, the unhurried stress, the tap of a book against a coat.
 

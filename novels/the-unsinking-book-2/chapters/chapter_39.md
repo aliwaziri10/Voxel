@@ -6,7 +6,7 @@ Linnea wouldn't touch the Book until her sheets were pinned, and the only things
 
 "I shall return it in the state in which I found it," said Linnea, and set the goose on the corner of the third sheet.
 
-It was the seventy-fifth day of autumn, and the light in the window was the color of weak tea. Down in the yard the east gate stood open on the lip road, and under its arch a row of sealed sacks lay on a low bench, the term's weights, each tied in grey wax. A man in a grey coat walked along the row with a pot in one hand and a glove off the other. He pressed his bare thumb to each knot as he came to it, and each knot took his print and kept it. I counted eleven sacks. He wasn't hurrying. He had the look of a man who has promised himself the pleasure of doing a small thing perfectly.
+It was the seventy-fifth day of autumn, and the light in the window was the color of weak tea. Down in the yard the east gate stood open on the lip road, and under its arch a row of sealed sacks lay on a low bench, the term's weights, each tied in gray wax. A man in a gray coat walked along the row with a pot in one hand and a glove off the other. He pressed his bare thumb to each knot as he came to it, and each knot took his print and kept it. I counted eleven sacks. He wasn't hurrying. He had the look of a man who has promised himself the pleasure of doing a small thing perfectly.
 
 "The sealing takes as long as it takes him to enjoy it," said Lowell. "I've watched it for nineteen years, and I'd put it at the time a person needs to read one page, if the person doesn't stop to think. I advise you to stop to think afterward." His eyes didn't leave the gate. "If I cough, the Book is shut. Whoever is holding it'll hold a different page."
 
@@ -80,7 +80,7 @@ Fitch opened his mouth. He shut it. His bun, which had been on its way to his mo
 
 I had thought I knew what that moment would be like. I had thought of it for two months, in the dark, with the sheets spread in my head. I had thought it would be loud.
 
-It was the quietest thing that had ever happened to me. I stood in the study and the floor under my boots didn't move, and yet the whole of the world went a hair out of true, as a floor does when you've walked on it all your life and have only just seen the level. Everything was where it had been. The desk, the blotter, the goose. The grey man at the gate with his thumb. Only I knew now that every one of those things had been placed, and that someone had stood in a room somewhere with a pen and decided where.
+It was the quietest thing that had ever happened to me. I stood in the study and the floor under my boots didn't move, and yet the whole of the world went a hair out of true, as a floor does when you've walked on it all your life and have only just seen the level. Everything was where it had been. The desk, the blotter, the goose. The gray man at the gate with his thumb. Only I knew now that every one of those things had been placed, and that someone had stood in a room somewhere with a pen and decided where.
 
 I put my hand on the desk. It was warm. It was only the sun on the wood.
 
@@ -92,7 +92,7 @@ I put my hand on the desk. It was warm. It was only the sun on the wood.
 
 Fitch removed the bun.
 
-In the yard the wax pot knocked. Eleven sacks, and the glove, and the grey back, and the thumb pressing down on the last knot with a little twist at the end, as a man signs a letter he is proud of. He stood for a moment looking at the row. Then he put his glove on, finger by finger, and turned toward the masters' stair.
+In the yard the wax pot knocked. Eleven sacks, and the glove, and the gray back, and the thumb pressing down on the last knot with a little twist at the end, as a man signs a letter he is proud of. He stood for a moment looking at the row. Then he put his glove on, finger by finger, and turned toward the masters' stair.
 
 Lowell coughed.
 
@@ -110,7 +110,7 @@ Feet went along the passage outside, slow, and even, and unconcerned. They stopp
 
 "You may not, Henrik. I've not finished with the children."
 
-The pause was longer. I could hear the grey coat breathing, and the tick of the wax drying on the knot of the last sack, and nothing else in the world. Then the glove moved on the wood, once, in a friendly way, as a man pats a horse he means to buy.
+The pause was longer. I could hear the gray coat breathing, and the tick of the wax drying on the knot of the last sack, and nothing else in the world. Then the glove moved on the wood, once, in a friendly way, as a man pats a horse he means to buy.
 
 "Of course," said Ferrow. "I shall take my breakfast. Do tell the boy I'm so glad of his color." And the feet went away down the passage, slow and even, and a long time after I couldn't hear them any more I could still hear them.
 

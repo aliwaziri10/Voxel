@@ -136,13 +136,13 @@ I stood in the beans for a while.
 
 I had hated him since the spring. It had been a plain, useful hate with a great deal of room in it, and I had kept it as I kept my belt, close under my coat, and taken it out at night to count. It had a pressed coat in it, and a chin that went up, and a way of saying my name as if it were mud on his boot. It had had no room for a boy on a beam with a sack on his chest, going out to the middle eleven times, and none at all for a boy who must come first on a list read out by a man who didn't come to see him.
 
-I had thought I was the one with the Hall and the grey book and the needle. I was afraid of them, and I had every right. But a needle only weighs you. A list is read by your father.
+I had thought I was the one with the Hall and the gray book and the needle. I was afraid of them, and I had every right. But a needle only weighs you. A list is read by your father.
 
 The dead bean lay where he had left it, flat in the mud. I stood it up and tied it to a pole with a strip from the lining of my sleeve. It lay down again. I left it resting.
 
 Then I turned to go and saw the Band.
 
-It lay along the top rail, grey, a hand's width, a ring of Clay rock cut to the House weight. A Delver doesn't leave his Band about. It says what he has earned and what he owes, and a boy found without one has questions to answer. I looked at the study window and the arch. Nobody was there, or nobody I could see.
+It lay along the top rail, gray, a hand's width, a ring of Clay rock cut to the House weight. A Delver doesn't leave his Band about. It says what he has earned and what he owes, and a boy found without one has questions to answer. I looked at the study window and the arch. Nobody was there, or nobody I could see.
 
 I picked it up. It was heavier than a cuff its size had any business to be, and I understood at last why Fitch had always thought that was how a Gift felt. It weighed what the brass loaf weighs. It weighed what Linnea's twelve strokes had weighed, and what the plank had weighed, and what every wrist in Highmarch carried and nobody could account for. And it belonged to the boy who had just refused me.
 

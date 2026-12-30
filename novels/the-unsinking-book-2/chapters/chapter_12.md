@@ -10,7 +10,7 @@ Linnea wrote it down. She underlined the word no, twice, and held the page to th
 
 It was dusk on the fifteenth day of autumn, in the grounds shed, with the door on the latch and the lamp turned low. Fitch sat on the seed bin with his boots drawn up. Linnea had pinned her table to the back board with four of Anselm's bean nails, the straight ones, and by lamplight it looked like a sum that had gone wrong in a very orderly way. Three columns of rock. Twelve strokes down. At the foot, in her small exact hand, a hair heavy, ruled under twice.
 
-On the shelf stood the oat scale under its rag, with the bent nail in the seat where the pin should have been. Beside it lay a leaf of ledger paper, and on the paper lay the pin, unwrapped. Linnea had set it with the flat side up, so that the lamp stood in the bright place like a face in a window. Next to it was a grey ring of Clay rock the width of two fingers.
+On the shelf stood the oat scale under its rag, with the bent nail in the seat where the pin should have been. Beside it lay a leaf of ledger paper, and on the paper lay the pin, unwrapped. Linnea had set it with the flat side up, so that the lamp stood in the bright place like a face in a window. Next to it was a gray ring of Clay rock the width of two fingers.
 
 "He left his Band," said Fitch, for the fourth time.
 
@@ -52,7 +52,7 @@ Then the broom stopped.
 
 "It's a large shed."
 
-"The thing is small, and it's grey."
+"The thing is small, and it's gray."
 
 "I've not seen it." The broom began again. "I'm sweeping. You had better look."
 

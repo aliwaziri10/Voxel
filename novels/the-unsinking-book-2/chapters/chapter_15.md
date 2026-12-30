@@ -136,7 +136,7 @@ Fitch hadn't said anything for some time, which in Fitch is a sound of its own. 
 
 It was past the middle of the night. She took the pen from behind her ear, licked it, and wrote forty-six on the inside of her wrist, under the forty-seven, and drew a line through the old number. She did the same with the twelve, and made it eleven. "I should be wrong for a whole day otherwise," she said, and shut the book.
 
-I woke in the grey with my head on the pillow and the pillow under it, which I've never been so glad of. Linnea was at the door as promised, her ledger open, with her face turned a little from me like a woman who hasn't slept and will deny it. She stood me against the mark. My crown met the pencil with no thumb between.
+I woke in the gray with my head on the pillow and the pillow under it, which I've never been so glad of. Linnea was at the door as promised, her ledger open, with her face turned a little from me like a woman who hasn't slept and will deny it. She stood me against the mark. My crown met the pencil with no thumb between.
 
 "Faded," she wrote, and underlined it twice, and I saw her breathe out as she did. "Overnight. Eight hours, or a little over. A light Thinning." Then, quite quietly: "I've decided that I like you better with your boots on the ground, but that's not for the ledger."
 

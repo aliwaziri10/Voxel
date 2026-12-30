@@ -30,13 +30,13 @@ The flap came away. I stood on the lip of the shaft with a bun in my fist. It wa
 
 I don't remember deciding. I remember Anselm on this same lip, saying that a boy who can't stand still at the edge walks the beam like a goose, and after it, in the same flat voice, Least of all on that beam. I heard him clearly. Then I stepped onto the iron, and the line paid out behind me, and the shaft opened on both sides.
 
-I've said I'm not good with heights. I should like it recorded that I was worse on the iron. The beam was two hands wide, and the damp had come up with the dusk, and it shone under my boots like the back of a fish. Grey went down on my left and grey went down on my right, and the belt of stones dragged at my hips, glad of the work. I had watched Lucan go out to the middle eleven times and stop, and I understood now, in my knees, what he had been afraid of. The iron doesn't argue. It simply stops being under you. I ran. Anselm says that only geese and fools run wet iron, and I can report that he's right about both and that I was both. Ahead of me Wyn had reached the band, a strap of rivets across the beam, and stopped dead on it with both arms in the air.
+I've said I'm not good with heights. I should like it recorded that I was worse on the iron. The beam was two hands wide, and the damp had come up with the dusk, and it shone under my boots like the back of a fish. Gray went down on my left and gray went down on my right, and the belt of stones dragged at my hips, glad of the work. I had watched Lucan go out to the middle eleven times and stop, and I understood now, in my knees, what he had been afraid of. The iron doesn't argue. It simply stops being under you. I ran. Anselm says that only geese and fools run wet iron, and I can report that he's right about both and that I was both. Ahead of me Wyn had reached the band, a strap of rivets across the beam, and stopped dead on it with both arms in the air.
 
 "I touched it!" He turned round to the stair, where the good coats had gone very still. "That's ten! You owe me ten buns!"
 
 He was beaming. He stamped on the band to prove it, and the wet took his heel.
 
-I won't describe the sound. He went down on his side and slid, and the far edge of the beam took him under the arms, and he caught it. Both hands. He hung there from the iron with his boots kicking over the grey and his coat rucked round his ears, and for the length of one breath he said nothing at all.
+I won't describe the sound. He went down on his side and slid, and the far edge of the beam took him under the arms, and he caught it. Both hands. He hung there from the iron with his boots kicking over the gray and his coat rucked round his ears, and for the length of one breath he said nothing at all.
 
 "He's going over!" someone shouted on the stair. Then there was the noise of three pairs of good boots leaving.
 
@@ -66,7 +66,7 @@ I ran the last three paces on the wet. I went down on my chest along the iron an
 
 I got the coat.
 
-I didn't get the boy's wrist. I got a fistful of cloth at his back as he dropped, and the whole of him came onto my arm, and the beam went out from under my chest. For a moment I was lying on iron, and then there was no iron. We went down together past the tip of Lucan's ledge so close that I felt the air of it on my cheek. Below us the grey went on. For the length of that fall I looked straight down into it, and it had no floor and no wall and no end, and I thought, quite clearly, that it was a very large thing to have no bottom. Then the rope sang.
+I didn't get the boy's wrist. I got a fistful of cloth at his back as he dropped, and the whole of him came onto my arm, and the beam went out from under my chest. For a moment I was lying on iron, and then there was no iron. We went down together past the tip of Lucan's ledge so close that I felt the air of it on my cheek. Below us the gray went on. For the length of that fall I looked straight down into it, and it had no floor and no wall and no end, and I thought, quite clearly, that it was a very large thing to have no bottom. Then the rope sang.
 
 Anselm had said another thing, on the first morning of autumn, at the shed door, when I asked what I was to do if a child fell off something. He had looked at me with the face of a man doing a sum he didn't like. Then I shall be very sorry about the scale.
 
@@ -74,7 +74,7 @@ In the air I let go of the gate.
 
 I hadn't done it since the spring. I opened my hand inside my head, and the cold went down my arm like water down a sluice, and through my fist into the cloth. The coat in my grip lost its weight as a feather loses it. Wyn turned over once, light as a leaf off a tree, and settled against my chest with his eyes shut and his mouth open, and I fell for myself alone, which is to say that I fell, and the five stones on my belt fell hardest.
 
-The line came up out of the grey with a crack. I felt the whole length of it sing. Fitch's weight went onto the other end of it like a house going down on its foundations, and he didn't give a finger's breadth. The rope swung me out under the beam and back, as a clapper swings, and I hit the black wall below the lip with my shoulder. The boy hit nothing. He floated against me on the stone like a leaf against a window.
+The line came up out of the gray with a crack. I felt the whole length of it sing. Fitch's weight went onto the other end of it like a house going down on its foundations, and he didn't give a finger's breadth. The rope swung me out under the beam and back, as a clapper swings, and I hit the black wall below the lip with my shoulder. The boy hit nothing. He floated against me on the stone like a leaf against a window.
 
 "I have you," said Fitch's voice, from a long way up, wrecked with effort. "I have you. Don't do anything clever."
 
@@ -122,4 +122,4 @@ He looked at Wyn, and at the line, and at me. He looked at the shaft last.
 
 Nobody answered.
 
-"It does that." His voice was dry and level and quite quiet. "It has always done that. It'll come to a hand's breadth of a person and it'll not close. Nobody has ever told me why, and I've never asked." He wet his lips. He was still looking at the grey. "Yours didn't."
+"It does that." His voice was dry and level and quite quiet. "It has always done that. It'll come to a hand's breadth of a person and it'll not close. Nobody has ever told me why, and I've never asked." He wet his lips. He was still looking at the gray. "Yours didn't."

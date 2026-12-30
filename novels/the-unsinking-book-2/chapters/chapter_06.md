@@ -14,7 +14,7 @@ The slab was as long as a bench and a hand's breadth thick. Lowell had ruled a c
 
 Somebody at the back made a noise into a sleeve.
 
-Beyond the last bench, in a chair that hadn't been there yesterday, sat Ferrow. It was a good chair, high-backed, with arms, and nobody could remember a chair with arms in the long room. He had said he would bring one. He had the grey book open on his knee and the look of a man watching a pot he expects to boil over.
+Beyond the last bench, in a chair that hadn't been there yesterday, sat Ferrow. It was a good chair, high-backed, with arms, and nobody could remember a chair with arms in the long room. He had said he would bring one. He had the gray book open on his knee and the look of a man watching a pot he expects to boil over.
 
 "Begin," said Lowell.
 
@@ -68,7 +68,7 @@ There was a card tacked to the desk in front of my place. It said AUDITOR in Low
 
 The next lesson was Bands, and I took down every word, because it gave my hands work.
 
-"A Band is cut from the rock of its Terrace and from no other," said Lowell. He had a chest by his desk, and from it he took a plain grey cuff and held it up to the light. "Loam for the first, Clay for the second, and so down to Adamant, which none of you will see. A Band tells the world what a person has earned and what he owes. Every Band is cut to the weight of the House. You watched them weighed yesterday against the brass. Write it down."
+"A Band is cut from the rock of its Terrace and from no other," said Lowell. He had a chest by his desk, and from it he took a plain gray cuff and held it up to the light. "Loam for the first, Clay for the second, and so down to Adamant, which none of you will see. A Band tells the world what a person has earned and what he owes. Every Band is cut to the weight of the House. You watched them weighed yesterday against the brass. Write it down."
 
 Linnea's hand went up.
 

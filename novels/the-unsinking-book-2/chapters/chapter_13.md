@@ -8,7 +8,7 @@ STILL FOR A BOY, said the board on his barrow, as it had said all autumn. Under 
 
 It was the twenty-first day of autumn. Anselm had sent me. "Your aunt asked for a pair of hands and a pair of boots," he had said at dawn, leaning on his broom. "I have no use for either until the beans come in. Grounds hours may be spent on the grounds' neighbors." It was the longest sentence I had heard from him in a week, and the only permission that had ever come with a joke in it.
 
-A board had been nailed to the gatepost in the night. By order of the House, it said, in consequence of the audit of the stores, every load bound for the cage was to be weighed at the gate upon the House scale and entered in the book before the cage might take it. The seal at the bottom was the size of a plum. Beside the post stood a stool with a grey cushion on it and nobody sitting there. Ferrow doesn't need to be somewhere to be there.
+A board had been nailed to the gatepost in the night. By order of the House, it said, in consequence of the audit of the stores, every load bound for the cage was to be weighed at the gate upon the House scale and entered in the book before the cage might take it. The seal at the bottom was the size of a plum. Beside the post stood a stool with a gray cushion on it and nobody sitting there. Ferrow doesn't need to be somewhere to be there.
 
 The scale had been carried up from the stores. It stood on a stone plinth in the middle of the road, black iron, with a plank platform wide enough for a crate, and behind it at a small table sat the new storekeeper with ink to his wrists. I counted his fingers out of habit. Ten. There were forty carts ahead of us.
 

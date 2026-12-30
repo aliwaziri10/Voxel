@@ -34,7 +34,7 @@ It was the eighty-first day of autumn, and the yard was full of carts. They stoo
 
 I stood at the rail of the open shaft with my hands on the cold iron and watched them go. Nobody looked at me. That was new. The days since the beam had been one long look, a hundred faces turning together like sunflowers, and it had worn off in a day, the way a trick wears off when the people have seen it twice. They had decided, I think, that if they didn't name what they had seen then it hadn't been so. It was the kindest thing they could have done. It had cost them nothing, and it would last until the first of them had a bad dream.
 
-The beam was gone from the shaft. They had taken the broken leaves down on the second day with ropes and a great deal of shouting, and the two stanchions stood either side of the grey like gateposts with no gate. The air still came up. It always would.
+The beam was gone from the shaft. They had taken the broken leaves down on the second day with ropes and a great deal of shouting, and the two stanchions stood either side of the gray like gateposts with no gate. The air still came up. It always would.
 
 "Em."
 
@@ -50,7 +50,7 @@ It was Cindra, at my elbow, with the cart a little way off and a bun in a paper 
 
 I looked where she looked.
 
-It was a carriage, black and plain, with a pair of grey horses and no name on the door. A man in a slate-colored coat stood beside it with his hat in his hand. He didn't look at the yard. He looked at the paper in his other hand, which was a list, and I knew it, because I had read it upside down an hour before on the long room door in the clerk's small hand. The first name on it was a Shale girl's, the one with the plait as thick as a hawser. Under it, second, in the same neat letters, VALCOURT, L.
+It was a carriage, black and plain, with a pair of gray horses and no name on the door. A man in a slate-colored coat stood beside it with his hat in his hand. He didn't look at the yard. He looked at the paper in his other hand, which was a list, and I knew it, because I had read it upside down an hour before on the long room door in the clerk's small hand. The first name on it was a Shale girl's, the one with the plait as thick as a hawser. Under it, second, in the same neat letters, VALCOURT, L.
 
 Second. His father had read it twice. He folded it once, and put it away, and opened the carriage door.
 
@@ -62,7 +62,7 @@ He looked for as long as it takes to say a name. Then he nodded, once. It was th
 
 I nodded back. I felt my own neck go hot.
 
-His father said a few words I couldn't hear. Lucan got into the carriage. The door shut, and the grey horses leaned into the traces, and he looked back out of the window once, over his shoulder, as the wheels began to turn, and then the carriage was in the gate and the gate was empty.
+His father said a few words I couldn't hear. Lucan got into the carriage. The door shut, and the gray horses leaned into the traces, and he looked back out of the window once, over his shoulder, as the wheels began to turn, and then the carriage was in the gate and the gate was empty.
 
 "Second," said Fitch, at my other elbow. He had come up with his mouth full. "He ranked second, and his father took him home in a carriage without a name on it, and I think it's the saddest thing I've ever seen. Em. Do you think he will come back?"
 
@@ -96,7 +96,7 @@ THALE, E. AUDITOR.
 
 PENNYWHISTLE, F. DELVER (CLAY). WITNESS.
 
-And beside the Auditor, in a small neat hand, in grey ink, a name I had known since the spring.
+And beside the Auditor, in a small neat hand, in gray ink, a name I had known since the spring.
 
 FERROW, H. EXAMINER.
 
@@ -138,11 +138,11 @@ Lowell had come up behind us on the long room step with his stick and his book. 
 
 A shadow fell across the notice from behind my shoulder, and I didn't need to turn.
 
-"Master Thale." Ferrow's voice was as warm as a stove. He stood at my elbow in his clean grey coat with the book shut under his arm and his gloves on, and he didn't look at the paper. He looked at me, and at the pole, and at Fitch, and the bun. "A good term. A very full one. I should say that none of us will forget it." His smile arrived. "I look forward to the spring. I find it's such a very long way down, and I should be sorry to go it alone."
+"Master Thale." Ferrow's voice was as warm as a stove. He stood at my elbow in his clean gray coat with the book shut under his arm and his gloves on, and he didn't look at the paper. He looked at me, and at the pole, and at Fitch, and the bun. "A good term. A very full one. I should say that none of us will forget it." His smile arrived. "I look forward to the spring. I find it's such a very long way down, and I should be sorry to go it alone."
 
 He bowed. He went away across the yard toward the east gate, slow and unhurried, and the carts opened for him as water opens round a stone.
 
-I turned back to the notice. I don't know why. I think I wanted to read it a third time, in case it had learned to say a kinder thing. It said what it had said. The party, the Terrace, the names, the grey ink.
+I turned back to the notice. I don't know why. I think I wanted to read it a third time, in case it had learned to say a kinder thing. It said what it had said. The party, the Terrace, the names, the gray ink.
 
 Then I saw the last line.
 

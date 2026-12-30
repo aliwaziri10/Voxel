@@ -42,7 +42,7 @@ I walked the length of the shed along the chalk line she had ruled across the bo
 
 "It's a great deal of bun."
 
-He washed at the bucket, loudly, and came back wiping his face on his sleeve, and sat down against the oats with his knees up and the grey Band shining on his wrist like a coin he hadn't yet decided to spend. He looked at nothing. I knew the look. He had worn it in the cage on the way down to Terrace Two.
+He washed at the bucket, loudly, and came back wiping his face on his sleeve, and sat down against the oats with his knees up and the gray Band shining on his wrist like a coin he hadn't yet decided to spend. He looked at nothing. I knew the look. He had worn it in the cage on the way down to Terrace Two.
 
 "The draw," said Linnea. "Then the three. Then bed, by order."
 

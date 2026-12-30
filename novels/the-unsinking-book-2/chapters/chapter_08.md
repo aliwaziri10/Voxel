@@ -12,7 +12,7 @@ Anselm had made it eighty. Each dawn the count had grown by ten, and each dawn t
 
 We walked back across the yard to the grounds shed, and I saw the truck first.
 
-It stood outside the shed door with its handles in the air. A square of grey cloth lay over the load. The storekeeper stood beside it, the young one with ink to his wrists, with his hands held out in front of him as though he had been asked to show that they were empty. He had all ten fingers. I counted them. It had become a habit.
+It stood outside the shed door with its handles in the air. A square of gray cloth lay over the load. The storekeeper stood beside it, the young one with ink to his wrists, with his hands held out in front of him as though he had been asked to show that they were empty. He had all ten fingers. I counted them. It had become a habit.
 
 "Good morning," he said. "I've brought a thing."
 
@@ -74,7 +74,7 @@ She stood behind us on the path, and I don't think I had ever seen her look so l
 
 "The Loam cuff. Yours. I weighed it on this scale on the last day of summer, in this shed, with Anselm to say that I did it fairly." She tapped the page. "The needle came to rest on the first notch, neither over nor under. I have the entry. It's in my ledger in ink. I need it to come there again."
 
-Fitch looked at the cuff on his wrist, a plain grey band as wide as two of my fingers. Then he looked at his hands, both of which were busy. "Hold this," he said, and gave me the primer, and then thought again, and took back the primer and gave me the bun. "No. You're honest. Don't bite it."
+Fitch looked at the cuff on his wrist, a plain gray band as wide as two of my fingers. Then he looked at his hands, both of which were busy. "Hold this," he said, and gave me the primer, and then thought again, and took back the primer and gave me the bun. "No. You're honest. Don't bite it."
 
 "I wasn't going to."
 
@@ -144,6 +144,6 @@ The hollow I had felt on the sill of the Hall came back to me, though my wrist w
 
 Then he leaned the broom against the wall, reached up, and wiped the hook above the arm with his sleeve, as he had every morning while it was bare.
 
-Fitch hadn't asked for his cuff back. It lay in the tin pan where Linnea had left it, plain and grey, the same cuff he had worn since spring. "It's the same scale," he said again, softly. Then he bent, with the bun forgotten in my hand, and put his own eye to the needle, and stayed there.
+Fitch hadn't asked for his cuff back. It lay in the tin pan where Linnea had left it, plain and gray, the same cuff he had worn since spring. "It's the same scale," he said again, softly. Then he bent, with the bun forgotten in my hand, and put his own eye to the needle, and stayed there.
 
 "It never said that about me before," said Fitch.

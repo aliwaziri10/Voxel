@@ -16,7 +16,7 @@ She put the lantern into my hand. It was a small thing, as warm as a loaf, and i
 
 "I borrowed your belt. You don't need it to sleep, and you're not sleeping." The needle went in. "Sit."
 
-I sat on the step beside her. The cobbles breathed cold through my coat. Down the lane the wheel house stood against a sky with no moon in it, and beyond the wheel house, past the corner I couldn't see, the open shaft lay with its grey throat turned to the stars. Tomorrow at first light a round room would take the cold out of my wrist, and a man in a grey coat would write down what he saw. I had been telling myself that for eleven hours. It hadn't got any smaller.
+I sat on the step beside her. The cobbles breathed cold through my coat. Down the lane the wheel house stood against a sky with no moon in it, and beyond the wheel house, past the corner I couldn't see, the open shaft lay with its gray throat turned to the stars. Tomorrow at first light a round room would take the cold out of my wrist, and a man in a gray coat would write down what he saw. I had been telling myself that for eleven hours. It hadn't got any smaller.
 
 "The lamp watch will be along," said Cindra. "Don't say anything clever."
 
@@ -54,7 +54,7 @@ The old man held his lantern up to my face. I didn't know him. A lamp watchman c
 
 "He was a man doing his round, and kindness is what happens when a man does his round and doesn't look closely at a thing he isn't paid to look at." Cindra drew the needle through and pulled it taut. "That's the best sort. Remember it. The kind ones are the ones you can rely on. The pleasant ones are another matter."
 
-I thought of a grey coat and a smile that never reached the book. I said nothing.
+I thought of a gray coat and a smile that never reached the book. I said nothing.
 
 "There," said Cindra. She held the belt up to the lantern.
 

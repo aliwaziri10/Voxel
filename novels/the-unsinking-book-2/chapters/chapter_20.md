@@ -34,7 +34,7 @@ I knew the pan. Five scratches on the rim, and a long mark across the fourth. It
 
 "Good morning, Master Thale."
 
-Ferrow had been standing at the beam with his back to me and the grey book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft grey gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from the day before, exactly: the tune copied onto a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
+Ferrow had been standing at the beam with his back to me and the gray book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft gray gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from the day before, exactly: the tune copied onto a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
 
 I looked at the beam. Cindra had said that a beam can't smile. She was right. I could feel the man doing it at the side of my face, like a lamp.
 
@@ -96,9 +96,9 @@ I stepped onto the plate. The arm swung. It slid, and slowed, and found the notc
 
 "True," said the storekeeper. It cracked in the middle. "It's true."
 
-I looked at him. He didn't look at me. His ten fingers lay flat on the table, perfectly still, and I thought of a figure drying on a road, and couldn't tell whether he was afraid of the man in the grey coat or for me.
+I looked at him. He didn't look at me. His ten fingers lay flat on the table, perfectly still, and I thought of a figure drying on a road, and couldn't tell whether he was afraid of the man in the gray coat or for me.
 
-Ferrow wrote two lines. I watched the pen. I've read upside down since I was small, a hauler's habit, and I read the first: it began with my name and the word weighed, and went on for some time. The second was one word long, and Ferrow's glove came down over it before I could see what it was, and I thought I had never seen anyone write so slowly who was in so little doubt of what he meant. Then he ruled a narrow column down the margin of the page, no wider than a thumb, and at the head of it, in his small grey hand, he wrote nothing yet.
+Ferrow wrote two lines. I watched the pen. I've read upside down since I was small, a hauler's habit, and I read the first: it began with my name and the word weighed, and went on for some time. The second was one word long, and Ferrow's glove came down over it before I could see what it was, and I thought I had never seen anyone write so slowly who was in so little doubt of what he meant. Then he ruled a narrow column down the margin of the page, no wider than a thumb, and at the head of it, in his small gray hand, he wrote nothing yet.
 
 "That will do, Master Thale," he said. "Thank you."
 

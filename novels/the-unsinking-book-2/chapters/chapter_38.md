@@ -2,7 +2,7 @@
 
 The first thing Perrin Vey took from us at the head of the stair was Linnea's chain.
 
-He did it with an apology, which made it worse. He stood under the wheel house arch in the grey before sunrise on the seventy-third day of autumn, with a flat basket on his arm and his ten inky fingers spread along its rim, like a man proving he had nothing up his sleeves, and he said that by order of Master Ferrow there was to be no loose iron below the sill.
+He did it with an apology, which made it worse. He stood under the wheel house arch in the gray before sunrise on the seventy-third day of autumn, with a flat basket on his arm and his ten inky fingers spread along its rim, like a man proving he had nothing up his sleeves, and he said that by order of Master Ferrow there was to be no loose iron below the sill.
 
 "It's not loose," said Linnea. "It's attached to a ledger."
 
@@ -20,7 +20,7 @@ Twenty-one steps. I counted them from habit, and at the bottom there was the sil
 
 It was as it had been. Round and black, and without an echo. The great beam hung on its chains over the plate in the floor, and on the dais beside it the brass loaf sat in its pan with one side worn bright by hands. The oat scale stood on its trestle, smaller than it had any right to look. Lowell waited at the edge of the dais with the House Book under his arm and a face like a shut door. Vey slid into his chair at the little table, ink to his wrists, and Linnea went to her stool by the wall and sat with the unchained ledger on her knees, holding it shut with both hands, as one holds a lid on a pot.
 
-Ferrow stood at the beam with the grey book open on his glove.
+Ferrow stood at the beam with the gray book open on his glove.
 
 "Master Thale." His smile arrived before the rest of his face, as it always did, and left the book out of it. "You have color this morning. I'm so glad. I did worry. I had a poor view of your afternoon, I fear. The north rail is a long way from a ledge."
 
@@ -80,13 +80,13 @@ At last Ferrow stopped counting and looked at the beam for a long while, and not
 
 "Weighed true," he said, "and I'm bound to say so."
 
-He wrote it. I read it upside down, as I've read since I was small. The line began with my name and the word weighed and went on in his small grey hand for exactly as long as it needed, and the word true stood in it, and the glove didn't come down over any of it. In the margin the narrow column he had ruled in the autumn was still headed with nothing. I couldn't decide whether an empty head was better than a hidden word.
+He wrote it. I read it upside down, as I've read since I was small. The line began with my name and the word weighed and went on in his small gray hand for exactly as long as it needed, and the word true stood in it, and the glove didn't come down over any of it. In the margin the narrow column he had ruled in the autumn was still headed with nothing. I couldn't decide whether an empty head was better than a hidden word.
 
 Lowell shut the House Book. It made the sound of a door in a house where everyone has gone out.
 
 "The House is satisfied," he said.
 
-"The Examiner is satisfied," said Ferrow, "which is the House." He bowed to the beam, and to Lowell, and last and least to me, and went up the twenty-one steps with the small grey book held flat against his coat. Vey gathered his papers and followed with the quick short steps of a man leaving a room before he can be asked to stay.
+"The Examiner is satisfied," said Ferrow, "which is the House." He bowed to the beam, and to Lowell, and last and least to me, and went up the twenty-one steps with the small gray book held flat against his coat. Vey gathered his papers and followed with the quick short steps of a man leaving a room before he can be asked to stay.
 
 I climbed after them with my hand on the wall. The nearer I came to the top, the more I felt the lift of having passed, a bright light feeling that went up my legs like froth up a pail. On the twenty-first step my heels left the stone by a finger, and I put my palm on the old doorpost and said "Post" aloud, in Anselm's flat voice, and the post didn't mind. I had passed. I distrusted it at once, as one distrusts a stair that has been too kind. Nothing that goes right in front of that man goes right for nothing. He had counted it, and he had counted it at the same speed he would have counted a failure.
 

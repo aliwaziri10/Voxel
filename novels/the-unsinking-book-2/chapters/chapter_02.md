@@ -10,7 +10,7 @@ A boy sat on the wheel house roof with his legs over the gutter. He was a first-
 
 Cold came up into my wrist. It was the old cold, the one I had spent the summer learning to sit on, and it knew exactly how far up that roof was. A hair of Lift would make the boy weigh as much as a sleeping cat. It wouldn't get me up to him. That part I'd have to do with my hands.
 
-"You'll use nothing today," Anselm had said. "Not a hair of it." And behind me, at the end of the table, sat a man with a grey book who wanted to know how a column began.
+"You'll use nothing today," Anselm had said. "Not a hair of it." And behind me, at the end of the table, sat a man with a gray book who wanted to know how a column began.
 
 I said the gate to myself, the way Anselm had told me. The cold stayed where it was.
 
@@ -86,7 +86,7 @@ We swung. The rope snapped taut. Below me Fitch grunted, one low animal note, an
 
 "He has you," said Linnea, from a long way below.
 
-I didn't do anything clever. I want that written down, because it's so seldom written down anywhere. I hung from a rope by one hand with a boy on the other and the whole of the cold in my wrist standing up and begging. A hair of it. One hair, and he would weigh nothing, and my arm would stop screaming. I could feel exactly how it would go. I could feel the table behind me, and the grey book, and the line ruled down its page with room for more.
+I didn't do anything clever. I want that written down, because it's so seldom written down anywhere. I hung from a rope by one hand with a boy on the other and the whole of the cold in my wrist standing up and begging. A hair of it. One hair, and he would weigh nothing, and my arm would stop screaming. I could feel exactly how it would go. I could feel the table behind me, and the gray book, and the line ruled down its page with room for more.
 
 I said the gate. I held on.
 
@@ -96,7 +96,7 @@ Fitch hauled. He did it hand over hand, like a man bringing up a bucket he disap
 
 The boy sat down in the yard and began to cry, loudly and with great relief. I sat down beside him. My palms had come open on the rope from the heel to the fingers, and when I tried to close them they wouldn't.
 
-Fitch dropped onto the cobbles on my other side, grey in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I didn't even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
+Fitch dropped onto the cobbles on my other side, gray in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I didn't even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
 
 "Hands," said Cindra.
 
@@ -106,7 +106,7 @@ I showed her. She looked at them for as long as it takes to read a notice, and t
 
 Somebody laughed, and then a great many people did, the long loose laugh of a crowd that has been very frightened and is let off. I looked up, and the laugh was a poor thing by the time it reached the table, because Ferrow had risen from his chair.
 
-He didn't hurry. He crossed the cobbles with the grey book shut under his arm and stopped in front of me, and the whole yard went quiet to hear what he would say.
+He didn't hurry. He crossed the cobbles with the gray book shut under his arm and stopped in front of me, and the whole yard went quiet to hear what he would say.
 
 "Master Thale," he said. "I was watching your hands."
 

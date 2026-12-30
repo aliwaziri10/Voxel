@@ -2,7 +2,7 @@
 
 The thirteenth bowl stood up on the bench, and Fitch was so astonished that he forgot to breathe.
 
-It was brown and plain, with a thumbprint inside where he had pressed the wall, and it was the first thing he had made all autumn that didn't sit down the moment he took his hands away. He had been up since before light with the grey Band on his wrist and a lump of clay from the pit behind the shed. The Gift comes in through the palms, he told me later, and asks, and the clay answers or doesn't, and this time it had. He had lifted his hands away one finger at a time, and the bowl had waited there like a first-year who has been told not to move.
+It was brown and plain, with a thumbprint inside where he had pressed the wall, and it was the first thing he had made all autumn that didn't sit down the moment he took his hands away. He had been up since before light with the gray Band on his wrist and a lump of clay from the pit behind the shed. The Gift comes in through the palms, he told me later, and asks, and the clay answers or doesn't, and this time it had. He had lifted his hands away one finger at a time, and the bowl had waited there like a first-year who has been told not to move.
 
 Wyn came into the shed at a dead run and announced that a gentleman in a long coat had come in at the gate, and that the whole House was to stand straight.
 
@@ -16,11 +16,11 @@ I knew who it was before he had finished. In the bean rows a month ago Lucan had
 
 "Sit," said Anselm. "A man like that doesn't come into a shed. He sends for what is in it."
 
-Fitch had started to dust the clay from his sleeve, and then he stopped. The Clay Band had slid out of his cuff and lay on the back of his wrist, grey as dried mud, a thing I had seen on a hundred wrists and never yet on his. He studied it. He tugged the sleeve down over it, twice.
+Fitch had started to dust the clay from his sleeve, and then he stopped. The Clay Band had slid out of his cuff and lay on the back of his wrist, gray as dried mud, a thing I had seen on a hundred wrists and never yet on his. He studied it. He tugged the sleeve down over it, twice.
 
 "It's a Band," said Linnea. "It's not a crime."
 
-"It's a very new grey. It shines." He took a pinch of ash from the stove door and rubbed it along the cuff with his thumb, and regarded the result with great hope. "A Band is meant to look as if it has been on a boy for years. This one looks as if it was handed to him yesterday."
+"It's a very new gray. It shines." He took a pinch of ash from the stove door and rubbed it along the cuff with his thumb, and regarded the result with great hope. "A Band is meant to look as if it has been on a boy for years. This one looks as if it was handed to him yesterday."
 
 "It was handed to you yesterday."
 
@@ -32,7 +32,7 @@ I went to the door. I should have stayed on my crate, and I knew it, and I went 
 
 The yard had put itself in order without being asked. Two lines of students in their good coats ran from the wheel house arch to the door of the long room, the first-years at the front and the upper years behind, and every one of them kept a straightness that hurt to see. Lowell waited at the head of the lines, in black, with the House Book held before him in both hands, as a hat is held in a doorway. In the gateway the jar man had stopped his barrow and stayed beside it with a jar in each hand, quite still, like a painting of himself.
 
-Between the lines walked a tall man in a long coat, and a step behind him, in his clean grey, with the small grey book shut in his gloves, walked Henrik Ferrow, smiling. He had the air of a person who has agreed to carry an expensive umbrella and has found that he enjoys it.
+Between the lines walked a tall man in a long coat, and a step behind him, in his clean gray, with the small gray book shut in his gloves, walked Henrik Ferrow, smiling. He had the air of a person who has agreed to carry an expensive umbrella and has found that he enjoys it.
 
 The coat was the color of wet slate, and it fell to the tall man's boots without a crease, and I should think it cost more than the shed and everything in it, Anselm included. He had a long, calm face with Lucan's chin in it and none of Lucan's trouble. He walked at the pace of a person who has never once been kept waiting, and the yard went quiet as he passed, a wave of silence moving down the lines the way a barley field goes still when the wind drops.
 
@@ -54,7 +54,7 @@ I had thought for a month that Lucan held himself so straight because he was pro
 
 "You're early." Lowell didn't say a name either. I noticed that nobody did.
 
-"I am. The roads were open." He ran his eyes along the lines: the first-years, the lamp watchman at the gate with his slate, the low grey sky. "A man who sees weather coming goes before it. It's cheaper than being met by it. Rank is a weather, Idris. One doesn't argue with it. One sees to the roof."
+"I am. The roads were open." He ran his eyes along the lines: the first-years, the lamp watchman at the gate with his slate, the low gray sky. "A man who sees weather coming goes before it. It's cheaper than being met by it. Rank is a weather, Idris. One doesn't argue with it. One sees to the roof."
 
 "We hadn't looked for you before the end of term."
 
@@ -130,11 +130,11 @@ He came in. He didn't hurry, and he didn't look at anything longer than a clerk 
 
 "It's a very small use, sir," said Fitch, with great earnestness. "It's a bowl. It's only that it stayed up."
 
-The eyes passed on. Ferrow had come in behind him and stayed just inside the door, and his own eyes found Fitch's wrist, and the ash on the grey cuff, and rested there with great kindness, the way eyes rest on a child's drawing. He said nothing. That was the only thing that made me sorry about the ash.
+The eyes passed on. Ferrow had come in behind him and stayed just inside the door, and his own eyes found Fitch's wrist, and the ash on the gray cuff, and rested there with great kindness, the way eyes rest on a child's drawing. He said nothing. That was the only thing that made me sorry about the ash.
 
 By then Lucan's father had finished with the shed. He had finished with it the way a buyer finishes with a barn he has been told is for sale. His eyes came to me. They traveled down me, unhurried, to the belt, and stayed there: five river stones in five pockets, one of them with a scratch from my aunt's needle, and the sixth pocket at the end, new and stiff and empty. He looked at it a good while. I stood where I was and was asked nothing, which was worse than being asked.
 
-Then he spoke, and he didn't speak to me. He spoke pleasantly, to the grey figure at his shoulder.
+Then he spoke, and he didn't speak to me. He spoke pleasantly, to the gray figure at his shoulder.
 
 "That's the boy?"
 

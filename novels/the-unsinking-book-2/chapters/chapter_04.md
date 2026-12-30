@@ -22,7 +22,7 @@ Nobody had asked him anything.
 
 "We came for the oat scale," said Linnea.
 
-"Of course you did." He put a hand through his hair and left a stripe of ink in it. "It's not stolen. I want that said at once, by somebody, in front of witnesses. I have a paper." He pulled it out of his sleeve and shook it open, a small square of clerk's writing with a grey seal at the foot. "Master Ferrow's order. The yard scale is to be brought down and tried against the House weight, and stand beside the House scale on the day the auditor is weighed, so that the entry may say two scales agree. It's the proper way. It's in the Book."
+"Of course you did." He put a hand through his hair and left a stripe of ink in it. "It's not stolen. I want that said at once, by somebody, in front of witnesses. I have a paper." He pulled it out of his sleeve and shook it open, a small square of clerk's writing with a gray seal at the foot. "Master Ferrow's order. The yard scale is to be brought down and tried against the House weight, and stand beside the House scale on the day the auditor is weighed, so that the entry may say two scales agree. It's the proper way. It's in the Book."
 
 "Page eleven," said Fitch.
 
@@ -64,7 +64,7 @@ I don't mean it hurt. It was worse than that. It was the same as when a clock st
 
 "It's the lamp."
 
-"It's not the lamp. There's one lamp, and it's yellow, and you're grey."
+"It's not the lamp. There's one lamp, and it's yellow, and you're gray."
 
 The Weighing Hall was round. I had always imagined it square, as if a room that weighed people would want corners. It was a single room cut out of the living rock under the wheel house, with a low ceiling that curved down at the edges until it met the walls, and the walls were bare and cold and bore the marks of the picks that had made them. In the middle of the floor lay a plate of black iron as wide as a cart wheel, set flush into the stone. Above it a great beam hung from the ceiling on chains, with two pans as broad as shields, and between them, on a stone dais, stood the brass House weight like a loaf set out for guests.
 
@@ -96,11 +96,11 @@ I hadn't noticed. I noticed now. I said a word, to hear it, and my own voice wen
 
 "It's the rock," said a quiet voice behind us. "It's a good deal older than the House. It was here before anyone thought of stairs."
 
-I didn't turn at once. I didn't need to. The air in the doorway had changed, the way it changes when a door opens in a room where a window is open, and a small pleasant draft of the grey coat came in with it.
+I didn't turn at once. I didn't need to. The air in the doorway had changed, the way it changes when a door opens in a room where a window is open, and a small pleasant draft of the gray coat came in with it.
 
 "Master Ferrow," said the storekeeper, and then, because he couldn't help it, "True."
 
-"Thank you, I'm glad to hear it." Ferrow came down the last of the steps and stood in the doorway with the lamplight on one side of his face. He had the small grey book under his arm. His hands were quite empty. "I came to see how the trials went. And I find the whole of the auditor's household has come to see too. How good of you all. How very prompt."
+"Thank you, I'm glad to hear it." Ferrow came down the last of the steps and stood in the doorway with the lamplight on one side of his face. He had the small gray book under his arm. His hands were quite empty. "I came to see how the trials went. And I find the whole of the auditor's household has come to see too. How good of you all. How very prompt."
 
 "We were told the scale was missing," said Linnea, with her chin up.
 
