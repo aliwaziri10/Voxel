@@ -50,7 +50,7 @@ It was Cindra, at my elbow, with the cart a little way off and a bun in a paper 
 
 I looked where she looked.
 
-It was a carriage, black and plain, with a pair of gray horses and no name on the door. A man in a slate-colored coat stood beside it with his hat in his hand. He didn't look at the yard. He looked at the paper in his other hand, which was a list, and I knew it, because I had read it upside down an hour before on the long room door in the clerk's small hand. The first name on it was a Shale girl's, the one with the plait as thick as a hawser. Under it, second, in the same neat letters, VALCOURT, L.
+It was a carriage, black and plain, with a pair of gray horses and no name on the door. A man in a slate-colored coat stood beside it with his hat in his hand. He didn't look at the yard. He looked at the paper in his other hand, which was a list, and I knew it, because I had read it an hour before on the long room door in the clerk's small hand. The first name on it was a Shale girl's, the one with the plait as thick as a hawser. Under it, second, in the same neat letters, VALCOURT, L.
 
 Second. His father had read it twice. He folded it once, and put it away, and opened the carriage door.
 
@@ -96,7 +96,7 @@ THALE, E. AUDITOR.
 
 PENNYWHISTLE, F. DELVER (CLAY). WITNESS.
 
-And beside the Auditor, in a small neat hand, in gray ink, a name I had known since the spring.
+And under those, in a small neat hand, in gray ink, a name I had known since the spring.
 
 FERROW, H. EXAMINER.
 

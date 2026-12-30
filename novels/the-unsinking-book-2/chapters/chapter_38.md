@@ -104,7 +104,7 @@ It was a narrow room at the head of the masters' stair, with one window that loo
 
 The upper half was as I remembered it, a single line in a firm black hand: *An auditor is House while he audits.* Below it the page went on, close and brown and small, a block of lines I had never seen, and I understood that a man's thumb is a better lock than iron, because it asks for no key.
 
-"I shall not read it to you," said Lowell. "A thing I read aloud I've said before witnesses, and there's a man in this House who counts witnesses. A thing you read, you've found." His eyes went to Linnea. "The clause, Master Thale, was written to keep you in the House. It happens that the House, while it's House, may read its own Book. I've never known the clause to do a day's work. I find I'm curious what it will do with a page. Master Drummond may read it as the clause's witness. I've been a headmaster a long while, and in all that time I've been thanked by one hen. I should like to be thanked by a clause."
+"I shall not read it to you," said Lowell. "A thing I read aloud I've said before witnesses, and there's a man in this House who counts witnesses. A thing you read, you've found." His eyes went to Linnea. "The clause, Master Thale, was written to keep you in the House. It happens that the House, while it's House, may read its own Book. I've never known the clause to do a day's work. I find I'm curious what it will do with a page. Miss Drummond may read it as the clause's witness. I've been a headmaster a long while, and in all that time I've been thanked by one hen. I should like to be thanked by a clause."
 
 "Thank you," I said, since he seemed to want it.
 
@@ -128,6 +128,6 @@ It wasn't a pause for breath. Linnea doesn't pause for breath; she breathes when
 
 Lowell looked at her for a long moment. A thing that was nearly respect got as far as his mouth and was sent back.
 
-"The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik doesn't trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I'm a poor shutter of books." He closed it now, though, with the flat of his hand, and I've never seen anything shut so reluctantly. "Bring your sheets, Master Drummond. Bring the boy who eats. And don't read it aloud on the stair."
+"The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik doesn't trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I'm a poor shutter of books." He closed it now, though, with the flat of his hand, and I've never seen anything shut so reluctantly. "Bring your sheets, Miss Drummond. Bring the boy who eats. And don't read it aloud on the stair."
 
 Linnea took up her ledger and held it against her chest. She didn't look at me. She had stopped on the word Stone, and I didn't need her to tell me which of her three sheets it belonged to.

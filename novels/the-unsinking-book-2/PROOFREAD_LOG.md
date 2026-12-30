@@ -80,3 +80,8 @@ ch.32 DEEP READ 2026-12-30. No change.
 ch.33 DEEP READ 2026-12-30. No change.
 ch.34 DEEP READ 2026-12-30. No change.
 ch.35 DEEP READ 2026-12-30. No change.
+ch.36 DEEP READ 2026-12-30. No change.
+ch.37 DEEP READ 2026-12-30. No change.
+ch.38 DEEP READ 2026-12-30. FIXED: Lowell's "Master Drummond" (twice) now "Miss Drummond", as everywhere else.
+ch.39 DEEP READ 2026-12-30. No change.
+ch.40 DEEP READ 2026-12-30. FIXED: a list on a door was "read upside down"; Ferrow's name was "beside the Auditor" but listed below. Book 2 ch.1 to 40 deep read complete.
