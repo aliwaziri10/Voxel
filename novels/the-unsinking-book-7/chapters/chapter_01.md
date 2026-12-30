@@ -168,7 +168,7 @@ There was a knock at the door.
 
 I came out of the chair so fast that the table came with me. It was three raps, quick ones, with no gap, and it was only wood, but my body hadn't waited to find that out. Cindra put her hand on the plates. "Sit," she said. "That's a knuckle that wants paying." She got her stick under her and went along the passage, and I heard the bolts.
 
-The man on the step was neat and wet and carried a flat case under his cloak to save it from the rain. He had the Speaker's grey on. He didn't ask to come in, and my aunt didn't suggest it, and he spoke past her shoulder down the passage to where I stood with a table tied to my waist.
+The man on the step was neat and wet and carried a flat case under his cloak to save it from the rain. He had the Speaker's gray on. He didn't ask to come in, and my aunt didn't suggest it, and he spoke past her shoulder down the passage to where I stood with a table tied to my waist.
 
 "Master Thale? The Speaker's compliments. The season is cried, and the wall may lawfully be opened."
 

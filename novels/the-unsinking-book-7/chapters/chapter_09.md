@@ -2,7 +2,7 @@
 
 "Help me up," said the Keeper, and this time she didn't wait for anybody to do it.
 
-She had got both heels on the floor. She had her hands on the two edges of the deep hollow and her elbows stuck out like a plucked bird's, and she was shoving. Nothing was happening. Her body stayed exactly where it was and only her face changed, going from grey to a dark, dreadful red.
+She had got both heels on the floor. She had her hands on the two edges of the deep hollow and her elbows stuck out like a plucked bird's, and she was shoving. Nothing was happening. Her body stayed exactly where it was and only her face changed, going from gray to a dark, dreadful red.
 
 "Stop that," said Ferrow. He had slept far longer than his quarter hour, the whole night through, and he had woken angry about it. He came across the floor on his knees. "You will lie back. You have not stood since before midwinter."
 

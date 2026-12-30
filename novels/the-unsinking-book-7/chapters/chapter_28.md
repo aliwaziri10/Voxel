@@ -72,9 +72,9 @@ Something touched my ear. It was so light and so cool that I took it for a finge
 
 It was wind.
 
-Far above me, farther than I could make my eyes believe, there was a round of sky. I could have covered it with a coin held out at arm's length, if I had had a coin, or a hand that could hold one. It was a flat bright grey. Across it something was moving, a smudge, very slowly from one side to the other, and it was a cloud. There was weather up there. It was very likely raining on somebody. The Gaffer might be looking at that cloud from the road, and cursing it on account of his wheels.
+Far above me, farther than I could make my eyes believe, there was a round of sky. I could have covered it with a coin held out at arm's length, if I had had a coin, or a hand that could hold one. It was a flat bright gray. Across it something was moving, a smudge, very slowly from one side to the other, and it was a cloud. There was weather up there. It was very likely raining on somebody. The Gaffer might be looking at that cloud from the road, and cursing it on account of his wheels.
 
-All round the sky the walls of the Well came down and down, terrace under terrace, going from grey to brown to a dimness with no color at all, until they reached the place where we lay. I had not imagined that it would be so large. I had always thought of the bottom of a well as a tight place. This was a field. It would have taken a man with a plow the better part of a morning to cross it, and it was as flat as a plate, and covered from wall to wall with the pale dust, without a stone or a mark on it anywhere that I could see.
+All round the sky the walls of the Well came down and down, terrace under terrace, going from gray to brown to a dimness with no color at all, until they reached the place where we lay. I had not imagined that it would be so large. I had always thought of the bottom of a well as a tight place. This was a field. It would have taken a man with a plow the better part of a morning to cross it, and it was as flat as a plate, and covered from wall to wall with the pale dust, without a stone or a mark on it anywhere that I could see.
 
 I had seen stars through the top of a rain cloud with four friends hanging on to me. I had thought then that there could be no more sky than that. This was a very little piece, and I lay gaping at it like a baby.
 

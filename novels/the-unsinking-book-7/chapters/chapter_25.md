@@ -32,7 +32,7 @@ The road was narrow and steep, and the dust of yesterday lay over it like flour 
 
 There was no answer to that, so I did not make one.
 
-The light showed it to us a piece at a time. First the wall on the left had a scratch on it, a short straight mark at the height of my ribs. Then it had four, and a fifth drawn across them. Twenty paces farther on there was no bare stone left at all. The marks ran in rows from the floor to as high as a tall man could reach, five and five and five, neat at the top where they were old and grey, and lower down crowded, and lower still cut over one another until the rock was furred white. They ran across the roof. They ran round a corner.
+The light showed it to us a piece at a time. First the wall on the left had a scratch on it, a short straight mark at the height of my ribs. Then it had four, and a fifth drawn across them. Twenty paces farther on there was no bare stone left at all. The marks ran in rows from the floor to as high as a tall man could reach, five and five and five, neat at the top where they were old and gray, and lower down crowded, and lower still cut over one another until the rock was furred white. They ran across the roof. They ran round a corner.
 
 Lucan stopped with his mouth open. "How many is that?"
 
@@ -42,7 +42,7 @@ Round the corner the road opened into a room, long and low, with a row of stone 
 
 At the far end a man was on his knees, facing the wall.
 
-He was so thin that at first I took him for a coat hung on a frame. His shirt had lost its sleeves and most of its back. His hair and his beard were one grey mat. Across his shoulders, over the rags, he wore a broad old strap, and on the strap hung a slab of stone as long as my arm, square at the corners, riding on his back so that it bowed him nearly double. He did not set it down to kneel. He had a little point of stone in his right hand and he was cutting a stroke.
+He was so thin that at first I took him for a coat hung on a frame. His shirt had lost its sleeves and most of its back. His hair and his beard were one gray mat. Across his shoulders, over the rags, he wore a broad old strap, and on the strap hung a slab of stone as long as my arm, square at the corners, riding on his back so that it bowed him nearly double. He did not set it down to kneel. He had a little point of stone in his right hand and he was cutting a stroke.
 
 "Three thousand," said the man. "Three thousand and. Three thousand and."
 

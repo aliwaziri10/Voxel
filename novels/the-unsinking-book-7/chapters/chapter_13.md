@@ -2,7 +2,7 @@
 
 "Up," said Linnea. "Everybody up the stair. Now!"
 
-It was too late for up. We were strung out on a long slanting gallery below the founders' last landing, with a flight of cut steps behind us and a floor of fine grey silt ahead, packed smooth, as though nothing had breathed on it since it was laid. Tobin had gone out on to it to see whether it would bear. He had reported that it would. It had borne him, and me, and Fitch, which should have settled the matter, and the Speaker had set her stick on it last of all.
+It was too late for up. We were strung out on a long slanting gallery below the founders' last landing, with a flight of cut steps behind us and a floor of fine gray silt ahead, packed smooth, as though nothing had breathed on it since it was laid. Tobin had gone out on to it to see whether it would bear. He had reported that it would. It had borne him, and me, and Fitch, which should have settled the matter, and the Speaker had set her stick on it last of all.
 
 It went from under her first. She did not cry out. The stick stayed upright and she went down beside it, to the knees, to the waist, and then the whole floor behind her began to move, very quietly, in one piece, like a cloth being drawn off a table.
 
@@ -40,7 +40,7 @@ I put my ear to the slope. It was full of little noises, grains finding their pl
 
 Ferrow dug there. He dug with the flat of the pan lid, on his knees, fast and evenly, and Maud knelt opposite him and scooped with her two tied hands together. Neither spoke. Once the cord fouled between them and he lifted it over her head without looking at her, and she ducked for it without looking at him, as though they had done it a great many times with other things.
 
-I did what I could. When they struck cloth I laid my cheek to the silt over it and took the weight out of a patch as broad as a door, and Fitch lifted it off in armfuls that would have broken his back. We had her face clear first. It was grey all over, with two round places where the spectacles had been. She opened her mouth and dragged in air and coughed for a long while.
+I did what I could. When they struck cloth I laid my cheek to the silt over it and took the weight out of a patch as broad as a door, and Fitch lifted it off in armfuls that would have broken his back. We had her face clear first. It was gray all over, with two round places where the spectacles had been. She opened her mouth and dragged in air and coughed for a long while.
 
 "My case," said the Speaker.
 
@@ -86,7 +86,7 @@ It was very quiet. The lamp was down to its blue edge again. She had not moved f
 
 "It happens."
 
-"So I have read." I went up by inches, hips after heels, with the line paying out from Sorrel's sleeping hand, and fetched up softly against the roof on my back. From there I looked down into her face. She looked a very small old woman, with the grey still in the creases. "I want to ask you a question, and I should prefer to ask it while the rest are asleep. When it is time to walk, I shall not be able to. I could not turn over just now. I tried."
+"So I have read." I went up by inches, hips after heels, with the line paying out from Sorrel's sleeping hand, and fetched up softly against the roof on my back. From there I looked down into her face. She looked a very small old woman, with the gray still in the creases. "I want to ask you a question, and I should prefer to ask it while the rest are asleep. When it is time to walk, I shall not be able to. I could not turn over just now. I tried."
 
 "Someone'll carry you."
 
@@ -126,7 +126,7 @@ I did not move. I could not very well have gone anywhere.
 
 "I said that also. It was not true." She shut her eyes. "She asked after you, and then she went."
 
-I waited for the rest. There is generally a rest, with her. It was for the good of the Rim, or she had meant to tell me, or I had been provided for, or I was too young. I hung above her with the line between us and gave her all the time in the world to say one of those things, and she lay with her mouth shut and her face grey and did not say any of them. She did not even say that she was sorry. It was the barest thing that I have ever been told.
+I waited for the rest. There is generally a rest, with her. It was for the good of the Rim, or she had meant to tell me, or I had been provided for, or I was too young. I hung above her with the line between us and gave her all the time in the world to say one of those things, and she lay with her mouth shut and her face gray and did not say any of them. She did not even say that she was sorry. It was the barest thing that I have ever been told.
 
 I was five. I had a great many nights after that in which I could have used it.
 

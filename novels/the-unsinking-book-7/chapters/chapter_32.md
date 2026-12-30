@@ -26,13 +26,13 @@ There was a short silence under the coat. Then two chalky hands came up, felt ab
 
 That was not true. I felt it everywhere that I could feel. But I liked saying it to her. It was the kind of thing that a son says.
 
-Had she had anything to drink? I knew the answer. The sitter does not eat or sleep or ache, and nothing in the record said that she wanted water, and nothing about her looked as though she wanted anything. But her lips were cracked. They were dry and grey and split in two places, and I could not look at them and do nothing.
+Had she had anything to drink? I knew the answer. The sitter does not eat or sleep or ache, and nothing in the record said that she wanted water, and nothing about her looked as though she wanted anything. But her lips were cracked. They were dry and gray and split in two places, and I could not look at them and do nothing.
 
 There was water in the flask. I had brought it from the stair, on its strap round my neck, half of what the man had, because he said that one Fitch was enough for him and he did not need water too. I could not pull the stopper with my fingers. I pulled it with my teeth. Then I had the stopper in my mouth and the flask hanging on my chest, and no way of getting the one to the other, and I knelt there considering it while another chip went past my ear.
 
 In the end I took the neck of the flask between my teeth and tipped my head back until the water ran into my mouth. I did not swallow it. I took the end of my shirt collar, which I could reach by bending my chin, and let the water soak into the linen, and leaned in sideways, and touched the wet place to her mouth.
 
-She held perfectly still. She let me do it. Her eyes were very close to mine, grey, with the lashes pale with dust, and they watched me with the greatest interest.
+She held perfectly still. She let me do it. Her eyes were very close to mine, gray, with the lashes pale with dust, and they watched me with the greatest interest.
 
 "I'm not thirsty," she said, when I drew back.
 
@@ -116,7 +116,7 @@ I counted back. She had had three and one when the man first heard her. She had 
 
 And there was the rim round the hollow, the width of my palm, and the hollow itself, and her hips very narrow in the middle of it.
 
-I looked at it for a long while. I looked at it while the grey got lighter. It would take arms, the record said. One person drew the weight out as the other put his in. I had not got arms that would do it. Who had? Fitch had. Fitch would not. He would sit on me first. I could not ask him, or Linnea, or above all Sorrel, who had taken her hand off my sleeve. The Speaker knew how it was done. The Speaker wanted the hollow full and the lid shut over it, and she would hardly care which of us was in it.
+I looked at it for a long while. I looked at it while the gray got lighter. It would take arms, the record said. One person drew the weight out as the other put his in. I had not got arms that would do it. Who had? Fitch had. Fitch would not. He would sit on me first. I could not ask him, or Linnea, or above all Sorrel, who had taken her hand off my sleeve. The Speaker knew how it was done. The Speaker wanted the hollow full and the lid shut over it, and she would hardly care which of us was in it.
 
 Suppose I went to her and offered that. Would she stop her shelf, if she could? Could she? Ferrow had cut the wedge through.
 

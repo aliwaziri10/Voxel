@@ -28,7 +28,7 @@ It was my count, and she had started it for me because I had my mouth open. I to
 
 "Two," I said.
 
-And that was as far as I got. The Sergeant ducked under the lintel sideways, as big men do, though there was room. He was as stooped as ever, and greyer, and he looked as though he had not slept since midwinter. His belt had been let out twice. You could see both of the old creases in the leather, one and then the other, with the buckle sitting well past them. He put a hand on the doorpost to get his breath. It was a wide hand with split nails, and under the nail of the thumb and the two beside it there was a strip of bright blue paint.
+And that was as far as I got. The Sergeant ducked under the lintel sideways, as big men do, though there was room. He was as stooped as ever, and grayer, and he looked as though he had not slept since midwinter. His belt had been let out twice. You could see both of the old creases in the leather, one and then the other, with the buckle sitting well past them. He put a hand on the doorpost to get his breath. It was a wide hand with split nails, and under the nail of the thumb and the two beside it there was a strip of bright blue paint.
 
 I stood and looked at it. I knew a shutter that color. It was the fourth house past the dyers' steps, and when I had stood outside it in the rain it had hardly been blue at all.
 

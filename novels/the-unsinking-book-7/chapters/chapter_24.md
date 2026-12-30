@@ -32,7 +32,7 @@ Fitch broke them with his thumbs. It was slow work, and he did it over the cloth
 
 It stopped there, over the pot.
 
-I have watched Fitch feed people for a long while now. He does not hesitate. He goes to whoever is nearest or smallest or looks worst, and he has it in their mouths before they can tell him that they are not hungry. Now the hand hung where it was and drops ran off the knuckle back into the water. Sorrel was on his right. Lucan was on his left, sitting with his bad leg straight out, grey round the mouth. The crust was between them and did not move toward either.
+I have watched Fitch feed people for a long while now. He does not hesitate. He goes to whoever is nearest or smallest or looks worst, and he has it in their mouths before they can tell him that they are not hungry. Now the hand hung where it was and drops ran off the knuckle back into the water. Sorrel was on his right. Lucan was on his left, sitting with his bad leg straight out, gray round the mouth. The crust was between them and did not move toward either.
 
 "Before you begin," said Ferrow.
 

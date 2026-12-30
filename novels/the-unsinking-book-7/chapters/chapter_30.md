@@ -20,11 +20,11 @@ I got up. There remained some thirty paces. I had to walk them like anybody else
 
 She did not look up until I stopped.
 
-The lid was a slab of grey stone raised from the floor by about the height of a kitchen bench. It was as broad as Cindra's table. In the middle of it was a hollow, smooth and shallow, and she sat in the hollow with her ankles crossed under her and her back straight and her hands in her lap. Warm air came up round the edges. I felt it on my face.
+The lid was a slab of gray stone raised from the floor by about the height of a kitchen bench. It was as broad as Cindra's table. In the middle of it was a hollow, smooth and shallow, and she sat in the hollow with her ankles crossed under her and her back straight and her hands in her lap. Warm air came up round the edges. I felt it on my face.
 
 She was very thin. Fitch had been right. Her wrists stood out from her cuffs like the handles of spoons, and there was chalk on her fingers, ground so far into the creases that I suppose no washing would ever have got it out. A stub of it lay by her knee. All over the stone, as far as her arm could reach, there were drawings. They were maps. She had drawn them one on top of another, stairs and landings and the bends of roads, round and round the hollow, and the oldest of them, on the outside, were fine and exact. The nearer ones were not. Close by her there was nothing but short lines that did not join, and one of them went over and over itself until the chalk had made a thick white ridge.
 
-She was as still as the stone. Her eyes were grey. I had forgotten that they were grey, and as soon as I saw them I could not think how.
+She was as still as the stone. Her eyes were gray. I had forgotten that they were gray, and as soon as I saw them I could not think how.
 
 She looked at my face. Then she looked past my face, over my shoulder, to the line of my own footprints coming across from the other line. She studied them. It was the look that she used to give a drawing that somebody had brought her to be praised.
 

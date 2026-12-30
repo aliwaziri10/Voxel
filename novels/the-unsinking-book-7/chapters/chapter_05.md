@@ -10,7 +10,7 @@ We had pulled the wedge at dusk the day before. The founders' rope had taken us 
 
 "I said could. I didn't say I wished to."
 
-The slot the founders had cut for the basket was open along the outer side, so that we saw the Well go by through a long gap, with the cloud lying level across it and the thaw water falling past us faster than we did. Behind us, in a narrower slot, the weights came up. They were square blocks of grey stone, one above another on the same rope, each held in its place by a band of black iron with a loop on it. As each one passed us going up, I could see where the loop had been worn bright.
+The slot the founders had cut for the basket was open along the outer side, so that we saw the Well go by through a long gap, with the cloud lying level across it and the thaw water falling past us faster than we did. Behind us, in a narrower slot, the weights came up. They were square blocks of gray stone, one above another on the same rope, each held in its place by a band of black iron with a loop on it. As each one passed us going up, I could see where the loop had been worn bright.
 
 Linnea had found writing. There was a plate let into the floor of the basket, under the grit, and she had been at it with her sleeve since the knot came free. It was in the old hand. She read it with her nose a finger from the iron, muttering, while the young Warden held the cracked lamp for her and tried to see what she saw.
 
@@ -70,7 +70,7 @@ He looked at the rows of crusts, which he had laid out again on a cloth and weig
 
 Lucan voted to cut with the air of a man choosing a cheese. The young Warden said that he was only a witness and couldn't vote, and then, when nobody argued, he looked hurt. Sorrel voted to keep. Linnea voted to keep and said that she would do the cutting all the same, since she had agreed to count hands.
 
-She went to the back of the basket and leaned out over the slot. Cleaving will not touch a rope, and certainly not that one, but the band that held the stone was iron, and iron has lines in it like anything else. She waited with her fingertips stretched out. The Old Sister came up past us, grey and huge, with green growth on her shoulders and a hauler's red rag tied to the loop for luck. There was the flat crack. The band opened. The stone stood a moment on nothing, as if it were surprised, and then it went down.
+She went to the back of the basket and leaned out over the slot. Cleaving will not touch a rope, and certainly not that one, but the band that held the stone was iron, and iron has lines in it like anything else. She waited with her fingertips stretched out. The Old Sister came up past us, gray and huge, with green growth on her shoulders and a hauler's red rag tied to the loop for luck. There was the flat crack. The band opened. The stone stood a moment on nothing, as if it were surprised, and then it went down.
 
 It was a long time breaking.
 

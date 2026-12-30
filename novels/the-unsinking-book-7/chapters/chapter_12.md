@@ -2,7 +2,7 @@
 
 The hand had Sorrel by the collar before I saw the sleeve it grew out of.
 
-It was a grey sleeve. It came out of the dark at the passage mouth and took a good fistful of her coat at the back of the neck, and hoisted, so that she went up on her toes. She still had my line. She did the sensible thing and did not let go of it, and so I was dragged round by the middle to face them.
+It was a gray sleeve. It came out of the dark at the passage mouth and took a good fistful of her coat at the back of the neck, and hoisted, so that she went up on her toes. She still had my line. She did the sensible thing and did not let go of it, and so I was dragged round by the middle to face them.
 
 "Stand still," said the Warden. "All of you. Stand in the Speaker's presence."
 

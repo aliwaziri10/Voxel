@@ -2,7 +2,7 @@
 
 The goose got the Speaker before she was through the gate.
 
-It's Cindra's goose, in the sense that it lives in Cindra's yard and eats at her expense. It doesn't hold with visitors. It had seen Fitch every day since midwinter and still went for him on principle, and it had never seen a Speaker of the Terraces at all. She came in from the lane in the grey of the morning with her stick, her spectacles and her office cuff, and there was a long black ribbon hanging from the flat case under her arm. The goose took the end of the ribbon in its beak and leaned back.
+It's Cindra's goose, in the sense that it lives in Cindra's yard and eats at her expense. It doesn't hold with visitors. It had seen Fitch every day since midwinter and still went for him on principle, and it had never seen a Speaker of the Terraces at all. She came in from the lane in the gray of the morning with her stick, her spectacles and her office cuff, and there was a long black ribbon hanging from the flat case under her arm. The goose took the end of the ribbon in its beak and leaned back.
 
 "Good morning," said the Speaker to the goose.
 
@@ -40,7 +40,7 @@ That went round the table. Fitch put the pot down.
 
 I thought of Ferrow, who liked things to be done by the proper number of people, sitting in that hollow with an old woman's head on his shoulder.
 
-The Speaker drank. Then she opened the case on her knee and took out two things. The first was a flat grey chip of stone about the size of my palm, with a dressed face. The second was a leaf of heavy paper with a broken seal.
+The Speaker drank. Then she opened the case on her knee and took out two things. The first was a flat gray chip of stone about the size of my palm, with a dressed face. The second was a leaf of heavy paper with a broken seal.
 
 "A piece of my new wall," she said, and put the chip in front of me. "I had it cut this morning. The masons are withdrawing as the season is done, but it is a good wall and they are slow men, and I should like you to know that the hatch is still the only way through it. And this is a page from the Speaker's record." She put her hand flat on the leaf. "I should like you to walk with me."
 

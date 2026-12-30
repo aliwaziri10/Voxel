@@ -30,7 +30,7 @@ Hesper noticed it. I watched her do it, with the quick sideways look that she ha
 
 "Nobody need be hurt," said the Speaker.
 
-She had not moved from the post. She could not. She lay propped where we had left her, grey to the lips, with one spectacle lens cracked by nothing that I had noticed, and she gave her orders to the roof because she could not turn her head far enough to give them to anybody else. "I wish it noted that I have asked for nothing but the food. Ferrow. Take the sack."
+She had not moved from the post. She could not. She lay propped where we had left her, gray to the lips, with one spectacle lens cracked by nothing that I had noticed, and she gave her orders to the roof because she could not turn her head far enough to give them to anybody else. "I wish it noted that I have asked for nothing but the food. Ferrow. Take the sack."
 
 "Speaker," said Ferrow.
 

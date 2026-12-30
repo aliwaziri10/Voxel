@@ -68,7 +68,7 @@ Behind me there was scrabbling on the stair, and hard breathing, and Maud came u
 
 "There's a woman under it."
 
-He was silent a little. He did not try to shake her off. His face was grey with dust in all its creases, and he looked down at her hands on his sleeve, and then at her. "I told you what she meant to do," said Ferrow. "I had not then heard the slab."
+He was silent a little. He did not try to shake her off. His face was gray with dust in all its creases, and he looked down at her hands on his sleeve, and then at her. "I told you what she meant to do," said Ferrow. "I had not then heard the slab."
 
 That was the whole of his reason. He did not add to it. I might have missed what was in it, if I had not seen his face on the road when the dust began to fall. He had cut the pillar so that none of us could turn back. He had thought of the Floor as a place where a hard thing would be done, and done with. Now he had heard that there was warmth coming up out of it, and he had to get this girl up a hoist, or he did not know how, and set her down somewhere to live the rest of her life on top of it.
 

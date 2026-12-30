@@ -32,7 +32,7 @@ She did not give it to Pennywhistle.
 
 "Now," said the Speaker. "While you are unable to walk off. Miss Drummond, you had better take this too. There are two courses open to us, and I wish it noted that I set both out fairly."
 
-Linnea sat down with the book on her knees. She had got very grey about the mouth, though the ache was not yet due to her until the next morning.
+Linnea sat down with the book on her knees. She had got very gray about the mouth, though the ache was not yet due to her until the next morning.
 
 "We are a day's climb from the hall, or a little less. An ache that began at the seventh Terrace ends with one full night at the sixth. Is that right?"
 

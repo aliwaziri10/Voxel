@@ -6,7 +6,7 @@ The cuff did not want to come off. She had worn it, I suppose, through many wint
 
 Ferrow took it. He saw what was wanted, and he did not pull. He cupped her hand, folded the thumb in across the palm as far as it would go, and eased the stone over the bones a hair at a time. It hurt her. Her mouth went square. Then it was off, and he was holding it, with the fine white crack running across it from one edge to the other.
 
-She looked at the crack for a long moment. She had not seen it before. I had watched it come, days ago, under the drum, and had told nobody who would tell her, and she turned the thing until it caught the grey light and followed the line across with her eye.
+She looked at the crack for a long moment. She had not seen it before. I had watched it come, days ago, under the drum, and had told nobody who would tell her, and she turned the thing until it caught the gray light and followed the line across with her eye.
 
 "When was that?"
 
@@ -100,7 +100,7 @@ She smelled of chalk and wet wool. I brought my arms round her and watched them 
 
 "Because I'm asking."
 
-She put it back. It lay on my shoulder, and I could see the side of her face very close, the lines beside her nose, and a grey hair that curled by itself.
+She put it back. It lay on my shoulder, and I could see the side of her face very close, the lines beside her nose, and a gray hair that curled by itself.
 
 Lucan had dragged himself round to take her ankles. Ferrow had the Speaker. He set her down on the very edge of the hollow with her feet inside it and her bad hip toward us, and then he did not take his hands away.
 

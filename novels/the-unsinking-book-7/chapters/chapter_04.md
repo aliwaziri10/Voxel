@@ -90,7 +90,7 @@ The boy wrote that down. Sorrel watched him do it and then watched me. "That's a
 
 The Office hoist stands at the far end of the yard. It's a great timber frame bolted out over the drop, with iron wheels as tall as Fitch and a cage you could stable a horse in. The cage was up. A chain as thick as my wrist went through the drum and ended in a lock with the Speaker's mark on it, and there it would stay until she came.
 
-We weren't there for the hoist. Linnea walked straight past it to the rock behind, where the haulers had built a lean-to for their harness, and began pulling down harness. Behind the harness was a slot in the wall. In the slot hung a basket of grey stone, square cut, big enough to hold eight people standing close, and above it rose tiers of stone blocks lashed one over another on a rope that was not hemp or anything that I have seen made. It went up into the dark, over a wheel, and came down again beside the basket and on out through the floor.
+We weren't there for the hoist. Linnea walked straight past it to the rock behind, where the haulers had built a lean-to for their harness, and began pulling down harness. Behind the harness was a slot in the wall. In the slot hung a basket of gray stone, square cut, big enough to hold eight people standing close, and above it rose tiers of stone blocks lashed one over another on a rope that was not hemp or anything that I have seen made. It went up into the dark, over a wheel, and came down again beside the basket and on out through the floor.
 
 "The founders' counterweight," said Linnea. "One of them. You load it, you pull the pins, it goes down. The weights go up as you go. You cut weights off to go faster."
 

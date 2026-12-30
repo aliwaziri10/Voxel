@@ -106,7 +106,7 @@ Fitch opened one eye. "Is he tied on?"
 
 "He can stay, then," said Fitch. He shut the eye. "Did anyone see my brim?"
 
-I had. I lay down beside him, because lying was easier than keeping my heels, and from there, with my cheek on the dust, I could see it some way off toward the stair. It was bent nearly double and grey with dust, a ring of brown felt round nothing at all.
+I had. I lay down beside him, because lying was easier than keeping my heels, and from there, with my cheek on the dust, I could see it some way off toward the stair. It was bent nearly double and gray with dust, a ring of brown felt round nothing at all.
 
 The Speaker was nearest. Ferrow had at last found her a fallen block to sit on and gone to look at the pin, and every head on the Floor had gone with him. She sat by herself with her stick. She looked to the pit, and to the lid, and to the stair with its top torn away. I shut my eyes all but a crack. I do not know why.
 

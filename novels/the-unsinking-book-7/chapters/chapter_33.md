@@ -2,7 +2,7 @@
 
 The crack ran across the shelf while she was tying back her hair.
 
-The dust had got into it. She had borne that for some while, blinking, and at last she put my coat off her head, gathered the whole grey mass of it in her fist, twisted it, and took a bit of line out of her pocket to make it fast. She did it without any thought at all. Her elbows stuck out. She held the end of the line in her teeth. I had seen her do it at the kitchen table a hundred times before she bent over a sheet, and I was watching the elbows with my mouth open when the noise came, a long dry rip from one side of the sky to the other, or so it sounded, and she paused with the line between her lips and looked up.
+The dust had got into it. She had borne that for some while, blinking, and at last she put my coat off her head, gathered the whole gray mass of it in her fist, twisted it, and took a bit of line out of her pocket to make it fast. She did it without any thought at all. Her elbows stuck out. She held the end of the line in her teeth. I had seen her do it at the kitchen table a hundred times before she bent over a sheet, and I was watching the elbows with my mouth open when the noise came, a long dry rip from one side of the sky to the other, or so it sounded, and she paused with the line between her lips and looked up.
 
 A black seam had opened in the lip of the founders' drawer. It went back into the wall. The outer corner sagged, hung, and let go of a mass of stuff as big as a cart.
 
@@ -14,7 +14,7 @@ There were people coming. Sorrel led, picking her way among the fallen rubbish a
 
 My mother was not attending to them. She had noticed my arm.
 
-The shirt sleeve had ridden up when I threw myself over her. Three turns of cord had slid down below the elbow, grey and greasy, and after the third the loose end hung down with its knots in it. She took hold of it. I could not feel her do it. I saw her two fingers close, and saw the cord lift off my skin and leave its print behind, and that was how I knew that she had touched me.
+The shirt sleeve had ridden up when I threw myself over her. Three turns of cord had slid down below the elbow, gray and greasy, and after the third the loose end hung down with its knots in it. She took hold of it. I could not feel her do it. I saw her two fingers close, and saw the cord lift off my skin and leave its print behind, and that was how I knew that she had touched me.
 
 She unwound a turn. She drew the free end into her lap, shut her eyes, and began to run it through her fingers from the tip.
 

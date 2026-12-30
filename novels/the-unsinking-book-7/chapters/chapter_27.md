@@ -68,7 +68,7 @@ He lay still for twelve more numbers, which was as much as he could manage, and 
 
 Linnea had been walking behind the blanket the whole way. I had taken it that she was watching the man. She was not. She was watching what was on his back.
 
-His lying on his side had brought the face of the slab round into the light. It was grey, fine grained, dressed square. There was writing on it, the founders' small close letters, the same that ran along the walls of the hall where the Keeper had sat. And in the top corner there was a mark cut deeper than the rest.
+His lying on his side had brought the face of the slab round into the light. It was gray, fine grained, dressed square. There was writing on it, the founders' small close letters, the same that ran along the walls of the hall where the Keeper had sat. And in the top corner there was a mark cut deeper than the rest.
 
 "Third wall," said Linnea. "Seventh slab." She turned back a great many leaves of her book, very fast, and laid her finger on a line. "There is an empty cradle in the third wall. Seventh from the end. I wrote it down because it was the only one."
 

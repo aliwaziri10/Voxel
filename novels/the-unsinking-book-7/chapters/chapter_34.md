@@ -14,7 +14,7 @@ Round the wall the little hopping figure was still waving. The echo of him went 
 
 The shelf broke.
 
-It did not make the noise that I had been waiting for all night. It made a short, flat clap, as if a door had been shut in a house, and then there was a line of grey daylight where no daylight had been, running from the lip back toward the wall. Grit came down it in a sheet. Behind the grit the whole outer end of the founders' drawer dipped, hung, and began to slide.
+It did not make the noise that I had been waiting for all night. It made a short, flat clap, as if a door had been shut in a house, and then there was a line of gray daylight where no daylight had been, running from the lip back toward the wall. Grit came down it in a sheet. Behind the grit the whole outer end of the founders' drawer dipped, hung, and began to slide.
 
 Sorrel had her face turned up already. "That's the big one," she said. "That's not bits."
 

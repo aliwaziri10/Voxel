@@ -24,7 +24,7 @@ They were sitting down. I saw that before I saw anything else. They had reached 
 
 "I find that we have tried the wall," said Ferrow, without haste, and then he heard it.
 
-There is very little to be done in a slot. You cannot step aside. You cannot lie flat and let it go over, for it filled the trench from wall to wall; we could see that now, since Tobin had held up the lamp. It came round out of the dark above us, grey, taller than Sorrel, a single drum of stone on an iron spindle whose ends ran in grooves in the two walls. It was in no great hurry to look at. It simply did not stop getting nearer.
+There is very little to be done in a slot. You cannot step aside. You cannot lie flat and let it go over, for it filled the trench from wall to wall; we could see that now, since Tobin had held up the lamp. It came round out of the dark above us, gray, taller than Sorrel, a single drum of stone on an iron spindle whose ends ran in grooves in the two walls. It was in no great hurry to look at. It simply did not stop getting nearer.
 
 "Chock," said Lucan. He had slid off Fitch's neck on to the floor. "There's one gone rotten up top, that's why it's loose. There's always two. Listen to me, will you! There is *always two*. My father made me count them on every drum he owns when I was seven, standing in the rain. The second lives on the uphill side of the unloading place in a recess, knee high, so that the man who's about to be killed can reach it."
 
@@ -38,7 +38,7 @@ No other person could get to it. Ferrow was on the far side of the lamp with his
 
 In a sealed place the Lift comes to me at a quarter. I was aching besides, so that it came slowly, like water from a choked spout, and it can only take off a thing the worth of my own body and no more. That drum was worth sixty of me. There was no question of holding it. But a thing on a slope does not fall with all that it has; only a part of it is going anywhere, and it was from that part that I might steal. I let go of the line. I walked up the trench to meet the stone, between Fitch's elbow and the wall, and laid my cheek against it where it was coming down, and took.
 
-It pushed my head back. It walked me down the slope on my heels with my neck bent. I put up my hands, to be doing something with them, and watched them flatten on the grey face and slide. I took and took. I got the whole of my own weight off it, and it was nothing, it was a flea off a bullock, and still I held on to it, and I felt the drum lag. I felt it through my teeth. For about as long as it takes to draw one breath and let it out, it came on no faster than a person walks.
+It pushed my head back. It walked me down the slope on my heels with my neck bent. I put up my hands, to be doing something with them, and watched them flatten on the gray face and slide. I took and took. I got the whole of my own weight off it, and it was nothing, it was a flea off a bullock, and still I held on to it, and I felt the drum lag. I felt it through my teeth. For about as long as it takes to draw one breath and let it out, it came on no faster than a person walks.
 
 "Now!" screamed Lucan. "Drag it! Drag it out and kick it under!"
 
@@ -96,7 +96,7 @@ It was Ferrow who said what all of us had seen. "You have the climber and the li
 
 "It is not for me to say."
 
-He turned and waited. The Speaker had got herself propped against the wall. She was quite grey, and she held the wrist with the cuff in her other hand, above the band, and rubbed it. She took in the drum, and the step, and Fitch sitting with the brim of his hat in his lap.
+He turned and waited. The Speaker had got herself propped against the wall. She was quite gray, and she held the wrist with the cuff in her other hand, above the band, and rubbed it. She took in the drum, and the step, and Fitch sitting with the brim of his hat in his lap.
 
 "One road," said the Speaker. "No party goes round another or shuts a way behind it. Two packs. You keep yours and I keep mine. And there will be no blades drawn by anybody until we stand on the Floor."
 

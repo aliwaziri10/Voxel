@@ -38,7 +38,7 @@ He did not wait. He walked with one shoulder to the right-hand wall, very bent, 
 
 "He's going our way," said Hesper. She had her bruised arm tucked into the front of her coat. "Only way there is. I'd get moving."
 
-We got moving. Ferrow and Tobin made their chair of arms again for the Speaker, who was grey from her fall and said only that she would be obliged if this time they would give notice. Sorrel and I went ahead to catch him. Linnea came on at our heels with the book open and Lucan hopping grimly beside her.
+We got moving. Ferrow and Tobin made their chair of arms again for the Speaker, who was gray from her fall and said only that she would be obliged if this time they would give notice. Sorrel and I went ahead to catch him. Linnea came on at our heels with the book open and Lucan hopping grimly beside her.
 
 "How long have you been here?" said Linnea, when we had drawn level.
 
@@ -140,7 +140,7 @@ I knew what the strokes were. The Speaker had told me, the day her ankle gave, v
 
 "But you did it just now. In the room. I heard you."
 
-He looked troubled. He walked on a long way with his chin working in the grey beard. "That was for me," he said at last. "So I've got it. When she's done. Somebody's got to have had it."
+He looked troubled. He walked on a long way with his chin working in the gray beard. "That was for me," he said at last. "So I've got it. When she's done. Somebody's got to have had it."
 
 He did not strike at the seventh pace, nor the fourteenth. He walked with his hand shut against his chest. I went beside him. I wished very much to take his arm, and I could not have felt it if I had, and he would very likely have knocked me down.
 

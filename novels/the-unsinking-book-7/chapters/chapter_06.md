@@ -6,7 +6,7 @@ The first stave caught Fitch across the chest, and Fitch, who hadn't been going 
 
 "It's a ledge," said Fitch. "How can you shut it?"
 
-There were seven of them strung across the road where it narrows coming into the Fifth, with the wall on one hand and on the other nothing at all. They had long staves of black wood and grey coats belted tight, and they didn't look angry. They looked cold, and as though they had been told. We had walked all day to get to them, down from the Fourth landing by the stepped road, with Lucan's knee going before him like a bad dog and the young Warden hopping on the steep parts. I was still light from two nights of holding the field, and Fitch had me on three yards of supper line, which he had tied round his own middle so as to leave his hands free.
+There were seven of them strung across the road where it narrows coming into the Fifth, with the wall on one hand and on the other nothing at all. They had long staves of black wood and gray coats belted tight, and they didn't look angry. They looked cold, and as though they had been told. We had walked all day to get to them, down from the Fourth landing by the stepped road, with Lucan's knee going before him like a bad dog and the young Warden hopping on the steep parts. I was still light from two nights of holding the field, and Fitch had me on three yards of supper line, which he had tied round his own middle so as to leave his hands free.
 
 "I have the Speaker's authority," said the young Warden. He limped up to the front and held out his little book with the mark on it.
 
@@ -20,7 +20,7 @@ The man read the mark. "Has she written that they pass?"
 
 That shook him a little. He glanced over his shoulder. The line of staves parted in the middle and Corwen Tull came through it on his heels.
 
-He was as I had left him: broad, grey in the face, his weight tipped back and his thumbs in his belt, so that he seemed always to be waiting for the ground to come to him. He looked at the line round Fitch's middle, followed it up to me and did not smile.
+He was as I had left him: broad, gray in the face, his weight tipped back and his thumbs in his belt, so that he seemed always to be waiting for the ground to come to him. He looked at the line round Fitch's middle, followed it up to me and did not smile.
 
 "I said a thing to you, lad," said Tull.
 

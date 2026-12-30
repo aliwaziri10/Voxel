@@ -128,7 +128,7 @@ She took that in. She took it in as she takes a figure that she does not like, b
 
 "Who else came?" she said.
 
-I turned my eyes, which were the only things about me that would turn. There was Sorrel, sitting flat on the boards, sucking the burn across her knuckles. There was Linnea with the book shut on her knee and her face in her sleeve. There was Fitch, grey and sweating, with the brim of his hat poking out of his shirt, and Lucan propped against him pretending to study the rope. Maud was setting her lantern upright. Ferrow had turned round from the rail. Tobin was blowing his nose, and Hesper was counting her breath and had lost her place. There were the ones who were not on the boards. There was Cindra on the Rim with her stick, who had told me to take my thick socks. There was an old man under a garden. There was a woman sitting on a lid with her shoe tied twice.
+I turned my eyes, which were the only things about me that would turn. There was Sorrel, sitting flat on the boards, sucking the burn across her knuckles. There was Linnea with the book shut on her knee and her face in her sleeve. There was Fitch, gray and sweating, with the brim of his hat poking out of his shirt, and Lucan propped against him pretending to study the rope. Maud was setting her lantern upright. Ferrow had turned round from the rail. Tobin was blowing his nose, and Hesper was counting her breath and had lost her place. There were the ones who were not on the boards. There was Cindra on the Rim with her stick, who had told me to take my thick socks. There was an old man under a garden. There was a woman sitting on a lid with her shoe tied twice.
 
 My mother was waiting. She likes a proper list.
 

@@ -130,7 +130,7 @@ She stood with one foot lifted. She looked at him, and at me, and at the far fig
 
 I knew that she would be. I could feel it between my shoulders for as long as I was upright.
 
-At the top of the sky the grey had darkened on the west side, exactly where she said.
+At the top of the sky the gray had darkened on the west side, exactly where she said.
 
 I stood. My legs, having held out so long, now gave no trouble of any kind. They seemed to feel that the matter had been taken out of their hands. The dust lay before me with no track in it, smooth and pale and wide, and on the low square thing in the middle of it my mother had not moved since I first set eyes on her, except that her head was perhaps bent a little lower.
 
