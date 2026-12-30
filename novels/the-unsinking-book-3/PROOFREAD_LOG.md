@@ -45,3 +45,8 @@ One line per chapter: READ, what was fixed. Do not re-read a stamped chapter.
 - ch.38 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.39 READ (2026-12-17 IST, Zia chat session). No change needed.
 - ch.40 READ (2026-12-17 IST, Zia chat session). Fixed "wasn't old and not young".
+ch.01 DEEP READ 2026-12-30. FIXED: Lowell's "Mr. Pennywhistle" now "Master", as elsewhere.
+ch.02 DEEP READ 2026-12-30. No change.
+ch.03 DEEP READ 2026-12-30. FIXED: "What isn't she safe from?" said the opposite of what was meant.
+ch.04 DEEP READ 2026-12-30. No change.
+ch.05 DEEP READ 2026-12-30. FIXED: his father was "a hauler"; Book 1 says cage man.

@@ -32,7 +32,7 @@ Cindra tied off the last strip and put her water flask to his mouth. When he had
 
 "Tell my leg." He turned his head toward her with an effort. "I wasn't the first. An old fellow I carried with went through on the sixth flight, the same week. Went through and over." He didn't say over what. He didn't need to. "They've not found him. They'll not."
 
-For a while there was only the noise of the hoist wheel, going round with an empty cage. Cindra stood with the flask in her hand and her mouth shut tight. My father had been a hauler, and he had gone over from a cage. She didn't look at me, and I didn't look at her, and we were both extremely careful about it.
+For a while there was only the noise of the hoist wheel, going round with an empty cage. Cindra stood with the flask in her hand and her mouth shut tight. My father had been a cage man, and he had gone over from a cage. She didn't look at me, and I didn't look at her, and we were both extremely careful about it.
 
 "I'm the Auditor of the Winding House," I said. It still sounded like a boy in his uncle's coat. "Did you see the step afterward? Could it be looked at?"
 

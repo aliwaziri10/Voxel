@@ -124,7 +124,7 @@ Every face in the court swung to him. Not one hand left the Stone. They had been
 
 Wat lifted first. I think it was the word "run." The rest came away all together, with a gasp, and the Pressure let go of them so suddenly that two sat down.
 
-"Mr. Pennywhistle," said Lowell. He hadn't raised his voice. He held the glass level, and the sand had stopped in it where it lay. "I trust you have a reason."
+"Master Pennywhistle," said Lowell. He hadn't raised his voice. He held the glass level, and the sand had stopped in it where it lay. "I trust you have a reason."
 
 "Hail, Headmaster."
 

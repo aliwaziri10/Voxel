@@ -10,7 +10,7 @@ Sorrel stood behind my legs. I could feel her fists in the back of my coat. She 
 
 "The child is a Rim orphan," said Ferrow. He settled into the good chair. "No house, no parish, no one to sign for her. The Examiner's Office has a duty to such children. Let me register her. For her own safety."
 
-"What isn't she safe from?" I said.
+"Safe from what?" I said.
 
 "Hail, for one thing." He smiled. "Hunger. Haulers who pay in crusts. People who hide her among the oats. A child with so remarkable an ear for the weather should be in a quiet place, with a door, where she can be properly counted."
 
