@@ -100,3 +100,4 @@ ch.24 READ. No change.
 ch.25 READ. FIXED: 'a boy and a cat' is more than Emrys weighs, yet it lifted whole; Fitch found the barrel lighter after Emrys had let it drop.
 ch.26 READ. No change. 
 ch.27 READ. FIXED: Emrys already knows Lucan took the page (ch.18, ch.19).
+ch.28 READ. FIXED: tense.

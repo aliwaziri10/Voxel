@@ -128,6 +128,6 @@ He looked at me then. I'll keep that look as long as I live. It wasn't anger. It
 
 We carried her up the forty steps. Fitch took her in his arms, because I couldn't have, and at the first turn of the stair, out of the lee of the grille, I laid two fingers on her wrist and said the words. In the open air the cold came down on me like a door. She went light in his arms, light as a coat, and he gasped and nearly dropped her, and then he didn't, and he climbed. The wind pushed at us the whole way. I didn't count the steps. By the twentieth I couldn't feel my boots.
 
-At the top I stood beside the third lamp, which the watch had still not lit, and understood what I had been too busy to understand. I told her in the loft that I wouldn't go through the door, and I had kept my word to the letter. But I could have told Lowell on the fifty-fifth day. The House would have sent a Slate Delver down with a lantern to see what the stores were hiding, and nobody would have been under that roof.
+At the top I stood beside the third lamp, which the watch had still not lit, and understood what I had been too busy to understand. I had told her in the loft that I wouldn't go through the door, and I had kept my word to the letter. But I could have told Lowell on the fifty-fifth day. The House would have sent a Slate Delver down with a lantern to see what the stores were hiding, and nobody would have been under that roof.
 
 I had kept my word. I want that written down somewhere, in case anyone is keeping records. It was the worst thing I've ever done with it.
