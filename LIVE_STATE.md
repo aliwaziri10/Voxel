@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `92185321` (2027-01-01 00:30 IST).
+Built from commit `a2bceaec` (2027-01-01 00:31 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,14 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-01 00:27 IST | 2027-01-01 00:28 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 00:28 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 00:30 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `a2bceaec` 2027-01-01 00:31 IST: Unsinking B6 ch23-27: fault read, fix, stamps; claim ch28-32
+- `f8cb6a77` 2027-01-01 00:30 IST: Apply pending fixes
 - `92185321` 2027-01-01 00:30 IST: Unsinking B6: claim ch23-27
 - `8508c50e` 2027-01-01 00:28 IST: Unsinking B6: claim ch18-22
 - `66625a6d` 2027-01-01 00:27 IST: Apply pending fixes
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6bb45b31` 2026-12-31 12:16 IST: Apply pending fixes
 - `17f4b07c` 2026-12-31 12:16 IST: Unsinking B5 ch26: fix Fitch's draws, close the open item
 - `e4b167b6` 2026-12-31 12:14 IST: Apply pending fixes
-- `2de99282` 2026-12-31 12:14 IST: Unsinking: mark Books 1 to 5 done, close Book 5 claims
-- `945a625a` 2026-12-31 04:42 IST: Apply pending fixes
