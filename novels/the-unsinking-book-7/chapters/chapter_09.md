@@ -62,7 +62,7 @@ I stood bent over with my hands on her and waited for the third. It had been thr
 
 One. Two.
 
-"That's early," said Linnea. Her voice was perfectly flat. "That's four days. That's inside what I said, it's just at the wrong end of it."
+"That's one gone," said Linnea. Her voice was perfectly flat. "Four days. That's inside what I said."
 
 Fitch wasn't counting on his fingers. He didn't have to.
 

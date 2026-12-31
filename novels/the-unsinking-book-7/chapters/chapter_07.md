@@ -2,7 +2,7 @@
 
 The hatch was jammed, and what had jammed it was a loaf.
 
-I had an excellent view of it, being above. I had woken at the end of nine yards of line, well over the heads of the company, and Fitch had walked me through the Fifth that way at first light, like a child with a bladder on a string. The staves had been lifted as Tull said. The windows that weren't there looked at us. A woman came out of one door, saw me, saw nine slung on Hesper's shoulder, and went in again without speaking.
+I had an excellent view of it, being above. I had woken at the end of all three yards of my line, well over the heads of the company, and Fitch had walked me through the Fifth that way at first light, like a child with a bladder on a string. The staves had been lifted as Tull said. The windows that weren't there looked at us. A woman came out of one door, saw me, saw nine slung on Hesper's shoulder, and went in again without speaking.
 
 The new wall stood at the end of the town where the shaft used to be open. I had last seen it from underneath, and from outside it looked very plain: dressed gray blocks, squared and true, rising out of the rock as high as two men, with a lid of flags on top. In the middle, at about the height of Fitch's chin, was the hatch. It was an iron door no bigger than a loaf, set in a much larger stone that had its own seams all round it. A round, brown, very hard loaf had been pushed in from our side and had stuck halfway, and there it sat like a cork.
 

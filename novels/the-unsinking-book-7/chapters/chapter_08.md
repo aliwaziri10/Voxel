@@ -20,7 +20,7 @@ I got my fingers to the string. That is to say I looked, and put them where the 
 
 "Not like that," said Sorrel. "You're pulling it tighter."
 
-She moved my hands away, not roughly, and did it herself. It was the longest she had spoken to me since the landing below the Fourth. When the string came free it left a groove, and Ferrow's eyes opened.
+She moved my hands away, not roughly, and did it herself. It was the most she had done for me since the shelf above the Fourth. When the string came free it left a groove, and Ferrow's eyes opened.
 
 He did not start. He looked first at the Keeper, to see that she was there, and then at the lamp, to see how much there was of it. Only after that did he look at me.
 

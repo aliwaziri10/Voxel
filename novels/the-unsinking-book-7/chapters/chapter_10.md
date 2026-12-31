@@ -92,7 +92,7 @@ Lucan considered the cradles, all thirty-four of them, and shut his eyes. "I wis
 
 "So do I," said Linnea.
 
-So they began again at the first one. Fitch gathered up his buttons. This time when a jar had been walked out of its place Sorrel got down on her stomach and put her arm into the cradle up to the shoulder. A cradle was a round hole about as deep as her forearm, with a floor to it, and the floor was solid in the first, and solid in the second, and in the fifth there was a dead mouse, which Fitch buried in his pocket until a better place offered.
+So they began again at the first one. Fitch gathered up his buttons. This time when a jar had been walked out of its place Sorrel got down on her stomach and put her arm into the cradle up to the elbow. A cradle was a round hole about as deep as her forearm, with a floor to it, and the floor was solid in the first, and solid in the second, and in the fifth there was a dead mouse, which Fitch buried in his pocket until a better place offered.
 
 The lamp began to tick. Linnea shook her flask over it and got four drops, and held it upside down, and got a fifth.
 

@@ -138,3 +138,12 @@ ch.40 READ [VERIFIED]. No change.
 
 Correction, ch.25: the line now reads "Days ago, on the ledge," because the night count before it can be read two ways.
 Ch.01 to 33 were read before their claim lines were written; ch.34 to 40 likewise. Sorrel's stated age was removed (series handoff: never on the page). Lengths not padded.
+
+## Fault read, ch.6 to 10 (2027-01-01 IST, chat with Zia, on Zia's order)
+
+ch.06 READ (2027-01-01 IST). No change.
+ch.07 READ FIXED (2027-01-01 IST). 'Nine yards of line' clashed with the three yards in ch.6; now three.
+ch.08 READ FIXED (2027-01-01 IST). Sorrel's short remark was called her longest since the Fourth, but she said more in ch.7.
+ch.09 READ FIXED (2027-01-01 IST). Linnea called a four-day stroke 'early' and 'the wrong end' of three or four days.
+ch.10 READ FIXED (2027-01-01 IST). Sorrel reached to the shoulder into a cradle only a forearm deep; now to the elbow.
+
