@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `a2bceaec` (2027-01-01 00:31 IST).
+Built from commit `c3c65ca5` (2027-01-01 00:33 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -29,15 +29,17 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-3` | 40 | 40 | 2026-12-30 15:10 IST | 2026-12-18 17:24 IST | frozen, final |
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-31 04:08 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-31 12:16 IST | 2027-01-01 00:05 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-01 00:27 IST | 2027-01-01 00:28 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-01 00:31 IST | 2027-01-01 00:28 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2026-12-30 09:19 IST | 2026-12-30 09:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2026-12-30 09:37 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 00:30 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 00:31 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `c3c65ca5` 2027-01-01 00:33 IST: Unsinking B6 ch28-32: fault read, fixes, stamps; claim ch33-37
+- `681b1ea1` 2027-01-01 00:31 IST: Apply pending fixes
 - `a2bceaec` 2027-01-01 00:31 IST: Unsinking B6 ch23-27: fault read, fix, stamps; claim ch28-32
 - `f8cb6a77` 2027-01-01 00:30 IST: Apply pending fixes
 - `92185321` 2027-01-01 00:30 IST: Unsinking B6: claim ch23-27
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `6c8f48c6` 2027-01-01 00:05 IST: Apply pending fixes
 - `f0571101` 2027-01-01 00:05 IST: Unsinking B6 ch1-6: fault read, ch2 fix, stamps
 - `6bb45b31` 2026-12-31 12:16 IST: Apply pending fixes
-- `17f4b07c` 2026-12-31 12:16 IST: Unsinking B5 ch26: fix Fitch's draws, close the open item
-- `e4b167b6` 2026-12-31 12:14 IST: Apply pending fixes
