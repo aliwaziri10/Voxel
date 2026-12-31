@@ -148,7 +148,7 @@ Linnea ruled a line under the words and shut the book.
 
 I had backed away until the Table stopped me. My hands were still held a little apart, in the shape that they had had on her arm, and I didn't notice until I saw them. Sorrel saw them too. She didn't say anything. She coiled up the slack of the line.
 
-Ferrow sat in the shallow hollow with the deep one empty beside him. He did not look at it. He had set his wrists on his knees, side by side, and the groove from the string showed on one of them, still red. He sat like that while Fitch laid his own coat over her, up to the chin and then, after thinking about it, over the face.
+Ferrow sat in the shallow hollow with the deep one empty beside him. He did not look at it. He had set his wrists on his knees, side by side, and the groove from the string showed on one of them, still red. He sat like that while Fitch laid one of the blankets over her, up to the chin and then, after thinking about it, over the face.
 
 "Master Thale," said Ferrow. "I shall need the time."
 

@@ -114,7 +114,7 @@ So there it was. There was one road, and we had it, and she had the end of it. I
 
 She did not look at Maud. She merely held out her hand sideways, and Tobin put into it the loose end of the cord, and she let it hang from her fingers where he could see it. She waited. She was very good at waiting, even as she was then, with the sweat standing on her lip.
 
-I watched him work it out, as I had watched him work out the string on his wrist. He had held the hall since autumn. He had fed the Keeper with a spoon, and counted her drops, and washed her. He had given up the Speaker's service to do it. He looked at the Keeper's place under the old coat. He looked at the girl who had stopped her blade because he told her to.
+I watched him work it out, as I had watched him work out the string on his wrist. He had held the hall since autumn. He had fed the Keeper with a spoon, and counted her drops, and washed her. He had given up the Speaker's service to do it. He looked at the Keeper's place under the blanket. He looked at the girl who had stopped her blade because he told her to.
 
 "And if I come," said Ferrow, "she walks beside me."
 

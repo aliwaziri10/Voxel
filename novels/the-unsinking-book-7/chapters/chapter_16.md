@@ -46,7 +46,7 @@ Linnea shut her eyes. Then she lay down flat, just as she was, with her cheek be
 
 Hesper had come crawling over with her blanket round her. She did not put her ear down. She sat cross-legged, shut her eyes, laid the tin tag flat on the floor in front of her with one finger on it, and attended to the finger.
 
-"I count breaths," she said after a time. "You know that. I've counted them for Tull since I was her size. And there's breaths and there's noises. A man on a ledge can make all the noises he likes. It's not a breath unless the next one's coming."
+"I count breaths," she said after a time. "You know that. I've counted them for Tull since I was ten. And there's breaths and there's noises. A man on a ledge can make all the noises he likes. It's not a breath unless the next one's coming."
 
 "It's a knock," I said. "It's the same as hers."
 

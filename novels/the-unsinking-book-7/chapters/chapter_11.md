@@ -102,7 +102,7 @@ I went and stood by the Table. I wanted a thing to hold on to and could not have
 
 All winter I had lain on the roof and thought about who would go down. I had gone through them many times. It was Anselm, till he couldn't. It was Ferrow and the Keeper. It was me, when the wall was opened, and Linnea, who would not let me go alone, and Fitch, who would not let either of us go unfed. It was people who had been on the Terraces and knew the names of things. It was people who had been in it from the start. I had liked that list very much. I had been on it. It had not once crossed my mind that a man would read a notice on his neighbor's door and pack bread.
 
-There was a thing lying under Fitch's coat by the foot of the back stair. The woman with one shoe off saw it. She looked, and looked at Fitch, and Fitch nodded. She did not ask who it was. She got up with difficulty, on one shod foot and one bare, and drew her shawl up over her head, and said to the others in an ordinary voice to mind where they trod at that end. The men took off their caps. The Sergeant's hand went up toward his head, stopped, hovered, and came down again with the hat still on.
+There was a thing lying under a blanket by the foot of the back stair. The woman with one shoe off saw it. She looked, and looked at Fitch, and Fitch nodded. She did not ask who it was. She got up with difficulty, on one shod foot and one bare, and drew her shawl up over her head, and said to the others in an ordinary voice to mind where they trod at that end. The men took off their caps. The Sergeant's hand went up toward his head, stopped, hovered, and came down again with the hat still on.
 
 Fitch had not taken his eyes off the bundles.
 

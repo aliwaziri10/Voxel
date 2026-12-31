@@ -156,3 +156,12 @@ ch.13 READ (2027-01-01 IST). No change.
 ch.14 READ (2027-01-01 IST). No change.
 ch.15 READ FIXED (2027-01-01 IST). Linnea never crossed the flood; one sentence added.
 
+## Fault read, ch.16 to 20 (2027-01-01 IST, chat with Zia, on Zia's order)
+
+ch.09 to 12 FIXED (2027-01-01 IST). Fitch's coat was left over the Keeper in ch.9, but he wears it from ch.18 on. She is now under a blanket; the ch.10 button comes off his coat again.
+ch.16 READ FIXED (2027-01-01 IST). Hesper had counted 'since I was her size'; now 'since I was ten', as in ch.6.
+ch.17 READ (2027-01-01 IST). No change.
+ch.18 READ (2027-01-01 IST). No change.
+ch.19 READ (2027-01-01 IST). No change.
+ch.20 READ (2027-01-01 IST). No change.
+
