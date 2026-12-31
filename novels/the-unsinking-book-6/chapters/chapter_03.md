@@ -118,7 +118,7 @@ She went off down the passage a little way, to be alone with her hands, and Luca
 
 "How long can we stay down here aching?"
 
-"Anselm said the rule stops at the ache," said Linnea. "It doesn't say what comes after. Tull's twenty-two went down and came back wrong or not at all, and nobody on the Fifth would tell us which was worse." She turned the ledger over on her knee. "Nothing's written past it. I'd like to be a Terrace shallower before anybody finds out."
+"As long as we can stand it," said Linnea. "Anselm's rule stops at the ache. Nothing's written past it." She turned the ledger over on her knee. "I'd still like to be a Terrace shallower as soon as we can manage it."
 
 "Then we'd better be quick," said Lucan.
 
