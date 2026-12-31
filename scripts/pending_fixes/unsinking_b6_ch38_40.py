@@ -7,6 +7,7 @@ def swap(p, old, new):
         sys.exit(f"{p.name}: expected 1 match, got {t.count(old)}: {old}")
     p.write_text(t.replace(old, new), encoding="utf-8")
 
+# re-run: the first push did not start the apply workflow
 log = B / "PROOFREAD_LOG.md"
 s = log.read_text(encoding="utf-8").rstrip("\n")
 s += "\n\nFault read, ch.38 to 40 (2027-01-01 IST, second chat with Zia, on Zia's order).\n"
