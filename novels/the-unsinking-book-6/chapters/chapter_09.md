@@ -38,7 +38,7 @@ He read on. He read of wedges and of hafts and of a great many mules. He read th
 
 I don't think any of us understood it. I think we only felt it, as you feel a stair that isn't there.
 
-Sorrel had pushed the scarf up off one eye. "Somebody stopped," she said.
+Sorrel had lifted her hand off her eyes. "Somebody stopped," she said.
 
 "The tally stopped," said Linnea.
 
@@ -74,7 +74,7 @@ The Keeper had come into the hall without a word. She stood between the pale sto
 
 "So the shelves are not the Ledger," said Linnea slowly.
 
-"I've said so for years." The Keeper's voice cracked on it. "The shelves are what the Founders wrote down so that people would stop looking. It's the Ledger of the oats. The other one's under the iron, and nobody has touched it in four hundred years, and I've fed that plate with my own hands and my own breath every dawn, and it's never made me a sound."
+"I've said so for years." The Keeper's voice cracked on it. "The shelves are what the Founders wrote down so that people would stop looking. It's the Ledger of the oats. The other one's under the iron, and nobody has opened it in four hundred years, and I've fed that plate with my own hands and my own breath every dawn, and it's never made me a sound."
 
 "Then how do we open it?" said Fitch.
 

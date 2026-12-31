@@ -146,3 +146,11 @@ ch.04 READ (2027-01-01 IST). No change.
 ch.05 READ (2027-01-01 IST). No change.
 ch.06 READ (2027-01-01 IST). No change.
 
+Fault read, ch.7 to 12 (2027-01-01 IST, chat with Zia, on Zia's order).
+ch.03 READ FIXED (2027-01-01 IST). Story gap closed: 'Four dawns, and it starts' set a threat that never comes (Deep Ache has no later stage; Emrys and Sorrel were already on their fourth dawn).
+ch.09 READ FIXED (2027-01-01 IST). Sorrel pushed up a scarf that Lucan was holding and only lends her in ch.10; the plate is 'not opened', not 'not touched', since the Keeper lays her hands on it.
+ch.07 READ (2027-01-01 IST). No change.
+ch.08 READ (2027-01-01 IST). No change.
+ch.10 READ (2027-01-01 IST). No change.
+ch.11 READ (2027-01-01 IST). No change.
+ch.12 READ (2027-01-01 IST). No change.

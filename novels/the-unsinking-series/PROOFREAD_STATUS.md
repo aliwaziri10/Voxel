@@ -38,6 +38,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2027-01-01 IST: Book 6 ch.7 to 12 fault read DONE and closed, with the ch.3 ache-threat gap fixed (chat with Zia). Stamps in the Book 6 PROOFREAD_LOG.md. No claim held.
 - 2027-01-01 IST: Book 6 ch.1 to 6 fault read DONE and closed (chat with Zia; six chapters on Zia's order). Stamps in the Book 6 PROOFREAD_LOG.md. No claim held.
 - 2026-12-31 IST: ZIA'S WORD: the KDP manuscripts of Books 1 to 5 are done. All earlier Book 5 claims are closed. Work moves to Book 6.
 - 2026-12-31 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 5 ch.26 to 40, read in full, fixed and stamped in the Book 5 PROOFREAD_LOG.md. With the claim below, ch.6 to 40 are read. The ch.26 item (Fitch's draws) was fixed the same day; nothing is open.

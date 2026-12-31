@@ -118,7 +118,7 @@ She went off down the passage a little way, to be alone with her hands, and Luca
 
 "How long can we stay down here aching?"
 
-"Anselm said the rule stops at the ache," said Linnea. "It doesn't say what comes after. Tull's twenty-two went down and came back wrong or not at all, and nobody on the Fifth would tell us which was worse." She turned the ledger over on her knee. "Four dawns, and it starts. I'd like to be a Terrace shallower before I find out the rest."
+"Anselm said the rule stops at the ache," said Linnea. "It doesn't say what comes after. Tull's twenty-two went down and came back wrong or not at all, and nobody on the Fifth would tell us which was worse." She turned the ledger over on her knee. "Nothing's written past it. I'd like to be a Terrace shallower before anybody finds out."
 
 "Then we'd better be quick," said Lucan.
 
