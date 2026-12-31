@@ -50,7 +50,7 @@ There was a ring of iron on the far post. It was as red as a fox with rust. I pu
 
 "It's on!"
 
-They came over on their own, hand over hand, with the water to their chests. Hesper went first, being light and furious. Fitch went next with the bread bag on his head, because somebody had to be on the far side who could haul. Tobin followed with the dry pack held up. Ferrow and Maud went together, with the cord looped over the rope so that neither could be carried off without the other.
+They came over on their own, hand over hand, with the water to their chests. Hesper went first, being light and furious. Linnea followed her with the book held on top of her head. Fitch went next with the bread bag on his head, because somebody had to be on the far side who could haul. Tobin followed with the dry pack held up. Ferrow and Maud went together, with the cord looped over the rope so that neither could be carried off without the other.
 
 That left three who could not do it. Sorrel's knees would not hold her up in still water. Lucan's bad knee would fold in any. And the Speaker could not close a hand.
 

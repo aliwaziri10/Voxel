@@ -147,3 +147,12 @@ ch.08 READ FIXED (2027-01-01 IST). Sorrel's short remark was called her longest 
 ch.09 READ FIXED (2027-01-01 IST). Linnea called a four-day stroke 'early' and 'the wrong end' of three or four days.
 ch.10 READ FIXED (2027-01-01 IST). Sorrel reached to the shoulder into a cradle only a forearm deep; now to the elbow.
 
+## Fault read, ch.11 to 15 (2027-01-01 IST, chat with Zia, on Zia's order)
+
+ch.10 FIXED (2027-01-01 IST, second change). Fitch tore a button off his coat after leaving that coat over the Keeper; now his shirt.
+ch.11 READ FIXED (2027-01-01 IST). The Keeper lay under 'Cindra's old coat'; in ch.9 it is Fitch's.
+ch.12 READ (2027-01-01 IST). No change.
+ch.13 READ (2027-01-01 IST). No change.
+ch.14 READ (2027-01-01 IST). No change.
+ch.15 READ FIXED (2027-01-01 IST). Linnea never crossed the flood; one sentence added.
+

@@ -36,7 +36,7 @@ The founders' stair was the only other way out of that hall, if there was one. T
 
 The jars stood along the far wall in the dark. I counted thirty-four. They were oil jars of brown clay, each about as high as Sorrel, and as far as the Keeper had been concerned they were the hall's whole fortune. All but five were empty. They rested in stone cradles, shoulder to shoulder, with the wall hidden behind them.
 
-Fitch walked along the row with his arms out and could not get one hand between any of them. He came back and stood thinking. Then he tore a button off the front of his coat.
+Fitch walked along the row with his arms out and could not get one hand between any of them. He came back and stood thinking. Then he tore a button off the front of his shirt.
 
 "I've got seven of these left," he whispered. "Watch." He went to the first jar, laid the button on the floor at the front edge of its belly and set another at the back. "If I move him and we don't find anything, he goes back exactly. Then nobody'll know we looked."
 
