@@ -163,3 +163,11 @@ ch.14 READ FIXED (2027-01-01 IST). Count '508' came before the fifth notch (500)
 ch.15 READ FIXED (2027-01-01 IST). Lucan was not counting; 'between one number and the next' cut.
 ch.16 READ (2027-01-01 IST). No change.
 ch.17 READ (2027-01-01 IST). No change.
+
+Fault read, ch.23 to 27 (2027-01-01 IST, second chat with Zia, on Zia's order).
+ch.23 READ (2027-01-01 IST). No change.
+ch.24 READ (2027-01-01 IST). No change.
+ch.25 READ (2027-01-01 IST). No change.
+ch.26 READ (2027-01-01 IST). No change.
+ch.27 READ FIXED (2027-01-01 IST). The Gaffer had 'two more nights' before any of the three nights had passed; now 'three nights'.
+

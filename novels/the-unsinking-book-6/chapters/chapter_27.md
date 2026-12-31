@@ -14,7 +14,7 @@ Eight caps tipped back. Sixteen boots got under eight men.
 
 It was a long pole. With a man's arms added to it, it would reach the iron easily, and they didn't need to hit hard. A tap on a wrist would do. The young one began drawing it out of its leather loops, and it came and came.
 
-"We've got you," said the Gaffer to me. He didn't sound pleased about it. "You see that, don't you? I've no call to climb. I've got bread and a flask and two more nights to sit. How long has the fat one got?"
+"We've got you," said the Gaffer to me. He didn't sound pleased about it. "You see that, don't you? I've no call to climb. I've got bread and a flask and three nights to sit. How long has the fat one got?"
 
 "I'm not fat," said Fitch. "I'm carrying things."
 
