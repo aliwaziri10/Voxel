@@ -140,7 +140,7 @@ The bead never fell. Another thing did.
 
 It came out of the dark over the second wall, turning on the end of a line. It descended in little jerks, the way a thing does when the person letting it down has tired arms. It was round. It was wrapped in a dishcloth with a blue stripe.
 
-I had entirely forgotten what night it was. So, by the look of them, had everyone else. Every second night since spring, the Keeper had said. You could set your stomach by it.
+I had entirely forgotten what night it was. So, by the look of them, had everyone else. Every second night, Ferrow had said. You could set your stomach by it.
 
 *Go back up*, I thought at it. *Please go back up.* I couldn't shout. Whoever was on the other end of that line was up at the crack above the cistern, with no notion that there was a sill, or a Speaker, or a clean leaf with room on it.
 

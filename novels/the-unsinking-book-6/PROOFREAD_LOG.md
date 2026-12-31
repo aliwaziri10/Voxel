@@ -171,3 +171,10 @@ ch.25 READ (2027-01-01 IST). No change.
 ch.26 READ (2027-01-01 IST). No change.
 ch.27 READ FIXED (2027-01-01 IST). The Gaffer had 'two more nights' before any of the three nights had passed; now 'three nights'.
 
+Fault read, ch.28 to 32 (2027-01-01 IST, second chat with Zia, on Zia's order).
+ch.28 READ (2027-01-01 IST). No change.
+ch.29 READ (2027-01-01 IST). No change. OPEN: they reach the door on the forty-seventh day (ch.28), the stick is heard at once, and in the same visit it is Emrys's birthday, the fiftieth day. No line marks the days between. Needs Zia.
+ch.30 READ (2027-01-01 IST). No change.
+ch.31 READ FIXED (2027-01-01 IST). The loaf every second night was told by Ferrow (ch.29), not the Keeper.
+ch.32 READ FIXED (2027-01-01 IST). Em had 'never' seen the Speaker take off her spectacles, but she did in ch.29.
+

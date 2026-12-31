@@ -138,7 +138,7 @@ I have thought since about that. She wrote *Feeding a closing* and she wrote *a 
 
 "Now," said the Speaker.
 
-She put her pen down. She took off her spectacles, which I had never seen her do, and held them in her lap, and without them her face was much older and much less certain of where it was.
+She put her pen down. She took off her spectacles, which I had not seen her do since she first sat down on the sill, and held them in her lap, and without them her face was much older and much less certain of where it was.
 
 "I have sat on this sill for a good while," she said. "I have heard about an egg, and porridge, and a mother, and a baker's knees. I have heard a boy who will not say who carried an old man, and I have heard that he will not, and I have written it down. I find that I have not yet heard one word about the thing for which I came."
 
