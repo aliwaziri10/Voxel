@@ -46,7 +46,7 @@ I thought for the first time how many of us there were. Eight of us. Eight of us
 
 "Here."
 
-It was the third time. I had said it three times already that day, in a hall full of lamps, to a woman with a pen, and it had stopped being a word. It was the whole of me, set down in a row.
+It was the third time. I had answered to it once already that day, in a hall full of lamps, to a woman with a pen, and now it had stopped being a word. It was the whole of me, set down in a row.
 
 "That is the roll," said Dross. His hands were trembling. "That is the roll, madam, read."
 
@@ -124,7 +124,7 @@ I looked up.
 
 "You are held," said the Speaker, quite gently, "until you answer. I find that a very exact joke, as you are now held in a place that I cannot shut. It does not alter the form. Name the man who carried Master Brannoch, and walk up beside me, and I shall write that you were heard, and I shall write nothing else."
 
-I thought of the Gaffer, with his big red face and the eight caps. I thought of Cindra, who would be on the Rim with her best hat on, eating nothing, waiting at a blue shutter.
+I thought of the Gaffer, with his big red face and the eight caps. I thought of Cindra, who would be on the Rim with her best hat on, eating nothing, waiting at her own door.
 
 "No, thank you," I said.
 

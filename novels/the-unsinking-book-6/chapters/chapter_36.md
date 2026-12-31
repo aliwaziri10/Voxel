@@ -64,7 +64,7 @@ The Speaker lunged. It was a good lunge for a woman with that hip. Her fingers c
 
 No one spoke until there was nothing left to look at.
 
-"Well," said the Speaker. She had lost her spectacles off her nose, and they swung on their cord. "I have two sheets nailed to the post at the top."
+"Well," said the Speaker. She had lost her spectacles off her nose, and they swung on their cord. "I have three sheets nailed to the post at the top."
 
 "Do you think it'll stop there?"
 

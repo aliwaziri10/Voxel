@@ -178,3 +178,10 @@ ch.30 READ (2027-01-01 IST). No change.
 ch.31 READ FIXED (2027-01-01 IST). The loaf every second night was told by Ferrow (ch.29), not the Keeper.
 ch.32 READ FIXED (2027-01-01 IST). Em had 'never' seen the Speaker take off her spectacles, but she did in ch.29.
 
+Fault read, ch.33 to 37 (2027-01-01 IST, second chat with Zia, on Zia's order).
+ch.33 READ (2027-01-01 IST). No change.
+ch.34 READ FIXED (2027-01-01 IST). Em had not said his name 'three times already that day' (ch.30: answered once); Cindra was 'waiting at a blue shutter', which is the Sergeant's house.
+ch.35 READ (2027-01-01 IST). No change.
+ch.36 READ FIXED (2027-01-01 IST). The post carries three sheets (ch.24 to 27), not two.
+ch.37 READ (2027-01-01 IST). No change.
+
