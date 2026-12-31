@@ -16,7 +16,7 @@ this block about chapter counts or files, this block is right.
 | Chapter | Words | Last pushed |
 |---|---|---|
 | 1 | 2,274 | 2026-12-30 09:13 IST |
-| 2 | 2,290 | 2026-12-30 09:13 IST |
+| 2 | 2,290 | 2027-01-01 00:05 IST |
 | 3 | 2,316 | 2026-12-30 09:13 IST |
 | 4 | 2,011 | 2026-12-25 23:47 IST |
 | 5 | 2,115 | 2026-12-30 09:13 IST |
