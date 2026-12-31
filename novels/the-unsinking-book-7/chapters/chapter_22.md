@@ -82,7 +82,7 @@ Nobody laughed after that.
 
 "No," said Linnea. "I'm not going to write it."
 
-"Then let me say what I will give. I am not a thief, whatever you have put down on page ninety." The Speaker moved her free hand to the pack at her side. It was the dry one, wrapped in its waxed cloth, the one that had not been through the hatch or the flood or the slot. It had gone everywhere under her elbow. "You shall have this. All of it. And the little girl shall give me her blanket, because I am exceedingly cold, and have been since I was put down, and it would not have occurred to any of you."
+"Then let me say what I will give. I am not a thief, whatever you have put down on page ninety." The Speaker moved her free hand to the pack at her side. It was the dry one, wrapped in its waxed cloth, the one that had been held up out of the flood and never let get wet through. It had gone everywhere under her elbow. "You shall have this. All of it. And the little girl shall give me her blanket, because I am exceedingly cold, and have been since I was put down, and it would not have occurred to any of you."
 
 It had not occurred to me. I looked, and she was shivering. It was not the dainty sort of shiver. Her shoulders went in long hard jerks, and she had clenched her teeth to stop them being heard. The wet cloth that Fitch had laid round her ankle steamed a little.
 
@@ -116,7 +116,7 @@ She did not look up at me.
 
 "For once."
 
-Then she did look up. "If I write that I was wrong when I wasn't," said Linnea, "then what's the rest of it worth, Em? All the rest? Your mother's page? The Sergeant's two turns? The day that I put down for who's aching? A person opens it, and she finds one thing in there that I put down because I was hungry, and after that she's only reading what I felt like."
+Then she did look up. "If I write that I was wrong when I wasn't," said Linnea, "then what's the rest of it worth, Em? All the rest? Your mother's page? The Sergeant's turn? The day that I put down for who's aching? A person opens it, and she finds one thing in there that I put down because I was hungry, and after that she's only reading what I felt like."
 
 "She won't be alive to open it if she's starved."
 

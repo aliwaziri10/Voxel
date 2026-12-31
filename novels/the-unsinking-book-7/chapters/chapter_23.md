@@ -166,7 +166,7 @@ Maud had not stirred. She stood a yard from him with the lamp. "You'd have stopp
 
 He looked up at her. I do not know how it would have gone, for Sorrel laid her hand on the floor again just then, and every one of us stopped breathing to watch her. She shook her head. "It's not more fall," she said. "It's done falling. Listen."
 
-We listened. The dust hissed. A last pebble came clicking down the heap and ran past my shoe and on, toward the far side of the floor, where the road went down. Then the knock came, one stroke, very heavy and low. It was as it had been.
+We listened. The dust hissed. A last pebble came clicking down the heap and ran past my boot and on, toward the far side of the floor, where the road went down. Then the knock came, one stroke, very heavy and low. It was as it had been.
 
 Then, from down the road in front of us, not deep at all, and no farther off than a person could throw a stone, there came a voice. It was a dry, high, cracked voice, and it did not seem to be speaking to any of us.
 

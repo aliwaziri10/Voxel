@@ -165,3 +165,11 @@ ch.18 READ (2027-01-01 IST). No change.
 ch.19 READ (2027-01-01 IST). No change.
 ch.20 READ (2027-01-01 IST). No change.
 
+## Fault read, ch.21 to 25 (2027-01-01 IST, chat with Zia, on Zia's order)
+
+ch.21 READ (2027-01-01 IST). No change.
+ch.22 READ FIXED (2027-01-01 IST). Linnea could not yet know of a second turn by the Sergeant; the dry pack had been through the flood and the slot.
+ch.23 READ FIXED (2027-01-01 IST). 'Shoe' to 'boot'.
+ch.24 READ (2027-01-01 IST). No change.
+ch.25 READ FIXED (2027-01-01 IST). Emrys said he may not lay a Gift on a living body; series canon lets Lift take a person's weight.
+

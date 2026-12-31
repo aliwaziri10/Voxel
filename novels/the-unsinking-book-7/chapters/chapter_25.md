@@ -58,7 +58,7 @@ He came off his knees sideways. I had not believed that anything so bent could m
 
 Tobin had let go of the Speaker. He had his chisel up out of his belt, and he had it by the wrong end, to strike with the handle, and his face was white. The Speaker sat down hard where he dropped her and cried out. Ferrow said, "Put that away," and Tobin did not hear him.
 
-I tried to lift the man a finger off the floor, which would have left his fist nothing to push against, and remembered that I may not lay a Gift on a living body, and would not if I might. I tried the slab. I put Lightness on it, meaning to take the weight that swung him, and it was the wrong thing altogether, for without its weight it flew up round his head and he fought it like a man with a goose.
+I thought of taking his weight and lifting him off the floor, which would have left his fist nothing to push against, but I could not have got my cheek to him while it was swinging. I tried the slab instead, as it came round by my face. I put Lightness on it, meaning to take the weight that swung him, and it was the wrong thing altogether, for without its weight it flew up round his head and he fought it like a man with a goose.
 
 "Stop it, Em!" said Sorrel. "Let him have it! Let him have it heavy!"
 
