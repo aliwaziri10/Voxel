@@ -1,4 +1,7 @@
-# The Unsinking: session handoff (updated 2026-12-30)
+# The Unsinking: session handoff (updated 2027-01-01)
+
+## 2027-01-01 IST
+Book 6 ch.1 to 40 fault read and stamped. The Book 2 east wall, ch.14 count and ch.4 pan items below are closed, as is the Book 6 day clash. See PROOFREAD_STATUS.md.
 
 ## Latest: 2026-12-30 (afternoon). Deep read at Book 3 ch.11
 

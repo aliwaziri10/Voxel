@@ -191,3 +191,11 @@ ch.39 READ (2027-01-01 IST). No change.
 ch.40 READ (2027-01-01 IST). No change.
 OPEN for Zia: (1) ch.28 to 29, forty-seventh day to birthday (see ch.29 stamp). (2) The cistern irons are taken out (ch.24, still out in ch.28) but ch.35 and ch.37 to 39 climb irons there.
 
+Fault read, ch.18 to 22 (2027-01-01 IST, second chat with Zia, takeover on Zia's order).
+ch.18 READ (2027-01-01 IST). No change.
+ch.19 READ (2027-01-01 IST). No change.
+ch.20 READ (2027-01-01 IST). No change.
+ch.21 READ (2027-01-01 IST). No change.
+ch.22 READ (2027-01-01 IST). No change.
+CLOSED: ch.28 now reaches the post early on the fiftieth day, so ch.29 (birthday) follows. This replaces the forty-seventh day in LEDGER_5.md.
+CLOSED, no change: the cistern irons. Tobin took only the top three and part of a fourth (ch.24); the irons below remain.

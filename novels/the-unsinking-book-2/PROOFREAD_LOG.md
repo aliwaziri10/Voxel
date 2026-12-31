@@ -85,3 +85,5 @@ ch.37 DEEP READ 2026-12-30. No change.
 ch.38 DEEP READ 2026-12-30. FIXED: Lowell's "Master Drummond" (twice) now "Miss Drummond", as everywhere else.
 ch.39 DEEP READ 2026-12-30. No change.
 ch.40 DEEP READ 2026-12-30. FIXED: a list on a door was "read upside down"; Ferrow's name was "beside the Auditor" but listed below. Book 2 ch.1 to 40 deep read complete.
+ch.22 FIXED (2027-01-01 IST). The dawn sun now lights the west wall. The east wall in ch.35 to 37 and 40 is noon or later and stays.
+CLOSED, no change (2027-01-01 IST): ch.14 count (Anselm set three hundred; Em lost it at two hundred and thirty). ch.4 pan (the five trials were before the pan went on the truck).

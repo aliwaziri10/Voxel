@@ -110,9 +110,9 @@ He held it out past the lip and let go.
 
 It rose. It went up in a slow curl on the breath of the Well, a hand above the rail, two, and then it slid sideways along the air toward the far side, where the sun had reached the top of the black blocks, and it hung there at the edge of the light like a hair on a lamp.
 
-"Why east?" said Anselm.
+"Why west?" said Anselm.
 
-"The sun is on the east wall."
+"The sun is on the west wall."
 
 "And warm things climb. The wall warms, the air along it climbs, and the breath of the Well leans after it. It's a draft in a chimney. Any boy who has sat by a hearth has felt it, and nobody has ever called it a Gift."
 
@@ -126,9 +126,9 @@ It rose. It went up in a slow curl on the breath of the Well, a hand above the r
 
 He gave me a second thread, and a third, and I stood on the lip with my eyes shut and my face to the rising air, and said where each would go before I let it fall from my fingers. The air told me, in the end, as plainly as a palm laid on my cheek: warm on the left side of my face, where the sun lay on the wall, and cold on the right.
 
-"East," I said, and let go.
+"West," I said, and let go.
 
-East. The thread climbed and curled and slid across to the far side and hung in the light. "East," I said, of the second, and it went. "A hand short of the rail," I said, of the third, and the third went a hand short of the rail and hung there, and I stood at the edge of the Well with my arms held a little out from my sides and understood that I hadn't been afraid for as long as it takes to let go of three threads.
+West. The thread climbed and curled and slid across to the far side and hung in the light. "West," I said, of the second, and it went. "A hand short of the rail," I said, of the third, and the third went a hand short of the rail and hung there, and I stood at the edge of the Well with my arms held a little out from my sides and understood that I hadn't been afraid for as long as it takes to let go of three threads.
 
 "I like this," I said.
 

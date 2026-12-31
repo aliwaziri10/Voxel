@@ -92,7 +92,7 @@ We went the way we had come, only faster, since a great many people can lower a 
 
 "I never saw you," he said. "I'm getting practice."
 
-It was the forty-seventh day when we came to the post. The road was empty. Linnea felt behind the sheets and found nothing of hers, and three crusts wrapped in a rag, and she put them back exactly as they were. The irons were still out of the cistern. We went in by the hole in the Keeper's wall, and along the passage, and on to the Speaker's new stair.
+It was early on the fiftieth day when we came to the post. The road was empty. Linnea felt behind the sheets and found nothing of hers, and three crusts wrapped in a rag, and she put them back exactly as they were. The irons were still out of the cistern. We went in by the hole in the Keeper's wall, and along the passage, and on to the Speaker's new stair.
 
 Sorrel had stopped by the post. She squatted and put one finger on the ground, where there was a little ring in the grit, about the width of a coin, and beyond it another.
 
@@ -102,7 +102,7 @@ Sorrel had stopped by the post. She squatted and put one finger on the ground, w
 
 Sorrel looked at the ring, and at the loose dust all round it, which the wind from below was nudging along grain by grain. "Did she," said Sorrel.
 
-I heard the way she said it. I had the forty-seventh day in my head, and three clear days, and an old man to get down a stair, and I told her to come on.
+I heard the way she said it. I had the fiftieth day in my head, and most of it still to come, and an old man to get down a stair, and I told her to come on.
 
 It was cut square and even, going down beside the old one, with a shine on every edge. It didn't tip. I hated to admire it.
 
