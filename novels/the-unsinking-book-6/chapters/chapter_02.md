@@ -152,7 +152,7 @@ The Keeper took a tin down from the shelf and shook five biscuits into her palm.
 
 "How old?" said Fitch, taking one.
 
-"Older than Lucan's father."
+"Older than your fathers."
 
 Fitch bit it. His face went through three separate opinions. "It's very good," he said bravely. "It's like eating a roof."
 

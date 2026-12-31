@@ -137,3 +137,12 @@ ch.39 READ (2026-12-25 IST). No change.
 ch.40 READ FIXED VERIFIED (2026-12-25 IST). "wardens" capitalised.
 
 Checked and left: ch.39 Anselm asks for "fat one last but one" and Fitch goes through earlier (reads as banter); ch.40 "three nights after" (the day count allows it).
+
+Fault read, ch.1 to 6 (2027-01-01 IST, chat with Zia, on Zia's order for six chapters).
+ch.01 READ (2027-01-01 IST). No change.
+ch.02 READ FIXED (2027-01-01 IST). The Keeper used Lucan's name before hearing it: now "Older than your fathers."
+ch.03 READ (2027-01-01 IST). No change.
+ch.04 READ (2027-01-01 IST). No change.
+ch.05 READ (2027-01-01 IST). No change.
+ch.06 READ (2027-01-01 IST). No change.
+
