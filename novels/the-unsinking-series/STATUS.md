@@ -14,7 +14,7 @@ hand-written line in this file disagrees with this table, this table is right.
 | `the-unsinking-book-4` | 40 | 40 | 92,468 | 2026-12-31 04:08 IST |
 | `the-unsinking-book-5` | 40 | 40 | 101,571 | 2026-12-31 04:42 IST |
 | `the-unsinking-book-6` | 40 | 40 | 88,514 | 2026-12-28 01:08 IST |
-| `the-unsinking-book-7` | 40 | 40 | 96,657 | 2026-12-28 00:48 IST |
+| `the-unsinking-book-7` | 40 | 40 | 96,656 | 2026-12-28 00:48 IST |
 | `the-unsinking-book-8` | 40 | 40 | 88,457 | 2026-12-30 09:37 IST |
 <!-- AUTO:CHAPTERS:END -->
 
