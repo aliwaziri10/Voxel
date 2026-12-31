@@ -2,7 +2,7 @@
 
 Fitch couldn't open the wall until dawn, and nobody in the hall could tell us when dawn was.
 
-That was the whole problem, and it was a good one. He had spent every draw he owned on a tunnel under four Slate walls, and a draw isn't a thing you borrow. It comes back with the first light and not a breath before. A hall with no windows has no first light. It has a row of gray lamps, two bored Granite men, and a Flint who doesn't sleep.
+That was the whole problem, and it was a good one. He had both his draws, but Clay wouldn't wake inside my cold, and my cold had to stay round all of us until the night was whole. Break it before first light and the night would count. A hall with no windows has no first light. It has a row of gray lamps, two bored Granite men, and a Flint who doesn't sleep.
 
 "How long?" I whispered.
 
@@ -26,7 +26,7 @@ She had come back along the bench without a sound, and I'd stopped being startle
 
 "I'll take it on account," said Hesper, and went back to counting nails.
 
-The trouble was me. Fitch's Clay couldn't wake inside my cold, and my cold was a pace and a half of nothing wrapped round all of us, with the wall at our backs inside it. I had held it since they turned the lamps down. I could feel it the way you feel a full cup carried over a doorstep, and my seat had been a finger off the bench for so long that I'd stopped counting the finger.
+The trouble was me. My cold was a pace and a half of nothing wrapped round all of us, with the wall at our backs inside it. I had held it since they turned the lamps down. I could feel it the way you feel a full cup carried over a doorstep, and my seat had been a finger off the bench for so long that I'd stopped counting the finger.
 
 "It'll have to come in," I said.
 

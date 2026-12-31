@@ -55,7 +55,7 @@ ch.25 READ (2026-12-31 IST, Claude chat with Zia; live text at 59116aa). No chan
 
 
 ### Read-through of 2026-12-31 IST, ch.26 to 40 (read in full from the live files; facts script run; not a full CROSS_BOOK_FACTS.md check)
-ch.26 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). dust age; the bun line. OPEN: Fitch's draws are still spent from the ch.22 tunnel although a dawn has passed (needs Zia's yes on a story fix).
+ch.26 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). dust age; the bun line. Fitch's draws fixed on Zia's order: he has both, and waits for dawn so the sheltered night stays whole (script unsinking_b5_ch26_draws).
 ch.27 READ (2026-12-31 IST, Claude chat with Zia). No change.
 ch.28 READ (2026-12-31 IST, Claude chat with Zia). No change.
 ch.29 READ FIXED VERIFIED (fix script unsinking_b5_ch26_40, 2026-12-31 IST, Claude chat with Zia). Hesper's counting in sixties.

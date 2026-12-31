@@ -2,3 +2,4 @@
 - 2026-12-31 IST, ch.6 to 15 read in full. FIXED ch.6 (lantern count), ch.10 (harp simile), ch.11 (Ferrow is a former Examiner; notice; station simile), ch.12 (post box, stenciled), ch.13 (days since the mill), ch.14 (cord already handed back), ch.15 (Warden count, line order). ch.7, 8, 9: no change.
 - 2026-12-31 IST, ch.16 to 25 read in full. FIXED ch.16, 18 to 24, and ch.10 again (Loam Stone against Book 1: Emrys had sat there three springs). ch.17, 25: no change.
 - 2026-12-31 IST, ch.26 to 40 read in full. FIXED ch.26, 29, 30, 31, 33, 34, 37 to 40. ch.27, 28, 32, 35, 36: no change. OPEN: ch.26 says Fitch's draws are still spent from the ch.22 tunnel, but a dawn has passed since.
+- 2026-12-31 IST, ch.26 FIXED on Zia's order: the open point on Fitch's draws is closed.
