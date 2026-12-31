@@ -185,3 +185,9 @@ ch.35 READ (2027-01-01 IST). No change.
 ch.36 READ FIXED (2027-01-01 IST). The post carries three sheets (ch.24 to 27), not two.
 ch.37 READ (2027-01-01 IST). No change.
 
+Fault read, ch.38 to 40 (2027-01-01 IST, second chat with Zia, on Zia's order).
+ch.38 READ (2027-01-01 IST). No change.
+ch.39 READ (2027-01-01 IST). No change.
+ch.40 READ (2027-01-01 IST). No change.
+OPEN for Zia: (1) ch.28 to 29, forty-seventh day to birthday (see ch.29 stamp). (2) The cistern irons are taken out (ch.24, still out in ch.28) but ch.35 and ch.37 to 39 climb irons there.
+
