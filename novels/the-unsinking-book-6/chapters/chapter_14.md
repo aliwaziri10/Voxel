@@ -144,7 +144,7 @@ The third notch had gone by in the dark, and the fourth came while we were eatin
 
 "She mustn't," said the Keeper from the floor.
 
-"She isn't counting," said Linnea, between numbers. "She's reminding." *Five hundred and eight.* "It's his hand and his weight. Watch the iron."
+"She isn't counting," said Linnea, between numbers. "She's reminding." *Four hundred and eight.* "It's his hand and his weight. Watch the iron."
 
 We watched it. It didn't jerk.
 

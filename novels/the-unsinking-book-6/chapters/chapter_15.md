@@ -122,7 +122,7 @@ He sat and thought. I'll say this for him, he didn't pretend to himself. He laid
 
 "She told me unharmed," he said. "Her own writing. I never had her own writing before. Twenty-eight years I've had it off clerks." He rubbed his mustache. "What's she want with a boy that can't walk?"
 
-"To lift that," said Lucan, pointing at the plate with his chin, between one number and the next.
+"To lift that," said Lucan, pointing at the plate with his chin.
 
 The Sergeant looked at the plate, and then, for longer, at me. I watched him put it together. I'd put it together myself on the way down, and hadn't liked it either.
 

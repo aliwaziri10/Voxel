@@ -106,7 +106,7 @@ She didn't have to say who. Anselm sat with the dust settling on his head and sh
 
 Lucan stared, then threw himself down on the other side of the pile.
 
-They made three loaves apiece. Fitch's last one came apart in the middle, and he knelt looking at his hands, and I knew that was the end of the jar. But six loaves could be rolled, and we rolled them, and Ferrow kicked them through a door that he now had to stand sideways in.
+They made three loaves apiece. Fitch's last one came apart in the middle, and he knelt looking at his hands, and I knew that was the end of the jar. But five loaves could be rolled, and we rolled them, and Ferrow kicked them through a door that he now had to stand sideways in.
 
 "Ninety," sang Anselm. His voice had dried. "Ninety-one. Ninety."
 
@@ -128,7 +128,7 @@ The door stood open by the width of one person, turned sideways. Fitch wouldn't 
 
 Lucan hadn't got up from the floor. He sat propped against the second wall with his bad leg straight out and his hands open in his lap, skinned to the quick from rolling grit, and he regarded them with real astonishment. Ferrow offered him the very good handkerchief. Lucan considered it for some time. Then he took it.
 
-"Six loaves," said Fitch, to nobody. "Best batch I ever turned out, and you couldn't get a tooth in one."
+"Five loaves," said Fitch, to nobody. "Best batch I ever turned out, and you couldn't get a tooth in one."
 
 The Keeper was breathing. Sorrel had crept over and put the scarf under her head. Linnea got up off her stomach with a red circle round her eye from the stone, and began, because she couldn't help it, to write down how many packs. I hung over the middle of the hall with my fingers numb to the second joint and thought we might actually have done it.
 

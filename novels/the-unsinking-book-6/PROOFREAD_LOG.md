@@ -156,3 +156,10 @@ ch.11 READ (2027-01-01 IST). No change.
 ch.12 READ (2027-01-01 IST). No change.
 
 ch.03 READ FIXED (2027-01-01 IST). Removed the Tull's twenty-two warning, which nothing paid off, and the repeated line.
+
+Fault read, ch.13 to 17 (2027-01-01 IST, chat with Zia, on Zia's order).
+ch.13 READ FIXED (2027-01-01 IST). Six loaves made and one broke, so five were rolled.
+ch.14 READ FIXED (2027-01-01 IST). Count '508' came before the fifth notch (500); now '408'.
+ch.15 READ FIXED (2027-01-01 IST). Lucan was not counting; 'between one number and the next' cut.
+ch.16 READ (2027-01-01 IST). No change.
+ch.17 READ (2027-01-01 IST). No change.
