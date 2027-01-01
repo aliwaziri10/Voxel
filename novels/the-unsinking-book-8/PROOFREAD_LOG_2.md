@@ -93,3 +93,10 @@ ch.29 RP2 READ. No change.
 ch.28 RP2 READ. No change.
 ch.27 RP2 READ. No change.
 ch.26 RP2 READ. FIXED: the hammering carter was placed on both sides of the round.
+
+## 2027-01-01 IST, second pass RP2, lenses L2, L4 (ch.25 back to ch.21)
+ch.25 RP2 READ. No change.
+ch.24 RP2 READ. No change.
+ch.23 RP2 READ. No change. It sets two strikers, so the ch.26 fix was corrected.
+ch.22 RP2 PENDING.
+ch.21 RP2 PENDING.
