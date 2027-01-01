@@ -54,7 +54,7 @@ When my mother had the knot off she coiled the cord, and got down, and walked ou
 
 "You are now, Mistress," said Fitch.
 
-It was not much of a team. There was a girl of thirteen, and a surveyor who had measured what she weighed and could have told them that it was not enough, and the largest person that I know, who could not stand up. Not one of them had a Gift. I looked down at them from the height of the girl's shoulder. All three had their faces turned up to me, and Sorrel's was red with pulling, and it came to me that they were not holding on in order to stop me doing anything. They were holding on so that I could.
+It was not much of a team. There was a small girl, and a surveyor who had measured what she weighed and could have told them that it was not enough, and the largest person that I know, who could not stand up. Not one of them had a Gift. I looked down at them from the height of the girl's shoulder. All three had their faces turned up to me, and Sorrel's was red with pulling, and it came to me that they were not holding on in order to stop me doing anything. They were holding on so that I could.
 
 "Em," said Fitch. His cheek was on the plate. "Is it the liking it?"
 
@@ -106,7 +106,7 @@ Sorrel, who had been leaning back with all her strength against a thing that was
 
 "*Get off the arm,*" said Fitch.
 
-Fitch raised his face from the plate and inspected me at length.
+Fitch lifted his head from the plate and inspected me at length.
 
 "You've gone right down," he said.
 

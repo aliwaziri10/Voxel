@@ -88,3 +88,4 @@ Mechanical scans of all four books (em dashes, digits, month names, bells as hou
 DONE 2027-01-01 IST: Book 8 ch.1 to 10 fault read.
 
 - 2027-01-01 07:30 IST: CLAIM, second pass RP2 (chat with Zia, on his order), Book 8 ch.36 to 40, lens L2 PHYSICAL. Method and ledger: SECOND_PASS.md. Not touching the Book 1 ch.21 to 40 claim. Stale after 12 hours with no stamp.
+- 2027-01-01 IST: RP2 claim on Book 8 ch.36 to 40 DONE and released. Next OPEN for RP2: Book 8 ch.31 to 35.

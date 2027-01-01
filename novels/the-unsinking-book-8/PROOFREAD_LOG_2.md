@@ -72,3 +72,10 @@ READ, one careful pass. Fixed: ch.2/3 third-load headcount made to match "eleven
 
 ## 2027-01-01 IST, ch.11 to 20 fault read (Claude, chat with Zia)
 READ in full. ch.19 FIXED: two sentences run together. Others no change.
+
+## 2027-01-01 IST, second pass RP2, lens L2 PHYSICAL (ch.40 back to ch.36)
+ch.40 RP2-L2 READ. No change.
+ch.39 RP2-L2 READ. FIXED: Sorrel 'came back' over a wall she had not crossed.
+ch.38 RP2-L2 READ. FIXED: Sorrel's age removed from the page; Fitch face down while on his back.
+ch.37 RP2-L2 READ. No change.
+ch.36 RP2-L2 READ. FIXED: doubled 'said Fitch'.

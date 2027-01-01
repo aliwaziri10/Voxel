@@ -132,7 +132,7 @@ He appeared to take this in for the first time, and it affected him more than th
 
 "Well," said Fitch at last, "they'll want doing," and put his hand flat on the ground.
 
-"I were big before," said Fitch. "Before I ever touched a Stone. I were the biggest one on the lane and I carried your auntie's flour."
+"I were big before," he went on. "Before I ever touched a Stone. I were the biggest one on the lane and I carried your auntie's flour."
 
 "You dropped it."
 

@@ -12,7 +12,7 @@ Before that morning it would not have signified. A person with Lift who falls do
 
 The plate was rising under us. It did not come up all at one side, as the lid had done on the Floor. It came up level, the whole bowl of it and the ring in the middle, very slowly, with a grinding that I felt along the length of my jaw. The cracks round the edge grew wider. A light came out of them which was not lamp and not day, and the wind with it, warm, smelling of wet stone.
 
-My mother was already at the wall. She walked there as she walks everywhere, without haste, stepping over the cracks, and when she had got over she turned about and held out her hand for the line. That left Fitch.
+My mother was already at the wall. She walked there as she walks everywhere, without haste, stepping over the cracks, and when she had got over she turned about and held out her hand for the line. Sorrel took it to her. That left Fitch.
 
 He had been pulled over when Sorrel fell, and he lay where he had landed, on his back, with the strapped arm across him and the good one stretched out. He had not tried to get up. I believe that he knew that he could not.
 
