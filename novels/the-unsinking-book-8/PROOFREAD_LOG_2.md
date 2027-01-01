@@ -56,3 +56,12 @@ Read in full from the live files, against beats ch.31 to 35, the peak ladder and
 - ch.33 READ FIXED (rewrite of two passages): Linnea cleaved the crust with Shale below the line, against ch.18, ch.35 and the beat map. She now finds the place by eye and sees that she never reached for the Gift; her last use is the ch.17 slab. The beat (her Gift goes, she notices after) is kept. Zia may want to look at this one.
 - ch.34 READ FIXED: a cut-stone rule with no earlier page behind it (searched B4 to B8) replaced with reasoning from ch.33.
 - ch.35 READ, no change.
+
+## 2027-01-01 IST, ch.36 to 40 fault read (Claude, chat with Zia; claim closed)
+Read in full from the live files, against beats ch.36 to 40, the canon locks and passages of Books 1 and 6.
+- ch.36 READ FIXED: Fitch took on the doors on the lid, not "in the passage" (ch.27); the "your mum / his mum" exchange was garbled.
+- ch.37 READ, no change.
+- ch.38 READ FIXED: Emrys failed the Rite three times, not twice (B1 ch.23, B5 ch.18); an unclear "she" now names his mother.
+- ch.39, ch.40 READ, no change.
+- The stone-belt item is closed (no chapter has Emrys wearing one).
+- ch.21 to 40 are now all read once in full. ch.1 to 20 were not reread in this pass.

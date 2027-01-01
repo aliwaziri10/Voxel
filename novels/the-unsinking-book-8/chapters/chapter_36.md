@@ -114,7 +114,7 @@ He did not go on at once. He knelt there with his head hanging, and when he spok
 
 "Twenty-eight. Coal and ash. I said I'd have them till his leg's knit."
 
-I had forgotten. He had taken them on from the carter in the passage, with the strap across him and bread on every side, and had needed to think about it longer than I had ever seen him think about anything.
+I had forgotten. He had taken them on from the carter down on the lid, with the strap across him and the stone going up and down under the pair of them, and had needed to think about it longer than I had ever seen him think about anything.
 
 "Nobody will hold you to it."
 
@@ -192,9 +192,9 @@ I got out the egg. I do not know why. I held it where he could see it, under his
 
 "It's lumpy on the one side," said Fitch, and took it, and shut it in his big dirty hand, and did not give it back.
 
-"Did your mum see me come up?" said Fitch, who still had not turned round.
+"Did my mum see me come up?" said Fitch, who still had not turned round.
 
-"His mum is at the foot of the path," said my mother, who had a long view from the stile. "With a pot."
+"Your mother is at the foot of the path," said my mother, who had a long view from the stile. "With a pot."
 
 Fitch considered this. A part of him, which had not been consulted about the climb, began audibly to complain. "She can't bring it up here," he said at last, with great bitterness. "It ain't safe."
 

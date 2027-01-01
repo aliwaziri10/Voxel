@@ -46,3 +46,6 @@
 
 ## After ch.40 (2026-12-30, Ali). Book 8 is complete: 40 of 40.
 - OPEN: ch.28 to 30 under the word floor; river-stone belt clash (see PROOFREAD_LOG_2.md).
+
+## 2027-01-01 IST
+- ch.21 to 40 fault read done (see PROOFREAD_LOG_2.md). The ch.28 to 30 word-floor and river-stone belt items are closed.

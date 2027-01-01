@@ -23,6 +23,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 | 3 | KDP interior manuscript (6 x 9 PDF) | DONE 2026-12-18: 270 pages, 97,944 words; same tool and config | FINAL_READ.md (Manuscript builds) | 2026-12-18 |
 | 4 | KDP interior manuscript (6 x 9 PDF) | DONE 2026-12-18: 254 pages, 92,271 words; title apostrophe made curly in book_config.json (commit aef78d8) | FINAL_READ.md (Manuscript builds) | 2026-12-18 |
 | 5 | 1 to 40 | DONE. Zia, 2026-12-31 IST: the manuscripts of Books 1 to 5 are done for KDP. Ch.1 to 40 also had a read-through on 2026-12-31 (READTHROUGH_LOG.md). Do not reopen without Zia's order | novels/the-unsinking-book-5/PROOFREAD_LOG.md | 2026-12-31 |
+| 8 | 21 to 40 | DONE 2027-01-01 IST: fault read, fixed, logged | novels/the-unsinking-book-8/PROOFREAD_LOG_2.md | 2027-01-01 |
 | 8 | 14 to 16 | DONE 2026-12-28 IST: independent read, fixed, logged | novels/the-unsinking-book-8/PROOFREAD_LOG.md | 2026-12-28 |
 | 8 | 17 to 18 | DONE 2026-12-28 IST (read by the writing session, no independent read) | novels/the-unsinking-book-8/PROOFREAD_LOG.md | 2026-12-28 |
 | 7 | 1 to 5 and 37 to 40 | DONE 2026-12-28 IST: read in order and fixed; ch.1 to 5 also read; no stamp yet for ch.6 to 36 | novels/the-unsinking-book-7/PROOFREAD_LOG.md | 2026-12-28 |
@@ -38,6 +39,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2027-01-01 IST: Book 8 ch.36 to 40 fault read DONE and closed. Book 8 ch.21 to 40 are read and stamped. No claim held. Book 8 ch.1 to 20 were not reread in this pass.
 - 2027-01-01 IST: Book 8 ch.31 to 35 fault read DONE and closed. Stamps in the Book 8 PROOFREAD_LOG_2.md.
 - 2027-01-01 IST: CLAIM (Claude, chat with Zia). Book 8 ch.36 to 40, fault read.
 - 2027-01-01 IST: Book 8 ch.26 to 30 fault read DONE and closed. Stamps in the Book 8 PROOFREAD_LOG_2.md.

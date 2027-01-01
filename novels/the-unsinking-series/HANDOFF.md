@@ -2,6 +2,8 @@
 
 ## START HERE (2027-01-01 IST, latest). This wins over every older note below.
 
+**Book 8 ch.21 to 40:** read, fixed and stamped (Book 8 PROOFREAD_LOG_2.md). No claim held. The older Book 8 items below (old claim, belt, short ch.28 to 30) are closed. **Not done:** a matching fault read of Book 8 ch.1 to 20. For Zia to glance at: the rewritten crust passage in ch.33.
+
 **Done:** Books 1 to 5 manuscripts are done for KDP (Zia's word, 2026-12-31). Do not reopen them without his order (the one exception: Book 2 ch.22 east wall to west wall, fixed 2027-01-01). Book 6 ch.1 to 40 are all stamped. No claim is held on Book 6.
 
 **Next:** Book 8. The Book 7 fault read is complete (ch.6 to 40, 2027-01-01). Ch.6 to 36 do carry 2026-12-28 stamps in the Book 7 log; only the board table is out of date. Read the Book 7 PROOFREAD_LOG.md first: it says some were read before claim lines were written. After that, Book 8 (older notes below list open items, and an old claim file; check them live).

@@ -14,7 +14,7 @@ The ring would not give it back.
 
 I should like to say that I did not hesitate. I hesitated for a long time, considering that there were towns sliding. I stood in the middle of the noise with my hand on the warm place where Lift is kept, which was not faint any longer, which was fuller than it had ever been in my life, and I thought about the wind under my coat on the outer wall. I thought about going up past the roofs in the early morning when nobody is about. I had complained of it often. I had called it a nuisance, and tied myself to table legs on account of it, and gone about on the end of a rope like a calf. I find that I had been lying. I liked it better than anything that I had.
 
-And there was the other thought, which was worse. Without it I was a person who had failed the Rite of Descent twice and was not going to be asked a third time. I had been that person. I had not cared for him.
+And there was the other thought, which was worse. Without it I was a person who had failed the Rite of Descent three times and was not going to be asked a fourth. I had been that person. I had not cared for him.
 
 "Em," said Sorrel. "You're going up."
 
@@ -48,7 +48,7 @@ Below us the man with the paddle had got to his feet. I could hear him, thin and
 
 "That end of the hill," said Sorrel, and pointed to the end with the houses on it.
 
-When she had it off she coiled it, and got down, and walked out on to the plate, stepping carefully over the cracks, and Fitch came after her. He came on his seat and his good hand, as he had gone across the Floor, very solemnly, saying *ow* at each hitch. My mother took the line behind Sorrel and passed a turn of it round her own waist. Fitch got his arm round my mother's ankles.
+When my mother had the knot off she coiled the cord, and got down, and walked out on to the plate, stepping carefully over the cracks, and Fitch came after her. He came on his seat and his good hand, as he had gone across the Floor, very solemnly, saying *ow* at each hitch. My mother took the line behind Sorrel and passed a turn of it round her own waist. Fitch got his arm round my mother's ankles.
 
 "I am not a post," said my mother.
 
