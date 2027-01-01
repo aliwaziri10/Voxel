@@ -65,3 +65,7 @@ Read in full from the live files, against beats ch.36 to 40, the canon locks and
 - ch.39, ch.40 READ, no change.
 - The stone-belt item is closed (no chapter has Emrys wearing one).
 - ch.21 to 40 are now all read once in full. ch.1 to 20 were not reread in this pass.
+
+## 2027-01-01 IST, ch.1 to 10 fault read (Claude, chat with Zia; claim closed)
+
+READ, one careful pass. Fixed: ch.2/3 third-load headcount made to match "eleven" in ch.4 and ch.5 (18 remain, 8 sent, 10 and Hesper left); ch.8 wording that implied others have Lift; ch.9 "Three days before" to "Two days before". ch.1, 4, 5, 6, 7, 10: no change.

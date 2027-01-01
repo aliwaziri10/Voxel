@@ -26,7 +26,7 @@ The chain ran across the hoist gate at the height of my chest, new and bright, w
 
 "He stops two."
 
-I had my boots on over three layers of my mother's bandaging, and I was not a well person. I had not got back what the plate drank. I could find my own weight and lighten it, but it came sluggishly, as cold honey does, and when I tried the weight of the slit sack I could barely make it shift. Three days before I had carried Linnea across a gap twice my length. I did not care to think how I would do with it now.
+I had my boots on over three layers of my mother's bandaging, and I was not a well person. I had not got back what the plate drank. I could find my own weight and lighten it, but it came sluggishly, as cold honey does, and when I tried the weight of the slit sack I could barely make it shift. Two days before I had carried Linnea across a gap twice my length. I did not care to think how I would do with it now.
 
 "We'll do it under him," said Hesper.
 

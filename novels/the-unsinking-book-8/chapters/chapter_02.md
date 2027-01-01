@@ -90,9 +90,9 @@ Fitch eased the collar. The lift sank, scraping, and the block crawled up out of
 
 "Don't be greedy."
 
-The lift touched the landing. I could see Hesper herding. There was a quarrel at once, small and far off, and I did not need to hear it. Seventeen people remained and a floor that had held twelve, and somebody was insisting on a chest of drawers. Hesper picked up one end of the chest of drawers and tipped it off the landing. The quarrel stopped.
+The lift touched the landing. I could see Hesper herding. There was a quarrel at once, small and far off, and I did not need to hear it. Eighteen people remained and a floor that had held twelve, and somebody was insisting on a chest of drawers. Hesper picked up one end of the chest of drawers and tipped it off the landing. The quarrel stopped.
 
-But she did not load them all. She sent eight. I saw her put her arm across the gate in front of the rest, and look up at the wheel, and hold up her hand with the fingers spread and then three more. She had judged the rope from underneath. Eight now, and nine after.
+But she did not load them all. She sent eight. I saw her put her arm across the gate in front of the rest, and look up at the wheel, and hold up her hand with the fingers spread and then three more. She had judged the rope from underneath. Eight now, and ten after.
 
 My heels left the mud.
 
@@ -104,7 +104,7 @@ My heels left the mud.
 
 "And they're sending eight. So there's a third trip with nobody to drop it."
 
-I had not got as far as that. I looked at the block, which had just come to rest a yard under my chin with the spider still on it, and then down at the nine who would be left. The man from the end door was among them. So was an old couple holding hands, and a boy with a hen.
+I had not got as far as that. I looked at the block, which had just come to rest a yard under my chin with the spider still on it, and then down at the ten who would be left. The man from the end door was among them. So was an old couple holding hands, and a boy with a hen.
 
 "I'll have to think of something."
 
@@ -114,7 +114,7 @@ I had not got as far as that. I looked at the block, which had just come to rest
 
 "All right," said Linnea. "So say that."
 
-"I can't get the last nine up," I said, to the lot of them. It came out louder than I meant, and some of the people off the first load turned round. One of them had a brother below. I watched it go into his face. That is the trouble with not putting things away. They have to go somewhere.
+"I can't get the last ten up," I said, to the lot of them. It came out louder than I meant, and some of the people off the first load turned round. One of them had a brother below. I watched it go into his face. That is the trouble with not putting things away. They have to go somewhere.
 
 My mother did not turn round. She had knelt by the frame with a stick of chalk and was drawing on the iron leg, a line where it met the rock, and another a finger above. "Watch those," she told Fitch. "When the top one is gone, you tell me." Then she got up, wiped her hand down her front, and came and stood by me, and looked down at the third door.
 
@@ -138,7 +138,7 @@ I let go. The wheel screamed. Fitch clapped his raw hands to the collar and shou
 
 "Top one's gone!" said Fitch.
 
-The lift slammed into the stops. They came off it in a heap, and Hesper was not among them, and neither were nine others and a hen.
+The lift slammed into the stops. They came off it in a heap, and Hesper was not among them, and neither were ten others and a hen.
 
 And there the Float took me, the whole of it, all at once. I went up like a cork. The string twanged. Fitch's leg came off the ground and he hopped, swearing, and Linnea caught him round the middle. From the end of my tether I had an excellent view. I could see the whole lane with the crack down it. I could see roofs with people on them. I could see the landing, very small, and the faces turned up, waiting for the lift to start down again.
 

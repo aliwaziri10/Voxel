@@ -146,11 +146,11 @@ The cooper and the two old men and my aunt hauled. The block went on past her in
 
 My weight came back while they were loading stones into the empty lift to take it down. It did not come nicely. I dropped the last span on to my tailbone and the child fell off the slab and was delighted.
 
-"Nine," said my mother. "And Hesper." She was watching the lift sink. "Not the hen."
+"Ten," said my mother. "And Hesper." She was watching the lift sink. "Not the hen."
 
 "The boy won't come without the hen."
 
-"Then ten and a hen."
+"Then eleven and a hen."
 
 The wheel turned. The frame creaked and held. The second chalk mark was a sliver, but it was there, and the rope was in its groove, and for the space of perhaps a minute I let myself think that we were going to do this. The cooper had his brother's name ready in his mouth. I saw him try it over.
 

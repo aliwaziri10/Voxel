@@ -14,7 +14,7 @@ It was not that I could not stop. I want to be exact about this, since it is goi
 
 I stepped down on to the plate.
 
-Anybody who has Lift knows what the plate does. It drinks it. The first time I stood on it I felt all of me settle into the same place. This was not like that. This time it did not take everything at once. It took a sip, and waited for me to come on, and took another. Each step I went toward the middle I was a little heavier and a great deal easier. My bad palm stopped stinging. My back, which had not been right since the lift, lay down quietly. I walked between two of the leaning pillars and they hummed, very low, one on each side of me, and it was the friendliest sound.
+I know what the plate does to Lift. It drinks it. The first time I stood on it I felt all of me settle into the same place. This was not like that. This time it did not take everything at once. It took a sip, and waited for me to come on, and took another. Each step I went toward the middle I was a little heavier and a great deal easier. My bad palm stopped stinging. My back, which had not been right since the lift, lay down quietly. I walked between two of the leaning pillars and they hummed, very low, one on each side of me, and it was the friendliest sound.
 
 For a moment it was the easiest walk of my life.
 

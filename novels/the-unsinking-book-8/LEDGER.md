@@ -4,7 +4,7 @@
 
 ## After ch.2 (Sep 4)
 - Emrys: Altitude 7. Two Drops today. Floating, tied to Fitch's leg by string.
-- Third landing: 12 and a baby off, then 8. Nine left, block jammed below, frame leg sunk.
+- Third landing: 12 and a baby off, then 8. Ten and Hesper left (eleven), block jammed below, frame leg sunk.
 - Fitch: burned palms. Linnea: has cut a short crack to stop the long one.
 - Sorrel: hears weather moving through rock toward the wall behind the third door.
 - Isaura: knows the bare wipe "isn't asking". Box of small socks under her bed on the landing.

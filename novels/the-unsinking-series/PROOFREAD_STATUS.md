@@ -39,6 +39,7 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2027-01-01 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 8 ch.11 to 15, fault read.
 - 2027-01-01 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 8 ch.1 to 5, fault read.
 - 2027-01-01 IST: Book 8 ch.36 to 40 fault read DONE and closed. Book 8 ch.21 to 40 are read and stamped. No claim held. Book 8 ch.1 to 20 were not reread in this pass.
 - 2027-01-01 IST: Book 8 ch.31 to 35 fault read DONE and closed. Stamps in the Book 8 PROOFREAD_LOG_2.md.
@@ -83,3 +84,5 @@ Mechanical scans of all four books (em dashes, digits, month names, bells as hou
 - 2026-12-25 10:35 IST: LATE CLAIM, Book 6 ch.29 to 36 (Zia chat session). Filed after the work, against the claim rule. Ch.29 to 34: read in full, stamped READ in the Book 6 PROOFREAD_LOG.md; not checked against CROSS_BOOK_FACTS.md, so not DONE. Ch.33 fixed (roll line, Ferrow years, bread count). Ch.35 and 36: written by this session, script check only, stamped SCANNED; they still need a fresh read. No claim held after this line. Note: the LEDGER_8 writing claim on ch.31 to 40 (same date, another session) was under 12 hours old when ch.35 and 36 were written; no TAKEOVER line was filed.
 
 - 2026-12-25 IST: WRITING CLAIM, Book 6 ch.37 only (Zia chat session, on Zia's order to continue). Overlaps the LEDGER_8 writing claim on ch.31 to 40; any other session should not draft ch.37.
+
+DONE 2027-01-01 IST: Book 8 ch.1 to 10 fault read.
