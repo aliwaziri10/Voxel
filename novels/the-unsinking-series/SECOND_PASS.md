@@ -29,10 +29,12 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 | 2027-01-01 | L5 SPELLING (listed words only) | all 320 chapters | American forms applied. Not a full copyedit |
 | 2027-01-01 | L2, L4 | Book 8 ch.26 to 30 | 1 fault (ch.26). ch.27 to 30: none found |
 | 2027-01-01 | L2, L4 | Book 8 ch.21 to 25 | none found (ch.26 fix corrected against ch.23) |
+| 2027-01-01 | L2, L4 | Book 8 ch.21 and 22 | 1 fault (ch.21). ch.22: none found |
 
 ## Findings (L2 to L5)
 | Book, chapter | Lens | Fault (quoted) | Fix | State |
 |---|---|---|---|---|
+| B8 ch.21 | L2 | 'one bare foot' but she then stands 'in her stocking feet' | 'one stockinged foot' | CLOSED |
 | B8 ch.26 | L2 | 'the carter on his side and Fitch ... on the other ... while the man with the ears struck' (the carter IS the man with the ears, so he is on both sides) | ch.23 sets two strikers, east and west: Fitch now takes the injured man's side and strikes (my first fix had dropped the west side) | CLOSED |
 | B8 ch.31 | L4 | 'I have not often watched anything so slowly' (says the watching was slow) | 'anything go so slowly' | CLOSED |
 | B6 to B8 | L5 | draught, offence, afterwards, half way, for ever (series is American: draft, offense, afterward, halfway, forever) | changed in every chapter that had them | CLOSED |

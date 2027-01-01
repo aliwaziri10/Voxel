@@ -70,7 +70,7 @@ I knew what I was seeing. I had lain on that stone with the tail of a line in my
 
 My aunt opened her mouth, looked at the hollow, which was a full forearm deep and no wider than a washtub, and shut it. It was all true. I went round it looking for the hole, and while I looked, Sorrel stepped over the chalk.
 
-She knew how it was done. She had watched it from a few feet off with the rain in her eyes. She came in from the front, by the left. She put one bare foot into the hollow beside the Speaker's shoe and held out both her hands. "You want to get up," she said. "Don't you? You want to look for your girl."
+She knew how it was done. She had watched it from a few feet off with the rain in her eyes. She came in from the front, by the left. She put one stockinged foot into the hollow beside the Speaker's shoe and held out both her hands. "You want to get up," she said. "Don't you? You want to look for your girl."
 
 "Very much."
 

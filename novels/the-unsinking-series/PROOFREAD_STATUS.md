@@ -92,3 +92,4 @@ DONE 2027-01-01 IST: Book 8 ch.1 to 10 fault read.
 - 2027-01-01 IST: RP2 Book 8 ch.31 to 35 DONE and stamped (claim line filed with the stamp, not before; no other claim on these chapters). No claim held. Next OPEN for RP2: Book 8 ch.26 to 30.
 - 2027-01-01 IST: RP2 Book 8 ch.26 to 30 DONE and stamped. RP2 CLAIM: Book 8 ch.21 to 25 (chat with Zia). Stale after 12 hours with no stamp.
 - 2027-01-01 IST: RP2 Book 8 ch.23 to 25 DONE and stamped. ch.21 and 22 still claimed by RP2.
+- 2027-01-01 IST: RP2 Book 8 ch.21 and 22 DONE. Book 8 ch.21 to 40 complete for RP2 lens L2. RP2 CLAIM: Book 8 ch.11 to 20 (chat with Zia). Stale after 12 hours with no stamp.

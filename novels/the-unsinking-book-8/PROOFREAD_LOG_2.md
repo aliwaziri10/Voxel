@@ -100,3 +100,5 @@ ch.24 RP2 READ. No change.
 ch.23 RP2 READ. No change. It sets two strikers, so the ch.26 fix was corrected.
 ch.22 RP2 PENDING.
 ch.21 RP2 PENDING.
+ch.22 RP2 READ 2027-01-01. No change.
+ch.21 RP2 READ 2027-01-01. FIXED: bare foot against stocking feet.
