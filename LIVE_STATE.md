@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `902b3162` (2027-01-01 06:43 IST).
+Built from commit `0649e626` (2027-01-01 06:47 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -30,14 +30,18 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-4` | 40 | 40 | 2026-12-31 04:08 IST | 2026-12-18 16:51 IST | frozen, final |
 | `novels/the-unsinking-book-5` | 40 | 40 | 2026-12-31 12:16 IST | 2027-01-01 00:05 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-01 00:42 IST | 2027-01-01 00:48 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-7` | 40 | 40 | 2027-01-01 05:39 IST | 2027-01-01 05:39 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
+| `novels/the-unsinking-book-7` | 40 | 40 | 2027-01-01 05:39 IST | 2027-01-01 06:43 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2027-01-01 06:43 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 05:39 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 06:47 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `0649e626` 2027-01-01 06:47 IST: Unsinking B8: claim ch21-25 fault read, release old full-fix claim
+- `15147763` 2027-01-01 06:43 IST: Unsinking: rebuild fact indexes
+- `cabcf4f1` 2027-01-01 06:43 IST: Book 8: remove river-stone belt, ch.35, 38 (Ali)
+- `325ec197` 2027-01-01 06:43 IST: Book 8: expand ch.28-30 past 2,000 words (Ali)
 - `902b3162` 2027-01-01 06:43 IST: Book 8: remove river-stone belt, ch.5, 6, 12, 15 (Ali)
 - `c3ac91b9` 2027-01-01 05:39 IST: Apply pending fixes
 - `102e9ceb` 2027-01-01 05:39 IST: Unsinking B7 ch26-40: fault read, fixes, stamps
@@ -49,7 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `d5cf7bf4` 2027-01-01 01:09 IST: Unsinking B7 ch16-20: fault read, fixes, stamps
 - `6a302360` 2027-01-01 01:08 IST: Apply pending fixes
 - `2d95d25a` 2027-01-01 01:08 IST: Unsinking B7: claim ch16-20 fault read
-- `3f790e55` 2027-01-01 01:06 IST: Apply pending fixes
-- `852eb4f2` 2027-01-01 01:06 IST: Unsinking B7 ch11-15: fault read, fixes, stamps
-- `dd010128` 2027-01-01 01:04 IST: Apply pending fixes
-- `f4e259f6` 2027-01-01 01:04 IST: Unsinking B7: claim ch11-15 fault read
