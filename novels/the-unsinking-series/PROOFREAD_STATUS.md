@@ -38,6 +38,8 @@ Board rebuilt 2026-12-22 IST (old closed claim lines moved to git history so thi
 Mechanical scans of all four books (em dashes, digits, month names, bells as hours, contraction pass): DONE 2026-12-14 and 2026-12-15 (PROOFREAD_ALL_REPORT.md, FINAL_READ.md).
 
 ## Claim and takeover lines (newest first)
+- 2027-01-01 IST: Book 8 ch.21 to 25 fault read DONE and closed. Stamps in the Book 8 PROOFREAD_LOG_2.md.
+- 2027-01-01 IST: CLAIM (Claude, chat with Zia). Book 8 ch.26 to 30, fault read.
 - 2027-01-01 06:50 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 8 ch.21 to 25, fault read. Zia confirmed the earlier Book 8 chat is finished.
 - 2027-01-01 IST: Book 7 ch.21 to 25 fault read DONE and closed (chat with Zia). Stamps in the Book 7 PROOFREAD_LOG.md.
 - 2027-01-01 IST: Book 7 ch.26 to 40 fault read DONE and closed (chat with Zia, takeover on his order). Book 7 fault read complete. No claim held.

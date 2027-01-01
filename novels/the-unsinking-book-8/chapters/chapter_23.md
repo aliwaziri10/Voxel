@@ -12,7 +12,7 @@ The elder of the two was broad and slow, with a gray neckcloth. The younger had 
 
 "Put those on," said Cindra. "It's not a burying."
 
-There was stone enough lying about. The founders' shelf had left its crumbs all over the Floor, and Tobin's heap from the spring still sat on the lid where he had dropped it. The difficulty was the shape. A wedge must be thin at one end and go on getting thicker. Fitch would once have pinched one out in the time that it takes to say so. He picked up a lump, turned it over in his left hand, looked at it, and set it down.
+There was stone enough lying about. The founders' shelf had left its crumbs all over the Floor, and Tobin's heap from the spring still sat on the lid where he had dropped it. The difficulty was the shape. A wedge must be thin at one end and go on getting thicker. Linnea could once have split one off in the time that it takes to say so. Fitch picked up a lump, turned it over in his left hand, looked at it, and set it down.
 
 "Flat bit that way," said Fitch. "Hit it there."
 

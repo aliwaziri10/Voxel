@@ -31,3 +31,11 @@
 - ch.1, 2, 3, 29, 28: no text changes.
 - OPEN: ch.28 (about 1,480 words), ch.29 (about 1,450) and ch.30 (about 1,400) are under the 2,000 floor. They need real sub-beats added, not padding.
 - Book 8: all 40 chapters are on main.
+
+## 2027-01-01 IST, ch.21 to 25 fault read (Claude, chat with Zia; claim closed)
+Read in full from the live files, against beats ch.21 to 25, the series and Book 7 canon locks and Book 7 ch.38 passages.
+- ch.21 READ, no change.
+- ch.22 READ FIXED: "the fourth day" clashed with ch.20 (same day, the third); the quoted page now matches B7 ch.38 punctuation.
+- ch.23 READ FIXED: Fitch could not have pinched stone wedges (Clay works soft ground and metal); the splitting is now Linnea's (Shale).
+- ch.24 READ FIXED: "Heft woman" and "two Lifts" (no such Gift; only Emrys has Lift) are now Loam.
+- ch.25 READ FIXED: "Band Rock" (unexplained) is now "Surveyor. No Terrace."; removed a line saying a hall sitter does not ache (canon says that of the Floor seat).

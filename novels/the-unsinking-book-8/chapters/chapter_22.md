@@ -94,7 +94,7 @@ Then the stage names began again far over our heads, but it was not the stage. T
 
 "*Names called! Henrik Ferrow!*" There was a long wait, and chips. "*Maud says he did not answer! She says he asked who it was they wanted!*"
 
-None of us spoke. This was the fourth day. He had not promised us a fourth.
+None of us spoke. This was the third of his days, and it would be half gone by now. He had not promised us a fourth.
 
 "*She says he's still sat!*"
 
@@ -138,7 +138,7 @@ She looked up into my face until I began to think that she had gone to sleep wit
 
 Cindra held the book. Linnea found her place and did not use it. She had it without looking.
 
-"*There is a day in the autumn,*" said Linnea, "*when the sealed papers are laid before the Speaker, and she puts her name at the foot to show that she has read them. I put mine.*"
+"*There is a day in the autumn,*" said Linnea, "*when the sealed papers are laid before the Speaker and she puts her name at the foot to show that she has read them. I put mine.*"
 
 The Speaker had begun to smile politely. The smile stayed where it was.
 
@@ -148,7 +148,7 @@ The Speaker had begun to smile politely. The smile stayed where it was.
 
 Linnea's mouth remained open. I nodded to her, and then I shook my head, and could not tell which I meant. She looked at the old woman, and what she saw there decided her, for it was not the face of a person who was hearing about another town.
 
-"*The next week,*" she said, lower, "*I signed a season's crying, and other people's children walked past this to get to whatever they were going to get to, and I knew what was under their feet, and they did not.*"
+"*The next week,*" she said, lower, "*I signed a season's crying, and other people's children walked past this to get to whatever they were going to get to, and I knew what was under their feet and they did not.*"
 
 "Dinner," said the Speaker.
 

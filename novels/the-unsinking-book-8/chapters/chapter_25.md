@@ -52,7 +52,7 @@ He considered this. "It is not mine to break. It was given me to keep or to thro
 
 It was long after this that he said a name that she knew.
 
-"Isaura Thale," said Ferrow. "Band Rock. No offence of any kind. Cut in stone by my own hand, in order to learn who would come."
+"Isaura Thale," said Ferrow. "Surveyor. No Terrace. No offence of any kind. Cut in stone by my own hand, in order to learn who would come."
 
 He did not go straight on. She saw his mouth open for the next, and stay open, and shut again. He sat looking at one place on the floor for so long that the lamp wanted attention, and when he spoke it was lower.
 
@@ -106,7 +106,7 @@ The lamp stood up again. Ferrow looked at the gap for the first time since she h
 
 "Don't."
 
-"No." His elbows gave a little. "No. That is the one, is it not? How long, and how much longer, and whether I can last it out. It is while one is working the sum that one gets to one's feet. One gets up because one has found that the figure is too large." He let himself down by degrees. It took him a long while and it hurt him, though a sitter is said not to ache, and his mouth was drawn all to one side. "When you do, the first thing is, you don't work out how long."
+"No." His elbows gave a little. "No. That is the one, is it not? How long, and how much longer, and whether I can last it out. It is while one is working the sum that one gets to one's feet. One gets up because one has found that the figure is too large." He let himself down by degrees. It took him a long while and it hurt him, and his mouth was drawn all to one side. "When you do, the first thing is, you don't work out how long."
 
 He was silent. Maud asked whether that was right. He said that he had no means of knowing, since the only person who could have marked it was not in a position to do so, but that he had got down again, and he thought that she might have allowed it.
 

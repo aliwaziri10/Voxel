@@ -56,7 +56,7 @@ Nobody on the lid spoke. Tobin was above the line. He was far above it, where a 
 
 It was a long one. The stone came up under my ribs and held, and the warm air ran past my cheek and on upward, and I could not help following it with my mind. How fast did air go up a shaft? Where would it be by now?
 
-We were told. It came down to us landing by landing, as the stage names had, one voice taking it from the next, so that it reached us well after it had happened and in the order of the steps. *Seventh! Lamps gone dull on the Seventh! Sixth! A Heft woman dropped her end of a beam!* There was a wait, and then the same voice again to say that she had picked it up again and was quite all right, and had no notion what had come over her. A little after that she had dropped it once more.
+We were told. It came down to us landing by landing, as the stage names had, one voice taking it from the next, so that it reached us well after it had happened and in the order of the steps. *Seventh! Lamps gone dull on the Seventh! Sixth! A Loam woman dropped her end of a beam!* There was a wait, and then the same voice again to say that she had picked it up again and was quite all right, and had no notion what had come over her. A little after that she had dropped it once more.
 
 "It comes and goes," said Linnea.
 
@@ -64,7 +64,7 @@ We were told. It came down to us landing by landing, as the stage names had, one
 
 *Fifth! Hoist on the Fifth! Hoist stopped!*
 
-That one I understood before the rest of it arrived. The Fifth hoist was worked by two Lifts who stood at the head and took the weight off the floor of the cage, so that six haulers could manage what would otherwise want forty. The Gaffer had said that the Sergeant was sending more backs. How was he sending them?
+That one I understood before the rest of it arrived. The Fifth hoist was worked by two Loam men who stood at the head and took the rope on their shoulders, so that six haulers could manage what would otherwise want forty. The Gaffer had said that the Sergeant was sending more backs. How was he sending them?
 
 "*There's ten in it!*" That was not passed down. That was the Gaffer himself, screaming past his own landing. "*She's running! Get on the rope! Anybody, get on it!*"
 
