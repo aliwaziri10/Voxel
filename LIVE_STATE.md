@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `c036860e` (2027-01-01 06:56 IST).
+Built from commit `6d4f5163` (2027-01-01 06:58 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -32,12 +32,13 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-01 00:42 IST | 2027-01-01 00:48 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2027-01-01 05:39 IST | 2027-01-01 06:43 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-8` | 40 | 40 | 2027-01-01 06:56 IST | never | NO HANDOFF OR STATUS FILE in this folder |
-| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 06:56 IST | no chapters here |
+| `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-01 06:58 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `6d4f5163` 2027-01-01 06:58 IST: Unsinking B8: claim ch1-5 fault read
 - `c036860e` 2027-01-01 06:56 IST: Unsinking B8 ch36-40: fault read, fixes, stamps; close ch21-40
 - `7b17a183` 2027-01-01 06:55 IST: Unsinking B8 ch31-35: fault read, fixes, stamps; claim ch36-40
 - `e7179343` 2027-01-01 06:54 IST: Unsinking B8 ch26-30: fault read, fixes, stamps; claim ch31-35
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c6cedd47` 2027-01-01 01:14 IST: Apply pending fixes
 - `87a81381` 2027-01-01 01:14 IST: Unsinking B7 ch21-25: fault read, fixes, stamps; claim ch26-30
 - `df09f644` 2027-01-01 01:13 IST: Apply pending fixes
-- `a96c006c` 2027-01-01 01:13 IST: Unsinking B7: claim ch21-25 fault read
