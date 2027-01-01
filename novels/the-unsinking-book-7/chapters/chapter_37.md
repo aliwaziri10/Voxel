@@ -144,7 +144,7 @@ Tobin had been kneeling at the rim with a stone in his arms. He had not put it d
 
 Tobin set down his stone. He wiped his face, got on to his stomach, and crawled along until his eye was level with the lid's edge. I have heard Dross read a clerk's notice, a wedding blessing and the label off a jar, all in the same voice and at the same pitch, and Tobin, who wanted very much to get it right, took that voice for his model. He filled his chest.
 
-"HEAR THIS," roared Tobin into the crack. "THERE IS A BIT GONE. THEN IT SAYS, SHUT. SHUT WHILE ONE SITS. THEN A SORT OF FLOWER."
+"HEAR THIS," roared Tobin into the crack. "THERE IS A BIT GONE. THEN IT SAYS, SHUT. SHUT WHILE ONE SITS. THEN A LITTLE FLOWER."
 
 "That's a stop," said Linnea, who had the book out and was writing against Hesper's back.
 

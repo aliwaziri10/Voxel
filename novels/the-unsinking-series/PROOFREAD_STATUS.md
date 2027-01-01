@@ -39,7 +39,7 @@ Mechanical scans of all four books (em dashes, digits, month names, bells as hou
 
 ## Claim and takeover lines (newest first)
 - 2027-01-01 IST: Book 7 ch.21 to 25 fault read DONE and closed (chat with Zia). Stamps in the Book 7 PROOFREAD_LOG.md.
-- 2027-01-01 IST: CLAIM (Claude, chat with Zia, on Zia's order). Book 7 ch.26 to 30, fault read.
+- 2027-01-01 IST: Book 7 ch.26 to 40 fault read DONE and closed (chat with Zia, takeover on his order). Book 7 fault read complete. No claim held.
 - 2027-01-01 IST: Book 7 ch.16 to 20 fault read DONE and closed (chat with Zia). Stamps in the Book 7 PROOFREAD_LOG.md. No claim held. Next is ch.21.
 - 2027-01-01 IST: Book 7 ch.11 to 15 fault read DONE and closed (chat with Zia). Stamps in the Book 7 PROOFREAD_LOG.md. No claim held. Next is ch.16.
 - 2027-01-01 IST: Book 7 ch.6 to 10 fault read DONE and closed (chat with Zia). Stamps in the Book 7 PROOFREAD_LOG.md. No claim held. Next is ch.11.

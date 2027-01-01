@@ -6,7 +6,7 @@ The Speaker stayed where she was. She told us twice that we were wasting lamp oi
 
 "Morning," said Linnea, to all of us, and wrote it.
 
-We loaded the stage. Fitch went on first because he was to be the middle, and everything heavy was arranged about him. Lucan would not let anyone else near the pin. He counted us on and then he counted us again, and the second time he came out one short.
+We loaded the stage. Fitch went on first because he was to be the middle, and everything heavy was arranged about him. Lucan would not let anyone else near the pin. He counted us on and then he counted us again, and both times he came out one short.
 
 The man with the bound hand had not moved from the lid. He lay on his side at the edge of it, a few feet from the Speaker's shoe, with his ear down.
 
@@ -44,9 +44,9 @@ The floor of the world dropped away.
 
 Far down in the pit the weight that I had put there began to fall again, and the wheel screamed, and the stage came out of its niche like a cork and went up. My stomach stayed below. The wall poured past. I saw the round lid with the blanket on it, and a small upright shape, and the shoe. She did not look up. Perhaps she had forgotten already that there was a thing to look at. Then the rain closed across it and I could not find the place.
 
-We passed the top of the stair, and after it the line.
+We passed the top of the stair.
 
-I knew the line by my ears, which rang, and by my mother, who did not change at all. Sorrel lifted her face. She had weather again. "That's a wind above," she said, "and a long way of it, and it's not for us." Fitch had his eyes shut and was swearing, in words that he had picked up from a mule, at each jerk of the rope. I was tied to him. Every jerk that he took came down the line to my middle and every one that I took went back up it to his bone.
+Sorrel lifted her face into the rain. "That's a wind above," she said, "and a long way of it, and it's not for us." Fitch had his eyes shut and was swearing, in words that he had picked up from a mule, at each jerk of the rope. I was tied to him. Every jerk that he took came down the line to my middle and every one that I took went back up it to his bone.
 
 It had been owed since the morning before. It chose to come about halfway.
 

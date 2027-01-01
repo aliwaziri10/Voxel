@@ -12,7 +12,7 @@ She looked at my face, what she could see of it, and did not argue. She counted 
 
 "And you," said Linnea, "who are under it." She underlined the total. "That's all."
 
-The pit lay round to the north, where the wall bent in. From my height I could see it now: a square black mouth with a frame of old timber and iron over it as tall as a chapel door, and chains hanging from a great wheel into the dark, with nothing on their ends but two empty hooks and a cradle of bars. The founders had meant the cradle to hold a weight. They had used the weight once, for their own going up, and it lay wherever it had fallen. What they had not left was another.
+The pit lay round to the north, where the wall bent in. From my height I could see it now: a square black mouth with a frame of old timber and iron over it as tall as a barn door, and chains hanging from a great wheel into the dark, with nothing on their ends but two empty hooks and a cradle of bars. The founders had meant the cradle to hold a weight. They had used the weight once, for their own going up, and it lay wherever it had fallen. What they had not left was another.
 
 Who was to say that this would fit? It was far too big. But it was cracked in two places now, and the grooves held only the back half of the back half, and I thought that if it came free of them it would go down that mouth broken or not. Broken would do. Weight was weight.
 

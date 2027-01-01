@@ -112,7 +112,7 @@ He might as well have told me not to breathe. I walked beside him with my heel s
 
 His mouth moved. I thought that he would tell me to ask what he heard, and I suppose that he thought so too, for he got as far as the first word. "Blister," he said instead. "Left heel. Took her boot off." Seven paces. "Sang while she drew. Not good."
 
-She does not sing well. She goes flat at the top and does not care who knows it. I had forgotten that entirely, and here it was, given back to me by a man who could not keep count of forty.
+She does not sing well. She goes flat at the top and does not care who knows it. I had forgotten that entirely, and here it was, given back to me by a man who could not stop counting.
 
 The Speaker had been borne up close behind us. She had listened with her one glass flashing. "For how long," she said, "has it come as it came just now? A single stroke?"
 

@@ -184,6 +184,8 @@ He stood with the rain running off his nose. I saw him look for an answer, and h
 
 "And no wish," said Hesper.
 
+"Fitch has one arm. Maud is hardly older than we are. And somebody has to write it."
+
 "Which is everyone." Linnea ran the pencil down the column from the top. Fitch's mum, struck out. Sorrel, no. Lucan, no. Emrys, not him. Goose. Ferrow, refused. She came to the foot of it and held the point there, over the clean paper. There was one person under the blanket whom she had not read out, and she did not read her out. She shut the book on the pencil.
 
 Nobody said anything. The wind came under our roof and flapped it, and the chip of stone held Lucan's paper down. The Speaker's eyes were open behind their wet glasses. She was looking at the hollow, at how narrow it was, and then at her own hip.

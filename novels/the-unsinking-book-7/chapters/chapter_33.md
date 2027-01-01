@@ -2,7 +2,7 @@
 
 The crack ran across the shelf while she was tying back her hair.
 
-The dust had got into it. She had borne that for some while, blinking, and at last she put my coat off her head, gathered the whole gray mass of it in her fist, twisted it, and took a bit of line out of her pocket to make it fast. She did it without any thought at all. Her elbows stuck out. She held the end of the line in her teeth. I had seen her do it at the kitchen table a hundred times before she bent over a sheet, and I was watching the elbows with my mouth open when the noise came, a long dry rip from one side of the sky to the other, or so it sounded, and she paused with the line between her lips and looked up.
+The dust had got into it. She had borne that for some while, blinking, and at last she put my coat off her head, gathered the whole gray mass of her hair in her fist, twisted it, and took a bit of line out of her pocket to make it fast. She did it without any thought at all. Her elbows stuck out. She held the end of the line in her teeth. I had seen her do it at the kitchen table a hundred times before she bent over a sheet, and I was watching the elbows with my mouth open when the noise came, a long dry rip from one side of the sky to the other, or so it sounded, and she paused with the line between her lips and looked up.
 
 A black seam had opened in the lip of the founders' drawer. It went back into the wall. The outer corner sagged, hung, and let go of a mass of stuff as big as a cart.
 
@@ -46,7 +46,7 @@ She let the knot go. Her fingers went on to the next one, and recoiled from it.
 
 "Now who did this?" She held it up. "Look at that. That's a disgrace. That's a granny with a tail you could hang washing on." She tugged it. "Anselm Brannoch. He always pulls the left one first and leaves it long, and tells you it's so that he can find it in the dark. I've told him. You can find it in the dark because it's wrong." She shook her head fondly. "Irritating man. Never right about a knot in his life. Where is he? Is he with you?"
 
-Fitch made a noise. It was not a large one. He turned it at once into a cough, and stood looking straight up, while the water ran out of the corners of his eyes and into his ears.
+Fitch made a noise. It was not a large one. He turned it at once into a cough, and stood looking straight up, so that nothing should run down his face.
 
 Linnea had taken her hand from her mouth. I saw her lips shape the first word of the thing, for she does not care to let a mistake stand, and this was the largest mistake that any of us had heard in a long while. He had sung to a hundred. He had died with all of us about him. She turned her eyes to me. I shook my head, a very little. She stood with the word still waiting on her mouth, and then she shut the book, which she had been holding open, and held it against her chest with the pencil inside.
 
@@ -90,7 +90,7 @@ There was writing by my knee. It was on the side of the lid, under the lip, wher
 
 She said it to the stone. She was busy. She had already gone back to her line.
 
-Under a jar, up in the hall, there had been a mark in white, low down and crooked, tucked against the rim, in a place that no tall woman would have chosen. I had disliked it. I had carried it about for days thinking that it was some other person's, somebody pretending to be her, and when I found the right sort higher up on the wall I was so grateful that I nearly wept. It had turned out to be Tobin's, and I had wiped it off with my sleeve.
+Under a jar, up in the hall, there had been a mark in white, low down and crooked, tucked against the rim, in a place that no tall woman would have chosen. I had disliked it. I had carried it about for days thinking that it was some other person's, somebody pretending to be her, and when I found the right sort higher up on the wall I was so grateful that I nearly wept. The high one had turned out to be Tobin's, and I had wiped it off with my sleeve.
 
 She had knelt for it. She had got down on her knees with a lid in her way, on a road to a place that she did not expect to come back from, and chalked it at the height of a boy of seven. For me to see. Not the young man who floats. She did not know him. For the sticky one who said *lots*, who was at home, and could not possibly come, and whom she had left.
 

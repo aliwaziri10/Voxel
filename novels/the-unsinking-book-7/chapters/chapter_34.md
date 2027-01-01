@@ -92,7 +92,7 @@ I had been looking at them. The corner swung and the last wedge squealed, and I 
 
 "They heard you say *me*. They don't know what it's me for."
 
-I had arranged them so nicely an hour before, each one managing. It is very difficult to arrange people who are standing underneath you with their mouths open.
+I had arranged them so nicely not a quarter of an hour before, each one managing. It is very difficult to arrange people who are standing underneath you with their mouths open.
 
 "Fitch," I called. "Listen. All of you. There's a second seat. It isn't the one upstairs. My mother's in it, and she can't get up unless another person goes in as she comes out, and there's no turns, and no rota, and whoever goes in stays until he doesn't know his own name." My voice cracked and I waited for it to come back. "The Speaker's had it written down all along. I've known since the Rim. I was going to do it. I sent you off round the wall just now so that you couldn't stop me, and I very nearly had my leg over."
 
@@ -156,7 +156,7 @@ The Speaker did not move. She looked at the crack, and then past it, down at the
 
 She looked a long while. It was perhaps two breaths. "Henrik," she said, "I cannot walk down that."
 
-"No," said Ferrow. "I find that you cannot." He had never, I think, in all his years at her Office, touched her further than the elbow. He put one arm under her knees and the other behind her back and lifted her off the tread, stick and all, and started down sideways with his shoulder to the wall. Tobin came behind with her spectacles, which had fallen off, held carefully by one hinge.
+"No," said Ferrow. "I find that you cannot." He had shared her weight with Tobin often enough, but he had never, I think, in all his years at her Office, taken her up alone. He put one arm under her knees and the other behind her back and lifted her off the tread, stick and all, and started down sideways with his shoulder to the wall. Tobin came behind with her spectacles, which had fallen off, held carefully by one hinge.
 
 I counted them down. I did not have to. Linnea was doing it.
 

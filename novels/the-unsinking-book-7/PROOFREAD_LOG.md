@@ -173,3 +173,21 @@ ch.23 READ FIXED (2027-01-01 IST). 'Shoe' to 'boot'.
 ch.24 READ (2027-01-01 IST). No change.
 ch.25 READ FIXED (2027-01-01 IST). Emrys said he may not lay a Gift on a living body; series canon lets Lift take a person's weight.
 
+## Fault read, ch.26 to 40 (2027-01-01 IST, chat with Zia, on Zia's order)
+
+ch.26 READ FIXED (2027-01-01 IST). Fixed: the Counting Man 'could not keep count of forty'.
+ch.27 READ (2027-01-01 IST). No change.
+ch.28 READ FIXED (2027-01-01 IST). Fixed: banned phrase.
+ch.29 READ (2027-01-01 IST). No change.
+ch.30 READ FIXED (2027-01-01 IST). Fixed: 'sixty yards of rock and nine terraces' (the Well has eight, and is far deeper).
+ch.31 READ FIXED (2027-01-01 IST). Fixed: unclear 'She' for the Speaker.
+ch.32 READ FIXED (2027-01-01 IST). Fixed: banned phrase.
+ch.33 READ FIXED (2027-01-01 IST). Fixed: unclear 'it' (hair; the Tobin mark); the water-into-ears image used three times.
+ch.34 READ FIXED (2027-01-01 IST). Fixed: Ferrow had 'never touched her further than the elbow' after carrying her for days; 'an hour before' was minutes.
+ch.35 READ FIXED (2027-01-01 IST). Fixed: 'chapel door' in a world with no chapels.
+ch.36 READ FIXED (2027-01-01 IST). Fixed: Linnea called the turns list 'everyone' with Fitch, Maud and herself missing.
+ch.37 READ FIXED (2027-01-01 IST). Fixed: banned phrase.
+ch.38 READ FIXED (2027-01-01 IST). Fixed: unclear 'She' for the Speaker.
+ch.39 READ FIXED (2027-01-01 IST). Fixed: second count could not differ from the first; the hoist 'passed the line', which runs across the floor.
+ch.40 READ (2027-01-01 IST). No change.
+

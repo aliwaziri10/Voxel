@@ -34,7 +34,7 @@ We stopped. It was the hardest thing that I have done with my legs. We stood in 
 
 "Now."
 
-He was never wrong. He had knelt under that roof for eleven years with his ear to the wall, waiting for one kind of noise, and he could not help having heard all the other kinds. He knew which of them was loose. He knew which would hang. He did not know our names, and he could not have told you what he had eaten last, but he could tell you that the ninth slab was cracked from corner to corner and would go in two bites.
+He was never wrong. He had knelt under that roof for eleven years with his ear to the wall, waiting for one noise in particular, and he could not help having heard all the others. He knew which of them was loose. He knew which would hang. He did not know our names, and he could not have told you what he had eaten last, but he could tell you that the ninth slab was cracked from corner to corner and would go in two bites.
 
 I had my thumbs in my belt. About the twelfth slab they came out. My arms flew about and struck me and struck Sorrel, and I did not know it until she seized the right one and ran with it under her own, hauling me sideways.
 

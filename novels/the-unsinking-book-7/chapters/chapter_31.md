@@ -122,7 +122,7 @@ Ferrow looked at the stair for some while. "I find," said Ferrow, "that I had no
 
 "No," said Hesper. "You never do."
 
-I let myself down the wall. I did not look at any of them as I went by. She had eaten Fitch's bread. She had eaten it slowly with her eyes shut, and taken Maud's half from her fingers, and I had held her secret about the cuff, and somewhere between the drum and the lid I had begun, without ever giving myself leave, to like her. It was a very nasty thing to discover on the way down.
+I let myself down the wall. I did not look at any of them as I went by. The Speaker had eaten Fitch's bread. She had eaten it slowly with her eyes shut, and taken Maud's half from her fingers, and I had held her secret about the cuff, and somewhere between the drum and the lid I had begun, without ever giving myself leave, to like her. It was a very nasty thing to discover on the way down.
 
 At the bottom Sorrel caught my sleeve. "Did you try and stop her?"
 

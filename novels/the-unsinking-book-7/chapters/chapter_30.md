@@ -68,7 +68,7 @@ The cord was wound round my arm, under my sleeve. It was hers. I had only to get
 
 She lifted her right hand. She did it without looking and without interrupting anything, as a person brushes away a fly. She set the heel of it against the lid beside her and struck once.
 
-I felt it in both knees. Close to, it was not loud. It was a dull, soft, ordinary bump, such as anybody might make who had got up in the dark and walked into the dresser. All winter it had come up to me through sixty yards of rock and nine terraces, and a man had knelt for eleven years to pass it on, and it was that.
+I felt it in both knees. Close to, it was not loud. It was a dull, soft, ordinary bump, such as anybody might make who had got up in the dark and walked into the dresser. All winter it had come up to me through all the rock between this place and Cindra's roof, and a man had knelt for eleven years to pass it on, and it was that.
 
 She waited with her head a little on one side. She was not listening for an answer. She seemed to be listening for the rest of it. Her hand stayed raised, with the fingers curled, and her lips moved, and a small crease came between her eyes.
 

@@ -24,7 +24,7 @@ There was a short silence under the coat. Then two chalky hands came up, felt ab
 
 "I don't feel it."
 
-That was not true. I felt it everywhere that I could feel. But I liked saying it to her. It was the kind of thing that a son says.
+That was not true. I felt it everywhere that I could feel. But I liked saying it to her. It was a thing that a son says.
 
 Had she had anything to drink? I knew the answer. The sitter does not eat or sleep or ache, and nothing in the record said that she wanted water, and nothing about her looked as though she wanted anything. But her lips were cracked. They were dry and gray and split in two places, and I could not look at them and do nothing.
 
