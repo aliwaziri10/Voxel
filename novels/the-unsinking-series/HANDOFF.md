@@ -1,5 +1,7 @@
 # The Unsinking: session handoff (updated 2027-01-01)
 
+**SECOND PASS RUNNING (2027-01-01): read SECOND_PASS.md in this folder for the method, ledger and next step.**
+
 ## START HERE (2027-01-01 IST, latest). This wins over every older note below.
 
 **Book 8 ch.21 to 40:** read, fixed and stamped (Book 8 PROOFREAD_LOG_2.md). No claim held. The older Book 8 items below (old claim, belt, short ch.28 to 30) are closed. **Not done:** a matching fault read of Book 8 ch.1 to 20. For Zia to glance at: the rewritten crust passage in ch.33.
