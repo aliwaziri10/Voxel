@@ -86,3 +86,10 @@ ch.34 RP2 READ. No change.
 ch.33 RP2 READ. FIXED: spelling (draught).
 ch.32 RP2 READ. No change beyond series spelling.
 ch.31 RP2 READ. FIXED: 'watched anything so slowly'; series spelling.
+
+## 2027-01-01 IST, second pass RP2, lenses L2, L4 (ch.30 back to ch.26)
+ch.30 RP2 READ. No change.
+ch.29 RP2 READ. No change.
+ch.28 RP2 READ. No change.
+ch.27 RP2 READ. No change.
+ch.26 RP2 READ. FIXED: the hammering carter was placed on both sides of the round.

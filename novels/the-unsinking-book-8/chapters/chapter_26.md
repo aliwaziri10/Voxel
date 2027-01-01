@@ -126,7 +126,7 @@ The finger dropped.
 
 "Now!" I roared, into my aunt's ear.
 
-The hammers came down together. I heard them as one blow with a ragged end to it. East and west, the carter on his side and Fitch with his one hand on the other, holding a wedge with his knee against it while the man with the ears struck; Hesper shoving a stair rail home with the heel of her shoe; Linnea kicking. All round the rim there was that flat hard sound of stone being told where it was to stop. Then the weight came.
+The hammers came down together. I heard them as one blow with a ragged end to it. All along the east the man with the ears struck, and Fitch with his one hand held each wedge for him with his knee against it; Hesper shoving a stair rail home with the heel of her shoe; Linnea kicking. All round the rim there was that flat hard sound of stone being told where it was to stop. Then the weight came.
 
 It came down on the fat ends and they took it. I heard them groan. One of Tobin's cracked from end to end and held in spite of it. The round settled by the thickness of a fingernail and no more, and stopped, a good hand's breadth clear of the Floor, and lay level.
 

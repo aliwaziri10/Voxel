@@ -27,10 +27,12 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 | 2027-01-01 | L2 PHYSICAL | Book 8 ch.36 to 40, read last to first | 4 faults fixed (ch.36, ch.38 two, ch.39). ch.37 and 40: none found |
 | 2027-01-01 | L2, L4, L5 | Book 8 ch.31 to 35 | 1 sentence fault (ch.31); spellings fixed. No other faults found |
 | 2027-01-01 | L5 SPELLING (listed words only) | all 320 chapters | American forms applied. Not a full copyedit |
+| 2027-01-01 | L2, L4 | Book 8 ch.26 to 30 | 1 fault (ch.26). ch.27 to 30: none found |
 
 ## Findings (L2 to L5)
 | Book, chapter | Lens | Fault (quoted) | Fix | State |
 |---|---|---|---|---|
+| B8 ch.26 | L2 | 'the carter on his side and Fitch ... on the other ... while the man with the ears struck' (the carter IS the man with the ears, so he is on both sides) | one striker, on the east, with Fitch holding | CLOSED |
 | B8 ch.31 | L4 | 'I have not often watched anything so slowly' (says the watching was slow) | 'anything go so slowly' | CLOSED |
 | B6 to B8 | L5 | draught, offence, afterwards, half way, for ever (series is American: draft, offense, afterward, halfway, forever) | changed in every chapter that had them | CLOSED |
 | B8 ch.36 | L2 | 'said Fitch' twice running, reads as a second speaker | 'he went on' | CLOSED |
@@ -40,4 +42,4 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 | B8 ch.39 | L2 | checked: Clay Band worn 'since the autumn that he was sixteen' (Clay passed in Book 2) | none | KEPT |
 
 ## Next
-L2, L4, L5 on Book 8 ch.26 to 30, then 21 to 25, and so on backwards. Claim first.
+L2, L4, L5 on Book 8 ch.21 to 25, then 16 to 20, and so on backwards. Claim first.
