@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `26c72de8` (2027-01-01 07:00 IST).
+Built from commit `98fd21d9` (2027-01-01 07:12 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -38,6 +38,7 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 
 ## Last 15 pushes
 
+- `98fd21d9` 2027-01-01 07:12 IST: Unsinking: apply re-check fixes (B1 ch.2,3,5,8,13,19; B4 ch.36; B8 ch.19)
 - `26c72de8` 2027-01-01 07:00 IST: Unsinking B8: ch1-10 fault read, headcount and small fixes; claim ch11-15
 - `6d4f5163` 2027-01-01 06:58 IST: Unsinking B8: claim ch1-5 fault read
 - `c036860e` 2027-01-01 06:56 IST: Unsinking B8 ch36-40: fault read, fixes, stamps; close ch21-40
@@ -52,4 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c3ac91b9` 2027-01-01 05:39 IST: Apply pending fixes
 - `102e9ceb` 2027-01-01 05:39 IST: Unsinking B7 ch26-40: fault read, fixes, stamps
 - `c6cedd47` 2027-01-01 01:14 IST: Apply pending fixes
-- `87a81381` 2027-01-01 01:14 IST: Unsinking B7 ch21-25: fault read, fixes, stamps; claim ch26-30
