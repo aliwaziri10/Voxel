@@ -48,3 +48,11 @@ Read in full from the live files, against beats ch.26 to 30 and Book 7 ch.38.
 - ch.29 READ, no change.
 - ch.30 READ FIXED: "two Lifts" removed (only Emrys has Lift); matches the ch.24 fix.
 - Length: ch.28 to 30 are now over 2,000 words, which closes the short-chapter item.
+
+## 2027-01-01 IST, ch.31 to 35 fault read (Claude, chat with Zia; claim closed)
+Read in full from the live files, against beats ch.31 to 35, the peak ladder and the canon locks.
+- ch.31 READ, no change.
+- ch.32 READ FIXED: the baker's widow had "sat two turns already" before ch.33's first turn.
+- ch.33 READ FIXED (rewrite of two passages): Linnea cleaved the crust with Shale below the line, against ch.18, ch.35 and the beat map. She now finds the place by eye and sees that she never reached for the Gift; her last use is the ch.17 slab. The beat (her Gift goes, she notices after) is kept. Zia may want to look at this one.
+- ch.34 READ FIXED: a cut-stone rule with no earlier page behind it (searched B4 to B8) replaced with reasoning from ch.33.
+- ch.35 READ, no change.

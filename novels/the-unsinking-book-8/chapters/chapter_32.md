@@ -18,7 +18,7 @@ I have the rest from the three leaves, and from a fourth which Lucan would not w
 
 The Fifth hoist has its head at the far end of the passage from the hall, not thirty paces from the broken door. It is a great toothed wheel with a chain over it, a pawl that drops into the teeth, and a long iron lever to lift the pawl when the load is to go down. There is no more to it than that. A child could work it, if the child were heavy.
 
-It was coming down full. There were seven on the platform, as near as anyone has been able to reckon, and among them was the baker's widow, who had sat two turns already and meant to sit a third, and an old man from the outer houses who had been carried into it in his chair. They were the first of the relief. Behind them on the stair there were hundreds, but the stair is long, and Maud was in the chair now.
+It was coming down full. There were seven on the platform, as near as anyone has been able to reckon, and among them was the baker's widow, who had had her name chalked up for three turns and meant to get them all, and an old man from the outer houses who had been carried into it in his chair. They were the first of the relief. Behind them on the stair there were hundreds, but the stair is long, and Maud was in the chair now.
 
 Delver Valcourt walked up the passage with the cuff in his left hand. He walked without haste. He had asked the Sergeant to tell him by whose paper the Fifth hoist was running, and the Sergeant had said that it was running by bread. Delver Valcourt had considered this answer politely, and then he had gone to the lever.
 

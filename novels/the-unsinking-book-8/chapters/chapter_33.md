@@ -106,9 +106,11 @@ The finger fell. Linnea did not begin. She had raised her head and was regarding
 
 "Oh, for goodness' sake," she said.
 
-She rolled over twice. It brought her to the rim. Without sitting up, and without taking her eyes from the book, which Hesper in great alarm was carrying after her, she laid the edge of her bound right hand along the crust and drew it from one end to the other, as one brushes crumbs from a cloth.
+She rolled over twice. It brought her to the rim. Hesper came after her with the book in great alarm, and Linnea paid neither of them the least attention. She put her nose almost to the crust and ran her eye along it from one end to the other, very slowly, and back half way.
 
-The crust opened. It parted in one straight line the whole length of the stuck place, as clean as a cut loaf, and the west side of the lid sprang up free and settled, and lay level for the first time that day.
+"There," she said to the carter, and touched one place with her rag. "Take a stone in your good hand. Hit it there. Not hard."
+
+He hit it there. The crust opened. It parted in one straight line the whole length of the stuck place, as clean as a cut loaf, and the west side of the lid sprang up free and settled, and lay level for the first time that day.
 
 "Flat, Hesper," said Linnea. "I can't read it curled. '*She said, I am very frightened, my dear.*'"
 
@@ -128,27 +130,27 @@ It held, and it was quiet. It was not the silence of a shut thing. The wind stil
 
 Hesper shut the book. She had to pry her chin off it.
 
-Linnea lay on her back with her eyes on the dark overhead. By and by she held her right hand up and looked at the rag, which was torn all along the outer edge and had gray dust in the tear. She turned it one way and the other.
+Linnea lay on her back with her eyes on the dark overhead. By and by she held her right hand up and looked at the rag, which had gray dust on it where she had touched the place. She turned it one way and the other.
 
-"How did that crust come off?" she said.
+"How did I know where to tell him?" she said.
 
-"You did it," said Sorrel.
+"You looked," said Sorrel.
 
-"I didn't."
+"I didn't put my hand flat."
 
-"You did. Like crumbs."
+"You haven't got a hand flat. You just looked. Like Fitch showed the men."
 
-Linnea did not contradict her again. There was a piece of the crust lying near her head, about the size of an egg, and she got it between her two wrists and brought it to her chest. She set the side of her hand to it. I know the look that she has when she is about to cleave a thing; her mouth goes small. Her mouth went small. She drew her hand across the stone with great exactness, and again, and a third time, and the stone rolled off her and clicked upon the Floor.
+There was a piece of the crust lying near her head, about the size of an egg, and she got it between her two wrists and brought it close to her face. I watched her eye go round it. It stopped. Her mouth went small, as it does when she is about to cleave a thing, and then it did not go any further, for there was nothing to cleave it with. She could see perfectly well where it would part.
 
 "Oh," said Linnea.
 
-I waited for her to say that it was the depth. It would have been a sensible thing to say. She never says a thing because it is comfortable, and she did not say it now.
+I knew what she had said on the chains, when she could not see where the iron wanted to break and it was all one lump to her. She had been feeling for it. She had not thought of looking.
 
-"That was it, then," she said. "That was the whole of Shale. I used it on a bit of crust."
+"I never missed it," she said. "Just now. I didn't reach for it and find it gone. I didn't reach at all." The piece slipped from between her wrists and clicked upon the Floor.
 
-"You used it on the lid."
+I waited for her to say that she would have it back when we had crossed the line. It would have been a sensible thing to say. But if the lid went up there would be nothing to have back, on either side of any line, and she had voted for that herself, and she never says a thing because it is comfortable.
 
-"I used it because I was cross." She shut her eyes. "I wasn't even attending. All my life I've wanted to attend to everything, and I wasn't there."
+"So the last time was a slab at the hatch," said Linnea. "That was the whole of Shale." She shut her eyes. "I wasn't even attending. All my life I've wanted to attend to everything, and I wasn't there."
 
 I put my forehead against her shoulder, that being the only part of me which would go where it was sent, and she let it stay.
 

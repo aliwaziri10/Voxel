@@ -72,7 +72,7 @@ She did not care for it. I saw her look to one side of her and then to the other
 
 "You've got to stand up, ma'am," I called. "No one can do it for you. No one's to pull you."
 
-We knew that much. It was cut in the stone of that place that it could not be done by one who is dragged, and though the rest of the line was broken away, not one of us cared to try what it had said.
+I had no rule for that. But a person who pulled her would be one more person on the stone, and it would not go with a person on.
 
 "I have been asked to remain seated," said the Speaker.
 
