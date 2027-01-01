@@ -28,9 +28,9 @@ There was a way up and it was over our heads. The stage was broken and would not
 
 "Tell them not very," said Hesper.
 
-"He's got stones on," said Linnea.
+"He can't help them any," said Linnea.
 
-It was so. I had worn my belt of river stones for so long that I had ceased to notice it, and I had worn it down there, where it could do nothing but be heavy. Hesper undid it. Her fingers were nearly as bad as mine and it took her the better part of the wait. When it came away I did not rise an inch. I had never taken it off before without rising, and it gave me a sick feeling in the stomach, as when one misses a step.
+It was so. I had reached for my own weight out of habit, meaning to make myself light for whoever had to haul me, and there was nothing to reach with. The Gift does not go below the line. I had known that for days. Knowing it had not prevented my reaching, and it gave me a sick feeling in the stomach, as when one misses a step. I stayed exactly as heavy as I had been, and whoever was up there was going to have to haul the whole of it by hand.
 
 The rope came down in the dark, feeling about. It had a great lump in it every few yards, and the last yards were blue with little white flowers.
 
@@ -114,7 +114,7 @@ The dark turned brown, and then it was a lamp, and the lip of the rock, and a gr
 
 They got me over the edge on my face. A person rolled me over. I saw the hall passage upside down, the broken slab and the barrows and the long wheel of the hoist, with a rail end still jammed in it, and an old gentleman sitting against the wall without a collar. On the lid of the water butt stood a tin cup by itself. I looked about for the cuff, and there was Maud in a chair that was not the chair, with her ankle up, holding a thing wrapped in her apron strings and frowning at it.
 
-My aunt stood over me with the end of the apron in her hand. Her palms were bleeding. She looked at the stones that were not round my middle, and at my legs, and at the whole manner in which I lay there.
+My aunt stood over me with the end of the apron in her hand. Her palms were bleeding. She looked at the rope that was round my middle, and at my legs, and at the whole manner in which I lay there.
 
 "Well," said Cindra, "they've sent me up a sack."
 

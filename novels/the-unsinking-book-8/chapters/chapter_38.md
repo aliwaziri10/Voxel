@@ -12,7 +12,7 @@ I took a step toward the ring. The ground came with me and jammed again. I knew 
 
 The ring would not give it back.
 
-I should like to say that I did not hesitate. I hesitated for a long time, considering that there were towns sliding. I stood in the middle of the noise with my hand on the warm place where Lift is kept, which was not faint any longer, which was fuller than it had ever been in my life, and I thought about the wind under my coat on the outer wall. I thought about going up past the roofs in the early morning when nobody is about. I had complained of it often. I had called it a nuisance, and tied myself to table legs on account of it, and worn a belt of river stones that bruised my hips. I find that I had been lying. I liked it better than anything that I had.
+I should like to say that I did not hesitate. I hesitated for a long time, considering that there were towns sliding. I stood in the middle of the noise with my hand on the warm place where Lift is kept, which was not faint any longer, which was fuller than it had ever been in my life, and I thought about the wind under my coat on the outer wall. I thought about going up past the roofs in the early morning when nobody is about. I had complained of it often. I had called it a nuisance, and tied myself to table legs on account of it, and gone about on the end of a rope like a calf. I find that I had been lying. I liked it better than anything that I had.
 
 And there was the other thought, which was worse. Without it I was a person who had failed the Rite of Descent twice and was not going to be asked a third time. I had been that person. I had not cared for him.
 
