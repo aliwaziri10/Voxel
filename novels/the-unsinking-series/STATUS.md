@@ -8,10 +8,10 @@ hand-written line in this file disagrees with this table, this table is right.
 
 | Book folder | Chapters on main | Highest | Words | Newest chapter pushed |
 |---|---|---|---|---|
-| `the-unsinking-book-1` | 40 | 40 | 96,927 | 2026-12-30 09:00 IST |
+| `the-unsinking-book-1` | 40 | 40 | 96,935 | 2026-12-30 09:00 IST |
 | `the-unsinking-book-2` | 40 | 40 | 94,687 | 2026-12-30 13:24 IST |
 | `the-unsinking-book-3` | 40 | 40 | 98,159 | 2026-12-30 14:45 IST |
-| `the-unsinking-book-4` | 40 | 40 | 92,468 | 2026-12-31 04:08 IST |
+| `the-unsinking-book-4` | 40 | 40 | 92,424 | 2026-12-31 04:08 IST |
 | `the-unsinking-book-5` | 40 | 40 | 101,571 | 2026-12-31 04:42 IST |
 | `the-unsinking-book-6` | 40 | 40 | 88,514 | 2026-12-28 01:08 IST |
 | `the-unsinking-book-7` | 40 | 40 | 96,658 | 2026-12-28 00:48 IST |
