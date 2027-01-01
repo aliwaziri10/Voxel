@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+# re-sent: the first push did not start the apply job
 base = "novels/the-unsinking-book-8/chapters/chapter_%02d.md"
 fixes = {
     6: [("lets out on to the leads", "lets out onto the leads"),
