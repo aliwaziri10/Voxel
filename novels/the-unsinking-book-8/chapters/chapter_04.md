@@ -84,7 +84,7 @@ I hung off the rail on the low side and put my palms flat under the planks. Lift
 
 The rope drew tight. I felt it come through the planks. The corner moved another finger, shrieked, and stuck.
 
-Sorrel had climbed round behind me, on to my back, so that her head was out in the air beyond my shoulder. All at once her knees gripped my ribs.
+Sorrel had climbed round behind me, onto my back, so that her head was out in the air beyond my shoulder. All at once her knees gripped my ribs.
 
 "Stop them hauling," she said.
 

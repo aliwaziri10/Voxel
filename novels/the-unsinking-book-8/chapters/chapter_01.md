@@ -116,7 +116,7 @@ Because of the block, I wanted to say. Because it has to be lifted high, and the
 
 Hesper took a third turn round the post. "Then be light on a string."
 
-Somebody had to go down and hook the rope. That was Hesper too; she was over the rail and on to the dangling end of the stair before I could tell her which bolts I did not like. She knew which bolts. She went past them like water. I saw her drop from the last tread on to the roof of the end house, and shout at the man there, and set him to hauling the slack across.
+Somebody had to go down and hook the rope. That was Hesper too; she was over the rail and onto the dangling end of the stair before I could tell her which bolts I did not like. She knew which bolts. She went past them like water. I saw her drop from the last tread onto the roof of the end house, and shout at the man there, and set him to hauling the slack across.
 
 While she did it the wall spoke again. I felt it in the rail under my ribs. Two strokes, sideways, and the gap behind the houses opened by the width of a hand. Grit ran out of it in a long hiss. The woman with the baby stopped holding it up and bent over it instead.
 

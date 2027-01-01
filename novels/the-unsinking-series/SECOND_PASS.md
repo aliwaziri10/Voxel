@@ -46,3 +46,12 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 
 ## Next
 L2, L4, L5 on Book 8 ch.16 to 20, then 11 to 15, and so on backwards. Claim first.
+
+## Stamp: 2027-01-01 IST, Book 8 ch.1 to 5
+Read in full, forward (not reverse), for correctness, story logic, machine-like habits and rhythm (rhythm judged silently, not spoken aloud). Not a fact trace across books.
+- FIXED L5: movement 'on to' changed to 'onto' (ch.1 two, ch.2 one, ch.3 three, ch.4 one).
+- FIXED L4: ch.2 'the whole use of it was to split nothing' clashed with 'cut a short one' -> 'to split as little as possible'.
+- OPEN, not changed: ch.3 'You said two. There was only the one before that' is hard to follow.
+- OPEN, not changed: ch.4 hen is in 'the hen's basket', then comes off 'under the boy's shirt'.
+- Machine-like habits: none rewritten.
+- NOTE: Books 6 to 8 still use 'on to' for movement in places; Books 1 to 5 mostly use 'onto'.

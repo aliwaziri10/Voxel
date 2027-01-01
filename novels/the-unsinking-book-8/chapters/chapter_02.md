@@ -32,7 +32,7 @@ The lift came up to the lip and banged into the stops and hung there, shuddering
 
 I had begun to feel pleased. It is a mistake that I make often. Twelve people and a baby were walking about on the Rim in their stockings, and the wheel was still on its axle, and Fitch was blowing on his palms and looking round to see who had noticed. I had got as far as thinking that a person who could do this was not a bad person to have about. Then the frame moved.
 
-It did not move much. The first iron leg, the one that the crack had reached, went down into the rock by about the length of my thumb. The whole hoist head leaned after it. The wheel now hung a little crooked, and the rope, which had been running in the middle of its groove, rode up on to the rim and stayed there, chafing.
+It did not move much. The first iron leg, the one that the crack had reached, went down into the rock by about the length of my thumb. The whole hoist head leaned after it. The wheel now hung a little crooked, and the rope, which had been running in the middle of its groove, rode up onto the rim and stayed there, chafing.
 
 "Oh," said Linnea. "That's bad."
 
@@ -82,7 +82,7 @@ My mother had gone quite motionless with the ladle in her hand. "Coming or going
 
 "Empty lift going down," said Linnea. "Now, please, while we've still got a lane."
 
-Fitch eased the collar. The lift sank, scraping, and the block crawled up out of the depths on the other side, and the rope ground on the rim of the wheel at every turn and shed little bright threads. Linnea lay down on her stomach by the sunk leg. She put her palm on the rock beside it and shut her eyes. She is Shale: she can split stone or metal along a line, and in this case the whole use of it was to split nothing, to find where the crack meant to go next and cut a short one across its path to stop it. I saw the rock open under her hand, neat as a parting in hair. The crack from our kitchen ran up to it and fell in.
+Fitch eased the collar. The lift sank, scraping, and the block crawled up out of the depths on the other side, and the rope ground on the rim of the wheel at every turn and shed little bright threads. Linnea lay down on her stomach by the sunk leg. She put her palm on the rock beside it and shut her eyes. She is Shale: she can split stone or metal along a line, and in this case the whole use of it was to split as little as possible, to find where the crack meant to go next and cut a short one across its path to stop it. I saw the rock open under her hand, neat as a parting in hair. The crack from our kitchen ran up to it and fell in.
 
 "There," she said, without opening her eyes. "That's bought us a bit."
 
