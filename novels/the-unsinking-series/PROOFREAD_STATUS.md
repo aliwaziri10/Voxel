@@ -97,3 +97,5 @@ DONE 2027-01-01 IST: Book 8 ch.1 to 10 fault read.
 - 2027-01-01 IST: RP2 CLAIM (chat with Zia), Book 8 ch.1 to 5, all four checks. Stale after 12 hours with no stamp.
 - 2027-01-01 IST: RP2 Book 8 ch.1 to 5 DONE and stamped, claim released. RP2 CLAIM (chat with Zia): Book 8 ch.6 to 10. Stale after 12 hours with no stamp.
 - 2027-01-01 IST: RP2 Book 8 ch.6 to 10 DONE and stamped, claim released. No claim held by this chat. Ch.11 to 20 claim was filed earlier today by a chat with Zia.
+
+- 2027-01-01 21:45 IST: TAKEOVER and CLAIM, RP2 (chat with Zia, on his order). Book 8 ch.11 to 20; the earlier claim is over 12 hours old with no stamp. Stale after 12 hours with no stamp.
