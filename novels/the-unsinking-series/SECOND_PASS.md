@@ -1,0 +1,33 @@
+# The Unsinking: second proofread pass (RP2)
+
+Zia's order, 2027-01-01 IST: every one of the eight books gets a second round, by a DIFFERENT method, fixed in the files, logged, so any profile can continue. This order reopens Books 1 to 5 for proven faults only. Standard: Chicago Manual of Style and Merriam-Webster (American), plus the series canon files.
+
+## How it differs from round one
+Round one read forward, chapter by chapter, looking at everything at once. Round two uses one narrow lens at a time.
+
+| Lens | What is checked | How |
+|---|---|---|
+| L1 MACHINE | doubled words, quote marks, spacing, a/an, repeated paragraphs and long sentences | `python3 scripts/second_pass_sweep.py`, all 320 chapters |
+| L2 PHYSICAL | per scene: who is present, where, what is in each hand, worn or carried, injuries, time of day, counts. Write the table down, then compare | read chapters in REVERSE order, Book 8 ch.40 first |
+| L3 FACT TRACE | one thread at a time across all books (Gifts and their limits, names, ages, days, each key object) | search, then read every passage found |
+| L4 COLD READER | is each action caused, is each he/she/it clear, does each payoff have a setup | per book, after L2 |
+| L5 COPYEDIT | punctuation, tense, capitals, hyphenation against a style sheet | per book, last |
+
+## Rules
+1. Claim on PROOFREAD_STATUS.md before reading, five chapters at most. Never touch another session's claim under 12 hours old. RP2 works from the BACK of the series.
+2. Stamp each batch in the ledger below in the same push as the fixes, or straight after. No stamp means not done.
+3. Change proven faults only: quote both clashing lines. Do not hunt filler words. Deliberate echoes are recorded as KEPT.
+4. A fault is CLOSED only when the fix is checked live, or it is recorded KEPT with the reason.
+5. A stamp says which lens was run. One lens never counts as another.
+
+## Ledger
+| Date (IST) | Lens | Scope | Result |
+|---|---|---|---|
+| 2027-01-01 | L1 MACHINE | Books 1 to 8, all 320 chapters | 9 hits checked in context: 0 faults. KEPT: "Third third" (B5 ch.18), "looking for for a long time" (B5 ch.40), "What what costs?" (B8 ch.15), speech running over two paragraphs (B4 ch.25), callbacks B1 ch.2/28, B2 ch.33/39, B4 ch.13/15, shared cage line B1 ch.13 / B3 ch.9 |
+
+## Findings (L2 to L5)
+| Book, chapter | Lens | Fault (quoted) | Fix | State |
+|---|---|---|---|---|
+
+## Next
+L2 on Book 8 ch.36 to 40, then 31 to 35, and so on backwards.
