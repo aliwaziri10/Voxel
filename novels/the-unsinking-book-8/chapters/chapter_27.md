@@ -56,7 +56,7 @@ Fitch considered this very seriously. It was the longest that I had ever seen hi
 
 Lucan did not go by the passage. He had never in his life gone at a thing from the front when there was another way, and his knee had not improved his opinion of fronts. There is a rail along the outer side of the walk, with a drop under it, and at the end of the rail a ledge of a hand's width that passes behind the gray coats and comes out beside the stool. He went along it on his hands. He had on the good dark coat.
 
-His father saw him when he was about half way. He gave no order. He watched his son come along the ledge with the dark underneath, and waited until Lucan had got his chest over the lip and was lying there getting his breath, and then he moved the stool a little to one side so as not to be in the way of his getting up.
+His father saw him when he was about halfway. He gave no order. He watched his son come along the ledge with the dark underneath, and waited until Lucan had got his chest over the lip and was lying there getting his breath, and then he moved the stool a little to one side so as not to be in the way of his getting up.
 
 "You will spoil that coat," said Delver Valcourt.
 

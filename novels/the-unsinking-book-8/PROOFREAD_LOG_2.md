@@ -79,3 +79,10 @@ ch.39 RP2-L2 READ. FIXED: Sorrel 'came back' over a wall she had not crossed.
 ch.38 RP2-L2 READ. FIXED: Sorrel's age removed from the page; Fitch face down while on his back.
 ch.37 RP2-L2 READ. No change.
 ch.36 RP2-L2 READ. FIXED: doubled 'said Fitch'.
+
+## 2027-01-01 IST, second pass RP2, lenses L2, L4, L5 (ch.35 back to ch.31)
+ch.35 RP2 READ. No change.
+ch.34 RP2 READ. No change.
+ch.33 RP2 READ. FIXED: spelling (draught).
+ch.32 RP2 READ. No change beyond series spelling.
+ch.31 RP2 READ. FIXED: 'watched anything so slowly'; series spelling.

@@ -76,7 +76,7 @@ Sorrel came up under me on the tail of the line, climbing where she could get a 
 
 It was the hands that I could not get used to. I could not see the people who were pulling. I could hear them, when I came round to the right side, a long way over my head, getting the time wrong and then getting it right. There was no Gift among them. Anyone who had Loam would have had me up in one long pull without stopping for breath, but the Gifts that had not failed were no longer much to be trusted, and the Gaffer, lying with his head tied up, had said that he would have none on his rope. So it was bakers. It was a man who sold lamp oil, and women from the washing floor that was not there, and old persons off the outer houses who had been carried down to sit, and now had nothing to sit on, and took hold of the rope instead. I hung on them. I could not so much as put out a foot to fend myself off.
 
-About half way the rope slipped.
+About halfway the rope slipped.
 
 It did not break. It slid on the wheel and ran down the length of my own body before they caught it, and caught it badly, so that I swung out from the wall and came back. I struck it with my shoulder. I spun. Overhead I heard a thin noise of many voices, and one that had hold of the rest and was saying *again, again*, with no breath in it at all.
 

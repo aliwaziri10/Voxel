@@ -108,7 +108,7 @@ He did not stop to ask what I meant. He walked to the crack with me trailing fro
 
 "You can if you weigh nothing. Jump at me. Hit my face."
 
-She looked up at the slab. She put the pencil between her teeth. She took two steps back, which took Sorrel from four to two, and ran, and leapt, and got about half way. Her forehead met my cheek coming down. I had never tried to take a weight in the instant of a touch. It comes slowly to me when I ache, like drawing a bucket, and there was no time to draw. I did not draw it. I simply opened and let the whole of her fall into me, and it hurt so much that I believe I yelled.
+She looked up at the slab. She put the pencil between her teeth. She took two steps back, which took Sorrel from four to two, and ran, and leapt, and got about halfway. Her forehead met my cheek coming down. I had never tried to take a weight in the instant of a touch. It comes slowly to me when I ache, like drawing a bucket, and there was no time to draw. I did not draw it. I simply opened and let the whole of her fall into me, and it hurt so much that I believe I yelled.
 
 She went on rising. She sailed up past my eyes as light as a paper bag, turning over, and Fitch reached up one huge hand and caught her by the ankle rag out of the air.
 

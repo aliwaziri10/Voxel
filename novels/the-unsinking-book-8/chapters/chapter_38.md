@@ -82,7 +82,7 @@ He was not going to tell me that it did not matter. I had half hoped that he wou
 
 I reached down with my toe and found the ring.
 
-There is nothing to do. That is the difficulty of Letting Go, that it is not an action. I could not throw the Lift at the iron. When I tried, it simply stayed with me, for one cannot throw what one is still holding. I had done it before and never once on purpose. It had happened to me when I was too frightened to keep my grip, and this time I was not frightened in that way. I was only unhappy, and an unhappy person can hold on for ever.
+There is nothing to do. That is the difficulty of Letting Go, that it is not an action. I could not throw the Lift at the iron. When I tried, it simply stayed with me, for one cannot throw what one is still holding. I had done it before and never once on purpose. It had happened to me when I was too frightened to keep my grip, and this time I was not frightened in that way. I was only unhappy, and an unhappy person can hold on forever.
 
 The ground heaved. The pillar beside us split along its length. Far off and below I heard a great many voices go up together. The town was under the hill, and the hill was moving. If the thing could not come out at the top it would go on heaving until it found a way through the side, and the side of that hill had houses on it, and the path had a crowd sitting on it because I had told them to. They had done as I said. My aunt had broken up her turns because I said so, and a thousand people had left off doing the one thing that they understood. I was getting a name for being obeyed, and it did not suit me in the least.
 

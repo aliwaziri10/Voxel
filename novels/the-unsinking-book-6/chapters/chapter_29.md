@@ -42,7 +42,7 @@ I sat between them on the pale stone and looked at the seat of the matter, which
 
 Ferrow became interested in the ceiling.
 
-"Listen," said Ferrow. "You've perhaps a quarter of an hour, and you'd better know the form, because she'll keep to it. The roll is read. Every name, three times. Then the seal is set on the door, and after that it's a crime at law to open it, for anybody, for ever." He wet his lips. "If a person named in the roll answers to his name before the third time, he must be heard."
+"Listen," said Ferrow. "You've perhaps a quarter of an hour, and you'd better know the form, because she'll keep to it. The roll is read. Every name, three times. Then the seal is set on the door, and after that it's a crime at law to open it, for anybody, forever." He wet his lips. "If a person named in the roll answers to his name before the third time, he must be heard."
 
 "Heard and let out?" said Sorrel.
 

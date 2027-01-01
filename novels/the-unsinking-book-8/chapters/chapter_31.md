@@ -80,7 +80,7 @@ The man with the leg had to go first, since he would need the middle. His friend
 
 The friend did not answer that. He laid his good hand for a moment on the other's forehead, as one does with a child who may have a fever, and took it away quickly, and went back to his place without looking round.
 
-My aunt would not be carried. She crawled. She crawled with great dignity and very slowly, and stopped half way, while we all shouted at her, to pull her skirt straight. At the edge of the stage she took hold of my collar and dragged my head down.
+My aunt would not be carried. She crawled. She crawled with great dignity and very slowly, and stopped halfway, while we all shouted at her, to pull her skirt straight. At the edge of the stage she took hold of my collar and dragged my head down.
 
 "That spoon," she said. "The long one. It's mine."
 
@@ -98,7 +98,7 @@ She rolled on to the stage. Fitch let go, and the stage swung out over the gap, 
 
 "*Please,*" came down the voice of the boy, "*they are!*"
 
-I have not often watched anything so slowly. The stage went up by inches. It turned. The whole of the wind that was coming out of the crack struck it from underneath, and it kicked like a gate, and I saw my aunt's two hands spread upon the hurt man's chest to hold him where he was. One strand of the lashing parted and stood out stiff. I could feel for the stage as I had felt for the brake block at the top of the world, and there was nothing there to take hold with; we were under the line, and I had no more in me to lift it than a child has. I tried all the same. I lay on my back with my whole head aching and pushed at it with my face.
+I have not often watched anything go so slowly. The stage went up by inches. It turned. The whole of the wind that was coming out of the crack struck it from underneath, and it kicked like a gate, and I saw my aunt's two hands spread upon the hurt man's chest to hold him where he was. One strand of the lashing parted and stood out stiff. I could feel for the stage as I had felt for the brake block at the top of the world, and there was nothing there to take hold with; we were under the line, and I had no more in me to lift it than a child has. I tried all the same. I lay on my back with my whole head aching and pushed at it with my face.
 
 "It's past the lip," said Sorrel.
 

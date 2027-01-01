@@ -25,10 +25,14 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 |---|---|---|---|
 | 2027-01-01 | L1 MACHINE | Books 1 to 8, all 320 chapters | 9 hits checked in context: 0 faults. KEPT: "Third third" (B5 ch.18), "looking for for a long time" (B5 ch.40), "What what costs?" (B8 ch.15), speech running over two paragraphs (B4 ch.25), callbacks B1 ch.2/28, B2 ch.33/39, B4 ch.13/15, shared cage line B1 ch.13 / B3 ch.9 |
 | 2027-01-01 | L2 PHYSICAL | Book 8 ch.36 to 40, read last to first | 4 faults fixed (ch.36, ch.38 two, ch.39). ch.37 and 40: none found |
+| 2027-01-01 | L2, L4, L5 | Book 8 ch.31 to 35 | 1 sentence fault (ch.31); spellings fixed. No other faults found |
+| 2027-01-01 | L5 SPELLING (listed words only) | all 320 chapters | American forms applied. Not a full copyedit |
 
 ## Findings (L2 to L5)
 | Book, chapter | Lens | Fault (quoted) | Fix | State |
 |---|---|---|---|---|
+| B8 ch.31 | L4 | 'I have not often watched anything so slowly' (says the watching was slow) | 'anything go so slowly' | CLOSED |
+| B6 to B8 | L5 | draught, offence, afterwards, half way, for ever (series is American: draft, offense, afterward, halfway, forever) | changed in every chapter that had them | CLOSED |
 | B8 ch.36 | L2 | 'said Fitch' twice running, reads as a second speaker | 'he went on' | CLOSED |
 | B8 ch.38 | L2 | 'a girl of thirteen' (Sorrel's age is never on the page) | 'a small girl' | CLOSED |
 | B8 ch.38 | L2 | 'raised his face from the plate' but Fitch is 'still on his back' | 'lifted his head' | CLOSED |
@@ -36,4 +40,4 @@ Round one read forward, chapter by chapter, looking at everything at once. Round
 | B8 ch.39 | L2 | checked: Clay Band worn 'since the autumn that he was sixteen' (Clay passed in Book 2) | none | KEPT |
 
 ## Next
-L2 on Book 8 ch.31 to 35, then 26 to 30, and so on backwards. Claim first.
+L2, L4, L5 on Book 8 ch.26 to 30, then 21 to 25, and so on backwards. Claim first.

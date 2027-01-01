@@ -46,7 +46,7 @@ The first tooth took a piece out of it. The second took less. The third went int
 
 "Harden," said Lucan to the pawl. It is what one does next. The Clay is drawn out again, and the iron remembers itself, and there the thing is, one piece, wheel and pawl together, until a person with the same Gift chooses to part them.
 
-He drew it out. It came as far as half way.
+He drew it out. It came as far as halfway.
 
 "*Please,*" said the boy, "*he says it's doing a thing.*"
 

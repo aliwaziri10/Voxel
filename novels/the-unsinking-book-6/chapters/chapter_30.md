@@ -14,7 +14,7 @@ There was a pause from the sill. "I was not asking you, Master Pennywhistle."
 
 Her shoulder moved against the jamb. "It counts," said the Speaker.
 
-She said it at once, and without any pleasure at all. I suppose she could have told him no. There was no one to see her but people she meant to shut up for ever.
+She said it at once, and without any pleasure at all. I suppose she could have told him no. There was no one to see her but people she meant to shut up forever.
 
 "Then where shall I start?"
 

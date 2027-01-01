@@ -96,7 +96,7 @@ My aunt took up the bowl and the ladle and went up the lane, grumbling about her
 
 Hesper carved. She had come up from the depth two mornings after I did, on a sound rope, sitting bolt upright, and she had found fault with every knot in it. She carved as though the fowl had insulted her.
 
-"And when the year's out," said my aunt, returning, "you'll be off home, I suppose. Tull can't keep his doors shut for ever."
+"And when the year's out," said my aunt, returning, "you'll be off home, I suppose. Tull can't keep his doors shut forever."
 
 "I don't know that he can open them," said Hesper. "He did it all by Gift."
 
@@ -106,7 +106,7 @@ Hesper thought about this. She laid down the knife. "It's a long walk," she said
 
 "There's the bowl," said my aunt, and filled it.
 
-Linnea came last. Her hands were out of their rags. The palms were pink and shiny and she could close them nearly half way, and she had the book under her elbow and a pen held between two fingers in a manner which she said was temporary. She had tried, the week before, to split a bit of roof slate to a size, by the ordinary means, with a hammer. It had broken in five pieces. She had looked at them for a long time and then she had asked the man who was teaching her to show her again.
+Linnea came last. Her hands were out of their rags. The palms were pink and shiny and she could close them nearly halfway, and she had the book under her elbow and a pen held between two fingers in a manner which she said was temporary. She had tried, the week before, to split a bit of roof slate to a size, by the ordinary means, with a hammer. It had broken in five pieces. She had looked at them for a long time and then she had asked the man who was teaching her to show her again.
 
 She sat down and opened the book at the back.
 
@@ -162,7 +162,7 @@ She laid her other hand on the table.
 
 Three. A gap. One.
 
-It was not loud. The bowls did not stir. All round the table people went on as they were, except those who knew, and those left off with their spoons half way. Fitch turned his head. Linnea's pen stopped. Sorrel did not put up her finger; she looked at me.
+It was not loud. The bowls did not stir. All round the table people went on as they were, except those who knew, and those left off with their spoons halfway. Fitch turned his head. Linnea's pen stopped. Sorrel did not put up her finger; she looked at me.
 
 We waited. I had my heels on the ground, both of them, and I could feel the flags through my boots, cool, with the grit on them, and nothing under the grit but stone and under the stone more stone. I waited longer than I needed. I believe that she did too. She sat with her hand where it was and her head a little on one side, as a person sits who has knocked at a door in a house that she knows to be empty.
 

@@ -14,7 +14,7 @@ He had come on Cindra's cart, under a sack. Delver Valcourt, it appeared, had no
 
 The question had come down the pipes before us and grown on the way. When Linnea got up beside the Gaffer to put it properly, the noise stopped to hear her. She had the book shut under her arm.
 
-"If it's kept down," said Linnea, "there has to be a sitter. There has to be one for ever. When that one's forgotten enough to be no use, another goes in. If it's let up, there's no seat and no sitter." She shifted her weight off the knee. "And no Gift. Not one. From the First to the last Terrace there won't be a person in the Well who can shape a pot or split a stone."
+"If it's kept down," said Linnea, "there has to be a sitter. There has to be one forever. When that one's forgotten enough to be no use, another goes in. If it's let up, there's no seat and no sitter." She shifted her weight off the knee. "And no Gift. Not one. From the First to the last Terrace there won't be a person in the Well who can shape a pot or split a stone."
 
 "And the Bends?" said a voice.
 

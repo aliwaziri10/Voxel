@@ -106,7 +106,7 @@ The finger fell. Linnea did not begin. She had raised her head and was regarding
 
 "Oh, for goodness' sake," she said.
 
-She rolled over twice. It brought her to the rim. Hesper came after her with the book in great alarm, and Linnea paid neither of them the least attention. She put her nose almost to the crust and ran her eye along it from one end to the other, very slowly, and back half way.
+She rolled over twice. It brought her to the rim. Hesper came after her with the book in great alarm, and Linnea paid neither of them the least attention. She put her nose almost to the crust and ran her eye along it from one end to the other, very slowly, and back halfway.
 
 "There," she said to the carter, and touched one place with her rag. "Take a stone in your good hand. Hit it there. Not hard."
 
@@ -124,7 +124,7 @@ I saw it. The carter saw it, and Sorrel. Linnea saw nothing but the leaf. She we
 
 The lid rose a full span. It rose so far that the cooper's people, or whoever was in the chair by then, must have felt it drag at them like a boat at its rope. Sorrel shouted for the change and the change came, and it held.
 
-It held, and it was quiet. It was not the silence of a shut thing. The wind still came out all round the rim, but it came steadily, as steadily as the draught from an oven door, and nothing banged. We lay and listened to nothing banging. The man with the ears began to laugh, without any noise, and could not leave off.
+It held, and it was quiet. It was not the silence of a shut thing. The wind still came out all round the rim, but it came steadily, as steadily as the draft from an oven door, and nothing banged. We lay and listened to nothing banging. The man with the ears began to laugh, without any noise, and could not leave off.
 
 "*Please,*" said the boy, "*it's gone down at the gates. They say the washing floor's the only one. Please, they say the carts have stopped.*"
 

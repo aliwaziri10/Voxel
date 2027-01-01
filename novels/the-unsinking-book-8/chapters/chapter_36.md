@@ -58,7 +58,7 @@ The fourth loop is the steep one. I have gone up it a great many times, mostly b
 
 It was true. I could feel it working under me, the thing that I had seen him do since we were fifteen without ever troubling to feel it. He was not stronger to look at. He settled. My weight, which had been dragging at him crookedly all the way, seemed to find its place across his hips, and he put his knee on the shelf and his hand in a crack above it and said *pudding* and rose.
 
-He was half way when it went out of him.
+He was halfway when it went out of him.
 
 I knew it before he did, or I believe that I did. The whole of his back changed under my chest. It had been like lying on a loaded cart, which does not care what is put on it. Now it was like lying on a boy. His knee slid. His fingers, which had taken a hold that would do very well for a person with Loam, began to open one at a time.
 

@@ -52,7 +52,7 @@ He considered this. "It is not mine to break. It was given me to keep or to thro
 
 It was long after this that he said a name that she knew.
 
-"Isaura Thale," said Ferrow. "Surveyor. No Terrace. No offence of any kind. Cut in stone by my own hand, in order to learn who would come."
+"Isaura Thale," said Ferrow. "Surveyor. No Terrace. No offense of any kind. Cut in stone by my own hand, in order to learn who would come."
 
 He did not go straight on. She saw his mouth open for the next, and stay open, and shut again. He sat looking at one place on the floor for so long that the lamp wanted attention, and when he spoke it was lower.
 

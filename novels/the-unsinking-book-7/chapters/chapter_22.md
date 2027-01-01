@@ -36,7 +36,7 @@ The whole road was awake now. Tobin sat up with the blanket round his ears and h
 
 Hesper opened her mouth, ran over the terms on her fingers, got to the end, and shut it.
 
-My lamp side was toward the drain. I could see straight down. The walls went in smooth for a little way and after that there was nothing for the light to stop on. A thing dropped there would not be spoiled or torn. It would simply be somewhere else for ever. I thought of what was in it. The roll of the dead. The Keeper's three words, written out again after the water. Every date since the Rim. Two columns headed Low and High.
+My lamp side was toward the drain. I could see straight down. The walls went in smooth for a little way and after that there was nothing for the light to stop on. A thing dropped there would not be spoiled or torn. It would simply be somewhere else forever. I thought of what was in it. The roll of the dead. The Keeper's three words, written out again after the water. Every date since the Rim. Two columns headed Low and High.
 
 I could get it. I was light, I was above, and if Sorrel paid out the line I could drift over the hole and close my hands on it from on top. Then I looked at my hands. I could see them well enough. I could not have told you whether there was anything in them.
 
