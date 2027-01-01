@@ -126,7 +126,7 @@ Nobody moved for a while. The warm wind went on blowing through the shed. In the
 
 "It was a sneeze," said Linnea, "and it's going in the book, and you're never to be allowed a handkerchief again."
 
-Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I hadn't known he owned. He wasn't laughing. His face was trying hard to do four things at once.
+Fitch finally let go of me. He sat up on the planks with his hair on end and his Loam Band crooked on his wrist, and he looked at me with an expression I hadn't seen on him in fifteen years. He wasn't laughing. His face was trying hard to do four things at once.
 
 "You went light," he said.
 

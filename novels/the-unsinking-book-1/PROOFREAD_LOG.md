@@ -77,7 +77,7 @@ ch.02 READ. FIXED: list pinned at the Court clashed with the gate list in ch.3.
 ch.03 READ. FIXED: "end of a long day" clashed with a morning Rite.
 ch.04 READ. No change.
 ch.05 READ. FIXED: hoped "twice" after three tries; repeated "how I knew it had landed" from ch.4.
-Red line (ch.1, ch.3): now answered in Book 4 ch.36, Ferrow drew it.
+Red line: unresolved on purpose (series STATUS.md); the Book 4 ch.36 addition was removed.
 ch.06 READ. No change.
 ch.07 READ. No change.
 ch.08 READ. FIXED: boots off then boots on; the night load came up and went out at once; repeated phrase from ch.2.
@@ -113,3 +113,5 @@ ch.37 READ. No change.
 ch.38 READ. No change. Left: the storekeeper says he never saw the tall man's face (read as his lie).
 ch.39 READ. No change. 
 ch.40 READ. No change. 
+
+2027-01-01 IST re-check: ch.2, 3, 5, 13 and one ch.8 line put back (not errors). ch.14 to 20 READ; ch.19 FIXED: practice palm is the left, as at the Stone.

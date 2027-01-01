@@ -100,7 +100,7 @@ Lowell's room was at the top of the second stair, with a window that looked stra
 
 "The House Book. The rule on candidates who bear no Band."
 
-Lowell's face didn't change. I took that as a sign, because it never moved for anything that wasn't in earnest. He took his hands off the desk and folded them, and he looked at Anselm for rather longer than a headmaster should look at a groundskeeper.
+Lowell's face didn't change. That was how I knew it had landed, because his face never changed for anything unless it was in earnest. He took his hands off the desk and folded them, and he looked at Anselm for rather longer than a headmaster should look at a groundskeeper.
 
 "I know the rule," he said. "I've not seen it used since before I took this chair. It doesn't tend to be used. Nobody who has failed three times wishes to spend a season watching others pass."
 
@@ -130,7 +130,7 @@ Linnea made a sound behind me, and turned it into a cough. Fitch, who hadn't und
 
 *Finished.* That was what Lowell had called me in the Proving Court, kindly, by the low wall, with the sand still going out across the paving. He had meant it. I had believed him all the way home. Now the same man sat behind his desk saying "one more" the way you tell a person you've found a coat in a cupboard, and the hope came back up my chest so fast it made my ribs ring.
 
-I didn't trust it. I stood there and felt it grow and didn't trust it for a breath. I had been hopeful three times, three springs running, and I knew what it cost to put your weight on something that gave way.
+I didn't trust it. I stood there and felt it grow and didn't trust it for a breath. I had been hopeful twice, two springs running, and I knew what it cost to put your weight on something that gave way.
 
 "Will you write it down?" I said.
 

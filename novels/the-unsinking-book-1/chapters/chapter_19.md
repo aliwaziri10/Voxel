@@ -2,7 +2,7 @@
 
 "Hand flat," said Anselm. "Fingers close, and a Stone takes that for a grip. It doesn't care to be gripped."
 
-I stood at the iron pump post before light with my right palm laid on the cold metal, and Anselm walked a slow ring around me carrying a bucket. There was no mat in the yard and no Fitch to fall on. Nobody stood at the ladder foot with a glass. Fitch had gone straight down to the vault two mornings running, and Linnea had stopped coming, and the yard was very large without them.
+I stood at the iron pump post before light with my left palm laid on the cold metal, and Anselm walked a slow ring around me carrying a bucket. There was no mat in the yard and no Fitch to fall on. Nobody stood at the ladder foot with a glass. Fitch had gone straight down to the vault two mornings running, and Linnea had stopped coming, and the yard was very large without them.
 
 "The sitting has one rule that kills more candidates than the Stone does," said Anselm. "Your hand stays on the rock for the whole of the count. Take it off, and the Witness writes one word in the Book, and the word is withdrawn. Lowell's loophole gives you a single sitting. It does not give you a second one for a dropped hat."
 

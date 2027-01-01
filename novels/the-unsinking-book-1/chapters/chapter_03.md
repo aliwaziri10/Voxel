@@ -54,7 +54,7 @@ I stopped. I took the thought by the scruff and set it down, the way you set dow
 
 The cage lurched, and the cage hand, who hadn't looked at me once, said "Rim," and opened the gate.
 
-The yard had gone quiet, in the lull a yard gets between one cage and the next. I crossed it with my head down, and I'd have gone straight past the notice board if I hadn't seen the clerk.
+The yard had gone quiet in the way a yard does at the end of a long day. I crossed it with my head down, and I'd have gone straight past the notice board if I hadn't seen the clerk.
 
 It was the same clerk, the one with the paste pot. He was standing on a box in front of the board with a brush in his hand, slapping paste over yesterday's list so that he could stick up a fresh sheet. I could see my own name going under the paste, THALE, EMRYS, and the two words after it, and the red line beneath them, one stroke, torn through the paper.
 
@@ -74,7 +74,7 @@ I stood there looking at the blank wet paper longer than I should have. It was a
 
 Cindra was waiting.
 
-She was standing at the end of the yard beside her cart, where she had stood a thousand times, with her arms folded and her Band catching the light. The lamp oil was roped down. The wheels were chocked. She hadn't asked anyone what had happened. She didn't need to. A person who has been tired every night for twenty years can read a face from across a yard.
+She was standing at the end of the yard beside her cart, where she had stood a thousand times, with her arms folded and her Band catching the late light. The lamp oil was roped down. The wheels were chocked. She hadn't asked anyone what had happened. She didn't need to. A person who has been tired every night for twenty years can read a face from across a yard.
 
 I walked over. I didn't know what to do with my hands, so I put them in my pockets, and then I took them out again.
 

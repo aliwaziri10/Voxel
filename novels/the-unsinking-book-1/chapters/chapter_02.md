@@ -36,7 +36,7 @@ It isn't a large stone. I had always thought it would be. It was gray, about the
 
 The gallery was already filling with families. Fitch's mother was in the third row in the hat she wore to weddings and funerals, which told you what she thought of the occasion. She raised one hand, and Fitch waved back with the hand that was shaking less.
 
-The candidates sat on a bench along one side of the court, twelve of us, in the order of the list. Fitch was first, and then me. The rest were thirteen- and fourteen-year-olds, scrubbed pink, with the look of people waiting to have a tooth out. I didn't look at Lowell's list. I didn't have to. I could still see the other one, on the board at the gate, with the red line under my name. Nobody had scrubbed it off. In my head it had stopped being a mark and become an opinion.
+The candidates sat on a bench along one side of the court, twelve of us, in the order of the list. Fitch was first, and then me. The rest were thirteen- and fourteen-year-olds, scrubbed pink, with the look of people waiting to have a tooth out. I didn't look at the list, which Lowell had pinned to a board beside the Stone. I didn't have to. My line was still there, in red, gone brown now as it dried. Nobody had scrubbed it off. It had stopped being a mark and become an opinion.
 
 Idris Lowell stood by the Stone with the list in one hand and a glass of sand in the other. He was fifty and thin as a closed umbrella, and his voice had never once been raised because it had never needed to be. He was headmaster of the Winding House. Every spring he came down to run the Rite of Descent himself, and every spring he read out the rules in the tone of a man reading a will.
 

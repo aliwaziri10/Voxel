@@ -104,10 +104,6 @@ He didn't look at me. He looked at the floor, a little in front of my feet. I've
 
 "On the Speaker's order. Two nights before. To see who climbed to the Crown." His gloved hands moved against one another. "You climbed, Master Thale. You went up in the dark by yourself with your weight leaking off you like a lamp in a window, and you stood in front of that name for a quarter of an hour. I watched you from the thorn. I wrote down the time."
 
-"The list at the gate," I said. "Before the Rite. The red line under my name."
-
-"Mine." His eyes stayed on the floor. "Her son, at the Stone for the last time. I marked it so that I should not forget to watch you."
-
 "You used her name."
 
 "Yes."

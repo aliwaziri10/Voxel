@@ -44,7 +44,7 @@ I turned the leaf. The next one had my name at the top, and under it, in small s
 
 "More spoons turned up," I said, and shut the book, and buttoned it over that page, and began on the rota again from memory, getting it wrong so that she would have to put me right.
 
-The Float left me in the night, all at once, and dropped me on my hip bone. I was grateful for it until I tried to move. The place was as far down as my own body cared to go, and it lay on me like wet sacking. My mouth tasted of iron. Fitch had stopped talking. When I put my ear to him he was breathing with a catch at the top, the two of them had been a long day under their Terraces, and there were still two days before the ache would take hold. I did not think that Linnea could stand on a rim for two more days. Ferrow had promised us this one day more and no other.
+The Float left me in the night, all at once, and dropped me on my hip bone. I was grateful for it until I tried to move. The place was as far down as my own body cared to go, and it lay on me like wet sacking. My mouth tasted of iron. Fitch had stopped talking. When I put my ear to him he was breathing with a catch at the top. The two of them had been a long day under their Terraces, and there were still two days before the ache would take hold. I did not think that Linnea could stand on a rim for two more days. Ferrow had promised us this one day more and no other.
 
 A voice came down out of the dark when the light was still the color of an old pan.
 

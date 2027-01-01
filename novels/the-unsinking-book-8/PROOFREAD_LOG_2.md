@@ -69,3 +69,6 @@ Read in full from the live files, against beats ch.36 to 40, the canon locks and
 ## 2027-01-01 IST, ch.1 to 10 fault read (Claude, chat with Zia; claim closed)
 
 READ, one careful pass. Fixed: ch.2/3 third-load headcount made to match "eleven" in ch.4 and ch.5 (18 remain, 8 sent, 10 and Hesper left); ch.8 wording that implied others have Lift; ch.9 "Three days before" to "Two days before". ch.1, 4, 5, 6, 7, 10: no change.
+
+## 2027-01-01 IST, ch.11 to 20 fault read (Claude, chat with Zia)
+READ in full. ch.19 FIXED: two sentences run together. Others no change.
