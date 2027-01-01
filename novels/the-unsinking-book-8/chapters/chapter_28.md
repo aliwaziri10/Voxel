@@ -30,7 +30,7 @@ The noise of it stayed in the passage for a long while. Dust rolled out over the
 
 No one went in at once. I have asked all three of them why, and they give me three reasons. The Sergeant says that it was the dust. Lucan says that everybody was waiting for somebody of more consequence. Maud says that it was because they could all see him.
 
-Maud's leaf has more upon it than the others at this place, and Linnea has not corrected the spelling of it. She says that the dust came out at her and got in her mouth, and that she wiped her eyes with her skirt to see, and that the first thing which she looked for was not him at all. She looked for the loaf. She had watched it on the floor for hours, with the end broken off where he had meant to eat it, and it was still there, and no smaller. It was after she had seen that the loaf was no smaller that she lifted her eyes.
+Maud's leaf has more upon it than the others at this place, and Linnea has not corrected the spelling of it. She says that the dust came out at her and got in her mouth, and that she wiped her eyes with her skirt to see, and that the first thing which she looked for was not him at all. She looked for the loaf. She had watched it on the floor for hours, with the torn end toward her, and it was still there, and no smaller. It was after she had seen that the loaf was no smaller that she lifted her eyes.
 
 She says too that she was angry. I have asked her whether she means that she was angry afterward, and she says that she does not. She was angry then, at once, lying on her front with the grit under her ribs, because he had left off in the middle of what she was saying and had not had the manners to mention it.
 

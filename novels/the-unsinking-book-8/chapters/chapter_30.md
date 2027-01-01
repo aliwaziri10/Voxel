@@ -52,7 +52,7 @@ Linnea did not answer. It was answer enough. The slow way had been the only one 
 
 "If it all comes at once," said the man with the leg, who had opened his eyes, "what happens up top?"
 
-None of us cared to tell him. I had seen what a little of it did. Ten persons had hung by a rope because two Lifts found themselves standing with their arms in the air and nothing in them. There were houses on the outer Terraces that sat on nothing else.
+None of us cared to tell him. I had seen what a little of it did. Ten persons had hung by a rope because two Loam men found the whole weight come on them at once with nothing in them to bear it. There were houses on the outer Terraces that sat on nothing else.
 
 I tried to think what those houses would do, and found that I could think of nothing else. My mother was up there. She would be waiting at the top of the lane for whatever we sent her, and what we were sending her was all of it at once. There were the people in the lane, and the people in their kitchens, and three hundred standing on the stair with their bundles, whom we had promised something on no better authority than our own.
 
