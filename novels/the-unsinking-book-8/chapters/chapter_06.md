@@ -42,7 +42,7 @@ He stood between the two of them. It can only have been for the space of two bre
 
 "I'm sorry, sir," he said over his shoulder to the front door. "I've got another one to see to."
 
-I came up after him with my belt half buckled. The hatch is a square of planks on two leather hinges. It has no bolt. Lucan let it fall behind us and lay down on top of it with his arms spread and his cheek to the wood.
+I came up after him with my line half tied. The hatch is a square of planks on two leather hinges. It has no bolt. Lucan let it fall behind us and lay down on top of it with his arms spread and his cheek to the wood.
 
 "Go on," he said. "Go. What are you looking at?"
 

@@ -40,7 +40,7 @@ She looked at them. They were an inch off the ledge.
 
 "It's been more than an hour since the first one."
 
-I added a stone to the belt. It was not a river stone, there being no river, and it did not do the work of one.
+I picked up a stone and put it in my coat pocket. It was not much of a stone, and it did not do much of the work.
 
 Sorrel had her ear to the wall. "They're not going on," she said. "The boots. Two have stopped."
 

@@ -14,7 +14,7 @@ He considered my mother, who was on the floor under the table with a measuring c
 
 It was the morning after the houses fell. He had sent word at breakfast that he would read at the hoist head, in form. Cindra had sent word back that anybody who wanted to read at her could do it where she could hear, and that she was not walking to the hoist. He could have read it in the road. I believe that he wanted the roof. A thing that has been read in a person's kitchen, with the person in it, is very hard to say you never heard.
 
-I was on the flags by the chimney. I had on the belt of river stones and a length of line to the table leg, and the crack ran past my hip, propped open in two places with wedges. Linnea sat at the table with the book. Sorrel sat on the fourth stair. Lucan stood by the back door with his arms folded, as far from his father as the kitchen allowed, which was about four paces.
+I was on the flags by the chimney. I had a length of line from my middle to the table leg, and the crack ran past my hip, propped open in two places with wedges. Linnea sat at the table with the book. Sorrel sat on the fourth stair. Lucan stood by the back door with his arms folded, as far from his father as the kitchen allowed, which was about four paces.
 
 His father did not look at him. He nodded to the clerk, and the clerk broke a seal and handed him a long sheet, and he held it well away from his eyes.
 

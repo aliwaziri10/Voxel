@@ -16,7 +16,7 @@ Her sack was empty and cold. She had folded it. I have never seen her fold anyth
 
 "She asked me the way to the Office. There is only one way. I didn't see that it was a matter for waking." She looked at the goose, and at me, and at the knot. "She has done that very neatly."
 
-I got the line off the bird at the cost of two bites, stuffed the end down my boot, and ran. It is not a thing that I do well. With the belt on I run like a sack of river stones, which I partly am, and without it I am liable to leave the road at the top of each stride. The ground did not help. It had risen all night, and the lane was no longer the slope that I had learned as a child. It went up where it used to go down.
+I got the line off the bird at the cost of two bites, stuffed the end down my boot, and ran. It is not a thing that I do well. If I hang on to the whole of my weight I run like a sack of river stones, and if I let go of any of it I am liable to leave the road at the top of each stride. The ground did not help. It had risen all night, and the lane was no longer the slope that I had learned as a child. It went up where it used to go down.
 
 I heard them before I came round the chandler's. It was not an angry noise. I could have managed an angry noise.
 
