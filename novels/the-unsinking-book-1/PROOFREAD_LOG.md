@@ -117,3 +117,8 @@ ch.40 READ. No change.
 2027-01-01 IST re-check: ch.2, 3, 5, 13 and one ch.8 line put back (not errors). ch.14 to 20 READ; ch.19 FIXED: practice palm is the left, as at the Stone.
 
 2027-01-01 IST CLAIM: Claude (chat with Zia), re-read of Book 1 ch.21 to 40 in batches of five, stamped after each batch. Stale after 12 hours with no stamp.
+ch.21 READ 2027-01-01. No change.
+ch.22 READ 2027-01-01. No change.
+ch.23 READ 2027-01-01. No change.
+ch.24 READ 2027-01-01. No change.
+ch.25 READ 2027-01-01. No change.
