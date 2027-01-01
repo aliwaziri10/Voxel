@@ -24,7 +24,7 @@ The knocking at the door was extremely civil. It was followed by a voice saying 
 
 "Then you'd best not be under the same roof as it when I open. I can't not open. I've had a Warden take a door off before, in the dead of winter."
 
-Lucan was on his feet. He had slept across the threshold of the back room, in a borrowed shirt. He looked at the front door and then up the ladder, where the loft is, and where there is a hatch that lets out on to the leads.
+Lucan was on his feet. He had slept across the threshold of the back room, in a borrowed shirt. He looked at the front door and then up the ladder, where the loft is, and where there is a hatch that lets out onto the leads.
 
 "Lucan," said a voice outside. It was not the clerk's. It was low and pleasant and entirely awake. "I know that you're there. I've asked them to wait while I speak to you."
 
@@ -64,7 +64,7 @@ I went after her at a crouch. I did not want to use a thing that I might need. I
 
 "Delver Valcourt!"
 
-"Then say Delver Valcourt," said Linnea, and jumped down on to the tanner's shed.
+"Then say Delver Valcourt," said Linnea, and jumped down onto the tanner's shed.
 
 At the third house the grays got ahead of us. One of them was Slate. I saw him kneel in the lane and lay both hands on the cobbles, and a flat slab of stone stood up out of the ground between the next two houses, as high as the eaves and then higher. A Slate wall cannot touch a person. It does not need to. It only has to be where the person was going.
 

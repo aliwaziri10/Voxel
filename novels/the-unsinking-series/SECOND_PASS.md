@@ -55,3 +55,10 @@ Read in full, forward (not reverse), for correctness, story logic, machine-like 
 - OPEN, not changed: ch.4 hen is in 'the hen's basket', then comes off 'under the boy's shirt'.
 - Machine-like habits: none rewritten.
 - NOTE: Books 6 to 8 still use 'on to' for movement in places; Books 1 to 5 mostly use 'onto'.
+
+## Stamp: 2027-01-01 IST, Book 8 ch.6 to 10
+Read in full, forward, for correctness, story logic, machine-like habits and rhythm (rhythm judged silently). Not a fact trace across books.
+- FIXED L5: movement 'on to' changed to 'onto' (ch.6 two, ch.8 two, ch.9 one, ch.10 one).
+- FIXED L4: ch.9 'She undid the first one' followed a stocking, so 'one' had no clear noun -> 'the first sack'.
+- ch.7: no fault found.
+- Machine-like habits: none rewritten.

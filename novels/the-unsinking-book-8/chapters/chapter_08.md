@@ -12,7 +12,7 @@ I brought the other leg over.
 
 It was not that I could not stop. I want to be exact about this, since it is going to be written down. Nothing had hold of me. There was no voice and no dragging, and I did not feel like a fish on a hook. I simply did not have a reason to go the other way. There had been a great number of reasons when I lay down: my mother's ankles, and Linnea's face, and the soot, and the business of not teaching anything to anybody while being unable to keep my fingers still. I could remember that I had had them. I could not remember what was so heavy about them.
 
-I stepped down on to the plate.
+I stepped down onto the plate.
 
 I know what the plate does to Lift. It drinks it. The first time I stood on it I felt all of me settle into the same place. This was not like that. This time it did not take everything at once. It took a sip, and waited for me to come on, and took another. Each step I went toward the middle I was a little heavier and a great deal easier. My bad palm stopped stinging. My back, which had not been right since the lift, lay down quietly. I walked between two of the leaning pillars and they hummed, very low, one on each side of me, and it was the friendliest sound.
 
@@ -98,7 +98,7 @@ He lay with the egg beside his nose and did not look at it.
 
 "It's the only thing I've ever had that anybody sent for," said Fitch, to the path. "Nobody sends for a person to eat things."
 
-My mother came up as the sun did. She came at a surveyor's pace, which she has got back entirely, never stopping and never hurrying, with her cord over one shoulder and my boots hung round her neck by the laces. Cindra must have told her which way the gate was swinging. She did not exclaim. She set down the boots. She stepped over us, and over the stile, and walked out on to the plate to the edge of the bowl, where she stood looking down at the two tracks in the dust, mine with its toes, and the broad smear where I had hauled him out.
+My mother came up as the sun did. She came at a surveyor's pace, which she has got back entirely, never stopping and never hurrying, with her cord over one shoulder and my boots hung round her neck by the laces. Cindra must have told her which way the gate was swinging. She did not exclaim. She set down the boots. She stepped over us, and over the stile, and walked out onto the plate to the edge of the bowl, where she stood looking down at the two tracks in the dust, mine with its toes, and the broad smear where I had hauled him out.
 
 The plate does nothing to my mother. She has no Lift and no Terrace. She knelt and measured the smear.
 

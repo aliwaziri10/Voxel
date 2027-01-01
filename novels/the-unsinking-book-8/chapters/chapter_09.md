@@ -94,7 +94,7 @@ She had been climbing from the hall for a day and a night. No load can go down w
 
 Hesper let herself down on the shelf beside her with a grunt, and they sat for a little without speaking, two women with bad feet. Then Maud pushed the lantern along to give her more room, and Hesper took off one of her own stockings, the thicker one, and held it out. Maud looked at it. "It's been worn," said Hesper. "Everything's been worn," said Maud, and put it on.
 
-She undid the first one and counted the loaves on to the shelf and counted them back. She did not remark on the number. She took the heel off one, looked at it, and put it in her apron pocket by itself.
+She undid the first sack and counted the loaves onto the shelf and counted them back. She did not remark on the number. She took the heel off one, looked at it, and put it in her apron pocket by itself.
 
 "Tell the big one that's my piece," said Maud. "He owes me."
 
