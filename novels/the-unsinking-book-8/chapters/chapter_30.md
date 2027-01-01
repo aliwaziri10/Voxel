@@ -34,6 +34,12 @@ He let go. The wedge went past my ear and I heard it strike the wall a very long
 
 When there were no more to burst the round hung for a while at a slant, higher on the east than the height of my knee, and roaring all along that side, and then it rocked back and shut with a blow that I felt in my teeth. It did not stay shut.
 
+We took stock, lying flat. The carter's arm was the worst of it. The cut ran from the wrist toward the elbow, and it did not spurt, which his friend told him was a good thing, in a voice that did not sound as if he had found anything good in it. Hesper could not tie it herself with the fingers that she had. She made the Counting Man do it with the neckcloth that had been under the hurt man's head, and told him where to pull and when to leave off pulling, and the Counting Man did exactly as he was told, counting the turns aloud. He seemed very glad to have them to count.
+
+Sorrel picked splinters out of Hesper's skirt. My aunt felt along the Floor for her stick as far as her arm would reach, and then lay with the hand stretched out where it had got to, as though the stick might yet come back to it.
+
+Linnea tried to help with the wedges that were left. There were none worth the trouble. She turned over two or three with the side of her wrist, that being all of the hand that she could bear to use, and found them split along their whole length, and pushed them away from her. Fitch gathered them up again notwithstanding. He put them in his hat.
+
 We got together at the north, where it moved least. The Speaker was already there, being in the middle of whatever direction one chose. She held her blanket down with both hands. Her hair had come altogether loose and stood up in the wind, and she looked less like a person who had governed anything than any person I have seen.
 
 "Read," said Cindra to Linnea. "Give her something to be sorry for. Bring it up level."
@@ -47,6 +53,14 @@ Linnea did not answer. It was answer enough. The slow way had been the only one 
 "If it all comes at once," said the man with the leg, who had opened his eyes, "what happens up top?"
 
 None of us cared to tell him. I had seen what a little of it did. Ten persons had hung by a rope because two Lifts found themselves standing with their arms in the air and nothing in them. There were houses on the outer Terraces that sat on nothing else.
+
+I tried to think what those houses would do, and found that I could think of nothing else. My mother was up there. She would be waiting at the top of the lane for whatever we sent her, and what we were sending her was all of it at once. There were the people in the lane, and the people in their kitchens, and three hundred standing on the stair with their bundles, whom we had promised something on no better authority than our own.
+
+"There's the other way," said Sorrel. She did not look at Linnea in saying it. "Somebody could sit on it. Like up top."
+
+The Speaker turned her head. "Somebody is sitting on it," she said. "It is not a thing that I recommend."
+
+She had held the seat down there for years by herself, and it was the first time that I had heard her speak of it as a thing that she disliked. No one had an answer for her.
 
 It was the boy who broke in upon this. "*Please,*" he called, "*the men on the rope want to know do you want the stage.*"
 
@@ -62,6 +76,8 @@ There was a consultation. It was a long one, and the round banged twice while it
 
 I did not ask. I had heard him perfectly well, and so had she.
 
+The one chain ran up out of sight, and I followed it with my eye as far as the lamp would go. A link that is chafing does not look any different from below. I have gone up and down worse places than that under my own power, and could judge the height very well, and I could not make the knowledge of any use. If I had had the Rise I should have taken them up one at a time, the hurt man first, and grumbled, and been done by supper. I tried for it, although I knew better. I felt for my own weight, and there it all was, every pound, lying upon my hips and knees where it had lain since we crossed the line. I had no more say in it than a sack of meal has.
+
 We were ten on the lid. I counted us, though I knew the number. There was my aunt, without her stick. There was Hesper. There was Sorrel, who had come down here to be sat in a chair and had not been, and Linnea, who could not close either hand, and Fitch, who was two persons' weight and had one arm to hold a rail with. There was the carter with the broken leg and his friend with the opened arm. There was the Counting Man. There was the old woman, who could not leave unless a person took her place, and there was me.
 
 "Well, it's not me," said my aunt at once. "I've only just got comfortable."
@@ -71,6 +87,16 @@ We were ten on the lid. I counted us, though I knew the number. There was my aun
 Hesper said that she had come down with the child and would go up with the child or not at all, and Sorrel, who had my shirt in her fists, said that she was not going anywhere, she was tied. She showed them the knot. The man with the ears said that he would stop by his friend. His friend told him not to be a fool, and was told that he was one himself, lying there with his leg in two bits and giving orders.
 
 It might have gone on so until the post gave way. Each of them had a perfectly good reason, and I watched them bring out their reasons one after another, and saw that no one of them was going to be the person who said, I will go and you will not.
+
+Fitch wished it to be understood that he was not refusing. He only pointed out that if he went up he would take two places, and that it seemed a shabby thing to take two places with one arm, and that besides there was nobody down here who knew how to make the meal go round. Hesper told him that there was no meal. He said that it would want making go round all the more. The Speaker said nothing at all. She had no need to, not being able to go, and she listened to the rest of us with great attention, turning her face from one to the next.
+
+The hurt man had his say after that. He said that he would be no use at the top, since he could not walk, and no use on the stage, since he could not stand, and that it was a waste of a place to haul up a man who would only have to be laid down again at the other end. His friend asked who would set his leg if he stopped down here. He said that it could stop as it was. His friend looked at it, and then at him, and did not trouble to reply.
+
+The Counting Man took no part. He had his hand back upon the Floor and was waiting, with his lips a little open, for a count to come to him out of the noise. None came.
+
+I watched the round while they talked. It had given up any pretense of lying flat. It stood on the east as high as a man's shin and fluttered there, and dropped, and stood again, and at every drop the jolt came up through my ribs and clicked my teeth together. The crack under it had grown a lip. I could have put two fingers into it, if I had had two that would do what I told them. Each time I thought that we had heard the worst of the noise, there was a deeper one behind it, a long way down, like a person drawing breath to begin again.
+
+Sorrel had given up holding her finger. She had both fists wound in my shirt now and her face against my shoulder. "Is it long?" she asked. I said that I did not think so, and she nodded, and seemed to find that an honest answer.
 
 Then they left off. I do not know which of them was first. My aunt looked round, and then Hesper looked where my aunt was looking. Fitch turned the whole upper half of himself. The hurt man rolled his head on the folded neckcloth. They had all of them some cause to think very little of my judgment, and two of them had it from that same day.
 

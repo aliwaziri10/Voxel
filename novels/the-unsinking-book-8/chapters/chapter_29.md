@@ -40,6 +40,12 @@ Up there the thing had hardly begun. Maud was in the chair, and it had taken hol
 
 Somebody gave it to her. She set it on her knees.
 
+The lantern had wanted trimming for some time and she trimmed it. She says that this was the first thing that she did as holder of the hall, and that she did it because she could not think what else there was to do in a chair. The stone was warm where the blanket did not cover it. She had expected cold. She had expected a great many things, having heard the rest of us upon the subject, and chiefly she had expected to be frightened, and what she noticed instead was her ankle. It had nowhere to rest. She tried it out straight, and then with the heel drawn under her, and then she asked whether somebody could bring a box.
+
+They brought an empty bread crate. It was handed in over Lucan from person to person, and the last person would not come past the door post, and pushed it the rest of the way along the floor with a rail end. She got her heel upon it. By and by she asked for bread as well, and that was passed in on the same rail, and she broke it on her knee and ate it, looking straight in front of her.
+
+The Sergeant says that it was that which settled the passage. People had been standing with their mouths open, and one or two had begun to weep, and a man at the back was telling those behind him that the whole hill would be down by noon. When they heard that the lame woman had asked for a box, and had complained that the bread was hard, they left off. Several of them sat down.
+
 "Do you know what you've done?" said Lucan. He had got to the threshold on his hands. "You can't get up. Not without another person's weight to go in. Maud, there's nobody on the list who's here."
 
 "Then you'd better find the list," said Maud. "It's got my writing on it."
@@ -49,6 +55,14 @@ Somebody gave it to her. She set it on her knees.
 "I said I wouldn't go down there and be company for him." She did not look to her left. "I'm not, am I?"
 
 She was not crying. The Sergeant says that she was, and Lucan says that it was the dust. Maud says that she asked somebody to do up the man's coat, because it was hanging open and it looked very badly, and that nobody attended to her, and that she could not reach to do it herself without leaning his way. In the end she did lean. She did up the two lower buttons. When she came to the upper ones she felt for a moment inside, where the lump had been, and there was nothing there.
+
+She made the people in the doorway stand back so that the air could get in. Then she wanted to know who was holding the lamp, and why it was being held so that it shone in her eyes, and whether the barrows had been brought away from the stair, where somebody was certain to fall over them. She was told. She had a number of further remarks. It came to the Sergeant, listening to her, that he had not heard so many orders given in that passage since he had given his own, and that hers were being obeyed rather more promptly.
+
+Once in the middle of it she stopped, and sat for some moments without speaking, and the floor gave a small shudder under all of them, and she began again at once about the barrows.
+
+No one remarked upon it. The Sergeant went to see about the barrows.
+
+Lucan had not moved from the threshold. He says that he lay there working out how long a person could be expected to sit with that knee, and that ankle, and did not like the answer. He asked her how she was. She said that she had been worse. He asked her when. She thought about it honestly, and said that she could not just then remember, but that whenever it was she had not had a person lying on the floor looking at her and asking foolish questions.
 
 Delver Valcourt was standing by the water butt. He had the roll under his arm again. He had moved toward the lamp, and he was turning a gray band of stone over and over in his fingers, looking at the crack in it, which ran from one edge to the other. The expression on his face was that of a person who has bought a thing at a distance and now has it in his hand, and finds it smaller than he had pictured.
 
@@ -62,8 +76,16 @@ Delver Valcourt was standing by the water butt. He had the roll under his arm ag
 
 The Sergeant took a step toward him. There were fifty people in the passage who would have taken the thing from him by main force, and very likely broken it further in doing so, or broken him. Delver Valcourt regarded the Sergeant with polite interest. Then he held the cuff out over the floor, which is stone, between his finger and thumb.
 
+Nor did any of them move to try. A carter who had come up from the stair with a sack on his shoulder set the sack down very gently, as though a jar of the floor might do the thing a harm, and the woman who was standing over the bread put out her arm to hold back those behind her. It is an odd thing to see fifty people made careful by one old man's thumb. Lucan, who was lowest and nearest, measured with his eye the distance to his father's ankle, thought about his knee, and let his chin down again upon his wrist.
+
 "It has one fault already," he said. "I should not try it with another."
 
 The Sergeant stopped. None of them knew what would come of it if the thing were in pieces, and nor do I. I have asked the Speaker, and she said that she had never dropped it.
+
+He tried talking instead. He is not a talker, and it is to his credit that he attempted it. He said that the old gentleman had evidently had a trying day, and that there was bread, and a stool, and that a man of his years ought not to be on his feet with the floor going up and down. Delver Valcourt thanked him. He said that he would sit when the matter was regular, and that nothing need delay its being regular but the want of a clerk and a fair sheet of paper. The Sergeant said that there was no paper to be had, which was untrue, and Maud, from the chair, told them that Linnea had the book and that Linnea was underground and they could whistle for it.
+
+"The book," said his father, "will not be required."
+
+Lucan says that it was at this point that he understood what the old man was about. It was not the sitting that he wanted, nor the hall, nor even the shutting of the door. He wanted it written somewhere that the woman was there by his leave, so that whatever she held she held from him, and whoever came after her should have to come and ask. He would have let her sit until she died of it, and been very polite, provided that the paper was in order.
 
 So there they stayed. Maud sat with her lantern. The dead man sat by her. Lucan lay across the threshold, and the passage was full of people holding bread, and in the middle of all of it stood one old man in a clean collar with the whole Office of the Speaker between two of his fingers. He looked about him for the tin cup, found that he had left it on the floor, and set it back upon the butt where it belonged.
