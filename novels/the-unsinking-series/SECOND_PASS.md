@@ -76,3 +76,6 @@ Read in full, last to first, lenses L2 and L4 by eye (no written per-scene table
 
 ## Stamp: 2027-01-02 IST, repeated 'a long while / moment / time' (AI give-away check)
 Only chapters with four or more were touched; the first two in each stayed, and literal uses stayed. 27 changed. This is one pattern, not a full give-away check or a proofread of those chapters.
+
+## Added 2027-01-02: lens L6 AI HABITS
+Read against novels/HUMAN_WRITING.md, including its Wikipedia section. Do it in the same read as the other lenses, from Book 7 ch.40 back. Book 8 stamps made before this date do NOT include L6, so Book 8 still needs it. Change only where habits bunch up and the change keeps the narrator's voice.

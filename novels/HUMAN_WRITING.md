@@ -50,3 +50,13 @@ Run `python scripts/novel_guard.py --config novels/<book>/writer_config.json --c
 ## Before saving a chapter
 
 Scan the draft for: em dashes (zero), "not X but Y" lines (zero), triple negations (zero), triplets (only where the content has three), self-echoes, hedge fillers, and stock phrases. If three or more of these show up in one paragraph, rewrite that paragraph from its point instead of swapping words.
+
+## Added from Wikipedia's "Signs of AI writing" (checked 2027-01-02)
+
+Source: Wikipedia's field guide for editors, read through secondary summaries (the full guide page was not opened). It warns that no single sign proves anything, and that stripping surface signs does not cure weak writing. The list changes as models change, so look again every few months.
+
+- **Inflated meaning.** A plain event said to mark, prove or stand for something larger. Let the event stand.
+- **Sales-brochure description.** Praise words where a seen detail belongs.
+- **Wider negative parallelism.** Also catch it split over two sentences ("It was not X. It was Y.") and in threes ("No X, no Y, only Z").
+- **Vague sources.** "People said", "it was known", with nobody named, unless the vagueness is the point.
+- **Habits of our own books, from counts.** "very", "a long while", "as though", "said nothing", "it was not X. It was Y". Thin them where they bunch up. Keep them where the narrator's voice needs them; never replace by search alone.
