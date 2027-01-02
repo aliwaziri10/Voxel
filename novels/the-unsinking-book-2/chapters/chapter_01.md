@@ -16,7 +16,7 @@ He held the belt to the lantern and turned it until the dark stone with the pale
 
 "No. They come when they come, and they don't come for wanting." He looked at me over the lantern. "I only say that you'll be counted. A boy with no Band wears his Band on his hip, and anyone who looks can read it."
 
-I buckled it on. It had been a summer of small things. I had learned to let a sack of grain down onto the shed step without a sound, and to lift one and keep the cold in my wrist to myself afterward. I could rise on purpose, a little. What I couldn't do was go anywhere once I had risen. I went up, and I came down, and in between I was a cork on a pond, turning with whatever the air felt like doing.
+I buckled it on. It had been a summer of small things. I had learned to let a sack of grain down on the shed step without a sound, and to lift one and keep the cold in my wrist to myself afterward. I could rise on purpose, a little. What I couldn't do was go anywhere once I had risen. I went up, and I came down, and in between I was a cork on a pond, turning with whatever the air felt like doing.
 
 "There's a notice on the gate," said Anselm.
 

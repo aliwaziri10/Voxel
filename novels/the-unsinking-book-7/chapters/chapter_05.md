@@ -140,7 +140,7 @@ Without any weight but its own the rope howled. There was a brake of the founder
 
 Nothing was broken. The young Warden said, "Aaa," once, very softly, and then seemed pleased with how short it had been.
 
-We came out on to a shelf above the Fourth landing with the light still good. Fitch set about a fire. I sat against a rock, feeling uncommonly well. I had paid for that landing with a hard pull, and I knew how I pay, and here I was with my boots on the ground and nothing the matter. I even helped Fitch with the pot. I held the handle and watched it.
+We came out on a shelf above the Fourth landing with the light still good. Fitch set about a fire. I sat against a rock, feeling uncommonly well. I had paid for that landing with a hard pull, and I knew how I pay, and here I was with my boots on the ground and nothing the matter. I even helped Fitch with the pot. I held the handle and watched it.
 
 He had cut one of the onions and was telling me that you could make an onion last three days if you were firm with it, when the handle began to travel upward, and so did I.
 

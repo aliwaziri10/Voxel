@@ -104,7 +104,7 @@ He nodded slowly. He did not seem to take it amiss. He leaned across, with great
 
 "I'll think," said Fitch, and put it on top of the egg.
 
-It was Sorrel who saw the birds. She did not know what she was seeing at first, and nor did I. They were the ordinary brown ones that live in the gutters of the market and come out on to the Rim for crumbs, and that turn back when they reach the edge, every one of them, as though they had struck a window. A flock of them had gone up in alarm at the noise. It swung out over the lane toward the Well. I watched for it to turn. The leading ones reached the lip, and passed it, and went on.
+It was Sorrel who saw the birds. She did not know what she was seeing at first, and nor did I. They were the ordinary brown ones that live in the gutters of the market and come out on the Rim for crumbs, and that turn back when they reach the edge, every one of them, as though they had struck a window. A flock of them had gone up in alarm at the noise. It swung out over the lane toward the Well. I watched for it to turn. The leading ones reached the lip, and passed it, and went on.
 
 They went on a long way. They did not seem to know what they were doing. Once the whole flock wheeled in a fright, as if it had noticed how much air there was underneath, and then it thought better of it, and went on again toward the far side, getting smaller, until I could only find it by the flicker when they all turned together.
 

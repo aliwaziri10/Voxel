@@ -120,7 +120,7 @@ On the landing behind me, Brindle's palms came up off the stone with a sob.
 
 I didn't hear him properly. I was already flat on my chest at the edge, with the dust in my mouth and the lip cutting me under the ribs, and both my arms out over the drop, and I had her.
 
-I had her by the left wrist, with both hands, and the weight came onto my shoulders all at once, and it was a girl and a brace and a coat and the whole of a morning. It was the heaviest thing I have ever held. She wasn't light. She was nothing at all like light. My boots, which had been lifted off the stone since dawn, came down and found it and braced against the broken rail post as if they had never left.
+I had her by the left wrist, with both hands, and the weight came on my shoulders all at once, and it was a girl and a brace and a coat and the whole of a morning. It was the heaviest thing I have ever held. She wasn't light. She was nothing at all like light. My boots, which had been lifted off the stone since dawn, came down and found it and braced against the broken rail post as if they had never left.
 
 "Got you," I said.
 

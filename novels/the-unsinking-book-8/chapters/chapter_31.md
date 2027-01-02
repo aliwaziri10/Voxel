@@ -68,7 +68,7 @@ He caught the edge of the stage as it came in, hooked his elbow over the rail, a
 
 He dug in his heels against the lip of a sunk flag, and there we held.
 
-The man with the leg had to go first, since he would need the middle. His friend with the opened arm would not leave the work to the rest of us, and took him under the shoulder with his sound hand, and the Counting Man got the good foot. I got my elbows under his hips. We waited for the round to shut. It shut, and we ran him across the space like a rolled carpet, and he screamed once, all the way, and on to the stage he went.
+The man with the leg had to go first, since he would need the middle. His friend with the opened arm would not leave the work to the rest of us, and took him under the shoulder with his sound hand, and the Counting Man got the good foot. I got my elbows under his hips. We waited for the round to shut. It shut, and we ran him across the space like a rolled carpet, and he screamed once, all the way, and on the stage he went.
 
 "You mind that post," his friend told him.
 
@@ -92,7 +92,7 @@ My aunt would not be carried. She crawled. She crawled with great dignity and ve
 
 "Feed that girl," said Cindra. "Both of them." She meant Sorrel and Linnea. Then she looked past me to where the Speaker lay under the blanket, and was quiet for a moment. "And that one. Somebody ought to have fed her years ago."
 
-She rolled on to the stage. Fitch let go, and the stage swung out over the gap, and the post groaned from the top of its lashing to the bottom.
+She rolled over on the stage. Fitch let go, and the stage swung out over the gap, and the post groaned from the top of its lashing to the bottom.
 
 "*Haul!*" I shouted.
 
@@ -124,7 +124,7 @@ So the stage was done. We had been ten and we were eight, and whatever was comin
 
 The boy did not stop after that. He was our ears and our eyes together, and since nothing could be got down to us but words, he was given a great many of them. He stood far up over our heads and called them one after another, beginning each time with his *please*, while the round flew up and slammed, and I lay across it with the others and passed them on to those who could not hear.
 
-The news from the top was bad. The wind that stood the lid up on edge was not staying with us. It went up the Well. On the outer Terraces, where the houses sit on nothing else, it had got underneath things. A washing floor had gone from the Fourth, with the washing. *Please,* the outer houses were coming out on to the road. *Please,* there were carts all the way up from the Third landing that was, and people with beds on their backs, and a man leading two goats who would not give way to anybody. *Please,* they were leaving the towns. They were not going anywhere. There was nowhere for them to go to, since the thing that they were running from was under all of it, but they were going.
+The news from the top was bad. The wind that stood the lid up on edge was not staying with us. It went up the Well. On the outer Terraces, where the houses sit on nothing else, it had got underneath things. A washing floor had gone from the Fourth, with the washing. *Please,* the outer houses were coming out into the road. *Please,* there were carts all the way up from the Third landing that was, and people with beds on their backs, and a man leading two goats who would not give way to anybody. *Please,* they were leaving the towns. They were not going anywhere. There was nowhere for them to go to, since the thing that they were running from was under all of it, but they were going.
 
 "They'll be at the Rim by night," said Hesper. "And then what? Over?"
 

@@ -46,7 +46,7 @@ He had risen. He stood outside the ring of us, very upright, covered in dust fro
 
 Ferrow stood a moment longer. I thought that he would argue, for it was a good argument. It was even true. Instead he bowed his head, exactly as he might have done to a Warden who had ruled against him, and walked to the edge of the light, and sat down with his back to us.
 
-And still the hand did not move. Water dripped. Fitch looked at Sorrel, and Sorrel looked back at him and shook her head a very little, toward Lucan. He looked at Lucan. Lucan said, "Don't you dare consider me, I'm perfectly well," in a thread of a voice, and shut his eyes. Fitch looked at the crust. Then he got up on to his knees, turned right round with his back to both of them, shuffled two paces over the floor, and held it to the Speaker's mouth.
+And still the hand did not move. Water dripped. Fitch looked at Sorrel, and Sorrel looked back at him and shook her head a very little, toward Lucan. He looked at Lucan. Lucan said, "Don't you dare consider me, I'm perfectly well," in a thread of a voice, and shut his eyes. Fitch looked at the crust. Then he got up on his knees, turned right round with his back to both of them, shuffled two paces over the floor, and held it to the Speaker's mouth.
 
 She turned her face away. It left a wet mark on her cheek.
 

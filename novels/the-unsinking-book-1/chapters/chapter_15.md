@@ -38,7 +38,7 @@ I picked up a coil of rope that didn't need moving and carried it down the aisle
 
 Behind the bars the racks stood three high, and on the racks lay pale crates, each as long as a man, with a mark burned into every lid: a circle, a hub, eight spokes. I had known they would be there. It was different to see them. My mouth went dry.
 
-The crate on the bottom rack rested an arm's length from the bars. A nail had split its lid down one side, and through the crack, packed in straw, I could see a slab of gray rock the size of a loaf. A broken corner of it was shedding grit onto the floor.
+The crate on the bottom rack rested an arm's length from the bars. A nail had split its lid down one side, and through the crack, packed in straw, I could see a slab of gray rock the size of a loaf. A broken corner of it was shedding grit on the floor.
 
 I knelt as if to tie my boot. My belt chose that moment to speak. Eight river stones struck the bars together with a sound like a small bell, and I clamped my palm over them and held my breath until the vault had stopped listening.
 
@@ -76,7 +76,7 @@ A white cloud rolled down the aisle between the shelves. Out of it came Fitch's 
 
 The storekeeper let go of my wrist and went up the aisle at a speed that nobody would have believed of him, with his burned thumb raised out of harm's way. I followed at the pace of a boy with no reason to run.
 
-Fitch stood in the middle of a white drift, floury to the eyebrows, with his arms out from his sides like a man who has just been told he is a ghost. The top sack had burst, and the sacks beneath it had burst in sympathy. The flour hung in the lamplight and came down slowly, onto the tally and the shoulders of the apron.
+Fitch stood in the middle of a white drift, floury to the eyebrows, with his arms out from his sides like a man who has just been told he is a ghost. The top sack had burst, and the sacks beneath it had burst in sympathy. The flour hung in the lamplight and came down slowly, on the tally and the shoulders of the apron.
 
 "I didn't know they were still full," said Fitch.
 

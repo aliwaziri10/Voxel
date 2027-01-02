@@ -46,7 +46,7 @@ Nobody breathed, in a room that eats breath. Then Ferrow smiled at the little sc
 
 "So it does," he said. "It's why I admire it. And now the man."
 
-I took the belt from the hook and buckled it on, and the new stone settled on my hip like a small hard hand, and I stepped up onto the iron plate in the floor.
+I took the belt from the hook and buckled it on, and the new stone settled on my hip like a small hard hand, and I stepped up on the iron plate in the floor.
 
 The beam didn't stir. Ferrow, in his gloves, slid the little brass weight along the arm, one notch and then another, and the arm swung and found its balance by degrees, as a sleeper finds a position. I stood as I had stood on the lip of the shaft with a line on me, knees soft, hands loose, eyes on nothing. I said the gate in the place where my wrist answered, and the Hall answered as it had before, a quarter of a murmur from a long way down a well, and my heart did a small, very bad thing.
 

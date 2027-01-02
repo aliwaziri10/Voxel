@@ -32,7 +32,7 @@ There was time for the leg. I wouldn't carry her up a hill with it hanging. I to
 
 I didn't tell her. I put it away, with the other things that I didn't know what to do with, and I took the loaf from the shelf and the two blankets that were dry and Sorrel's coat, and I rolled them into a bundle, and Sorrel put the whole thing inside her shirt like a woman hiding a cat.
 
-The bed wouldn't go through the door, so we took the door. I knocked the pins out of the hinges with the heel of my one boot. We laid it on the floor, and Cindra rolled onto it, and said another word that I hadn't known she possessed. I tied her down with the rope from the well bucket. Then I knelt at the head and laid my hands on the wood, one each side of her hair, and let the weight out of her and the door together.
+The bed wouldn't go through the door, so we took the door. I knocked the pins out of the hinges with the heel of my one boot. We laid it on the floor, and Cindra rolled over on it, and said another word that I hadn't known she possessed. I tied her down with the rope from the well bucket. Then I knelt at the head and laid my hands on the wood, one each side of her hair, and let the weight out of her and the door together.
 
 It hurt. That was new. It wasn't the drunken airy feeling, or not only that. It was a thin ache along the bones of my arms, as though they were being drawn out longer. I had spent the night spilling myself into iron under a hill, and there wasn't much left to pour, and what there was came out slowly. The door rose a hand, and two hands. My feet left the floor. Sorrel took hold of the latch in front and pulled.
 

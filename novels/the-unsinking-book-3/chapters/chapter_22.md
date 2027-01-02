@@ -16,7 +16,7 @@ The Reckoning House was one room cut square into the rock, with a ceiling I coul
 
 "Master Dross may weep outside," said Haskell. "Sit."
 
-We sat, on three stools that had been made for people a good deal smaller than Fitch. He folded himself onto his like a carpenter's rule. Haskell didn't sit. She went along the shelf, touching the spines without looking at them, and drew out one ledger and laid it on the table in front of me. The cover was plain. It had been opened so often that the boards had gone soft.
+We sat, on three stools that had been made for people a good deal smaller than Fitch. He folded himself on his like a carpenter's rule. Haskell didn't sit. She went along the shelf, touching the spines without looking at them, and drew out one ledger and laid it on the table in front of me. The cover was plain. It had been opened so often that the boards had gone soft.
 
 "The Rib tally," she said. "In my hand, and in my mother's before it. The House keeps its own count of the Ribs, as it keeps the count of the lamps and the carts and the loaves. The Master of the Ribs keeps another. For many years the two agreed, because they were the same count."
 
@@ -68,7 +68,7 @@ Fitch put up his hand like a boy in a schoolroom.
 
 "Because the Ribs aren't the whole of it, and I was about to come to it." She looked at him with very nearly approval. "A good question. Auditor, you may close your mouth. Come with me."
 
-She took a lamp from a hook and led us through a low door at the back of the room, and down a passage so narrow that Fitch went sideways, and out onto a landing.
+She took a lamp from a hook and led us through a low door at the back of the room, and down a passage so narrow that Fitch went sideways, and out on a landing.
 
 I had been on the Stair before. I had come down it, eight flights from Clay town to the Shelf, with a rail on the open side and a wall on the other. I hadn't seen it like this, from the foot, in the gray before the lamps were lit, with the whole of it going up over my head into the dark.
 

@@ -172,7 +172,7 @@ He stood with the page open. The ground lifted him and put him back, and he did 
 
 "That's your Speaker," said Linnea. "The one that's past being read to."
 
-He shut the book. For a moment the whole of his clean, careful face came loose, and I saw a man who had lost half his house and did not know what was under it. I thought that he would give it to her. She thought so too. She had got up onto her bad knee with her hand out.
+He shut the book. For a moment the whole of his clean, careful face came loose, and I saw a man who had lost half his house and did not know what was under it. I thought that he would give it to her. She thought so too. She had got up on her bad knee with her hand out.
 
 He put the book back in the case and turned the key.
 

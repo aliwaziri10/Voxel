@@ -82,7 +82,7 @@ He chewed.
 
 "That's honest," said Dross.
 
-"It's the only thing I'm sure of." She turned the pole. "Warden Dross, you have twelve. There are seven hatches in the wall, one under each landing, on the wall side. I want each one sealed with a slab as soon as the front party stands a landing above it, so that nobody comes out of the wall onto a stair we've already climbed. Seven draws. That leaves five for whatever else."
+"It's the only thing I'm sure of." She turned the pole. "Warden Dross, you have twelve. There are seven hatches in the wall, one under each landing, on the wall side. I want each one sealed with a slab as soon as the front party stands a landing above it, so that nobody comes out of the wall on a stair we've already climbed. Seven draws. That leaves five for whatever else."
 
 "That's irregular," said Dross.
 

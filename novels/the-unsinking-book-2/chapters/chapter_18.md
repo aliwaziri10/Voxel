@@ -38,7 +38,7 @@ Anselm hadn't moved. He sat with his chin on the end of the broom handle and wat
 
 "That's a drill for a man who means to push," he said. "He won't push. He didn't push yesterday." He walked up and planted himself in front of the ring with his hands folded, which he never does, and I saw that he was going to do a dreadful thing. "Good morning, Master Thale."
 
-It was Ferrow's voice. It was the shape of it, with the music taken out, the way a tune is copied onto a hoe handle, correct and flat. Fitch made a noise into his sleeve.
+It was Ferrow's voice. It was the shape of it, with the music taken out, the way a tune is copied on a hoe handle, correct and flat. Fitch made a noise into his sleeve.
 
 "You're pale," said Anselm. "Have you slept? I do worry. A boy so young, and so much asked of him. I find the Hall very restful, and I should so like you to find it so."
 
@@ -52,7 +52,7 @@ Linnea's pencil slipped. I held the hook. I held it with the whole front of my h
 
 "Fitch."
 
-Fitch cleared his throat. He took a long breath and a large step toward the ring, and he said, in the soft low voice people keep for horses, "Em, I think you're very brave, and I've brought you a bun," and his boot found the handle of the hoe that had been leaning on the sacks all week. The hoe skidded one way and Fitch fell the other. His elbow caught the back board, and the four bean nails that held Linnea's columns gave up together, and the whole of her month fell onto the shed floor like a flock of paper birds.
+Fitch cleared his throat. He took a long breath and a large step toward the ring, and he said, in the soft low voice people keep for horses, "Em, I think you're very brave, and I've brought you a bun," and his boot found the handle of the hoe that had been leaning on the sacks all week. The hoe skidded one way and Fitch fell the other. His elbow caught the back board, and the four bean nails that held Linnea's columns gave up together, and the whole of her month fell to the shed floor like a flock of paper birds.
 
 Nobody said anything.
 

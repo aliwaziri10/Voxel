@@ -34,7 +34,7 @@ I knew the pan. Five scratches on the rim, and a long mark across the fourth. It
 
 "Good morning, Master Thale."
 
-Ferrow had been standing at the beam with his back to me and the gray book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft gray gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from two days before, exactly: the tune copied onto a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
+Ferrow had been standing at the beam with his back to me and the gray book open on his glove. He turned. He was exactly as he always was, the clean coat and the soft gray gloves and the smile that arrived before the rest of the face and left the book out of it. And his voice was Anselm's voice from two days before, exactly: the tune copied on a hoe handle, correct and flat. For one dreadful moment I heard both of them at once, and the inside of my cheek took the whole of it.
 
 I looked at the beam. Cindra had said that a beam can't smile. She was right. I could feel the man doing it at the side of my face, like a lamp.
 
@@ -64,7 +64,7 @@ I unbuckled it. I had done it a thousand times, and my fingers didn't know how. 
 
 "And now the man," said Ferrow.
 
-I took the belt from the hook and buckled it on, and stepped up onto the iron plate in the floor, and the plate said nothing at all.
+I took the belt from the hook and buckled it on, and stepped up on the iron plate in the floor, and the plate said nothing at all.
 
 The Hall didn't hum. The beam didn't stir. It hung on its chains over my head with the brass loaf waiting on its dais beside the plate, and Ferrow, in his gloves, slid a small brass weight along the arm one notch and another, and the arm swung and found its balance by degrees, as a sleeper finds a position. I made my face into a thing that looks at a beam. I said the gate, in the place where my wrist had always answered, and nothing answered, and I said it again, and knew that I was saying it to a locked door.
 
@@ -86,7 +86,7 @@ Linnea dropped her ledger.
 
 I don't know how she did it. She has told me since that the chain slipped. It was an iron chain, a hauler's chain, a yard long, and it hit the stone with a sound that the Hall took and flattened, a dull heavy thump like a door shut in a house with no rooms, and the pole she had propped against her stool went down after it with a crack. Every head turned. Lowell's turned. The storekeeper's turned, and his pen went across his page. Ferrow's turned last, slowly, and he looked at Linnea on her knees among her papers with her face quite blank, and in that one breath, with nobody looking at me, I put my boot flat on the iron plate and found the gate.
 
-It was the plate. It was the plain black iron under my feet that had been laid before the House was built and had borne the weight of a hundred years of people without comment, and I put everything I had that I didn't have onto it, and it was there. It was exactly there. The weight came up through my boots like water into a pail.
+It was the plate. It was the plain black iron under my feet that had been laid before the House was built and had borne the weight of a hundred years of people without comment, and I put everything I had that I didn't have on it, and it was there. It was exactly there. The weight came up through my boots like water into a pail.
 
 "I'm so sorry," said Linnea. "The chain."
 

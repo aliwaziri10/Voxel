@@ -104,7 +104,7 @@ I could think of nothing to say that was not a lie or an insult. I had told him 
 
 "I've got knees."
 
-He lay a long while. The dust stirred by his mouth. Then he got his hand under him and pushed, and nothing happened, and he pushed again, and the second time he came up on to one knee with a noise that I have only heard from cattle.
+He lay a long while. The dust stirred by his mouth. Then he got his hand under him and pushed, and nothing happened, and he pushed again, and the second time he came up on one knee with a noise that I have only heard from cattle.
 
 He did not go on at once. He knelt there with his head hanging, and when he spoke again it was to the gravel.
 
@@ -138,7 +138,7 @@ He appeared to take this in for the first time, and it affected him more than th
 
 "*Once.*"
 
-He stood up. It took him three tries, and at the third he swayed out over the gully so far that Sorrel shrieked and hauled on the line, which did no good to anyone, and then he swayed back. He did not go quickly after that. He went a step, and stood, and went a step. He said nothing about pudding. He counted nothing either; I listened for it. He only looked at the next stone, and put his foot on it, and when it was there he looked for another. The sweat ran off his ear on to my lip. Once he stopped for so long that I thought he had gone to sleep.
+He stood up. It took him three tries, and at the third he swayed out over the gully so far that Sorrel shrieked and hauled on the line, which did no good to anyone, and then he swayed back. He did not go quickly after that. He went a step, and stood, and went a step. He said nothing about pudding. He counted nothing either; I listened for it. He only looked at the next stone, and put his foot on it, and when it was there he looked for another. The sweat ran off his ear on my lip. Once he stopped for so long that I thought he had gone to sleep.
 
 "How far is it?" I said.
 

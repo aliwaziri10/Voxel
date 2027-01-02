@@ -146,7 +146,7 @@ Lucan went. I listened to his boots all the way to the arch, and he didn't hurry
 
 "Nod gently," said Fitch. "Walls remember."
 
-Nobody spoke. Then Linnea drew the nail out of the seat, and it came with a little rusty cry. She set the pin in its place, with two fingers, as if it were glass, and lowered the arm onto it. She hung the scale, and it swung, and settled.
+Nobody spoke. Then Linnea drew the nail out of the seat, and it came with a little rusty cry. She set the pin in its place, with two fingers, as if it were glass, and lowered the arm on it. She hung the scale, and it swung, and settled.
 
 "Fitch. Your cuff."
 

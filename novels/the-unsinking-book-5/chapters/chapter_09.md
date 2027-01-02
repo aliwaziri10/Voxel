@@ -56,7 +56,7 @@ He wrote us in the same level hand that he writes everything, saying each name a
 
 "I've never underlined anything in this Book," he said.
 
-I looked at my name with the line under it. For three springs I had tried to get it onto a list that mattered, in somebody else's hand, and on the second day of this one my name had been struck off the Rite list. It hadn't occurred to me that a man could write me out of a book on purpose, with a stroke under it, and that it would feel like being let into a room.
+I looked at my name with the line under it. For three springs I had tried to get it on a list that mattered, in somebody else's hand, and on the second day of this one my name had been struck off the Rite list. It hadn't occurred to me that a man could write me out of a book on purpose, with a stroke under it, and that it would feel like being let into a room.
 
 Linnea stepped up beside me. She took a folded sheet from inside her ledger, her fair copy of the House's last column, and held it out. Lowell opened the binding behind page eleven with a thumb and slid the sheet in so neatly that the Book didn't seem to notice.
 
@@ -110,7 +110,7 @@ The seventy fathoms were where Vey had said, in four sacks painted BEDDING, DAMP
 
 "Thirty-nine?"
 
-"I was keeping watch." She heaved a sack onto his shoulder. "Seventy fathoms, damp, by order. Mind you bring the sacks back."
+"I was keeping watch." She heaved a sack on his shoulder. "Seventy fathoms, damp, by order. Mind you bring the sacks back."
 
 The second cord was against my ribs again, under my shirt. Fitch had cut it out of its bun that afternoon with the bread knife, and had not spoken of the crust since.
 

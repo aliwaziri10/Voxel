@@ -6,7 +6,7 @@ He didn't give me the chance. Garrick Vask knelt on the head landing with his ha
 
 "Do come along, Pennywhistle," said Ferrow. "I believe you have very little time."
 
-He had less than that. Fitch got his chest over the top step and rolled Brindle off onto the Shelf like a barrel. He turned, on his knees, and took Linnea by both forearms, and she let him. He hauled. Her boots cleared the edge, the brace struck sparks on the lip, and behind her the eighth flight sighed and leaned out from the wall, with her iron bridge still lying across the middle of it, and went.
+He had less than that. Fitch got his chest over the top step and rolled Brindle off on the Shelf like a barrel. He turned, on his knees, and took Linnea by both forearms, and she let him. He hauled. Her boots cleared the edge, the brace struck sparks on the lip, and behind her the eighth flight sighed and leaned out from the wall, with her iron bridge still lying across the middle of it, and went.
 
 It went quite slowly. All of it did, at the end. We lay or knelt where we were and watched the Shale Stair finish falling. The seventh landing held out longest, the one that Brindle had held. It stood alone on the face of the wall with no steps above it and none below, like a shelf put up for a single jar. Then the Rib under it, which had never been cut, let out a groan, and the weight of everything that had been torn from it took it too. It turned over once. It dropped into the gray.
 

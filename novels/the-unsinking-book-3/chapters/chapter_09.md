@@ -12,7 +12,7 @@ She went the length of the platform without looking back and stopped among the c
 
 "Auditor," said the cage master. "If you please."
 
-We went in. It was the Band cage, brass-barred and open on the shaft side, with a bench along the back and an iron ring overhead where the loop of rope came down. Ferrow went in last and stood at the far end with his back to us and his face to the rock, and he didn't turn round. Dross folded himself down onto the bench with his long knees up and counted the bars. Brindle stood in the middle of the floor with an apple, immovable as a gatepost, which I suppose was his trade.
+We went in. It was the Band cage, brass-barred and open on the shaft side, with a bench along the back and an iron ring overhead where the loop of rope came down. Ferrow went in last and stood at the far end with his back to us and his face to the rock, and he didn't turn round. Dross folded himself down on the bench with his long knees up and counted the bars. Brindle stood in the middle of the floor with an apple, immovable as a gatepost, which I suppose was his trade.
 
 The cage master shut the gate. He gave the signal cord three short pulls, and above us the wheel began to groan.
 
@@ -128,7 +128,7 @@ I don't know how to say what Brindle did. I had seen Standing done in a yard on 
 
 "One minute," said Sorrel. She had her eyes shut. I think she was holding the whole sky in her teeth. "It's on the wall. It's at the corner. It's wet."
 
-I felt it before it came. The air in the shaft changed. It went still and then it went thick, as a room does when a door is opened onto a fire. All the vines hanging from the lip leaned in, together, toward the Well.
+I felt it before it came. The air in the shaft changed. It went still and then it went thick, as a room does when a door is opened on a fire. All the vines hanging from the lip leaned in, together, toward the Well.
 
 "Four," said Dross. "Five."
 
@@ -164,6 +164,6 @@ Someone took hold of my wrist. It was Linnea. She hadn't said a word. She held i
 
 The landing came up under us at last, wide and gray and full of people with their mouths open. The cage touched, and the cage master unlatched the gate with fingers that took three tries.
 
-Ferrow was the first out. He stepped onto the stones, and stopped, and brushed a leaf from the shoulder of his coat. It was a vine leaf, torn and green, and he held it a moment between two gloved fingers, and let it drop. Then he turned at last and looked at all of us, at Fitch afloat on the floor and Brindle with his core of apple and Dross with his head between his knees. He didn't look at my belt. He smiled.
+Ferrow was the first out. He stepped on the stones, and stopped, and brushed a leaf from the shoulder of his coat. It was a vine leaf, torn and green, and he held it a moment between two gloved fingers, and let it drop. Then he turned at last and looked at all of us, at Fitch afloat on the floor and Brindle with his core of apple and Dross with his head between his knees. He didn't look at my belt. He smiled.
 
 "A very close thing, Master Thale," said Ferrow. "Next time I mean to watch it from the beginning."

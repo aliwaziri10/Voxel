@@ -2,7 +2,7 @@
 
 The slab at the second landing had a crack in it, and the crack was talking.
 
-I hadn't looked at the slabs on the way up. I had been counting heads, and heads are easy to count when the wall beside them is quiet. But when Sorrel and I came off the last step onto the second landing, with the Stair still humming faintly in the soles of my boots, there it stood against the rock: a tall flat leaf of new slate, proud of the wall, like a book left shut on a shelf. There had been another at the first landing. Dross had raised both as he passed and said not a word about it, which for Dross is a form of modesty.
+I hadn't looked at the slabs on the way up. I had been counting heads, and heads are easy to count when the wall beside them is quiet. But when Sorrel and I came off the last step on the second landing, with the Stair still humming faintly in the soles of my boots, there it stood against the rock: a tall flat leaf of new slate, proud of the wall, like a book left shut on a shelf. There had been another at the first landing. Dross had raised both as he passed and said not a word about it, which for Dross is a form of modesty.
 
 The crack was at the height of my eyes. It was a hand long and no wider than a knife, and its edges shone the color of a new coin. I stopped with one heel on the last step, and Sorrel walked into my back.
 

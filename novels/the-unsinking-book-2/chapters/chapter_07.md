@@ -22,7 +22,7 @@ Now I looked. The shaft was a square throat in the yard, as wide as a barn and r
 
 Across the throat of it, from the rail on my side to the rail on the far, ran a single iron beam. It was black, flat on top, and no wider than my two hands laid side by side. The cages had hung from it once, in the years when the hoist ran. The hoist had been chained and the cages carried below, and nobody had taken the beam down, because nobody wished to be the person who did it. Anselm had paced it for me on the way across the yard, in the voice of a man giving the price of a loaf. Forty paces, rail to rail.
 
-The rail ran all round the shaft except for a gap the width of a gate at the beam's foot, where a worn stone lip let a person step onto the iron. I stood in the gap. The beam began at my left boot and went away from me into the morning.
+The rail ran all round the shaft except for a gap the width of a gate at the beam's foot, where a worn stone lip let a person step on the iron. I stood in the gap. The beam began at my left boot and went away from me into the morning.
 
 "Here is the rule," said Anselm. "You stand on the lip with your toes over it, and you do nothing. You don't step. You don't sway. You don't use it. Today the count is forty. Tomorrow it's fifty. It grows each day, and each day you stand it, until you can stand the count at the edge of this shaft with the whole yard watching and Ferrow's pen going."
 
@@ -162,7 +162,7 @@ I opened my mouth. I remembered that he had said don't say anything, in the yard
 
 Lucan didn't say anything either.
 
-He got off the beam. He stood on the lip and looked at me for as long as it takes to breathe in and out. Then he turned, and went to the rail, and took up the next sack from the row, and hung the strap on his shoulder. He walked onto the beam with the sack on his chest and his arms held wide.
+He got off the beam. He stood on the lip and looked at me for as long as it takes to breathe in and out. Then he turned, and went to the rail, and took up the next sack from the row, and hung the strap on his shoulder. He walked out on the beam with the sack on his chest and his arms held wide.
 
 I stayed where I was. I didn't go, and he didn't tell me to. The dusk came down until the iron was a line and the line was a thread, and I counted his starts. Each time the boots rang out as far as the middle and stopped, and stood, and came back.
 

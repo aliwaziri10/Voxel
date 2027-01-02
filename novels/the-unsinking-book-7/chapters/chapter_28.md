@@ -60,7 +60,7 @@ The lamp went out at nineteen. It did not matter. There was light ahead.
 
 It was a tall, pale, narrow shape, standing on its end in the blackness, and for a moment I could not think what it was. I had not seen any light but flame since we left the upper terraces to go under the hall. This was not yellow. It did not waver. Fitch ran into the middle of it and became a great black lump with a square thing on its back, and then he was through.
 
-"Twenty," said the man's voice from outside, and the last slab came down behind my heels and shoved me out with its wind, on to my face, in soft dust.
+"Twenty," said the man's voice from outside, and the last slab came down behind my heels and shoved me out with its wind, on my face, in soft dust.
 
 I lay with my cheek in it. It was fine as sifted meal and it was warm, or my cheek thought so. The noise went on behind me for a long while, rumbling away up the road as the founders' work settled itself, and a yellow cloud rolled out of the doorway over my back and went on past. I coughed until I retched. Near me there was coughing of all sorts. Linnea's voice was in it, asking for names.
 

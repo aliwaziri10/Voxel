@@ -2,7 +2,7 @@
 
 The goat sat on my boot at dawn, and I didn't move it, because it was the only thing in Clay town that was keeping me on the ground.
 
-The whole town had come. I hadn't expected that. I had pictured a quiet ledge, a keeper, a Witness, a girl and a stone, and instead the lane to the Clay Stone was packed from wall to wall with people in soft brown coats, all of them speaking in low voices, as people speak at the edge of a deep well. Mothers held babies on their hips. Old men sat on stools they had brought from home. Children had climbed onto each other's shoulders, and a few of the children had brought their mud animals, which stood about among the boots in a row of small obedient ducks and one extremely grave goat. Nobody was shaping anything. Every hand in the crowd was still, and I understood that this was the greatest honor Clay town knew how to pay. They had stopped their hands.
+The whole town had come. I hadn't expected that. I had pictured a quiet ledge, a keeper, a Witness, a girl and a stone, and instead the lane to the Clay Stone was packed from wall to wall with people in soft brown coats, all of them speaking in low voices, as people speak at the edge of a deep well. Mothers held babies on their hips. Old men sat on stools they had brought from home. Children had climbed on each other's shoulders, and a few of the children had brought their mud animals, which stood about among the boots in a row of small obedient ducks and one extremely grave goat. Nobody was shaping anything. Every hand in the crowd was still, and I understood that this was the greatest honor Clay town knew how to pay. They had stopped their hands.
 
 "It's very quiet," whispered Sorrel.
 

@@ -64,7 +64,7 @@ He did the only thing that could have saved us. He unwound the green scarf from 
 
 The scarf went taut. It was Cindra's knitting. It didn't break. We swung out, the two of us, on the end of a green wool tether, over a drop of five stories, and Sorrel hauled with her feet braced against a chimney, hand over hand, as Cindra had on the wash line, and said in her flat dull voice, "Barley was three coppers. Oats were four. A hauler who buys oats is a fool."
 
-I breathed out. I breathed out longer than that. We came down onto the slates in a heap, all three of us, and lay there with our hearts going, and the tile that had caused all the trouble slid off the roof and fell into the dark and made a small, distant sound.
+I breathed out. I breathed out longer than that. We came down on the slates in a heap, all three of us, and lay there with our hearts going, and the tile that had caused all the trouble slid off the roof and fell into the dark and made a small, distant sound.
 
 "I'll knit you another," said Sorrel. "It's a good scarf. It's the only one I've seen that works."
 

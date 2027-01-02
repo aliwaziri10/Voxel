@@ -2,7 +2,7 @@
 
 Fitch wouldn't let go of the cage.
 
-The cage had stopped. The gate had rattled open. Ten candidates had already shuffled out onto the Terrace One landing in their good clothes, and a cage hand in a leather apron was shouting for the next lot to come down, and Fitch Pennywhistle stood in the doorway with both fists wrapped around the bars like a man on a sinking ship.
+The cage had stopped. The gate had rattled open. Ten candidates had already shuffled out to the Terrace One landing in their good clothes, and a cage hand in a leather apron was shouting for the next lot to come down, and Fitch Pennywhistle stood in the doorway with both fists wrapped around the bars like a man on a sinking ship.
 
 "It's solid," I told him. "That's the whole point of a landing."
 
@@ -150,7 +150,7 @@ Lowell had turned a page. The gallery had begun to settle, and the sand in the g
 
 Two words. They went around the gallery the way a cold draft goes around a room. I felt every head turn.
 
-I walked out onto the paving. It was about twelve steps. I had counted them twice before, and they had been twelve both times. At the Stone I did what you do. I laid my left hand flat on the crack, where Fitch's hand had been, and the rock was cold, and it was gray, and it was exactly as it had been the other two times.
+I walked out on the paving. It was about twelve steps. I had counted them twice before, and they had been twelve both times. At the Stone I did what you do. I laid my left hand flat on the crack, where Fitch's hand had been, and the rock was cold, and it was gray, and it was exactly as it had been the other two times.
 
 Lowell set the sack in my right hand and turned the glass.
 

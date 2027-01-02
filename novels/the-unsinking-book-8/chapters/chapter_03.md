@@ -126,7 +126,7 @@ I could not make it out either. We had made our rule about our own things. We ha
 
 "I have, haven't I." He looked wretched. "Oh, pudding. He'll call me that."
 
-I sat with my heart banging and nothing whatever that I could do with my hands, and my hands found things to do without me. I picked grit out of the crack. I turned a button on my cuff. I watched the rope saw at the rim of the wheel and tried not to count the threads. My fingers got onto the warm rock beside me and began to tap.
+I sat with my heart banging and nothing whatever that I could do with my hands, and my hands found things to do without me. I picked grit out of the crack. I turned a button on my cuff. I watched the rope saw at the rim of the wheel and tried not to count the threads. My fingers got to the warm rock beside me and began to tap.
 
 Two quick. One slow. Three quick.
 
@@ -144,7 +144,7 @@ I put my hands under my arms. That was the whole of it. I mention it because Lin
 
 The cooper and the two old men and my aunt hauled. The block went on past her into the depths, and the wheel began to turn, and the empty lift rose to the lip on the other side of the frame and stopped there, or nearly. It had not far to go back. Fitch closed the collar on the axle a hair at a time, making a noise the whole while, until it hung quiet. Linnea came over the rail scraped all down one side and sat down in the mud and held out her hand for her book.
 
-My weight came back while they were loading stones into the empty lift to take it down. It did not come nicely. I dropped the last span onto my tailbone and the child fell off the slab and was delighted.
+My weight came back while they were loading stones into the empty lift to take it down. It did not come nicely. I dropped the last span on my tailbone and the child fell off the slab and was delighted.
 
 "Ten," said my mother. "And Hesper." She was watching the lift sink. "Not the hen."
 
@@ -168,4 +168,4 @@ She did not answer at once. She rubbed her ear.
 
 "It isn't gone," said Sorrel. "It's holding still. You know how you do, when you're waiting to hear if somebody's going to say it again?"
 
-Far below, the lift bumped onto the landing. Hesper swung back the gate, and they began to get on.
+Far below, the lift bumped down on the landing. Hesper swung back the gate, and they began to get on.

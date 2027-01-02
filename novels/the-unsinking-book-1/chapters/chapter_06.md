@@ -26,7 +26,7 @@ Linnea was in lane four. She caught my eye, shook her head once, a quarter inch,
 
 The yard moved. Sacks went across the cobbles in pairs and threes, and I watched the first stack go up in the time it took me to get my own sack off the ground. I had a plan. It was the same plan I had used on the wool bale, and it was a good plan, because it had nothing to do with strength. You don't lift weight. You tip it, you roll it, you let it swing, and you stand under it at the end. I had done it a thousand times with barrels.
 
-I got the first sack onto my shoulder. I walked it to the chalk mark in short steps, with my knees bent and my hips low. I rolled it off onto the cobbles, and it sat there like a sleeping dog. One.
+I got the first sack on my shoulder. I walked it to the chalk mark in short steps, with my knees bent and my hips low. I rolled it off on the cobbles, and it sat there like a sleeping dog. One.
 
 The second took longer. By the time I was back for the third, lane three was done, and lane four, and the Delvers were standing around their stacks with their arms folded, watching me.
 

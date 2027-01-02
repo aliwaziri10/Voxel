@@ -36,7 +36,7 @@ You hear Wardens the way you hear weather. First the mule, then the lane, then a
 
 Beside me in the dark Linnea went entirely still.
 
-"The bills," she said, hardly louder than breath. "The first night I had the lid. I didn't want it in the ledger, because the ledger gets read. So I copied it onto the backs of the grocery bills in the drawer. I thought nobody reads the backs. I watched that sack go out of the door and never once thought of the drawer."
+"The bills," she said, hardly louder than breath. "The first night I had the lid. I didn't want it in the ledger, because the ledger gets read. So I copied it on the backs of the grocery bills in the drawer. I thought nobody reads the backs. I watched that sack go out of the door and never once thought of the drawer."
 
 "A Warden reads the backs," said Anselm. "It's the whole of the profession."
 

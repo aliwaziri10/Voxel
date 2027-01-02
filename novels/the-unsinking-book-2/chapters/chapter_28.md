@@ -72,7 +72,7 @@ Fitch took out the stub of chalk he keeps for the bench and began working it out
 
 "I don't know. That's why I don't like it. A rule that doesn't name its penalty is keeping it for later."
 
-Lowell came out onto the step then with a hammer in one hand, which I hadn't known he owned. He had driven one last nail into the corner of the notice, and he straightened and looked down at the yard with the expression of a man at a funeral who has been told to hold the door.
+Lowell came out on the step then with a hammer in one hand, which I hadn't known he owned. He had driven one last nail into the corner of the notice, and he straightened and looked down at the yard with the expression of a man at a funeral who has been told to hold the door.
 
 "The Carry will be practiced on the open beam at the east shaft," he said. His voice was thin and even. "Each contestant will have two trial crossings before the seventy-first day, under supervision. The first trial is the day after tomorrow. You'll be called by name."
 

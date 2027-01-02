@@ -98,7 +98,7 @@ None of us spoke. This was the third of his days, and it would be half gone by n
 
 "*She says he's still sat!*"
 
-I bellowed that we had heard. I do not know whether it arrived. One reading was left, and after it Delver Valcourt had only to get a stone band on to his own arm, from a man who no longer knew his own name, and set it to a door. When would he read the third? It would be when it suited the Office. I did not think that it would fail to suit the Office for long.
+I bellowed that we had heard. I do not know whether it arrived. One reading was left, and after it Delver Valcourt had only to get a stone band on his own arm, from a man who no longer knew his own name, and set it to a door. When would he read the third? It would be when it suited the Office. I did not think that it would fail to suit the Office for long.
 
 "He's not had anything since my crust," said Fitch.
 
@@ -166,7 +166,7 @@ She took off the spectacles. I had seen her polish them a hundred times, very th
 
 "Yes," said Linnea. She was crying herself, without any noise, and could not wipe it off. "And then you came down here and did this. That's in it too. That's after. Do you want that?"
 
-The Speaker did not say whether she wanted it. Her shoulders shook. She shifted her weight on to her left hip, as a person will who has been sitting too long on a hard place and has only now noticed it.
+The Speaker did not say whether she wanted it. Her shoulders shook. She shifted her weight on her left hip, as a person will who has been sitting too long on a hard place and has only now noticed it.
 
 The ground said nothing. It did not knock. It simply lifted, smoothly and without any hurry, and the whole round of the lid tilted under us toward the pit, and the bowl walked to the edge of the hollow and stopped there. The black line was as thick as my finger. Then it was as thick as two.
 

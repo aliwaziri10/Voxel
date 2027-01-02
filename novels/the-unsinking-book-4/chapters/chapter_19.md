@@ -70,7 +70,7 @@ Ferrow lingered. He came back to the foot of the wall in his shirtsleeves and st
 
 "Is Master Valcourt with you? I should be sorry to have carried this so far."
 
-Lucan came up the ladder onto the chimney leads. He stood where he could be seen, with his chin high and the scarf round it, and said nothing. Ferrow drew a long black thing out of his waistcoat and held it up so that the light caught it.
+Lucan came up the ladder to the chimney leads. He stood where he could be seen, with his chin high and the scarf round it, and said nothing. Ferrow drew a long black thing out of his waistcoat and held it up so that the light caught it.
 
 I knew it before Lucan did. No. I saw his face, and he knew it long before I had finished looking.
 

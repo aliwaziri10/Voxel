@@ -66,7 +66,7 @@ He stood at the bridge head with two sacks and the whole gray coil of rope acros
 
 "I never hurry. I'm too heavy for it."
 
-He came out onto the planks. Under him the ladder gave the long, thoughtful creak of an old gate, and the handlines drew tight and began to hum. Five steps. Six. He had the bridge's whole weight in his two fists and he was breathing through his nose. At the seventh step, the plank under his left foot went.
+He came out on the planks. Under him the ladder gave the long, thoughtful creak of an old gate, and the handlines drew tight and began to hum. Five steps. Six. He had the bridge's whole weight in his two fists and he was breathing through his nose. At the seventh step, the plank under his left foot went.
 
 It went without a sound. It simply wasn't there. Fitch dropped to the waist through the ladder with both arms flung wide on the handlines, and the plank went down into the Well and we never heard it land. Then the lashing at the far stake gave a loud flat crack like a whip.
 
@@ -134,7 +134,7 @@ There was. I felt it come up under my boots like a table. There was a stone land
 
 Terrace One. The First. The place they had told me I could go.
 
-The Well breathed in again, gently, as if nothing had happened. My weight came back to me all at once, and I dropped the last hand's width onto the stone and sat down hard, and Fitch sat down next to me, and Sorrel sat beside him and said, "That wasn't polite," to the Well. Nobody laughed. Lucan had the green scarf in his lap. It had been slashed through at the middle where the line had bitten it, and he held both halves in his hands without a word.
+The Well breathed in again, gently, as if nothing had happened. My weight came back to me all at once, and I dropped the last hand's width on the stone and sat down hard, and Fitch sat down next to me, and Sorrel sat beside him and said, "That wasn't polite," to the Well. Nobody laughed. Lucan had the green scarf in his lap. It had been slashed through at the middle where the line had bitten it, and he held both halves in his hands without a word.
 
 "I'll sew it," said Fitch.
 

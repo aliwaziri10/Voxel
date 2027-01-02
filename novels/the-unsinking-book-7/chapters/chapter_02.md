@@ -54,7 +54,7 @@ I looked at Linnea. She had her pencil ready and her mouth tight. I looked at So
 
 The shaft head at Highmarch is ten minutes from our gate if you don't have a stick. We took a great deal longer than that. The young Warden came behind, far enough off to be unable to hear and near enough to run. It had stopped raining. The hoist stood idle over the lip with its drum greased and its cage chained, and beyond it there was the Well, miles across, with the cloud lying in it and the ledge road winding down the inside until the eye gave up.
 
-The Speaker lowered herself on to a mounting block and got her breath back. I stayed standing, with one arm through the rail, because I'd had very little to eat and I didn't care to leave the ground in front of her.
+The Speaker lowered herself on a mounting block and got her breath back. I stayed standing, with one arm through the rail, because I'd had very little to eat and I didn't care to leave the ground in front of her.
 
 "How many seats do you know of?" she said.
 

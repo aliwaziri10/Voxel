@@ -46,7 +46,7 @@ The updraft doubled. The line leapt and thrashed. I saw her whole small body fly
 
 It leaned. A shoulder of wind went under the line, and the line stopped bucking and lay on it like a sheet on a bed. I felt it go out of me, a hand's weight, and another, and the stones on my belt lifted against my hip like leaves.
 
-Sorrel came in hand over hand. She came off the line onto the ledge in one scramble, with her face white and her bare feet slapping stone, and she didn't say a word. She took Hesper's coil off her chest and passed it twice round the post and once round my waist, and hauled, and my boots came down a hand's breadth and stopped.
+Sorrel came in hand over hand. She came off the line to the ledge in one scramble, with her face white and her bare feet slapping stone, and she didn't say a word. She took Hesper's coil off her chest and passed it twice round the post and once round my waist, and hauled, and my boots came down a hand's breadth and stopped.
 
 I weighed a little. It wasn't much. It was the weight of a girl holding the other end of a rope, and it was the first time since the plate that I'd been tied to anything that wanted me down.
 

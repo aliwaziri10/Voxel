@@ -54,7 +54,7 @@ I glanced up. The cage hung from its great iron ring by a loop of rope, and the 
 
 "You're welcome to the trial," I said, and Fitch said that he wished a friend would be right on his behalf for a change, and the cage went on dropping.
 
-Loam town hangs on the wall of the Well like a row of shelves that a giant has stocked with houses. The first thing I saw was the gardens. They hung from ropes, long green ladders of beans and squash running down the rock, and between them people walked on ledges no wider than a table and carried what they liked. A girl of about Linnea's age went by with a full barrel on one shoulder, telling a friend about a quarrel, the way you carry a loaf. An old woman stooped to a cart of stone troughs, lifted the whole cart's load onto her back in one move, and went on up the steps, grumbling about her knees.
+Loam town hangs on the wall of the Well like a row of shelves that a giant has stocked with houses. The first thing I saw was the gardens. They hung from ropes, long green ladders of beans and squash running down the rock, and between them people walked on ledges no wider than a table and carried what they liked. A girl of about Linnea's age went by with a full barrel on one shoulder, telling a friend about a quarrel, the way you carry a loaf. An old woman stooped to a cart of stone troughs, lifted the whole cart's load on her back in one move, and went on up the steps, grumbling about her knees.
 
 "Bearing," said Linnea quietly, beside me. "That's what it looks like when nobody is showing off."
 

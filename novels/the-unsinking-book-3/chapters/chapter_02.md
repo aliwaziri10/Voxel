@@ -116,7 +116,7 @@ Feet came down a ladder outside, one rung at a time, and counted themselves.
 
 "Mice."
 
-"Large ones," said Dross, and I felt the sweat start under my hair. His eye moved over the floor. It reached the pail, and me, and went on to the wall of oats. Behind it a small noise began. It was the noise of a person who has eaten a great quantity of dry oats and has now got hiccups.
+"Large ones," said Dross, and I felt the sweat start under my hair. His eye moved over the floor. It reached the pail, and me, and went to the wall of oats. Behind it a small noise began. It was the noise of a person who has eaten a great quantity of dry oats and has now got hiccups.
 
 I coughed. I coughed as though I had the lung fever, doubled over on my pail, with both fists to my mouth. Anselm swept harder, so that the dust rose in a cloud. Between us we made a very poor sort of thunderstorm.
 
@@ -136,7 +136,7 @@ Anselm swept until the footsteps were gone, and then for a while after. Then he 
 
 "Why did he do that?" I said.
 
-"I didn't see him do anything." Anselm lowered himself onto a sack with a grunt. "I've seen that man stand through a rockfall. He moves when he pleases." He rubbed his knee. "Don't take it for a friend. It may be one. It may be a man who wishes to know where a thing is without having to carry it home tonight."
+"I didn't see him do anything." Anselm lowered himself on a sack with a grunt. "I've seen that man stand through a rockfall. He moves when he pleases." He rubbed his knee. "Don't take it for a friend. It may be one. It may be a man who wishes to know where a thing is without having to carry it home tonight."
 
 I hadn't thought of that. I didn't like thinking of it now.
 

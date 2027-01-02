@@ -84,7 +84,7 @@ I stood back and looked up at it as far as the lantern would go. It leaned, as I
 
 I went round to the other side.
 
-I don't know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard gray earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on to it and the lantern followed me round, and the first thing I saw was the ground.
+I don't know what made me do it. The far side of the pillar faced the rock, away from the path, and there was no reason for anyone to cut a mark there, since nobody would ever see it. The ground on that side was a ledge of hard gray earth, a pace across, with the cold wall of the mountain close behind it, and I stepped on it and the lantern followed me round, and the first thing I saw was the ground.
 
 It had been swept.
 

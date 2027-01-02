@@ -60,7 +60,7 @@ The old watchman counted. It didn't take long, because there was one crate. He s
 
 Straw. The old watchman put his arm in to the elbow, drew out a handful, and held it to a lantern.
 
-It was stone. Gray, rough-faced, heavy for its size, with a glitter in the break. I knew that grit. It had lodged under my thumbnail on the night of the wheel pin, and I had scraped it onto a board in a kitchen. The rock came out in loaves. Under the loaves, packed like eggs, lay a layer of thick rough rings, half cut, each one the width of a wrist.
+It was stone. Gray, rough-faced, heavy for its size, with a glitter in the break. I knew that grit. It had lodged under my thumbnail on the night of the wheel pin, and I had scraped it on a board in a kitchen. The rock came out in loaves. Under the loaves, packed like eggs, lay a layer of thick rough rings, half cut, each one the width of a wrist.
 
 Nobody said anything. The cage hand with the bar picked up a ring and turned it. It had one face as smooth as lamp glass and one as raw as a shingle beach. He held it against his own wrist, and then he looked at the Band that was already there.
 

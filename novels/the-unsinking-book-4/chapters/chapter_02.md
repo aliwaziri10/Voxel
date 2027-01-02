@@ -8,7 +8,7 @@ The voice didn't rise. It never did, as I would learn. It spoke as though the ro
 
 "You must ask nothing at all, Headmaster. You must be quick. Slate doesn't wait."
 
-The hand's width of dark closed. A latch dropped on the far side of it. The clerk, who hadn't moved, began to roll his cord back onto the spool with fingers that shook so badly he had to start again twice, and he didn't look at me, and I understood that was an order too.
+The hand's width of dark closed. A latch dropped on the far side of it. The clerk, who hadn't moved, began to roll his cord back on the spool with fingers that shook so badly he had to start again twice, and he didn't look at me, and I understood that was an order too.
 
 "Run," said Linnea, which for her was a speech.
 

@@ -66,7 +66,7 @@ I looked at the floor. It had been swept nearly bare. There was Lucan, who was n
 
 "No," said the Keeper.
 
-She'd rolled onto her elbow. Her face was as gray as the grit. She pointed, not at Ferrow, at the first wall.
+She'd rolled over on her elbow. Her face was as gray as the grit. She pointed, not at Ferrow, at the first wall.
 
 "Take the oats," she said.
 

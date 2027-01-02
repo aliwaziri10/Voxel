@@ -30,7 +30,7 @@ Ferrow came and lowered himself beside me. I was at the end of the bench with my
 
 "She has told you about the seat," said Ferrow, very low. "Has she told you that she means to leave your mother in it?"
 
-Fitch said, "Twelve." A drop fell from the roof on to the back of my neck, and I let it run.
+Fitch said, "Twelve." A drop fell from the roof on the back of my neck, and I let it run.
 
 "You're lying," I said.
 

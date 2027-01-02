@@ -56,7 +56,7 @@ The glossy hollows between them were the traps. I couldn't prove it. I could onl
 
 "Fitch," I said, "may I have a bun?"
 
-He gave me one at once, with deep reluctance. I weighed it in my hand, and I threw it, flat and underarm, onto the nearest glossy hollow.
+He gave me one at once, with deep reluctance. I weighed it in my hand, and I threw it, flat and underarm, at the nearest glossy hollow.
 
 It didn't bounce. It landed with a small neat sound like a dropped coin, and the skin of the hollow folded round it and drew it down, and a thin puff of dust came up out of a hole the size of a dinner plate. The hole closed again. The surface shone as before.
 
@@ -86,7 +86,7 @@ The last gap was the worst. The final ridge rose in front of the fence like a wa
 
 I did the only thing I had left, which was to look again. A hollow is a hole, and a hole has an edge. At the foot of the slope, where the ridge met the trench, ran a narrow lip of ordinary earth, about as wide as my hand, that the shapers hadn't bothered to polish because nobody could stand on it. I took it with my toes and the first joint of my fingers. I went up the side of that ridge like a lizard up a wall, with my face against the cold clay and my boots on nothing, and for four heartbeats I was sure I had made a terrible mistake.
 
-Then my hand closed on the iron foot of the fence, and the foot didn't move. It was the nearest fixed thing in the world, and I loved it. I hauled myself onto the crest, and rolled over the rail, and landed on my back on the yard side with my ribs heaving and every part of me coated in gray clay.
+Then my hand closed on the iron foot of the fence, and the foot didn't move. It was the nearest fixed thing in the world, and I loved it. I hauled myself on the crest, and rolled over the rail, and landed on my back on the yard side with my ribs heaving and every part of me coated in gray clay.
 
 "Glass," said the Witness.
 
@@ -106,7 +106,7 @@ He had gone white about the mouth, and it made his eyes look very dark. He cross
 
 "You should have looked," I said, and regretted it, because it was clever, and I had been trying not to be.
 
-He did what I should have seen coming. Without a word he vaulted the rail onto the last ridge, as if to show me the proper way down, with his back straight and his thumbs in his belt. The slope below him was his friends' work. He had never walked it. He stepped off the crest onto the glossy face.
+He did what I should have seen coming. Without a word he vaulted the rail to the last ridge, as if to show me the proper way down, with his back straight and his thumbs in his belt. The slope below him was his friends' work. He had never walked it. He stepped off the crest onto the glossy face.
 
 The skin parted like a curtain. He went in to the thigh, with a sound like a large boot coming off a very wet bank, and then he stopped, because the hollow beneath was only soft clay, and he stood in it, with one arm out and the other thumb still hooked in his belt, in front of the whole yard.
 

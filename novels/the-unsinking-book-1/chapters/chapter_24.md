@@ -118,7 +118,7 @@ The weigher put his nose to the dial. "A finger, sir," he said. "On a dial that 
 
 A man at the back made a noise that was nearly a laugh, and turned it into a cough.
 
-I tried again, and louder, which has never in the history of the world been the answer to anything. I took the strap in both hands, though the elders had said one, and heaved the way an ordinary boy heaves a bag. The strap, which had carried a boy's weight in stone for the whole of a long morning, chose that moment to retire. It parted with a crack. The pack dropped from the height of my knee onto the pan, and the pan slammed, and the great pointer whirled round the dial and back again like a clock in a fit. The glass burst outward. A buckle skipped across the floor and stopped against the Granite elder's slipper. He looked down at it and opened one eye.
+I tried again, and louder, which has never in the history of the world been the answer to anything. I took the strap in both hands, though the elders had said one, and heaved the way an ordinary boy heaves a bag. The strap, which had carried a boy's weight in stone for the whole of a long morning, chose that moment to retire. It parted with a crack. The pack dropped from the height of my knee on the pan, and the pan slammed, and the great pointer whirled round the dial and back again like a clock in a fit. The glass burst outward. A buckle skipped across the floor and stopped against the Granite elder's slipper. He looked down at it and opened one eye.
 
 "That," said the weigher, in a high small voice, "is my own scale."
 

@@ -92,7 +92,7 @@ Linnea didn't answer at once. She turned back a page in her ledger, and then ano
 
 "No. You're frightened. So am I." He said it simply, and neither of us knew where to look.
 
-"Then Em goes onto the dais beside a liar," said Linnea.
+"Then Em goes up on the dais beside a liar," said Linnea.
 
 "A scale isn't a liar. It's a scale."
 

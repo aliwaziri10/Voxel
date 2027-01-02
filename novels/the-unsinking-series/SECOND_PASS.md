@@ -70,3 +70,6 @@ Read in full, last to first, lenses L2 and L4 by eye (no written per-scene table
 - ch.15, 17, 18: no fault found.
 - OPEN, not changed: ch.13 Cindra, 'since he was three'. CANON_LOCK says his mother went missing when he was five and his aunt raised him. No line found saying whether Cindra shared the table before that.
 - OPEN, not changed (already on CROSS_BOOK_FACTS.md): CANON_LOCK says the name was cut on Ferrow's order; B4 ch.38 and B8 ch.17 say he cut it himself. CANON_LOCK is a locked file.
+
+## Stamp: 2027-01-02 IST, 'onto' across Books 1 to 8 (Zia's order)
+196 uses of 'onto' or 'on to' reworded (mostly to 'on' or 'to'). 19 'onto' kept on purpose. Idioms ('hold on to', 'hang on to', 'went on to') left as they were. This replaces the earlier rule of changing movement 'on to' to 'onto': do not change these back. Books 1 to 4 KDP files are older than the chapters and need rebuilding.

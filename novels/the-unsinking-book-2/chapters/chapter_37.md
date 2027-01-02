@@ -20,7 +20,7 @@ The clerk got there before the knot gave. He bent over the sack with his slate u
 
 "Seal whole."
 
-Nobody answered. Page nineteen had a line for the one who set his weight down and a line for the one who didn't arrive. It had none for a boy who carried a House weight out, and down a shaft, and onto a ledge, and never once took it off his back.
+Nobody answered. Page nineteen had a line for the one who set his weight down and a line for the one who didn't arrive. It had none for a boy who carried a House weight out, and down a shaft, and on a ledge, and never once took it off his back.
 
 "The weight was carried unassisted," said the clerk, to his slate. Then he wrote nothing at all, and stood there with the chalk.
 

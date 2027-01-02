@@ -2,7 +2,7 @@
 
 The dawn came for Linnea on the twenty-sixth step.
 
-There was no sky to tell us it was dawn. There was only the Keeper, who had woken us in her round room with the toe of a boot and said that it was, and who had herded us onto the stair with the last of the biscuits in our fists. We had slept in a heap, five of us in a room made for one. I had lain a hand's breadth off the clay and held nothing over anyone, as I'd been told, and listened to the cold under my ribs settle down like a dog that has been told no.
+There was no sky to tell us it was dawn. There was only the Keeper, who had woken us in her round room with the toe of a boot and said that it was, and who had herded us on the stair with the last of the biscuits in our fists. We had slept in a heap, five of us in a room made for one. I had lain a hand's breadth off the clay and held nothing over anyone, as I'd been told, and listened to the cold under my ribs settle down like a dog that has been told no.
 
 Then Linnea, ahead of me on the stair, stopped with one foot in the air and said, "Oh," in a small surprised voice, and dropped her pencil.
 
@@ -38,7 +38,7 @@ I knew what a Basalt Delver had in a day, because Anselm had grumbled it to me: 
 
 "Get up," said Linnea. She said it to herself. She got up.
 
-So we went down. I'd like to say we went bravely, but what we went was badly. The ache takes the spring out of your knees, and each step had to be got onto and got off again before it began to lean. Sorrel went on her seat, with her eyes shut, one step at a time, and the Keeper told her when to move. Lucan went with his palm flat to the wall. I hung over the lot of them at the end of my rope.
+So we went down. I'd like to say we went bravely, but what we went was badly. The ache takes the spring out of your knees, and each step had to be got on and got off again before it began to lean. Sorrel went on her seat, with her eyes shut, one step at a time, and the Keeper told her when to move. Lucan went with his palm flat to the wall. I hung over the lot of them at the end of my rope.
 
 The trouble with that was the drop.
 
@@ -76,7 +76,7 @@ She was already there. She didn't try to stand. She lay down on her front on the
 
 "Take it," she said, with what breath she had. "Both hands. Now."
 
-He took it. For a long moment he didn't slide, which was the most beautiful thing I'd ever seen a man do. Lucan crawled up the steps on his belly and got a fist in Fitch's collar and hauled, and between the pole and Lucan, Fitch got one boot onto the dry tread above, where nobody had stood, and then the other.
+He took it. For a long moment he didn't slide, which was the most beautiful thing I'd ever seen a man do. Lucan crawled up the steps on his belly and got a fist in Fitch's collar and hauled, and between the pole and Lucan, Fitch got one boot on the dry tread above, where nobody had stood, and then the other.
 
 The stone he had left sat there with its two pale slicks, and went on settling, slowly, as if nothing had happened.
 
@@ -94,7 +94,7 @@ After that she tied me to the pole and put one end over Fitch's shoulder and the
 
 I had nothing to say to that. I thought about it for a long way. A woman with a reel and a short staff, going down in the dark, counting, on treads that tipped a person off if she stopped to think. I looked at the rope round my waist, and at whose knot it was, and I understood for the first time that she hadn't had one. She'd had a cord, and chalk, and a count. I wondered who had held her up when her own back ached.
 
-I counted steps as Hesper would have, under my breath, and so, I heard, did Sorrel. There were a hundred and thirty-seven. At the bottom the stair ran out onto a level floor, and the drop closed over into a low roof, and I bumped against it and stayed there, which was a great relief to all concerned. Fitch had to stand on his toes to keep hold of my rope. I hung against the stone like a cork in a jar with my cheek on the cold, and the rock under my cheek was black and close-grained and faintly warm. It was the same rock as the cuff on the Keeper's wrist.
+I counted steps as Hesper would have, under my breath, and so, I heard, did Sorrel. There were a hundred and thirty-seven. At the bottom the stair ran out to a level floor, and the drop closed over into a low roof, and I bumped against it and stayed there, which was a great relief to all concerned. Fitch had to stand on his toes to keep hold of my rope. I hung against the stone like a cork in a jar with my cheek on the cold, and the rock under my cheek was black and close-grained and faintly warm. It was the same rock as the cuff on the Keeper's wrist.
 
 "Rest," said the Keeper. "Ten breaths. Don't sit."
 

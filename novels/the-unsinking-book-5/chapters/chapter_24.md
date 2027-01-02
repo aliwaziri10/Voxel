@@ -46,7 +46,7 @@ It was a long look. I had been looked at slowly before, by a sergeant at the mou
 
 He raised two fingers. Eight men stepped out of the rank, in step, and planted themselves across the road, and I felt the ground change.
 
-I'd stood under a Standing Gate on the Rim, and I thought I knew it. This was another thing. The road in front of us didn't look any different. The gray flags lay as they had lain. But the air above them had the hush of a held breath, and the stillness of it came up the road and touched my face like the side of a wall. Tull picked a pebble off the ground and tossed it underhand onto the stones in front of the eight. It landed, and it didn't roll. It sat where it fell, as if it had been set in lead.
+I'd stood under a Standing Gate on the Rim, and I thought I knew it. This was another thing. The road in front of us didn't look any different. The gray flags lay as they had lain. But the air above them had the hush of a held breath, and the stillness of it came up the road and touched my face like the side of a wall. Tull picked a pebble off the ground and tossed it underhand on the stones in front of the eight. It landed, and it didn't roll. It sat where it fell, as if it had been set in lead.
 
 "A ring," said Tull. "Eight of us, in turn, at the head of the shaft, day and night, for thirty years. That's a shift. It's the little brother of the big one." He didn't look at the pebble. "Stand there, boy."
 

@@ -24,7 +24,7 @@ The rim of the lid lay an arm's length from my nose. All that day it had been a 
 
 Fitch said, "Oh," and sat on it.
 
-He did it at once and with no discussion. He got up on to the rim with his one arm and lowered the whole of himself, and the slab, and because I was tied to his good side I went along. My heels flew up over my head. He caught my shin without looking.
+He did it at once and with no discussion. He got up on the rim with his one arm and lowered the whole of himself, and the slab, and because I was tied to his good side I went along. My heels flew up over my head. He caught my shin without looking.
 
 "There," said Fitch. He waited. "Has it gone down?"
 
@@ -142,7 +142,7 @@ Tobin had been kneeling at the rim with a stone in his arms. He had not put it d
 
 "Read what is there," said Ferrow, "and do not improve it."
 
-Tobin set down his stone. He wiped his face, got on to his stomach, and crawled along until his eye was level with the lid's edge. I have heard Dross read a clerk's notice, a wedding blessing and the label off a jar, all in the same voice and at the same pitch, and Tobin, who wanted very much to get it right, took that voice for his model. He filled his chest.
+Tobin set down his stone. He wiped his face, got on his stomach, and crawled along until his eye was level with the lid's edge. I have heard Dross read a clerk's notice, a wedding blessing and the label off a jar, all in the same voice and at the same pitch, and Tobin, who wanted very much to get it right, took that voice for his model. He filled his chest.
 
 "HEAR THIS," roared Tobin into the crack. "THERE IS A BIT GONE. THEN IT SAYS, SHUT. SHUT WHILE ONE SITS. THEN A LITTLE FLOWER."
 

@@ -94,7 +94,7 @@ I laughed, and the laugh shook the vine, and a stem gave way above us with a dry
 
 "Coming back to you, is it?" said Anselm's voice. "Good. Climb while you have legs."
 
-The climb was long. The stems tore at my palms, and twice the line took all of me while my feet hunted for a hold. Sorrel went ahead and told me where they were, in the fewest possible words. At the top she lay on her stomach and gave me her hand, which was no use whatever, and I took it. I rolled onto the road and lay there with my cheek on the cold stone. My two river stones sat in their row where I had left them. I fed them back onto the belt.
+The climb was long. The stems tore at my palms, and twice the line took all of me while my feet hunted for a hold. Sorrel went ahead and told me where they were, in the fewest possible words. At the top she lay on her stomach and gave me her hand, which was no use whatever, and I took it. I rolled on the road and lay there with my cheek on the cold stone. My two river stones sat in their row where I had left them. I fed them back on the belt.
 
 Anselm hadn't stirred from the barrow. He looked me over, from my torn palms to my bootlaces, and then he looked at the drop.
 

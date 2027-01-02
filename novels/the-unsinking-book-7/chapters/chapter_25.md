@@ -62,7 +62,7 @@ I thought of taking his weight and lifting him off the floor, which would have l
 
 "Stop it, Em!" said Sorrel. "Let him have it! Let him have it heavy!"
 
-I let go. The stone dropped back to its place and dragged him down with it, on to his hands, and there he stayed, with his sides going in and out.
+I let go. The stone dropped back to its place and dragged him down with it, on his hands, and there he stayed, with his sides going in and out.
 
 "Forty," he said. He was weeping. "Was it forty? It wasn't forty. It's gone. She'll knock and I won't have where I am."
 
@@ -84,7 +84,7 @@ Fitch moved.
 
 I saw him start and I would have caught his coat, if I had had anything to catch with. He did not creep. He cannot creep. He walked across the room with all his noises, and the shards cracked under his boots, and the man's head came round with the lips drawn back. His face was nearly all beard and eye. The fist drew up.
 
-Fitch got down on to one knee, which took him two goes, and put his hand inside his coat.
+Fitch got down on one knee, which took him two goes, and put his hand inside his coat.
 
 "Your feet are cold," said Fitch. "I could see the bottoms of 'em from over there."
 

@@ -30,7 +30,7 @@ It came out of the dark beyond us and went over our heads like a pencil over pap
 
 Brindle put his apple in his coat. I'll remember that to the end of my days. He took out the apple, which was half eaten, and he put it away with great care, as a man might fold a letter, and then he laid both his broad hands flat against the roof and set his feet apart.
 
-Brindle stands better than any man alive. I had seen it once, in the cage. The gallery grew still around him as a pond goes still. The dust stopped falling. The stone above us took on the quality of a thing that has made up its mind, and I felt, through my boots, through the floor, the whole weight of the mountain settle onto his hands and be refused.
+Brindle stands better than any man alive. I had seen it once, in the cage. The gallery grew still around him as a pond goes still. The dust stopped falling. The stone above us took on the quality of a thing that has made up its mind, and I felt, through my boots, through the floor, the whole weight of the mountain settle on his hands and be refused.
 
 "Standing," said Dross, quietly. "He's making the roof immovable. It'll hold." And he put out his own hand, long and white, and a slab of slate came out of the floor under the second line, gray and smooth, rising on its edge like the lid of a coffin, and wedged itself between floor and ceiling.
 
@@ -102,7 +102,7 @@ I understood what that meant a moment too late.
 
 "Run faster."
 
-The gap was in front of me. The gray light stood in it. Behind me, far back, I heard it begin, that long dry ripping, the sheet torn in the dark, and a new line came out of the stone over my head as bright and certain as the first. I threw Sorrel at the gap. I don't know how. She went through it like a cat, and Dross after her, folding himself double, and Brindle, with his eyes shut, and then I was through, scraping my shoulder raw, and the whole roof behind me came down with a roar that blew me out onto my hands.
+The gap was in front of me. The gray light stood in it. Behind me, far back, I heard it begin, that long dry ripping, the sheet torn in the dark, and a new line came out of the stone over my head as bright and certain as the first. I threw Sorrel at the gap. I don't know how. She went through it like a cat, and Dross after her, folding himself double, and Brindle, with his eyes shut, and then I was through, scraping my shoulder raw, and the whole roof behind me came down with a roar that blew me out on my hands.
 
 The door frame cracked. I heard the iron scream. The door itself hung off one hinge, jammed half open, and I went through it on my belly into the white glare of the afternoon.
 

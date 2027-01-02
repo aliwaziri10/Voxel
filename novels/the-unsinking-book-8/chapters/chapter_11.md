@@ -132,7 +132,7 @@ I had been feeling the relief of it go all through me, and it went out again by 
 
 That was what was wrong with it.
 
-The clerk had let go of the door to roll up his sleeve and look at his elbow. It swung wide. Delver Valcourt caught it himself as he was going in, and stopped on the threshold with his hand on it, and then he did a thing that I did not expect of him. He came down the steps again. He came to where we were, and he did not look at Linnea or me or his son. He lowered himself onto one knee in the road, in his good trousers, until his face was level with Sorrel's.
+The clerk had let go of the door to roll up his sleeve and look at his elbow. It swung wide. Delver Valcourt caught it himself as he was going in, and stopped on the threshold with his hand on it, and then he did a thing that I did not expect of him. He came down the steps again. He came to where we were, and he did not look at Linnea or me or his son. He lowered himself on one knee in the road, in his good trousers, until his face was level with Sorrel's.
 
 "You were good to the Lady Harrowgate," said Delver Valcourt, very gently. "I have read the entry. You tied her shoe."
 

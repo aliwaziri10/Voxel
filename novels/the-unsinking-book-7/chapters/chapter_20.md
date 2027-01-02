@@ -26,7 +26,7 @@ They were sitting down. I saw that before I saw anything else. They had reached 
 
 There is very little to be done in a slot. You cannot step aside. You cannot lie flat and let it go over, for it filled the trench from wall to wall; we could see that now, since Tobin had held up the lamp. It came round out of the dark above us, gray, taller than Sorrel, a single drum of stone on an iron spindle whose ends ran in grooves in the two walls. It was in no great hurry to look at. It simply did not stop getting nearer.
 
-"Chock," said Lucan. He had slid off Fitch's neck on to the floor. "There's one gone rotten up top, that's why it's loose. There's always two. Listen to me, will you! There is *always two*. My father made me count them on every drum he owns when I was seven, standing in the rain. The second lives on the uphill side of the unloading place in a recess, knee high, so that the man who's about to be killed can reach it."
+"Chock," said Lucan. He had slid off Fitch's neck to the floor. "There's one gone rotten up top, that's why it's loose. There's always two. Listen to me, will you! There is *always two*. My father made me count them on every drum he owns when I was seven, standing in the rain. The second lives on the uphill side of the unloading place in a recess, knee high, so that the man who's about to be killed can reach it."
 
 "Which side of the trench?" said Linnea.
 
@@ -50,7 +50,7 @@ My breath ran out. The drum took back everything that I had had off it, all at o
 
 She kicked.
 
-The stone hit the wedge above my head. There was a crack that I felt in every bone that I can feel with, and then a long grinding shudder, and a shower of small stuff, and Fitch's hat flew past me. The drum stopped. It rocked. It settled back an inch on to the bronze, considered the matter, and stayed.
+The stone hit the wedge above my head. There was a crack that I felt in every bone that I can feel with, and then a long grinding shudder, and a shower of small stuff, and Fitch's hat flew past me. The drum stopped. It rocked. It settled back an inch on the bronze, considered the matter, and stayed.
 
 Nobody moved for quite a long time. I lay on my back looking up at the curve of it, which hung over my chest like the belly of a cow.
 

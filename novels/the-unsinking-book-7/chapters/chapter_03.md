@@ -74,7 +74,7 @@ Fitch arrived last, nursing his hands against his chest. He had burned them badl
 
 Nobody said anything.
 
-"And the ham end. I'd been saving the ham end." He turned out his pockets one after the other on to a dry ledge. He had a twist of salt, two onions, a bag of oats and a quantity of crusts, which he carries the way other people carry coins. He counted it over and then counted it again. "That's two days if I'm unkind," he said.
+"And the ham end. I'd been saving the ham end." He turned out his pockets one after the other on a dry ledge. He had a twist of salt, two onions, a bag of oats and a quantity of crusts, which he carries the way other people carry coins. He counted it over and then counted it again. "That's two days if I'm unkind," he said.
 
 Linnea had sat down with the book on her knee. She had one lamp left, the small one from her belt, and its glass was cracked. She wrote for a while, then stopped.
 
@@ -118,7 +118,7 @@ He thought about that with the pencil in his mouth, and then he bent and wrote f
 
 She held my eye longer than was comfortable and then she bent over the fire.
 
-I found a blanket and the lid of the pan. A little below the bend the cart had struck the wall with its iron corner and torn away a long flake of the plaster that the haulers put on to keep the rock from shedding. Behind it there were lines. I brought the lamp up close, holding it in both hands and watching them so that I shouldn't drop it.
+I found a blanket and the lid of the pan. A little below the bend the cart had struck the wall with its iron corner and torn away a long flake of the plaster that the haulers put on keep the rock from shedding. Behind it there were lines. I brought the lamp up close, holding it in both hands and watching them so that I shouldn't drop it.
 
 It was a drawing, cut into the stone, small and neat, about as high as my forearm is long. There was a great round slab seen a little from above. It had lines under it to show that it rested on the ground, or hung over it. In the middle of the slab there was one hollow, shaped to take a person sitting, and in the hollow sat a person.
 

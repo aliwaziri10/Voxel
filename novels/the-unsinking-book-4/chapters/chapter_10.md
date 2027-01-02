@@ -82,7 +82,7 @@ Sorrel went like an eel. Lucan went after her, with his lantern scraping. I got 
 
 "Cindra!"
 
-She stopped. The rock had settled onto her shoulders like a yoke. I saw her whole body take it. I saw her arms shake and her knees go down and her face go gray, and the slab, which ought to have driven her flat, stopped.
+She stopped. The rock had settled on her shoulders like a yoke. I saw her whole body take it. I saw her arms shake and her knees go down and her face go gray, and the slab, which ought to have driven her flat, stopped.
 
 "I can carry a cage," said Cindra, through her teeth. "I've carried forty. Get your hands out of my road."
 
@@ -90,7 +90,7 @@ She stopped. The rock had settled onto her shoulders like a yoke. I saw her whol
 
 He was already there, with both hands on the nearest lamp-post stump. He pressed. The Clay in him ran down his arms into the iron like warm wax, and the old stump bent and thickened and rose, a black iron prop, until its head met the underside of the Slate with a ringing note. "Now," he said, gray with effort. "Now, hauler. Slide."
 
-She slid. She came out from under the seal on her belly with the basket still on her arm, and the slab, relieved of her, dropped the last finger onto Lucan's prop with a sound like a great door closing. Dust sifted down. Nobody spoke. Cindra sat up, very slowly, and looked at her hands.
+She slid. She came out from under the seal on her belly with the basket still on her arm, and the slab, relieved of her, dropped the last finger on Lucan's prop with a sound like a great door closing. Dust sifted down. Nobody spoke. Cindra sat up, very slowly, and looked at her hands.
 
 "Not one apple bruised," she said.
 
@@ -112,7 +112,7 @@ We were on a ledge of rock above a ravine. Below us, black and steep, went the t
 
 He didn't look round.
 
-Cindra went out onto the ledge with the basket on her arm. She walked up to him quite steadily, spoke in the voice she used for carts that were in the wrong place, and held out one of her apples, red and polished, on the flat of her hand.
+Cindra went out to the ledge with the basket on her arm. She walked up to him quite steadily, spoke in the voice she used for carts that were in the wrong place, and held out one of her apples, red and polished, on the flat of her hand.
 
 "For the wall," she said.
 

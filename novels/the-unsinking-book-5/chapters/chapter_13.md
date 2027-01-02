@@ -120,7 +120,7 @@ It was a goat. It was a good deal bigger than a loaf now, about the size of a do
 
 "It's a goat," said Lucan. "It remembers everything."
 
-The blue door stood at the head of a lane that ran out onto a lip of bare rock, and from inside it, thin and steady as a kettle, came the sound of humming. We went in without knocking, because the goat did, and Tarn was sitting on his low stool with his back to us and a lump of wet clay turning on the wheel, and his hands going up the sides of it, quick, light and sure, and the hum going up half a note with every pass.
+The blue door stood at the head of a lane that ran out to a lip of bare rock, and from inside it, thin and steady as a kettle, came the sound of humming. We went in without knocking, because the goat did, and Tarn was sitting on his low stool with his back to us and a lump of wet clay turning on the wheel, and his hands going up the sides of it, quick, light and sure, and the hum going up half a note with every pass.
 
 "Miss Drummond," he said, without looking round. "I had a note from a miller's wife this afternoon. Millers' wives write a very firm hand. It said that five were coming, and that they'd be white." The clay opened under his thumbs. "You are a good deal less white than I was promised. I confess to a small disappointment."
 

@@ -46,7 +46,7 @@ I looked down. The buttons had a fur of white on them, like the rim of a pail on
 
 "Flat. I told you. The Well is asleep with its mouth open." She tilted her head up the wall. "They're at the landing. I can see Brindle's apple."
 
-We came up onto the third landing, and I stopped, because from there I could see all of it.
+We came up on the third landing, and I stopped, because from there I could see all of it.
 
 The fourth landing hung a flight above us, pale against the gray wall, with its lip bright in the morning. Four shapes stood or knelt on it. Brindle stood at the outer edge with his feet apart and his back to the Well, as still as a post, and his hand lifted halfway to his mouth held a round red apple. Dross stood against the wall with a long finger pointed at the slab beside the fourth hatch, as a man points at a sum he doesn't intend to be blamed for. Fitch knelt at the head of the steps with both fists in the back of Linnea's belt. And Linnea lay flat on her front at the turn-side corner of the landing, with her head and one arm over the edge.
 

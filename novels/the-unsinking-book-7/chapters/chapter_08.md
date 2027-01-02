@@ -86,7 +86,7 @@ He looked at the line round my middle. "A sitter must remain seated."
 
 "So tie me."
 
-He considered it. He could not find a rule against it, though I saw him look for one. He set his hands on the edge of the hollow and got up in three stages, and on the third his legs refused, and Lucan, who knows about knees, got under his arm before he was asked and lowered him on to the blankets. Ferrow lay on his back with the crust held on his chest.
+He considered it. He could not find a rule against it, though I saw him look for one. He set his hands on the edge of the hollow and got up in three stages, and on the third his legs refused, and Lucan, who knows about knees, got under his arm before he was asked and lowered him to the blankets. Ferrow lay on his back with the crust held on his chest.
 
 "One quarter of an hour," he said, and was asleep.
 

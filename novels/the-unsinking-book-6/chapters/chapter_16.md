@@ -56,7 +56,7 @@ Linnea was on her feet. She'd stood up too fast and had to catch hold of the air
 
 "Listen to the old girl," said the Sergeant, between two numbers.
 
-It was good advice. I could see that it was. There wasn't a person in the hall with more than half their wits who thought otherwise, and Anselm would have said the same. He had said it already. *Not today, not him.* He'd said it on his feet, which he could hardly get on to.
+It was good advice. I could see that it was. There wasn't a person in the hall with more than half their wits who thought otherwise, and Anselm would have said the same. He had said it already. *Not today, not him.* He'd said it on his feet, which he could hardly get up on.
 
 But my mother had followed this thing through fourteen slabs, and asked about it on a cold stair with no sleep in her, and gone away without the answer. Or with half of it. It was under my hand. If we let it sit until everybody had slept, there'd be Wardens down the stair, or Tobin through the roof, and it would be somebody else who looked, or nobody.
 

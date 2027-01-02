@@ -12,7 +12,7 @@ The weigh-house was a long low shed of black stone with a pair of wide doors at 
 
 "It's always open."
 
-"It's open onto a drop."
+"It's open on a drop."
 
 "I'm aware of the drop. I've lived beside it for fifteen years." She set the ledger on a barrel and uncapped her ink. "Pockets empty. Belt on. Stand in the middle and don't lean on anything."
 
@@ -166,7 +166,7 @@ The light had nearly gone. The Well lay under the dusk like a great bowl of dark
 
 I took it for a post. Then it moved.
 
-It was a bundle, long as a barrel, wrapped in dark canvas and lashed with rope, and two men were working it up onto the rail on the end of a line. A man's shape bent over it. A second man stooped on the paving, hauling. Neither of them carried a lamp. They worked in the dark, with no sound, and they weren't bringing the load in. They were swinging it out, past the rail, over the open drop, and as I watched, the rope paid out through the first man's hands, and the bundle slid away from the lip and out into the dusk, down into the blue, and was gone.
+It was a bundle, long as a barrel, wrapped in dark canvas and lashed with rope, and two men were working it up on the rail on the end of a line. A man's shape bent over it. A second man stooped on the paving, hauling. Neither of them carried a lamp. They worked in the dark, with no sound, and they weren't bringing the load in. They were swinging it out, past the rail, over the open drop, and as I watched, the rope paid out through the first man's hands, and the bundle slid away from the lip and out into the dusk, down into the blue, and was gone.
 
 "Linnea," I said. "Fitch."
 

@@ -28,7 +28,7 @@ I do not know where she found that. She is a child. Fitch looked at her as thoug
 
 We could not stay there. That was never in question. There was no food, and the lamp had less oil in it than I cared to look at. Sorrel's blanket was round the Speaker's shoulders. The Speaker saw us all looking at it. She took it off without a word, folded it once, and held it out, and then sat with her arms wrapped round herself in her thin coat.
 
-We rolled the man on to it, on his side, on account of the stone. Fitch and Maud took the corners at the head, and Hesper took one at the foot with her good hand, and Tobin the other, when he was not wanted for the Speaker. It was not a smooth ride. He bumped down the three steps and did not wake.
+We rolled the man on it, on his side, on account of the stone. Fitch and Maud took the corners at the head, and Hesper took one at the foot with her good hand, and Tobin the other, when he was not wanted for the Speaker. It was not a smooth ride. He bumped down the three steps and did not wake.
 
 "Three hundred and seven," said Sorrel, walking beside his ear. "Three hundred and eight."
 

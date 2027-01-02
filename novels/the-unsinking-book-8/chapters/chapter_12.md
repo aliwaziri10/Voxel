@@ -86,7 +86,7 @@ There were a great many things to say to that, and I wanted to say them on my kn
 
 "She is twice the person that you are," I told him, which did no good to anyone.
 
-The Office door opened. I do not know how long he had been waiting behind it. He came out onto the top step in a clean collar with a paper already written, and I saw that it was already written, because the ink did not shine. He had had it done overnight.
+The Office door opened. I do not know how long he had been waiting behind it. He came out on the top step in a clean collar with a paper already written, and I saw that it was already written, because the ink did not shine. He had had it done overnight.
 
 "The Office has heard," said Delver Valcourt, "an offer freely made."
 

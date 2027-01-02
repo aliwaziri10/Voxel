@@ -124,7 +124,7 @@ There was a pause. Then the benches made a sound I hadn't heard a crowd make, a 
 
 The clerk struck the table twice with his knuckles. It was over. It took less time than the sitting.
 
-They let us out by the main door, onto a long flight of steps already thick with people, and the barrow of jars, I was glad to see, had been left behind. A cold wind came across from the Well and moved the hair on every head. I stood at the top, blinking, with Cindra's hand under my elbow, and I couldn't have told you which way I was meant to go.
+They let us out by the main door, on a long flight of steps already thick with people, and the barrow of jars, I was glad to see, had been left behind. A cold wind came across from the Well and moved the hair on every head. I stood at the top, blinking, with Cindra's hand under my elbow, and I couldn't have told you which way I was meant to go.
 
 "Boy," said the rope seller.
 

@@ -42,7 +42,7 @@ I caught him by the collar.
 
 I had one idea and it was a poor one. He couldn't climb with one arm, because he was long and heavy and the steps were steep and the whole thing was shaking. But I was far too light. I had weight going begging. I put my hand flat between his shoulders, and felt for the heft of him the way I had felt for Fitch's in the cage, and I took it away from him and gave him mine to go without. It was Lift, the first thing I ever learned, the plainest of all of it.
 
-Dross rose onto his toes. "Oh," he said. "That's irregular."
+Dross rose on his toes. "Oh," he said. "That's irregular."
 
 "Can you manage?"
 

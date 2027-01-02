@@ -8,13 +8,13 @@ I hung from the shed's gutter iron by one wrist, with my boots well above the st
 
 "I'll say it until you stop needing it. Let go."
 
-I let go. The iron slid past the crook of my arm and I caught it on the way down, and the whole morning stopped at the end of my shoulder. Then the shoulder gave up the argument and dropped me into the straw, onto the part of the straw that was Fitch.
+I let go. The iron slid past the crook of my arm and I caught it on the way down, and the whole morning stopped at the end of my shoulder. Then the shoulder gave up the argument and dropped me into the straw, on the part of the straw that was Fitch.
 
 "Hello," said Fitch, from underneath.
 
 He had built the mat himself, ten sacks and a Fitch, who lay along the end of it with his hands behind his head. The sacks were straw now. After the flour, nobody at the Winding House was willing to discuss flour. Between falls he trotted indoors for fresh sacks, because I burst one every third drop, and each time he came out with another over his shoulder, whistling.
 
-Linnea stood at the foot of the ladder with Anselm's sand glass, timing how long I took to stop. Her coat hung inside the shed door with ours. Anselm's rule was that nothing came onto the roof that could catch on a nail, so there were three pegs by the door and three coats on them, and hers was the middle one, buttoned and lumpy.
+Linnea stood at the foot of the ladder with Anselm's sand glass, timing how long I took to stop. Her coat hung inside the shed door with ours. Anselm's rule was that nothing came on the roof that could catch on a nail, so there were three pegs by the door and three coats on them, and hers was the middle one, buttoned and lumpy.
 
 Lucan had come through the gate before light, as he had every morning since the shaping field, and filled two buckets at the pump without a glance at any of us. Carrying an old man's water for a month was the price of the wager, and he paid it as he did everything, upright and in cold good manners. I heard the first bucket go down on the step. There was a pause, long enough for me to climb the ladder and be told to go again. Then I heard the second bucket, and his boots going away over the cobbles.
 
@@ -88,7 +88,7 @@ The yard fell quiet. At the pump Anselm found a job for his hands.
 
 "That was once, and I've apologized to the boots."
 
-It should have been funny. Nobody laughed. Fitch's hands dived into his pockets, and he began to empty them onto the step with his chin up, item by item: a bun, a length of string, a wooden spoon, a boiled egg, a twist of paper with salt in it, and a very small knife.
+It should have been funny. Nobody laughed. Fitch's hands dived into his pockets, and he began to empty them on the step with his chin up, item by item: a bun, a length of string, a wooden spoon, a boiled egg, a twist of paper with salt in it, and a very small knife.
 
 "Look," he said. "Breakfast. Breakfast. Breakfast, and the other breakfast. Look at all of it. There's no page."
 

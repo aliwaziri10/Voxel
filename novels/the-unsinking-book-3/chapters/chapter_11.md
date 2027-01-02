@@ -80,7 +80,7 @@ I've seen Linnea shape the iron cap of her pole into a brace, and it was a gentl
 
 "Em!" yelled Fitch, with his face against the wheel. "I can't do the other one! It's too far!"
 
-I got there. I didn't think. I put one hand on the tailboard and one on the child, and I picked her up as one picks a cat, by the middle, with her bundle crushed between us, and hauled her in over the wood and onto the road. We went down together in a heap. She didn't scream. She stared at me with her mouth open and said, in a clear small voice, "That wasn't the way it goes."
+I got there. I didn't think. I put one hand on the tailboard and one on the child, and I picked her up as one picks a cat, by the middle, with her bundle crushed between us, and hauled her in over the wood and to the road. We went down together in a heap. She didn't scream. She stared at me with her mouth open and said, in a clear small voice, "That wasn't the way it goes."
 
 "No," I said, into her hair. "It wasn't."
 

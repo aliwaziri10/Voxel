@@ -84,7 +84,7 @@ I don't mean she was light. I mean that the small arm in its red sleeve lay in m
 
 Then I looked up.
 
-The gallery was hanging over the wall above me, row on row of white faces. Nobody screamed. A thing that large and that silent has a sound of its own, and I heard it, a thousand people holding one breath. Lowell stood at the wall with the glass tipped over and the sand pouring from it onto his boots. The Witness had her pen in the air. Cindra's face had gone the color of paper, and she was running. Fitch had both hands over his mouth. I saw Linnea standing very straight, with the chained book open against her chest, and she wasn't looking at the child at all. She was looking at my fingers.
+The gallery was hanging over the wall above me, row on row of white faces. Nobody screamed. A thing that large and that silent has a sound of its own, and I heard it, a thousand people holding one breath. Lowell stood at the wall with the glass tipped over and the sand pouring from it on his boots. The Witness had her pen in the air. Cindra's face had gone the color of paper, and she was running. Fitch had both hands over his mouth. I saw Linnea standing very straight, with the chained book open against her chest, and she wasn't looking at the child at all. She was looking at my fingers.
 
 In the first row sat Ferrow, who hadn't risen. He had lowered the pen. The gray book lay open on his knee, and above it his eyes were fixed on a small girl hanging in the air at the end of my arm. For the first time since I had known him, he looked like a man who has been handed a coin and can't tell what it is made of.
 

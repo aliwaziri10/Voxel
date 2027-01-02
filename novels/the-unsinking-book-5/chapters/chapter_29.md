@@ -46,7 +46,7 @@ It wasn't the cough. I had braced for the cough, because Anselm had told me what
 
 For the length of one breath, nobody in that hall was counting.
 
-The doors shook. A guard inside the oak said "Here," and my seat left the bench as if the bench had been pulled out from under me. The cord snapped taut. I felt Lucan's fist close in my belt and Fitch's weight come onto the boot.
+The doors shook. A guard inside the oak said "Here," and my seat left the bench as if the bench had been pulled out from under me. The cord snapped taut. I felt Lucan's fist close in my belt and Fitch's weight come on the boot.
 
 "Nine," said Sorrel, flatly, as if reading it off a gatepost.
 

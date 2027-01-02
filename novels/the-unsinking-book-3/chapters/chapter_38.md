@@ -88,7 +88,7 @@ Everyone had seen. The child had seen. Linnea had stopped walking, and I watched
 
 The ache left me at the top of the ramp.
 
-It didn't fade. It lifted all at once, as we came over the last rise onto Terrace One, like a wet sack being taken off my shoulders. The silver pull went more slowly. By the time we had walked through Loam town my boots were only a finger's breadth off the road, and at the cage platform they touched, and stayed.
+It didn't fade. It lifted all at once, as we came over the last rise to Terrace One, like a wet sack being taken off my shoulders. The silver pull went more slowly. By the time we had walked through Loam town my boots were only a finger's breadth off the road, and at the cage platform they touched, and stayed.
 
 "There," said Fitch, and began to untie me. He took a long time over it. "I had grown used to having you up there. You were company."
 

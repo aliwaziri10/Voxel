@@ -20,7 +20,7 @@ I understood it before he touched the rope. The turn was our friend. The iron ha
 
 The rope parted with a flat crack.
 
-Fitch was lifted nearly off the stone. The turn spun loose and whipped round the bar and was gone, and the whole load came onto his two hands at once, straight up to the ring and straight down again. His shoulders cracked. He slid. The gap at the end of the rail, the one he had drawn wrong and rubbed out with his heel, was a stride from his left boot, and he was going toward it a thumb's width at a time.
+Fitch was lifted nearly off the stone. The turn spun loose and whipped round the bar and was gone, and the whole load came on his two hands at once, straight up to the ring and straight down again. His shoulders cracked. He slid. The gap at the end of the rail, the one he had drawn wrong and rubbed out with his heel, was a stride from his left boot, and he was going toward it a thumb's width at a time.
 
 "Em," he said. It wasn't a shout. It was the voice he uses to ask whether there's any more supper.
 

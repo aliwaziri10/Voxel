@@ -38,7 +38,7 @@ She had opened her eyes. They were brown and quick and rather hard, and she'd tu
 
 "Who are you?" said Linnea.
 
-"Hesper Dunmore," said the girl, and dropped off the stone onto the road in a single movement, like a cat down off a wall. "I was born on Five. I run the shaft road for pay. I don't carry, and I don't tell, and I don't take a price I can't count." She held out a flat hand. "You want to go down, and you don't want to go by the post. That's a hundred and eighty holds of wall, over the Well, and the only way is mine."
+"Hesper Dunmore," said the girl, and dropped off the stone to the road in a single movement, like a cat down off a wall. "I was born on Five. I run the shaft road for pay. I don't carry, and I don't tell, and I don't take a price I can't count." She held out a flat hand. "You want to go down, and you don't want to go by the post. That's a hundred and eighty holds of wall, over the Well, and the only way is mine."
 
 "What do you want?" said Linnea.
 
@@ -156,7 +156,7 @@ It was Sorrel who went across first of us, in the end, barefoot, with Hesper's s
 
 "One hundred and eighty," said Hesper Dunmore.
 
-She had dropped onto the road below the last bend and was standing on it with her hands on her knees, breathing. She looked at us one by one, and longest at me.
+She had dropped to the road below the last bend and was standing on it with her hands on her knees, breathing. She looked at us one by one, and longest at me.
 
 "Nobody's ever done that with a cold one," she said. "I counted. You went up eleven times."
 
@@ -184,7 +184,7 @@ She said it with her back to us, quite lightly, as she walked ahead on the road 
 
 "It's the whole of it," said Hesper Dunmore. "He's got very good at bread."
 
-We came out of the last bend onto the open shelf of the Fifth Terrace in the full white light of the afternoon. It was a long gray ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
+We came out of the last bend on the open shelf of the Fifth Terrace in the full white light of the afternoon. It was a long gray ledge of fortress walls and flat roofs, built into the wall as a swallow builds under an eave, and it was silent. There were no hawkers and no hauliers and no children. There was only a wide stone road running straight ahead, with a long low rampart across the end of it, and beyond the rampart a space that was so empty that my eye kept sliding off it.
 
 It was the Gate.
 

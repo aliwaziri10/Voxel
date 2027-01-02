@@ -98,7 +98,7 @@ He lay with the egg beside his nose and did not look at it.
 
 "It's the only thing I've ever had that anybody sent for," said Fitch, to the path. "Nobody sends for a person to eat things."
 
-My mother came up as the sun did. She came at a surveyor's pace, which she has got back entirely, never stopping and never hurrying, with her cord over one shoulder and my boots hung round her neck by the laces. Cindra must have told her which way the gate was swinging. She did not exclaim. She set down the boots. She stepped over us, and over the stile, and walked out onto the plate to the edge of the bowl, where she stood looking down at the two tracks in the dust, mine with its toes, and the broad smear where I had hauled him out.
+My mother came up as the sun did. She came at a surveyor's pace, which she has got back entirely, never stopping and never hurrying, with her cord over one shoulder and my boots hung round her neck by the laces. Cindra must have told her which way the gate was swinging. She did not exclaim. She set down the boots. She stepped over us, and over the stile, and walked out on the plate to the edge of the bowl, where she stood looking down at the two tracks in the dust, mine with its toes, and the broad smear where I had hauled him out.
 
 The plate does nothing to my mother. She has no Lift and no Terrace. She knelt and measured the smear.
 

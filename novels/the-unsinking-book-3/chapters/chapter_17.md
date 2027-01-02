@@ -48,7 +48,7 @@ I looked at the old woman again. Her thumb went along the stick and stopped. Wen
 
 I counted. I couldn't help it, because Dross was already counting the spoons and the habit had spread. When Vask said *I do apologize for the beds*, the thumb stopped. When he said *I beg your pardon, the dust*, the thumb stopped. When he said *mortified* it stopped again and went on, and I saw the wrinkled lip at the corner of her mouth move by the breadth of a hair. By the time the soup had come round I had counted eleven apologies and one notch for each, and she had counted eleven without a word, without a look, and without ever lifting her eyes from the stick.
 
-"Em," said Linnea, in an undertone. She had slid onto the bench at my left with her pole under the table and her ledger open on her knee. Her cup was untouched. "Look at the wall."
+"Em," said Linnea, in an undertone. She had slid on the bench at my left with her pole under the table and her ledger open on her knee. Her cup was untouched. "Look at the wall."
 
 I looked.
 

@@ -116,7 +116,7 @@ Linnea had Fitch under one arm, and Hesper took the other, and between them they
 
 "Don't you dare come back for me until you've got the thing right!"
 
-Then we were over the parapet on to a shelf of rock the width of a cart, with the apron's wall of flags a gray cliff above us and the drop at our heels, and Hesper pulling us in under the lip where the road couldn't see. Fitch sat on a stone with his hands hanging between his knees. He was shaking all over like a horse after a race.
+Then we were over the parapet on a shelf of rock the width of a cart, with the apron's wall of flags a gray cliff above us and the drop at our heels, and Hesper pulling us in under the lip where the road couldn't see. Fitch sat on a stone with his hands hanging between his knees. He was shaking all over like a horse after a race.
 
 "Three days," he whispered. "That's the ache. Three days, and no Gift. Linnea, I've Crushed."
 

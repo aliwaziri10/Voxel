@@ -2,7 +2,7 @@
 
 The second iron came down before the first had finished humming.
 
-It struck the floor a yard from Sorrel, skipped, and slid for the drain. Fitch couldn't get up. If he'd moved toward the middle of that floor he'd have sent half the grit on to the Keeper. He reached out his foot instead, the one that had given us away, and trapped the thing under his heel an inch from the hole.
+It struck the floor a yard from Sorrel, skipped, and slid for the drain. Fitch couldn't get up. If he'd moved toward the middle of that floor he'd have sent half the grit over the Keeper. He reached out his foot instead, the one that had given us away, and trapped the thing under his heel an inch from the hole.
 
 "Against the wall," said Linnea, without any voice at all. "Everybody. Flat."
 

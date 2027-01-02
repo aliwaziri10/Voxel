@@ -14,7 +14,7 @@ It was dusk on the forty-third day of autumn, and the gate of the Well stood ope
 
 The cage dropped. Terrace One went by with its bean vines and its early lamps, and a woman at a window who looked up at us and didn't look down again. Then the wall of the Well streamed past, black, then green, then black, and the cold in my wrist, which had been awake since the gate, stirred to see where we were going.
 
-At Terrace Two the cage slid into a mouth cut in the rock and stopped under a low roof, and I felt the whole of it go out of me like a lid pressed onto a jar. I had been told. Lowell had told me, and Anselm before him, and it didn't help in the least. I stood on the landing with my right arm gone quiet to the shoulder and my shoulders dragged down by a second inch, because Terrace One takes one inch off any man and Terrace Two takes another, as if somebody had hung a second wet coat over the first. Fitch took it as a man takes a hill he has climbed before. He stood straight and breathed through his nose, and the Loam Band on his wrist looked, for the first time in my sight, ready to be outgrown.
+At Terrace Two the cage slid into a mouth cut in the rock and stopped under a low roof, and I felt the whole of it go out of me like a lid pressed on a jar. I had been told. Lowell had told me, and Anselm before him, and it didn't help in the least. I stood on the landing with my right arm gone quiet to the shoulder and my shoulders dragged down by a second inch, because Terrace One takes one inch off any man and Terrace Two takes another, as if somebody had hung a second wet coat over the first. Fitch took it as a man takes a hill he has climbed before. He stood straight and breathed through his nose, and the Loam Band on his wrist looked, for the first time in my sight, ready to be outgrown.
 
 Terrace Two was a town cut into the wall rather than built against it. The houses were doors in the rock with windows over them, and every window had a lamp lit in it already, though there was still sun on the far side of the Well. The rock made its own evening. Pots stood on every sill, and every pot was mended: cracked and bound with wire, sealed with pitch, patched with tin. It was a street of people who made things out of what other people threw away, and they went about it with a calm I envied.
 
@@ -44,7 +44,7 @@ Fitch took the bench by the wall, and I took the end of it, and for the first pa
 
 "She's very seldom wrong. It's her worst quality."
 
-It got cold, after that, and then it got long. I know the exact point at which the night went wrong, because I was watching the lamp. It had burned down to a bead, and the Witness's chin had gone down onto her collar and come up again, twice, with a jerk, and Fitch had stopped answering me. He sat with his eyes open and his hands on his knees and his head going slowly forward, as a boat goes down at its mooring.
+It got cold, after that, and then it got long. I know the exact point at which the night went wrong, because I was watching the lamp. It had burned down to a bead, and the Witness's chin had gone down on her collar and come up again, twice, with a jerk, and Fitch had stopped answering me. He sat with his eyes open and his hands on his knees and his head going slowly forward, as a boat goes down at its mooring.
 
 Then he stood up.
 

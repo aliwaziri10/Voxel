@@ -12,7 +12,7 @@ Perrin Vey told the Warden that the House owned no rope, and the Warden, who cou
 
 I lay along a rafter in the loft above the rope store with my chin on the beam and my coat sewn full of iron. Linnea lay beside me with her pole across her knees and one fist knotted in the back of my belt. Neither of us was breathing much. It was harder for me than for her, because the only things keeping me on that rafter were a flat iron in each pocket and a third in the lining, and Cindra had sewn them in with the stitch she uses on sacks.
 
-I had come down from the lip road in a hay cart, tied to Fitch's ankle at one end and a sack of onions at the other. It was the second time in my life I'd been walked home on a string. The Float had held me a day and a half. Then it had let go all at once, at dawn, and I had dropped the height of a table onto the dormitory floor and lain there with my cheek on the boards, loving them. But the Thinning stayed. A hard sneeze would still have put me on the ceiling, so Cindra had dressed me like a parcel.
+I had come down from the lip road in a hay cart, tied to Fitch's ankle at one end and a sack of onions at the other. It was the second time in my life I'd been walked home on a string. The Float had held me a day and a half. Then it had let go all at once, at dawn, and I had dropped the height of a table on the dormitory floor and lain there with my cheek on the boards, loving them. But the Thinning stayed. A hard sneeze would still have put me on the ceiling, so Cindra had dressed me like a parcel.
 
 The Warden below us was the Granite man with the list. He had a cloth tied round his jaw, and I took the cloth to be the bun's doing.
 

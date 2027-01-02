@@ -50,7 +50,7 @@ Fitch considered it honestly.
 
 We were four on the path: Sorrel, Lucan, Linnea and I. The girl with the plait made five, for she wouldn't be left, and when Linnea began to explain why she must be she had already gone on ahead.
 
-We couldn't take the path to the bottom, for the lanterns were on it. Lucan led us off at the second bend onto a shoulder of bare rock that dropped to the highest roofs of the quarter. From there it was a drop of a cage and a half to the tiles. I had Linnea's pole through my belt and the girl on my back and Sorrel by the hand, and I looked at Lucan.
+We couldn't take the path to the bottom, for the lanterns were on it. Lucan led us off at the second bend to a shoulder of bare rock that dropped to the highest roofs of the quarter. From there it was a drop of a cage and a half to the tiles. I had Linnea's pole through my belt and the girl on my back and Sorrel by the hand, and I looked at Lucan.
 
 "Don't ask me if I'm sure," said Lucan.
 
@@ -110,7 +110,7 @@ Somebody at the far end of a mile and a half of rock struck the pipe one great b
 
 "It may be Fitch," said Linnea. "It may be anybody who has found a poker."
 
-I went up the cellar steps, across the yard, up the ladder and onto the gatehouse leads. The afternoon was bright and clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the gray lid of the hut, and above it the stile, which was too small to see and which I saw.
+I went up the cellar steps, across the yard, up the ladder and to the gatehouse leads. The afternoon was bright and clear. The ridge stood up behind the city with the broken ring on top of it, each pillar leaning out, and I could make out the thorn, and the gray lid of the hut, and above it the stile, which was too small to see and which I saw.
 
 On the goat path there was a chair. It was going up.
 

@@ -20,7 +20,7 @@ Sorrel had her face turned up already. "That's the big one," she said. "That's n
 
 I got up. I had no thought in my head at all, I only got up and went, heels first, then not troubling about my heels. Thirty paces. She was behind me. I could hear her feet and her breathing, and above us the long grinding of a thing as broad as a field that had lain dry in its grooves since before there was a Rim to stand on. My toe crossed the line. The Lift came back into me so fast that my ears rang, and I left the ground at a run, and went up.
 
-I did not go straight. I went out and up along the curve of the wall, where the air was open, with the shelf coming down to meet me, and I turned over on to my back so as to see it. It filled the sky. There was black grease on the edge of it in strings.
+I did not go straight. I went out and up along the curve of the wall, where the air was open, with the shelf coming down to meet me, and I turned over on my back so as to see it. It filled the sky. There was black grease on the edge of it in strings.
 
 I put my shoulders against the underneath and thought *light*.
 
@@ -124,7 +124,7 @@ The corner went.
 
 I could not have held it. It tore off from the rest along the line of the old crack, about as much as a cart would carry, and dropped outside my reach. It burst on the Floor. Most of it flew the other way. One piece, hardly bigger than a man's head, skipped off the dust and took Fitch high on the chest, above the arm, and I heard the crack of it from where I was.
 
-The brim of his hat jumped out of his shirt and the next lump landed on it. He did not fall on her. I watched him decide not to. He went sideways on to his other elbow and stayed propped there with his mouth wide open and no noise in it.
+The brim of his hat jumped out of his shirt and the next lump landed on it. He did not fall on her. I watched him decide not to. He went sideways on his other elbow and stayed propped there with his mouth wide open and no noise in it.
 
 "Fitch!"
 

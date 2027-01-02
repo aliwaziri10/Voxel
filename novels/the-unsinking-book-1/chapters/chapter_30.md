@@ -108,7 +108,7 @@ Lowell nodded. He took the pen from behind his ear and wrote a line in the House
 
 "Then say it again, and slowly, and a little more of it." He almost smiled. "She will have been waiting."
 
-We went out onto the landing. Fitch, who had held his breath for the better part of a quarter hour, let it go with a sound like a kettle, and the paste-pot clerk, who had come up the stair to start his morning, flattened himself against the wall to let a very large boy go by.
+We went out on the landing. Fitch, who had held his breath for the better part of a quarter hour, let it go with a sound like a kettle, and the paste-pot clerk, who had come up the stair to start his morning, flattened himself against the wall to let a very large boy go by.
 
 At the foot of the stair, in the yard, the sun had come out. It lay across the cobbles in long yellow bars, over the stacks of sacks and the stuck gate and the pump with its handle, and for a breath the whole place looked as it had on the first morning of the audit, when I had walked in with a bruise and a lie. I stood in it and tried to feel as though it had been a good morning. Anselm, beside me, leaned on his broom.
 

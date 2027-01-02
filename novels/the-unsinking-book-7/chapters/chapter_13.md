@@ -2,7 +2,7 @@
 
 "Up," said Linnea. "Everybody up the stair. Now!"
 
-It was too late for up. We were strung out on a long slanting gallery below the founders' last landing, with a flight of cut steps behind us and a floor of fine gray silt ahead, packed smooth, as though nothing had breathed on it since it was laid. Tobin had gone out on to it to see whether it would bear. He had reported that it would. It had borne him, and me, and Fitch, which should have settled the matter, and the Speaker had set her stick on it last of all.
+It was too late for up. We were strung out on a long slanting gallery below the founders' last landing, with a flight of cut steps behind us and a floor of fine gray silt ahead, packed smooth, as though nothing had breathed on it since it was laid. Tobin had gone out on it to see whether it would bear. He had reported that it would. It had borne him, and me, and Fitch, which should have settled the matter, and the Speaker had set her stick on it last of all.
 
 It went from under her first. She did not cry out. The stick stayed upright and she went down beside it, to the knees, to the waist, and then the whole floor behind her began to move, very quietly, in one piece, like a cloth being drawn off a table.
 

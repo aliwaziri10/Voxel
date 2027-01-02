@@ -42,7 +42,7 @@ I knew that stride. I had been rehearsing it in my head since the vault.
 
 "Look at the edge."
 
-A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine gray dust had come off onto the linen of his sleeve. I didn't need to rub it between my fingers.
+A true Band is worn by years. It goes pale where doorframes have rubbed it, and the gap cut for the wrist is rounded off like a river stone. This one had an edge you could have shaved with, too clean and too even, and a fine gray dust had come off on the linen of his sleeve. I didn't need to rub it between my fingers.
 
 "Filed to fit," said Linnea. She turned the jar in her hand without looking at it. "Eleven crates don't vanish."
 
@@ -50,7 +50,7 @@ A true Band is worn by years. It goes pale where doorframes have rubbed it, and 
 
 "That's how it starts."
 
-By then the carter's boy had the load ready. It was a porter's pack frame of ash poles, and strapped to it, flat, a stack of cast iron stove plates as tall as the man's chest. Two ordinary men would have dragged it between them. He heaved it onto the porter's back with a grunt of his own and shouted, to nobody, "Band rate, and no resting on the way!"
+By then the carter's boy had the load ready. It was a porter's pack frame of ash poles, and strapped to it, flat, a stack of cast iron stove plates as tall as the man's chest. Two ordinary men would have dragged it between them. He heaved it on the porter's back with a grunt of his own and shouted, to nobody, "Band rate, and no resting on the way!"
 
 The porter didn't take the road. The road belonged to the carts, so Band men with heavy loads went by the narrow walk behind the stalls, between the bolts and the rail. It was shorter, and it ran along the drop. He turned in at the first gap and vanished behind a hanging of red wool.
 

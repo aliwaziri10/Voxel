@@ -32,7 +32,7 @@ The lift came up to the lip and banged into the stops and hung there, shuddering
 
 I had begun to feel pleased. It is a mistake that I make often. Twelve people and a baby were walking about on the Rim in their stockings, and the wheel was still on its axle, and Fitch was blowing on his palms and looking round to see who had noticed. I had got as far as thinking that a person who could do this was not a bad person to have about. Then the frame moved.
 
-It did not move much. The first iron leg, the one that the crack had reached, went down into the rock by about the length of my thumb. The whole hoist head leaned after it. The wheel now hung a little crooked, and the rope, which had been running in the middle of its groove, rode up onto the rim and stayed there, chafing.
+It did not move much. The first iron leg, the one that the crack had reached, went down into the rock by about the length of my thumb. The whole hoist head leaned after it. The wheel now hung a little crooked, and the rope, which had been running in the middle of its groove, rode up on the rim and stayed there, chafing.
 
 "Oh," said Linnea. "That's bad."
 

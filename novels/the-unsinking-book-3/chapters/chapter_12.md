@@ -34,7 +34,7 @@ I didn't like that Ferrow knew where it was.
 
 ---
 
-The keeper's house stood a little apart from the rest, at the head of a lane that ran out onto a lip of bare rock. It had a round door painted blue. The door stood open, and out of it, thin and steady as a kettle, came the sound of a man humming.
+The keeper's house stood a little apart from the rest, at the head of a lane that ran out to a lip of bare rock. It had a round door painted blue. The door stood open, and out of it, thin and steady as a kettle, came the sound of a man humming.
 
 He was sitting on a low stool in the middle of a room that was only a room because someone had made it one. He had his back to us and a lump of wet clay on a wheel in front of him, and his hands were never still. They went up the sides of the lump as a man's hands go up a drainpipe, quick, light, and sure, and with every pass the lump grew taller and thinner and the hum went up half a note. He was about sixty, round in the shoulder, with white hair cropped like a cap, and the backs of his hands were gray with old clay all the way to the wrist.
 
@@ -70,7 +70,7 @@ Linnea doesn't make a sound when she's working. She breathes in a regular, caref
 
 I had promised no help in my own mind. I wasn't going to break it before the Rite had even begun.
 
-The second third began. The candle went down past the first black band, a thin line of wax creeping toward the stone, and in the yard no one moved. Fitch had stopped chewing. Sorrel had climbed onto the wall and sat with her knees up and her eyes on the Well, as far from the candle as she could get. Behind us, in the doorway, Dross had stopped counting.
+The second third began. The candle went down past the first black band, a thin line of wax creeping toward the stone, and in the yard no one moved. Fitch had stopped chewing. Sorrel had climbed on the wall and sat with her knees up and her eyes on the Well, as far from the candle as she could get. Behind us, in the doorway, Dross had stopped counting.
 
 "It's warm," said Linnea, to nobody, in a thin level voice. "Tell me why it's warm."
 

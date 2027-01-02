@@ -34,7 +34,7 @@ She did it all at once, as a person gets out of cold water. She had sat with her
 
 "Nobody else says a number," she said. "They're mine."
 
-Fitch lay down on his back under the line. He hooked his ankles over the hemp, and his big hands, and he swung out from the hinge like a roll of cloth going onto a shelf. The line took him. It sagged under him in a deep slow curve and sang one low note. The wind under it, the table's width of it that I'd kept there for Linnea, came up through my ribs with a long ache, and I held it. I held it under a boy the size of a barn, and I felt it cost me a hand's weight at once.
+Fitch lay down on his back under the line. He hooked his ankles over the hemp, and his big hands, and he swung out from the hinge like a roll of cloth going on a shelf. The line took him. It sagged under him in a deep slow curve and sang one low note. The wind under it, the table's width of it that I'd kept there for Linnea, came up through my ribs with a long ache, and I held it. I held it under a boy the size of a barn, and I felt it cost me a hand's weight at once.
 
 "One," said Hesper. "Two."
 

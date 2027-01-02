@@ -84,7 +84,7 @@ I gave it him. Linnea's board stood against the wall with a clean sheet pinned a
 
 "And the far stanchion?"
 
-"Is loose." He didn't look at me. "Not much. Not so a person would see. When the weight comes onto it, it sings. A small note. You'll hear it before you feel it. If it sings, you're across. Go on. Don't look down."
+"Is loose." He didn't look at me. "Not much. Not so a person would see. When the weight comes on it, it sings. A small note. You'll hear it before you feel it. If it sings, you're across. Go on. Don't look down."
 
 "And what will you do?" I said. "With your own Gift."
 

@@ -92,7 +92,7 @@ We went the way we had come, only faster, since a great many people can lower a 
 
 "I never saw you," he said. "I'm getting practice."
 
-It was early on the fiftieth day when we came to the post. The road was empty. Linnea felt behind the sheets and found nothing of hers, and three crusts wrapped in a rag, and she put them back exactly as they were. The irons were still out of the cistern. We went in by the hole in the Keeper's wall, and along the passage, and on to the Speaker's new stair.
+It was early on the fiftieth day when we came to the post. The road was empty. Linnea felt behind the sheets and found nothing of hers, and three crusts wrapped in a rag, and she put them back exactly as they were. The irons were still out of the cistern. We went in by the hole in the Keeper's wall, and along the passage, and to the Speaker's new stair.
 
 Sorrel had stopped by the post. She squatted and put one finger on the ground, where there was a little ring in the grit, about the width of a coin, and beyond it another.
 
@@ -114,7 +114,7 @@ At the seventy-third step he drew a breath, and it went in, and went on going in
 
 "There," said Anselm. "Here."
 
-Fitch stood stock still. Nothing would have moved him. The old man lay against his neck and breathed, in and out, as anybody does, as I had been doing all my life without remark, and the tears ran off the end of Fitch's nose on to the stair.
+Fitch stood stock still. Nothing would have moved him. The old man lay against his neck and breathed, in and out, as anybody does, as I had been doing all my life without remark, and the tears ran off the end of Fitch's nose on the stair.
 
 "You're dripping," said Anselm, in an entirely ordinary voice. "Get on."
 

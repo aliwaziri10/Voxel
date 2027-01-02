@@ -104,7 +104,7 @@ Nobody has ever run faster. Three of the Wardens went out through the front door
 
 "Back door," said the miller's wife, with a scoop in her hand and a look of deep contentment. "Go on. The four in the lane ran round the front when it went off."
 
-We went. Lucan came out of his chute white from head to heel, with the green scarf round his neck in two sewn halves. Sorrel dropped from her beam on to Fitch's shoulders, and sat there. Linnea came out from behind the stone case without her pole, and took it out of the astonished hand of the officer, who had stopped coughing to watch five ghosts go out through his back door, and said in the tone of a person correcting a clerk, "It's mine. It's a hauler's. Thank you," and went.
+We went. Lucan came out of his chute white from head to heel, with the green scarf round his neck in two sewn halves. Sorrel dropped from her beam on Fitch's shoulders, and sat there. Linnea came out from behind the stone case without her pole, and took it out of the astonished hand of the officer, who had stopped coughing to watch five ghosts go out through his back door, and said in the tone of a person correcting a clerk, "It's mine. It's a hauler's. Thank you," and went.
 
 I came last. I was whiter than any of them. I had fallen the height of a mill in the dark and landed in bread, and I was alive, and it was the best I had felt in two days. I stood in the mill door and looked back at the shining cloud, and the miller's wife looked back at me.
 

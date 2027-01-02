@@ -52,7 +52,7 @@ At the foot of the stair the Keeper stopped to breathe. She breathed for a long 
 
 "That's the bottom of it. I sit on the second. The first is for feet."
 
-We got her on to the first tread. She stood on it, a hand's breadth higher than before, and pointed her chin at the next, and it was then that the floor spoke.
+We got her on the first tread. She stood on it, a hand's breadth higher than before, and pointed her chin at the next, and it was then that the floor spoke.
 
 I wasn't lying on it. I didn't need to be. In that hall the knock comes up through everything, through the soles of your boots and the legs of the Table, and every one of us stopped where we were.
 
@@ -82,7 +82,7 @@ I didn't understand it, and I didn't want to. If it wasn't my mother's hand then
 
 "How should I know? I've been up here." She raised one foot and felt about with it for the second tread. "Lift, boy. Are you lifting?"
 
-I lifted. She got up on to the second and turned herself round, very carefully, with Fitch's arm close behind her, and sat. It was her place. You could see it. There were two shallow dents in the stone, and her back found the angle of the wall without any search, and her hands went into her lap with the twist of sweets still in them.
+I lifted. She got up on the second and turned herself round, very carefully, with Fitch's arm close behind her, and sat. It was her place. You could see it. There were two shallow dents in the stone, and her back found the angle of the wall without any search, and her hands went into her lap with the twist of sweets still in them.
 
 "Let go," she said.
 

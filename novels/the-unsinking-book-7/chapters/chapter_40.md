@@ -122,7 +122,7 @@ I did not call her. I could not have said what I was waiting for. I lay with my 
 
 "What is it?" said my mother. She had seen my face. "What have you got down there?"
 
-I could not tell her. I moved my head to make room, and she came down out of the chair on to her knees, stiffly, expecting it to hurt and surprised again that it did not, and laid her ear beside mine. Our noses almost touched. We waited through a cart and through the neighbor. Then it came again, all of it, from the first stroke to the last.
+I could not tell her. I moved my head to make room, and she came down out of the chair on her knees, stiffly, expecting it to hurt and surprised again that it did not, and laid her ear beside mine. Our noses almost touched. We waited through a cart and through the neighbor. Then it came again, all of it, from the first stroke to the last.
 
 I watched the color leave her. It left her lips first.
 

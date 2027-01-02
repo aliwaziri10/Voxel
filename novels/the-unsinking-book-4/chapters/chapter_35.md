@@ -118,7 +118,7 @@ We rose. It was easy. It was so easy that Anselm made a noise as we went.
 
 "I know." I didn't know what to say. I had always thought that I'd be pleased. "I shall scratch it on a stone."
 
-The wall went by, backward now, vine and nest and crack. We passed a row of dark windows, and in one of them a clerk stood holding a cup of tea, quite motionless, with his mouth open. I lifted my hand to him. I don't know why. He didn't wave back. I held onto Anselm's collar and we went up past the dark stones as slowly as a bubble goes up a glass, with the line trailing out below us, loose and straight and not moving, down into the dark.
+The wall went by, backward now, vine and nest and crack. We passed a row of dark windows, and in one of them a clerk stood holding a cup of tea, quite motionless, with his mouth open. I lifted my hand to him. I don't know why. He didn't wave back. I held on to Anselm's collar and we went up past the dark stones as slowly as a bubble goes up a glass, with the line trailing out below us, loose and straight and not moving, down into the dark.
 
 It moved.
 

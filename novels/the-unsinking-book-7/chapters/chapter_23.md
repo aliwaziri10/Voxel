@@ -94,13 +94,13 @@ She came out of the passage at a trot with the pencil held up, very pleased with
 
 "Don't stop!" screamed Sorrel. "Go right! Right of it!"
 
-Hesper went right. But the floor on that side was already breaking. The weight coming on to the stump had split the rock at its foot, and a crack as wide as my thigh ran out from it to the wall, and grew, while I looked, to the width of a door. Under it there was nothing that the lamp could find. She came up to the edge and teetered. She had short legs.
+Hesper went right. But the floor on that side was already breaking. The weight coming on the stump had split the rock at its foot, and a crack as wide as my thigh ran out from it to the wall, and grew, while I looked, to the width of a door. Under it there was nothing that the lamp could find. She came up to the edge and teetered. She had short legs.
 
 "Seven," said Sorrel. "Six."
 
 I could not get to her. I could not get to my own knees in the time. But Fitch had not yet put down the Speaker, having been arguing with her about how it should be done, and he was standing. "Off," said Fitch, and she let go of his neck of her own accord and slid down him to the floor. I seized his ankle with both arms, or with whatever my arms were doing, and laid my cheek on it above the boot. "Me," I said. "Take me with you. To the edge."
 
-He did not stop to ask what I meant. He walked to the crack with me trailing from his leg. I let go there, rolled on to my back with my head hanging half over, and saw Hesper's face across from me, upside down.
+He did not stop to ask what I meant. He walked to the crack with me trailing from his leg. I let go there, rolled over on my back with my head hanging half over, and saw Hesper's face across from me, upside down.
 
 "Jump."
 
@@ -124,7 +124,7 @@ Linnea had them say their names. She got ten.
 
 Then nobody said anything, and all of us looked at Ferrow. He was sitting where he had knelt. The chisel lay across his open hands.
 
-Hesper got up. She had a cut on her chin and the pencil still in her fist. She walked past him without a glance, climbed a little way on to the heap, and turned over a piece of the pillar as big as her own body, which she could not have done except that it was balanced. It had a smooth face on it. She wet her thumb and drew it along. She laid her eye to it sideways and squinted.
+Hesper got up. She had a cut on her chin and the pencil still in her fist. She walked past him without a glance, climbed a little way up the heap, and turned over a piece of the pillar as big as her own body, which she could not have done except that it was balanced. It had a smooth face on it. She wet her thumb and drew it along. She laid her eye to it sideways and squinted.
 
 "That's yours, is it?" said Hesper.
 

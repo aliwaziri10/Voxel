@@ -46,7 +46,7 @@ He walked away. Brindle fell in behind him with a fresh apple from nowhere. Dros
 
 Loam town doesn't go to bed. It never has. The Terrace One landing curves round the wall like a long hand, and from the cage head to the far gate every house is hung with lamps, tin lamps and glass lamps and paper lamps on wires, so that the whole ledge looks like a bridge made of stars with a bad drop under it. There were rope bridges over the gaps and plank bridges over the ropes. The air tasted of hot onions and lamp oil, and under the noise a hundred people were doing a hundred loud things at once.
 
-It was the fair for the Rite candidates, the lift-and-carry, where the families of the ones who had passed their descent stood on the road and cheered, and the families of the ones who hadn't stood in the next row and cheered louder, out of tact. Children ran under our elbows carrying water pails on their heads. A woman pressed a bun on Fitch as soon as he stepped onto the road. He took it and ate it and began to look heavy in earnest.
+It was the fair for the Rite candidates, the lift-and-carry, where the families of the ones who had passed their descent stood on the road and cheered, and the families of the ones who hadn't stood in the next row and cheered louder, out of tact. Children ran under our elbows carrying water pails on their heads. A woman pressed a bun on Fitch as soon as he stepped on the road. He took it and ate it and began to look heavy in earnest.
 
 The lodging was on the far side of the town, a long way round, and the shortest road to it ran through the covered arcade.
 
@@ -150,7 +150,7 @@ Linnea wrote *iron* in the ledger and drew a line under it. She didn't say a wor
 
 The lodging at the end of the town was a long low house with a roof, and Sorrel wouldn't sleep under it.
 
-She said so, once, at the foot of the stairs, in her flat way. Then she took her blanket and climbed out of the loft window onto the slates and lay down on the ridge with her head to the sky. I went up after her, not for any good reason, and sat on the next slope with my knees up. It was a cold clear night with no stars, as it always is. Below us the lamps of Loam town hung in their loops, and past the rail on every side the Well opened out into the dark, deeper than the dark above it.
+She said so, once, at the foot of the stairs, in her flat way. Then she took her blanket and climbed out of the loft window on the slates and lay down on the ridge with her head to the sky. I went up after her, not for any good reason, and sat on the next slope with my knees up. It was a cold clear night with no stars, as it always is. Below us the lamps of Loam town hung in their loops, and past the rail on every side the Well opened out into the dark, deeper than the dark above it.
 
 Behind us, in the yard, a man stood at the foot of the lodging wall with a lantern and an apple. He didn't look up. He had been told to stand there, I think, and he stood there very well.
 

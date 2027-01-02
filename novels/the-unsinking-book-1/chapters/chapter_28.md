@@ -58,7 +58,7 @@ I should have gone. I stood there with my hand out toward the nearest crate inst
 
 I put two fingers on the straw and said it, quietly, in my head. Not you. Not heavy. Not now.
 
-The cold came down my arm like water down a pipe and was gone almost at once, a thin cold. The end of the crate lifted off the floor by a hand's width, and I felt the whole long weight of it come back onto my wrist, because I had taken off only what a quarter of me could take. A quarter of an Em is about a medium dog. I knew that. I set it down. It touched the floor with a small, offended sound.
+The cold came down my arm like water down a pipe and was gone almost at once, a thin cold. The end of the crate lifted off the floor by a hand's width, and I felt the whole long weight of it come back on my wrist, because I had taken off only what a quarter of me could take. A quarter of an Em is about a medium dog. I knew that. I set it down. It touched the floor with a small, offended sound.
 
 And on the far side of the hall, behind the barred arch, a key turned in a lock.
 

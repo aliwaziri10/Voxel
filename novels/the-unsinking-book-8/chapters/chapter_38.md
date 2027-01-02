@@ -48,7 +48,7 @@ Below us the man with the paddle had got to his feet. I could hear him, thin and
 
 "That end of the hill," said Sorrel, and pointed to the end with the houses on it.
 
-When my mother had the knot off she coiled the cord, and got down, and walked out on to the plate, stepping carefully over the cracks, and Fitch came after her. He came on his seat and his good hand, as he had gone across the Floor, very solemnly, saying *ow* at each hitch. My mother took the line behind Sorrel and passed a turn of it round her own waist. Fitch got his arm round my mother's ankles.
+When my mother had the knot off she coiled the cord, and got down, and walked out on the plate, stepping carefully over the cracks, and Fitch came after her. He came on his seat and his good hand, as he had gone across the Floor, very solemnly, saying *ow* at each hitch. My mother took the line behind Sorrel and passed a turn of it round her own waist. Fitch got his arm round my mother's ankles.
 
 "I am not a post," said my mother.
 
@@ -126,7 +126,7 @@ I took an honest account. My heels hurt. My hips hurt where the rope had been, a
 
 Fitch was still on his back. He asked whether anyone had thought to see if I was broken, and on being told that I was not, said that in that case he would like his arm looked at, when there was a moment.
 
-Sorrel had not got up. She lay on her back with her arm still stretched out and the line round it, staring straight overhead. Then she rolled on to her side and put her ear to the plate.
+Sorrel had not got up. She lay on her back with her arm still stretched out and the line round it, staring straight overhead. Then she rolled over on her side and put her ear to the plate.
 
 "Is it going?" I said.
 

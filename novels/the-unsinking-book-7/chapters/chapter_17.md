@@ -34,7 +34,7 @@ She had not moved from the post. She could not. She lay propped where we had lef
 
 "Speaker," said Ferrow.
 
-He did not look at me as he came. I was nearer to Fitch than he was, but nearer is not much use when it takes the better part of a minute to get on to one's knees.
+He did not look at me as he came. I was nearer to Fitch than he was, but nearer is not much use when it takes the better part of a minute to get on one's knees.
 
 I did the sum while I did it. I had one thing that they had not. I could put my cheek on a man and take his weight away. Tobin was kneeling. If I got my face against his back he would be as light as a shaving, and a shaving cannot lean on a chisel. That was one. It would leave me flat on top of him, with Ferrow behind me holding the pan lid and Maud on her feet. Suppose I took Ferrow instead. Then there was Tobin, who had an edge and liked it. I went round and round. I could lift one person, by crawling to him, very slowly, while he watched me come. There were three of them who could walk.
 
@@ -80,7 +80,7 @@ I did not ask. Sorrel's chin was on her knees. There is no answer to a person wi
 
 She had heard it done. I looked at Ferrow, and he found that the arch wanted examining. I got it out between my teeth. "Very well, Speaker."
 
-Fitch had not been attending to any of this. He had rolled on to his side with tremendous groaning and was watching Maud. She had put the sack over her shoulder by its one good strap, as Ferrow or Tobin would have, and it swung round behind her and struck her in the small of the back.
+Fitch had not been attending to any of this. He had rolled over on his side with tremendous groaning and was watching Maud. She had put the sack over her shoulder by its one good strap, as Ferrow or Tobin would have, and it swung round behind her and struck her in the small of the back.
 
 "Not like that," said Fitch.
 

@@ -46,7 +46,7 @@ I said it. I said it with him, aloud, in the gray of the dusk, and my voice went
 
 "Eleven," said Hesper, from the middle of the air. "Twelve."
 
-The bridge didn't so much as shiver under her boots. On the near shelf a man in a plain brown coat had stood up, and he stood with his hands folded and his tin cup forgotten on the stone beside him. He watched her come. He didn't say a word. At thirty she stepped down onto our ledge, and behind her the pale road went out like a breath on a window, and the shaft lay wide and empty again.
+The bridge didn't so much as shiver under her boots. On the near shelf a man in a plain brown coat had stood up, and he stood with his hands folded and his tin cup forgotten on the stone beside him. He watched her come. He didn't say a word. At thirty she stepped down to our ledge, and behind her the pale road went out like a breath on a window, and the shaft lay wide and empty again.
 
 She put the packs down in a row. She did it carefully, one on another, and then she sat on them, because her knees had decided to.
 

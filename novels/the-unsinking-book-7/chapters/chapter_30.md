@@ -8,7 +8,7 @@ I began my speech. I had had it ready for a long while, and it had been much alt
 
 My whole weight arrived at once.
 
-It came as though someone had dropped a sack of myself on to my shoulders from a height. My toe went into the dust, my knee buckled, and I pitched over on to my face and slid. I lay with my mouth full. I thought that I had fainted, or that the ache had done something new. I got my elbows under me, so far as I could judge of my elbows, and reached for the Lift to take me up again.
+It came as though someone had dropped a sack of myself on my shoulders from a height. My toe went into the dust, my knee buckled, and I pitched over on my face and slid. I lay with my mouth full. I thought that I had fainted, or that the ache had done something new. I got my elbows under me, so far as I could judge of my elbows, and reached for the Lift to take me up again.
 
 It was not there. It was not slow, or choked, as it is in a shut place. There was nothing to reach with. It was like feeling for a tooth that has been drawn.
 
@@ -90,7 +90,7 @@ I looked at the hollow. There was very little room in it. She sat in the deepest
 
 "Don't put your knee there," she said sharply. "That's taken."
 
-I drew my knee back. It had got on to the edge of the lid without my sending it there, and it had rubbed out the end of a stair. She saw that too. She tutted, wetted her finger at her lips, cleaned away the smear, and drew the last three treads again, one under another, very fast and without measuring anything. They were perfectly true. For as long as the chalk was moving she was altogether my mother, with her lower lip out and her head on one side, and I watched her as hard as I have ever watched anything, and then the treads were finished, and she looked at the chalk, and did not seem to know how long she had had it.
+I drew my knee back. It had got to the edge of the lid without my sending it there, and it had rubbed out the end of a stair. She saw that too. She tutted, wetted her finger at her lips, cleaned away the smear, and drew the last three treads again, one under another, very fast and without measuring anything. They were perfectly true. For as long as the chalk was moving she was altogether my mother, with her lower lip out and her head on one side, and I watched her as hard as I have ever watched anything, and then the treads were finished, and she looked at the chalk, and did not seem to know how long she had had it.
 
 "That's a good stair," I said.
 

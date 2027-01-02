@@ -104,7 +104,7 @@ The floor did nothing whatever. It sat there under us, level and dull. There was
 
 "It lies quiet," said the Keeper. She had shut her eyes. Water ran out of the corner of one of them and into her ear, and she let it.
 
-Sorrel had not let go of the rope, though there was nothing left on the end of it that needed hauling. She waited until I had rolled on to my back.
+Sorrel had not let go of the rope, though there was nothing left on the end of it that needed hauling. She waited until I had rolled on my back.
 
 "You said," she told me.
 

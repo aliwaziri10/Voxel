@@ -142,7 +142,7 @@ It ran from my belt to the iron ring in the rock, and the ring didn't know that 
 
 He hauled hand over hand, like a man bringing up a bucket from a deep well. Pulling in a boy who weighs only his belt isn't hard. That was what frightened me. He was hauling me in the way you haul in a kite.
 
-The weight came back all at once. It came back as it had in the weigh-house, from the toes upward, and then the rest, and I dropped the last three strides onto the edge of the stair and landed on my knees with the iron ring ringing and Anselm's fist knotted in the back of my coat.
+The weight came back all at once. It came back as it had in the weigh-house, from the toes upward, and then the rest, and I dropped the last three strides on the edge of the stair and landed on my knees with the iron ring ringing and Anselm's fist knotted in the back of my coat.
 
 Nobody spoke. The warm wind went on blowing out of the Well as if nothing had happened. The mender's ladder stood empty. He had gone to his dinner at noon, which was the only luck we had that day.
 

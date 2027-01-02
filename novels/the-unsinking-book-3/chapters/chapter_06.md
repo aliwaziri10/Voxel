@@ -54,7 +54,7 @@ The door of the long room came open with a noise like a wardrobe falling downsta
 
 "How much of it?" said Linnea.
 
-"From the goose." He had flour to both elbows and a bun in each fist. "I could hear the goose being turned. It has a squeak." He lowered himself onto the bench opposite, and the bench told him what it thought. "Linnea. Can I say a thing? I have stood where he will stand."
+"From the goose." He had flour to both elbows and a bun in each fist. "I could hear the goose being turned. It has a squeak." He lowered himself on the bench opposite, and the bench told him what it thought. "Linnea. Can I say a thing? I have stood where he will stand."
 
 "You stood at the Loam Stone for ten minutes."
 

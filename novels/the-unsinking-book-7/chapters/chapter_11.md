@@ -72,7 +72,7 @@ None of us said a word.
 
 "Ropes hanging," said the Gaffer. "Great big stone down the bottom of nothing. So we walked it."
 
-We had cut that stone. We had voted on it, on the way down, and Sorrel had said no. I looked at the eighth woman, who had let herself down on to the floor and was easing off one shoe. The heel of her stocking was black and stuck to her. I had thought, when we cut it, about the haulers on the Third, who would have no lift for a year. I had not thought of a single foot.
+We had cut that stone. We had voted on it, on the way down, and Sorrel had said no. I looked at the eighth woman, who had let herself down to the floor and was easing off one shoe. The heel of her stocking was black and stuck to her. I had thought, when we cut it, about the haulers on the Third, who would have no lift for a year. I had not thought of a single foot.
 
 "That was us," I said.
 
@@ -116,7 +116,7 @@ I watched him do it. He had an onion skin and half a cupful of oats and whatever
 
 The Gaffer put his big hand over the bundle. "Lad," he said, not unkindly, "that's three days. I've counted it and my missus has counted it. If I give you the third day's I've got to get up on the second, and then who's sat?"
 
-Fitch opened his mouth. I knew what was in it. Feed them. Anselm had said it to him with hardly any breath left, and Fitch had not stopped trying to since, and here were thirteen people who had brought bread on to his floor and would not be fed by him or feed out of his hands. He stood there with the words ready. Then he shut his mouth on them.
+Fitch opened his mouth. I knew what was in it. Feed them. Anselm had said it to him with hardly any breath left, and Fitch had not stopped trying to since, and here were thirteen people who had brought bread to his floor and would not be fed by him or feed out of his hands. He stood there with the words ready. Then he shut his mouth on them.
 
 "No," said Fitch. "You keep it. You'll want it." He swallowed. "Don't eat it dry. Down here it goes down wrong. There's water in the cistern, I'll show you the cup."
 

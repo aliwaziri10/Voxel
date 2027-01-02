@@ -96,7 +96,7 @@ Fitch hauled. He did it hand over hand, like a man bringing up a bucket he disap
 
 The boy sat down in the yard and began to cry, loudly and with great relief. I sat down beside him. My palms had come open on the rope from the heel to the fingers, and when I tried to close them they wouldn't.
 
-Fitch dropped onto the cobbles on my other side, gray in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I didn't even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
+Fitch dropped on the cobbles on my other side, gray in the face, and looked at his own hands. They were whole. The strips had come off in the summer and the skin under them had gone hard and pale, and he turned them over as if somebody had lent him a new pair. "Two draws," he said. "Small ones. I stopped before it could get ideas." He said it to the sky, with his chest going like a bellows. "Linnea made me count it. I counted it the whole time. Em, I didn't even want to stop, and I stopped." It was the first time since the lip road that he had talked about his Gift without looking over his shoulder.
 
 "Hands," said Cindra.
 

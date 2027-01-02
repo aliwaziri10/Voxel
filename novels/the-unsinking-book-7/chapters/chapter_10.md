@@ -46,7 +46,7 @@ Fitch walked along the row with his arms out and could not get one hand between 
 
 Lucan looked at the button, and at Fitch, and took hold of the other side of the jar.
 
-It was slow work. An empty jar of that size is not very heavy, but it is all one smooth belly and there is nowhere to get hold, and it rings if you so much as breathe on it. They rocked each one out on the edge of its foot, walked it a yard, and let it down on to Hesper's coat, which she lent on the understanding that she was owed for it. Behind the first was wall. Behind the second was wall. Fitch put the first back on its buttons with his tongue between his teeth, shifted it a hair to the left, frowned, and shifted it back.
+It was slow work. An empty jar of that size is not very heavy, but it is all one smooth belly and there is nowhere to get hold, and it rings if you so much as breathe on it. They rocked each one out on the edge of its foot, walked it a yard, and let it down on Hesper's coat, which she lent on the understanding that she was owed for it. Behind the first was wall. Behind the second was wall. Fitch put the first back on its buttons with his tongue between his teeth, shifted it a hair to the left, frowned, and shifted it back.
 
 I went in behind them to feel for the join. That was the idea. I got my cheek to the wall where the second jar had been and moved it along, and could tell that the rock was cold and that it was rough, and that was very nearly all that I could tell. A door that the founders meant nobody to find would have joints as fine as a hair. I might catch it with my lip if my lip happened to cross it. There were thirty-four jars' worth of wall.
 

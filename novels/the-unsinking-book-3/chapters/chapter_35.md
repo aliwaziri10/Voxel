@@ -82,7 +82,7 @@ Linnea looked at it. Ferrow had risen and stepped back from her, and was brushin
 
 She didn't look at me when she said it. She didn't need to.
 
-I watched her mend her own knee. She sat up on the broken rail, which took two tries, and put both hands on the twisted brace, and the iron went soft under them. My ring was thirty steps above her and no wider than my own ribs, and it didn't trouble her Gift at all. She eased the joint round until it pointed the way a knee points. Her mouth went tight and bloodless. She made no sound. Then she closed the straps, wiped the blood from her chin with her sleeve, turned onto her hands, and began to climb.
+I watched her mend her own knee. She sat up on the broken rail, which took two tries, and put both hands on the twisted brace, and the iron went soft under them. My ring was thirty steps above her and no wider than my own ribs, and it didn't trouble her Gift at all. She eased the joint round until it pointed the way a knee points. Her mouth went tight and bloodless. She made no sound. Then she closed the straps, wiped the blood from her chin with her sleeve, turned over on her hands, and began to climb.
 
 Ferrow passed her on the steps. He went up at an easy walk, with the lantern in his hand. He passed Sorrel, and he stepped carefully round my boots, which were floating a little above the landing, and he paused.
 

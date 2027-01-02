@@ -2,7 +2,7 @@
 
 Her ankle gave on the eleventh step.
 
-I know that it was the eleventh because Hesper was counting them. The Speaker had announced at the lip of the loading place that she would walk. She had had enough, she said, of being conveyed, and she had her stick, which some person had had the sense to send up, and she planted it, and set her teeth, and went. She went very well for ten. On the next one her left foot turned over under her as though there were nothing in it, the same foot that she had braced on the wedge, and the stick skated, and she sat down hard on the stair and then slid off it sideways on to her hip.
+I know that it was the eleventh because Hesper was counting them. The Speaker had announced at the lip of the loading place that she would walk. She had had enough, she said, of being conveyed, and she had her stick, which some person had had the sense to send up, and she planted it, and set her teeth, and went. She went very well for ten. On the next one her left foot turned over under her as though there were nothing in it, the same foot that she had braced on the wedge, and the stick skated, and she sat down hard on the stair and then slid off it sideways on her hip.
 
 She did not cry out. She said, "Ah," quite quietly, and then she said it again, and held on to the edge of the step.
 

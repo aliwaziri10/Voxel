@@ -22,7 +22,7 @@ The Office had granted the House one cart, one hauler and one escort, from sunri
 
 "Noted," said Cindra. On top of me Fitch made the noise of a man swallowing a bun the wrong way.
 
-Through the weave of the sacking I had one hand's breadth of the world, and it was gray. We rolled out past the gate and the Slate boy's wall, which stood a good deal lower than its brothers, with a doorway lowered into it the width of a cart, as a farmer cuts a gap in a hedge. Two Slate Wardens in the gap read Dross's paper twice, with their lips moving. Then the wheels went onto the shaft lane, and the cobbles began to go heavy.
+Through the weave of the sacking I had one hand's breadth of the world, and it was gray. We rolled out past the gate and the Slate boy's wall, which stood a good deal lower than its brothers, with a doorway lowered into it the width of a cart, as a farmer cuts a gap in a hedge. Two Slate Wardens in the gap read Dross's paper twice, with their lips moving. Then the wheels went into the shaft lane, and the cobbles began to go heavy.
 
 I felt it first in the soles of my feet, through the sack and the boards. It came on the way the weight comes on when you wade into deep water, and by the third lamp the wheels were groaning as though the stone had been poured full of lead. I could tell the holds apart the way you tell voices in a crowd. One was a steady dull push, like a hand on a door. One was newer and sharper and trembled at its edge. A third, far to the left, was so faint that I couldn't be sure of it at all.
 
@@ -30,7 +30,7 @@ I felt it first in the soles of my feet, through the sack and the boards. It cam
 
 "That isn't a sentence for a sack," said Fitch, and shifted his weight, and I was grateful for the extra stone.
 
-The cage platform is a shelf of gray rock that sticks out over the Well like a tongue. On an ordinary day it's the loudest place in Highmarch, all chains and carters and cages banging down onto their blocks and a hundred people shouting numbers at one another. Now it was as quiet as a church. Six great cages hung in their frames over the drop with their doors shut and their chains dead straight. Nothing moved but dust. Forty haulers sat in a long row against the cage house wall in their leather aprons, doing nothing in a way that cost them a great deal, and in front of the first cage, where the anchor blocks held the chains, stood two Granite Wardens with their palms turned to the stone and their jaws set, like men holding a door shut against a crowd.
+The cage platform is a shelf of gray rock that sticks out over the Well like a tongue. On an ordinary day it's the loudest place in Highmarch, all chains and carters and cages banging down on their blocks and a hundred people shouting numbers at one another. Now it was as quiet as a church. Six great cages hung in their frames over the drop with their doors shut and their chains dead straight. Nothing moved but dust. Forty haulers sat in a long row against the cage house wall in their leather aprons, doing nothing in a way that cost them a great deal, and in front of the first cage, where the anchor blocks held the chains, stood two Granite Wardens with their palms turned to the stone and their jaws set, like men holding a door shut against a crowd.
 
 I knew that look. I had said those words.
 
@@ -38,7 +38,7 @@ A hauler with a face like an old boot got up from the end of the row and took of
 
 "Barley," said the hauler. "Cellar door. Mind the lip."
 
-Dross was already counting sacks onto the cellar steps in an agony of exactness. Sorrel slipped from the cart and walked to the very edge of the platform, where she sat down with her boots over the drop and her face turned up to the gray, like a person coming into a warm room. Cindra went into the cage house. I got out of the sack behind Fitch's back, with the rope still on my ankle, and bobbed after her like a very unwilling balloon. Forty haulers looked up at the sky with great interest, as if it had just been invented.
+Dross was already counting sacks on the cellar steps in an agony of exactness. Sorrel slipped from the cart and walked to the very edge of the platform, where she sat down with her boots over the drop and her face turned up to the gray, like a person coming into a warm room. Cindra went into the cage house. I got out of the sack behind Fitch's back, with the rope still on my ankle, and bobbed after her like a very unwilling balloon. Forty haulers looked up at the sky with great interest, as if it had just been invented.
 
 On the wall inside the cage house hung the tally board. It's the plainest thing on the platform: a long plank with a brass hook for every hauler and a brass tag on every hook, each one stamped with a name. It goes back a hundred years. A hauler who hangs her tag on the board in the morning is on the platform, and a hauler who isn't on the board isn't, and the Office itself has never argued with a plank.
 

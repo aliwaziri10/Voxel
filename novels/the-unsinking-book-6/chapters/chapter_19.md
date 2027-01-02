@@ -42,7 +42,7 @@ Lucan glared. His father never in his life told him to sit down for his own good
 
 Lucan turned scarlet. He caught the next stone so hard that it must have hurt him all the way down.
 
-I drifted past the Keeper on the back swing of the rope. She had run out of small pieces to throw, and lay looking at the iron lid while grit sifted onto it.
+I drifted past the Keeper on the back swing of the rope. She had run out of small pieces to throw, and lay looking at the iron lid while grit sifted on it.
 
 "Sit two," she said, not to me.
 

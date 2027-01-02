@@ -28,7 +28,7 @@ The flap came away. I stood on the lip of the shaft with a bun in my fist. It wa
 
 "Fitch," said Linnea, quite quietly, which is how she shouts. "Give him line."
 
-I don't remember deciding. I remember Anselm on this same lip, saying that a boy who can't stand still at the edge walks the beam like a goose, and after it, in the same flat voice, Least of all on that beam. I heard him clearly. Then I stepped onto the iron, and the line paid out behind me, and the shaft opened on both sides.
+I don't remember deciding. I remember Anselm on this same lip, saying that a boy who can't stand still at the edge walks the beam like a goose, and after it, in the same flat voice, Least of all on that beam. I heard him clearly. Then I stepped on the iron, and the line paid out behind me, and the shaft opened on both sides.
 
 I've said I'm not good with heights. I should like it recorded that I was worse on the iron. The beam was two hands wide, and the damp had come up with the dusk, and it shone under my boots like the back of a fish. Gray went down on my left and gray went down on my right, and the belt of stones dragged at my hips, glad of the work. I had watched Lucan go out to the middle eleven times and stop, and I understood now, in my knees, what he had been afraid of. The iron doesn't argue. It simply stops being under you. I ran. Anselm says that only geese and fools run wet iron, and I can report that he's right about both and that I was both. Ahead of me Wyn had reached the band, a strap of rivets across the beam, and stopped dead on it with both arms in the air.
 
@@ -66,7 +66,7 @@ I ran the last three paces on the wet. I went down on my chest along the iron an
 
 I got the coat.
 
-I didn't get the boy's wrist. I got a fistful of cloth at his back as he dropped, and the whole of him came onto my arm, and the beam went out from under my chest. For a moment I was lying on iron, and then there was no iron. We went down together past the tip of Lucan's ledge so close that I felt the air of it on my cheek. Below us the gray went on. For the length of that fall I looked straight down into it, and it had no floor and no wall and no end, and I thought, quite clearly, that it was a very large thing to have no bottom. Then the rope sang.
+I didn't get the boy's wrist. I got a fistful of cloth at his back as he dropped, and the whole of him came on my arm, and the beam went out from under my chest. For a moment I was lying on iron, and then there was no iron. We went down together past the tip of Lucan's ledge so close that I felt the air of it on my cheek. Below us the gray went on. For the length of that fall I looked straight down into it, and it had no floor and no wall and no end, and I thought, quite clearly, that it was a very large thing to have no bottom. Then the rope sang.
 
 Anselm had said another thing, on the first morning of autumn, at the shed door, when I asked what I was to do if a child fell off something. He had looked at me with the face of a man doing a sum he didn't like. Then I shall be very sorry about the scale.
 
@@ -74,7 +74,7 @@ In the air I let go of the gate.
 
 I hadn't done it since the spring. I opened my hand inside my head, and the cold went down my arm like water down a sluice, and through my fist into the cloth. The coat in my grip lost its weight as a feather loses it. Wyn turned over once, light as a leaf off a tree, and settled against my chest with his eyes shut and his mouth open, and I fell for myself alone, which is to say that I fell, and the five stones on my belt fell hardest.
 
-The line came up out of the gray with a crack. I felt the whole length of it sing. Fitch's weight went onto the other end of it like a house going down on its foundations, and he didn't give a finger's breadth. The rope swung me out under the beam and back, as a clapper swings, and I hit the black wall below the lip with my shoulder. The boy hit nothing. He floated against me on the stone like a leaf against a window.
+The line came up out of the gray with a crack. I felt the whole length of it sing. Fitch's weight went on the other end of it like a house going down on its foundations, and he didn't give a finger's breadth. The rope swung me out under the beam and back, as a clapper swings, and I hit the black wall below the lip with my shoulder. The boy hit nothing. He floated against me on the stone like a leaf against a window.
 
 "I have you," said Fitch's voice, from a long way up, wrecked with effort. "I have you. Don't do anything clever."
 
@@ -112,7 +112,7 @@ I looked up at the wheel house. Window after window, all of them dark. The stair
 
 "Three," he said sadly, counting the satchel. He looked at me. I still had the bun, squashed flat, in my other fist. I held it out, and he took it back. "That's the one I owe."
 
-Fitch had slid down the rail post onto the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." He let his head drop onto his knees. "And you weren't light," he said to me. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
+Fitch had slid down the rail post to the stones with the line still round his arm. He looked at his hands. His sleeves were smoking a little at the elbow. "Four draws," he said, to the sky. "I stopped counting at three. I don't think it's allowed to be this sort of tired." He let his head drop to his knees. "And you weren't light," he said to me. "The boy was light. You were five stones and a fool, and I felt each of you separately." Then he began to laugh, helplessly, and Linnea hit him on the shoulder with her pencil, and he didn't stop.
 
 Lucan stood at the foot of the beam, where the rope had left him, with his raw hands held out from his sides. His coat was dark with cold sweat across the shoulders, and it ran down his temple in a line. The great ledge of iron that he had drawn out had drawn itself back along its own stem the moment he let go of the beam to take the rope, like wax into a candle, and I hadn't seen it go. The beam was only a beam. He looked at it as though it had burned him.
 

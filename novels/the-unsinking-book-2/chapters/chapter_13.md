@@ -44,7 +44,7 @@ Linnea came down the line on her pole with the ledger open along her forearm and
 
 We crept up a cart at a time. The haulers behind us had been there since the lamps went out, and they had the manners that come with it. A woman three carts back had a theory about Ferrow's mother. A man with a barrow of rope said the House might weigh its own head and he would be delighted to see the figure. Each time the storekeeper said "True," a cheer went up, ironic and ugly, and each time he wrote and said "Next" in a smaller voice.
 
-The trouble came at the cart in front of ours. It carried a single crate, a big one, roped in a way I noticed and didn't think about, and a hauler built like a door heaved it onto the plank as if he hated it. The beam fell. It rose. It settled a little low on the crate's side.
+The trouble came at the cart in front of ours. It carried a single crate, a big one, roped in a way I noticed and didn't think about, and a hauler built like a door heaved it on the plank as if he hated it. The beam fell. It rose. It settled a little low on the crate's side.
 
 "Forty-nine," said the storekeeper. He looked at the lid, where a tally was chalked in a square hand. "The lid says sixty."
 

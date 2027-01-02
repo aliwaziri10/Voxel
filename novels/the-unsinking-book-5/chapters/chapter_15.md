@@ -84,7 +84,7 @@ It was the step that went. Linnea was at the foot of the flight, and I was just 
 
 "Then sit better!"
 
-Fitch's hand came down flat on the slumped brace beside my knee, and I felt the Gift go out of him into it, and the clay drew itself up and firmed like a thing remembering its manners. Linnea got her foot onto it, and her other foot onto that, and then she was on the step beside me with her back against the rail, breathing.
+Fitch's hand came down flat on the slumped brace beside my knee, and I felt the Gift go out of him into it, and the clay drew itself up and firmed like a thing remembering its manners. Linnea got her foot on it, and her other foot on that, and then she was on the step beside me with her back against the rail, breathing.
 
 "Thank you," she said. Her voice cracked on it. She looked at the brace, and then at Fitch, and then at the Well. "I should like to record that I was calm."
 

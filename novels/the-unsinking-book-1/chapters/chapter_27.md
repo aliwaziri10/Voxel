@@ -48,7 +48,7 @@ The storekeeper looked at me for a long time. Behind him the lamp ticked. I've n
 
 He opened the half-door and walked me down the racks and pulled the straw off a crate with the wheel stamped on its end, and stood back. I took hold of the corner. I said the words in my head, because I didn't want to give him a sentence he could repeat. Not you. Not heavy. Not now.
 
-The cold came down my arm, and it was a thin cold, as a quarter of anything is thin. The corner left the rack by the width of a finger and stayed there, trembling, and I felt everything I hadn't lifted come back onto my wrist. A quarter of an Em is about a medium dog. I had taken a medium dog off a crate that weighed as much as Fitch.
+The cold came down my arm, and it was a thin cold, as a quarter of anything is thin. The corner left the rack by the width of a finger and stayed there, trembling, and I felt everything I hadn't lifted come back on my wrist. A quarter of an Em is about a medium dog. I had taken a medium dog off a crate that weighed as much as Fitch.
 
 "Enough," said the storekeeper. I let go, and the crate settled with a small, offended sound. "Under a roof, a dog. In the open, a boy." He might have been reading it off a slip. "The weigh-house said as much for you in front of fifty people. I shouldn't ask it of you in here."
 

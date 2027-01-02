@@ -4,7 +4,7 @@ Anselm handed me a hen's feather and told me to hold it over the Well and not be
 
 "It's a feather," I said.
 
-"It's the speckled hen's, and she has opinions. Hold it by the quill, at arm's length, past the lip." He lowered himself onto his bucket with the broom across his knees, and the bucket groaned as it always did. "Don't look at it yet."
+"It's the speckled hen's, and she has opinions. Hold it by the quill, at arm's length, past the lip." He lowered himself on his bucket with the broom across his knees, and the bucket groaned as it always did. "Don't look at it yet."
 
 "You told me to hold it."
 

@@ -50,7 +50,7 @@ We ate in the kitchen under the swinging lamp. Cindra put a plate of beans and o
 
 "You must keep a few."
 
-"I keep a very good memory. Wait here." She went to the back room and came out with an onion sack, and then a second one, and a biscuit tin, and tipped all three onto the table. Scraps. Chits. Bills of lading used to wrap fish. A tally of lamp oil written on the back of a recipe for pickled eggs. A receipt that was just a drawing of a barrel. "It's all in there."
+"I keep a very good memory. Wait here." She went to the back room and came out with an onion sack, and then a second one, and a biscuit tin, and tipped all three on the table. Scraps. Chits. Bills of lading used to wrap fish. A tally of lamp oil written on the back of a recipe for pickled eggs. A receipt that was just a drawing of a barrel. "It's all in there."
 
 "Cindra, this is a fire hazard."
 

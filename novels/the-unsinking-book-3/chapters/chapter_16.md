@@ -110,7 +110,7 @@ We were taking it down. I wondered, for the first time, how we were meant to get
 
 "Are you quite well?" said Fitch kindly. He had carried a bun in each hand all afternoon and he gave one to Dross without being asked, and Dross took it, which told me more about the state of his nerves than anything else that day.
 
-The light had begun to go. It doesn't set in the Well. It thins, as a color thins in water, from pewter to ash to a flat blue dark, and the lamps of Shale town came on along the Shelf one after another, small and yellow, like beads being strung. The Stair widened under our feet. The last flight was shorter than the others and the steps were deep and worn, and at the bottom of it the wall opened onto a long curving ledge of pale stone, and a smell came up that was dust and wet rock and, faintly, tea.
+The light had begun to go. It doesn't set in the Well. It thins, as a color thins in water, from pewter to ash to a flat blue dark, and the lamps of Shale town came on along the Shelf one after another, small and yellow, like beads being strung. The Stair widened under our feet. The last flight was shorter than the others and the steps were deep and worn, and at the bottom of it the wall opened on a long curving ledge of pale stone, and a smell came up that was dust and wet rock and, faintly, tea.
 
 There was a man waiting at the foot.
 

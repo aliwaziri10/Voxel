@@ -52,7 +52,7 @@ The storekeeper looked up toward the noise for what couldn't have been longer th
 
 It wasn't a threat in the voice. It was a piece of information, like the price of coal. The two men had the second crate already tipping, and they hadn't bothered to open Fitch's turn or ask him whether he was ready.
 
-So the choice was made for me, and it wasn't at all the one we had drawn on the infirmary floor. I was to lighten the crates so that Fitch could bear them. I was to help them go over. If I didn't, six crates of rock would come onto one rope and one Loam boy in a hurry, one after another, while he was too stubborn to open his hands.
+So the choice was made for me, and it wasn't at all the one we had drawn on the infirmary floor. I was to lighten the crates so that Fitch could bear them. I was to help them go over. If I didn't, six crates of rock would come on one rope and one Loam boy in a hurry, one after another, while he was too stubborn to open his hands.
 
 "Open them," I said to him. "Anselm told you."
 

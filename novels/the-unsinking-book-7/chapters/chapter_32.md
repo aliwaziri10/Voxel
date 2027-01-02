@@ -8,7 +8,7 @@ She picked it up. It was flat and sharp and about as long as her finger. She tur
 
 "That's not from here," said my mother. "That's dressed stone." She looked up, politely enough, to see who was throwing it.
 
-I scrambled round on to my knees. There was nothing that I could do about the shelf. Above the line I might have gone up and put my face to it, much good that it would have done against a thing as broad as a field, but at the lid there was no Lift in me whatever. I was a person with two useless arms and a coat. Very well. There was the coat.
+I scrambled round on my knees. There was nothing that I could do about the shelf. Above the line I might have gone up and put my face to it, much good that it would have done against a thing as broad as a field, but at the lid there was no Lift in me whatever. I was a person with two useless arms and a coat. Very well. There was the coat.
 
 Getting out of it was the longest part. I could not undo the buttons. I took the collar in my teeth and backed out of it by stages, as a dog gets out of a sack, scraping the cuffs off against the edge of the lid, and when at last it lay in the dust I found that the dust was wet on top and the coat was heavy with the night. I got my teeth into the neck of it again. I came up beside her on my knees, keeping them off the stone, since she had been firm about that, and swung my head, and flung the thing over her from behind.
 
