@@ -152,6 +152,6 @@ I stayed on my knees. I did not like to do anything whatever. I had spent so lon
 
 "What is it doing, then?"
 
-She was a long while in answering, and when she did she spoke quietly, as though it might be offended.
+She was slow to answer, and when she did she spoke quietly, as though it might be offended.
 
 "It's looking where you go."

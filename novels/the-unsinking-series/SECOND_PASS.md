@@ -79,3 +79,5 @@ Only chapters with four or more were touched; the first two in each stayed, and 
 
 ## Added 2027-01-02: lens L6 AI HABITS
 Read against novels/HUMAN_WRITING.md, including its Wikipedia section. Do it in the same read as the other lenses, from Book 7 ch.40 back. Book 8 stamps made before this date do NOT include L6, so Book 8 still needs it. Change only where habits bunch up and the change keeps the narrator's voice.
+
+2027-01-02, L6 on Book 8: counted all 40 chapters, thinned bunched 'very' and 'a long while/moment/time' (31 changes; not matched: 25: she said that she very nearly told him). Negative parallelisms, 'as though' and 'said nothing' were counted but not yet read in context.

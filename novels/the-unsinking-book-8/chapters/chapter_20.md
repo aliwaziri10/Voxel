@@ -136,7 +136,7 @@ She inspected it. "It is."
 
 "A small girl. She crawled across to do it, and she took your foot into her lap. You told her it was a poor one."
 
-The Speaker did not speak for a long moment. Her lips moved. The toe of the shoe shifted on the stone, once, and was still.
+The Speaker did not speak at once. Her lips moved. The toe of the shoe shifted on the stone, once, and was still.
 
 "It holds," she said.
 

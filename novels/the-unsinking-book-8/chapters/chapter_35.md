@@ -118,7 +118,7 @@ My aunt stood over me with the end of the apron in her hand. Her palms were blee
 
 "Well," said Cindra, "they've sent me up a sack."
 
-Fitch came next, on the same rope, not stood up, and without his hat. By the time that they had landed him I had tried my feet and found that they belonged to another person, who was not using them and had not left word. Fitch looked at me for a long moment. He had one arm, and that one was red from the rope. Then he turned himself about and got down on one knee with his back to me.
+Fitch came next, on the same rope, not stood up, and without his hat. By the time that they had landed him I had tried my feet and found that they belonged to another person, who was not using them and had not left word. Fitch gave me a hard look. He had one arm, and that one was red from the rope. Then he turned himself about and got down on one knee with his back to me.
 
 "Tie him on," said Fitch.
 

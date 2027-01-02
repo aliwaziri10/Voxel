@@ -106,7 +106,7 @@ The finger fell. Linnea did not begin. She had raised her head and was regarding
 
 "Oh, for goodness' sake," she said.
 
-She rolled over twice. It brought her to the rim. Hesper came after her with the book in great alarm, and Linnea paid neither of them the least attention. She put her nose almost to the crust and ran her eye along it from one end to the other, very slowly, and back halfway.
+She rolled over twice. It brought her to the rim. Hesper came after her with the book in great alarm, and Linnea paid neither of them the least attention. She put her nose almost to the crust and ran her eye along it from one end to the other, slowly, and back halfway.
 
 "There," she said to the carter, and touched one place with her rag. "Take a stone in your good hand. Hit it there. Not hard."
 
@@ -154,7 +154,7 @@ I waited for her to say that she would have it back when we had crossed the line
 
 I put my forehead against her shoulder, that being the only part of me which would go where it was sent, and she let it stay.
 
-The Counting Man had been a long while with both palms on the lid. He took one of them away.
+The Counting Man had been busy with both palms on the lid. He took one of them away.
 
 "One more," he said.
 

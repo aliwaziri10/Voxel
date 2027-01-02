@@ -122,7 +122,7 @@ No one had asked him. The Sergeant took an interest in the roof.
 
 "I have told you that I did it," said Ferrow. "I do not believe that I have told you the rest. I wished to learn who would answer to her name. I did not trouble to think what it would be to be the person who answered." His eye did not leave mine through the crack. "I am sorry that I did it, Master Thale. I shall keep the stone because I believe it to be right, and if I am wrong I shall be wrong openly."
 
-I waited to feel doubtful. I waited quite a long while, with my cheek against the broken edge, and it did not come. It was the most inconvenient thing. I had had him for an enemy for so long, and had got so used to the shape of him, and now I found that I would have left my mother in his keeping, or Sorrel, or the whole Well.
+I waited to feel doubtful. I waited, with my cheek against the broken edge, and it did not come. It was the most inconvenient thing. I had had him for an enemy for so long, and had got so used to the shape of him, and now I found that I would have left my mother in his keeping, or Sorrel, or the whole Well.
 
 "All right," I said.
 

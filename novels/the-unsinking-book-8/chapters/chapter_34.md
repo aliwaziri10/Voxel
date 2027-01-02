@@ -114,7 +114,7 @@ Then the ache found her. All the while that she had sat, the stone had been hold
 
 Behind her the lid rose.
 
-It did not fly. It did not bang. It came up out of its rim as level as a plate lifted in two hands, higher than the carter's head, higher than the stump of the pillar, and the light came out from under it on every side at once. I had thought that there would be a roar. There was a long deep breath, such as a sleeper draws who has turned over at last into comfort. The wind took hold of my coat and the line and Sorrel's hair and pulled them all straight upward. And the lid went on rising, turning very slowly, over our heads and past the frame of the stage and up into the dark of the pit, getting smaller, until I could not tell it from the black.
+It did not fly. It did not bang. It came up out of its rim as level as a plate lifted in two hands, higher than the carter's head, higher than the stump of the pillar, and the light came out from under it on every side at once. I had thought that there would be a roar. There was a long deep breath, such as a sleeper draws who has turned over at last into comfort. The wind took hold of my coat and the line and Sorrel's hair and pulled them all straight upward. And the lid went on rising, turning slowly, over our heads and past the frame of the stage and up into the dark of the pit, getting smaller, until I could not tell it from the black.
 
 "*Please,*" said the boy, a long time after, and he sounded puzzled. "*Please, there's a wind. It's blown all the caps off. It's gone by. They say it hasn't took any houses.*"
 

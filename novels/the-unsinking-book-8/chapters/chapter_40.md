@@ -64,7 +64,7 @@ Lucan stood looking at it. He is very good at finding the thing to say, and he d
 
 "Ash and all," said Fitch with satisfaction.
 
-His father had not come. There had been a question whether he should. My aunt said that she had fed worse, though she could not at present think of one, and Lucan said that he had been asked, and had replied that he had not been formally invited, and had then asked what time. He did not appear. But at noon a boy brought a flat parcel to the gate with Delver Valcourt's compliments, and in it was a clean collar, of which none of us could think what to make, and Lucan turned it over for a long while and then put it inside his coat.
+His father had not come. There had been a question whether he should. My aunt said that she had fed worse, though she could not at present think of one, and Lucan said that he had been asked, and had replied that he had not been formally invited, and had then asked what time. He did not appear. But at noon a boy brought a flat parcel to the gate with Delver Valcourt's compliments, and in it was a clean collar, of which none of us could think what to make, and Lucan turned it over and over and then put it inside his coat.
 
 The boy who brought it was the one with the runny nose, who had called to us all day down the pit with his *please*. Lucan asked him to wait. He felt in his pocket and brought out a small tin cup with a dent in the side.
 

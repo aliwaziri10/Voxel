@@ -112,7 +112,7 @@ It was past the middle of the night when Dross got the last of it up the pipe. T
 
 "For letting it up," she said. Her voice cracked. "By seven."
 
-There was no cheering. The young hauler with the shoulders looked at his hands for a long while, and then he picked up his coat and walked home. The old woman was still crying. Whether it was the same crying I could not tell. Seven persons. I could have found seven who had put up their hands because a boy was hanging over them looking pathetic.
+There was no cheering. The young hauler with the shoulders looked at his hands, and then he picked up his coat and walked home. The old woman was still crying. Whether it was the same crying I could not tell. Seven persons. I could have found seven who had put up their hands because a boy was hanging over them looking pathetic.
 
 "That's it, then," said the Gaffer. He got down off the barrel and nobody helped him. "We've bought it. Nobody knows what."
 

@@ -126,7 +126,7 @@ In the yard we stood and watched Cindra's chimney lean over, think of its past l
 
 The goose was on the gatepost. It was entirely black with soot except the eyes.
 
-For a long while my aunt looked at the place where her kitchen had been. The round chair stood by the stove in the open air, with a slate on the seat and a beam across the arms, unbroken. "Forty years," she said. She took a long breath through her nose. Then she turned round to see that she had the right number of us, and came to me, and wiped a smear off my face with her thumb so hard that it hurt.
+For some moments my aunt looked at the place where her kitchen had been. The round chair stood by the stove in the open air, with a slate on the seat and a beam across the arms, unbroken. "Forty years," she said. She took a long breath through her nose. Then she turned round to see that she had the right number of us, and came to me, and wiped a smear off my face with her thumb so hard that it hurt.
 
 "You didn't know what you were teaching," said Cindra.
 

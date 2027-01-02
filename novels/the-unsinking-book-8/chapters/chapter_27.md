@@ -42,7 +42,7 @@ He was still thinking of it a long while afterward, when there was nothing comin
 
 "I could go up backward," said Fitch. "I've only got the one arm, but it's a good one, and a sack don't care which side it's on. I'd want showing the doors."
 
-The man opened his eyes again. He looked at Fitch for a long while, at the size of him and at the strap, and then over at me. "He said he'd find who," said the man.
+The man opened his eyes again. He looked Fitch over, at the size of him and at the strap, and then over at me. "He said he'd find who," said the man.
 
 "He's found me. He just don't know it yet."
 
@@ -80,7 +80,7 @@ Lucan says that he had prepared for a great deal. He had prepared for being told
 
 "He never asked me to."
 
-His father considered this at length. The heap in the mouth of the passage was giving way, and the noise had become very great, and he did not turn his head to it. "I should have asked," said Delver Valcourt. "In his place. It is a mistake to leave such things to chance." He put his finger back upon the roll. "Go home, Lucan."
+His father considered this at length. The heap in the mouth of the passage was giving way, and the noise had grown great, and he did not turn his head to it. "I should have asked," said Delver Valcourt. "In his place. It is a mistake to leave such things to chance." He put his finger back upon the roll. "Go home, Lucan."
 
 "No."
 
@@ -90,7 +90,7 @@ His father considered this at length. The heap in the mouth of the passage was g
 
 He sat down on the floor in front of the stool, with his back against the split slab's outer post, so that anyone who came to the door must come over him, and he stuck his bad leg out straight and folded his arms. It is what I should have expected of Cindra. I would not have expected it of Lucan, who has a horror of floors.
 
-The grays broke a little after that. They did not run far, for there was nowhere to run that was not full of people. One of them sat down where he was and asked for bread, and was given it, and after this the thing went off very quickly.
+The grays broke a little after that. They did not run far, for there was nowhere to run that was not full of people. One of them sat down where he was and asked for bread, and was given it, and after this the thing went off quickly.
 
 It was during the last of it that the Gaffer was hurt. He had left his post to four others, having been at the rope without a rest since we came down, and gone to stand at the outer door where he could see and call. A gray coat going past in a hurry with a length of rail caught him with it across the side of the head. It was not aimed. Neither account can find that anybody meant anything by it.
 
@@ -116,7 +116,7 @@ It was long before another voice took up the work. The boy stayed to call. He di
 
 "And Ferrow?" said Linnea. She had raised herself on one elbow.
 
-I sent the question up. It was a long while coming down, and when it came it was not an answer but a wait. The boy said that they were listening. He said that they had made everybody be quiet, the whole passage and the walk above, and that the Sergeant had got down on his knees to the hatch.
+I sent the question up. It was slow coming down, and when it came it was not an answer but a wait. The boy said that they were listening. He said that they had made everybody be quiet, the whole passage and the walk above, and that the Sergeant had got down on his knees to the hatch.
 
 "*Please,*" said the boy, "*she says she's been talking and talking to him, and she had to stop for the noise, because she couldn't hear herself.*"
 

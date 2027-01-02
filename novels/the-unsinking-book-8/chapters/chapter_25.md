@@ -30,7 +30,7 @@ She still had bread. The Sergeant had left her the end of a loaf, and it was not
 
 "There's your supper," she said.
 
-Ferrow turned his head and looked at it. He looked for a long while, as though he had to remember what was done with such a thing. Then he lifted it off the pole, said that he was very much obliged to her, and set it down on the floor in front of him, a pace off, at the place where his eyes had been going.
+Ferrow turned his head and looked at it. He looked and looked, as though he had to remember what was done with such a thing. Then he lifted it off the pole, said that he was very much obliged to her, and set it down on the floor in front of him, a pace off, at the place where his eyes had been going.
 
 "That's not for them. That's yours."
 
@@ -94,7 +94,7 @@ It sounded so to Maud. She said that she very nearly told him to go. It is a har
 
 He waited. I think that he was waiting for the rest of it, as we had all waited on the step with our eyes on the old woman's hand. No one gave it to him. No one had it to give.
 
-"She did not say what," said Ferrow. "She had a sweet in her mouth, and then she was dead. I have had it ever since. I have had it in two columns too." His arms were shaking from the wrist to the shoulder, and his hips were very nearly clear of the stone, so far as hips can be that the stone has hold of. "Don't get up. That is too obvious. A child would know it, and she said that the girl was not fit for it. Don't listen. Don't answer."
+"She did not say what," said Ferrow. "She had a sweet in her mouth, and then she was dead. I have had it ever since. I have had it in two columns too." His arms were shaking from the wrist to the shoulder, and his hips were all but clear of the stone, so far as hips can be that the stone has hold of. "Don't get up. That is too obvious. A child would know it, and she said that the girl was not fit for it. Don't listen. Don't answer."
 
 "Don't count," said Maud.
 
@@ -106,7 +106,7 @@ The lamp stood up again. Ferrow looked at the gap for the first time since she h
 
 "Don't."
 
-"No." His elbows gave a little. "No. That is the one, is it not? How long, and how much longer, and whether I can last it out. It is while one is working the sum that one gets to one's feet. One gets up because one has found that the figure is too large." He let himself down by degrees. It took him a long while and it hurt him, and his mouth was drawn all to one side. "When you do, the first thing is, you don't work out how long."
+"No." His elbows gave a little. "No. That is the one, is it not? How long, and how much longer, and whether I can last it out. It is while one is working the sum that one gets to one's feet. One gets up because one has found that the figure is too large." He let himself down by degrees. It was slow work and it hurt him, and his mouth was drawn all to one side. "When you do, the first thing is, you don't work out how long."
 
 He was silent. Maud asked whether that was right. He said that he had no means of knowing, since the only person who could have marked it was not in a position to do so, but that he had got down again, and he thought that she might have allowed it.
 

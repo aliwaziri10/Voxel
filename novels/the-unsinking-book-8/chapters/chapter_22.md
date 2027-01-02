@@ -186,6 +186,6 @@ She had never heard the least breath of it from under that lid. I had watched he
 
 "What sort?"
 
-She listened for a long while before she answered, and when she did it was in a very small voice.
+She listened closely before she answered, and when she did it was in a small voice.
 
 "All of them," she said.

@@ -26,7 +26,7 @@ The dining room floor had a slope to it now, down toward us. They had wedged the
 
 "That's yours," said Delver Valcourt. He drew out the chair at his right hand. It was the chair that was farthest from the drop. "We left it where it was."
 
-Lucan looked at the chair. He looked a long time at what was on the table beside the plate. It was a sheet of paper under a pane of glass, in a plain wooden frame, leaning on the salt cellar. It was the sheet from Cindra's kitchen, with a grain or two of sand still stuck in the ink. I could not read it from where I hung. I did not need to. There was one word at the foot, small and upright.
+Lucan looked at the chair. He stared at what was on the table beside the plate. It was a sheet of paper under a pane of glass, in a plain wooden frame, leaning on the salt cellar. It was the sheet from Cindra's kitchen, with a grain or two of sand still stuck in the ink. I could not read it from where I hung. I did not need to. There was one word at the foot, small and upright.
 
 "I've had it where I can see it," said his father. He sat, and shook out his napkin. "I was angry for a day. After that it occurred to me that I had brought up a son who would not write what he did not mean, in his own father's presence, with his dinner waiting. I don't know that I could have done it at your age." He cut a slice of the fowl and laid it on Lucan's plate. "I don't know that I could do it now."
 

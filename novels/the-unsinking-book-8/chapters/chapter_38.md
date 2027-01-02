@@ -32,7 +32,7 @@ She leaned back on the line. She had both fists in it and one heel against the f
 
 "She didn't have me," said Sorrel.
 
-The wall by the stile was shedding its top stones. Sorrel shouted over her shoulder that they would have to move, and my mother, who had still one wrist fast to the rock, replied that she had noticed. She had not asked to be untied when the knocking stopped. I believe that she did not trust it to stay stopped. Now she bent over the cord and set to work on it with her free hand. It was the knot that is not to be got off in the dark, and even by daylight it took her a long while, and she would not be hurried, turn by turn, while the stile rocked under her.
+The wall by the stile was shedding its top stones. Sorrel shouted over her shoulder that they would have to move, and my mother, who had still one wrist fast to the rock, replied that she had noticed. She had not asked to be untied when the knocking stopped. I believe that she did not trust it to stay stopped. Now she bent over the cord and set to work on it with her free hand. It was the knot that is not to be got off in the dark, and even by daylight it was slow work for her, and she would not be hurried, turn by turn, while the stile rocked under her.
 
 "Cut it!" said Fitch.
 

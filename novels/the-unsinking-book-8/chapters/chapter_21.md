@@ -82,7 +82,7 @@ That was the clever part, and it was dreadfully clever. For once the sitter was 
 
 "Em," said Sorrel, over her shoulder. "Get her from behind. If you don't I'll be half in, and she'll break, and very likely the lid. You know she will."
 
-She had the words very nearly. They were the Speaker's own.
+She nearly had the words. They were the Speaker's own.
 
 I got behind. What else was there to do? If there were two persons jammed in that place and one of them struggling, the thing would go badly in any event, and I told myself that this was why I knelt, and got my elbows up. It may even have been why. I watched my own arms go round, gray to the wrists with dust. The Speaker's hair smelled of rain.
 

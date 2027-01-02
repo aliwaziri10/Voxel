@@ -182,7 +182,7 @@ He put the book back in the case and turned the key.
 
 "I'll consider an application," said Delver Valcourt, and went back round the door frame, though he did not need to.
 
-No one went after him. Lucan stood looking at the frame for a long time. Then he came and helped my aunt to her feet, and she let him.
+No one went after him. Lucan stood looking at the frame. Then he came and helped my aunt to her feet, and she let him.
 
 Sorrel had not moved from the mud. She sat with her knees drawn up and her ear turned to the ground, and I let myself down beside her as close as I could without touching. The strokes had got slower. Between them I could hear my own breathing, and hers, and far off the man with the ham calling for his wife.
 

@@ -26,7 +26,7 @@ Below the Seventh the walls drew in and then drew out again, and the light turne
 
 "What's that?" said Linnea.
 
-It was the stage. It sat at the top of its run where we had left it in the spring, a flat slab of stone with a rail round it and a gap in the rail that I remembered too well. A rope as thick as my leg ran beside it, perfectly straight, out of the dark above and into the dark below. We went down with it. For a long while there was nothing but the rope, and Linnea watching it, and her lips moving.
+It was the stage. It sat at the top of its run where we had left it in the spring, a flat slab of stone with a rail round it and a gap in the rail that I remembered too well. A rope as thick as my leg ran beside it, perfectly straight, out of the dark above and into the dark below. We went down with it. Mile after mile there was nothing but the rope, and Linnea watching it, and her lips moving.
 
 "You're measuring it," I said.
 

@@ -104,7 +104,7 @@ It took a long time to go up, and as long for the answer to come down.
 
 "*Your chisel! It's still sharp! Look for the lines! They've all got lines! Put it on the line and hit it!*"
 
-There was a very long pause.
+There was a long pause.
 
 "*Hit it how?*"
 
@@ -118,7 +118,7 @@ The man with the leg opened his eyes. "Were you?"
 
 "One breath. I was waiting for her to say my name."
 
-It was a poor thing, said aloud. I had hoped that it might sound better, and it sounded a great deal worse. The friend stared at me as if I had owned to stopping for a bun. The hurt man thought about it for a long while, or else he was merely riding out his leg.
+It was a poor thing, said aloud. I had hoped that it might sound better, and it sounded a great deal worse. The friend stared at me as if I had owned to stopping for a bun. The hurt man thought about it, or else he was merely riding out his leg.
 
 "Did she?" he said.
 
@@ -138,7 +138,7 @@ I could not carry a sack. I looked at my hands, and so did he. "I'll find who," 
 
 The friend did not speak to me. But when he took up his hammer again he moved a little, so that I could hear what Linnea told him about the next wedge, and be of use if there were any use for me.
 
-The first of them came down about the time that the lamp wanted trimming. There were five, in a bread sack, on the end of a cord that had been let down by hand a landing at a time. They were very poor wedges. Two were too blunt and one had a kink in it. The carter with the ears took them out and laid them in a row, and looked at them, and then, without being asked, picked up his stone and began to dress the kinked one along its grain, as he had been shown.
+The first of them came down about the time that the lamp wanted trimming. There were five, in a bread sack, on the end of a cord that had been let down by hand a landing at a time. They were poor wedges. Two were too blunt and one had a kink in it. The carter with the ears took them out and laid them in a row, and looked at them, and then, without being asked, picked up his stone and began to dress the kinked one along its grain, as he had been shown.
 
 "Out," said the Counting Man.
 
@@ -160,7 +160,7 @@ I shouted it up, because it seemed a thing that the Sergeant ought to have. In d
 
 Maud. I held quite still, as though she might see me.
 
-"*She says the lamps went out in there twice.*" The words came one at a time, very carefully, as words come from a man who is repeating what he does not like. "*She says he's not shut his eyes since he sat. She says she's been talking to him to keep him company, and he answers very nicely, but it isn't her that he answers.*"
+"*She says the lamps went out in there twice.*" The words came one at a time, carefully, as words come from a man who is repeating what he does not like. "*She says he's not shut his eyes since he sat. She says she's been talking to him to keep him company, and he answers very nicely, but it isn't her that he answers.*"
 
 "*Who does he answer?*"
 
