@@ -5,7 +5,7 @@ automatically after every push, so it shows what is really in the repo now.
 If this file and a HANDOFF or STATUS file disagree, this file is right about
 files and chapter counts; the HANDOFF explains why and what comes next.
 
-Built from commit `5f2abb6a` (2027-01-02 13:24 IST).
+Built from commit `68f158cd` (2027-01-02 13:26 IST).
 
 ## Old-name guard
 OK: no file or folder uses the old name. All work goes in `the-unsinking-*` folders.
@@ -31,13 +31,15 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 | `novels/the-unsinking-book-5` | 40 | 40 | 2027-01-02 11:15 IST | 2027-01-02 13:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-6` | 40 | 40 | 2027-01-02 11:15 IST | 2027-01-02 13:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
 | `novels/the-unsinking-book-7` | 40 | 40 | 2027-01-02 11:15 IST | 2027-01-02 13:19 IST | LEDGER STALE: a chapter was pushed after the newest ledger file |
-| `novels/the-unsinking-book-8` | 40 | 40 | 2027-01-02 11:15 IST | never | NO HANDOFF OR STATUS FILE in this folder |
+| `novels/the-unsinking-book-8` | 40 | 40 | 2027-01-02 13:24 IST | never | NO HANDOFF OR STATUS FILE in this folder |
 | `novels/the-unsinking-series` | 0 | 0 | never | 2027-01-02 13:19 IST | no chapters here |
 | `novels/warm-enough` | 40 | 40 | 2026-11-12 03:31 IST | 2026-11-10 09:38 IST | STALE: chapters changed after the last handoff or status update |
 | `novels/where-the-frost-doesnt-reach` | 45 | 45 | 2026-09-12 17:03 IST | 2026-10-20 10:52 IST | ok |
 
 ## Last 15 pushes
 
+- `68f158cd` 2027-01-02 13:26 IST: Unsinking RP2: fix and stamp Book 1 ch.1-3
+- `a7298a1c` 2027-01-02 13:24 IST: Apply pending fixes
 - `5f2abb6a` 2027-01-02 13:24 IST: Unsinking RP2 L6: thin bunched phrases in Book 8
 - `849186ca` 2027-01-02 13:19 IST: Apply pending fixes
 - `28681a34` 2027-01-02 13:19 IST: Add Wikipedia AI-writing signs to HUMAN_WRITING; add RP2 lens L6
@@ -51,5 +53,3 @@ OK: no file or folder uses the old name. All work goes in `the-unsinking-*` fold
 - `c9fb92a0` 2027-01-02 11:00 IST: Apply pending fixes
 - `dad69c0b` 2027-01-02 10:59 IST: Unsinking RP2: fix and stamp Book 8 ch.11-20, release claim
 - `250f9944` 2027-01-01 21:40 IST: Apply pending fixes
-- `c10404bb` 2027-01-01 21:40 IST: Unsinking RP2: take over stale claim, Book 8 ch.11-20
-- `fd4a400f` 2027-01-01 08:28 IST: Apply pending fixes
