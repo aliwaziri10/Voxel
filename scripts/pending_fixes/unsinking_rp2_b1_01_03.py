@@ -1,3 +1,4 @@
+# re-sent to start the apply job
 B = "novels/the-unsinking-book-1/"
 S = "novels/the-unsinking-series/"
 def swap(p, old, new):
