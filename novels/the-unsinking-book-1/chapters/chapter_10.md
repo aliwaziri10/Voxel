@@ -96,7 +96,7 @@ Today. He let the word lie on the desk between us like another knife.
 
 "Henrik," said Lowell, to the floor.
 
-"Idris, you'll have your turn." He said it pleasantly. "Brannoch is an old man and I'm fond of him. Tell me what he says to you before light. What he shows you. Whom he looks at in the yard. And what he doesn't say, which in his case is most of it. Master Lowell need never know, and Brannoch certainly wouldn't." The blade went along the stone. "A word, now and then. Nothing a boy could be ashamed of."
+"Idris, you'll have your turn." He said it pleasantly. "Brannoch is an old man and I'm fond of him. Tell me what he says to you before light. What he shows you. Whom he looks at in the yard. And what he doesn't say, which in his case is most of it. Master Lowell need not trouble himself with it, and Brannoch certainly would never hear." The blade went along the stone. "A word, now and then. Nothing a boy could be ashamed of."
 
 I understood then why he had put me in the chair that was too far from the desk. It wasn't to frighten me. It was to make me choose, in the middle of the floor, with nothing to hold.
 
