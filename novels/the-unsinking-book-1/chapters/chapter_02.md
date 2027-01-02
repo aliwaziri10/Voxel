@@ -82,7 +82,7 @@ I got up and went to the end of the gallery rail, where the sightline ran straig
 
 He nodded as if I had handed him a sword. Then he walked to the Stone, laid his left hand flat on the pale crack, and Lowell set the proving sack in his right.
 
-The sack was canvas, stamped with the Winding House seal, and filled with river sand to a weight someone had worked out a long time ago. I knew roughly what it weighed because I had once been allowed to lift it in the stores. I had got it as far as my knees. Fitch took it in one hand and straightened his arm out in front of him, and for the length of a breath nothing happened at all.
+The sack was canvas, stamped with the Winding House seal, and filled with river sand to a weight someone had worked out a long time ago. I knew roughly what it weighed because when I was small I had been allowed to try lifting it in the stores. I had got it as far as my knees. Fitch took it in one hand and straightened his arm out in front of him, and for the length of a breath nothing happened at all.
 
 Lowell turned the glass.
 

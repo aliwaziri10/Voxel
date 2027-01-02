@@ -81,3 +81,5 @@ Only chapters with four or more were touched; the first two in each stayed, and 
 Read against novels/HUMAN_WRITING.md, including its Wikipedia section. Do it in the same read as the other lenses, from Book 7 ch.40 back. Book 8 stamps made before this date do NOT include L6, so Book 8 still needs it. Change only where habits bunch up and the change keeps the narrator's voice.
 
 2027-01-02, L6 on Book 8: counted all 40 chapters, thinned bunched 'very' and 'a long while/moment/time' (31 changes; not matched: 25: she said that she very nearly told him). Negative parallelisms, 'as though' and 'said nothing' were counted but not yet read in context.
+
+2027-01-02: order changed on Zia's word to FORWARD from Book 1 (only one profile works at a time). Book 1 ch.1 to 3 read, lenses L2, L4, L6. Fixed: ch.2 (he could only raise the proving sack to his knees, yet ch.3 has him hold it out at arm's length: now a childhood memory); ch.3 (Lucan held the legs of the stool the Witness was sitting on). NEXT: Book 1 ch.4 onward.
