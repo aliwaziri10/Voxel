@@ -63,7 +63,7 @@ Read in full, forward, for correctness, story logic, machine-like habits and rhy
 - ch.7: no fault found.
 - Machine-like habits: none rewritten.
 
-## Stamp: 2027-01-01 IST, Book 8 ch.11 to 20
+## Stamp: 2027-01-02 IST, Book 8 ch.11 to 20
 Read in full, last to first, lenses L2 and L4 by eye (no written per-scene table), plus the listed 'on to' spelling. L1 machine sweep re-run on all 320 chapters: only the known KEPT hits. Targeted checks against earlier books: Ferrow and the pillar, Lucan's knee, Fitch's brothers and sisters. Not a full copyedit or a full cross-book fact trace.
 - FIXED L4: ch.14 'He turned the little drawer ... until it stuck, pulled it' -> 'He tugged at the little drawer ..., which stuck, got it open'.
 - FIXED L5: movement 'on to' -> 'onto' (ch.11 one, ch.12 two, ch.13 one, ch.16 three, ch.19 one, ch.20 one).
