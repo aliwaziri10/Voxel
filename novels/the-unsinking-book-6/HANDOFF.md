@@ -7,7 +7,7 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **40** (highest: **40**), 88,512 words in all.
+- Chapters on main: **40** (highest: **40**), 88,509 words in all.
 - Newest chapter file: `novels/the-unsinking-book-6/chapters/chapter_40.md` (pushed 2026-12-28 01:08 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
@@ -17,7 +17,7 @@ this block about chapter counts or files, this block is right.
 |---|---|---|
 | 1 | 2,274 | 2026-12-30 09:13 IST |
 | 2 | 2,290 | 2027-01-01 00:05 IST |
-| 3 | 2,293 | 2027-01-01 00:26 IST |
+| 3 | 2,293 | 2027-01-02 11:08 IST |
 | 4 | 2,011 | 2026-12-25 23:47 IST |
 | 5 | 2,115 | 2026-12-30 09:13 IST |
 | 6 | 2,006 | 2026-12-30 09:13 IST |
@@ -29,20 +29,20 @@ this block about chapter counts or files, this block is right.
 | 12 | 2,294 | 2026-12-30 09:13 IST |
 | 13 | 2,019 | 2027-01-01 00:27 IST |
 | 14 | 2,049 | 2027-01-01 00:27 IST |
-| 15 | 2,008 | 2027-01-01 00:27 IST |
-| 16 | 2,363 | 2026-12-25 23:38 IST |
+| 15 | 2,009 | 2027-01-02 11:08 IST |
+| 16 | 2,363 | 2027-01-02 11:08 IST |
 | 17 | 2,475 | 2026-12-24 10:04 IST |
-| 18 | 2,439 | 2026-12-24 10:04 IST |
-| 19 | 2,411 | 2026-12-28 01:08 IST |
+| 18 | 2,438 | 2027-01-02 11:08 IST |
+| 19 | 2,411 | 2027-01-02 11:08 IST |
 | 20 | 2,439 | 2026-12-25 23:00 IST |
 | 21 | 2,358 | 2026-12-30 09:13 IST |
 | 22 | 2,337 | 2026-12-24 11:20 IST |
 | 23 | 2,131 | 2026-12-30 09:13 IST |
-| 24 | 2,416 | 2026-12-30 09:13 IST |
+| 24 | 2,415 | 2027-01-02 11:08 IST |
 | 25 | 2,115 | 2026-12-24 12:18 IST |
 | 26 | 2,373 | 2026-12-24 12:26 IST |
 | 27 | 2,219 | 2027-01-01 00:31 IST |
-| 28 | 2,148 | 2027-01-01 00:42 IST |
+| 28 | 2,146 | 2027-01-02 11:08 IST |
 | 29 | 2,125 | 2027-01-01 07:32 IST |
 | 30 | 2,186 | 2027-01-01 07:32 IST |
 | 31 | 2,509 | 2027-01-01 00:33 IST |

@@ -7,7 +7,7 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **40** (highest: **40**), 101,571 words in all.
+- Chapters on main: **40** (highest: **40**), 101,569 words in all.
 - Newest chapter file: `novels/the-unsinking-book-5/chapters/chapter_40.md` (pushed 2026-12-31 04:42 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
@@ -16,20 +16,20 @@ this block about chapter counts or files, this block is right.
 | Chapter | Words | Last pushed |
 |---|---|---|
 | 1 | 2,572 | 2026-12-31 04:18 IST |
-| 2 | 2,638 | 2026-12-31 04:18 IST |
+| 2 | 2,638 | 2027-01-02 11:08 IST |
 | 3 | 2,574 | 2026-12-31 04:18 IST |
 | 4 | 2,914 | 2026-12-30 09:12 IST |
-| 5 | 2,848 | 2026-12-30 09:12 IST |
+| 5 | 2,848 | 2027-01-02 11:08 IST |
 | 6 | 2,483 | 2026-12-31 04:21 IST |
-| 7 | 2,348 | 2026-12-30 09:12 IST |
+| 7 | 2,348 | 2027-01-02 11:08 IST |
 | 8 | 2,370 | 2026-12-30 09:12 IST |
-| 9 | 2,484 | 2026-12-30 09:12 IST |
-| 10 | 2,688 | 2026-12-31 04:29 IST |
+| 9 | 2,484 | 2027-01-02 11:08 IST |
+| 10 | 2,688 | 2027-01-02 11:08 IST |
 | 11 | 2,529 | 2026-12-31 04:21 IST |
-| 12 | 2,366 | 2026-12-31 04:21 IST |
-| 13 | 2,534 | 2026-12-31 04:21 IST |
+| 12 | 2,365 | 2027-01-02 11:08 IST |
+| 13 | 2,534 | 2027-01-02 11:08 IST |
 | 14 | 2,404 | 2026-12-31 04:21 IST |
-| 15 | 2,608 | 2026-12-31 04:21 IST |
+| 15 | 2,608 | 2027-01-02 11:08 IST |
 | 16 | 2,744 | 2026-12-31 04:29 IST |
 | 17 | 2,416 | 2026-12-30 09:12 IST |
 | 18 | 2,473 | 2026-12-31 04:29 IST |
@@ -37,23 +37,23 @@ this block about chapter counts or files, this block is right.
 | 20 | 2,690 | 2026-12-31 04:29 IST |
 | 21 | 2,422 | 2026-12-31 04:29 IST |
 | 22 | 2,886 | 2026-12-31 04:29 IST |
-| 23 | 3,019 | 2026-12-31 04:29 IST |
-| 24 | 2,507 | 2026-12-31 04:29 IST |
+| 23 | 3,019 | 2027-01-02 11:08 IST |
+| 24 | 2,507 | 2027-01-02 11:08 IST |
 | 25 | 2,431 | 2026-12-30 09:12 IST |
 | 26 | 2,387 | 2026-12-31 12:16 IST |
-| 27 | 2,014 | 2026-12-30 09:12 IST |
+| 27 | 2,014 | 2027-01-02 11:08 IST |
 | 28 | 2,125 | 2026-12-30 09:12 IST |
-| 29 | 2,309 | 2026-12-31 04:42 IST |
-| 30 | 2,267 | 2026-12-31 04:42 IST |
+| 29 | 2,309 | 2027-01-02 11:08 IST |
+| 30 | 2,266 | 2027-01-02 11:08 IST |
 | 31 | 2,325 | 2026-12-31 04:42 IST |
 | 32 | 2,553 | 2026-12-30 09:12 IST |
 | 33 | 2,917 | 2026-12-31 04:42 IST |
-| 34 | 2,830 | 2026-12-31 04:42 IST |
-| 35 | 2,177 | 2026-12-30 09:12 IST |
+| 34 | 2,830 | 2027-01-02 11:08 IST |
+| 35 | 2,177 | 2027-01-02 11:08 IST |
 | 36 | 2,717 | 2026-12-30 09:12 IST |
 | 37 | 2,314 | 2026-12-31 04:42 IST |
 | 38 | 2,492 | 2026-12-31 04:42 IST |
-| 39 | 2,990 | 2026-12-31 04:42 IST |
+| 39 | 2,990 | 2027-01-02 11:08 IST |
 | 40 | 2,430 | 2026-12-31 04:42 IST |
 <!-- AUTO:CHAPTERS:END -->
 

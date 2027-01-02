@@ -7,8 +7,8 @@ Rebuilt from the repo after every push by scripts/make_live_state.py, whichever
 session or profile pushed. If a hand-written line in this file disagrees with
 this block about chapter counts or files, this block is right.
 
-- Chapters on main: **40** (highest: **40**), 96,655 words in all.
-- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_40.md` (pushed 2026-12-28 00:48 IST).
+- Chapters on main: **40** (highest: **40**), 96,623 words in all.
+- Newest chapter file: `novels/the-unsinking-book-7/chapters/chapter_40.md` (pushed 2027-01-02 11:08 IST).
 - Missing numbers below the highest: none.
 - Ledger check: **LEDGER STALE.** A chapter was pushed after the newest ledger file. The next session must add the missing chapter facts and stamps before drafting.
 - Ledger files: `LEDGER.md`, `LEDGER_2.md`, `LEDGER_3.md`, `LEDGER_4.md`, `LEDGER_5.md`, `LEDGER_6.md`, `LEDGER_7.md`, `LEDGER_8.md`. New entries go in the newest part file.
@@ -16,45 +16,45 @@ this block about chapter counts or files, this block is right.
 | Chapter | Words | Last pushed |
 |---|---|---|
 | 1 | 2,801 | 2026-12-30 09:15 IST |
-| 2 | 2,380 | 2026-12-30 09:19 IST |
-| 3 | 2,306 | 2026-12-28 01:08 IST |
+| 2 | 2,379 | 2027-01-02 11:08 IST |
+| 3 | 2,304 | 2027-01-02 11:08 IST |
 | 4 | 2,318 | 2026-12-30 09:15 IST |
-| 5 | 2,624 | 2026-12-30 09:15 IST |
+| 5 | 2,623 | 2027-01-02 11:08 IST |
 | 6 | 2,329 | 2026-12-30 09:15 IST |
 | 7 | 2,254 | 2027-01-01 00:50 IST |
-| 8 | 2,269 | 2027-01-01 00:50 IST |
-| 9 | 2,376 | 2027-01-01 01:10 IST |
-| 10 | 2,338 | 2027-01-01 01:10 IST |
-| 11 | 2,543 | 2027-01-01 01:10 IST |
+| 8 | 2,268 | 2027-01-02 11:08 IST |
+| 9 | 2,374 | 2027-01-02 11:08 IST |
+| 10 | 2,337 | 2027-01-02 11:08 IST |
+| 11 | 2,541 | 2027-01-02 11:08 IST |
 | 12 | 2,371 | 2027-01-01 01:10 IST |
-| 13 | 2,334 | 2026-12-30 09:19 IST |
+| 13 | 2,333 | 2027-01-02 11:08 IST |
 | 14 | 2,340 | 2026-12-30 09:15 IST |
 | 15 | 2,338 | 2027-01-01 01:06 IST |
 | 16 | 2,313 | 2027-01-01 01:10 IST |
-| 17 | 2,305 | 2026-12-30 09:15 IST |
-| 18 | 2,313 | 2026-12-28 01:01 IST |
+| 17 | 2,304 | 2027-01-02 11:08 IST |
+| 18 | 2,312 | 2027-01-02 11:08 IST |
 | 19 | 2,322 | 2026-12-30 09:15 IST |
-| 20 | 2,968 | 2026-12-30 09:15 IST |
-| 21 | 2,902 | 2026-12-30 08:58 IST |
+| 20 | 2,966 | 2027-01-02 11:08 IST |
+| 21 | 2,901 | 2027-01-02 11:08 IST |
 | 22 | 2,715 | 2027-01-01 07:32 IST |
-| 23 | 2,696 | 2027-01-01 07:32 IST |
-| 24 | 2,388 | 2027-01-01 07:32 IST |
-| 25 | 2,319 | 2027-01-01 01:14 IST |
+| 23 | 2,694 | 2027-01-02 11:08 IST |
+| 24 | 2,387 | 2027-01-02 11:08 IST |
+| 25 | 2,317 | 2027-01-02 11:08 IST |
 | 26 | 2,270 | 2027-01-01 05:39 IST |
-| 27 | 2,242 | 2026-12-30 09:15 IST |
-| 28 | 2,366 | 2027-01-01 05:39 IST |
+| 27 | 2,241 | 2027-01-02 11:08 IST |
+| 28 | 2,365 | 2027-01-02 11:08 IST |
 | 29 | 2,330 | 2026-12-30 09:15 IST |
-| 30 | 2,392 | 2027-01-01 05:39 IST |
+| 30 | 2,389 | 2027-01-02 11:08 IST |
 | 31 | 2,544 | 2027-01-01 05:39 IST |
-| 32 | 2,300 | 2027-01-01 05:39 IST |
+| 32 | 2,299 | 2027-01-02 11:08 IST |
 | 33 | 2,343 | 2027-01-01 05:39 IST |
-| 34 | 2,721 | 2027-01-01 05:39 IST |
+| 34 | 2,719 | 2027-01-02 11:08 IST |
 | 35 | 2,348 | 2027-01-01 05:39 IST |
 | 36 | 2,342 | 2027-01-01 05:39 IST |
-| 37 | 2,540 | 2027-01-01 05:39 IST |
+| 37 | 2,538 | 2027-01-02 11:08 IST |
 | 38 | 2,311 | 2027-01-01 05:39 IST |
 | 39 | 2,339 | 2027-01-01 05:39 IST |
-| 40 | 2,105 | 2026-12-28 00:48 IST |
+| 40 | 2,104 | 2027-01-02 11:08 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Read in this order: ../EDITORIAL_CHARTER.md, ../the-unsinking-series/CANON_GUARD.md and CANON_LOCK.md, CANON_LOCK_BOOK_7.md, BEAT_MAP.md (v7), the four BEATS_CH files, LEDGER.md.
