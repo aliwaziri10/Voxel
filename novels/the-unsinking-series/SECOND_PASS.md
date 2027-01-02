@@ -62,3 +62,11 @@ Read in full, forward, for correctness, story logic, machine-like habits and rhy
 - FIXED L4: ch.9 'She undid the first one' followed a stocking, so 'one' had no clear noun -> 'the first sack'.
 - ch.7: no fault found.
 - Machine-like habits: none rewritten.
+
+## Stamp: 2027-01-01 IST, Book 8 ch.11 to 20
+Read in full, last to first, lenses L2 and L4 by eye (no written per-scene table), plus the listed 'on to' spelling. L1 machine sweep re-run on all 320 chapters: only the known KEPT hits. Targeted checks against earlier books: Ferrow and the pillar, Lucan's knee, Fitch's brothers and sisters. Not a full copyedit or a full cross-book fact trace.
+- FIXED L4: ch.14 'He turned the little drawer ... until it stuck, pulled it' -> 'He tugged at the little drawer ..., which stuck, got it open'.
+- FIXED L5: movement 'on to' -> 'onto' (ch.11 one, ch.12 two, ch.13 one, ch.16 three, ch.19 one, ch.20 one).
+- ch.15, 17, 18: no fault found.
+- OPEN, not changed: ch.13 Cindra, 'since he was three'. CANON_LOCK says his mother went missing when he was five and his aunt raised him. No line found saying whether Cindra shared the table before that.
+- OPEN, not changed (already on CROSS_BOOK_FACTS.md): CANON_LOCK says the name was cut on Ferrow's order; B4 ch.38 and B8 ch.17 say he cut it himself. CANON_LOCK is a locked file.

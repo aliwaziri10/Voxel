@@ -128,7 +128,7 @@ The Gaffer was shouting too. I could not hear what. Below us the lamp spun wildl
 
 "So get off it first."
 
-"Get off it on to what? There isn't anything. If I hang on your rope and the chain goes past me, it'll take my hands with it, or it'll catch the line and saw it through." I heard her breathe out. "I'm going to ride it."
+"Get off it onto what? There isn't anything. If I hang on your rope and the chain goes past me, it'll take my hands with it, or it'll catch the line and saw it through." I heard her breathe out. "I'm going to ride it."
 
 "No."
 

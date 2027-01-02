@@ -20,7 +20,7 @@ I got the line off the bird at the cost of two bites, stuffed the end down my bo
 
 I heard them before I came round the chandler's. It was not an angry noise. I could have managed an angry noise.
 
-There is a stone block outside the Office for persons getting on to mules. She was standing on it. Even so the top of her head was hardly higher than the shoulders round her, and she had on the coat that is too long for her, with the sleeves turned back twice. She had brushed her hair with water. The part was crooked.
+There is a stone block outside the Office for persons getting onto mules. She was standing on it. Even so the top of her head was hardly higher than the shoulders round her, and she had on the coat that is too long for her, with the sleeves turned back twice. She had brushed her hair with water. The part was crooked.
 
 "I can't shout it again," she was saying. "My voice goes. You at the back will have to be told."
 
@@ -86,7 +86,7 @@ There were a great many things to say to that, and I wanted to say them on my kn
 
 "She is twice the person that you are," I told him, which did no good to anyone.
 
-The Office door opened. I do not know how long he had been waiting behind it. He came out on to the top step in a clean collar with a paper already written, and I saw that it was already written, because the ink did not shine. He had had it done overnight.
+The Office door opened. I do not know how long he had been waiting behind it. He came out onto the top step in a clean collar with a paper already written, and I saw that it was already written, because the ink did not shine. He had had it done overnight.
 
 "The Office has heard," said Delver Valcourt, "an offer freely made."
 

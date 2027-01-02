@@ -116,7 +116,7 @@ Fitch lifted his face. "That's *her*."
 
 "Nonsense," said the Speaker kindly. "The girl I mean has two good hands."
 
-Linnea looked down at them. The skin was off both palms where the chain had run through, and the fingers would not close. Cindra lowered herself by inches on to the lid, dragged off her own neckcloth and tore it down the middle with her teeth. She began on the left hand. Linnea let her do it and did not appear to notice.
+Linnea looked down at them. The skin was off both palms where the chain had run through, and the fingers would not close. Cindra lowered herself by inches onto the lid, dragged off her own neckcloth and tore it down the middle with her teeth. She began on the left hand. Linnea let her do it and did not appear to notice.
 
 "I had it all ready," said Linnea, very low, to me. "All the way across the dust. What I'd say first, and what she'd say, and then what I'd say to that. She didn't say any of it."
 

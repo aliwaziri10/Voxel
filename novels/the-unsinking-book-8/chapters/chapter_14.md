@@ -68,7 +68,7 @@ Lucan considered. "They've got a goose," he said.
 
 His mother was taking away the plates. She paused by the arch with the stack in her hands and said that the bed was made up in the front, where it was safe, and that she would put a hot brick in it. Then she went up. Delver Valcourt sat on for a little. At length he yawned, and felt in his waistcoat, and walked through the arch into the hall.
 
-We watched him. He opened a tall press against the wall and took the flat case from under his arm, where it had been all through supper, and set it on the middle shelf, and shut and locked the press. He turned the little drawer of the table by the front door until it stuck, pulled it, and dropped in the key. He did it all with his back half to his son and no attempt at hiding it.
+We watched him. He opened a tall press against the wall and took the flat case from under his arm, where it had been all through supper, and set it on the middle shelf, and shut and locked the press. He tugged at the little drawer of the table by the front door, which stuck, got it open, and dropped in the key. He did it all with his back half to his son and no attempt at hiding it.
 
 "Good night," he said from the stair. "I shan't bolt anything."
 

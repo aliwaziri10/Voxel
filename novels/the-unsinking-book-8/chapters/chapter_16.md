@@ -2,7 +2,7 @@
 
 "Haulers first," roared the Gaffer, and the market rose under him and threw him off his barrel.
 
-He was up again directly. He got one knee on to it, and then the other, and stood with his arms out and his big red face shining in the lamplight. "Haulers first," he said again, "because it's our dinners." Nobody disputed it. The street heaved once more, not hard, and every lamp swung the same way together.
+He was up again directly. He got one knee onto it, and then the other, and stood with his arms out and his big red face shining in the lamplight. "Haulers first," he said again, "because it's our dinners." Nobody disputed it. The street heaved once more, not hard, and every lamp swung the same way together.
 
 I attended the vote from above. My Float had come in full on the stair and I hung on a tether from the beam of the weigh-house, turning, while Sorrel sat astride the beam with the end in her fists. It is a good place for seeing. The whole of the Fifth was below. They filled the market and the street and stood on the sills. Those who could not get in had their ears to the old speaking pipes that run down from landing to landing and up to the Rim, and at the mouth of the biggest pipe stood Dross.
 
@@ -52,7 +52,7 @@ There was a long groan.
 
 It was very quiet. The ground came up, softly, and set a row of pots chinking on a stall.
 
-The Sergeant rose. He cannot quite straighten since his winter in the hollow, and he stood with his hands on his knees and addressed the cobbles. "I've sat," he said. "I'd sit again. I'll not send another to sit for good so I can keep my own trade." He got back on to his box. That was all of it.
+The Sergeant rose. He cannot quite straighten since his winter in the hollow, and he stood with his hands on his knees and addressed the cobbles. "I've sat," he said. "I'd sit again. I'll not send another to sit for good so I can keep my own trade." He got back onto his box. That was all of it.
 
 "I'm Loam," said the Gaffer, "and without it I'm a fat man with a cart." He mopped his neck. "I've been a fat man with a cart. You manage. You take smaller loads and you're rude to the customers."
 
@@ -62,7 +62,7 @@ They began to count at dusk and the pipes were still talking when the lamps want
 
 It struck me then, as I came slowly round on the rope, that the vote would cost me nothing whichever way it went. Lift is not a Gift. So far as I knew, no hand in the market could take it off me. I had hung up there and told a street full of people to put down the best thing that they had, and I was not putting down so much as a boot.
 
-Sorrel had drawn her feet up on to the beam. For a long while she watched the hands and did not make a single remark, which with her is a bad sign.
+Sorrel had drawn her feet up onto the beam. For a long while she watched the hands and did not make a single remark, which with her is a bad sign.
 
 "If it's keep," she said, "who goes down after her?"
 

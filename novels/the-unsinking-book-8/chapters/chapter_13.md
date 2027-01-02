@@ -102,7 +102,7 @@ I wanted very much to hit a thing. There was nothing to hit that was not already
 
 "No," said my mother.
 
-"Not while I've a stick," said Cindra, and the lintel dropped an inch on to it, and she did not so much as glance up.
+"Not while I've a stick," said Cindra, and the lintel dropped an inch onto it, and she did not so much as glance up.
 
 "So she comes," said Linnea. "To the lid. To listen. We take her, on our line, by our road. She doesn't sit." She turned to Sorrel. "And if you go near that hollow I'll knock you flat."
 
