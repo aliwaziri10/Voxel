@@ -85,3 +85,5 @@ Read against novels/HUMAN_WRITING.md, including its Wikipedia section. Do it in 
 2027-01-02: order changed on Zia's word to FORWARD from Book 1 (only one profile works at a time). Book 1 ch.1 to 3 read, lenses L2, L4, L6. Fixed: ch.2 (he could only raise the proving sack to his knees, yet ch.3 has him hold it out at arm's length: now a childhood memory); ch.3 (Lucan held the legs of the stool the Witness was sitting on). NEXT: Book 1 ch.4 onward.
 
 2027-01-02: Book 1 ch.4 to 10 read against CANON_LOCK and the beat maps (lenses L2, L4, L6). Fixed: ch.5 ('hopeful twice, two springs' but he has now failed three springs); ch.7 (Anselm said to weigh as much as the belt); ch.10 (Ferrow says Lowell 'need never know' with Lowell in the room). ch.4, 6, 8, 9: no change. NEXT: Book 1 ch.11 onward.
+
+2027-01-02: Book 1 ch.11 to 16 read against CANON_LOCK and BEAT_MAP_11_40 (lenses L2, L4, L6). Fixed: ch.13 (Loam town called 'the bottom of the Well'; it is the first Terrace). KEPT: ch.16, Emrys speaks to Anselm of the lip road crate as if Anselm knows of it; Anselm may have heard off the page. ch.11, 12, 14, 15: no change. NEXT: Book 1 ch.17 onward.

@@ -138,7 +138,7 @@ I took the curl out of my coat. I did it slowly, the way you take a knife from a
 
 "Em, that could be anyone's. It's the House's wheel. It's on everything."
 
-"It's on everything that the House sends down. This one is at the bottom of the Well, in a rope shop, at night, and the other was on its way down it." I turned the curl over. "The House is paying for it to come here, or a man in the House is."
+"It's on everything that the House sends down. This one is down in Loam town, in a rope shop, at night, and the other was on its way down it." I turned the curl over. "The House is paying for it to come here, or a man in the House is."
 
 "Is that bad?"
 

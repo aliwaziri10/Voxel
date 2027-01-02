@@ -102,3 +102,4 @@ DONE 2027-01-01 IST: Book 8 ch.1 to 10 fault read.
 - 2027-01-02 IST: RP2 Book 8 ch.11 to 20 DONE and stamped, claim released. Book 8 ch.1 to 40 now stamped for RP2 (method per batch in SECOND_PASS.md). Next OPEN for RP2: Book 7, from ch.40 back.
 - 2027-01-02 IST: RP2 Book 1 ch.1 to 3 DONE and stamped. Book 8 L6 phrase thinning done. Next OPEN for RP2: Book 1 ch.4 onward.
 - 2027-01-02 IST: RP2 Book 1 ch.4 to 10 DONE and stamped, checked against canon and beat maps. Next OPEN for RP2: Book 1 ch.11 onward.
+- 2027-01-02 IST: RP2 Book 1 ch.11 to 16 DONE and stamped, checked against canon and beat map. Next OPEN for RP2: Book 1 ch.17 onward.
