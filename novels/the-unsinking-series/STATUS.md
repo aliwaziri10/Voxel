@@ -8,7 +8,7 @@ hand-written line in this file disagrees with this table, this table is right.
 
 | Book folder | Chapters on main | Highest | Words | Newest chapter pushed |
 |---|---|---|---|---|
-| `the-unsinking-book-1` | 40 | 40 | 96,934 | 2027-01-02 11:08 IST |
+| `the-unsinking-book-1` | 40 | 40 | 96,930 | 2027-01-02 11:08 IST |
 | `the-unsinking-book-2` | 40 | 40 | 94,685 | 2026-12-30 13:24 IST |
 | `the-unsinking-book-3` | 40 | 40 | 98,159 | 2026-12-30 14:45 IST |
 | `the-unsinking-book-4` | 40 | 40 | 92,415 | 2027-01-02 11:15 IST |
