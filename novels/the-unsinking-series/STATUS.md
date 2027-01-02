@@ -9,13 +9,13 @@ hand-written line in this file disagrees with this table, this table is right.
 | Book folder | Chapters on main | Highest | Words | Newest chapter pushed |
 |---|---|---|---|---|
 | `the-unsinking-book-1` | 40 | 40 | 96,934 | 2027-01-02 11:08 IST |
-| `the-unsinking-book-2` | 40 | 40 | 94,689 | 2026-12-30 13:24 IST |
+| `the-unsinking-book-2` | 40 | 40 | 94,685 | 2026-12-30 13:24 IST |
 | `the-unsinking-book-3` | 40 | 40 | 98,159 | 2026-12-30 14:45 IST |
-| `the-unsinking-book-4` | 40 | 40 | 92,426 | 2026-12-31 04:08 IST |
-| `the-unsinking-book-5` | 40 | 40 | 101,569 | 2026-12-31 04:42 IST |
-| `the-unsinking-book-6` | 40 | 40 | 88,509 | 2026-12-28 01:08 IST |
-| `the-unsinking-book-7` | 40 | 40 | 96,623 | 2027-01-02 11:08 IST |
-| `the-unsinking-book-8` | 40 | 40 | 91,148 | 2027-01-01 07:32 IST |
+| `the-unsinking-book-4` | 40 | 40 | 92,415 | 2027-01-02 11:15 IST |
+| `the-unsinking-book-5` | 40 | 40 | 101,560 | 2027-01-02 11:15 IST |
+| `the-unsinking-book-6` | 40 | 40 | 88,502 | 2026-12-28 01:08 IST |
+| `the-unsinking-book-7` | 40 | 40 | 96,619 | 2027-01-02 11:08 IST |
+| `the-unsinking-book-8` | 40 | 40 | 91,143 | 2027-01-01 07:32 IST |
 <!-- AUTO:CHAPTERS:END -->
 
 Updated 2026-12-19. Read CANON_GUARD.md first, then ARC_TWO_DECISIONS.md. LIVE_STATE.md in the repo root is the live count.
