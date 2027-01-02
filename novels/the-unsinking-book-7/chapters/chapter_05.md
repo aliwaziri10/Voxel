@@ -114,7 +114,7 @@ A road up was of no use to me. I didn't mean to take one. I knew that the others
 
 "Cut," said Lucan, "and I shall complain on every step home."
 
-Fitch looked at me. He looked at me for a long while, trustingly, and then he said, "If Em says there's ways," and I wanted very badly to be sick over the side.
+Fitch looked at me. He looked at me for a while, trustingly, and then he said, "If Em says there's ways," and I wanted very badly to be sick over the side.
 
 The young Warden said keep. Sorrel got up. She had to hold my coat to stay standing, and she brought her mouth close to my face so that the wind shouldn't take it.
 
@@ -166,4 +166,4 @@ Sorrel came and stood underneath me. She had a crust from the first row in her h
 
 "How's a person to get up from down here, Em?" she said. "Say one road. A real one."
 
-I watched the lights on the Third for a long time. She waited the whole of it, and then she gave the crust back to Fitch and lay down with her back to me.
+I watched the lights on the Third for some time. She waited the whole of it, and then she gave the crust back to Fitch and lay down with her back to me.

@@ -66,7 +66,7 @@ She had it all planned. She had planned it, I believe, from the hatch to the Sev
 
 It was due. I could feel it coming, low in the belly, about an hour late as usual. She had seen it before I had.
 
-Fitch sat down with his back against the iron upright. He took a long while looking at it. Then he reached round behind him with his left hand and took hold of a strap of old iron that stuck out from the frame, and shut his eyes, and the tip of his tongue came out between his teeth. The strap bent. It came round him slowly, under the good arm and across his chest, and into the upright on the other side, and there it stayed. He had made himself fast to the Well.
+Fitch sat down with his back against the iron upright. He took his time looking at it. Then he reached round behind him with his left hand and took hold of a strap of old iron that stuck out from the frame, and shut his eyes, and the tip of his tongue came out between his teeth. The strap bent. It came round him slowly, under the good arm and across his chest, and into the upright on the other side, and there it stayed. He had made himself fast to the Well.
 
 "There," said Fitch. His forehead was wet. "Now if you fall you've got to pull the whole lot down."
 
@@ -162,7 +162,7 @@ The chains swung. Far down I saw the small light swing with them, out and back, 
 
 "I am hanging on! It's all I'm doing!"
 
-The knock stopped. The chains took a long while to be still. I lay counting my own breaths, as Hesper does, to give myself an occupation, and I had got past a hundred when the lamp steadied, very deep, no bigger than a seed, and did not go any farther.
+The knock stopped. The chains took some time to be still. I lay counting my own breaths, as Hesper does, to give myself an occupation, and I had got past a hundred when the lamp steadied, very deep, no bigger than a seed, and did not go any farther.
 
 "I'm at the cradle," said Linnea. Her voice had been a long way round to reach me. "I've got my foot on the rim of it. Your shelf's in it. Most of your shelf. There's a lot of it, Em."
 

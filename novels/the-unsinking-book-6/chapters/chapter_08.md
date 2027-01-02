@@ -122,7 +122,7 @@ Fitch unfolded it. His lips moved. His face went through three separate opinions
 
 "It wasn't," said the Keeper.
 
-"No. I thought not." He looked past her, up at the lintel of the hall, where the letters ran deep in the black, and his eyes moved along them once. Then he stood a long time looking at them, with his head a little on one side.
+"No. I thought not." He looked past her, up at the lintel of the hall, where the letters ran deep in the black, and his eyes moved along them once. Then he stood looking at them, with his head a little on one side.
 
 "The weight must be kept," he read aloud, quietly, to nobody.
 

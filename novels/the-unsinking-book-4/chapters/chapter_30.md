@@ -138,7 +138,7 @@ The man with the lantern stood up so fast that his stool fell. Anselm walked by 
 
 I stood holding the hat. It smelled of the yard.
 
-Nobody came near me. Linnea started to, and stopped. Fitch had the poker again and didn't seem to know it. After a long while I walked out on the plate and lay down on my back by the iron ring, where it could have me if it wanted me, and I didn't care. I wanted it to sing. I'd have walked to the middle gladly and laid my cheek on the iron and counted until there was nothing but the count.
+Nobody came near me. Linnea started to, and stopped. Fitch had the poker again and didn't seem to know it. After some time I walked out on the plate and lay down on my back by the iron ring, where it could have me if it wanted me, and I didn't care. I wanted it to sing. I'd have walked to the middle gladly and laid my cheek on the iron and counted until there was nothing but the count.
 
 It didn't sing. It lay under me, cold and flat, and gave me nothing at all. Even the hill didn't want me that night.
 

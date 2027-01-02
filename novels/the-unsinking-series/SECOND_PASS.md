@@ -73,3 +73,6 @@ Read in full, last to first, lenses L2 and L4 by eye (no written per-scene table
 
 ## Stamp: 2027-01-02 IST, 'onto' across Books 1 to 8 (Zia's order)
 196 uses of 'onto' or 'on to' reworded (mostly to 'on' or 'to'). 19 'onto' kept on purpose. Idioms ('hold on to', 'hang on to', 'went on to') left as they were. This replaces the earlier rule of changing movement 'on to' to 'onto': do not change these back. Books 1 to 4 KDP files are older than the chapters and need rebuilding.
+
+## Stamp: 2027-01-02 IST, repeated 'a long while / moment / time' (AI give-away check)
+Only chapters with four or more were touched; the first two in each stayed, and literal uses stayed. 27 changed. This is one pattern, not a full give-away check or a proofread of those chapters.

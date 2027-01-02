@@ -88,7 +88,7 @@ There were four more terms. Anselm Brannoch was to hold his post at the Winding 
 
 "I don't doubt it," said the Speaker.
 
-I thought about it. I think that I thought about it for a long time, though it can't have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that hour, and put its two hands on the iron ring.
+I thought about it. I think that I thought about it for some time, though it can't have been more than a few breaths. There was a thing in my chest that wanted to say no. It was the same thing that had made me hang from a bracket in the wind. It wanted to go down the stair and across the city and up the ridge, that hour, and put its two hands on the iron ring.
 
 Then I looked at the cord on my arm. I had let go of a stone eleven years heavy that morning, and I found that without it I was able to think, and what I thought was that my mother had knocked, and waited eleven years for somebody to knock back, and that one more month wouldn't make her any lonelier than I had made her already.
 

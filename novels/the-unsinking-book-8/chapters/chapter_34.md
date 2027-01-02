@@ -136,7 +136,7 @@ Linnea did not answer at once. It would have been the easiest thing in the world
 
 "I signed it," said Lady Harrowgate. "Tell me anyway."
 
-Linnea looked at her for a long moment. Then she had Hesper lay the book beside her and find the place, and she began, in her worn-out voice, with the date.
+Linnea looked at her for a while. Then she had Hesper lay the book beside her and find the place, and she began, in her worn-out voice, with the date.
 
 I did not stay to hear it, so far as a person can be said not to stay who cannot move. I had other work. The lid was gone up and the wind after it, and whatever was to be done next would be done at the top of the world, where I was wanted, and where I alone could get in any reasonable time. I shut my eyes. I felt for the place where Lift is kept, and took hold, and told myself to rise.
 

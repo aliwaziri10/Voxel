@@ -122,7 +122,7 @@ Dross was waiting at our gate. He had a lamp and the ledger, and he held the led
 
 "That's three who were to go," he said, "and one who was to go instead of another, which I've entered as four. That's four back." He raised the lamp. "That's a cloak. There was no cloak. That's a hat. Where are Pennywhistle's stockings?"
 
-Fitch looked down. He was quiet for a long moment.
+Fitch looked down. He was quiet for a while.
 
 "On the arm," he said, "of the coat stand."
 
@@ -144,6 +144,6 @@ I had seen Anselm tired, and sour, and once, very nearly, amused. I had never se
 
 "You know by whom."
 
-He leaned the broom against the pump. He did it with his whole attention, setting the head of it square on the stones, and when it was standing he let go of it, and it was a long while before he let go of it entirely.
+He leaned the broom against the pump. He did it with his whole attention, setting the head of it square on the stones, and when it was standing he let go of it, and it was some time before he let go of it entirely.
 
 "Then it'll not wait till I'm ready," he said.

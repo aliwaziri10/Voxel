@@ -82,7 +82,7 @@ He did not pick it up at once.
 
 He picked it up then, and tried it on again. It went on perfectly easily. When he lowered his hand it fell off.
 
-Down in the town there was a sound of small things striking stone. It was not loud, but it came from every street, and it went on for a long while, here one and there three together. I did not know what it was, until a man climbed to the foot of the path holding his Band above his head and shouting to ask whether this had happened to anyone else. It had happened to all of them. It had happened, I suppose, at that same moment to every person on every Terrace who had ever laid a hand on a Stone, to old men in their beds and Wardens at their gates, and to a girl cleaving slate for a living who looked down to find her wrist bare. Fitch would never have to go down again for the sake of his bones. Neither would anybody. He did not seem to have thought of that yet, and I did not point it out, since he was occupied in trying the thing on for the third time.
+Down in the town there was a sound of small things striking stone. It was not loud, but it came from every street, and it went on for some time, here one and there three together. I did not know what it was, until a man climbed to the foot of the path holding his Band above his head and shouting to ask whether this had happened to anyone else. It had happened to all of them. It had happened, I suppose, at that same moment to every person on every Terrace who had ever laid a hand on a Stone, to old men in their beds and Wardens at their gates, and to a girl cleaving slate for a living who looked down to find her wrist bare. Fitch would never have to go down again for the sake of his bones. Neither would anybody. He did not seem to have thought of that yet, and I did not point it out, since he was occupied in trying the thing on for the third time.
 
 "Put it in your pocket," I said.
 
@@ -116,7 +116,7 @@ I had been out there. I had hung over the yard at the end of a line, very thin a
 
 I should not be out there again. I found that I could look at the place where I had been, and that it was full, and I put my face in my knees for a while. My mother did not ask what was the matter. She moved until her shoulder was against mine, and stayed so, and wrote nothing down.
 
-When I raised my head Sorrel had gone a little way off. She was standing on a fallen pillar with her face to the west, which is where the weather comes from, and her finger up. She stood so for a long time. She turned to the north and tried there. She knelt and put her ear to the stone, and got up again, and came back to us looking pinched and small.
+When I raised my head Sorrel had gone a little way off. She was standing on a fallen pillar with her face to the west, which is where the weather comes from, and her finger up. She stood so for a while. She turned to the north and tried there. She knelt and put her ear to the stone, and got up again, and came back to us looking pinched and small.
 
 "There's nothing," she said.
 

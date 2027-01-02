@@ -126,7 +126,7 @@ It wasn't a pause for breath. Linnea doesn't pause for breath; she breathes when
 
 "I don't read half a thing, Headmaster. I have three sheets that have never been in a room with this page, and I'll not read it to a bare wall." Her voice was perfectly level. Her finger wasn't. "I shall read it with them pinned up beside it, or not at all. When may I?"
 
-Lowell looked at her for a long moment. A thing that was nearly respect got as far as his mouth and was sent back.
+Lowell looked at her. A thing that was nearly respect got as far as his mouth and was sent back.
 
 "The seventy-fifth day," he said. "At first light the term's weights are sealed at the east gate by the Examiner's thumb, and Henrik doesn't trust a clerk with his thumb. I shall be at this door, looking at the east gate and at nothing else. The Book will be on the desk. I'm a poor shutter of books." He closed it now, though, with the flat of his hand, and I've never seen anything shut so reluctantly. "Bring your sheets, Miss Drummond. Bring the boy who eats. And don't read it aloud on the stair."
 

@@ -58,7 +58,7 @@ We had gone a long way. I had lost the count, and the slope had leveled out, whe
 
 It was the end of the passage, and it was the wall of a room.
 
-I don't know what I'd thought we would find. A door, perhaps. A chamber with a table. It was none of these. The passage opened into a place no wider than a cart, and the roof ran up out of the lamp's reach, and the far side was a straight smooth cliff of gray stone, floor to ceiling, with the polish of a thing that had been rubbed by hand for a very long time.
+I don't know what I'd thought we would find. A door, perhaps. A chamber with a table. It was none of these. The passage opened into a place no wider than a cart, and the roof ran up out of the lamp's reach, and the far side was a straight smooth cliff of gray stone, floor to ceiling, with the polish of a thing that had been rubbed by hand for years.
 
 And it was cut.
 
@@ -120,7 +120,7 @@ We didn't. She crept along the foot of the wall on her toes, the lamp held out b
 
 There was one now.
 
-It lay in the middle of the pale floor under the lowest row of cuts, a single print of a boot with the toe turned to the wall, as clear as a seal in wax. It wasn't Fitch's, which would have filled a dinner plate. It wasn't Lucan's, or Hesper's, or Linnea's, and it couldn't have been mine, because I had walked that road a hand's breadth in the air. It was long and narrow, and it was set deep at the heel, as if whoever made it had stood there for a long time, looking up.
+It lay in the middle of the pale floor under the lowest row of cuts, a single print of a boot with the toe turned to the wall, as clear as a seal in wax. It wasn't Fitch's, which would have filled a dinner plate. It wasn't Lucan's, or Hesper's, or Linnea's, and it couldn't have been mine, because I had walked that road a hand's breadth in the air. It was long and narrow, and it was set deep at the heel, as if whoever made it had stood there, looking up.
 
 Hesper put out a finger and stopped an inch above it. She didn't touch it.
 

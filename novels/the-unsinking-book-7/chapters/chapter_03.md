@@ -96,7 +96,7 @@ He was a long while about it. "I looked at it."
 
 "I'll write looked."
 
-We stopped where we were. It was no use going on in the dark with one cracked lamp and a lame Warden, and Fitch wanted to cook an onion. He built his little fire against the wall. The others sat round it with their backs to the draft. The young Warden sat a little apart with his foot up on a stone. When Fitch held out half an onion to him he looked at it for a long moment before he understood that it was his.
+We stopped where we were. It was no use going on in the dark with one cracked lamp and a lame Warden, and Fitch wanted to cook an onion. He built his little fire against the wall. The others sat round it with their backs to the draft. The young Warden sat a little apart with his foot up on a stone. When Fitch held out half an onion to him he looked at it for some time before he understood that it was his.
 
 "I've got oil," he said abruptly. He unbuttoned his coat and brought out a flat tin flask. "It's mine. It was for my boots. You can have it for the lamp."
 
@@ -110,7 +110,7 @@ Linnea took it and held it to her ear and shook it, and wrote down the amount.
 
 "Put the lot," said Linnea. "If you only put the good half it isn't a witness, it's a letter home."
 
-He thought about that with the pencil in his mouth, and then he bent and wrote for a long time, moving his lips. I didn't care to be in anybody's book for what I couldn't do. I took the lamp and said that I'd go down and see whether anything had fallen off the cart.
+He thought about that with the pencil in his mouth, and then he bent and wrote for some time, moving his lips. I didn't care to be in anybody's book for what I couldn't do. I took the lamp and said that I'd go down and see whether anything had fallen off the cart.
 
 "Nothing's fallen off," said Sorrel.
 

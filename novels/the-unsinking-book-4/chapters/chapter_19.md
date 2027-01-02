@@ -80,13 +80,13 @@ He tossed it up. It turned over twice, and Lucan caught it without meaning to, a
 
 "Until the next time, then," said Ferrow, and walked away up his own road.
 
-We came down. It took a long while to get me down, because I didn't help, and when I was down nobody had much to say. The third rank sat round the walls of the long room with bowls in their laps, and Cindra's cook was binding their fingers. The girl with the plait had gone to sleep sitting up with her spoon in her fist. Linnea had the Book open on the table. She couldn't turn the pages, so the little girl turned them for her, one at a time, licking her thumb.
+We came down. It took some time to get me down, because I didn't help, and when I was down nobody had much to say. The third rank sat round the walls of the long room with bowls in their laps, and Cindra's cook was binding their fingers. The girl with the plait had gone to sleep sitting up with her spoon in her fist. Linnea had the Book open on the table. She couldn't turn the pages, so the little girl turned them for her, one at a time, licking her thumb.
 
 "And then," Linnea read, in a perfectly flat voice, "the bear said. That he had been a long way." She stopped. She looked at the page. "There's a note in the margin. It says, growl here."
 
 She growled. It was the worst growl that has ever been heard in Highmarch. The child considered it, and nodded, and turned the page.
 
-It was Vey who spoke first. He had his ledger open on the edge of the table, and the stamp box beside it, and he had been sitting over a clean line for a long while with the pen wet.
+It was Vey who spoke first. He had his ledger open on the edge of the table, and the stamp box beside it, and he had been sitting over a clean line with the pen wet.
 
 "I don't know the form," he said. "I have a form for stores received and a form for stores spent. I have a form for breakage." He looked round at us. "I've known that man for twenty-nine years. He borrowed my good ink and never brought it back."
 

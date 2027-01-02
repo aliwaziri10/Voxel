@@ -134,11 +134,11 @@ I cut it. One short line, white in the gray, beside the four. It was the same as
 
 "There," said Linnea, in a voice gone odd. "It's entered."
 
-I held the pebble a long time. It didn't warm, not in my palm and not in my fist, and that turned out to be all right. It was a stone with five marks on it. That was all it had to be, to begin with, and it was in my hand, and not on my belt.
+I held the pebble a while. It didn't warm, not in my palm and not in my fist, and that turned out to be all right. It was a stone with five marks on it. That was all it had to be, to begin with, and it was in my hand, and not on my belt.
 
 She read it that night, by the lamp, when the others were asleep or pretending.
 
-She laid the second cord across her knee, and she bent over it until her nose was a hand from the knots, and for a long time she didn't say anything. Hesper was beside her, awake, with her chin on her knees. I lay a hand's breadth up at the end of my rope, and the lamp made a ring on the rock the size of a table, and the shaft breathed past the edge of it, steady and cool.
+She laid the second cord across her knee, and she bent over it until her nose was a hand from the knots, and for a while she didn't say anything. Hesper was beside her, awake, with her chin on her knees. I lay a hand's breadth up at the end of my rope, and the lamp made a ring on the rock the size of a table, and the shaft breathed past the edge of it, steady and cool.
 
 "I've read three lines," said Linnea at last. "I'll say them in order, so I can hear if I've got them wrong. One. A place. *Fifth. Behind. Wall.* That's the hollow. We've sat in it. Two, a wind that blows up, and that's this." She moved her hand an inch. "And three, which I haven't said aloud because I wasn't sure of it. Three is a map."
 

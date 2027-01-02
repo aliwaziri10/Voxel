@@ -174,7 +174,7 @@ Linnea sat down beside me on the stone. She had taken the pole out of the earth.
 
 "It's not mine. I should only like to read it." She wrote a line in the new column. I didn't look. I didn't need to.
 
-Sorrel had gone out to the lip of the ridge, where the ground fell away and the whole of Highmarch lay below, lamp by lamp, as I had seen it every night of my life. She stood with her chin up and her eyes shut. She stood so for a long while, and when she came back and sat down against my knee, she was smiling.
+Sorrel had gone out to the lip of the ridge, where the ground fell away and the whole of Highmarch lay below, lamp by lamp, as I had seen it every night of my life. She stood with her chin up and her eyes shut. She stood so for a while, and when she came back and sat down against my knee, she was smiling.
 
 "It's breathing," said Sorrel. "In, and out. Like a person. It's asleep."
 

@@ -50,7 +50,7 @@ That night he asked to be taken down to the cistern, where the air suited him. I
 
 "Put me where I can see up," he said. There was nothing to see. I put him there.
 
-We sat a long time. The water dripped. I thought he had gone to sleep, and I was working out how to get him back without waking him, when he said, "Did I ever tell you about the Crown?"
+We sat a while. The water dripped. I thought he had gone to sleep, and I was working out how to get him back without waking him, when he said, "Did I ever tell you about the Crown?"
 
 "No. You never told anybody."
 
@@ -104,7 +104,7 @@ While he slept Sorrel came down the irons to us. She came without a lamp. She ne
 
 "You could tell me he's wrong."
 
-She looked at the old man for a long while, and at the way his chest went. "I could tell you he's frightened," she said. "He is. He's so frightened it's hard to sit this close."
+She looked at the old man for a while, and at the way his chest went. "I could tell you he's frightened," she said. "He is. He's so frightened it's hard to sit this close."
 
 I hadn't thought of it. He had spoken of holes in my plan and pensions and leeks, and sworn at me, and I had taken it that a man who could be so rude about a thing didn't much mind it.
 

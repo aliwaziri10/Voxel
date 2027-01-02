@@ -96,7 +96,7 @@ I didn't know what to say. A man might keep a thing to gloat over it. A man migh
 
 "Do you want to take it?"
 
-He held it a long time. His thumb moved along the first line. Then he folded it in three, exactly on the old folds, and laid it back beside the wax, and turned it until it lay at the angle at which he had found it, and shut the drawer.
+He held it some while. His thumb moved along the first line. Then he folded it in three, exactly on the old folds, and laid it back beside the wax, and turned it until it lay at the angle at which he had found it, and shut the drawer.
 
 "No," he said. "It's his." He put his back against the desk, where the floor creaked, and didn't seem to hear it. "Fitch would tell me that I'm being brave."
 

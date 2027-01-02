@@ -86,7 +86,7 @@ Cindra didn't say goodbye. She came to the foot of the steps on the night, on he
 
 "I'll be back to eat it."
 
-"You'll eat it where you are," said Cindra, "when it's your birthday, like a person." She looked past me at the flour sacks for a long moment, and Anselm got one eye open, and neither of them said a word to the other. Then she told me to mind the loose step.
+"You'll eat it where you are," said Cindra, "when it's your birthday, like a person." She looked past me at the flour sacks for a while, and Anselm got one eye open, and neither of them said a word to the other. Then she told me to mind the loose step.
 
 We went the way we had come, only faster, since a great many people can lower a thing more easily than they can raise it. Anselm traveled under a load of turnips as far as the carts went. Below that a red face with white bristles looked out of a doorway, took in the sack over my head, and pretended for a good while to be studying the sky. Then the Gaffer spat on his hands and got down on one knee for the old man to climb on.
 
@@ -128,7 +128,7 @@ The Band jerked on his wrist. Four notes fell. The left side of the door began t
 
 A small light burned on the Table. The Keeper lay beside it, so flat under the coat that at first I took it for the coat alone. Next to her sat a thin man with a beard. His left hand was spread on the iron. His right wrist was tied to hers with a length of flour-sack string.
 
-He turned his head. It took him a long time to make out who we were.
+He turned his head. It took him some time to make out who we were.
 
 "Master Pennywhistle," said Ferrow. His voice was nearly gone. "Your knot."
 
